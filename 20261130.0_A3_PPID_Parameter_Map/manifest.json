@@ -1,0 +1,47 @@
+{
+  "version": "11.30.0",
+  "sourceArtifact": "https://github.com/kjuws10-rgb/Shared/blob/2184ed4a4f4a7e57c1458674f2914349b114a7a4/20261128.2_A3_PPID_Integrated/A3_PPID_Integrated_11.28.2.svg",
+  "sourceArtifactSha256": "3fbf16e8c467f3d06c3957f48be63e282d2d5de068218f97cffa07713b46efc4",
+  "validation": {
+    "version": "11.30.0",
+    "sourceArtifactSha256": "3fbf16e8c467f3d06c3957f48be63e282d2d5de068218f97cffa07713b46efc4",
+    "keptSections": [
+      "01",
+      "02",
+      "03"
+    ],
+    "upperSectionVectorsUnchanged": true,
+    "removedRootElements": 61,
+    "textElements": 80,
+    "svgXml": "passed",
+    "nativeSvgBrowserRender": "passed",
+    "width": 2800,
+    "height": 1780,
+    "oldHeight": 3270,
+    "sourceProgramModified": false,
+    "preservedAreaPixelDifferenceBounds": null,
+    "independentVisualReview": "edge_masking_geometry_1127:passed"
+  },
+  "artifacts": [
+    {
+      "name": ".gitattributes",
+      "bytes": 108,
+      "sha256": "e84925087c11cca1e3e275a46dc297d2db35f57bcab287956d51eea34ff21613"
+    },
+    {
+      "name": "A3_PPID_Parameter_Map_11.30.0.png",
+      "bytes": 331979,
+      "sha256": "27a11de1d3eb59d2694c0fd8fb0ab1c639913b8c13a9d5dbd5d8a91890237e3b"
+    },
+    {
+      "name": "A3_PPID_Parameter_Map_11.30.0.svg",
+      "bytes": 55397,
+      "sha256": "fc22d8cf1394badc3c32e7955fce8f8205df38f5f2e6d5bfc67423fa3a090618"
+    },
+    {
+      "name": "README.md",
+      "bytes": 600,
+      "sha256": "465c8e510ea9d275530537718b1f1b2c067f187bbd901f5e063d3d2014c05eeb"
+    }
+  ]
+}
