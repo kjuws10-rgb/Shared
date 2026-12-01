@@ -1,0 +1,204 @@
+<div>
+<p><ac:link>
+      <ri:page ri:content-title="2) PROCESS SW 개발"/>
+      <ac:plain-text-link-body><![CDATA[상위: Process SW 개발]]></ac:plain-text-link-body>
+    </ac:link></p>
+<p>Laser·ATT·BET·PowerMeter를 실제 화면과 데이터 경계로 이해하고, 측정 조건·병렬 실행·저장·종료와 통신 오류를 추적하는 상세 매뉴얼이다.</p>
+<ac:structured-macro ac:name="toc" ac:schema-version="1"><ac:parameter ac:name="maxLevel">2</ac:parameter><ac:parameter ac:name="printable">true</ac:parameter></ac:structured-macro>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-01</ac:parameter></ac:structured-macro>
+<h2>6.01 광학 Component의 역할과 조작 화면</h2>
+<p><strong>광학 장치는 하나의 출력값을 공유하는 단일 장치가 아니다. Laser의 출사 상태, ATT의 감쇠 각도, BET의 두 모터 위치, PowerMeter의 실측 W를 서로 다른 물리량으로 읽는 것부터 시작한다.</strong></p>
+<p>Main의 Head Status에서 LASER·ATT·BET 상태를 관찰하고, 개별 명령과 상태를 상세히 볼 때는 MONITOR의 LASER/POWERMETER·ATTENUATOR·BET 탭을 사용한다. 현재 MONITOR의 기본 탭 목록에는 POWER METER 독립 탭이 없으며 PowerMeter 장치 명령은 LASER/POWERMETER 영역에 함께 배치된다. 자동 조정의 반복 측정 화면은 별도의 PowerMeasure 패널이다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>장치</th><th>바꾸는 대상</th><th>정상 여부를 읽는 값</th></tr><tr><td>Laser</td><td>전원·Gate·Shutter와 장치 파라미터</td><td>각 ON/OFF·OPEN/CLOSE·응답 상태</td></tr><tr><td>ATT</td><td>감쇠기의 회전 위치</td><td>현재/목표 각도·도착·제어기 상태</td></tr><tr><td>BET</td><td>MAG/DIV 모터 위치</td><td>각 모터 step 위치·알람</td></tr><tr><td>PowerMeter</td><td>파장·측정 명령과 센서 응답</td><td>실측 W·응답 오류·수신 시점</td></tr></tbody></table>
+<p>Head 선택은 장치 선택과 연결되지만 Head 번호를 통신 내부 번호와 그대로 같다고 읽으면 안 된다. Power 측정의 현재 전용 센서 경로는 Head 1에 센서 번호 0처럼 Head−1 대응을 검사한다. 같은 이름이 보이더라도 Nick Name, 선택 Head와 실제 장치 번호를 함께 확인한다.</p>
+<p><ac:image ac:width="1400" ac:alt="출력 조건과 실측의 연결"><ri:attachment ri:filename="p06-optic-role.png"/></ac:image></p><p><em>광학 기능의 논리 관계다. 실제 설치 순서·거리나 모든 광학 부품의 배치를 확정하는 도면으로 사용하지 않는다.</em></p>
+<blockquote><p><strong>Main 상태와 명령 완료를 구별하기</strong></p><p>Main의 표시가 바뀌는 것, 명령 수락 메시지, 장치 피드백의 도착은 서로 다른 시점이다. 조작 뒤에는 명령 결과와 새 상태를 함께 확인한다. 이전 화면의 녹색 표시만으로 새 동작이 완료됐다고 판단하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-02</ac:parameter></ac:structured-macro>
+<h2>6.02 장치 등록·연결 상태·SIMULATION의 의미</h2>
+<p><strong>통신 이상을 찾을 때는 제품 조건을 바꾸기 전에 어떤 모듈·번호·연결 방식이 선택됐는지 확인한다. 연결 가능 상태와 장치의 물리 준비 상태는 구별한다.</strong></p>
+<p>INTERFACE 등록은 장치 종류, 내부 Number, Nick Name와 통신 옵션을 연결한다. 같은 모듈 안에서 Number는 해당 장치를 식별하는 키다. 자동 연결을 사용하는 항목은 초기 연결 대상으로 선택되지만 자동 연결 설정만으로 케이블·드라이버·장치 응답이 검증된 것은 아니다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>표시/항목</th><th>읽는 의미</th><th>대응</th></tr><tr><td>ONLINE</td><td>현재 연결 객체가 온라인</td><td>기능별 새 응답과 Ready를 추가 확인</td></tr><tr><td>OFFLINE</td><td>현재 연결되지 않음</td><td>장치 선택·통신 옵션·물리 연결 확인</td></tr><tr><td>SIMULATION</td><td>모의 장치 경로 사용</td><td>결과를 실제 광학/모션 실적으로 취급하지 않음</td></tr><tr><td>Last Changed</td><td>연결 상태가 바뀐 시점</td><td>명령/측정의 수신 시각과 분리</td></tr></tbody></table>
+<ol><li><p><strong>상태 팝업의 No.·Nick Name·Type·State·Endpoint를 맞춘다.</strong></p><p>의도한 모듈과 장치가 선택되어 있는지 확인한다.</p></li><li><p><strong>연결 오류가 있으면 마지막 오류와 연결 변경 시각을 먼저 보존한다.</strong></p><p>주기적 상태 오류와 최초 연결 실패를 구분한다.</p></li><li><p><strong>설정의 SIMULATION 여부와 해당 장치의 상태를 확인한다.</strong></p><p>일부 실장치와 일부 모의 장치가 섞인 조건을 식별한다.</p></li></ol>
+<p>연결 오류가 발생한 뒤 재연결이 성공해도 앞서 보낸 이동·출사 명령이 미수신인지, 실행 중인지, 완료 응답만 유실됐는지는 별도로 확인해야 한다. 상태 객체가 ONLINE이 되었다는 이유로 같은 동작을 즉시 반복하지 않는다.</p>
+<blockquote><p><strong>모의 측정의 한계</strong></p><p>현재 Power 측정은 센서·ATT·Automation 경로 가운데 모의 요소가 있으면 그 Head의 실행을 모의로 구분한다. 모의값으로 UI·저장 흐름을 확인한 결과를 실제 W 정확도나 광학 허용오차의 합격으로 승계하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-03</ac:parameter></ac:structured-macro>
+<h2>6.03 시리얼 통신과 DeviceMaster의 연결 경계</h2>
+<p><strong>시리얼 장치를 네트워크 변환 장치로 연결하더라도 프로그램이 읽는 COM, 변환 장치의 포트, 내부 장치 번호는 서로 다른 식별자다.</strong></p>
+<p>현재 Laser·ATT·BET·PowerMeter 드라이버는 장치별 명령 형식을 가진 시리얼 경로를 사용한다. 포트가 열렸다는 것은 운영체제가 해당 COM을 열었다는 뜻이지 장치의 응답 해석까지 성공했다는 뜻은 아니다. COM 번호와 Baud, 데이터 비트·패리티·정지 비트, 흐름 제어를 실제 장치 조건과 맞춰 확인한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>경계</th><th>확인할 것</th><th>잘못 해석하기 쉬운 상태</th></tr><tr><td>프로그램→Windows</td><td>선택 COM과 실제 포트 존재</td><td>연결 객체 생성만으로 장치 Ready 판정</td></tr><tr><td>Windows→변환 장치</td><td>가상 COM 매핑과 세션</td><td>Listen 번호가 있으므로 TCP 직접 연결 가능하다고 단정</td></tr><tr><td>변환 장치→Component</td><td>물리 포트와 Head/장치 배정</td><td>같은 Head 이름이면 같은 포트라고 가정</td></tr><tr><td>Component 응답</td><td>정상 명령/종료문자/형식</td><td>수신 바이트가 있으면 정상값으로 취급</td></tr></tbody></table>
+<p>변환 장치의 ListenEnabled, TCPEnabled와 가상 COM 세션 상태는 각각 확인한다. 포트 목록이나 배정표의 숫자만으로 프로그램의 실제 접속 방식을 결정하지 않는다. 배정이 비어 있는 채널도 실제 미사용이라고 추정하지 말고 현장 매핑을 확인한다.</p>
+<ol><li><p><strong>장치 종류·Head와 실제 COM↔물리 포트 대응을 먼저 맞춘다.</strong></p><p>다른 Head 장치의 응답을 현재 장치로 읽는 오류를 피한다.</p></li><li><p><strong>읽기 명령으로 장치 식별 또는 상태를 확인한다.</strong></p><p>COM open, 응답 수신, 응답 해석의 성공 범위를 분리한다.</p></li><li><p><strong>오류가 나면 TX/RX·시간 초과·현재 연결 상태를 같이 기록한다.</strong></p><p>옵션 불일치와 장치 NG를 구분할 자료가 남는다.</p></li></ol>
+<blockquote><p><strong>설정 예시를 실제 주소로 복사하지 않기</strong></p><p>장치별 속도나 포트 배정은 설치 조건에 따라 달라질 수 있다. 설명자료의 예시 번호를 현재 Windows COM이나 실제 네트워크 주소로 대신 사용하지 않는다. 연결 설정을 바꾸기 전 현재 매핑과 승인된 장치 조건을 확인한다.</p></blockquote>
+<p><ac:image ac:width="1400" ac:alt="시리얼 통신의 확인 계층"><ri:attachment ri:filename="p06-serial-layers.png"/></ac:image></p><p><em>COM open, 변환 장치의 포트 세션, 실제 Component의 정상 응답은 서로 다른 확인이다. 실제 주소·포트 배정 예시를 그린 도면이 아니다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-04</ac:parameter></ac:structured-macro>
+<h2>6.04 명령 수락·상태 갱신·실제 완료의 세 단계</h2>
+<p><strong>Command OK는 명령 처리 경로의 성공을 뜻한다. 이동 도착과 출사 조건 성립까지 모두 끝났다는 공통 완료 신호는 아니다.</strong></p>
+<p>장치 명령은 UI 입력을 장치별 문자열로 변환해 전송하고 응답을 해석한다. ATT의 절대 이동은 각도 명령, BET의 이동은 모터 step 명령, PowerMeter는 측정 응답을 사용한다. 같은 문자열 OK라도 해당 명령의 의미와 후속 상태 검사가 다르다.</p>
+<p><ac:image ac:width="1400" ac:alt="명령과 완료의 경계"><ri:attachment ri:filename="p06-command-boundary.png"/></ac:image></p><p><em>응답을 받은 뒤에도 해당 동작의 새 피드백과 완료 조건을 확인한다. 모든 명령에 동일한 완료 필드가 존재한다는 뜻은 아니다.</em></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>동작</th><th>수락 뒤 확인</th><th>실패를 분리할 단서</th></tr><tr><td>ATT 이동</td><td>최신 현재각·도착·제어기 상태</td><td>통신 오류/이동 중/리밋/도착 지연</td></tr><tr><td>Laser 준비</td><td>Power·Gate·Shutter 새 상태</td><td>연결/상태 수신/조건 미성립</td></tr><tr><td>Power 읽기</td><td>해석 가능한 유한한 W</td><td>빈 응답/형식 오류/장치 오류</td></tr><tr><td>Stage 값 읽기</td><td>맵·새 수신 시각·Busy/위치</td><td>오프라인/오래된 값/현재 위치 NG</td></tr></tbody></table>
+<p>장치의 값을 주기적으로 수집한 Snapshot에는 값만 아니라 상태와 수집 시점이 있다. 이전 정상값이 화면에 남아 있는 상황을 새 성공으로 판단하지 않는다. Timeout은 기다리던 응답·이동·완료가 정해진 시간에 성립하지 않은 것이므로 어느 기다림에서 발생했는지를 기록한다.</p>
+<blockquote><p><strong>재시도 전에 확인할 것</strong></p><p>같은 명령을 다시 누르기 전에 첫 요청이 현재 장치에서 실행 중인지 확인한다. 상대가 늦게 완료했는데 두 번째 명령을 보내면 이동·수집이 중복될 수 있다. STOP과 정리 상태는 해당 기능의 절차로 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-05</ac:parameter></ac:structured-macro>
+<h2>6.05 Laser ON/OFF·Gate·Shutter·외부 Gate</h2>
+<p><strong>출사 조건은 하나의 LASER ON 버튼으로만 결정되지 않는다. 전원 상태, 내부 Gate, Shutter, 외부 Gate 설정과 실제 출력 경로가 각각 연결된다.</strong></p>
+<p>MONITOR의 LASER에서 선택 Head의 Laser Command 영역을 사용한다. 실제 표시명은 LASER ON/OFF, SHUTTER OPEN/CLOSE, GATE ON/OFF, EXT GATE ENABLE/DISABLE이다. 버튼 표시색은 현재 수집한 상태를 반영하며 광로의 물리 출력이 독립 측정됐다는 뜻은 아니다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>조작</th><th>명령 의미</th><th>후속 확인</th></tr><tr><td>LASER ON / OFF</td><td>Laser 전원/동작 상태 요청</td><td>POWER 새 상태·장치 오류</td></tr><tr><td>SHUTTER OPEN / CLOSE</td><td>장치 셔터 열기/닫기 요청</td><td>SHUTTER 피드백</td></tr><tr><td>GATE ON / OFF</td><td>장치 Gate 상태 요청</td><td>GATE 피드백과 상위 출력 경로</td></tr><tr><td>EXT GATE ENABLE / DISABLE</td><td>외부 Gate 사용 설정</td><td>설정 수신값과 외부 제어 조건</td></tr></tbody></table>
+<ol><li><p><strong>선택 Head와 연결·인터락 상태를 확인한다.</strong></p><p>다른 Head나 모의 장치의 상태를 보지 않도록 한다.</p></li><li><p><strong>필요한 동작의 버튼과 확인 내용을 읽은 뒤 명령한다.</strong></p><p>명령 결과와 새 Laser 상태를 확인한다.</p></li><li><p><strong>작업을 끝내거나 오류가 있으면 해당 기능의 출력 OFF·정리 결과를 확인한다.</strong></p><p>화면 종료를 광학 출력 차단 완료로 대신하지 않는다.</p></li></ol>
+<p>Power 측정의 준비 검사는 최신 Laser 상태에서 PowerOn·GateOn·ShutterOpen이 함께 성립하는지 본다. 반면 가공 중 Galvo Laser 출력의 제어는 실행 Task의 출력 경로와도 연결된다. Laser 장치 Gate 상태와 Scanner 실행의 출력 명령을 같은 한 개의 플래그로 설명하지 않는다.</p>
+<blockquote><p><strong>출력이 없을 때</strong></p><p>W가 낮거나 0이면 목표값을 올리기 전에 센서 대응·광로 위치·Gate/Shutter·출력 허가·수신 오류를 분리한다. 원인을 확인하지 않고 인터락을 해제하거나 출력 조건을 임의로 높이는 절차는 정상 복구가 아니다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-06</ac:parameter></ac:structured-macro>
+<h2>6.06 Laser 파라미터·읽기 전용 상태·SET 조작</h2>
+<p><strong>Laser Control에는 현재값을 읽는 행과 실제로 입력·SET하는 행이 함께 있다. 드라이버가 지원하는 모든 명령이 현재 화면에 편집 기능으로 노출되는 것은 아니다.</strong></p>
+<p>LASER/POWERMETER의 Laser Control에서 선택 Head와 Current 값을 먼저 확인한다. Diode Current, Diode Temp, Tower Temp, Output Power, THG Spot, THG Hour는 현재 화면에서 READ ONLY다. 이 행의 숫자를 클릭해 장치 설정을 바꿀 수 있다고 안내하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>현재 행</th><th>단위/조작</th><th>확인</th></tr><tr><td>Diode Current</td><td>A·READ ONLY</td><td>다이오드 전류 피드백</td></tr><tr><td>Diode/Tower Temp</td><td>C·READ ONLY</td><td>부품 온도 피드백</td></tr><tr><td>Output Power</td><td>W·READ ONLY</td><td>장치 출력 상태와 센서 실측을 분리</td></tr><tr><td>THG Spot / THG Hour</td><td>count / h·READ ONLY</td><td>설정된 시간 한계와 표시 상태</td></tr><tr><td>QSW / EPRF</td><td>Hz·SET QSW / SET EPRF</td><td>요청값·확인창·새 readback</td></tr><tr><td>SHG Count / Q Mode</td><td>count / 모드값·각 SET</td><td>장치가 허용하는 운용값</td></tr></tbody></table>
+<ol><li><p><strong>선택 Head와 바꾸려는 행의 Current·Unit·입력 칸을 확인한다.</strong></p><p>READ ONLY 행과 SET 행을 구분한다.</p></li><li><p><strong>QSW/EPRF·SHG Count·Q Mode의 승인된 값을 입력하고 해당 SET을 선택한다.</strong></p><p>확인창이 보여주는 실제 전송 단위·값을 읽는다.</p></li><li><p><strong>명령 결과와 다음 상태 조회의 Current 값을 비교한다.</strong></p><p>확인창 승인·명령 수락·새 값 반영을 구분한다.</p></li></ol>
+<p>QSW/EPRF 입력과 확인창은 Hz다. 다른 영역의 Freq(kHz)와 비교할 때는 단위를 맞춘다. 예시20 kHz는20000 Hz이지만 본문의 환산 예시가 장비의 권장 주파수는 아니다. SHG Count와 Q Mode 역시 광학 모델·운용조건의 허용값을 확인하고 임의의 숫자로 바꾸지 않는다.</p>
+<blockquote><p><strong>현재값·장치 저장·Recipe 저장</strong></p><p>SET의 성공은 해당 장치 파라미터 전송 결과다. Recipe 조건 저장과 다음 준비에 적용되는 시점, 장치 자체 영구 저장은 각각의 경로를 확인한다. 내부 명령이 존재한다는 이유로 현재 화면에 없는 SAVE나 Diode Current 쓰기 버튼이 있다고 가정하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-07</ac:parameter></ac:structured-macro>
+<h2>6.07 ATT 절대·상대 이동과 도착 확인</h2>
+<p><strong>ATT는 감쇠 위치를 각도로 다루는 장치다. 목표각을 지정하는 절대 이동과 현재 위치를 기준으로 더하는 상대 이동은 입력 의미가 다르다.</strong></p>
+<p>MONITOR의 ATTENUATOR에서 Head를 선택하고 Cur Pos·Target Pos·상태를 먼저 확인한다. MOVE ABS는 Target Position의 절대각, MOVE REL은 Relative Move의 증분을 사용한다. 입력값이 숫자로 보이는 것만으로 범위가 유효한 것은 아니며 장치의 소프트웨어 리밋과 현재 상태 검사를 통과해야 한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>조작</th><th>입력 의미</th><th>완료 확인</th></tr><tr><td>MOVE ABS</td><td>선택 장치의 목표 절대각(°)</td><td>현재각·도착·새 상태</td></tr><tr><td>MOVE REL</td><td>현재각에 대한 변화량(°)</td><td>기준 현재각과 결과 목표각</td></tr><tr><td>HOME</td><td>장치 원점 복귀 요청</td><td>원점 동작 상태·후속 Ready</td></tr><tr><td>STOP</td><td>현재 동작 중단 요청</td><td>현재각·정지·남은 정리</td></tr><tr><td>REFRESH</td><td>위치/상태 새 읽기</td><td>수신 시각과 통신 오류</td></tr></tbody></table>
+<ol><li><p><strong>현재 위치와 선택 Head, 목표 입력을 함께 확인한다.</strong></p><p>다른 Head의 목표값을 현재 장치에 보내지 않는다.</p></li><li><p><strong>절대/상대 구분과 확인창의 각도를 읽고 이동한다.</strong></p><p>Command OK 뒤에도 새 현재각과 도착 상태를 기다린다.</p></li><li><p><strong>리밋 경고나 지연이 발생하면 현재각·목표각·제어기 상태를 보존한다.</strong></p><p>동일 이동 반복보다 리밋/미참조/통신/도착 지연을 구분한다.</p></li></ol>
+<p>Power 측정의 ATT 이동은 출사를 끝낸 뒤 Stage 준비를 다시 확인하고, 이동과 도착을 기다리는 서비스로 실행된다. 실제 위치를 읽지 못하면 화면의 마지막 각도나 입력값으로 대신하지 않는다. 각도는 유한한 값이어야 하며 Power 조정 알고리즘의 후보 범위는 0~360° 안으로 제한된다.</p>
+<blockquote><p><strong>REL 이동을 반복하지 않기</strong></p><p>첫 상대 이동의 응답이 끊겼다면 실제 이동 여부를 확인한 뒤 다음 동작을 결정한다. 같은 REL 명령을 다시 보내면 목표 위치가 한 번 더 누적될 수 있다. Timeout 복구에서 현재 위치 확인을 생략하지 않는다.</p></blockquote>
+<p>프로그램은 Setting의 ATTENUATOR_DEGREE_MIN_SW_LIMIT/MAX_SW_LIMIT를 먼저 검증한다. 입력 목표뿐 아니라 소수 셋째 자리로 전송되는 목표도 범위 안이어야 한다. 이 프로그램 리밋과 READ SETTINGS에서 조회하는 장치 자체 리밋을 구분하고, 상대 이동은 현재 위치에서 도달할 절대 목표까지 함께 확인한다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-08</ac:parameter></ac:structured-macro>
+<h2>6.08 ATT READ SETTINGS·제어기 상태·리밋</h2>
+<p><strong>READ SETTINGS는 모든 상태에서 같은 항목을 읽지 않는다. 장치가 현재 허용하는 조회와 설정을 구별해야 빈 칸과 오류를 정확히 읽을 수 있다.</strong></p>
+<p>ATTENUATOR의 Cur ATT Setting·Command / Setup 영역에는 Home Type, Negative/Positive Limit, I Gain, P Gain, Interpolation Factor와 현재 상태가 연결된다. READ SETTINGS는 먼저 장치 상태를 새로 읽고 그 상태에 맞는 조회 명령을 선택한다. 읽히지 않은 항목을 0이나 기본값으로 간주하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>현재 상태</th><th>READ SETTINGS의 조회 범위</th><th>주의</th></tr><tr><td>NOT_REFERENCED</td><td>Home Type·I/P Gain·Interpolation Factor</td><td>위치 기준 미확정과 설정값을 구분</td></tr><tr><td>CONFIGURATION / DISABLE</td><td>위 항목과 양쪽 Software Limit</td><td>일반 Ready 상태와 명령 허용이 다름</td></tr><tr><td>READY</td><td>Negative/Positive Limit</td><td>나머지 미조회가 통신 실패를 뜻하지 않음</td></tr><tr><td>그 밖의 상태</td><td>정의된 조회 목록 없음</td><td>동작 상태와 허용 조건 확인</td></tr></tbody></table>
+<p>리밋은 현재 장치에서 허용하는 이동 범위를 정하며 광학 출력 허용범위와는 다르다. Gain이나 보간계수는 제어기 응답과 관련된 설정이므로 목표 W를 맞추기 위해 임의로 변경하는 값이 아니다. 화면의 초기 제안값을 장비가 승인한 교정값으로 취급하지 않는다.</p>
+<ol><li><p><strong>Head와 현재 Command State를 확인하고 READ SETTINGS를 실행한다.</strong></p><p>상태별로 실제 수신한 항목을 구분한다.</p></li><li><p><strong>설정 변경이 필요한 경우 현재 읽은 값과 변경 목적을 기록한다.</strong></p><p>장치 상태가 해당 쓰기를 허용하는지 확인한다.</p></li><li><p><strong>RESET을 선택하면 &#x27;감쇠기 초기화&#x27; 확인 내용을 읽고 후속 상태를 확인한다.</strong></p><p>원점 참조·Ready와 위치 검사가 다시 필요한지 판단한다.</p></li></ol>
+<blockquote><p><strong>RESET은 결과 전체 원복이 아님</strong></p><p>ATT 제어기 RESET은 Recipe, PowerTable, 과거 측정 이력을 일괄 복원하는 동작이 아니다. 초기화 후 실제 위치·참조 상태를 새로 확인하고 필요한 준비를 수행한다. 리밋 경고를 없애려고 범위를 넓히는 방식으로 복구하지 않는다.</p></blockquote>
+<p><ac:image ac:width="1400" ac:alt="ATTENUATOR · 화면 구성도 · 예시값"><ri:attachment ri:filename="p06-att-ui.png"/></ac:image></p><p><em>실제 ATTENUATOR 영역을 다시 정리한 화면 구성도이며 예시값이다. 선택 Head, 현재/목표 위치, 제어기 상태와 설정조회 허용 범위를 함께 읽는다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-09</ac:parameter></ac:structured-macro>
+<h2>6.09 BET의 MAG·DIV 위치와 개별 이동</h2>
+<p><strong>BET는 빔 조건을 바꾸는 두 모터 위치를 다룬다. 화면의 MAG POS와 DIV POS는 모터 step이며 광학 배율이나 발산각의 물리 단위와 그대로 같지 않다.</strong></p>
+<p>MONITOR의 BET에서 선택 Head와 BET STATUS를 확인한다. MAG POS(step), DIV POS(step)는 현재 위치이고 Target MAG POS, Target DIV POS는 보내려는 목표 위치다. MOVE MAG와 MOVE DIV는 각각의 모터를 지정하며 두 숫자를 서로 바꾸어 입력하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>항목</th><th>표시 의미</th><th>조작 후 확인</th></tr><tr><td>MAG POS / Target MAG POS</td><td>MAG 모터 현재/목표 step</td><td>MOVE MAG 결과와 새 위치</td></tr><tr><td>DIV POS / Target DIV POS</td><td>DIV 모터 현재/목표 step</td><td>MOVE DIV 결과와 새 위치</td></tr><tr><td>HOME</td><td>모터 초기화/원점 요청</td><td>동작 상태·위치·오류</td></tr><tr><td>RESET ALARM</td><td>BET 알람 정리 요청</td><td>실제 원인·새 상태</td></tr><tr><td>STOP</td><td>동작 중단 요청</td><td>모터 정지와 잔여 상태</td></tr></tbody></table>
+<p>현재 장치 명령은 MAG와 DIV를 각 모터 채널의 step으로 보낸다. 표나 상태에 배율 관련 이름이 나타나더라도 이를 곧바로 &#x27;입력 2=광학2배&#x27;처럼 해석하지 않는다. step과 실제 빔 크기/발산의 관계는 해당 장비의 교정 조건을 확인해야 한다.</p>
+<ol><li><p><strong>현재 MAG/DIV와 선택 Head를 읽는다.</strong></p><p>이전 Head의 위치가 아닌지 확인한다.</p></li><li><p><strong>한 축을 조정할 때 해당 Target 값과 MOVE MAG/DIV를 구분해 실행한다.</strong></p><p>새 위치와 명령 오류를 확인한다.</p></li><li><p><strong>원점·알람 정리 후에는 기준 위치와 광학 상태를 다시 확인한다.</strong></p><p>모터 명령 수락을 빔 품질 합격으로 보고하지 않는다.</p></li></ol>
+<blockquote><p><strong>두 모터의 작업을 구별하기</strong></p><p>통신 로그에 서로 다른 모터 명령이 순서대로 남을 수 있다. 한 축의 성공으로 다른 축도 성공했다고 판단하지 않는다. 중간 실패가 있으면 두 현재 위치와 어떤 요청이 끝났는지 함께 보존한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-10</ac:parameter></ac:structured-macro>
+<h2>6.10 BET 위치 테이블과 SAVE TABLE</h2>
+<p><strong>반복 사용하는 MAG/DIV 조합은 테이블로 관리한다. 테이블 저장, 선택 위치 이동, 실제 광학 확인은 서로 다른 작업이다.</strong></p>
+<p>BET의 테이블은 INDEX, MAG/DIV 위치와 설명을 연결한다. 테이블 행을 읽을 때 설명의 이름만 보지 말고 두 step 값을 확인한다. MOVE TABLE 계열 동작의 확인창에는 선택 행의 MAG와 DIV 목표가 함께 표시된다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>행동</th><th>바뀌는 것</th><th>별도 확인</th></tr><tr><td>테이블 행 편집</td><td>예정된 MAG/DIV 조합·설명</td><td>숫자 형식·의미·대상 Head</td></tr><tr><td>SAVE TABLE</td><td>저장된 위치 조합</td><td>저장 결과와 재읽기</td></tr><tr><td>행 위치 이동</td><td>실제 모터 위치 요청</td><td>두 축의 새 현재 위치·오류</td></tr><tr><td>광학 평가</td><td>해당 위치의 실제 빔 결과</td><td>측정 조건·판정·장비 교정</td></tr></tbody></table>
+<p>SAVE TABLE을 눌러도 모터가 자동으로 그 위치로 움직였다고 판단하지 않는다. 반대로 테이블에 없는 수동 목표로 이동한 상태가 테이블에 자동 저장됐다고 가정하지 않는다. 현재 위치, 입력 목표, 저장 행을 각각 읽어 변경의 범위를 기록한다.</p>
+<ol><li><p><strong>사용할 행의 INDEX·설명·MAG/DIV를 확인한다.</strong></p><p>같은 설명의 다른 행과 혼동하지 않는다.</p></li><li><p><strong>편집한 경우 SAVE TABLE의 결과를 확인하고 필요하면 다시 읽는다.</strong></p><p>파일 저장과 실제 위치 적용을 분리한다.</p></li><li><p><strong>이동 확인창의 두 목표값을 확인한 뒤 동작 결과를 본다.</strong></p><p>현재 두 축이 의도한 조합에 있는지 확인한다.</p></li></ol>
+<blockquote><p><strong>테이블 숫자를 광학 사양으로 확대하지 않기</strong></p><p>테이블은 모터 위치 조합이며 모든 제품의 광학 합격값을 보증하지 않는다. 새 조건으로 테이블을 수정하면 해당 조건의 실제 측정/가공 결과를 확인해야 한다. 설명용 초기값을 생산 기준으로 복사하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-11</ac:parameter></ac:structured-macro>
+<h2>6.11 PowerMeter 조회·센서 대응·파장 단위</h2>
+<p><strong>현재 LASER/POWERMETER는 센서 정보를 조회하는 영역과 실제 PowerMeasure의 반복 실행을 구분한다. 응답값의 단위와 어느 센서의 값인지부터 확인한다.</strong></p>
+<p>LASER/POWERMETER의 PowerMeter Device Command에서 POWER METER 선택값을 확인한다. MODEL·SERIAL·WAVELENGTH·BEAM POS·POWER 행은 각각 GET MODEL·GET SERIAL·GET WAVELENGTH·GET BEAM POS·GET POWER 명령으로 조회한다. 등록된 센서와 현재 Head/광로의 대응이 맞아야 W값을 비교할 수 있다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>표시/명령</th><th>반환 자료</th><th>읽는 의미</th></tr><tr><td>MODEL / GET MODEL</td><td>모델 문자열</td><td>연결한 센서 식별</td></tr><tr><td>SERIAL / GET SERIAL</td><td>일련번호</td><td>다른 센서 혼동 방지</td></tr><tr><td>WAVELENGTH / GET WAVELENGTH</td><td>nm</td><td>센서 보정 파장 확인</td></tr><tr><td>BEAM POS / GET BEAM POS</td><td>mm</td><td>반환 빔 위치</td></tr><tr><td>POWER / GET POWER</td><td>W</td><td>해당 단발 조회의 실측값</td></tr></tbody></table>
+<ol><li><p><strong>POWER METER 선택과 MODEL/SERIAL을 확인한다.</strong></p><p>의도한 센서인지 식별한다.</p></li><li><p><strong>GET WAVELENGTH와 GET POWER로 파장·출력을 조회한다.</strong></p><p>새 응답과 단위·오류를 확인한다.</p></li><li><p><strong>반복 측정·ATT 조정이 필요하면 실제 PowerMeasure 실행 화면을 사용한다.</strong></p><p>단발 조회와 조정 Run을 같은 완료로 취급하지 않는다.</p></li></ol>
+<p>장치 파장 통신은 m값과 화면 nm값을 변환하는 경로를 사용한다. 예시355 nm는3.55×10⁻⁷ m와 같다. 이 숫자는 환산 예시이며 실제 광원 파장의 지정값은 아니다. 잘못된 파장/센서 대응 문제를 Target W 변경으로 덮지 않는다.</p>
+<blockquote><p><strong>남아 있는 내부 기능과 현재 화면</strong></p><p>현재 기본 탭 목록에는 독립 POWER METER 탭이 없고 LASER/POWERMETER의 조회 행으로 통합되어 있다. 과거 Tune/Streaming·파장 쓰기·Reset 명령 처리의 존재만으로 현재 화면에 그 버튼이 노출된다고 가정하지 않는다. 실제 반복 실행의 START/STOP은 Manual/AUTO PowerMeasure 경로와 구분한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-12</ac:parameter></ac:structured-macro>
+<h2>6.12 Power 측정 전 Stage 위치와 수동 이동</h2>
+<p><strong>측정 실행은 Stage Y를 자동으로 0까지 옮기는 기능이 아니다. 먼저 올바른 위치에서 정지했음을 확인한 뒤 측정을 시작한다.</strong></p>
+<p>STAGE / REVIEW 패널에는 Axis, Cur Pos(mm), Cur Speed(mm/sec), ABS MOVE, REL MOVE, JOG MOVE와 STOP이 있다. Position(mm)은 절대 목표, Distance(mm)는 상대 이동량, Speed(mm/sec)는 이동 속도다. 버튼이 보이는 것과 현재 운전 상태에서 명령이 허용되는 것은 다르다.</p>
+<ol><li><p><strong>모드와 Stage 연결 상태, 축 현재 위치·속도·Busy를 확인한다.</strong></p><p>모의 상태와 실제 장치 피드백을 구분한다.</p></li><li><p><strong>ABS MOVE와 REL MOVE 중 목적에 맞는 입력을 사용한다.</strong></p><p>목표위치와 상대거리의 단위 혼동을 피한다.</p></li><li><p><strong>이동 후 새 위치·Busy=0과 측정 허용 위치를 확인한다.</strong></p><p>이동 명령 반환이 아니라 정지한 현재 상태를 본다.</p></li><li><p><strong>Stage Y=0 조건과 Scanner CENTER 준비를 확인한 뒤 Power를 시작한다.</strong></p><p>측정 Run이 Stage 이동까지 대신한다고 가정하지 않는다.</p></li></ol>
+<p>현재 JOG 표시에는 &#x27;SIM 전용 · 실제 JOG 명령 미연결&#x27;이라는 경계가 있다. 따라서 이 패널의 모의 JOG 반응을 실제 장비 JOG 구현이나 승인으로 취급하지 않는다. 실제 ABS/REL 경로 역시 장치 준비·허가와 피드백 확인을 통과해야 한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>보이는 값</th><th>확인 이유</th></tr><tr><td>Cur Pos</td><td>현재 실제/모의 위치와 목표 차이</td></tr><tr><td>Cur Speed·Busy</td><td>정지 완료 여부</td></tr><tr><td>Mode·연결</td><td>실제 명령 경로인지</td></tr><tr><td>입력 Position/Distance</td><td>명령의 절대/상대 의미</td></tr><tr><td>STOP 결과</td><td>남은 이동과 정지 확인</td></tr></tbody></table>
+<blockquote><p><strong>Stage 준비 실패 뒤</strong></p><p>측정이 거부되면 목표 W나 ATT 각도를 바꾸기 전에 Stage 입력 맵·연결·현재 위치·Busy·수신 시각을 확인한다. 예전0 mm 표시가 남아 있더라도 새 유효 Snapshot을 얻지 못하면 측정 조건이 성립하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-13</ac:parameter></ac:structured-macro>
+<h2>6.13 PowerMeasure의 Head 선택과 입력 칸</h2>
+<p><strong>수동 PowerMeasure는 선택한 Head의 목표 W와 수집 조건을 고정해 하나의 실행으로 시작한다. 표시용 Head 선택과 실행 중인 Head의 변경은 구별한다.</strong></p>
+<p>Head Select에서 측정할 Head를 고르면 HEAD별 행이 만들어진다. 각 행의 PowerMeter, Target(W), Settle Time(ms), Measure Count, Interval(ms)를 확인한다. 등록되지 않은 센서, 중복 센서, 비어 있는 목표는 시작 전에 검증된다. 실제 장치 실행은 전용 센서가 Head−1 번호에 대응하는지 추가 검사한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>입력</th><th>허용/단위</th><th>의미</th></tr><tr><td>Target</td><td>유한한 양수 W</td><td>도달하려는 출력</td></tr><tr><td>Settle Time</td><td>0~60000 ms 정수</td><td>출사 뒤 수집 전 대기</td></tr><tr><td>Measure Count</td><td>1~1000 정수</td><td>한 시도의 새 측정 호출 수</td></tr><tr><td>Interval</td><td>0~60000 ms 정수</td><td>샘플 사이 대기</td></tr><tr><td>PowerMeter</td><td>INTERFACE 등록 장치</td><td>선택 Head의 전용 센서</td></tr></tbody></table>
+<ol><li><p><strong>운전 중인 측정이 없는지와 Head Select를 확인한다.</strong></p><p>선택한 행의 대상과 입력이 고정된다.</p></li><li><p><strong>Tolerance Mode와 각 Head의 센서·목표·수집 조건을 입력한다.</strong></p><p>잘못된 행은 HEAD 이름과 오류 내용으로 식별된다.</p></li><li><p><strong>START 확인창의 Head 수·Stage Y=0·CENTER·Recipe 각도 저장 설명을 읽는다.</strong></p><p>명시한 조건으로 준비와 병렬 측정이 시작된다.</p></li></ol>
+<p>실행 중에는 입력 편집을 잠그고 Snapshot을 읽는다. 입력값을 바꿔 과거 결과와 현재 조건이 맞지 않게 되면 결과를 새 입력의 정상 실적으로 표시하지 않는다. AUTO 모니터용 읽기 전용 패널은 수동 START/STOP·편집 기능과 구별하며 AUTO 실행이 제공한 Head별 조건을 표시한다.</p>
+<blockquote><p><strong>선택 Head와 AUTO8Head</strong></p><p>현재 AUTO 대상 생성은 Head1~8을 만든다. 수동 선택 대상 전체 OK의 저장 조건을 설치된 모든 Head 또는 AUTO의 전체 Head USE 인터락과 같은 의미로 확대하지 않는다.</p></blockquote>
+<p><ac:image ac:width="1400" ac:alt="PowerMeasure · 화면 구성도 · 예시값"><ri:attachment ri:filename="p06-power-ui.png"/></ac:image></p><p><em>PowerMeasure의 실제 칸과 조작을 구조로 다시 그린 예시다. 대상·입력·상태·상세 시도 순으로 읽고 AUTO 읽기 전용 화면과 수동 실행을 구분한다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-14</ac:parameter></ac:structured-macro>
+<h2>6.14 ROUGH·FINE·DETAIL과 AUTO의 Head별 허용값</h2>
+<p><strong>모드 이름은 측정 오차와 최대 반복 횟수를 정한다. 같은 FINE 표시라도 AUTO는 Head별 설정값을 사용할 수 있으므로 표시된 실제 허용값과 현재/최대 횟수를 읽어야 한다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>수동 Mode</th><th>허용오차</th><th>최대 시도</th></tr><tr><td>ROUGH</td><td>±0.0500 W</td><td>8</td></tr><tr><td>FINE</td><td>±0.0100 W</td><td>12</td></tr><tr><td>DETAIL</td><td>±0.0030 W</td><td>18</td></tr></tbody></table>
+<p>수동 기본 모드는 FINE이다. 허용오차는 목표 W와 평균 실측 W의 차이 절댓값으로 비교하며 퍼센트가 아니다. DETAIL을 선택했다고 센서 교정 정확도나 장비의 광학 안정성이 자동으로 그 수치를 만족하게 되는 것은 아니다. 더 작은 허용폭은 실제 입력의 흔들림과 시도 소진을 함께 확인해야 한다.</p>
+<p>AUTO는 H01_TPM_TOLERANCE_W와 H01_TPM_MAX_ATTEMPTS처럼 Head별 Option 값을 읽는다. Head별 키가 비어 있는 과거 설정에서만 공통 TPM_TOLERANCE_W/TPM_MAX_ATTEMPTS를 대체값으로 사용한다. 숫자 형식이 잘못되거나 유한하지 않은 값을 단순히 기본값으로 덮어 무시하지 않는다.</p>
+<ol><li><p><strong>수동에서는 Mode를 고르고 화면의 ±W / attempts를 확인한다.</strong></p><p>선택 모드의 실제 판정 조건을 읽는다.</p></li><li><p><strong>AUTO는 행의 허용오차(W)와 검사 횟수 현재/최대를 확인한다.</strong></p><p>Head마다 다른 조건을 식별한다.</p></li><li><p><strong>시도가 소진되면 목표·실측·오차 추이를 검토한다.</strong></p><p>허용폭 확대만으로 NG를 숨기지 않는다.</p></li></ol>
+<blockquote><p><strong>검증 범위</strong></p><p>허용오차는0이상 유한한 W, 최대시도는1~100 정수여야 한다. 0허용오차는 정확히 같은 평균만 통과하므로 운용에 적합한지는 별도 확인한다. 본문의 수동 기본값은 현재 프로그램의 모드 정의이며 모든 장비의 승인 공차가 아니다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-15</ac:parameter></ac:structured-macro>
+<h2>6.15 안정화·유효 샘플 평균·냉각의 시간 순서</h2>
+<p><strong>출사 직후의 대기와 유효 측정 구간, 출력을 끈 뒤의 냉각은 역할이 다르다. 한 시도의 평균은 유효한 측정 호출에서 얻은 W로만 계산한다.</strong></p>
+<p>한 시도는 측정 준비 뒤 출사를 시작하고 Settle Time을 기다린 다음 Measure Count만큼 값을 읽는다. 샘플 사이에 Interval을 기다리며 마지막 샘플 뒤에는 같은 간격을 한 번 더 추가하지 않는다. 수집이 끝나거나 읽기 중 오류가 나도 종료 경로에서 출사를 끄도록 진행한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[평균 W = (W₁ + … + Wₙ) / n
+오차 W = 평균 W − Target W
+OK ⇔ |오차 W| ≤ Tolerance W]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>n은 해당 시도에서 정상 반환된 측정 수다. 유한하지 않거나 음수인 값은 실패이며 정상0으로 대체해 평균에 넣지 않는다.</em></p>
+<p><ac:image ac:width="1400" ac:alt="한 시도의 측정 구간"><ri:attachment ri:filename="p06-sampling.png"/></ac:image></p><p><em>파형이나 시간값을 실측한 그림이 아니라 구현의 처리 순서를 설명한다. 장치 자체 응답 지연은 설정 대기시간과 별도로 더해진다.</em></p>
+<p>예시로 Settle300 ms, Count3, Interval100 ms, Cooling100 ms라면 설정 대기만 합해600 ms다. 센서 통신·출사 명령·상태 확인 시간은 이 합에 포함되지 않으므로 한 시도의 고정 택타임으로 사용하지 않는다. 예시 입력은 현장 권장값을 의미하지 않는다.</p>
+<blockquote><p><strong>센서 예열과 Settle Time</strong></p><p>장치 자체 예열·교정 상태가 불충분한 문제를 단순 Settle Time 증대로 해결했다고 판단하지 않는다. 측정 준비 조건과 시도 내부의 안정화 대기는 구별해 기록한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-16</ac:parameter></ac:structured-macro>
+<h2>6.16 출사 중 Stage Y 최신값 감시와 차단</h2>
+<p><strong>측정 시작 때 한 번 위치가 맞았다는 확인으로 끝나지 않는다. 현재 실행은 출사 중에도 Stage Y 위치와 BUSY가 최신이며 유효한지 반복 확인한다.</strong></p>
+<p>필수 입력은 MOTOR_STAGE_Y_CUR_POS와 MOTOR_STAGE_Y_BUSY이며 사용 중인 읽기 가능한 입력 맵과 같은 MELSEC 장치에 연결되어야 한다. 새 입력을 요청해 확인한 뒤 위치가0 mm 허용폭 안이고 BUSY=0인지 검사한다. HEAVY 알람이나 연결 오류도 측정 준비를 막는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>조건</th><th>현재 구현의 기준</th><th>오류 해석</th></tr><tr><td>위치</td><td>|Stage Y| ≤ TPM_STAGE_Y_TOLERANCE_MM</td><td>기본0.03 mm는 설정 기본값</td></tr><tr><td>BUSY</td><td>정수상태0</td><td>위치가0이어도 이동 중이면 거부</td></tr><tr><td>최신성</td><td>유효 Snapshot·수신 후2초 이내</td><td>이전 정상값으로 출사 지속하지 않음</td></tr><tr><td>동작 대기</td><td>TPM_OPERATION_TIMEOUT_MS</td><td>기본30000 ms,100~120000 ms로 제한</td></tr><tr><td>감시</td><td>약100 ms 반복과 새 입력 갱신</td><td>통신 대기가 동기 검사를 대신하지 않음</td></tr></tbody></table>
+<p>Stage 입력 확인이 지연되어도 출사 중 유효성 검사를 중지한 채 기다리지 않는다. 최신값이 오래되거나 범위를 벗어나면 측정 취소·오류 경로로 들어가 출사 정리와 해당 시도의 보고를 남긴다. 화면에 이전 위치가0으로 남아 있어도 수신 시각과 오류가 다르면 현재 조건은 실패일 수 있다.</p>
+<ol><li><p><strong>오류 메시지에서 입력 ID·주소·값·State·SampleAt·Age·ReadCycle을 확인한다.</strong></p><p>위치 불일치와 통신 지연/오류를 구분한다.</p></li><li><p><strong>같은 장치의 위치/BUSY 맵·연결·새 readback을 검토한다.</strong></p><p>한 입력만 다른 장치나 오래된 캐시를 읽는지 확인한다.</p></li><li><p><strong>출력 OFF와 측정 종료를 확인한 뒤 원인 해결 후 새 실행을 준비한다.</strong></p><p>실패 도중 센서/위치 상태를 바꿔 성공값으로 이어 쓰지 않는다.</p></li></ol>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-17</ac:parameter></ac:structured-macro>
+<h2>6.17 PowerTable로 시작 각도를 고르는 방법</h2>
+<p><strong>PowerTable은 목표 W에 가까운 ATT 각도를 찾기 위한 실측 관계다. 목표 W 자체를 실측 W처럼 저장한 표가 아니며 모의 측정과 실제 측정을 분리한다.</strong></p>
+<p>측정 시작은 Head별 표에서 목표 W와 같은 실측값을 찾거나, 목표를 포함하는 유일한 두 점 구간에서 각도를 선형 보간한다. 파일 없음·읽기 불가·대상 구간 없음·여러 구간이 동시에 해당되는 경우에는 각도를 확정하지 않고 그 이유를 Start Detail에 남긴다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[θ = θ₁ + (Ptarget − P₁) × (θ₂ − θ₁) / (P₂ − P₁)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>θ는deg, P는W다. 목표를 포함하는 유효한 한 구간일 때의 시작 추정이며 최종 측정을 대체하지 않는다.</em></p>
+<p>시작 추정이 없으면 현재 유효한 ATT 위치에서 먼저 측정한다. 이 첫 시도에는 추정을 얻기 위한 임의 이동을 먼저 하지 않는다. 표가 있더라도 중복 목표값이나 여러 교차 구간이 생기면 단일 각도를 임의로 고르지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>표 상태</th><th>시작 동작</th><th>사용자 확인</th></tr><tr><td>정확한 W 한 점</td><td>해당 각도 사용</td><td>실측 날짜/조건과 센서 대응</td></tr><tr><td>유일한 포함 구간</td><td>보간한 각도</td><td>보간값은 추정임</td></tr><tr><td>없음·조회 불가</td><td>현재각에서 측정</td><td>Start Detail의 사유</td></tr><tr><td>복수 후보</td><td>현재각에서 측정</td><td>표의 중복/비단조 관계 조사</td></tr></tbody></table>
+<blockquote><p><strong>가공용 각도 해석과 구별</strong></p><p>가공 출력의 각도 해석은 단조성·범위 등 더 엄격한 표 검증을 사용하는 경로가 있다. 측정 시작 추정의 대체 경로가 존재한다는 이유로 불완전한 표가 모든 가공에 허용된다고 판단하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-18</ac:parameter></ac:structured-macro>
+<h2>6.18 ATT 반복 조정·수렴·최대 시도</h2>
+<p><strong>현재 조정은 각도를 늘리면 출력이 커진다는 고정 가정을 사용하지 않는다. 실측값으로 양쪽 구간 또는 기울기를 얻어 다음 각도를 계산한다.</strong></p>
+<p>평균 W가 목표보다 낮으면 LOW, 높으면 HIGH로 기록한다. 목표를 사이에 둔 LOW/HIGH 점이 있으면 그 사이를 보간하고, 그렇지 않으면 가장 가까운 실측점과 다른 각도의 실측 기울기로 추정한다. 감소 곡선도 다룰 수 있으므로 사용자가 결과만 보고 각도 방향을 반대로 단정하지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="실측 판정에 따른 조정·종료 분기"><ri:attachment ri:filename="p06-angle-loop.png"/></ac:image></p><p><em>평균 W의 오차 판정에서 분기한다. OK는 종료 정리·실측표 저장 뒤 Head OK로 끝나며, LOW/HIGH이고 횟수가 남았을 때만 다음각 계산과 재측정으로 돌아간다. 횟수 소진·오류·취소는 성공 저장 경로가 아니다.</em></p>
+<p>기울기를 얻지 못한 초기에는 가까운 각도를 탐색하고 반응이 평평할 때 후보 간격을 넓힌다. 계산 각도는0~360°로 제한되지만 장치 Software Limit와 현재 Ready/도착 조건도 별도로 지켜야 한다. 계산상 유효한 각도가 항상 실장치에 허용된 목표라는 뜻은 아니다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>결과</th><th>다음 처리</th><th>해석</th></tr><tr><td>OK</td><td>종료 정리 후 실측 표 갱신</td><td>목표 도달만으로 저장 완료는 아님</td></tr><tr><td>LOW/HIGH·횟수 남음</td><td>출력 OFF→ATT이동→재측정</td><td>각도와실측쌍 보존</td></tr><tr><td>NG·횟수 소진</td><td>정상 완료로 저장하지 않음</td><td>곡선·센서·광로·목표범위 조사</td></tr><tr><td>ERROR/STOPPED</td><td>정리 및 오류/중단 기록</td><td>재시도 전 준비 재확인</td></tr></tbody></table>
+<blockquote><p><strong>수렴하지 않을 때</strong></p><p>같은 각도에서 W가 크게 흔들리면 보간법만의 문제로 보지 않는다. 센서 파장·측정 위치·출력 상태·실제 광학 안정성부터 확인하고, 표가 단조 관계를 갖는 유효 구간인지 검토한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-19</ac:parameter></ac:structured-macro>
+<h2>6.19 Head별 병렬 측정과 공유 자원의 소유권</h2>
+<p><strong>각 Head에는 서로 다른 전용 센서가 필요하다. 병렬 실행은 전체 준비가 생략된다는 뜻이 아니며 Head별 출력 정리와 공유 신호 정리는 함께 관리된다.</strong></p>
+<p>실행은 대상 전체의 Head·센서 중복, Head USE, ATT·센서 연결, Scanner X/Y 축 설정, Automation 연결과 Task·Recipe 주파수·Jump Speed를 먼저 검증한다. 모든 경로가 준비된 뒤 Head별 측정을 병렬로 진행한다. 잘못된 한 경로가 있는데 일부 Head부터 먼저 출사하는 구조로 설명하지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="병렬 Head와 공유 신호"><ri:attachment ri:filename="p06-parallel.png"/></ac:image></p><p><em>공유 TPM 신호는 배치의 최종 판정까지 계속 ON인 신호가 아니다. 각 시도의 측정구간이 끝날 때 해당 Head 출사를 끄고 활성수를 줄이며, 활성 출사수가0이 되면 공유 신호도 OFF한다. 다음 시도의 출사구간은 다시 ON한다. 다른 Head가 출사 중이면 공유 ON을 유지한다.</em></p>
+<p>출사 시작은 현재 Stage 상태를 다시 검사한 뒤 Head의 활성 기록을 먼저 잡고 출력 ON을 보낸다. ON의 응답이 불명확해도 종료 시 OFF를 시도할 대상이 남도록 하기 위한 순서다. 각 시도의 측정구간이 끝나면 해당 Head 출사를 끄고 활성수를 제거하며, 활성 출사수가0이면 공유 TPM 신호를 OFF한다. 이는 배치 최종 결과 시점이 아니며 다음 시도에서 다시 ON할 수 있다. 다른 Head가 출사 중일 때는 공유 신호를 유지한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>구분</th><th>독립 관리</th><th>공유 관리</th></tr><tr><td>측정값</td><td>Head별 센서/평균/시도</td><td>같은 실행의 대상 목록</td></tr><tr><td>ATT</td><td>각 Head 이동·도착·리밋</td><td>준비/중단 정책</td></tr><tr><td>Laser 출력</td><td>각 Head의 ON/OFF</td><td>활성 Head가0일 때 공유신호 OFF</td></tr><tr><td>Stage</td><td>사용 상태를 각 시도에서 확인</td><td>측정 중 소유권·정리 실패 유지</td></tr></tbody></table>
+<blockquote><p><strong>병렬에서 한 Head가 NG인 경우</strong></p><p>각 Head의 상태와 실제 정리 성공 여부를 함께 본다. 다른 Head가 OK이더라도 대상 전체의 정상 측정 완료가 성립하지 않으면 Recipe 각도 전체 저장 단계로 넘어가지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-20</ac:parameter></ac:structured-macro>
+<h2>6.20 측정 Grid·Graph·상세 시도 읽기</h2>
+<p><strong>숫자표와 그래프는 같은 측정 Snapshot을 다른 방식으로 보여준다. 최근값·과거 시도·목표선을 구별하여 흔들림과 수렴을 판단한다.</strong></p>
+<p>측정 행에는 HEAD, PowerMeter, Target(W), Measured(W), Diff(W), ATT(°), 허용오차(W), 검사 횟수 현재/최대, State가 표시된다. Measured는 해당 시도의 평균이고 Diff는 Measured−Target이다. ATT는 해당 측정과 연결된 각도이며 현재 화면에서 새로 입력한 목표각과 혼합하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>표시</th><th>읽는 방법</th><th>예시 오해</th></tr><tr><td>Diff +값</td><td>목표보다 실측이 큼</td><td>ATT각 증가 방향을 곧바로 정하지 않음</td></tr><tr><td>현재/최대 횟수</td><td>이미 기록한 시도 수/허용 한도</td><td>샘플 개수와 시도 횟수는 다름</td></tr><tr><td>State</td><td>현재 Head의 처리 단계</td><td>측정값이 보인다고 OK 아님</td></tr><tr><td>Graph의 파랑/주황</td><td>Measured/Target</td><td>시간 실측 파형이 아니라 시도별 추이</td></tr><tr><td>상세 #·ATT·Power·Diff·Result</td><td>선택 Head의 각 시도 기록</td><td>다른 Head나 다른 Mode의 결과와 분리</td></tr></tbody></table>
+<ol><li><p><strong>표에서 Head별 현재 상태와 오차를 확인한다.</strong></p><p>수렴 중·NG·통신오류가 난 대상을 찾는다.</p></li><li><p><strong>Graph 보기로 바꾸고 해당 Head를 선택한다.</strong></p><p>파란 실측점과 주황 목표선을 비교한다.</p></li><li><p><strong>상세 표에서 각도와 W가 어떻게 변했는지 확인한다.</strong></p><p>한 번의 평균에 쓰인 샘플 수와 반복 시도를 구별한다.</p></li></ol>
+<p>입력 조건과 과거 Snapshot이 맞지 않으면 해당 과거값을 새 입력의 결과로 재사용하지 않는다. 화면에 아직 측정한 값이 없다는 메시지는 조건 불일치 또는 이번 실행 전 상태일 수 있으므로 0 W 실측으로 읽지 않는다. AUTO 읽기 전용 화면은 서비스가 제공한 실제 대상 조건을 표시한다.</p>
+<blockquote><p><strong>표시 지연과 실행 중단</strong></p><p>화면이 잠시 갱신되지 않는 현상과 장치가 멈춘 현상을 분리한다. 서비스의 Head 상태·보고와 실제 장치 상태를 연결해 확인하고, 그래프만으로 출력 OFF를 판정하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-21</ac:parameter></ac:structured-macro>
+<h2>6.21 보고·PowerTable·Recipe 저장의 세 결과</h2>
+<p><strong>측정 실행에는 서로 다른 저장물이 있다. 보고 파일의 존재, Head별 실측표 갱신, Recipe ATT 각도 저장을 각각 확인해야 한다.</strong></p>
+<p>시작된 실행은 측정 서비스의 최종 Snapshot을 보고에 남길 수 있다. NG·중단·오류의 Snapshot도 보고에 포함될 수 있으므로 보고가 생성됐다고 파워보정이 성공했다고 표시하지 않는다. 보고에는 Recipe, MANUAL/AUTO 구분, 시작/종료 시각, Head별 상태와 모의 여부가 연결된다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>저장 대상</th><th>저장 내용/조건</th><th>성공 판단</th></tr><tr><td>측정 보고</td><td>실행 Snapshot·대상·시각·모의 여부</td><td>실행 기록이 남았음</td></tr><tr><td>PowerTable</td><td>정상 도달·종료 정리 후 실측 각도/W</td><td>실측표 갱신 결과 확인</td></tr><tr><td>Recipe ATT</td><td>측정 대상 전체가 OK인 정상 결과의 최종각</td><td>Recipe 저장 호출과 실제 저장 성공 확인</td></tr></tbody></table>
+<p>PowerTable은 같은 각도의 기존 점을 교체하거나 새 점을 삽입하고 각도순으로 정렬한다. 저장값은 요청 Target이 아니라 마지막 실측 W다. 예시로 Target1.200 W에1.204 W로 OK였다면 표에는 실측1.204 W가 남아야 한다. 실제/모의 표를 분리하고 모의 결과를 실제 교정 실적으로 섞지 않는다.</p>
+<ol><li><p><strong>실행이 끝난 뒤 각 Head의 State·TableState와 메시지를 본다.</strong></p><p>OK이더라도 표 저장 실패가 따로 있는지 확인한다.</p></li><li><p><strong>정상 대상 전체 OK 뒤 Recipe 저장 결과를 확인한다.</strong></p><p>설치된 모든 Head가 아니라 이번 측정 대상을 기준으로 한다.</p></li><li><p><strong>다음 사용 때 Recipe 재로딩/적용 조건과 선택 Head를 맞춘다.</strong></p><p>보고의 각도와 현재 활성 Recipe를 연결한다.</p></li></ol>
+<blockquote><p><strong>한 저장물로 다른 저장물을 대신하지 않기</strong></p><p>표 갱신 성공은 Recipe 저장 성공과 같지 않으며 Recipe 각도 저장은 광학 품질 최종 합격과도 다르다. 저장 실패 시 원보고와 직전 유효 자료를 보존하고 어떤 파일/단계가 실패했는지 구분해 복구한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-22</ac:parameter></ac:structured-macro>
+<h2>6.22 Power STOP·취소·출력 OFF·정리 재시도</h2>
+<p><strong>STOP은 취소 요청과 실행 종료를 연결한다. 창이 닫히거나 STOP 호출이 반환됐다는 사실만으로 모든 Head의 물리 출력과 이동이 정리됐다고 단정하지 않는다.</strong></p>
+<p>STOP은 수동 실행의 취소 토큰을 알리고 측정 서비스의 종료를 기다린다. 각 시도의 finally 경로는 출사 OFF를 진행하며 최종 Head 정리에서는 남은 ATT 정지 작업도 처리한다. 목표 W에 도달했더라도 정리 실패가 있으면 그 Head는 정상 OK로 마감하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>끝 상태</th><th>의미</th><th>재실행 전 확인</th></tr><tr><td>STOPPED</td><td>취소로 중단</td><td>출력·이동·공유신호·대상 상태</td></tr><tr><td>ERROR</td><td>측정/통신/종료 오류</td><td>원래 오류와 정리 오류를 함께 보존</td></tr><tr><td>NG</td><td>허용 시도 내 목표 미도달</td><td>곡선/측정 조건과 목표 유효성</td></tr><tr><td>OK</td><td>목표 도달과 종료/표 갱신 성공</td><td>대상전체/Recipe 저장 결과까지 분리</td></tr></tbody></table>
+<p>출력 OFF가 확인되지 않거나 정리에 실패하면 Stage 소유권을 곧바로 해제하지 않는 경로가 있다. 이후 정리를 다시 시도할 수 있도록 실패 상태를 유지하는 것이다. 잠금이 남았다고 강제로 새 측정을 시작하거나 종료 상태를 정상으로 덮어쓰지 않는다.</p>
+<ol><li><p><strong>STOP을 누른 뒤 STOPPED/ERROR와 Head별 메시지를 읽는다.</strong></p><p>측정 도중인지 저장/종료 도중인지 구분한다.</p></li><li><p><strong>출력 OFF·공유 TPM 신호·ATT 잔여 정지와 Stage 상태를 확인한다.</strong></p><p>화면 상태와 실제 장치 정리 범위를 연결한다.</p></li><li><p><strong>정리 실패가 있으면 오류/시각/대상을 보존하고 정해진 복구 절차로 재확인한다.</strong></p><p>새 실행은 이전 자원의 정리가 확인된 뒤 준비한다.</p></li></ol>
+<blockquote><p><strong>재시도는 새 실행</strong></p><p>중단 직전 마지막 W가 허용폭 안이었다고 새 실행을 곧바로 성공으로 만들지 않는다. 대상·현재각·Stage·센서 조건을 다시 확인하고 새 실행의 시도와 보고로 구분한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-23</ac:parameter></ac:structured-macro>
+<h2>6.23 MELSEC 맵·원시값·readback의 해석</h2>
+<p><strong>광학 측정과 자동순서는 Stage 신호를 함께 사용한다. ID만 맞는 것이 아니라 방향·접근권한·형식·배율·최신 읽기 회차까지 일치해야 한다.</strong></p>
+<p>MONITOR의 MELSEC은 READ Monitor와 WRITE Monitor를 나눠 보여준다. 맵의 ID는 논리 이름이고 Addr는 실제 통신 주소다. Type·Word 수·부호·Scale과 Read/Write 권한에 따라 같은 원시 Word가 다른 값이 된다. 쓰기 가능한 행에만 쓰기를 허용하며 입력행을 상대 장치 대신 임의로 완료시키지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>항목</th><th>확인 내용</th><th>진단 예</th></tr><tr><td>ID·DeviceNo</td><td>어떤 장치의 어떤 신호인가</td><td>위치/BUSY가 서로 다른 장치</td></tr><tr><td>Direction·Access</td><td>입력/출력과 읽기/쓰기 권한</td><td>입력 신호를 쓰려고 함</td></tr><tr><td>Type·Word·Scale</td><td>값 해석과 변환</td><td>mm 표시가 원시값과 배율 불일치</td></tr><tr><td>UpdatedAt·ReadCycle</td><td>새로 읽은 회차인가</td><td>이전 ON값을 새 완료로 사용</td></tr><tr><td>Error·Connection</td><td>읽기 실패/오프라인</td><td>이전 정상 캐시만 남음</td></tr></tbody></table>
+<ol><li><p><strong>읽기 행의 ID와 현재값/State를 장치/축 상태와 맞춘다.</strong></p><p>같은 물리 신호를 보고 있는지 확인한다.</p></li><li><p><strong>필요한 쓰기에서는 행 권한·값 형식·예상 영향을 먼저 확인한다.</strong></p><p>수락과 새 readback을 분리한다.</p></li><li><p><strong>새 readback 뒤 상대의 실제 동작 완료 조건을 확인한다.</strong></p><p>값 일치만으로 물리 완료나 공정 완료를 보고하지 않는다.</p></li></ol>
+<p>Stage 값의 새 readback은 로컬 캐시를 갱신하는 확인이다. 상대 장치가 어떤 값으로 이동했는지, 해당 요청을 완료했는지는 기능별 Handshake로 확인한다. 주소표의 계약이 미정인 항목을 임의 주소나 새 신호로 채워 운전 사실처럼 설명하지 않는다.</p>
+<blockquote><p><strong>맵 변경 후</strong></p><p>형식/배율 변경은 값의 의미를 바꾼다. 현재 경로가 어떤 맵을 읽었는지, 재로딩과 새 수신에 반영됐는지를 확인하고 관련 입력·표시·완료 판정을 함께 검토한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p06-24</ac:parameter></ac:structured-macro>
+<h2>6.24 광학·통신 증상을 좁히는 진단 절차</h2>
+<p><strong>W가 이상하다는 증상만으로 Laser, ATT, 센서 중 하나를 원인으로 정하지 않는다. 같은 Head·실행·시각의 요청과 새 피드백을 비교한다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>증상</th><th>우선 확인</th><th>추가로 분리할 오류</th></tr><tr><td>연결은 됐는데 응답 없음</td><td>모듈/번호·COM·프로토콜·종료문자</td><td>송신 실패/수신 지연/해석 오류</td></tr><tr><td>ATT Command OK지만 미도착</td><td>현재/목표·Ready·리밋·수신 시각</td><td>이동 중/미참조/정지 실패</td></tr><tr><td>W=0 또는 낮음</td><td>센서 대응·파장·광로·Gate/Shutter</td><td>정상0/미수신/오류 대체값</td></tr><tr><td>W가 진동</td><td>고정각에서 반복 실측·수집 조건</td><td>출력 안정성/센서 잡음/표 관계</td></tr><tr><td>전체 측정이 시작 안 됨</td><td>Stage 입력·Head USE·전용센서·축/Task</td><td>한 대상 준비 실패</td></tr><tr><td>결과는 있는데 각도 미저장</td><td>대상전체 OK·표/Recipe 저장 오류</td><td>보고 생성만 성공한 경로</td></tr></tbody></table>
+<p>진단의 첫 자료는 발생 시각·Head·센서·ATT·Controller/Task·Recipe와 실행 모드다. 그다음 Target W, 시도별 각도/평균/오차/State, Stage 위치/BUSY·읽기 회차와 마지막 장치 오류를 맞춘다. 시간만 가까운 다른 Head의 행을 같은 시도의 결과로 합치지 않는다.</p>
+<ol><li><p><strong>원래 입력과 보고·상태·송수신을 보존한다.</strong></p><p>재시작 뒤 사라질 수 있는 상태를 남긴다.</p></li><li><p><strong>어느 경계에서 처음 기대와 달라졌는지 나눈다.</strong></p><p>연결→준비→출사→수집→조정→저장→정리로 좁힌다.</p></li><li><p><strong>한 원인 후보를 검증할 조건과 기대 결과를 정한다.</strong></p><p>여러 설정을 동시에 바꿔 재현성을 잃지 않는다.</p></li><li><p><strong>원인 해결 후 같은 입력과 관련 실패/중단 경로를 확인한다.</strong></p><p>화면 정상화와 실제 광학/장치 검증을 구분한다.</p></li></ol>
+<blockquote><p><strong>실행하지 않은 확인의 표기</strong></p><p>연결 조회, 모의 측정, 실제 출력 측정, 가공 품질은 검증 대상이 다르다. 무엇을 실행했고 무엇을 아직 확인하지 않았는지 기록한다. 이 문서는 해당 장비의 실제 출사·통신 시험을 수행했다는 기록이 아니다.</p></blockquote>
+<h2>다른 기능 페이지</h2><p><ac:link><ri:page ri:content-title="2) PROCESS SW 개발"/><ac:plain-text-link-body><![CDATA[2) PROCESS SW 개발]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="01. 화면별 조작과 운전"/><ac:plain-text-link-body><![CDATA[01. 화면별 조작과 운전]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="02. Recipe·설정·PPID 관리"/><ac:plain-text-link-body><![CDATA[02. Recipe·설정·PPID 관리]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="03. 좌표·Scanner·MOF·Script"/><ac:plain-text-link-body><![CDATA[03. 좌표·Scanner·MOF·Script]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="04. Vision·검사·Review·보정"/><ac:plain-text-link-body><![CDATA[04. Vision·검사·Review·보정]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="06. Auto·Alarm·복구·개발 검증"/><ac:plain-text-link-body><![CDATA[06. Auto·Alarm·복구·개발 검증]]></ac:plain-text-link-body></ac:link></p></div>

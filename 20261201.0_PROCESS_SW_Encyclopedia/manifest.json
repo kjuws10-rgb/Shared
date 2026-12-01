@@ -1,0 +1,815 @@
+{
+  "title": "PROCESS SW 개발 상세 매뉴얼",
+  "version": "12.01.0",
+  "pageCount": 7,
+  "pages": [
+    {
+      "id": "p01",
+      "title": "2) PROCESS SW 개발",
+      "folder": "pages/01_PROCESS_SW_개발",
+      "source": "pages/01_PROCESS_SW_개발/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "dfe16041240c7da037e8f05d90007668a690d15820ee273019bece71bec3a294",
+      "units": 27,
+      "bodyCharacters": 18570,
+      "figures": [
+        {
+          "file": "p01-three-questions.png",
+          "unit": "p01-02",
+          "caption": "세 줄을 독립적인 설정으로 끝내지 않고 마지막 가공점에서 합쳐 읽는다. 위치를 맞춰도 출력이 없으면 가공되지 않으며, 출력이 있어도 타이밍이 틀리면 다른 위치에 가공될 수 있다.",
+          "sha256": "7da1c7f89276b6cdebf0e058b8518c82e245b29010e4abb3791c58a1d204393a"
+        },
+        {
+          "file": "p01-equipment.png",
+          "unit": "p01-03",
+          "caption": "이 그림은 기능 관계도이다. 실제 장비의 설치 거리·Head 배열·이동 방향을 그대로 나타내는 기구 도면은 아니며, 어느 장치가 어떤 값을 다루는지 읽기 위한 그림이다.",
+          "sha256": "8f5320ab97b3ed75ca14680863a660b4e75628d19a8a4504b24d9b112c683049"
+        },
+        {
+          "file": "p01-object-hierarchy.png",
+          "unit": "p01-04",
+          "caption": "기판에서 Cell을 고르고, 그 Cell의 Shot과 선택 Beam을 찾아 실제 측정 결과로 내려간다. 그림의 Cell·Shot 개수는 교육용이고 실제 Recipe의 개수를 뜻하지 않는다.",
+          "sha256": "d0a1a9d908ba627a95452a4696b32dac2c06becde1b8022946a7b203a3a33f62"
+        },
+        {
+          "file": "p01-doe-points.png",
+          "unit": "p01-05",
+          "caption": "격자의 16개 점은 실제 배열 위치, 중앙 표시는 계산 기준을 뜻한다. 번호의 증가 방향과 선택 Beam은 검사 화면의 정의에 맞춰 확인하며 기구 방향만 보고 번호를 바꾸지 않는다.",
+          "sha256": "4df5d63c3c0dffc4411ce21d82e3855aab9d4efd139c5dc5975434125909a859"
+        },
+        {
+          "file": "p01-coordinate-domains.png",
+          "unit": "p01-06",
+          "caption": "왼쪽에서 오른쪽으로 변환될수록 같은 목표를 다른 기준으로 표현한다. Camera 결과는 측정 단위 환산을 거쳐 보정 경로에 들어가며 이미 변환한 값을 다시 반전하거나 환산하지 않는다.",
+          "sha256": "cf48168de54d8991877561ef6459924a6f36b37baf1cbe3c3c8b9c6f974a3f2c"
+        },
+        {
+          "file": "p01-pulse-energy.png",
+          "unit": "p01-08",
+          "caption": "같은 평균 출력의 이상적인 펄스열에서는 주파수가 높아지면 펄스당 에너지가 작아진다. 각 점은 일반 물리 계산 예시이며 장치 출력 Calibration 곡선이 아니다.",
+          "sha256": "174e1b64141996e539a6d41278f11686e178fd0b71113ed84ce82793059ae238"
+        },
+        {
+          "file": "p01-command-display.png",
+          "unit": "p01-09",
+          "caption": "명령과 장치 실행은 위 흐름, 화면 표시는 아래의 상태 수집 경로다. 실행 완료 확인과 UI 표시 갱신의 시점을 구분한다.",
+          "sha256": "0376a537b7842b1d45ae891c679f3e51b0abd0cffa6f6db865a354408bfea5a6"
+        },
+        {
+          "file": "p01-mode-boundaries.png",
+          "unit": "p01-10",
+          "caption": "Manual/Auto 운전 선택, 장치별 모의 상태와 실제 준비 상태를 각각 확인한다. 모의 성공은 실제 광학·기판·Encoder의 동작 검증 결과가 아니다.",
+          "sha256": "79e29432cf0787cfd550c631cbc757d7e4a2172b1827172c97672118605b2561"
+        },
+        {
+          "file": "p01-cycle.png",
+          "unit": "p01-11",
+          "caption": "이 그림은 큰 단계의 관계다. 실제 선택한 운전 옵션에 따라 검사·Power·0선·보호윈도우 같은 세부 분기가 달라지며 항상 모든 단계를 같은 순서로 실행하는 것은 아니다.",
+          "sha256": "670f4e358d97c3d52d747e6e54f684fbd9c7522a2759b31691dca88222d21417"
+        },
+        {
+          "file": "p01-shell.png",
+          "unit": "p01-12",
+          "caption": "공통 헤더·메뉴·본문·상태 영역을 기능별로 재구성한 그림이다. 표시값은 예시이며 특정 장비의 현재 연결·운전 상태를 나타내지 않는다.",
+          "sha256": "fef572333dcf8e28945f12533c076b820cbf422b091f2183cd3f8f4f3e67e3e5"
+        },
+        {
+          "file": "p01-ownership.png",
+          "unit": "p01-13",
+          "caption": "위쪽은 재사용하는 조건·기준값, 아래쪽은 한 기판의 실행과 결과다. 한 계층을 바꿨다고 다른 계층의 저장본과 이미 준비한 실행 계획이 자동으로 같은 값이 된다고 판단하지 않는다.",
+          "sha256": "a5031c2afa75cce002299472c22bef7524183e3433e356b0cfbbb6021e16d2ce"
+        },
+        {
+          "file": "p01-value-lifecycle.png",
+          "unit": "p01-14",
+          "caption": "각 화살표에서 값이 새 계층으로 옮겨간다. 중간에 실패하면 뒤 단계가 성립하지 않을 수 있으며, 실행 중이던 준비본은 새 편집값과 다를 수 있다.",
+          "sha256": "4cc069556205cd03a1f48a5c9e7e820532846536d0c1c12e13de3569d832c69f"
+        },
+        {
+          "file": "p01-architecture.png",
+          "unit": "p01-16",
+          "caption": "위에서 아래로 요청이 내려가고 상태·결과가 다시 올라온다. 파일 계층과 장치 계층은 서로 다른 실패 조건을 가지며, 하나가 성공했다고 다른 하나의 성공을 보장하지 않는다.",
+          "sha256": "0e34d8cb77ea8d5ce9de70145dc45295a8c5cc29c5f1fcecd1398cf479b9f561"
+        },
+        {
+          "file": "p01-startup.png",
+          "unit": "p01-17",
+          "caption": "생성, 파일 로드, 연결 초기화와 백그라운드 수집이 차례로 다른 일을 한다. 초기화 오류가 기록되어도 창이 표시될 수 있으므로 현재 상태와 시작 메시지를 확인한다.",
+          "sha256": "2dd247c39471b2f2f975f217e6cb98ffe2e7aa641fea37cd00c190065c635436"
+        },
+        {
+          "file": "p01-plan-runtime-result.png",
+          "unit": "p01-19",
+          "caption": "같은 대상 ID로 세 모델을 연결해 비교한다. 중간 상태가 뒤 단계의 성공을 대신하지 않으며, 각 저장 결과를 확인해야 전체 설명이 완성된다.",
+          "sha256": "6e1bb8bff3d2ce331d3908a959ddbe0d5c47eb1c4cab911f20712a5f0f56f3c0"
+        },
+        {
+          "file": "p01-command-lifetime.png",
+          "unit": "p01-20",
+          "caption": "Busy 동안의 중복 클릭을 새 정상 동작으로 해석하지 않는다. 취소 뒤에는 실제 Task·축·출력·신호 정리가 확인되어야 다음 작업을 안전하게 준비할 수 있다.",
+          "sha256": "0d346e26823387d0fde41d733c8783c233543a67e9baa643f97626456097656a"
+        },
+        {
+          "file": "p01-snapshot.png",
+          "unit": "p01-21",
+          "caption": "공통 수집이 만든 상태와 시각을 여러 화면·Alarm에서 공유한다. 소비자는 값뿐 아니라 수집 성공 여부와 최신성을 함께 읽는다.",
+          "sha256": "10d0c3d63c49fa44d09ebfe25873d6427f61c97f3e75f8b1e353c2ff5dc74a7c"
+        },
+        {
+          "file": "p01-restart-states.png",
+          "unit": "p01-23",
+          "caption": "재시작 시 데이터가 중단 상태로 정리되는 것과 실제 장치 위치·출력·작업 구간을 복구하는 것은 별개다. 원인과 물리 상태를 확인한 뒤 재준비·재개 여부를 판단한다.",
+          "sha256": "e8dfff975113d36ea79216a1b779149e40c42ed3600f37fcc485eb36c61fc1b6"
+        },
+        {
+          "file": "p01-validation-layers.png",
+          "unit": "p01-24",
+          "caption": "아래 단계로 갈수록 실제 장치와 공정 조건이 더 많이 포함된다. 각 단계의 통과 증거와 아직 남은 범위를 함께 관리한다.",
+          "sha256": "56fca6955a18b06b99319afb7ac48f4b196e2822f70f51a7ebf39efaf39bcd6e"
+        },
+        {
+          "file": "p01-diagnosis-path.png",
+          "unit": "p01-25",
+          "caption": "입력에서 결과까지 내려가며 처음 기대와 달라진 지점을 찾는다. 정상인 앞 단계를 유지하고 문제의 경계에 필요한 확인을 집중한다.",
+          "sha256": "ad13e604cfc4c9bfc1ba4bdae6ea684c48a7f786678a63077d9f229bbe61a40c"
+        }
+      ],
+      "tables": 18
+    },
+    {
+      "id": "p02",
+      "title": "01. 화면별 조작과 운전",
+      "folder": "pages/02_01._화면별_조작과_운전",
+      "source": "pages/02_01._화면별_조작과_운전/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "595fb8a4a300489e5af8c3727db37984bb9e2f0580f9e0519bf83d151eb63bee",
+      "units": 36,
+      "bodyCharacters": 38344,
+      "figures": [
+        {
+          "file": "p02-shell.png",
+          "unit": "p02-01",
+          "caption": "화면 구성도 · 예시값. 상단은 공통 상태, 왼쪽은 이동, 오른쪽은 선택 메뉴의 작업 영역이다.",
+          "sha256": "391d56307a2290b0e3ddeac3e67ebe5e1a2ea3556f6de9bda3f342ba63109fde"
+        },
+        {
+          "file": "p02-header.png",
+          "unit": "p02-02",
+          "caption": "화면 구성도 · 예시값. 모듈 카드의 좌우 이동은 대상 장치를 고르는 기능이며 물리 축 이동이 아니다.",
+          "sha256": "23fe932c405d29d8496153c86034917cc4e3c892f9acc377bd5d1a68287d801c"
+        },
+        {
+          "file": "p02-main-layout.png",
+          "unit": "p02-03",
+          "caption": "화면 구성도 · 예시값. 실제 XAML의 상단 3열과 하단 탭 구조를 기준으로 그린다.",
+          "sha256": "ed338555fa396e3af6e0dc78a19c5ebfc20432975917edf01b8d75810f095c36"
+        },
+        {
+          "file": "p02-sequence.png",
+          "unit": "p02-04",
+          "caption": "화면 구성도 · 예시값. 색 범례와 Stage/Process 두 열, INIT의 위치를 보여 준다.",
+          "sha256": "045c30342da025a8d9140ab3e8961bb73c0eac8247a03ea5855ea2f3db9296b5"
+        },
+        {
+          "file": "p02-runoption.png",
+          "unit": "p02-05",
+          "caption": "화면 구성도 · 예시값. 실제 3열 배치를 보여 주며 리뷰 영역의 ABLE 잠금을 표시한다.",
+          "sha256": "1934d152ce80bfbc9e3d9ec9dbc3d835dec55af860f491bcc4aa859966bbb4d5"
+        },
+        {
+          "file": "p02-interlock-dialog.png",
+          "unit": "p02-06",
+          "caption": "화면 구성도 · 예시값. 선택한 그룹명, 읽기 전용 Item/State 표와 CLOSE로 구성된다.",
+          "sha256": "9c54b6a023733157e2c16915dacbab64358d4e7a71b857ba38f0bdda9f4ff5d6"
+        },
+        {
+          "file": "p02-main-status.png",
+          "unit": "p02-07",
+          "caption": "화면 구성도 · 예시값. Optic은 LASER/ATT/BET 하위 선택, Scanner는 Head 탭을 가진다.",
+          "sha256": "f3230e011463b9f0f8be6adac660b0c03ed215ee6bd40a4aa0eb84043f27c1df"
+        },
+        {
+          "file": "p02-manual-navigation.png",
+          "unit": "p02-08",
+          "caption": "화면 구성도 · 예시값. 작업공간→복수 Head→제어탭의 세 단계를 먼저 읽는다.",
+          "sha256": "a0a0e644e8f0c51a9f1ce866658128534e1f39907e9ecf7d74145bd6acc3f824"
+        },
+        {
+          "file": "p02-controller.png",
+          "unit": "p02-09",
+          "caption": "화면 구성도 · 예시값. Controller 그룹마다 같은 버튼이 보일 수 있으므로 대상 그룹 제목을 먼저 읽는다.",
+          "sha256": "4d00ac34832ed0813a5e8ea1934cc2ae507c2e069e8cc031072a018424c81666"
+        },
+        {
+          "file": "p02-manual-motion.png",
+          "unit": "p02-11",
+          "caption": "화면 구성도 · 예시값. 위치의 단위는 mm이며 현재값과 입력값을 분리해 읽는다.",
+          "sha256": "bff60455dddc108dbe49f2b02632b55a94b89377609fec30b86ef75c0e4dc3b5"
+        },
+        {
+          "file": "p02-manual-setting.png",
+          "unit": "p02-12",
+          "caption": "화면 구성도 · 예시값. 목록 관리와 Parameter 편집, 선택 Head의 파일 배정을 분리한다.",
+          "sha256": "244368e0c4bc7d6155d0cf1052ab9eee5b981acfe0e9a0e43a34a4e61029486b"
+        },
+        {
+          "file": "p02-manual-mof.png",
+          "unit": "p02-14",
+          "caption": "화면 구성도 · 예시값. 요청 상태, Stage 위치, MOF 실행 인터락과 계획 미리보기를 각각 분리한다.",
+          "sha256": "3681ea5fbc46ede3aa06bf62668a8b6be35eb2385a2f669a69fc4c9ab763bc1e"
+        },
+        {
+          "file": "p02-power-ui.png",
+          "unit": "p02-15",
+          "caption": "화면 구성도 · 예시값. 위는 대상·입력/결과, 아래는 Head 그래프와 상세 이력 및 START/STOP이다.",
+          "sha256": "9df1a3d8527327f9bceaff5cf9430ab10fa63e5f3511c2f570326ac6d4a3091b"
+        },
+        {
+          "file": "p02-vision-protocol.png",
+          "unit": "p02-16",
+          "caption": "화면 구성도 · 예시값. 위에서 Command와 식별자를 정한 후 문자열과 실제 로그를 비교한다.",
+          "sha256": "fcc72a7d90b235526d36da0b34c06df060113d3ba008909a60e1741160157f5a"
+        },
+        {
+          "file": "p02-simple.png",
+          "unit": "p02-17",
+          "caption": "화면 구성도 · 예시값. 좌측 배치와 우측 보정 입력을 나누어 읽는다.",
+          "sha256": "2ea0653f4bb608cc3f10fd2decc158f682b3d62dfacfc94284f8329d7c3ea555"
+        },
+        {
+          "file": "p02-beam-inspection.png",
+          "unit": "p02-18",
+          "caption": "화면 구성도 · 예시값. Beam 선택과 등록 목록은 별도 영역이다.",
+          "sha256": "ab92a276284602c97bd75b91cf09cdaba909d5fadaf404808a0c6b706700f513"
+        },
+        {
+          "file": "p02-review-resume.png",
+          "unit": "p02-19",
+          "caption": "중단 검사 재개 개념도. 완료 수가 전체 수보다 작으면 전체 완료가 아니다.",
+          "sha256": "47623fd43f7efa89142ade3175aaea877f0686471743f39bb5f0651157dd86e9"
+        },
+        {
+          "file": "p02-oneshot.png",
+          "unit": "p02-20",
+          "caption": "조작 차이. Inspection 경로에는 목표 이동을 자동 추가하지 않는다.",
+          "sha256": "d0978f56e9ba9b020054bcd5ae1f28fb9d920c0bb0be3530f563dbbf50ce3655"
+        },
+        {
+          "file": "p02-inspection.png",
+          "unit": "p02-21",
+          "caption": "화면 구성도 · 예시값. 위쪽 두 패널과 아래 결과/Offset 표시의 역할을 구분한다.",
+          "sha256": "1bcf2a28d2d78b75a76e8f11db36c63c09da9a559a8b86fdb906846991655ee3"
+        },
+        {
+          "file": "p02-result-data.png",
+          "unit": "p02-22",
+          "caption": "자료 조회 순서. 파일 목록 선택과 실제 DATA LOAD를 분리한다.",
+          "sha256": "a1e51d37905b057f28a70d9124963d2bdc6177f6367a4809b7a4d0a0c3b46da6"
+        },
+        {
+          "file": "p02-result-edit.png",
+          "unit": "p02-23",
+          "caption": "결과 수정은 새 파일을 만드는 흐름이며 실제 재측정과 다르다.",
+          "sha256": "9130eb728c6d2c32433079e0cbb1d863a5b535ef511a4597caae3a88590d82d6"
+        },
+        {
+          "file": "p02-offset-save.png",
+          "unit": "p02-25",
+          "caption": "화면 구성도 · 예시값. 팝업의 최종값은 SAVE 전에는 활성 보정이 아니다.",
+          "sha256": "be194bfc35ee067df4b9493bc725a18bf1d8938f22f0922d7413219c64026514"
+        },
+        {
+          "file": "p02-default.png",
+          "unit": "p02-26",
+          "caption": "화면 구성도 · 예시값. 추천 계산과 실제 적용 사이에 저장 경계를 둔다.",
+          "sha256": "7c00a4ad755e322c33defe2d1e1ca3097ad0a57f58c701ea7956f7a1d27836fa"
+        },
+        {
+          "file": "p02-align-panel.png",
+          "unit": "p02-27",
+          "caption": "화면 구성도 · 예시값. Base·최근 측정·Wapage 쓰기 영역을 분리한다.",
+          "sha256": "d6ee3f381bac5703857ae066c3d255aa6054b546da030b707912e8d4d2eae733"
+        },
+        {
+          "file": "p02-recipe-screen.png",
+          "unit": "p02-28",
+          "caption": "화면 구성도 · 예시값. 파일 선택·편집·배치·이력의 역할을 나눈다.",
+          "sha256": "5cb915834d21607b2e32b1b7279c1694c04c3aa400f8e7035161a08c6b0adf47"
+        },
+        {
+          "file": "p02-setting-screen.png",
+          "unit": "p02-29",
+          "caption": "화면 구성도 · 예시값. 설정 저장과 Interface 연결은 별도 동작이다.",
+          "sha256": "d4d79d0b1b04b12e0d4c9b27bd280f7e85f869bb07558dc288e6f496aa208fc2"
+        },
+        {
+          "file": "p02-coordinate-monitor.png",
+          "unit": "p02-30",
+          "caption": "계산값을 읽는 순서. 기판 정보·좌표 기준·보정 포함 조건을 먼저 정한다.",
+          "sha256": "b4365af0f300303630393cf7c2f968fd86259d9c2795e2b56bec3b14632b04a2"
+        },
+        {
+          "file": "p02-monitor-devices.png",
+          "unit": "p02-31",
+          "caption": "화면 구성도 · 예시값. 실제 선택 장치와 CURRENT/INPUT/COMMAND 경계를 강조한다.",
+          "sha256": "904776722c4e6c0bdae2287079411206a7480b1e18d2490327c3fe3db9bcea5e"
+        },
+        {
+          "file": "p02-melsec-write.png",
+          "unit": "p02-32",
+          "caption": "쓰기 요청의 확인 단계. 통신 성공 뒤에도 업무 피드백을 별도로 본다.",
+          "sha256": "16246bc6cd917d126cde7e36f5aa6422c737216b2a9f937bf2e49e3476c8f9de"
+        },
+        {
+          "file": "p02-log-viewer.png",
+          "unit": "p02-33",
+          "caption": "화면 구성도 · 예시값. 파일 선택과 읽기 완료 상태를 함께 확인한다.",
+          "sha256": "c7355f83077013a98f85ffecf229c1f40edba0551775f92a72619deda494e122"
+        },
+        {
+          "file": "p02-alarm.png",
+          "unit": "p02-34",
+          "caption": "화면 구성도 · 예시값. 현재 알람과 과거 이력의 목적을 구분한다.",
+          "sha256": "c1a650735e7bf4f18e08825363414786cbcda1865c4a8fc23f7a970eb763ee39"
+        },
+        {
+          "file": "p02-pm-lock.png",
+          "unit": "p02-35",
+          "caption": "PM 진입/해제의 조건. 실제 비밀번호나 예시 인증값은 표시하지 않는다.",
+          "sha256": "a5dbd92cb23ef986db60fe01258338a7127f1a999f40467c86a41876d8fe41f5"
+        },
+        {
+          "file": "p02-input-boundary.png",
+          "unit": "p02-36",
+          "caption": "공통 조작 경계. 기능별로 저장/실행 버튼과 검증 조건이 추가된다.",
+          "sha256": "854a8038aa184bf4dc3f1d2da206776432820903d1b2f2904601afbfe50d623d"
+        }
+      ],
+      "tables": 32
+    },
+    {
+      "id": "p03",
+      "title": "02. Recipe·설정·PPID 관리",
+      "folder": "pages/03_02._Recipe·설정·PPID_관리",
+      "source": "pages/03_02._Recipe·설정·PPID_관리/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "eb3e93a784ba0fa7aa710691d9597d00c6e37b432523255943c1c1677a889ac8",
+      "units": 32,
+      "bodyCharacters": 30693,
+      "figures": [
+        {
+          "file": "p03-data-ownership.png",
+          "unit": "p03-01",
+          "caption": "자료 계층도. 화살표는 소비 관계이며 한 층의 변경이 모든 층을 즉시 바꾸는 것은 아니다.",
+          "sha256": "1a9f9d21359e002d010075b535d62cfcac60868dc1da544618c2a1133e03f1e7"
+        },
+        {
+          "file": "p03-view-vs-select.png",
+          "unit": "p03-02",
+          "caption": "비교도. 왼쪽은 단순 보기, 오른쪽은 선택 확인을 거친 운전 기준이다.",
+          "sha256": "40806ed448c4be1f9ca094cbd6faf493008eda7cc52e5239af70befe0327d373"
+        },
+        {
+          "file": "p03-create-copy.png",
+          "unit": "p03-03",
+          "caption": "생성 흐름도. 검증과 폴더 선택을 통과한 뒤 파일을 만들고, 운전 선택은 별도로 확인한다.",
+          "sha256": "cebc570e6b38a0acfdb122c620c69c1f7c33815e0d2f737087e07438fa4aff74"
+        },
+        {
+          "file": "p03-modify-meaning.png",
+          "unit": "p03-04",
+          "caption": "비교도. 화면 값 편집·SAVE와 파일 ID 변경·MODIFY는 다른 기능이다.",
+          "sha256": "52e3ee02fbad7e6798b79d90d1149f83dffb8e0e27110d598c913f3331f389ec"
+        },
+        {
+          "file": "p03-validation-layers.png",
+          "unit": "p03-07",
+          "caption": "검증 계층도. 마지막 기능 검증까지 통과해야 저장 가능한 조합이다.",
+          "sha256": "3c6121932b1f7288e32a61c1842bb59d9245bb679eaedcf81a1e43d000de5985"
+        },
+        {
+          "file": "p03-glass-cells.png",
+          "unit": "p03-08",
+          "caption": "배치 관계 설명 · 예시값. Glass 외곽과 각 Cell 시작점은 별도 입력이다.",
+          "sha256": "bb326bc7d2da5067587134debb90164afdcbec033cabfc60a81ab57b35b85f46"
+        },
+        {
+          "file": "p03-pattern.png",
+          "unit": "p03-09",
+          "caption": "배열 계산 순서 · 실제 치수를 제시하지 않는 개념도.",
+          "sha256": "a126963917972989d2f58425adb2dc6fd3720792f8a29699fb13ebbb30f11fdc"
+        },
+        {
+          "file": "p03-model-pattern-map.png",
+          "unit": "p03-09",
+          "caption": "확대된 Cell에서 첫 Pixel P1, 명목 첫 Shot 중심 O, Pixel 수·Pitch와 Hole/Edge 제외 영역의 서로 다른 기준을 비교한다. 4×4 분기·Pitch 4 pixel 등의 값은 교육용 그림의 예시다.",
+          "sha256": "162d16e36d49d2df41098d2410a79a06470984e455a18520edcfab860091726c"
+        },
+        {
+          "file": "p03-model-ownership.png",
+          "unit": "p03-10",
+          "caption": "Model과 Cell의 연결 개념도 · 예시 배정.",
+          "sha256": "11dd7f1f42c5c32340af171db441f1009b37b835bc1726952d5ce732012b9109"
+        },
+        {
+          "file": "p03-cell-placement-map.png",
+          "unit": "p03-11",
+          "caption": "Align Key K에서 각 Cell의 첫 Pixel Pn까지의 X/Y와 Pn 기준 회전을 읽는다. 기판 배치는 위치 관계를 설명하는 예시이며 실제 기구 설치 도면이 아니다.",
+          "sha256": "6e5fc1efbb2e962abfa66ae094c561f267e7e471c66217447a333677f3eea4b3"
+        },
+        {
+          "file": "p03-placement-wizard.png",
+          "unit": "p03-12",
+          "caption": "화면 구성도 · 예시값. 입력 패널과 행/열별 Model 규칙을 구분한다.",
+          "sha256": "7e939009113f100174ef9e9648e6e196af45501cc593dba65a7e521d4aaf9b87"
+        },
+        {
+          "file": "p03-hole-mask.png",
+          "unit": "p03-14",
+          "caption": "설계 기준의 제외 관계 · 실제 치수 없는 개념도.",
+          "sha256": "858f31050771faf245b9b0518d67eca5e9820021949427247e8b03dd67720e8c"
+        },
+        {
+          "file": "p03-hole-mask-origin-map.png",
+          "unit": "p03-14",
+          "caption": "Hole 좌표는 중심이 아닌 명목 첫 Shot 중심 O에서 사각 시작점 Q까지의 거리다. SIZE_X/Y는 양의 가로·세로 크기이며 개수 0~3은 사용하는 Hole 사각형 수다. 실제 출력 제외는 본문의 Shot 단위 판정을 함께 따른다.",
+          "sha256": "2109f48e6aab45280365e5932b2e5384bf335591ed21c42500c177fef1a51269"
+        },
+        {
+          "file": "p03-chess.png",
+          "unit": "p03-16",
+          "caption": "Chess 선택 원리 · 교육용 예시이며 실제 제품 배열이 아니다.",
+          "sha256": "fc7a7fef1ca0b1585b582836cfdeda23ccb7710f2c14929a98c21f85a66da057"
+        },
+        {
+          "file": "p03-align-data.png",
+          "unit": "p03-17",
+          "caption": "자료 경계 개념도. 실제 측정값이나 허용오차를 제시하지 않는다.",
+          "sha256": "50d54c019ad61b83a6d8272b04ed1f2c49085c0e39b0c514bec64fb4d30672fb"
+        },
+        {
+          "file": "p03-interface-life.png",
+          "unit": "p03-23",
+          "caption": "설정 적용 단계. 저장 뒤 연결 피드백 확인을 별도 단계로 둔다.",
+          "sha256": "c87d456bf6cc8163af9b17b1fb8b7ec68f8cfe8943c17e157f41b2c82d99eb53"
+        },
+        {
+          "file": "p03-runoption.png",
+          "unit": "p03-25",
+          "caption": "표시값과 저장값 관계 · 교육용 설명.",
+          "sha256": "c88c5a572c51cebcbdef962ce7cadd0a1350b878595f39958265b3c9b3e94770"
+        },
+        {
+          "file": "p03-identities.png",
+          "unit": "p03-27",
+          "caption": "식별자 소유 범위. 화살표는 자동 동기화 보장이 아니라 확인해야 할 연결이다.",
+          "sha256": "25c633eb6d63dc689866afc2c2bb0fa11ee76ced029853efec66315f9caba48b"
+        },
+        {
+          "file": "p03-oss-map.png",
+          "unit": "p03-29",
+          "caption": "제품 항목을 실제 입력으로 옮길 때 확인할 자료 경계.",
+          "sha256": "d7604f4548d5b38c19328bb8262f27faf2cde3a53b6b4878c36c476f1ffc5349"
+        },
+        {
+          "file": "p03-runtime.png",
+          "unit": "p03-31",
+          "caption": "실행 조건의 준비 경계. 저장 후 조건 변경 감지를 별도로 표시한다.",
+          "sha256": "a3c362ee6c64d54b245459aa4d576855cae12178780f40ab21b5a32b1cbc6040"
+        }
+      ],
+      "tables": 30
+    },
+    {
+      "id": "p04",
+      "title": "03. 좌표·Scanner·MOF·Script",
+      "folder": "pages/04_03._좌표·Scanner·MOF·Script",
+      "source": "pages/04_03._좌표·Scanner·MOF·Script/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "6087fccf9111a88036b6ea217f9f9df53fe4ecf2330ba553cf6212bb1e8ad776",
+      "units": 38,
+      "bodyCharacters": 24270,
+      "figures": [
+        {
+          "file": "p04-chain.png",
+          "unit": "p04-01",
+          "caption": "위치 계산과 장치 실행을 나누어 읽고, 어느 연결에서 입력과 결과가 달라졌는지 찾는다.",
+          "sha256": "6f5b75ce6b8fa67da428ed21cd7b78499cb92bb5708ec9dfd4a3d384d95f0f21"
+        },
+        {
+          "file": "p04-cell-rotation.png",
+          "unit": "p04-04",
+          "caption": "첫 위치에서 DOE 반폭을 더한 Shot 중심과 Cell 회전 후 설계 위치를 구분한다. 수치는 교육용이다.",
+          "sha256": "6f4557796ca4578f561240cfe20eb09bdff9003038df4f8d8928015b1fa1b4e4"
+        },
+        {
+          "file": "p04-doe-grid.png",
+          "unit": "p04-05",
+          "caption": "행 우선 번호와 네 중앙 Beam 사이의 빈 중심을 확인한다. 실제 가공과 Review의 Beam 선택 번호를 맞춘다.",
+          "sha256": "27055089b2c3e2d74edc12389b3d1b1563b56b144a80d68e18c3932ec3f3706f"
+        },
+        {
+          "file": "p04-head-overlap.png",
+          "unit": "p04-07",
+          "caption": "겹치는 영역에서는 후보와 최종 배정을 나누어 본다. 사용 해제 후 실행 점 수가 유지되는지도 별도로 확인한다.",
+          "sha256": "34f526d232a93b56539378b55db8598f7162c788adf6f0103f404cd8f8a4167f"
+        },
+        {
+          "file": "p04-head-fields-geometry.png",
+          "unit": "p04-07",
+          "caption": "H1 중심0·H2 중심100 mm, 각 폭120 mm의 교육 예다. X=50 mm는 두 후보와 거리가 같아 배정 수·Head 번호를 이어 비교한다. USE 해제는 선택 뒤의 실행 포함 여부이며 이웃으로 자동 재배정하는 규칙이 아니다.",
+          "sha256": "b4e2d28f130b31e74d5a0b1bc9a7c69376a9b60fba900cd76c9b5a202151dfe9"
+        },
+        {
+          "file": "p04-axis-transform-geometry.png",
+          "unit": "p04-08",
+          "caption": "교육 벡터 (2,3)에 XY 교환 후 X 반전을 적용하면 (−3,2)다. 역변환은 X 반전을 되돌리고 XY 교환을 되돌려 (2,3)으로 복원한다. Stage 방향 성분은 이 도형과 별도로 적용한다.",
+          "sha256": "9530c30799e4161173bca92c5eddf48bf63211a3af2f6171ea620f745412b079"
+        },
+        {
+          "file": "p04-offset-spaces.png",
+          "unit": "p04-09",
+          "caption": "원측정, 저장 기준, 실행 명령의 단계를 따라가며 단위와 방향을 각각 한 번만 바꾼다.",
+          "sha256": "4afae253b3d009f58f57331708cd0fecfd2f4485b35be423a637310af871e53b"
+        },
+        {
+          "file": "p04-shift-branches.png",
+          "unit": "p04-12",
+          "caption": "ShiftY를 중심으로 위치와 시점 두 경로가 동시에 달라지는 것을 본다.",
+          "sha256": "f338b111b7558da6434af0a950c9e4ff1de19a003d2c9beb44084b89f0bf907b"
+        },
+        {
+          "file": "p04-mask-invariant.png",
+          "unit": "p04-16",
+          "caption": "보정 전 설계에서 제외를 확정하고, 보정은 별도의 명령 위치 경로로 흐르는 것을 본다.",
+          "sha256": "bd8a15739c7978e8f23dbc543bcc9ec67f835ade28c23b62f4ed1faafae78a1e"
+        },
+        {
+          "file": "p04-chess-grid.png",
+          "unit": "p04-18",
+          "caption": "Type 1, k=2의 교육 예다. 배열 인덱스와 실제 DOE Beam 번호를 혼동하지 않는다.",
+          "sha256": "20ff8d03841f73380f32131690651e303857d1f5ac62d430dd7e830fc9cb00df"
+        },
+        {
+          "file": "p04-chess-four-cases.png",
+          "unit": "p04-18",
+          "caption": "6×6 논리 Shot 배열의 0~5 행·열 예다. Type0은 열과 행이 각각 k의 배수, Type1은 (열−행)의 양의 나머지가0인 점을 선택한다. DOE Beam 번호표나 물리 배치 도면은 아니다.",
+          "sha256": "63d42fa99b1a5efdfdbea066288810246011369c309ce07ecf4dba11a4863adf"
+        },
+        {
+          "file": "p04-shot-time.png",
+          "unit": "p04-24",
+          "caption": "ms와 µs를 같은 눈금으로 환산해 비교한다. 조건값은 교육용이며 실제 출력 파형은 아니다.",
+          "sha256": "49d2cd33cdc5dda1a504194f409f1ae6c5773b53627e9c84203cdb6cd6019466"
+        },
+        {
+          "file": "p04-normal-run.png",
+          "unit": "p04-26",
+          "caption": "어떤 단계에서 실패했는지에 따라 다음 확인 대상이 달라진다.",
+          "sha256": "e8db9e0fc0a412089a130367ac8b6ca81ffe31d4308a9e96c1b0739b81ae6c4b"
+        },
+        {
+          "file": "p04-simulator-boundary.png",
+          "unit": "p04-31",
+          "caption": "두 모드가 확인하는 범위와 다음 시험의 입력을 분리한다.",
+          "sha256": "addcc897a577309476d0d8f6ab35d63fff2f3d4149c2d01ed983bc2fdb2e2b45"
+        },
+        {
+          "file": "p04-stage-ready-ui.png",
+          "unit": "p04-33",
+          "caption": "실제값과 목표값을 나란히 보고 요청 후 Busy와 완료를 확인한다. 화면 구성도이며 값은 예시다.",
+          "sha256": "f5d32a1da28c44e1f7e4ce26d4bab6debee2de50816e6fbbad0250ed707d407f"
+        },
+        {
+          "file": "p04-frozen-model.png",
+          "unit": "p04-36",
+          "caption": "사본을 자동 수정하지 않는다는 원칙과 오래된 사본의 실행을 차단하는 검사를 함께 읽는다.",
+          "sha256": "23d2d81a8a7b2097baa8caaf30769e5b46144219c1b4944dca605380a591d4b5"
+        }
+      ],
+      "tables": 14
+    },
+    {
+      "id": "p05",
+      "title": "04. Vision·검사·Review·보정",
+      "folder": "pages/05_04._Vision·검사·Review·보정",
+      "source": "pages/05_04._Vision·검사·Review·보정/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "2b4e4d9a41f16abc6edcbbb17e636e02fcb7f5f6b7f4577ab5aec2aacfcc28e5",
+      "units": 35,
+      "bodyCharacters": 23896,
+      "figures": [
+        {
+          "file": "p05-time-boundary.png",
+          "unit": "p05-01",
+          "caption": "현재 기판의 Align과 다음 준비의 Review 보정을 다른 화살표로 읽는다.",
+          "sha256": "1bc247f35697e8341e6188af9854fba8f756fdbedc3b4e21bf7750574979ed79"
+        },
+        {
+          "file": "p05-review-ui.png",
+          "unit": "p05-02",
+          "caption": "화면 구성도다. 모드에 따라 표시되는 영역이 달라지고 예시값은 실제 측정 기록이 아니다.",
+          "sha256": "dad77b7725b0295388e3aaaf8f5a0696d6c3733d564a932defb5037e1036b947"
+        },
+        {
+          "file": "p05-vision-sequence.png",
+          "unit": "p05-05",
+          "caption": "이동 허가·완료와 측정 결과를 시간순으로 나누어 읽는다.",
+          "sha256": "179de0950866433a129c3c108695614721d8e3c06a3f11cf9478164e7a94bc7f"
+        },
+        {
+          "file": "p05-unit-convert.png",
+          "unit": "p05-06",
+          "caption": "좌표 차이, mm 오차, µm 표시를 단계별로 비교한다. 수치는 교육용이다.",
+          "sha256": "631aa2217a1b5db9219d175fe9af465fe6ee4bb1e05336bcffcf017f4256eff4"
+        },
+        {
+          "file": "p05-zero-failure.png",
+          "unit": "p05-08",
+          "caption": "왼쪽 정상 0은 측정값이고 오른쪽 빈 상태는 값이 없는 상황이다. 같은 숫자로 채우지 않는다.",
+          "sha256": "f18aa7cc1136f6216321a7bf16e48a247559653ca8ff30fb0faabbb386b640a8"
+        },
+        {
+          "file": "p05-align-ui.png",
+          "unit": "p05-10",
+          "caption": "현재 화면의 Base와 Load·Offset 작업을 분리한 구성도다. 실제 장치 화면 캡처가 아니다.",
+          "sha256": "de34d3c7218bbaac194c196cf052956742b89f4f5d13816802a7826262c1344d"
+        },
+        {
+          "file": "p05-distortion-twoaxis.png",
+          "unit": "p05-11",
+          "caption": "왼쪽의 좌우 Key에서 같은 공간 X의 값을 구한 뒤, 오른쪽에서 공간 Y와 보정량의 관계를 읽는다.",
+          "sha256": "ff5975b7d76a64a16e43c1d70a7e870508ddc26f97713517bc25a47a2e3c9d19"
+        },
+        {
+          "file": "p05-rough-scope.png",
+          "unit": "p05-15",
+          "caption": "같은 Head가 여러 Cell을 담당하는 경우와 한 Cell·Head 조합만 선택한 경우의 적용 범위를 비교한다.",
+          "sha256": "ea4a8818a982e4ca47ad865100eeb0314deba63219faa3fe3545f3367d2d8415"
+        },
+        {
+          "file": "p05-fine-plot.png",
+          "unit": "p05-17",
+          "caption": "파란 측정점과 곡선·직선의 중간값을 비교한다. 설계 Y는 mm, 보정량은 µm의 교육 예시다.",
+          "sha256": "1e72270e8b96d095c507e9d92979e8fe2dc44420d59371d35c052121d869e514"
+        },
+        {
+          "file": "p05-fine-column-scope.png",
+          "unit": "p05-17",
+          "caption": "같은 Cell의 각 설계 X열을 따로 계산한다. 파란 점은 측정 기준점, 초록 표시는 열 안의 Y 보간 대상, 회색은 측정 기준점이 없는 열의 기존값이다. 실제 결과 파일 모드의 전체 유효 OK 조건은 본문에서 따로 확인한다.",
+          "sha256": "021cbbdb206d7a9c35f1f16a97206446effedf212f9186d4e9844ea621901c05"
+        },
+        {
+          "file": "p05-manual-ui.png",
+          "unit": "p05-23",
+          "caption": "현재 연결된 INSPECTION과 REVIEW VIEWER의 구성도다. 실제 화면 캡처나 실측 기록을 재현한 그림이 아니다.",
+          "sha256": "678dac5f4a06b7ba4ef5b5797b59bf60ba94dfa661ab0b8c576cb3ca0ba1a654"
+        },
+        {
+          "file": "p05-save-transaction.png",
+          "unit": "p05-31",
+          "caption": "파일 I/O 성공 전후의 경계를 따라 읽는다. 표시된 후보와 활성 B는 저장 전까지 다르다.",
+          "sha256": "3124165bf0d0ab38da0452ea826cfbff6fd0ec3e73355035f49b769af1e5c569"
+        }
+      ],
+      "tables": 12
+    },
+    {
+      "id": "p06",
+      "title": "05. 광학·Power·통신",
+      "folder": "pages/06_05._광학·Power·통신",
+      "source": "pages/06_05._광학·Power·통신/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "6f875208ef2b5a9a657a53a847d241c85e67b874ffc573268095c972a9bd1864",
+      "units": 24,
+      "bodyCharacters": 22389,
+      "figures": [
+        {
+          "file": "p06-optic-role.png",
+          "unit": "p06-01",
+          "caption": "광학 기능의 논리 관계다. 실제 설치 순서·거리나 모든 광학 부품의 배치를 확정하는 도면으로 사용하지 않는다.",
+          "sha256": "70d39d35f73ccd2512d03f5e0b6fa00f9326dbaa77f8512c5604924524f34d2c"
+        },
+        {
+          "file": "p06-serial-layers.png",
+          "unit": "p06-03",
+          "caption": "COM open, 변환 장치의 포트 세션, 실제 Component의 정상 응답은 서로 다른 확인이다. 실제 주소·포트 배정 예시를 그린 도면이 아니다.",
+          "sha256": "08a976983fd4e78199f478859317bf4dae813811f81b86a1a9ca72e00c5d70eb"
+        },
+        {
+          "file": "p06-command-boundary.png",
+          "unit": "p06-04",
+          "caption": "응답을 받은 뒤에도 해당 동작의 새 피드백과 완료 조건을 확인한다. 모든 명령에 동일한 완료 필드가 존재한다는 뜻은 아니다.",
+          "sha256": "cfcd90b9e98c41e17db5423b7163693243ee6a085da759165bb008287c3dd074"
+        },
+        {
+          "file": "p06-att-ui.png",
+          "unit": "p06-08",
+          "caption": "실제 ATTENUATOR 영역을 다시 정리한 화면 구성도이며 예시값이다. 선택 Head, 현재/목표 위치, 제어기 상태와 설정조회 허용 범위를 함께 읽는다.",
+          "sha256": "6ce90373e96adb4de0d5f1c04ce23784eb037d73fcb31adb9a2b6f11af16cfae"
+        },
+        {
+          "file": "p06-power-ui.png",
+          "unit": "p06-13",
+          "caption": "PowerMeasure의 실제 칸과 조작을 구조로 다시 그린 예시다. 대상·입력·상태·상세 시도 순으로 읽고 AUTO 읽기 전용 화면과 수동 실행을 구분한다.",
+          "sha256": "6362b601c9160c6387ba9f132ebfb9bb852602d777724ca91591d42ad348a931"
+        },
+        {
+          "file": "p06-sampling.png",
+          "unit": "p06-15",
+          "caption": "파형이나 시간값을 실측한 그림이 아니라 구현의 처리 순서를 설명한다. 장치 자체 응답 지연은 설정 대기시간과 별도로 더해진다.",
+          "sha256": "b75fb2238a9b6bb949efffb7c45bd2022804ab2703875303d8dba54e288c178c"
+        },
+        {
+          "file": "p06-angle-loop.png",
+          "unit": "p06-18",
+          "caption": "평균 W의 오차 판정에서 분기한다. OK는 종료 정리·실측표 저장 뒤 Head OK로 끝나며, LOW/HIGH이고 횟수가 남았을 때만 다음각 계산과 재측정으로 돌아간다. 횟수 소진·오류·취소는 성공 저장 경로가 아니다.",
+          "sha256": "8c160577e3f7fb28936afc8c284cd86cafbc5a54a047779c074f1b7e0aae5e2b"
+        },
+        {
+          "file": "p06-parallel.png",
+          "unit": "p06-19",
+          "caption": "공유 TPM 신호는 배치의 최종 판정까지 계속 ON인 신호가 아니다. 각 시도의 측정구간이 끝날 때 해당 Head 출사를 끄고 활성수를 줄이며, 활성 출사수가0이 되면 공유 신호도 OFF한다. 다음 시도의 출사구간은 다시 ON한다. 다른 Head가 출사 중이면 공유 ON을 유지한다.",
+          "sha256": "b18d2fc875e5ae6d0efbc28cee7d61144f410323dac413d3311448cf3076bced"
+        }
+      ],
+      "tables": 23
+    },
+    {
+      "id": "p07",
+      "title": "06. Auto·Alarm·복구·개발 검증",
+      "folder": "pages/07_06._Auto·Alarm·복구·개발_검증",
+      "source": "pages/07_06._Auto·Alarm·복구·개발_검증/페이지소스.storage.xhtml.txt",
+      "sourceSha256": "3c9a64c6a8de10ef5467de3037e68165b0eaba391a94e21d42265248ec957cfd",
+      "units": 26,
+      "bodyCharacters": 22678,
+      "figures": [
+        {
+          "file": "p07-auto-paths.png",
+          "unit": "p07-02",
+          "caption": "한 줄의 메뉴 이름만으로 내부 단계를 합치지 않는다. 실제 실행한 경로와 완료 범위를 따라간다.",
+          "sha256": "fc971c34d01d2c94029d43293d6f91172b2700f0aa4c94b7e539d7bf5fcb91bc"
+        },
+        {
+          "file": "p07-sequence-screen.png",
+          "unit": "p07-06",
+          "caption": "표시색은 각 칸의 의미에 맞춰 읽는다. Action WAIT로 돌아간 것과 새 요청의 실제 수락은 별도다.",
+          "sha256": "a1fd0ea074d5c9dbc88dbd74e7b4e0ea8e1360489544dccb814ab029c389bf83"
+        },
+        {
+          "file": "p07-sequence-ui.png",
+          "unit": "p07-06",
+          "caption": "Main의 실제 Sequence Status 표시와 INIT을 구조로 정리한 예시다. 표시색과 Action·신호를 함께 보며 이 구성도에 Main Start/Stop 버튼을 추가하지 않는다.",
+          "sha256": "0581341a67eafce35a6e2f29e5bf60eafe9bc14b9fcfceafeef4f612460daf98"
+        },
+        {
+          "file": "p07-doready.png",
+          "unit": "p07-07",
+          "caption": "현재 DoReady는 Stage ABLE를 수락해 우리 ABLE를 보내고, Stage START와 우리 START 뒤에 조건 준비·파일 생성/업로드를 수행한다. 우리 COMPLETE→상대 COMPLETE 후 양쪽 신호를 OFF로 확인한다. ABLE 응답을 파일 준비완료로 읽지 않는다.",
+          "sha256": "2c59e0a54400197188f925c730ad31e0c1195e2fc11970971370b82e7df29baf"
+        },
+        {
+          "file": "p07-process.png",
+          "unit": "p07-09",
+          "caption": "Task와 결과가 정상인 후에만 COMPLETE를 보낸다. 단순 송신 성공이나 진행률100%를 전체 완료로 대신하지 않는다.",
+          "sha256": "f4e05d5e50a711e9910465efc3a523e999d2183a10bffe245afde45a9c875943"
+        },
+        {
+          "file": "p07-distortion.png",
+          "unit": "p07-11",
+          "caption": "현재 기판의 mm 측정자료를 계산·저장한 뒤 완료 응답으로 연결한다. 조건 게시와 측정값 수신을 같은 단계로 읽지 않는다.",
+          "sha256": "ecd4819ecd9544412fefad94500a03aebc8c4e01be39be0e435fda321534cda0"
+        },
+        {
+          "file": "p07-window.png",
+          "unit": "p07-13",
+          "caption": "Stage가 넘긴 매수를 저장·보고한 뒤 신호를 정리한다. 추가 요청의 수를 최초 요청과 혼동하지 않는다.",
+          "sha256": "4a9de5fb4425de46642a891a0e3aecbb7471515544a2627bcc0bb34d7236518f"
+        },
+        {
+          "file": "p07-init.png",
+          "unit": "p07-15",
+          "caption": "순서는 실제 정리와 상태 초기화의 관계를 보여준다. INIT이 기판의 원측정·Recipe·보정 파일을 모두 삭제한다는 뜻은 아니다.",
+          "sha256": "1b75aeb03e7a0097c5f77aaa3ae6827f50db31f39421f6e0d0d51222f44c18db"
+        },
+        {
+          "file": "p07-log-chain.png",
+          "unit": "p07-22",
+          "caption": "자료의 시간은 발생·송신·수신·저장 시각으로 다를 수 있다. 키와 의미를 맞춘 뒤 순서를 비교한다.",
+          "sha256": "4da6387d3634e44d6ed6a33cf63cedcf141e151ad21cda4c140c8beaaa011124"
+        },
+        {
+          "file": "p07-verification.png",
+          "unit": "p07-26",
+          "caption": "각 단계의 통과는 그 단계의 범위만 뜻한다. 미실행은 통과도 실패도 아니며 별도로 기록한다.",
+          "sha256": "b4966a56ae722a5b540b0c65dd000e6c9f0c63c2b762b4b79885d17c2bc6c3fa"
+        }
+      ],
+      "tables": 23
+    }
+  ],
+  "unitCount": 218,
+  "figureCount": 119,
+  "tableCount": 152,
+  "bodyCharacters": 180840,
+  "pdf": {
+    "file": "PROCESS_SW_Manual_12.01.0.pdf",
+    "pages": 192,
+    "bytes": 6067529,
+    "sha256": "11c97b606195bb0131a8ee67f3658953082ec0dbf4f3019456cd88cd55248884"
+  }
+}
