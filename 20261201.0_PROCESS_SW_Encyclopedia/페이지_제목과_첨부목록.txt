@@ -1,0 +1,34 @@
+2) PROCESS SW 개발
+폴더: pages/01_PROCESS_SW_개발
+소스: 페이지소스.storage.xhtml.txt
+첨부: p01-three-questions.png, p01-equipment.png, p01-object-hierarchy.png, p01-doe-points.png, p01-coordinate-domains.png, p01-pulse-energy.png, p01-command-display.png, p01-mode-boundaries.png, p01-cycle.png, p01-shell.png, p01-ownership.png, p01-value-lifecycle.png, p01-architecture.png, p01-startup.png, p01-plan-runtime-result.png, p01-command-lifetime.png, p01-snapshot.png, p01-restart-states.png, p01-validation-layers.png, p01-diagnosis-path.png
+
+01. 화면별 조작과 운전
+폴더: pages/02_01._화면별_조작과_운전
+소스: 페이지소스.storage.xhtml.txt
+첨부: p02-shell.png, p02-header.png, p02-main-layout.png, p02-sequence.png, p02-runoption.png, p02-interlock-dialog.png, p02-main-status.png, p02-manual-navigation.png, p02-controller.png, p02-manual-motion.png, p02-manual-setting.png, p02-manual-mof.png, p02-power-ui.png, p02-vision-protocol.png, p02-simple.png, p02-beam-inspection.png, p02-review-resume.png, p02-oneshot.png, p02-inspection.png, p02-result-data.png, p02-result-edit.png, p02-offset-save.png, p02-default.png, p02-align-panel.png, p02-recipe-screen.png, p02-setting-screen.png, p02-coordinate-monitor.png, p02-monitor-devices.png, p02-melsec-write.png, p02-log-viewer.png, p02-alarm.png, p02-pm-lock.png, p02-input-boundary.png
+
+02. Recipe·설정·PPID 관리
+폴더: pages/03_02._Recipe·설정·PPID_관리
+소스: 페이지소스.storage.xhtml.txt
+첨부: p03-data-ownership.png, p03-view-vs-select.png, p03-create-copy.png, p03-modify-meaning.png, p03-validation-layers.png, p03-glass-cells.png, p03-pattern.png, p03-model-pattern-map.png, p03-model-ownership.png, p03-cell-placement-map.png, p03-placement-wizard.png, p03-hole-mask.png, p03-hole-mask-origin-map.png, p03-chess.png, p03-align-data.png, p03-interface-life.png, p03-runoption.png, p03-identities.png, p03-oss-map.png, p03-runtime.png
+
+03. 좌표·Scanner·MOF·Script
+폴더: pages/04_03._좌표·Scanner·MOF·Script
+소스: 페이지소스.storage.xhtml.txt
+첨부: p04-chain.png, p04-cell-rotation.png, p04-doe-grid.png, p04-head-overlap.png, p04-head-fields-geometry.png, p04-axis-transform-geometry.png, p04-offset-spaces.png, p04-shift-branches.png, p04-mask-invariant.png, p04-chess-grid.png, p04-chess-four-cases.png, p04-shot-time.png, p04-normal-run.png, p04-simulator-boundary.png, p04-stage-ready-ui.png, p04-frozen-model.png
+
+04. Vision·검사·Review·보정
+폴더: pages/05_04._Vision·검사·Review·보정
+소스: 페이지소스.storage.xhtml.txt
+첨부: p05-time-boundary.png, p05-review-ui.png, p05-vision-sequence.png, p05-unit-convert.png, p05-zero-failure.png, p05-align-ui.png, p05-distortion-twoaxis.png, p05-rough-scope.png, p05-fine-plot.png, p05-fine-column-scope.png, p05-manual-ui.png, p05-save-transaction.png
+
+05. 광학·Power·통신
+폴더: pages/06_05._광학·Power·통신
+소스: 페이지소스.storage.xhtml.txt
+첨부: p06-optic-role.png, p06-serial-layers.png, p06-command-boundary.png, p06-att-ui.png, p06-power-ui.png, p06-sampling.png, p06-angle-loop.png, p06-parallel.png
+
+06. Auto·Alarm·복구·개발 검증
+폴더: pages/07_06._Auto·Alarm·복구·개발_검증
+소스: 페이지소스.storage.xhtml.txt
+첨부: p07-auto-paths.png, p07-sequence-screen.png, p07-sequence-ui.png, p07-doready.png, p07-process.png, p07-distortion.png, p07-window.png, p07-init.png, p07-log-chain.png, p07-verification.png

@@ -1,0 +1,312 @@
+<div>
+<p><ac:link>
+      <ri:page ri:content-title="2) PROCESS SW 개발"/>
+      <ac:plain-text-link-body><![CDATA[상위: Process SW 개발]]></ac:plain-text-link-body>
+    </ac:link></p>
+<p>이 권은 Recipe의 Cell과 Shot이 실제 Scanner 명령과 이동 중 가공 시점으로 바뀌는 과정을 설명한다. 설계 좌표, Stage 기준, Head의 축 방향, 저장한 보정, Encoder 대기값을 단계별로 분리하고, 수동 조작부터 실행 파일 생성·전송·완료·정리까지 연결한다. 계산 예제는 교육용이며 장비의 교정값이나 출력 허가를 대신하지 않는다.</p>
+<ac:structured-macro ac:name="toc" ac:schema-version="1"><ac:parameter ac:name="maxLevel">2</ac:parameter><ac:parameter ac:name="printable">true</ac:parameter></ac:structured-macro>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-01</ac:parameter></ac:structured-macro>
+<h2>4.01 한 Shot이 실행되기까지의 전체 연결</h2>
+<p><strong>위치가 틀리거나 가공이 시작되지 않을 때 어느 단계의 문제인지 먼저 구분한다.</strong></p>
+<p>공정 준비는 선택한 Recipe를 복사하고 장비 Setting과 유효 보정을 합성해 이번 작업의 가공 모델을 만든다. Cell별 설계 Shot을 계산한 뒤 담당 Head를 배정하고, Stage 진행과 Head 축 방향을 적용해 GX/GY와 Encoder 대기값을 만든다. 그 결과가 Head별 실행 파일과 좌표 목록으로 저장된다.</p>
+<p>실행에서는 Controller와 Task를 지정해 준비한 명령을 시작하고 이번 회차의 MOF 준비 상태를 확인한다. Stage가 진행하면 Encoder 기준에 맞는 Point를 실행한다. 따라서 좌표 계산 완료, 파일 생성, 업로드, Task 실행 요청, MOF 준비, 가공 완료는 서로 다른 상태다. 실패한 단계보다 뒤의 완료를 추측해서는 안 된다.</p>
+<p><ac:image ac:width="1400" ac:alt="설계에서 실제 실행까지"><ri:attachment ri:filename="p04-chain.png"/></ac:image></p><p><em>위치 계산과 장치 실행을 나누어 읽고, 어느 연결에서 입력과 결과가 달라졌는지 찾는다.</em></p>
+<blockquote><p><strong>동일 작업을 비교하는 식별자</strong></p><p>Recipe 이름만 맞추지 말고 Process·기판·Cell·Shot·Head와 준비 회차를 함께 맞춘다. 다른 회차의 좌표 파일과 현재 Task 상태를 비교하면 정상적인 차이를 결함으로 오인할 수 있다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-02</ac:parameter></ac:structured-macro>
+<h2>4.02 좌표·오차·속도·시간 단위의 읽는 법</h2>
+<p><strong>숫자가 같아도 단위와 기준이 다르면 같은 물리량이 아니다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>표현</th><th>의미</th><th>구분할 대상</th></tr><tr><td>설계 X/Y, Stage, Review 위치 mm</td><td>가공·촬영 위치</td><td>영상 Pixel 및 보정 µm</td></tr><tr><td>GX/GY</td><td>Head 변환 후 Scanner 위치</td><td>Stage 실제 위치</td></tr><tr><td>Encoder Count</td><td>이동 진행을 읽는 계수</td><td>Scanner 위치나 Pulse 수</td></tr><tr><td>보정 µm / 파일 mm</td><td>같은 보정의 다른 단위</td><td>1 mm = 1000 µm</td></tr><tr><td>Frequency kHz</td><td>1 ms당 주기 수</td><td>Hz 또는 Laser Power</td></tr><tr><td>MoveDelay 인수 ms</td><td>축을 정지시켜 지연하는 시간</td><td>Task 속도의 시간 단위</td></tr><tr><td>MANUAL Scan Jump/Mark Speed m/sec</td><td>수동 형상·출사 준비의 속도 입력</td><td>Recipe Scanner Jump Speed mm/sec와 1000배 차이</td></tr></tbody></table>
+<p>일부 화면은 위치를 mm로, 측정 편차와 수동 검사 보정을 µm로 보여준다. 파일의 mm 값을 화면의 µm와 비교할 때는 1000배 환산을 한 번만 한다. 위치·오차·최종 보정은 값의 의미도 다르므로 단위만 맞췄다고 바로 더하지 않는다.</p>
+<p>프로그램과 명령의 변수 이름만으로 시간 단위를 결정하지 않는다. 특히 MoveDelay의 시간 인수는 ms이고, TaskTimeUnits는 속도 표현에 관한 설정이다. 지연 조건의 입력 단위, 중간 환산, 실제 생성한 인수를 이어서 확인해야 한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[보정(mm) = 보정(µm) / 1000
+보정(µm) = 보정(mm) × 1000
+주기(µs) = 1000 / 주파수(kHz)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>유한한 수와 양의 주파수 조건에서 사용하는 단위 환산이다. 장치의 실제 출력 파형을 측정한 결과는 아니다.</em></p>
+<p>MANUAL의 Scan Setting은 Jump Speed와 Mark Speed를 m/sec로 표시한다. 수동 Script는 이 값을 1000배해 mm/sec 명령으로 바꾼다. 반면 Head Recipe의 SCANNER_JUMP_SPEED와 일반 위치/속도 표시는 mm/sec를 사용한다. 교육 예로 Scan 0.5 m/sec는 500 mm/sec이며, 화면 사이에서 숫자 0.5를 그대로 복사하면 같은 속도가 아니다. 입력 칸의 단위와 실행 경로를 함께 확인한다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-03</ac:parameter></ac:structured-macro>
+<h2>4.03 Cell·Model·Shot Group 수를 계산하기</h2>
+<p><strong>Cell 안의 반복 점 개수와 분기 Beam 수를 서로 다른 계산으로 읽는다.</strong></p>
+<p>각 Cell은 MODEL_TYPE으로 제품 패턴을 선택한다. 해당 Model의 Pixel Count X/Y와 Process Pitch를 읽어 축별 Shot Group 수를 정한다. 이 계산의 나눗셈은 정수 몫이며 나머지 Pixel은 완전한 Pitch 구간을 만들지 못하므로 끝부분의 제외 수로 남는다. DOE 분기 개수로 Shot Group 수를 다시 나누지 않는다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[Nx = PixelCountX / ProcessPitch의 정수 몫
+Ny = PixelCountY / ProcessPitch의 정수 몫
+Cell Shot 수 = Nx × Ny
+처리 PixelX = Nx × ProcessPitch
+끝 제외 PixelX = PixelCountX − 처리 PixelX]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>X/Y를 같은 방식으로 계산한다. Shot 수와 한 Shot의 실제 Beam 위치 수는 다른 값이다.</em></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>교육 입력</th><th>계산</th><th>읽는 법</th></tr><tr><td>Pixel X=103, Pitch=10</td><td>Nx=10, 처리=100, 나머지=3</td><td>끝의 3 Pixel은 추가 Shot이 아니다</td></tr><tr><td>Pixel Y=80, Pitch=10</td><td>Ny=8</td><td>Cell Shot Group 80개</td></tr><tr><td>분기 한 변=4</td><td>한 Shot에 4×4 위치</td><td>80을 다시 16으로 나누지 않음</td></tr></tbody></table>
+<p>Cell 번호와 개수는 1 이상이어야 한다. 현재 계산기는 분기 한 변 1 또는 4를 지원하고, 한 Cell 및 전체 합계 Shot Group에는 500,000개 상한이 있다. Preview는 표시 성능을 위해 일부 점을 간격으로 그릴 수 있으므로 화면에 보이는 작은 점 개수를 전체 실행 개수로 세지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-04</ac:parameter></ac:structured-macro>
+<h2>4.04 Pitch·Cell 회전에서 설계 중심을 만들기</h2>
+<p><strong>첫 Pixel 위치와 첫 Shot 중심은 DOE 배열 조건 때문에 같지 않을 수 있다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[P = PixelSize(mm) × ProcessPitch
+BeamPitch = P / n
+h = BeamPitch × (n−1) / 2
+Lx = column × P + h, Ly = row × P + h
+DesignX = OriginX + FirstX + Lx cosθ − Ly sinθ
+DesignY = OriginY + FirstY + Lx sinθ + Ly cosθ]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>column/row는 0부터 시작하고 θ는 Cell 회전각이다. n은 분기 한 변의 개수다.</em></p>
+<p>교육 예로 PixelSize=0.1 mm, ProcessPitch=8, n=4이면 P=0.8 mm, BeamPitch=0.2 mm, h=0.3 mm다. 회전이 없고 첫 위치가 (10,20), Origin이 (0,0)이면 첫 Shot 중심은 (10.3,20.3) mm다. 첫 Beam을 뜻하는 입력에 Shot 중심을 다시 넣으면 h가 중복될 수 있다.</p>
+<p>Cell 회전은 Local 벡터에 적용한 뒤 Origin과 First 위치를 더한다. 회전한 결과에 나중에 Head의 XY Flip을 적용하는 것은 다른 단계다. 같은 90도처럼 보이는 화면 모양만으로 두 처리를 서로 대체하면 안 된다. 각 입력과 최종값은 모두 유한한 수여야 한다.</p>
+<p><ac:image ac:width="1400" ac:alt="Cell 내부 벡터와 설계 중심"><ri:attachment ri:filename="p04-cell-rotation.png"/></ac:image></p><p><em>첫 위치에서 DOE 반폭을 더한 Shot 중심과 Cell 회전 후 설계 위치를 구분한다. 수치는 교육용이다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-05</ac:parameter></ac:structured-macro>
+<h2>4.05 DOE Beam 번호와 가상 중심</h2>
+<p><strong>선택한 Beam의 목표를 계산할 때 배열 중심과 실제 Hole 위치를 구분한다.</strong></p>
+<p>분기 한 변이 4이면 4×4 배열이 만들어지고 배열 번호는 행 우선으로 1부터 증가한다. 배열 중심은 7·8·11·12 사이에 있는 가상 위치일 수 있다. 그 중심에 실제 가공 Hole이 있어야 하는 것은 아니다. 실제 원빔 출사점과 제품 첫 가공점도 이 가상 중심과 무조건 같지 않다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[BeamNo = row × n + column + 1
+배열 기준 편차 = ((column−(n−1)/2) × BeamPitch, (row−(n−1)/2) × BeamPitch)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>row/column은 0부터 시작하는 배열 인덱스다. Review 이동 목표에 사용할 때는 Cell 회전과 장비 방향 변환을 추가로 구분한다.</em></p>
+<p><ac:image ac:width="1400" ac:alt="4×4 DOE 번호 예시"><ri:attachment ri:filename="p04-doe-grid.png"/></ac:image></p><p><em>행 우선 번호와 네 중앙 Beam 사이의 빈 중심을 확인한다. 실제 가공과 Review의 Beam 선택 번호를 맞춘다.</em></p>
+<blockquote><p><strong>분기 수의 표현</strong></p><p>SPLITED_BEAM_COUNT의 4는 전체 4 Beam이 아니라 한 변의 4를 뜻한다. 패턴 생성에서 허용한 1/4와 검사 전체 슬롯의 1/16을 구분해 기록한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-06</ac:parameter></ac:structured-macro>
+<h2>4.06 AK Margin과 Head 설치 기준</h2>
+<p><strong>설계와 장비 기준을 잇는 고정 입력은 동적 검사 오차와 분리한다.</strong></p>
+<p>AK_MARGIN_X/Y는 Setting의 Common·ALIGN에서 읽는 mm 값이다. 좌표 계획과 Review 목표 생성은 같은 관리값을 사용한다. 누락, 음수, 무한대나 숫자가 아닌 값은 유효한 기준으로 받아들이지 않으며 Recipe의 오래된 임의 기본값으로 대신하지 않는다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[HeadCenterX(h) = AK_MARGIN_X + H01_AK_POSITION_X + (h−1) × HeadGapX
+명시한 Hh_AK_POSITION_Y가 있으면 그 값을 사용
+없으면 홀수 Head Y=ReviewToHead1GapY, 짝수 Head Y=그 값+HeadGapY]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>현재 설치 기준의 계산 경로다. 실제 거리·부호는 설치 Setting을 확인하며 도식의 숫자로 덮어쓰지 않는다.</em></p>
+<p>Head 중심 변경은 Head 배정과 Scanner 상대 위치에 동시에 영향을 줄 수 있다. 반면 Review 보정은 측정 결과에서 얻은 기여분이다. 모든 점이 일정하게 이동하는 현상에서 고정 설치값과 동적 보정을 동시에 수정하면 원인을 잃기 쉬우므로 각각의 변경 전후 좌표를 따로 비교한다.</p>
+<blockquote><p><strong>기본값의 의미</strong></p><p>코드에 있는 설치 거리나 Field 기본값은 입력이 없을 때의 계산 동작을 설명한다. 설치 장비의 승인된 교정값을 뜻하지 않는다. 새 입력 후에는 담당 Head·Stage 기준·GX/GY·검사 목표를 한 작업으로 대조한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-07</ac:parameter></ac:structured-macro>
+<h2>4.07 Head 후보·겹침·사용 해제의 실제 배정</h2>
+<p><strong>가까운 Head를 고르는 규칙과 USE 해제의 효과를 구분한다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[후보 조건: CenterX−WidthX/2 ≤ 기준 X ≤ CenterX+WidthX/2
+후보 정렬: 중심과 거리 → 이미 배정된 점 수 → Head 번호
+선정 Head가 활성 집합에 없으면 실행 좌표에 포함하지 않음]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>거리 동률에서만 점 수와 번호가 다음 기준이 된다. Y 사각형 포함 여부로 후보를 만들지 않는다.</em></p>
+<p>현재 배정 후보는 구성한 Head 번호 전체에서 만든 뒤 활성 여부를 확인한다. 따라서 한 Head의 USE를 끄면 그 Head에 가장 가깝게 배정될 점을 이웃 활성 Head에 자동 재배정한다고 가정하면 안 된다. 기대 가공점 수와 실제 Head별 수를 확인해야 하는 이유다. 활성 Head가 하나도 없으면 준비를 거부한다.</p>
+<p>교육 예로 H1 중심 0 mm, H2 중심 100 mm이고 각 폭이 120 mm이면 X=50 mm는 양쪽 후보다. 두 중심까지 거리가 같으므로 배정 수가 적은 쪽이 우선하고 그것도 같으면 낮은 번호가 선택된다. X=70 mm는 거리상 H2가 우선이며 H2가 사용 해제됐다고 H1로 자동 이동하는 규칙은 아니다.</p>
+<p><ac:image ac:width="1400" ac:alt="겹침과 USE 상태"><ri:attachment ri:filename="p04-head-overlap.png"/></ac:image></p><p><em>겹치는 영역에서는 후보와 최종 배정을 나누어 본다. 사용 해제 후 실행 점 수가 유지되는지도 별도로 확인한다.</em></p>
+<p><ac:image ac:width="1400" ac:alt="Head X 범위와 겹침의 기하 관계"><ri:attachment ri:filename="p04-head-fields-geometry.png"/></ac:image></p><p><em>H1 중심0·H2 중심100 mm, 각 폭120 mm의 교육 예다. X=50 mm는 두 후보와 거리가 같아 배정 수·Head 번호를 이어 비교한다. USE 해제는 선택 뒤의 실행 포함 여부이며 이웃으로 자동 재배정하는 규칙이 아니다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-08</ac:parameter></ac:structured-macro>
+<h2>4.08 Scanner XY 교환·반전과 역변환</h2>
+<p><strong>화면에서 방향이 달라 보이는 현상을 명시된 축 변환으로 설명한다.</strong></p>
+<p>Head별 Hxx_SCANNER_XY_FLIP, X_FLIP, Y_FLIP이 Scanner 방향을 정한다. 순서는 XY 교환, X 반전, Y 반전이다. 기본 변환은 반전 없음이며 Head가 홀수·짝수라는 이유만으로 180도 회전을 자동 가정하지 않는다. 값은 ON/OFF와 허용된 참·거짓 표현으로 해석한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[T(x,y): 필요 시 (y,x)로 교환 → 필요 시 x=−x → 필요 시 y=−y
+T⁻¹(u,v): X/Y 반전부터 되돌림 → XY 교환을 되돌림
+DesignOffsetToScanner(dx,dy) = T(dx, dy × StageDirectionY)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>역변환의 순서는 정변환과 반대다. Stage 진행 방향 보정은 단순 화면 Flip과 다른 성분이다.</em></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>교육 입력</th><th>변환</th><th>결과</th></tr><tr><td>(2,3), XY ON, X ON, Y OFF</td><td>교환 (3,2) 후 X 반전</td><td>(−3,2)</td></tr><tr><td>Scanner (−3,2) 역변환</td><td>X 반전 (3,2) 후 교환</td><td>(2,3)</td></tr></tbody></table>
+<blockquote><p><strong>변환을 두 번 적용하지 않기</strong></p><p>이미 SCANNER 좌표로 저장한 보정에 DESIGN 변환을 또 적용하지 않는다. 저장 좌표계 표식과 현재 Head 설정을 확인한 뒤 정변환·역변환 중 필요한 경로만 사용한다.</p></blockquote>
+<p><ac:image ac:width="1400" ac:alt="XY 교환·X 반전과 역변환"><ri:attachment ri:filename="p04-axis-transform-geometry.png"/></ac:image></p><p><em>교육 벡터 (2,3)에 XY 교환 후 X 반전을 적용하면 (−3,2)다. 역변환은 X 반전을 되돌리고 XY 교환을 되돌려 (2,3)으로 복원한다. Stage 방향 성분은 이 도형과 별도로 적용한다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-09</ac:parameter></ac:structured-macro>
+<h2>4.09 설계·Stage·Scanner 보정의 좌표 수명</h2>
+<p><strong>측정에서 저장으로, 저장에서 실행으로 갈 때 각각 필요한 변환을 구분한다.</strong></p>
+<p>영상 오차는 Vision Flip을 거쳐 Stage 기준의 보정 증분으로 해석된다. 측정으로 얻은 증분을 DESIGN으로 저장할 때는 Y를 StageScanDirectionY로 나눠 설계 진행 방향으로 되돌린다. 이 처리는 기존 절대 보정 B를 다시 바꾸거나 원시 Vision 패킷을 수정하는 동작이 아니다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[측정 증분 Stage(mm) → Design(mm): (dx, dy / s)
+저장 Design(mm) → Scanner(mm): T(dx, dy × s)
+예: s=−1, Stage 증분 (+0.006,−0.004) → Design (+0.006,+0.004)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>s는 0이 아닌 정규화 진행 부호다. 예시는 교육용이며 Vision Flip은 Stage 증분을 만들기 전에 완료됐다고 가정한다.</em></p>
+<p>Review 파일은 DESIGN/SCANNER 표식에 따라 읽는 경로가 달라진다. 예전 SCANNER 값을 읽을 때는 Head 역변환을 거쳐 DESIGN으로 합칠 수 있고, 새 DESIGN 값을 실행에 쓸 때만 현재 Head 변환을 적용한다. 측정 단계에서 REVIEW_OFFSET_SCALE까지 미리 곱하지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="측정 보정의 좌표 경계"><ri:attachment ri:filename="p04-offset-spaces.png"/></ac:image></p><p><em>원측정, 저장 기준, 실행 명령의 단계를 따라가며 단위와 방향을 각각 한 번만 바꾼다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-10</ac:parameter></ac:structured-macro>
+<h2>4.10 최종 GX/GY를 성분별로 합산하기</h2>
+<p><strong>Offset이라는 공통 이름보다 각 성분이 어느 기준에서 만들어졌는지 먼저 확인한다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[Base = T(StageShotX−HeadCenterX, −WaitDistance×s)
+DefaultS = T(DefaultX, −DefaultY)
+FirstS = T(FirstX, −FirstY)
+AlignS = ScaleA × DesignToScanner(Align)
+ReviewS = ScaleR × 저장표식에 따른 Review 변환
+(GX,GY) = Base + RecipeOffset + DefaultS + FirstS + AlignS + ReviewS + T(ShiftX,0)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>현재 계산을 성분으로 분해한 식이다. RecipeOffset은 이 경로에서 추가 Head 변환 없이 합산되므로 입력 의미를 다른 보정과 섞지 않는다.</em></p>
+<p>기본 Base에는 ShiftY를 반영한 대기거리가 이미 들어간다. 따라서 표시된 Shift Scanner 기여분을 최종 GX/GY에 또 더하면 Y Shift가 중복될 수 있다. 좌표 목록에서 Design, Stage, Default, First, Align, Review, Shift 기여분과 Final을 각각 읽어 어느 성분에서 차이가 생겼는지 찾는다.</p>
+<p>교육 예로 모든 Flip이 OFF이고 Base=(1,2), Recipe=(0.1,0.2), 변환된 Default=(0.3,−0.4), First=(0,0), Align=(0.01,0.02), Review=(−0.02,0.03), X Shift=(0.5,0)이면 최종은 (1.89,1.85) mm다. 이것은 합산 설명이며 설치 교정값 추천이 아니다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-11</ac:parameter></ac:structured-macro>
+<h2>4.11 ALIGN/REVIEW 적용 배율과 반복 계산</h2>
+<p><strong>저장한 보정값을 줄이거나 끄는 경우에도 원본과 이번 기여분을 구분한다.</strong></p>
+<p>ALIGN_OFFSET_SCALE과 REVIEW_OFFSET_SCALE은 0 이상의 정수 백분율을 읽는다. 키가 없는 기존 구성은 100%로 처리하고 음수·소수 문자열 등 유효하지 않은 입력은 거부한다. 계산기는 저장값 자체를 매번 축소하지 않고 현재 실행의 기여분에만 배율을 적용한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[실행 기여분 = 변환된 저장 보정 × (정수 % / 100)
+예: 저장 0.020 mm, 50% → 이번 기여 0.010 mm
+같은 조건으로 다시 Build해도 이번 기여는 0.010 mm]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>반복 Build를 0.020→0.010→0.005로 누적 축소하는 방식이 아니다.</em></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>입력</th><th>의미</th><th>확인</th></tr><tr><td>0%</td><td>이번 실행의 해당 기여 없음</td><td>저장 이력을 삭제한 것이 아님</td></tr><tr><td>100%</td><td>변환한 기여 전부 사용</td><td>표식·축 방향 확인</td></tr><tr><td>100% 초과</td><td>입력상 비음수 정수라면 확대 가능</td><td>장비 품질 허용을 뜻하지 않음</td></tr></tbody></table>
+<blockquote><p><strong>보정 재계산과 배율</strong></p><p>측정 증분을 저장할 때 실행 배율을 미리 곱한 뒤 실행에서도 다시 곱하지 않는다. 적용 결과가 예상보다 작으면 파일 값과 실행 배율의 적용 위치부터 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-12</ac:parameter></ac:structured-macro>
+<h2>4.12 Shift X/Y가 위치와 Wait에 미치는 영향</h2>
+<p><strong>수동 Shift를 최종 GX/GY의 단순 덧셈으로만 해석하지 않는다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[WaitDistance = BaseWaitDistance − ShiftY
+BaseScannerY = −WaitDistance × s
+EncoderWait = WaitDistance × |EncoderScale| × s
+X Shift 기여 = T(ShiftX,0)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>Y Shift는 Scanner Base와 Encoder 대기값에 함께 연결된다. Head XY 교환이 켜지면 그 위치 기여가 GX축으로 나타날 수 있다.</em></p>
+<p>교육 예로 BaseWait=20 mm, ShiftY=2 mm, s=−1, Scale=16000 cts/mm이면 Wait=18 mm, Scanner BaseY=+18 mm, EncoderWait=−288000 count다. ShiftY가 0일 때의 +20 mm와 −320000 count와 함께 비교해야 한다. Count만 바꾸고 Scanner Base를 그대로 두는 설명은 현재 계산과 맞지 않는다.</p>
+<p>자동 준비는 Shift X/Y를 0으로 정리하는 경로이고 수동 MOF는 입력 Shift를 사용한다. 두 운전의 좌표를 비교할 때 Recipe 이름만 맞추지 말고 준비에 들어간 최종 Shift, 진행 방향과 Head 변환을 맞춘다. 변경 후에는 기존 실행 파일이 아닌 새로 준비한 파일을 확인한다.</p>
+<p><ac:image ac:width="1400" ac:alt="ShiftY를 중심으로 위치와 시점 두 경로가 동시에 달라지는 것을 본다."><ri:attachment ri:filename="p04-shift-branches.png"/></ac:image></p><p><em>ShiftY를 중심으로 위치와 시점 두 경로가 동시에 달라지는 것을 본다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-13</ac:parameter></ac:structured-macro>
+<h2>4.13 첫 Shot·ScanStart·대기거리의 기준</h2>
+<p><strong>어떤 점을 첫 실행점으로 삼는지가 전체 대기값의 기준이 된다.</strong></p>
+<p>계산기는 준비한 점들의 Stage Y 중 진행 방향에 맞는 첫 Shot을 고른다. 음의 진행에서는 큰 Stage Y, 양의 진행에서는 작은 Stage Y가 먼저다. 첫 점의 Align Key 기준 설계 Y거리 절댓값을 함께 사용하고 SCAN_START_DELAY_LENGTH_Y의 절댓값으로 시작 위치를 계산한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[ScanStartY = FirstShotStageY − s × |StartDelayLengthY|
+BaseWait = (ShotStageY−ScanStartY) × s + |첫 Shot의 설계 Y−AK MarginY|
+Wait = BaseWait−ShiftY]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>작은 음수 부동소수점 잔차는 허용 오차 범위 안에서 0으로 정리한다. 임의의 음수 대기거리를 모두 정상 0으로 바꾸는 뜻은 아니다.</em></p>
+<p>첫 점이 예상과 다르면 사용 Head, Cell 배치, Stage 방향, Head Y 설치값과 제외된 실행점을 먼저 확인한다. 첫 Wait만 맞춘 뒤 나머지 점을 추측하지 말고 각 점의 Stage Y 차이와 Count 차이가 일관되는지 본다. 장비 도입 자료에 있는 고정 Follow 거리로 현재 시작값을 덮어쓰지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-14</ac:parameter></ac:structured-macro>
+<h2>4.14 Encoder 분해능·부호·Feedback Flip</h2>
+<p><strong>외부 Stage의 실제 Count와 생성한 대기식을 같은 방향으로 연결한다.</strong></p>
+<p>Head별 ENCODER_AXIS와 ENCODER_SCALE이 외부 이동 피드백을 읽는 기준이다. 공통 SCAN_ENCODER_SCALE과 Head별 값의 우선순위를 확인한다. 계산에서는 Scale 절댓값과 Stage 진행 부호를 나누어 사용하며 실제 AUX Count 방향을 맞추는 ENCODER_FEEDBACK_FLIP은 별도 설정이다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[계획 Count = WaitDistance(mm) × |Scale(cts/mm)| × s
+실제 비교 목표 = FeedbackFlip ON ? −계획 Count : 계획 Count
+목표≥0이면 AUX≥목표, 목표<0이면 AUX≤목표]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>0에 가까운 목표는 별도 wait를 만들지 않는다. 분해능과 부호는 설치 Encoder의 실제 읽기와 대조해야 한다.</em></p>
+<p>16000 cts/mm는 입력이 없을 때 나타날 수 있는 기본값이며 모든 장비의 실측 분해능을 보증하지 않는다. Count가 반대로 증가하는 문제를 해결하려고 설계 Y나 Head Default까지 동시에 뒤집지 않는다. Laser 출력 없이 실제 이동량 대비 AUX 변화량과 생성 목표·비교 부호를 먼저 대조한다.</p>
+<blockquote><p><strong>Scale 입력 거부</strong></p><p>실행 생성기는 유한한 비영 Scale과 출력 소수점 정밀도로 표현 가능한 값을 요구한다. 너무 작거나 생성된 문자열과 맞지 않는 값을 반복 입력해 우회하지 말고 단위·자릿수·키 우선순위를 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-15</ac:parameter></ac:structured-macro>
+<h2>4.15 Shot 실행 순서와 행 전환</h2>
+<p><strong>Cell 목록 순서가 실제 가공 순서라고 가정하지 않는다.</strong></p>
+<p>최종 점은 Encoder 대기 위치를 기준으로 행을 묶고 진행 부호에 따라 행 순서를 정한다. 같은 행 안에서는 Head별로 묶고 실제 가공 방향이 나타나는 Scanner 축의 음의 쪽부터 양의 쪽으로 정렬한다. XY 교환으로 가공축이 GY에 나타나면 GX만으로 정렬하지 않는다.</p>
+<p>같은 설계 열이라도 Cell 회전, Head Flip과 Y 진행 방향 때문에 최종 Scanner 좌표의 증가 방향은 달라질 수 있다. SequenceNo는 최종 순서에 맞춰 새로 붙는다. Shot 이름은 설계에서의 위치 식별이고 SequenceNo는 이번 실행 순서이므로 두 값을 바꿔 쓰지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>식별</th><th>안정적으로 나타내는 것</th><th>달라질 수 있는 것</th></tr><tr><td>Cell·Shot 이름</td><td>제품 안의 위치</td><td>표시 정렬</td></tr><tr><td>Head 번호</td><td>배정 대상</td><td>설정·사용 상태에 따른 점 포함</td></tr><tr><td>SequenceNo</td><td>최종 실행 순서</td><td>준비 조건 변화 후 번호</td></tr><tr><td>EncoderWait</td><td>이동 기준</td><td>Shift·방향·Scale 변화</td></tr></tbody></table>
+<blockquote><p><strong>진행 표시가 건너뛰어 보일 때</strong></p><p>설계 Shot 번호 순서대로 진행하지 않는 것 자체는 결함이 아니다. 최종 좌표 목록의 SequenceNo·Head·행·대기값을 동일 회차의 진행 표시와 비교한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-16</ac:parameter></ac:structured-macro>
+<h2>4.16 Masking은 보정 전 설계에서 판정한다</h2>
+<p><strong>보정값을 바꿨다고 Mask 구성원이 바뀌는 것으로 읽지 않는다.</strong></p>
+<p>Masking은 Cell의 보정 전 Local 설계에서 고정된다. Shot의 GroupColumn/Row와 GroupPitch로 배열 중심을 만들고 각 Beam의 면적 사각형이 Mask 또는 Edge 영역과 닿는지 검사한다. Recipe·Default·First·Align·Review·Shift와 Head Flip은 실제 가공 좌표를 바꾸지만 Mask 소속을 다시 분류하는 입력은 아니다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[LocalCenter = (GroupColumn×GroupPitch, GroupRow×GroupPitch)
+BeamCenter = LocalCenter + ((column−centerIndex), (row−centerIndex))×BeamPitch
+BeamHalfSize = BeamPitch/2
+Beam 사각형과 제외 영역이 교차하면 그 Beam 번호를 기록]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>점 중심이 영역 안에 있는지만 보는 판정이 아니다. Beam 사각형의 교차를 사용하므로 가장자리 접촉을 함께 본다.</em></p>
+<p>현재 ShouldSkipLaser는 Mask된 Beam이 하나 이상이거나 CHESS 제외일 때 참이다. 특정 Beam만 조사하지 않고 나머지를 모두 개별 출력하는 기능으로 확대하지 않는다. 실제 생성된 Shot 단위 Laser 출력 생략과 화면의 Beam별 제외 사유를 나누어 읽는다.</p>
+<p><ac:image ac:width="1400" ac:alt="Mask 판정과 좌표 보정"><ri:attachment ri:filename="p04-mask-invariant.png"/></ac:image></p><p><em>보정 전 설계에서 제외를 확정하고, 보정은 별도의 명령 위치 경로로 흐르는 것을 본다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-17</ac:parameter></ac:structured-macro>
+<h2>4.17 Model별 Hole Mask와 Edge 제외</h2>
+<p><strong>모델별 형상 조건과 가공점 필터를 연결하되 이동 회피 경로로 해석하지 않는다.</strong></p>
+<p>Mask 설정은 Cell의 Model Type을 따라 읽는다. Hole 목록에는 위치와 X/Y 크기가 있고, Edge는 상·하·좌·우 모서리의 경계 사각형을 구성해 Beam 면적과 접촉 여부를 본다. 크기·방향과 Cell Local 기준을 먼저 맞춰야 한다. 다른 Model의 Mask를 현재 Cell에 적용한 것처럼 비교하지 않는다.</p>
+<p>검사 계획은 MASKING, CHESS 또는 둘의 제외 사유를 보존하고 Use/Skip 상태를 나눈다. 검사 Sampling은 그 이후 실제로 측정할 유효 점을 선정한다. 가공 목록의 모든 점이 검사 목록에 들어가는 것은 아니며 검사에서 선택하지 않은 점을 가공 제외점이라고 부르지 않는다.</p>
+<blockquote><p><strong>Laser 제외와 이동 우회</strong></p><p>현재 생성 경로는 좌표로 MoveRapid와 Encoder 대기를 수행한 뒤 Laser 출력만 생략하는 경우가 있다. Mask가 있다고 Stage·Camera의 물리 이동 경로가 장애물을 피해 우회하도록 구현됐다는 뜻은 아니다. 좌표 표시, 실행 이동, Laser 조사, 검사 선정의 네 상태를 따로 확인한다.</p></blockquote>
+<ol><li><p><strong>문제 Cell의 Model Type과 해당 Mask/Edge 값을 확인한다.</strong></p><p>설계 기준과 제외 사각형이 같은 Model을 가리킨다.</p></li><li><p><strong>보정 전 Shot·Beam 면적과 제외 사유를 비교한다.</strong></p><p>좌표 보정 전후에도 제외 소속이 유지된다.</p></li><li><p><strong>최종 실행과 검사 목록의 차이를 확인한다.</strong></p><p>출력 제외와 Sampling 제외를 구분할 수 있다.</p></li></ol>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-18</ac:parameter></ac:structured-macro>
+<h2>4.18 CHESS 간격·종류의 실제 선택식</h2>
+<p><strong>체스 패턴은 화면 색상이 아니라 설계 행·열의 정수 규칙이다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[k=1이면 CHESS 제외 없음
+Type 0: column mod k=0 AND row mod k=0인 점 사용
+Type 1: (column−row) mod k=0인 점 사용
+mod는 음수에서도 0~k−1이 되는 양의 나머지]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>column/row는 보정 전 Group 인덱스이며 k는 현재 1~4로 정리되는 간격 값이다.</em></p>
+<p>교육 예로 4×4 Shot 배열, k=2이면 Type 0은 (0,0),(2,0),(0,2),(2,2)의 4점을 선택한다. Type 1은 행과 열의 짝·홀 성질이 같은 8점을 선택한다. 회전하거나 Shift를 바꿔도 이 설계 인덱스의 소속은 바뀌지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="4×4 Shot의 CHESS 선택 예"><ri:attachment ri:filename="p04-chess-grid.png"/></ac:image></p><p><em>Type 1, k=2의 교육 예다. 배열 인덱스와 실제 DOE Beam 번호를 혼동하지 않는다.</em></p>
+<blockquote><p><strong>점 수가 예상과 다를 때</strong></p><p>Chess Type, k, Model별 패턴, 행·열 시작 인덱스와 Mask 중복을 확인한다. Type 0과 Type 1을 모두 단순 50% 생략이라고 설명하면 간격이 3·4일 때 크게 틀릴 수 있다.</p></blockquote>
+<p><ac:image ac:width="1400" ac:alt="CHESS Type·간격별 Shot 선택 비교"><ri:attachment ri:filename="p04-chess-four-cases.png"/></ac:image></p><p><em>6×6 논리 Shot 배열의 0~5 행·열 예다. Type0은 열과 행이 각각 k의 배수, Type1은 (열−행)의 양의 나머지가0인 점을 선택한다. DOE Beam 번호표나 물리 배치 도면은 아니다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-19</ac:parameter></ac:structured-macro>
+<h2>4.19 Field·Preview·실행 좌표의 차이</h2>
+<p><strong>그림 안에 점이 보이는지와 실제 명령이 허용 범위인지 따로 판단한다.</strong></p>
+<p>Head X Field는 후보 배정의 범위이고, 최종 Scanner 명령의 Field 검증은 모든 보정과 축 변환을 반영한 값을 대상으로 해야 한다. 설치 폭을 바꾸면 담당 후보와 수동 검증 범위에 영향이 있으므로 하나의 화면에서만 확인하지 않는다.</p>
+<p>대형 Cell의 Preview는 점이 겹치거나 너무 많을 때 일부를 샘플로 그린다. 이것은 실행점 삭제가 아니다. 반대로 비활성 Head·CHESS·Masking으로 실제 출력에서 제외된 점이 설명용 지도에 남을 수 있다. 미리보기 점 수를 실행 명령 수로 대체하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>자료</th><th>확인 목적</th><th>단독으로 확정할 수 없는 것</th></tr><tr><td>기판·Cell Preview</td><td>배치·선택·제외 위치</td><td>전체 실행점 수</td></tr><tr><td>좌표 목록</td><td>각 성분과 최종 GX/GY·Wait</td><td>실제 장치 완료</td></tr><tr><td>Task/축 상태</td><td>실제 실행과 이동 상태</td><td>가공 품질 합격</td></tr><tr><td>Review 결과</td><td>해당 측정점의 편차·판정</td><td>미측정 전체 점의 실제 품질</td></tr></tbody></table>
+<blockquote><p><strong>Field를 벗어나는 후보</strong></p><p>값을 잘라 화면 안으로 넣는 임의 조작으로 문제를 숨기지 않는다. 중심·폭·Head Flip·보정 좌표계와 저장값 상한을 확인한 후 새 준비값을 검증한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-20</ac:parameter></ac:structured-macro>
+<h2>4.20 Head·Controller·Task·축·Encoder 매핑</h2>
+<p><strong>Head 번호와 실행 Task 번호가 같다고 가정하면 다른 장치를 움직일 수 있다.</strong></p>
+<p>Head별 설정에는 Automation 대상, X/Y 축 이름, Laser 축, Encoder 축과 Task가 연결된다. Scanner 상태 표시와 배경 점검은 공통 축 정의를 사용한다. 현재 축 정의는 숫자 축 인덱스 대신 이름을 요구하며, 첫 글자는 영문자이고 이후 영문자·숫자·밑줄 형태인지 검증한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>식별</th><th>의미</th><th>확인</th></tr><tr><td>Head</td><td>담당 가공 영역</td><td>USE와 배정점</td></tr><tr><td>Automation No</td><td>연결된 Controller</td><td>동일 번호의 표시와 실제 세션</td></tr><tr><td>Task No</td><td>Controller 안의 실행 단위</td><td>파일·Ready 변수·실행 상태</td></tr><tr><td>X/Y Axis</td><td>Scanner 명령 축 이름</td><td>Position·Fault·Enable</td></tr><tr><td>Encoder Axis</td><td>AUX Feedback 입력 축</td><td>분해능·부호·대기식</td></tr><tr><td>Scanner Z</td><td>설정으로 사용하는 보조 축</td><td>USE OFF는 NOT USE로 구분</td></tr></tbody></table>
+<p>현재 다수 경로는 Head 1~8 범위를 다루고 구성값의 기본 Automation 배정도 존재한다. 이것은 모든 장비에서 Hn=Task n이라는 고정 규칙이 아니다. 연결 실패를 해결하려고 임의의 다른 Task로 실행하지 말고 준비된 Head 계획과 설정 매핑을 함께 확인한다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-21</ac:parameter></ac:structured-macro>
+<h2>4.21 Scanner 축 상태와 기본 수동 조작</h2>
+<p><strong>명령을 보내기 전에 현재 축과 작업 중인 실행을 확인한다.</strong></p>
+<p>Manual의 Scanner 상태는 설정된 Head 축을 바탕으로 실제 위치·속도·Fault와 사용 가능 상태를 표시한다. Fault Clear는 축 Fault를 해제하는 요청이며 발생 원인이나 모든 공정 상태를 초기화하는 명령은 아니다. Home·Enable·Disable·Jog 등은 해당 대상과 현재 허가 조건을 확인한 뒤 사용한다.</p>
+<ol><li><p><strong>Manual에서 조작할 Head와 Controller·축 이름을 확인한다.</strong></p><p>표시한 대상이 설정 매핑과 일치하고 NOT USE 축을 실행 대상으로 삼지 않는다.</p></li><li><p><strong>MOF·형상 가공·Laser 작업이 진행 중이거나 정지 미확인 상태인지 확인한다.</strong></p><p>충돌하는 수동 명령은 차단되며 필요한 Stop 확인이 먼저 수행된다.</p></li><li><p><strong>필요한 축 명령을 실행하고 Actual·Busy·Fault 변화를 본다.</strong></p><p>접수 메시지와 실제 완료를 구분하고 제한·Fault가 재발하면 원인을 확인한다.</p></li></ol>
+<p>같은 화면에 보이는 수동 축 명령도 배경 초기화·자동 실행과 동시에 소유권을 가지지 않는다. 정지 후 상태가 정리되지 않은 경우 Controller Reset과 Fault Clear가 제한적으로 복구 명령으로 허용될 수 있지만, 이를 일반 가공 재시작 허가로 읽지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-22</ac:parameter></ac:structured-macro>
+<h2>4.22 수동 형상 가공과 위치 기준</h2>
+<p><strong>한 점의 조건 확인과 연속 MOF 실행을 서로 다른 시험으로 사용한다.</strong></p>
+<p>Manual 형상 가공은 선택한 Head와 형상·크기·반복·Laser 조건으로 경로를 만든다. 가공 기준은 Scanner 중심 기준과 현재 위치 기준을 구별한다. 현재 위치를 기준으로 선택했다면 실제 Position을 읽은 기준값에 Offset을 더한 목표가 되므로 같은 입력 Offset도 시작 위치에 따라 결과가 달라질 수 있다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[중심 기준 목표 = (0,0) + Offset
+현재 위치 기준 목표 = 현재 축 위치 + Offset]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>위치 기준 설명이다. 형상 내부 경로와 Shot·Laser 조건은 별도다.</em></p>
+<p>현재 형상 선택은 Cross, Circle, Rect, Grid, H-Line, V-Line이다. Direction은 CW/CCW를 구분한다. Grid는 가로·세로 선 수를 사용하며, 별도 Laser 동작은 TIME/COUNT와 Repeat Count·Repeat Delay를 사용한다. 형상 이동 경로와 고정 위치의 Laser 반복을 하나의 동작으로 읽지 않는다. 형상 가공 성공은 외부 Stage Encoder 동기와 다중 Head MOF 검증 완료를 뜻하지 않는다.</p>
+<blockquote><p><strong>표시된 Offset과 실제 목표</strong></p><p>현재 위치가 바뀐 뒤 이전에 계산한 목표 표시를 그대로 재사용하지 않는다. 실행 직전에 표시한 기준 위치·Offset·목표를 확인하고, 이동 완료와 형상 실행 완료를 분리한다.</p></blockquote>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>형상·조건</th><th>좌표와 경로 읽기</th><th>확인</th></tr><tr><td>Cross</td><td>중심에서 X/Y 두 선분</td><td>Shape Size 전체 길이와 교차 중심</td></tr><tr><td>H-Line / V-Line</td><td>각각 X방향 / Y방향 한 선</td><td>축방향과 Head 변환 구분</td></tr><tr><td>Rect / Circle</td><td>중심·크기·방향으로 폐경로</td><td>CW/CCW와 시작·종료 지연</td></tr><tr><td>Grid</td><td>가로·세로 선의 집합</td><td>선 수를 Cell 수로 읽지 않음</td></tr><tr><td>Laser TIME / COUNT</td><td>고정 위치 출력의 시간·Shot 조건</td><td>Repeat Count와 Repeat Delay 별도</td></tr></tbody></table>
+<p>교육 예로 중심 (1,2) mm와 Cross Size 0.4 mm이면 가로선 끝은 (0.8,2)/(1.2,2), 세로선 끝은 (1,1.8)/(1,2.2) mm다. 이 값은 기준 위치를 확정한 뒤의 경로 설명이다. 현재 위치 기준이면 기준점 자체가 달라지므로 동일 Offset만 비교하지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-23</ac:parameter></ac:structured-macro>
+<h2>4.23 가속·Ramp·Mark/Jump 조건을 읽기</h2>
+<p><strong>속도 숫자 하나로 가공 시간과 위치 안정성을 모두 설명할 수 없다.</strong></p>
+<p>생성기는 Scanner X/Y Ramp Rate, 가속 제한, Mark/Jump 관련 조건과 Task MotionUpdateRate·ExecuteNumLines를 사용한다. 축별 Ramp와 협조 이동 Ramp는 구분되며 두 축에 양의 값이 있으면 더 작은 값으로 협조 Ramp를 정하는 경로가 있다. 기본값을 장비 승인치로 복사하지 않는다.</p>
+<p>위치 명령이 맞아도 지연·Ramp·실제 피드백이 맞지 않으면 미세 위치 오차나 Tact 차이가 생길 수 있다. 조정 시에는 이동 전후 위치, 기준 도달 시각, Laser 시작·종료와 Review 편차를 함께 기록한다. 여러 조건을 한 번에 바꿔 원인별 효과를 잃지 않도록 한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>조건</th><th>영향</th><th>혼동 방지</th></tr><tr><td>MotionUpdateRate</td><td>명령·지연 시간 분해능과 관련</td><td>UI 갱신 주기 아님</td></tr><tr><td>Ramp/가속 제한</td><td>축의 이동 전환</td><td>Laser 에너지 설정 아님</td></tr><tr><td>Laser On/Off Delay</td><td>출력 주변 지연</td><td>Stage Wait와 별도</td></tr><tr><td>Process Settling</td><td>위치 도달 후 안정화 지연</td><td>입력과 생성 인수 단위 교차 확인</td></tr></tbody></table>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-24</ac:parameter></ac:structured-macro>
+<h2>4.24 주파수·Shot 수·MoveDelay 시간 계산</h2>
+<p><strong>생성 함수 이름보다 실제 명령의 시간 단위를 기준으로 검산한다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[LaserPeriod(µs) = 1000 / Frequency(kHz)
+ShotWindow의 MoveDelay 인수(ms) = (ShotCount+1) / Frequency(kHz)
+예: 50 kHz, ShotCount=10 → Period 20 µs, MoveDelay 0.22 ms]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>교육용 계산이다. MoveDelay는 ms 인수를 사용하며 메서드 이름에 Seconds가 있어도 초로 읽지 않는다. 실제 Pulse 수와 파형 합격은 별도 계측한다.</em></p>
+<p>Laser On/Off Delay는 현재 생성 경로에서 ms 값을 명령에 전달한다. 반면 PROCESS_SETTLING_TIME_MS는 중간 함수가 1000으로 나눈 값을 MoveDelay 인수로 넘긴다. 따라서 교육 예로 설정 10 ms는 생성 인수 0.010이 되며, 명령의 ms 해석에서는 0.010 ms다. 설정 명칭의 기대 시간과 실제 생성 경계가 일치하는지 확인이 필요하다.</p>
+<p>TaskTimeUnits를 Seconds로 설정했다고 MoveDelay 인수가 초가 되는 것은 아니다. 주파수나 Shot 수가 유효하지 않을 때 생성기에 대체 지연값이 있어도 올바른 가공 조건이 되었다는 뜻은 아니다. 생성된 Period·On/Off·Shot Window·Settling을 하나의 시간선으로 계산하고 실제 출력 시험 전 검토한다.</p>
+<p><ac:image ac:width="1400" ac:alt="한 Shot의 명령 시간 경계"><ri:attachment ri:filename="p04-shot-time.png"/></ac:image></p><p><em>ms와 µs를 같은 눈금으로 환산해 비교한다. 조건값은 교육용이며 실제 출력 파형은 아니다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-25</ac:parameter></ac:structured-macro>
+<h2>4.25 Head별 실행 파일·좌표 목록·Manifest</h2>
+<p><strong>실행 파일과 설명용 좌표 파일이 같은 준비 회차를 가리키는지 확인한다.</strong></p>
+<p>Build는 활성 Head별 실행 파일과 좌표 목록, 준비 결과 목록을 함께 만든다. 각 Head 파일은 축·Task·조건·Shot 순서와 MOF Ready RunId를 고정한다. 파일 이름만 같다고 같은 준비본이라고 판단하지 말고 Process·Recipe·생성 시각·Head·RunId를 함께 본다.</p>
+<p>기존 생성본을 다시 읽는 경로도 Head별 파일과 Ready RunId의 일치를 확인한다. 일부 Head만 다른 회차 파일로 바뀌면 같은 그룹 실행으로 다뤄서는 안 된다. 좌표 목록은 Design부터 최종 Scanner, 보정 성분·Mask/Chess·가공 여부를 추적하기 위한 자료다.</p>
+<ol><li><p><strong>이번 준비의 Recipe·기판·Head와 생성 개수를 맞춘다.</strong></p><p>선택한 Head와 실제 파일 대상이 동일하다.</p></li><li><p><strong>좌표 목록의 같은 Shot을 설계→Stage→GX/GY→Wait 순서로 비교한다.</strong></p><p>기여분과 제외 사유를 설명할 수 있다.</p></li><li><p><strong>파일 업로드 결과와 Controller 경로·Task를 확인한다.</strong></p><p>생성 성공과 업로드 성공, 실행 성공을 분리한다.</p></li></ol>
+<blockquote><p><strong>파일의 존재만으로 재사용하지 않기</strong></p><p>조건·보정본이 바뀐 뒤 오래된 파일을 직접 실행하면 현재 화면값과 달라질 수 있다. 새 준비 또는 재사용 검증이 확인된 파일만 이번 작업과 연결한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-26</ac:parameter></ac:structured-macro>
+<h2>4.26 일반 Program 실행의 Upload·Compile·Run</h2>
+<p><strong>Controller 파일과 Task 상태를 순서대로 확인하는 일반 실행 경로다.</strong></p>
+<p>일반 실행은 지정한 Controller 파일을 컴파일하고 대상 Task의 Program으로 실행한다. Idle 요구 경로는 Task가 실행 가능한 상태인지 확인한 뒤 시작한다. 파일 전송 오류, Compile 오류, Task Busy, Run 오류는 서로 다른 실패다.</p>
+<p><ac:image ac:width="1400" ac:alt="일반 실행"><ri:attachment ri:filename="p04-normal-run.png"/></ac:image></p><p><em>어떤 단계에서 실패했는지에 따라 다음 확인 대상이 달라진다.</em></p>
+<p>현재 컴파일 호출은 디버그 정보를 포함하는 옵션을 사용한다. 이 경로를 디버그 제거·역공학 불가·완전한 소스 보호로 설명하지 않는다. Compile 성공 역시 실제 축 준비나 Laser 출력 허가, 가공 품질의 성공을 뜻하지 않는다.</p>
+<blockquote><p><strong>Compile 실패의 대응</strong></p><p>오류 위치와 생성 조건을 보존하고 축 이름·호출 함수·Simulator/실기 분기를 확인한다. 현장에서 임의로 줄을 삭제해 통과시킨 파일과 원래 준비 모델을 같은 버전으로 취급하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-27</ac:parameter></ac:structured-macro>
+<h2>4.27 Buffered Queue 실행과 완료 판정</h2>
+<p><strong>명령 공급이 끝난 시각과 실제 작업이 끝난 시각을 구분한다.</strong></p>
+<p>Buffered 경로는 Task별 Command Queue를 만들고 Controller 파일의 명령을 Queue에 공급한다. Queue 용량과 한 번에 공급하는 행 수는 공급 조건이고 가공점 개수와 같은 의미가 아니다. 여러 Task를 그룹으로 시작한 경우 각 Queue의 상태를 함께 관리한다.</p>
+<p>실행 대기는 Task·Queue의 진행과 비워짐 상태를 확인한다. 공급 함수의 반환이나 파일 끝 도달만으로 전체 완료를 보고하지 않는다. 오류·취소가 발생하면 Task 중지와 Queue 종료를 시도하고, 실행 오류와 정리 오류를 함께 보존한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>상태</th><th>확인</th><th>잘못된 해석</th></tr><tr><td>Queue 생성</td><td>Task·용량</td><td>가공 준비 완료</td></tr><tr><td>명령 공급</td><td>파일·행·오류</td><td>모든 명령 실행 완료</td></tr><tr><td>완료 대기</td><td>각 Task/Queue의 실제 상태</td><td>한 Task만 끝나면 그룹 완료</td></tr><tr><td>정리</td><td>중지·Queue 종료·예외</td><td>오류가 사라졌으니 재실행 가능</td></tr></tbody></table>
+<blockquote><p><strong>일반과 Buffered의 차이</strong></p><p>일반 Program의 컴파일·실행 경로와 Queue 공급 경로를 동일한 호출로 설명하지 않는다. 중단 후에도 어떤 경로로 실행했는지 알아야 올바른 정리 상태를 확인할 수 있다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-28</ac:parameter></ac:structured-macro>
+<h2>4.28 MOF Ready RunId와 오래된 신호 방지</h2>
+<p><strong>이전 작업의 Ready를 이번 작업 준비 완료로 쓰지 않도록 한다.</strong></p>
+<p>생성기는 이번 준비의 RunId와 Task에 연결한 Global Integer 위치를 사용한다. 실행 초기에 Ready 값을 비우고, Scanner 중심화·AUX 조건·축 MotionDone 등의 준비가 끝난 뒤 이번 RunId를 게시한다. 단순한 1/0 신호보다 어느 회차의 준비인지 구분하는 방식이다.</p>
+<ol><li><p><strong>준비 결과의 RunId와 대상 Task를 확인한다.</strong></p><p>여러 Head가 같은 그룹 준비 회차를 가리킨다.</p></li><li><p><strong>업로드와 실행 후 각 대상의 Ready 게시를 확인한다.</strong></p><p>현재 RunId가 일치하며 오래된 Ready를 재사용하지 않는다.</p></li><li><p><strong>준비 확인 뒤 Stage 실행 경로를 진행한다.</strong></p><p>업로드 완료 메시지와 MOF 준비 확인을 혼동하지 않는다.</p></li></ol>
+<p>Ready를 게시한 뒤 Follow 진입에서 이미 Encoder 진행을 기다릴 수 있다. Task가 실행 중이라는 상태만으로 멈춤 결함이라고 판단하지 말고 준비값, 현재 AUX와 다음 임계값을 비교한다. Ready 불일치가 있으면 임의로 Global 값을 덮어써 우회하지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-29</ac:parameter></ac:structured-macro>
+<h2>4.29 시작 Follow와 큰 행 전환의 보간 이동</h2>
+<p><strong>첫 가공점 앞과 멀리 떨어진 행 사이의 Scanner 추종 명령을 이해한다.</strong></p>
+<p>시작 Follow는 첫 Encoder 목표를 이동거리로 바꾸고 Head 방향 변환을 적용한 뒤, 설정된 Jump Step 간격으로 중간 이동과 Encoder 대기를 만든다. 고정된 200 mm를 모든 작업에 강제하는 설명이 아니라 첫 Point와 설정값으로 만들어지는 경로다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[시작 추종 거리 = −첫 WaitCount / |EncoderScale|
+중간 위치 = 최종 추종 벡터 × 비율
+중간 Count = 첫 WaitCount × 같은 비율]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>각 중간 위치와 Count는 같은 비율로 연결한다. Step이 0에 가까우면 중간 생성이 생략될 수 있다.</em></p>
+<p>행 전환에서는 Head 변환으로 결정한 Follow 축을 보고 이전 점과 목표 점의 거리가 설정 Field 반폭을 넘을 때 중간 명령을 만든다. X/Y 위치와 Encoder 목표를 같은 비율로 보간한다. 이 전환은 가공 Pulse를 새로 생성하는 것이 아니라 다음 목표로 가는 동기 이동이다.</p>
+<blockquote><p><strong>큰 Jump의 해석</strong></p><p>Preview에서 선이 길어 보이는 현상, 실제 생성된 중간 명령, 장치 Field 허용은 별도로 본다. 중간 명령을 만든다는 사실만으로 장비의 모든 위치 제한과 충돌 검증이 끝난 것은 아니다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-30</ac:parameter></ac:structured-macro>
+<h2>4.30 행 시작 Pre-Approach와 Field 제한</h2>
+<p><strong>첫 점으로 진입하는 방향을 실제 가공축과 연결한다.</strong></p>
+<p>SCAN_LINE_PRE_APPROACH_USE와 거리가 켜져 있으면 같은 행의 첫 Shot 앞에 선행 이동을 만들 수 있다. 다음 Shot과의 차이로 가공축·방향을 판단하고, Head Field 반폭 안에서 선행 위치를 제한한다. XY Flip이 있으면 화면 X방향만 보고 진입축을 정하지 않는다.</p>
+<p>선행 위치는 첫 가공점 자체가 아니며 거리 제한에 걸리면 기대한 거리보다 작아질 수 있다. 설정 거리를 늘렸는데 첫 점의 위치는 그대로인 것이 정상일 수 있다. 목적은 진입 경로를 바꾸는 것이지 설계 Shot을 다시 배치하는 것이 아니다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>입력/상태</th><th>결과</th><th>확인</th></tr><tr><td>USE OFF 또는 거리≈0</td><td>선행 이동 없음</td><td>설정 우선순위</td></tr><tr><td>같은 행 첫 점</td><td>가공축·방향을 정해 선행 이동</td><td>다음 점과 축 변화</td></tr><tr><td>Field 경계 근처</td><td>선행 위치 제한 가능</td><td>설정 거리와 실제 생성값</td></tr><tr><td>Simulator</td><td>실기와 다른 경로 분기 가능</td><td>실기 성능으로 확대 금지</td></tr></tbody></table>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-31</ac:parameter></ac:structured-macro>
+<h2>4.31 Automation1 Simulator와 장비 실행의 차이</h2>
+<p><strong>계산·명령 시험과 실제 출력 승인을 분리한다.</strong></p>
+<p>Simulator 모드의 생성 파일은 Scanner 이동을 중심으로 구성되고 실기 전용 Laser·AUX 설정과 실제 가공 출력이 생략되거나 다른 대기 방식으로 대체된다. 같은 Recipe라도 실기 Script와 완전히 같은 함수 집합을 실행하는 것은 아니다.</p>
+<p>Simulator에서 성공하면 좌표 생성, 매핑·파일 구조·Task 연계의 일부를 확인할 수 있다. 외부 Stage Encoder의 실제 분해능·방향, Beam·Shutter·장치 인터락, 실제 Pulse 수와 가공 정밀도는 이 성공으로 판정하지 않는다. Simulator 전용 대기와 실제 AUX 임계값을 서로 바꿔 읽지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="모의 실행과 장비 실행"><ri:attachment ri:filename="p04-simulator-boundary.png"/></ac:image></p><p><em>두 모드가 확인하는 범위와 다음 시험의 입력을 분리한다.</em></p>
+<blockquote><p><strong>성공 이력의 범위</strong></p><p>모의 완료를 장비 검증 완료로 라벨만 바꾸지 않는다. 어떤 모드·대상·입력·출력 상태에서 관찰한 결과인지 보존한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-32</ac:parameter></ac:structured-macro>
+<h2>4.32 Manual MOF의 선택·준비·Stage 이동</h2>
+<p><strong>수동 MOF도 선택한 Head의 준비와 Stage 실행을 연결한 공정이다.</strong></p>
+<p>Manual MOF 화면의 Head Assignment / Glass Preview에서 사용 대상과 담당 영역을 본다. 선택한 Head, 현재 Recipe와 Shift가 실행 준비에 들어간다. 현재 실행 확인 문구는 Task 준비 뒤 현재 Stage Y 위치에서 Glass Size Y만큼 설정 방향으로 이동하는 동작을 설명한다. 과거 고정 물류 시나리오를 그대로 대입하지 않는다.</p>
+<ol><li><p><strong>현재 선택 Recipe, Head 선택과 담당 점·Shift를 확인한다.</strong></p><p>준비할 대상과 사용 Head가 일치한다.</p></li><li><p><strong>MOF 실행을 요청하고 표시된 이동·대상 정보를 읽는다.</strong></p><p>충돌 작업·알람·장치 조건이 허용되지 않으면 시작되지 않는다.</p></li><li><p><strong>각 Task의 이번 Ready와 Stage 이동 상태를 확인한다.</strong></p><p>가공 준비와 실제 이동이 별도 단계로 진행된다.</p></li><li><p><strong>완료 또는 Stop 후 남은 Task·Stage·출력 상태를 확인한다.</strong></p><p>정리되지 않은 수동 MOF를 다른 수동 명령으로 덮지 않는다.</p></li></ol>
+<blockquote><p><strong>Head 클릭은 실행이 아니다</strong></p><p>담당 영역 선택과 Preview 조작은 가공 요청을 대신하지 않는다. 일부 Head만 선택한 경우 나머지 담당 점을 자동으로 대체 가공했다고 가정하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-33</ac:parameter></ac:structured-macro>
+<h2>4.33 Stage Ready 위치 이동 화면</h2>
+<p><strong>Scanner 수동 명령과 Stage 위치 이동은 다른 제어 대상이다.</strong></p>
+<p>Stage Y Status는 CURRENT POSITION (mm), CURRENT SPEED (mm/sec), SERVO ALARM CODE와 SERVO WARNING CODE를 구분해 표시한다. Setting Target과 Recipe Value는 목표·조건이 정해진 곳이며 Actual과 같은 뜻이 아니다. READY POSITION MOVE는 해당 목표로 이동하는 요청이고 STOP은 그 이동을 중지하는 요청이다.</p>
+<p><ac:image ac:width="1400" ac:alt="Stage Y Status · 화면 구성도"><ri:attachment ri:filename="p04-stage-ready-ui.png"/></ac:image></p><p><em>실제값과 목표값을 나란히 보고 요청 후 Busy와 완료를 확인한다. 화면 구성도이며 값은 예시다.</em></p>
+<p>이동이 되지 않으면 목표값만 반복 입력하지 말고 연결 상태·Busy·Servo Fault와 동작 차단 사유를 확인한다. Stage가 준비 위치에 있다는 사실만으로 Scanner Task·Laser·Review 준비까지 모두 끝났다고 판정하지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-34</ac:parameter></ac:structured-macro>
+<h2>4.34 Stop·오류 후 출력/Queue/추종 정리</h2>
+<p><strong>Stop 반환과 모든 장치의 실제 정리 완료는 같은 증거가 아니다.</strong></p>
+<p>정상 종료 Script는 Laser OFF, Encoder Scale 해제와 Scanner 중심 복귀를 수행하고 실행 경로에 따라 종료한다. 오류·취소가 중간에 발생하면 정상 종료 줄까지 도달했다고 가정할 수 없다. 호스트의 Task 중지와 Queue·출력 정리 결과를 별도로 확인한다.</p>
+<p>MOF Disable은 축 선택 후 별도 해제 Script를 준비해 Task 1에서 실행하는 경로가 있다. 이 작업도 대상 Controller·축을 확인하고 완료를 기다린다. 완료 확인이 취소된 경우 화면 메시지와 실제 Task 1 상태를 대조해야 하며 해제가 끝난 것으로 기록하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>상황</th><th>필수 구분</th><th>재개 전 확인</th></tr><tr><td>정상 완료</td><td>Script 끝의 정리와 품질 판정</td><td>최종 Task·출력·축 상태</td></tr><tr><td>오류·Stop</td><td>호출 반환과 장치 정리</td><td>남은 Task·Queue·Stage·추종</td></tr><tr><td>MOF Disable 취소</td><td>요청 실행과 완료 확인</td><td>Task 1·선택 축·해제 결과</td></tr><tr><td>정지 미확인</td><td>다른 명령으로 덮지 않음</td><td>원인과 중복 가공 구간</td></tr></tbody></table>
+<blockquote><p><strong>미완료 가공의 처리</strong></p><p>기판의 이미 가공한 구간과 미완료 구간을 보존한다. Task를 단순 Reset한 뒤 같은 전체 파일을 다시 돌리는 행동은 중복 가공 여부를 확인한 다음 판단한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-35</ac:parameter></ac:structured-macro>
+<h2>4.35 Default 기준 중심·추천·새 가공 검증</h2>
+<p><strong>기본 설치 보정의 변경과 기존 Hole의 재측정은 다른 확인이다.</strong></p>
+<p>Default 화면은 AK1·AK3 중앙 X, 현재 Stage Y/Review X와 Head별 목표 중심·실측 중심·현재 Default·추천 Default·증감을 나누어 보여준다. 측정 조건 설정에서 형상과 조건을 정한 뒤 선택 Head 가공, 선택 Head 측정 또는 USE Head 실행 경로를 사용한다.</p>
+<ol><li><p><strong>현재 Recipe·Head와 기준 위치, 측정 조건 설정을 확인한다.</strong></p><p>목표 중심과 현재 장치 위치가 구분된다.</p></li><li><p><strong>가공·측정을 수행한 뒤 추천 계산을 요청한다.</strong></p><p>현재값·추천값·증감·측정 성공 상태를 비교할 수 있다.</p></li><li><p><strong>적용 후 새 가공 검증을 수행한다.</strong></p><p>이미 만들어진 Hole이 움직였다는 해석 없이 새 출력의 오차를 검증한다.</p></li><li><p><strong>필요 시 이전값 복원을 사용하고 다시 준비한다.</strong></p><p>저장 이력과 실제 적용값이 일치한다.</p></li></ol>
+<p>현재 화면의 그림 중심과 실측 위치는 촬영 시의 실제 축 위치를 연결해 계산한다. 중앙에 보이는 점 하나만으로 모든 Beam의 Field 교정이나 스케일·회전 검증이 끝났다고 확장하지 않는다. 실패·Stop 상태의 추천값을 정상 최종값처럼 적용하지 않는다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-36</ac:parameter></ac:structured-macro>
+<h2>4.36 준비 사본과 보정본 변경 후 재준비</h2>
+<p><strong>파일을 바꾼 시점과 장비가 사용하는 값을 고정한 시점을 맞춘다.</strong></p>
+<p>준비 모델은 Recipe와 보정본의 사본이다. 이후 화면 편집이나 파일 저장이 기존 좌표·실행 파일을 즉시 바꾸지 않는다. 특히 실행 전에 현재 Review 보정본의 파일과 저장 시각이 준비 당시와 일치하는지 검사하는 경로가 있다.</p>
+<p>보정본이 교체·롤백되거나 준비 모델이 무효화되면 재준비가 필요하다. 이전 파일을 직접 선택해 실행하거나 일치 확인을 건너뛰어 문제를 해소한 것으로 취급하지 않는다. 재준비 뒤에는 새 좌표 목록과 Head 파일, Ready 회차가 함께 바뀌었는지 확인한다.</p>
+<p><ac:image ac:width="1400" ac:alt="사본 수명과 실행 유효성"><ri:attachment ri:filename="p04-frozen-model.png"/></ac:image></p><p><em>사본을 자동 수정하지 않는다는 원칙과 오래된 사본의 실행을 차단하는 검사를 함께 읽는다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-37</ac:parameter></ac:structured-macro>
+<h2>4.37 소수점·문자열·반복 Build 검산</h2>
+<p><strong>저장 정밀도와 내부 계산 정밀도를 같은 단계로 취급하지 않는다.</strong></p>
+<p>좌표와 보정은 계산 중 유한성·범위·중복을 검사하고 저장 또는 명령 문자열 생성에서 정해진 자릿수로 표현한다. Script 출력은 Scale의 표현 가능 정밀도를 검증한다. 최종 Align 보정과 Review 파일, UI 표시가 각각 사용하는 자릿수가 다를 수 있으므로 화면의 반올림 문자열을 원래 데이터로 다시 쓰지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>검산</th><th>입력</th><th>기대</th></tr><tr><td>동일 조건 반복</td><td>같은 Recipe·Setting·보정본</td><td>좌표·기여분이 반복 누적되지 않음</td></tr><tr><td>변환 왕복</td><td>Design→Scanner→Design</td><td>허용 반올림 안에서 원값 회복</td></tr><tr><td>단위 왕복</td><td>µm→mm 파일→µm</td><td>저장 자릿수에 맞는 값</td></tr><tr><td>계획·파일 대응</td><td>같은 Shot 식별자</td><td>GX/GY·Wait·가공여부 일치</td></tr></tbody></table>
+<blockquote><p><strong>불일치를 0으로 채우지 않기</strong></p><p>NaN·무한대·파싱 실패·누락 좌표는 실제 오차 0과 다르다. 오류 입력을 0으로 저장해 계산을 통과시키면 기준을 잃는다. 어떤 필드와 단계에서 거부됐는지 보존한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p04-38</ac:parameter></ac:structured-macro>
+<h2>4.38 좌표·MOF 증상별 초동 판단 사례</h2>
+<p><strong>값·시점·대상을 함께 확인하면 수정 범위를 좁힐 수 있다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>증상</th><th>먼저 비교할 값</th><th>판단·다음 확인</th></tr><tr><td>모든 점이 일정 이동</td><td>AK Margin·Head 중심·Default·활성 보정본</td><td>고정 기준과 동적 보정 동시 수정 금지</td></tr><tr><td>특정 Head만 반전</td><td>Head XY/X/Y Flip·저장 좌표계</td><td>Design/Scanner 변환 중복 확인</td></tr><tr><td>가공 시작 대기 미해제</td><td>현재 AUX·첫 Wait·Feedback Flip</td><td>방향·Scale·임계 부호 확인</td></tr><tr><td>수동과 자동 위치 다름</td><td>Shift·선택 Recipe·실행 사본</td><td>자동 Shift 정리 경계 확인</td></tr><tr><td>Mask점 표시가 남음</td><td>ShouldSkipLaser·Use·Sampling</td><td>표시와 이동·출력·검사 구분</td></tr><tr><td>이전 보정으로 준비됨</td><td>준비 시각·최신 보정본·무효화 상태</td><td>재준비 후 새 파일·RunId 확인</td></tr></tbody></table>
+<p>예를 들어 X 위치는 맞지만 MOF 시점만 일정하게 늦다면 먼저 Encoder 대기거리·부호·ShiftY와 시작 기준을 본다. 반대로 Count 도달은 정상인데 특정 Head의 X/Y가 바뀌었다면 축 교환·설정 매핑·저장 표식과 보정 기여분을 본다. 같은 증상을 모든 Offset에 공통 상수로 덮는 방식으로 대응하지 않는다.</p>
+<p>문제의 입력, 기대값, 실제 생성값, 실행 대상과 관찰 상태를 한 묶음으로 남긴다. 실제 Laser·모션 시험은 승인된 장비 절차에 따라 수행하며 문서의 교육 예제를 실기 조건으로 직접 복사하지 않는다. 해결 뒤에는 정상 경우뿐 아니라 중지·재준비·다중 Head 확대에서 같은 경계가 유지되는지 확인한다.</p>
+<h2>다른 기능 페이지</h2><p><ac:link><ri:page ri:content-title="2) PROCESS SW 개발"/><ac:plain-text-link-body><![CDATA[2) PROCESS SW 개발]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="01. 화면별 조작과 운전"/><ac:plain-text-link-body><![CDATA[01. 화면별 조작과 운전]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="02. Recipe·설정·PPID 관리"/><ac:plain-text-link-body><![CDATA[02. Recipe·설정·PPID 관리]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="04. Vision·검사·Review·보정"/><ac:plain-text-link-body><![CDATA[04. Vision·검사·Review·보정]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="05. 광학·Power·통신"/><ac:plain-text-link-body><![CDATA[05. 광학·Power·통신]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="06. Auto·Alarm·복구·개발 검증"/><ac:plain-text-link-body><![CDATA[06. Auto·Alarm·복구·개발 검증]]></ac:plain-text-link-body></ac:link></p></div>

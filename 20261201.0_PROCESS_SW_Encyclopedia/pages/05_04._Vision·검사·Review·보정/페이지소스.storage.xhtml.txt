@@ -1,0 +1,293 @@
+<div>
+<p><ac:link>
+      <ri:page ri:content-title="2) PROCESS SW 개발"/>
+      <ac:plain-text-link-body><![CDATA[상위: Process SW 개발]]></ac:plain-text-link-body>
+    </ac:link></p>
+<p>이 권은 측정 요청에서 원시 응답, 단위·방향 변환, 품질 판정, 보정 후보와 저장까지를 설명한다. Review RUN/RESULT, Correction의 SIMPLE·ROUGH·FINE, 표본 검사 결과와 수동 검사 작업영역은 서로 다른 기능이다. 각 영역의 실제 표시명과 현재 저장 경계를 구분하고, 원측정·작업 편차·최종 보정이 섞이지 않도록 조작과 계산을 연결한다. 도식과 수치는 교육용이며 실제 화면 캡처나 장비 검증 결과가 아니다.</p>
+<ac:structured-macro ac:name="toc" ac:schema-version="1"><ac:parameter ac:name="maxLevel">2</ac:parameter><ac:parameter ac:name="printable">true</ac:parameter></ac:structured-macro>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-01</ac:parameter></ac:structured-macro>
+<h2>5.01 Align·Review·수동 검사 작업영역의 역할</h2>
+<p><strong>검사 메뉴를 열기 전에 어떤 값과 적용 시점을 다루는지 구분한다.</strong></p>
+<p>Align·Distortion은 현재 기판의 기준점에서 위치별 변형을 계산해 가공 준비에 연결한다. Review는 가공 결과에서 오차와 판정을 얻고 다음 준비에 쓸 보정을 계산한다. 저장한 Review 보정으로 이미 가공한 Hole이 이동하는 것은 아니다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>작업영역</th><th>주요 대상</th><th>완료의 의미</th></tr><tr><td>Review RUN</td><td>검사 모드·Head·Beam·대상점</td><td>계획한 검사 수행과 결과</td></tr><tr><td>Review RESULT / 표본 결과</td><td>기록된 검사·편집·보정 미리보기</td><td>결과 저장과 보정 적용은 별도</td></tr><tr><td>SIMPLE/ROUGH/FINE</td><td>입력·대표점·열별 보정</td><td>선택한 적용 규칙의 후보·저장</td></tr><tr><td>INSPECTION / REVIEW VIEWER</td><td>현재 연결된 표본 검사·지도·결과 편집</td><td>결과 조회·재검사·보정 계산과 적용 분리</td></tr><tr><td>Align / Distortion</td><td>Base·LastLoad·AK/DK</td><td>현재 기판의 Align Offset 계산</td></tr></tbody></table>
+<p>일부 화면은 같은 기판과 결과를 보여도 단위와 허용 동작이 다르다. 공정이 실행 중이거나 다른 Correction·Review·Power 작업이 소유권을 가지고 있으면 새 장치 동작이 차단될 수 있다. 조회가 가능하다는 사실을 이동·촬영·보정 저장 허가로 읽지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="측정과 가공 적용 시점"><ri:attachment ri:filename="p05-time-boundary.png"/></ac:image></p><p><em>현재 기판의 Align과 다음 준비의 Review 보정을 다른 화살표로 읽는다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-02</ac:parameter></ac:structured-macro>
+<h2>5.02 Review RUN의 모드와 RESULT 구분</h2>
+<p><strong>현재 메뉴의 실제 모드 이름과 보이는 영역의 변화를 읽는다.</strong></p>
+<p>Review 작업영역은 RUN과 RESULT를 구분한다. RUN의 모드는 ALL SHOT, ONE SHOT, ONE LINE, BEAM INSPECTION, ROUGH, FINE이다. SIMPLE/ROUGH/FINE 연결 버튼은 Correction 기능으로 이동하는 경로이므로 같은 이름이 보이더라도 현재 작업영역과 실행 상태를 먼저 확인한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>모드</th><th>주요 선택</th><th>해석</th></tr><tr><td>ALL SHOT</td><td>Head·Beam과 유효 Shot</td><td>전체 계획과 제외점 구분</td></tr><tr><td>ONE SHOT</td><td>선택 Shot·Beam</td><td>한 대상의 이동·측정</td></tr><tr><td>ONE LINE</td><td>기준 Shot이 속한 줄</td><td>줄 계획과 개수 확인</td></tr><tr><td>BEAM INSPECTION</td><td>여러 Beam</td><td>Beam별 목표와 결과 연결</td></tr><tr><td>ROUGH</td><td>대표점·Head 또는 Head+Cell</td><td>대표값의 적용 범위</td></tr><tr><td>FINE</td><td>선정 Line·측정 방식</td><td>같은 X열의 Y 보간</td></tr></tbody></table>
+<p>모드를 바꾸면 Head 카드, Beam 선택 방식, Stage 상태, 마지막 측정과 실행 버튼의 표시 조건이 달라질 수 있다. 장치 실행 또는 정지 처리가 남아 있으면 이동·탭 전환이 잠길 수 있다. 버튼이 없거나 비활성일 때 다른 메뉴의 유사 버튼으로 같은 작업을 강행하지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="Review RUN · 화면 구성도"><ri:attachment ri:filename="p05-review-ui.png"/></ac:image></p><p><em>화면 구성도다. 모드에 따라 표시되는 영역이 달라지고 예시값은 실제 측정 기록이 아니다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-03</ac:parameter></ac:structured-macro>
+<h2>5.03 검사 계획·Head·Shot·Beam 식별</h2>
+<p><strong>수신 결과를 어느 물리적 대상의 값으로 연결할지 준비 단계에서 확정한다.</strong></p>
+<p>검사 계획은 가공과 같은 Recipe·Setting 좌표 조건으로 Head 배정과 Shot 위치를 만들고 Masking·CHESS 제외 사유를 연결한다. 그 위에서 검사 규칙과 선택 Beam을 적용한다. Point에는 Cell·Head·Shot·Beam·설계 위치·Review 이동 목표와 Use/Skip 상태가 연결된다.</p>
+<p>SHOT VIEW의 IN LIST는 검사 목록 포함, SELECTED는 현재 선택을 뜻한다. CHESS나 MASKING 표시가 있는 점을 선택했다고 그 점이 곧 유효 실행 대상이 되는 것은 아니다. Point ID와 Shot 이름은 결과 연결의 식별자이며 실제 촬영 좌표와 별도로 보존한다.</p>
+<ol><li><p><strong>현재 Recipe·Glass와 Head 사용 상태를 확인한다.</strong></p><p>다른 기판·조건의 결과를 이번 계획으로 받지 않는다.</p></li><li><p><strong>모드와 Beam을 정하고 계획 개수·제외 사유를 확인한다.</strong></p><p>선택 개수와 실제 유효 검사 개수를 구별할 수 있다.</p></li><li><p><strong>실행 후 결과의 Cell·Head·Shot·Beam을 계획과 맞춘다.</strong></p><p>부분 누락·중복·잘못된 Head 연결을 찾을 수 있다.</p></li></ol>
+<blockquote><p><strong>같은 좌표처럼 보이는 다른 대상</strong></p><p>여러 Beam이나 다른 회차의 결과가 겹쳐 보일 수 있다. 화면상의 거리만으로 같은 Point라고 합치지 말고 식별자와 회차를 함께 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-04</ac:parameter></ac:structured-macro>
+<h2>5.04 검사 목표 좌표와 Beam 선택</h2>
+<p><strong>Scanner 가공 위치를 Review 축 이동 목표로 그대로 복사하지 않는다.</strong></p>
+<p>Review 목표는 설계 위치에서 AK Margin과 Shift, 카메라 기준 위치, 선택 Beam의 배열 편차, Cell 회전과 Stage 진행 방향을 연결해 계산한다. 같은 Shot이라도 선택 Beam이 달라지면 촬영 목표가 달라질 수 있다. 화면 BEAM ASSIGN의 TARGET X/Y와 현재 이동 위치를 구분한다.</p>
+<p>가공 GX/GY에는 Stage 추종과 Head 축 변환이 포함된다. 반면 Review는 Review X와 Stage Y 등 촬영 축의 목표다. 두 좌표를 숫자가 일치해야 하는 한 종류의 위치로 비교하면 안 된다. 실제 이동 직전에 목표가 유한한지와 선택 대상이 현재 계획의 유효점인지 확인한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>값</th><th>쓰는 시점</th><th>구분</th></tr><tr><td>Design X/Y</td><td>기판 안의 위치</td><td>Cell 회전·배치 기준</td></tr><tr><td>Beam Offset</td><td>선택 광학 위치</td><td>가상 배열 중심과 실제 Beam</td></tr><tr><td>Review X / Stage Y</td><td>촬영 위치 이동</td><td>Scanner GX/GY 아님</td></tr><tr><td>Actual Position</td><td>촬영 시 실제 축 위치</td><td>목표값으로 대체하지 않음</td></tr></tbody></table>
+<blockquote><p><strong>현재 위치 검사</strong></p><p>이동 후 검사와 현재 위치에서 검사는 다른 조작이다. 이동을 생략한 현재 위치 검사는 목표점으로 도착했다는 보증을 만들지 않는다. 마지막 이동 대상과 현재 피드백을 함께 본다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-05</ac:parameter></ac:structured-macro>
+<h2>5.05 PtoP·Flying·IOF의 요청과 완료</h2>
+<p><strong>이동 방식·촬영 명령·결과 개수를 함께 확인한다.</strong></p>
+<p>PtoP는 대상별 위치 이동과 측정을 연결하고 Flying은 한 줄 또는 선정 구간의 이동과 촬영을 연계한다. IOF/Flying 관련 준비와 이동 완료, Vision 결과 수신은 별도 단계다. UI에서 검사 방식을 바꿔도 계획 대상과 결과 식별자를 계속 맞춰야 한다.</p>
+<p>Flying 준비 요청에는 검색 대상 목록과 허용한 한 줄 Hole 수가 연결된다. 이동 완료 응답의 개수와 수신 결과를 확인한다. 요청 접수나 준비 응답만으로 모든 Hole을 찾았다고 판단하지 않는다. 통신 Timeout과 측정 NG는 원인과 재시도 방법이 다르다.</p>
+<p><ac:image ac:width="1400" ac:alt="검사 요청의 상태 경계"><ri:attachment ri:filename="p05-vision-sequence.png"/></ac:image></p><p><em>이동 허가·완료와 측정 결과를 시간순으로 나누어 읽는다.</em></p>
+<blockquote><p><strong>실행 실패 뒤</strong></p><p>Stop 이후 남은 이동·촬영 상태와 어느 Point까지 결과가 확인됐는지를 보존한다. 이전 회차의 늦은 응답을 새 검사의 첫 결과로 채택하지 않도록 요청 식별과 현재 회차를 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-06</ac:parameter></ac:structured-macro>
+<h2>5.06 Vision 원시 좌표에서 mm 오차로 환산</h2>
+<p><strong>부호를 정하는 식과 배율을 곱하는 위치를 명확히 한다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[f = CameraResolution(mm/pixel) × nResolution
+RawErrorX(mm) = (TargetMarkX−HoleX) × f
+RawErrorY(mm) = (TargetMarkY−HoleY) × f]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>nResolution은 양수이고 카메라 해상도는 양의 유한한 값이어야 한다. 이 단계는 Vision Flip 전이며 Head 방향과 독립적이다.</em></p>
+<p>교육 예로 Target=(100,200), Hole=(103,198) pixel, 카메라 해상도 0.001 mm/pixel, nResolution=2이면 오차는 (−0.006,+0.004) mm다. 여기서 1000을 곱하면 (−6,+4) µm 표시가 된다. Target−Hole을 Hole−Target으로 바꿔 읽으면 보정 방향이 반대가 된다.</p>
+<p>Target/Hole 좌표와 환산값은 유한해야 한다. 해상도 누락·0·음수나 NaN을 정상 오차 0으로 바꿔 통과시키지 않는다. 이미 mm로 변환한 결과에 CameraResolution이나 nResolution을 다시 곱하지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="Pixel → mm → µm"><ri:attachment ri:filename="p05-unit-convert.png"/></ac:image></p><p><em>좌표 차이, mm 오차, µm 표시를 단계별로 비교한다. 수치는 교육용이다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-07</ac:parameter></ac:structured-macro>
+<h2>5.07 Vision Flip·Stage→Design·저장 단위</h2>
+<p><strong>측정 편차와 저장 보정의 Y방향을 한 번만 변환한다.</strong></p>
+<p>Vision Flip은 필요하면 XY를 교환한 뒤 X/Y 반전을 수행한다. 그 결과는 Stage 기준 증분이다. 현재 측정 보정 저장 경계는 Stage Y를 진행 부호로 나눠 DESIGN으로 만든다. 수동 검사 작업영역은 이를 µm로 표시하고 Review Offset 파일은 mm로 저장한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[StageError = VisionFlip(RawError)
+DesignDelta(mm) = (StageErrorX, StageErrorY / s)
+ManualDelta(µm) = DesignDelta × 1000
+CSV(mm) = ManualValue(µm) / 1000]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>s는 StageScanDirectionY다. 저장한 DESIGN을 실행할 때만 Head 변환과 적용 Scale이 다시 연결된다.</em></p>
+<p>앞 예의 (−0.006,+0.004) mm에 X Flip만 켜면 Stage 증분은 (+0.006,+0.004) mm다. s=−1이면 저장 DESIGN 증분은 (+0.006,−0.004) mm가 된다. 이 값을 실행에서 T(dx,dy×s)로 변환하면 진행 방향이 복원된다. 예시는 순서를 설명하며 Head 설정 추천이 아니다.</p>
+<blockquote><p><strong>기존 보정 B와 증분</strong></p><p>이 변환은 새 측정 증분에 적용한다. 이미 저장된 절대 B나 원측정 패킷을 다시 뒤집는 동작이 아니다. VISION_FLIP_CONVERT로 저장된 필드는 이미 Flip을 지났으므로 재입력 시 같은 Flip을 또 적용하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-08</ac:parameter></ac:structured-macro>
+<h2>5.08 측정 성공·오차 0·Tolerance NG·미측정</h2>
+<p><strong>숫자와 상태를 동시에 읽어 잘못된 자동 보정을 막는다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>상태</th><th>의미</th><th>보정 판단</th></tr><tr><td>오차 0, 정상 검출</td><td>목표와 일치하는 유효 측정일 수 있음</td><td>실제 0으로 보존</td></tr><tr><td>Vision Find 실패</td><td>위치 검출에 실패</td><td>정상 0으로 대체 금지</td></tr><tr><td>X/Y Tolerance NG</td><td>값은 있지만 허용 범위 초과</td><td>NG 이유와 재검사 필요</td></tr><tr><td>UNMEASURED / WAIT</td><td>결과가 아직 없음</td><td>빈 값·상태 유지</td></tr><tr><td>ERROR / 취소·중지</td><td>검사 완료가 확인되지 않음</td><td>부분 결과와 남은 작업 구분</td></tr></tbody></table>
+<p>품질 판정은 변환된 오차의 X/Y 절댓값과 각 Tolerance를 비교한다. 한 축만 초과한 경우와 양축 초과, 검출 실패를 분리해 결과에 남긴다. 검사가 끝난 Completed와 측정 대상 전체 OK는 같은 상태가 아니다.</p>
+<p><ac:image ac:width="1400" ac:alt="정상 0과 측정 실패"><ri:attachment ri:filename="p05-zero-failure.png"/></ac:image></p><p><em>왼쪽 정상 0은 측정값이고 오른쪽 빈 상태는 값이 없는 상황이다. 같은 숫자로 채우지 않는다.</em></p>
+<blockquote><p><strong>그림의 회색점</strong></p><p>회색 표시가 실제 오차 0이라는 뜻은 아니다. 초기화·미측정·제외와 같은 상태일 수 있으므로 Point 상세의 Judge·Source·원측정과 함께 본다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-09</ac:parameter></ac:structured-macro>
+<h2>5.09 Review Level·색상·품질 판정의 차이</h2>
+<p><strong>색 등급은 오차 크기의 표현이며 장치 동작이나 품질 판정을 대신하지 않는다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[LevelMetric = max(|ErrorX|, |ErrorY|)
+Metric≤L1 → Level1
+L1<Metric≤L2 → Level2
+L2<Metric≤L3 → Level3
+L3<Metric → Level4]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>일반 Review Level은 X/Y 중 큰 절댓값 기준이며 +/−를 같은 크기로 분류한다.</em></p>
+<p>Setting의 REVIEW_LEVEL1_MAX, LEVEL2_MAX, LEVEL3_MAX는 mm의 양의 유한한 값이고 L1&lt;L2&lt;L3 순서가 필요하다. 색상은 #RRGGBB 형식으로 관리된다. 기본 0.010/0.020/0.030 mm가 존재하더라도 현장 현재값과 동일하다고 가정하지 않는다.</p>
+<p>예를 들어 X=−0.012, Y=+0.005 mm이면 크기는 0.012 mm다. Level과 Tolerance 판정은 다른 설정이므로 Level2라고 자동 OK가 되거나 Level4라고 새 보정을 무조건 차단하는 설명으로 합치지 않는다. 수동 검사 지도의 저장 Offset Level과 측정 편차 Level도 서로 다른 값을 분류할 수 있다.</p>
+<blockquote><p><strong>보기 설정 변경</strong></p><p>Level 범위나 색을 바꾸는 조회 동작이 원측정·Judge·보정 CSV를 수정하는 것은 아니다. 저장 보정과 측정 편차 중 어느 보기를 분류하는지 먼저 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-10</ac:parameter></ac:structured-macro>
+<h2>5.10 Align Base·Load Data·AK/DK 선택</h2>
+<p><strong>기준값을 바꾸는 동작과 현재 측정값을 읽는 동작을 구분한다.</strong></p>
+<p>Align / Distortion 화면은 CURRENT RECIPE, Base Data와 Action, GLASS PREVIEW를 나눈다. Base Init·Base Edit·Load to Base·Refresh는 기준 데이터 작업이고 Load Data는 현재 Vision 값을 읽는 작업이다. BaseX/Y, LastLoadX/Y, Base−Load X/Y를 같은 자료로 취급하지 않는다.</p>
+<ol><li><p><strong>현재 Recipe와 Base 데이터를 확인하고 필요한 경우 Base Edit를 사용한다.</strong></p><p>기준값 변경 범위가 분명하고 현재 Load 값과 구분된다.</p></li><li><p><strong>DK Select에서 사용할 좌우 쌍을 고른다.</strong></p><p>각 Y행은 좌우 두 Key로 구성된다.</p></li><li><p><strong>Load Data 후 Base−Load와 위치를 비교한다.</strong></p><p>누락·비유한 값·잘못된 행 배치를 찾는다.</p></li><li><p><strong>Offset Apply 또는 Offset Init의 의미와 대상값을 확인한다.</strong></p><p>계산 후보·저장값·초기화를 구분한다.</p></li></ol>
+<p>AK는 상단 AK1/AK3와 하단 AK2/AK4를 이룬다. DK는 선택한 중간 행의 좌우 쌍이다. &#x27;6 DK&#x27;와 &#x27;4 AK+6 DK 총 10 Key&#x27;는 다른 범위를 세는 말일 수 있다. Key 총수만으로 알고리즘을 바꾸지 말고 실제 선택 행과 위치를 본다.</p>
+<p><ac:image ac:width="1400" ac:alt="Align / Distortion · 화면 구성도"><ri:attachment ri:filename="p05-align-ui.png"/></ac:image></p><p><em>현재 화면의 Base와 Load·Offset 작업을 분리한 구성도다. 실제 장치 화면 캡처가 아니다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-11</ac:parameter></ac:structured-macro>
+<h2>5.11 Distortion의 행별 X선형·Y라그랑주</h2>
+<p><strong>보정 성분 X/Y와 공간 보간 방향 X/Y를 혼동하지 않는다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[같은 행의 t=(공간X−LeftX)/(RightX−LeftX)
+RowCorrection = LeftCorrection + t×(RightCorrection−LeftCorrection)
+각 행에서 같은 공간X의 값을 구한 뒤 공간Y로 Lagrange 가중합
+ΔX와 ΔY 두 성분 모두 같은 공간 계산 사용]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>같은 Y행의 좌우 Key는 X가 달라야 한다. 선택 중간 행은 상·하 AK 사이에 있어야 한다.</em></p>
+<p>현재 계산은 각 행의 좌우 위치가 서로 달라도 그 행의 실제 X폭으로 선형 계산한다. 이어 모든 선택 행을 사용하는 정규화 Y 라그랑주로 값을 구한다. 인접 두 행만 직선으로 잇는 방식이나 격자 전체 2D Affine 하나로 설명하지 않는다.</p>
+<p>교육 예로 한 행의 좌우 공간 X가 0/100 mm이고 ΔX가 0/20 µm라면 공간 X=25 mm의 행 값은 5 µm다. 각 행에서 이 값을 먼저 만든 뒤 그 행들의 Y위치를 사용한다. 보간 범위 안 여부는 상·하와 행 사이의 좌우 경계로 확인하며 범위 밖 점은 평가를 거부한다.</p>
+<p><ac:image ac:width="1400" ac:alt="왼쪽의 좌우 Key에서 같은 공간 X의 값을 구한 뒤, 오른쪽에서 공간 Y와 보정량의 관계를 읽는다."><ri:attachment ri:filename="p05-distortion-twoaxis.png"/></ac:image></p><p><em>왼쪽의 좌우 Key에서 같은 공간 X의 값을 구한 뒤, 오른쪽에서 공간 Y와 보정량의 관계를 읽는다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-12</ac:parameter></ac:structured-macro>
+<h2>5.12 Align 허용오차·초과 Shot·Wapage</h2>
+<p><strong>기준값 로드와 허용 범위 설정, 실제 보정 적용을 별도로 확인한다.</strong></p>
+<p>Align Offset Tolerance는 Setting의 COMMON·ALIGN에서 관리한다. 현재 파서는 0~100000 mm 범위의 유한값을 받아 정해진 보정 자릿수로 정리한다. 이 넓은 입력 범위가 공정 품질에 적합한 허용치를 추천하는 것은 아니다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[Shot 초과 = |OffsetX|>Tolerance OR |OffsetY|>Tolerance
+한 축이 초과하면 그 Shot 전체를 초과 대상으로 분류]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>X축만 빼고 Y축을 몰래 적용하는 방식으로 읽지 않는다. 적용 가능점과 초과점·원래 계산값을 구분해 확인한다.</em></p>
+<p>화면의 Wapage 영역은 Vision (pixel), Base (pixel), Range 현재 (pixel), Range Setting (pixel)을 보여주며 Load, Vision → Wapage Set, Range Set 동작을 분리한다. 이것은 mm 보정의 최종 적용과 같은 기능이 아니다. Pixel 기준값을 mm 허용오차에 직접 대입하지 않는다.</p>
+<blockquote><p><strong>부분 적용과 자동 흐름</strong></p><p>초과값 확인과 적용 정책은 수동 화면·자동 흐름의 실제 결과 메시지를 따른다. 경고를 닫았다는 사실이나 일부 Shot이 적용 가능하다는 정보만으로 전체 보정 저장을 성공 처리하지 않는다. Current Offset View에서 실제 저장 결과를 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-13</ac:parameter></ac:structured-macro>
+<h2>5.13 Default 측정의 DOE·형상·기준 계약</h2>
+<p><strong>Default 검사에서만 적용하는 DOE 사용 여부와 광학 복제의 의미를 이해한다.</strong></p>
+<p>Default 측정 조건은 Shot 또는 Cross 형상과 DOE 격자 한 변 1/4를 구분한다. Hxx_DOE_EXIST가 OFF이면 이 Default 측정의 대상은 중앙 1점으로 바뀐다. DOE ON이면 선택한 격자 전체 슬롯을 검사한다. 이 설정으로 일반 가공·Review의 선택 Beam을 임의로 바꾸지 않는다.</p>
+<p>Cross는 Scanner가 중심 십자 하나를 그리고 DOE가 광학적으로 각 위치에 복제한다. 16 Beam 각각을 별도 Scanner 축 좌표로 이동해 16개 십자를 그리는 뜻이 아니다. Shot은 일반 단일 마크 명령, Cross는 설정 마크 단일 검사를 사용하는 계약도 구분한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>조건</th><th>가공·검사</th><th>확인</th></tr><tr><td>DOE OFF</td><td>중앙 형상·1점</td><td>DOE ON의 16점 완전성 요구와 다름</td></tr><tr><td>DOE ON, 한 변 4</td><td>4×4 전체 슬롯</td><td>중복·누락 없이 1~16</td></tr><tr><td>Cross</td><td>중심 십자·설정 마크 검사</td><td>Cross 전체 길이·Field</td></tr><tr><td>Shot</td><td>Head Shot Count·단일 마크 검사</td><td>출력 조건·가공 회차</td></tr></tbody></table>
+<blockquote><p><strong>현재 화면 조작</strong></p><p>측정 조건 설정 → 선택 Head 가공/측정 또는 USE Head 실행 → 추천 계산 → 적용 → 새 가공 검증 순서의 상태를 구별한다. STOP이나 실패가 있으면 유효한 전체 대상 결과가 갖춰졌는지 다시 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-14</ac:parameter></ac:structured-macro>
+<h2>5.14 Default 실측 중심·Fit·추천식 검산</h2>
+<p><strong>카메라가 도착한 실제 위치와 Target−Hole 오차로 중심을 계산한다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[BoardCenterX=(AK1 ReviewX+AK3 ReviewX)/2
+Head 목표 X=BoardCenterX+(Head−4.5)×HeadGapX
+실측 중심 X=mean(EncoderX−CorrectionX)
+실측 중심 Y=mean(EncoderY−s×CorrectionY)
+중심 오차 X=실측X−목표X, Y=(실측Y−목표Y)/s
+추천 Default=현재 Default−중심 오차]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>현재 CENTER 경로의 기준이다. 이전 Head 실측값을 다음 Head의 전역 기준으로 삼지 않는다. 교육식이며 실제 값은 측정 세션의 기준을 사용한다.</em></p>
+<p>완전한 16 Beam 배열에서는 순서에 관계없이 각 실제 도착 위치와 수신 오차를 연결한 평균이 가상 중심을 만든다. Fit은 배열 Pitch·각도와 잔차가 Recipe Review 허용오차 안인지 확인한다. 단순히 평균이 맞는다는 이유로 잘못된 Beam 번호·회전·누락 점을 통과시키지 않는다.</p>
+<p>추천은 대상 USE Head 전체의 유효 측정이 갖춰져야 한다. 계산한 Default는 정해진 자릿수로 저장하고 ±100 mm 범위를 벗어나면 거부한다. 예로 현재 Default X=0.10000 mm, 중심 오차 +0.01200 mm면 추천은 0.08800 mm다. 적용 후 새로 가공한 결과를 측정해야 실제 보정 반영을 확인할 수 있다.</p>
+<blockquote><p><strong>새 가공 검증</strong></p><p>기존 Hole을 다시 측정해도 이미 가공된 위치는 바뀌지 않는다. 적용한 기준으로 새 가공을 수행하고 Test 회차·출력 조건·측정 모드를 맞춰 비교한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-15</ac:parameter></ac:structured-macro>
+<h2>5.15 SIMPLE·ROUGH의 입력과 적용 범위</h2>
+<p><strong>직접 입력한 보정과 대표점 측정으로 확장한 보정을 구분한다.</strong></p>
+<p>SIMPLE/ROUGH 화면에는 HEAD와 HEAD + CELL 범위가 있다. Target, Recv Target − Hole, Vision Flip Convert, Current Offset 또는 Current/Input 값을 비교한다. 화면의 mm 입력값을 µm 작업영역과 같은 숫자로 복사하지 않는다.</p>
+<ol><li><p><strong>현재 Recipe와 Head 또는 Head+Cell 범위를 선택한다.</strong></p><p>적용 집합과 대표점이 분명하다.</p></li><li><p><strong>입력 또는 Review Start로 유효한 편차를 얻는다.</strong></p><p>Raw·변환값·현재 보정이 구분된다.</p></li><li><p><strong>필요 시 NG RETRY 또는 Review Stop 상태를 확인한다.</strong></p><p>실패와 미측정이 정상값으로 섞이지 않는다.</p></li><li><p><strong>OFFSET APPLY 후 CUR REVIEW OFFSET VIEW로 확인한다.</strong></p><p>실제 저장본과 적용 범위가 기대와 같다.</p></li></ol>
+<p>Rough 대표 선정은 선택한 기준 줄과 유효점 규칙을 사용한다. 언제나 맨 위 Cell의 첫 Hole 하나를 모든 Head에 쓰는 고정 규칙으로 읽지 않는다. Head 전체와 특정 Head–Cell을 함께 적용하면 중복될 수 있으므로 범위와 기존값을 먼저 확인한다.</p>
+<p><ac:image ac:width="1400" ac:alt="Rough 범위"><ri:attachment ri:filename="p05-rough-scope.png"/></ac:image></p><p><em>같은 Head가 여러 Cell을 담당하는 경우와 한 Cell·Head 조합만 선택한 경우의 적용 범위를 비교한다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-16</ac:parameter></ac:structured-macro>
+<h2>5.16 현재 INSPECTION의 FINE 조건과 실행</h2>
+<p><strong>선정 Line·Beam·실제 측정 결과가 같은 보간 기준점을 구성해야 한다.</strong></p>
+<p>CORRECTION → REVIEW → INSPECTION에서 검사방식을 FINE으로 선택하면 LINE의 1·3·5·7을 선택한다. METHOD는 PtoP 또는 FLYING이며 BEAM과 대상 HEAD를 함께 확인한다. 같은 화면의 CELL/HEAD 보기와 INSPECTION 필터는 결과를 보는 기준이므로 검사 조건 자체와 구분한다.</p>
+<ol><li><p><strong>FINE·HEAD·LINE·METHOD·BEAM을 선택하고 GLASS PREVIEW와 대상점을 확인한다.</strong></p><p>현재 조건으로 선정한 검사점이 표시된다.</p></li><li><p><strong>REVIEW START를 누르고 실행 상태·검사 결과를 확인한다.</strong></p><p>선정 Line의 실제 측정값과 판정이 모인다.</p></li><li><p><strong>중단이 필요하면 REVIEW STOP을 누르고 완료·미완료 결과를 구분한다.</strong></p><p>요청 접수와 실제 종료를 혼동하지 않는다.</p></li><li><p><strong>완료 결과에서 OFFSET 계산을 실행하고 갱신/누적 미리보기를 비교한다.</strong></p><p>측정된 기준점과 계산된 미측정점, 저장할 최종값을 구분한다.</p></li></ol>
+<p>세 줄은 점 세 개가 아니라 각 Cell 안에서 나누어 선정한 검사 줄이다. Masking/CHESS 제외 여부와 각 X열의 유효 기준점을 확인한다. Line 수를 늘렸다고 모든 X열에 같은 개수의 유효 기준점이 생긴다고 가정하지 않는다. 계산 취소는 저장된 Offset 롤백과 다르다.</p>
+<blockquote><p><strong>FINE 명칭과 실제 계산</strong></p><p>현재 계산은 동일 Cell·X열에서 Y 방향 Lagrange 보간을 사용한다. 화면 도움말에 선형 보정이라는 표현이 있더라도 단순히 인접 두 줄을 직선으로 잇는 계산으로 해석하지 않는다. 별도 FINE 전용 화면의 존재를 현재 탭에 노출된 기능으로 확대하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-17</ac:parameter></ac:structured-macro>
+<h2>5.17 Fine 라그랑주·경계·수치 예제</h2>
+<p><strong>구간 선형과 다른 현재 계산을 재현할 수 있어야 한다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[열 Key=(CellNo, round(DesignX,6))
+Lᵢ(Y)=Πⱼ≠ᵢ (Y−Yⱼ)/(Yᵢ−Yⱼ)
+ΔX(Y)=Σ Lᵢ(Y)ΔXᵢ, ΔY(Y)=Σ Lᵢ(Y)ΔYᵢ
+실제 계산은 Y범위를 정규화해 같은 가중합을 수행]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>입력 편차는 호출자가 완료한 좌표 변환과 단위를 유지한다. 공통 보간기는 장치 변환을 다시 하지 않는다.</em></p>
+<p>한 기준점이면 그 열에 같은 값, 두 점이면 직선, 세 점이면 최대 2차식이다. 정확한 기준 Y에선 해당 측정값을 반환한다. 교육 예로 Y=0/50/100 mm의 보정이 0/20/0 µm이면 Y=25 mm에서 라그랑주는 15 µm, 구간 선형은 10 µm다. 세 줄 검사를 곧 선형 보정이라고 부르지 않는다.</p>
+<p>같은 열의 중복 Y, 비유한 좌표·오차, 빈 측정 또는 적용 대상이 없는 경우는 거부된다. 기준점이 없는 열은 다른 X열에서 값을 가져와 채우지 않고 기존값을 유지한다. 현재 보간 함수는 끝값 고정을 일반 규칙으로 추가하지 않으므로 선정 범위와 끝의 결과를 확인한다.</p>
+<p><ac:image ac:width="1400" ac:alt="파란 측정점과 곡선·직선의 중간값을 비교한다. 설계 Y는 mm, 보정량은 µm의 교육 예시다."><ri:attachment ri:filename="p05-fine-plot.png"/></ac:image></p><p><em>파란 측정점과 곡선·직선의 중간값을 비교한다. 설계 Y는 mm, 보정량은 µm의 교육 예시다.</em></p>
+<blockquote><p><strong>일반 2D 교정과 구분</strong></p><p>Fine은 같은 Cell·X열 안에서 Y에 따른 두 보정 성분을 구한다. 전체 기판의 임의 Affine이나 X방향 보간까지 수행하는 기능으로 확대하지 않는다.</p></blockquote>
+<blockquote><p><strong>결과 투영의 선형과 Offset 계산의 라그랑주</strong></p><p>별도 결과 확장 경로는 Head와 설계 X를 묶어 인접 Y의 선형값을 채우고 양 끝값을 유지한다. 반면 현재 INSPECTION의 OFFSET 계산에서 FINE을 선택한 경우와 자동 Fine 보정은 Cell·X열별 Lagrange를 사용한다. 결과를 채우는 경로와 저장 보정을 계산하는 경로를 동일한 수식으로 설명하지 않는다.</p></blockquote>
+<p><ac:image ac:width="1400" ac:alt="Fine이 같은 Cell·X열 안에서 계산되는 범위"><ri:attachment ri:filename="p05-fine-column-scope.png"/></ac:image></p><p><em>같은 Cell의 각 설계 X열을 따로 계산한다. 파란 점은 측정 기준점, 초록 표시는 열 안의 Y 보간 대상, 회색은 측정 기준점이 없는 열의 기존값이다. 실제 결과 파일 모드의 전체 유효 OK 조건은 본문에서 따로 확인한다.</em></p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-18</ac:parameter></ac:structured-macro>
+<h2>5.18 자동 Fine 저장·전체 OK·0선 후속</h2>
+<p><strong>검사 종료 메시지와 보정 저장 성공을 분리한다.</strong></p>
+<p>자동 보정은 정상 Completed, 결과 파일 저장 성공과 실제 측정 집합의 유효성을 확인한다. NG가 하나라도 있으면 새 보정 전체를 적용하지 않고 기존 Review Offset을 유지한다. 모든 결과가 OK이면 Fine 증분을 계산하고 Stage→Design 변환 후 기존 DESIGN 기준값에 누적한다.</p>
+<p>0선 FollowUp은 진단 검사이므로 전체 OK여도 결과만 저장하고 기존 Review 보정은 유지한다. 이 경로는 보정 파일을 읽어 새 보정량을 만드는 일반 AUTO 저장과 구분된다. 결과 저장 완료가 &#x27;보정 갱신 완료&#x27;라는 뜻이 아니다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[일반 AUTO: 새 DesignOffset = 기존값을 Design으로 맞춘 B + StageToDesign(FineDelta)
+저장은 읽은 기준 보정본이 그대로인지 확인하고 동일 원본 중복 적용을 차단
+0선 후속: 검사 결과 저장, 기존 보정 유지]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>기존 파일의 좌표계 표식, 현재 Recipe, 기준 보정본과 결과 회차가 일치해야 한다.</em></p>
+<blockquote><p><strong>동시 변경과 재준비</strong></p><p>계산 중 다른 작업이 보정본을 바꾸면 이전 기준으로 덮어쓰지 않도록 검사한다. 저장한 뒤 이미 준비한 공정 사본은 자동 갱신으로 간주하지 말고 보정본 일치 검사와 재준비 요구를 확인한다.</p></blockquote>
+<p>자동 Fine의 검사 기준은 Beam 11로 계획된다. 수동 INSPECTION에서 선택한 Beam 번호가 자동 Fine에 그대로 넘어가는 구조로 읽지 않는다. 자동 검사 계획의 실제 Beam 번호와 분기 배열, 좌표 조건을 함께 확인한다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-19</ac:parameter></ac:structured-macro>
+<h2>5.19 표본 검사 결과 화면과 FILE SELECT</h2>
+<p><strong>현재 결과, 마지막 결과, 파일에서 연 결과의 문맥을 구분한다.</strong></p>
+<p>표본 검사 화면은 GLASS PREVIEW와 INSPECTION 조건, 파일 이름·검사 결과·현재 REVIEW OFFSET을 함께 제공한다. FILE SELECT는 기록된 결과를 고르고 LAST RESULT는 최근 결과를 여는 동작이다. 파일 이름이 보인다는 사실만으로 현재 Recipe·Run과 사용할 수 있는 결과가 일치했다고 판단하지 않는다.</p>
+<p>검사 결과 브라우저는 현재 결과로 돌아가기, CSV 직접 선택, 취소, 열기를 구분한다. 결과는 Recipe·Run·검사 Mode·Beam과 Shot별 Judge/X/Y로 연결된다. 파일에서 읽은 수정값을 새 카메라 원측정으로 만들지 않는다.</p>
+<ol><li><p><strong>현재 Recipe와 검사 방식·Head·Line·Beam 조건을 확인한다.</strong></p><p>검사 계획과 파일 문맥의 비교 기준이 정해진다.</p></li><li><p><strong>FILE SELECT 또는 LAST RESULT로 결과를 연다.</strong></p><p>파일 이름·검사 요약·상태가 표시된다.</p></li><li><p><strong>필요한 결과와 현재 REVIEW OFFSET 보기를 구분한다.</strong></p><p>측정 편차와 저장 최종 보정을 같은 값으로 읽지 않는다.</p></li></ol>
+<blockquote><p><strong>결과 열기와 장치 재검사</strong></p><p>결과 조회·산포도 조작은 장치를 이동시키지 않는다. REVIEW START나 재검사를 요청하면 현재 운전 모드·충돌 작업·좌표 문맥과 장치 허가를 다시 확인한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-20</ac:parameter></ac:structured-macro>
+<h2>5.20 표본 결과의 1:1·ROUGH·FINE 계산</h2>
+<p><strong>연 결과의 종류에 맞는 계산 선택과 적용 모드를 사용한다.</strong></p>
+<p>OFFSET 계산의 계산 방식 목록은 결과의 본래 종류를 따른다. ROUGH 결과는 ROUGH 또는 1:1, FINE 결과는 FINE 또는 1:1을 선택할 수 있고 직접 결과는 1:1을 사용한다. 임의 결과에 FINE이라는 이름만 붙여 새 보간 기준으로 바꾸는 기능이 아니다.</p>
+<p>OFFSET 계산은 미리보기 후보를 만들고 OFFSET 계산취소는 계산·미리보기를 해제한다. 계산 뒤 결과 프레임이 바뀌면 이전 후보를 그대로 저장하지 않는다. 취소는 이미 저장한 CSV를 롤백하는 동작과 다르다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>계산 방식</th><th>확장 범위</th><th>확인</th></tr><tr><td>1:1</td><td>계산한 같은 Shot</td><td>다른 Shot으로 자동 확장하지 않음</td></tr><tr><td>ROUGH</td><td>결과의 대표 범위</td><td>Head/Head+Cell과 대표 정보</td></tr><tr><td>FINE</td><td>원래 선정한 열·Line 보간</td><td>동일 Cell·X와 유효 기준점</td></tr></tbody></table>
+<blockquote><p><strong>원래 Fine Line 밖의 새 측정</strong></p><p>수동 결과 재계산에서 원래 Fine 검사 Line을 기준점으로 사용하는 경로와 추가로 측정한 개별 Shot의 직접 재계산을 구분한다. 새 점을 무조건 기존 Fine 곡선의 추가 앵커로 넣지 않는다.</p></blockquote>
+<blockquote><p><strong>현재 수동 Sample FINE의 전체 OK 조건</strong></p><p>현재 INSPECTION에서 FINE Offset을 계산하려면 결과 프레임의 모든 Shot이 현재 계획의 유효한 OK X/Y 결과로 대응해야 한다. NG·비유한 값·계획과 맞지 않는 결과가 있어 유효 OK 개수와 프레임 Shot 개수가 다르면 계산을 거부하고 결과 수정 또는 1:1 선택을 안내한다. 먼저 실패 원인과 대상·단위를 확인하고 필요한 재측정 또는 정당한 결과 편집을 수행한다. 1:1을 선택하면 유효 OK Shot만 직접 계산하며 FINE 보간으로 미측정 위치를 확장하지 않는다. 방법을 바꾼 것으로 NG 원인이나 미측정 결과가 정상 실측으로 바뀌는 것은 아니다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-21</ac:parameter></ac:structured-macro>
+<h2>5.21 OFFSET 갱신·누적 미리보기와 실제 적용</h2>
+<p><strong>같은 계산 편차도 적용 방식에 따라 최종값이 달라진다.</strong></p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[갱신 Replace: F = 계산한 편차
+누적 Accumulate: F = 현재 유효 보정 B + 계산한 편차
+UI(µm) → 파일(mm): F / 1000]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>초기화 표식이 있는 기존 행은 정상 측정으로 얻은 B와 구별한다. 계산 방식과 적용 방식은 서로 다른 선택이다.</em></p>
+<ol><li><p><strong>OFFSET 계산 후 OFFSET 갱신 미리보기 또는 OFFSET 누적 미리보기를 선택한다.</strong></p><p>기준 파일과 변경 Shot 수, 최종 표시값을 비교할 수 있다.</p></li><li><p><strong>OFFSET 적용에서 계산 방식·적용 방식을 확인한다.</strong></p><p>현재 미리보기와 동일한 결과 프레임을 저장 대상으로 사용한다.</p></li><li><p><strong>저장 성공과 새 파일을 확인한다.</strong></p><p>실제 기록 자릿수와 미리보기의 값이 일치한다.</p></li></ol>
+<p>교육 예로 B=(12,−4) µm, 계산 편차=(3,2) µm이면 갱신은 (3,2), 누적은 (15,−2) µm다. 누적을 선택했다고 이전 파일을 직접 덮어써 이력을 지우는 뜻은 아니다. 현재 Recipe·계획·결과 상태가 바뀌면 새 미리보기를 만들어야 한다.</p>
+<blockquote><p><strong>저장 전 검사</strong></p><p>결과 상태가 COMPLETED인지, 계산한 대상이 현재 배치와 모두 대응하는지, 읽은 기준 보정본이 저장 시에도 그대로인지 확인한다. 다른 검사나 정지 처리 중에는 적용 경로가 잠길 수 있다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-22</ac:parameter></ac:structured-macro>
+<h2>5.22 RESULT EDIT의 수기 입력·판정·복사·재검사</h2>
+<p><strong>현재 노출된 결과 편집은 새 실측·원본 파일·보정 적용과 각각 다르다.</strong></p>
+<p>INSPECTION의 RESULT EDIT에서 결과점을 선택해 우클릭하면 이동만, 이동 후 검사, 결과값 수기 입력, 결과 상태 NG/OK로 변경, 복사 기준 SHOT 지정과 기준 SHOT X·Y·X/Y값 복사를 사용할 수 있다. 검사가 진행 중이거나 결과 작업·Offset 계산·보정 미리보기가 활성화돼 있으면 메뉴가 열리지 않을 수 있다. Masking 점과 현재 결과 프레임에 없는 점은 편집 대상에서 제외한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>조작</th><th>실제 의미</th><th>보존·조건</th></tr><tr><td>이동만</td><td>한 점으로 장치 이동</td><td>선택 한 점일 때 허용; 촬영 완료 아님</td></tr><tr><td>이동 후 검사</td><td>선택 대상의 새 측정</td><td>새 결과와 기존 파일을 구분</td></tr><tr><td>결과값 수기 입력</td><td>작업 결과 X/Y 수정</td><td>대화상자는 mm, 지도는 µm</td></tr><tr><td>결과 상태 NG/OK로 변경</td><td>판정만 변경</td><td>X/Y 유지; OK는 유효 X/Y 필요</td></tr><tr><td>기준 SHOT X/Y값 복사</td><td>선택 성분을 작업 결과에 복사</td><td>원본 파일과 대상 판정 유지</td></tr></tbody></table>
+<p>복사 기준은 유효한 X/Y를 가진 SHOT이어야 한다. X만 복사하면 대상의 기존 Y가 유효해야 하며 Y만 복사할 때는 대상 X가 유효해야 한다. X/Y 동시 복사는 두 성분을 함께 대체한다. 대표의 판정까지 자동 복사하거나 저장된 Review Offset까지 바꾸는 기능이 아니다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[지도 결과 12 µm → 수기 입력 대화상자 0.012 mm
+입력 0.005 mm → 결과 표시 5 µm]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>교육용 환산 예다. 편차의 부호와 X/Y를 유지하며 1000배 단위 차이를 먼저 확인한다.</em></p>
+<ol><li><p><strong>RESULT EDIT와 현재 결과 파일·Cell·Beam을 확인하고 점을 선택한다.</strong></p><p>현재 결과 프레임의 유효 대상만 메뉴에 포함된다.</p></li><li><p><strong>수기 입력·판정 변경·성분 복사 중 필요한 작업을 선택한다.</strong></p><p>변경할 값과 유지할 값을 확인하고 작업 결과를 갱신한다.</p></li><li><p><strong>보정하려면 OFFSET 계산과 갱신/누적 미리보기를 새로 만든다.</strong></p><p>수정 결과와 새 보정 후보를 연결한다. 결과 편집만으로 CSV가 바뀌지 않는다.</p></li></ol>
+<blockquote><p><strong>REVIEW의 RESULT 영역과 구분</strong></p><p>BEAM INSPECTION의 RESULT에는 재검사 목록과 원본/편집값을 비교하는 별도 결과 작업영역도 연결된다. 두 화면의 버튼 이름을 혼용하지 말고 지금 열린 작업영역의 선택점·원본·편집 결과를 구분한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-23</ac:parameter></ac:structured-macro>
+<h2>5.23 현재 검사 지도·산포도·REVIEW VIEWER</h2>
+<p><strong>표시 대상을 선택하는 조작과 실제 장치 실행을 분리한다.</strong></p>
+<p>현재 INSPECTION은 검사 결과와 현재 REVIEW OFFSET을 나란히 표시하고 각각 MAP/DISPERSION을 선택한다. CELL/HEAD는 보기 기준이며 INSPECTION·ONLY NG·LEVEL은 필요한 점을 읽기 위한 표시 조건이다. 화면에서 숨겨진 점이 모델이나 보정 파일에서 삭제되는 것은 아니다. 측정 편차와 현재 최종 보정은 같은 축 단위로 표시되더라도 서로 다른 자료다.</p>
+<p>REVIEW VIEWER를 누르면 GLASS-CELL VIEW와 선택 Cell의 SHOT 도면이 별도 창으로 열린다. SHOT·검사 대상·MASKING 범례를 함께 읽고 Cell 버튼으로 보는 대상을 바꾼다. 아래 STAGE Y POS/SPEED, REVIEW X POS/SPEED는 위치 mm와 속도 mm/s를 표시한다. 도면에서 대상을 보는 것과 축을 움직이거나 촬영하는 것은 다르다.</p>
+<p><ac:image ac:width="1400" ac:alt="INSPECTION · 화면 구성도"><ri:attachment ri:filename="p05-manual-ui.png"/></ac:image></p><p><em>현재 연결된 INSPECTION과 REVIEW VIEWER의 구성도다. 실제 화면 캡처나 실측 기록을 재현한 그림이 아니다.</em></p>
+<blockquote><p><strong>다음 절의 내부 기능 범위</strong></p><p>다음의 B·M·C·F, 대표 편차·현재 Cell 일괄 저장·Undo 시간선은 수동 검사 내부 작업 모델의 규칙을 설명한다. 현재 INSPECTION의 RESULT EDIT와 같은 조작이라고 가정하지 않는다. 내부 지도 전용 화면과 명령을 현재 메뉴에서 모두 사용할 수 있다는 뜻도 아니다. 현재 운영 절차는 앞에서 설명한 실제 INSPECTION 버튼과 우클릭 메뉴를 따른다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-24</ac:parameter></ac:structured-macro>
+<h2>5.24 내부 기능: B·M·C·F와 측정 편차/절대값 정책</h2>
+<p><strong>수학 기호로 값을 구분하되 실제 화면에 없는 칸을 새 기능처럼 설명하지 않는다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>설명 기호</th><th>뜻</th><th>현재 동작에서의 역할</th></tr><tr><td>B</td><td>현재 저장된 최종 보정</td><td>아직 후보가 아닌 활성 기준</td></tr><tr><td>M</td><td>현재 유효한 측정 편차</td><td>직접/명시 채택/대표/수동 근거 구분</td></tr><tr><td>C 또는 Δ</td><td>후보의 B 대비 변화량</td><td>F−B로 검증</td></tr><tr><td>F</td><td>저장할 절대 최종값</td><td>같은 Shot의 저장 기준</td></tr></tbody></table>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[현재 Cell 일괄 보정의 잔여편차 정책: F=B+M, C=M
+결과 갱신: F=M, C=M−B
+절대 Offset 편집: F=입력한 최종값, C=F−B]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>같은 숫자 입력도 작업 종류에 따라 의미가 다르다. B·M·C·F는 설명용 기호이며 화면에 네 칸이 항상 동시에 있다는 뜻은 아니다.</em></p>
+<p>현재 대표 복사와 측정 편차 입력은 잔여편차를 작업 상태에 기록하고, 현재 Cell 일괄 보정에서 B에 한 번 반영한다. 내부의 Replacement라는 이름을 보고 모든 경로가 F=M이라고 판단하지 않는다. 반면 결과 재계산의 갱신 모드와 절대 Offset 편집은 명시적으로 최종값을 교체한다.</p>
+<p>예로 대상 B=10 µm에 대표 편차 3 µm를 복사하고 일괄 저장하면 F=13 µm다. 대표점의 B가 20 µm라고 대상이 자동으로 23 µm가 되는 것은 아니다. &#x27;편차 복사&#x27;와 &#x27;절대 최종값 교체&#x27;를 섞으면 정상적인 차이를 중복 보정으로 만들 수 있다.</p>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-25</ac:parameter></ac:structured-macro>
+<h2>5.25 내부 기능: 직접 원측정·파일 채택·외부 관찰</h2>
+<p><strong>보이는 숫자의 근거와 보정에 쓸 수 있는 자격을 구별한다.</strong></p>
+<p>직접 측정은 원시값·측정 시각·Recipe·Run·좌표 서명과 안정된 원패킷 식별을 보존한다. 작업값을 편집하거나 대표로 복사해도 원측정을 새 값으로 꾸미지 않는다. 동일한 원패킷의 식별은 시도 횟수나 현재 시각만 바꿔 새 측정으로 만들지 않는다.</p>
+<p>파일에서 명시적으로 채택한 측정은 별도의 채택 기록으로 보정에 사용할 수 있다. 자동으로 발견한 외부 파일의 표시값과 동일하지 않다. EDITED/MANUAL 파일의 원카메라 패킷이 없으면 없는 상태를 유지하며, 표시된 숫자만으로 직접 실측이라고 표시하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>근거</th><th>할 수 있는 해석</th><th>하면 안 되는 해석</th></tr><tr><td>OriginalMeasurement</td><td>직접 촬영 원본</td><td>편집값으로 덮어쓴 원본</td></tr><tr><td>명시 파일 채택</td><td>현재 문맥으로 채택한 관측</td><td>없는 원카메라 패킷 생성</td></tr><tr><td>외부 파일 관찰</td><td>파일이 바뀌었다는 정보</td><td>자동 보정 권한 확보</td></tr><tr><td>저장 Offset B만 존재</td><td>최종 보정이 알려짐</td><td>잔여편차 0 또는 원측정 OK 발명</td></tr></tbody></table>
+<blockquote><p><strong>좌표 서명이 다른 경우</strong></p><p>Recipe 이름이 같아도 좌표에 영향을 주는 Setting·배치가 바뀌면 같은 관측을 현재 문맥에 바로 적용할 수 없다. 새 측정 또는 명시된 채택·확인 절차가 필요한 이유다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-26</ac:parameter></ac:structured-macro>
+<h2>5.26 내부 기능: 현재 위치 측정·Flying·중단 재측정</h2>
+<p><strong>작업 대상과 완료한 점을 고정해 중복 동작을 막는다.</strong></p>
+<p>현 위치 측정은 현재 장치 위치에서 결과를 얻는 작업이고 현 위치 찾기는 현재 위치와 계획점을 연결해 찾는 작업이다. 이동 후 측정과 자동으로 같은 보장을 만들지 않는다. 선택점 이동·측정·Flying은 실행 전 계획과 실제 대상의 유효성을 확인한다.</p>
+<p>Flying은 해당 Cell·Head·행·Beam의 유효점을 검사하는 범위다. 화면의 선택 표시가 있다고 서로 다른 행과 Beam을 임의로 한 Flying 작업으로 묶지 않는다. 작업은 시작 시 Recipe·Run·Revision·좌표 서명과 측정 버전을 보존하고 완료점·남은점을 분리한다.</p>
+<ol><li><p><strong>유효한 대상과 측정 방식을 선택하고 실행 전 범위를 확인한다.</strong></p><p>Mask·잘못된 문맥·비정상 대상이 실행에 섞이지 않는다.</p></li><li><p><strong>중단 또는 오류 시 완료점과 남은점을 확인한다.</strong></p><p>이미 확인한 결과와 아직 없는 결과가 구분된다.</p></li><li><p><strong>남은 위치만 재측정을 요청한다.</strong></p><p>중단 문맥과 현재 좌표가 유효할 때 남은 대상만 새 작업으로 연결된다.</p></li></ol>
+<blockquote><p><strong>중단된 검사의 자동 보정</strong></p><p>일부 점만 끝난 작업은 전체 정상 완료와 다르다. 미완료 작업을 해제하거나 대표값·수동 값으로 전환하는 경우에도 명시된 사유와 상태 전환을 남기며 원측정·활성 B를 몰래 바꾸지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-27</ac:parameter></ac:structured-macro>
+<h2>5.27 내부 기능: 대표 편차 복사와 빈 상태 복사</h2>
+<p><strong>숫자를 복사하는 경우와 미측정 상태를 전달하는 경우가 다르다.</strong></p>
+<blockquote><p><strong>현재 RESULT EDIT 복사와 다름</strong></p><p>이 절은 내부 대표 편차 모델이다. 현재 INSPECTION의 기준 SHOT X/Y값 복사는 대상 판정을 유지한다. 대표 편차와 판정을 함께 전달하는 아래 규칙을 현재 결과 우클릭 복사에 적용하지 않는다.</p></blockquote>
+<p>내부 전용 작업영역의 대표값으로 지정 → 선택점에 복사는 대표의 측정 편차와 판정을 작업 대상에 대체한다. CSV 저장은 현재 Cell 일괄 보정에서 별도로 수행한다. 대표의 원측정이 이후 재측정돼도 이미 복사한 값은 그 당시 포착한 값과 근거로 남으며 살아 있는 실시간 연결이 아니다.</p>
+<p>초기화·미측정 같은 빈 상태에는 복사할 숫자가 없을 수 있다. 이 경우 상태 복사는 Judge와 근거를 전달하지만 Offset·정밀 수치·원시 패킷을 새로 만들지 않는다. 현재 B와 파일을 0으로 지우는 동작이 아니다. 복사 취소는 직전 복사의 조건과 현재 Fingerprint가 맞을 때만 되돌리는 별도 기능이다.</p>
+<ol><li><p><strong>대표와 대상의 Source·Judge·현재 편차를 확인한다.</strong></p><p>숫자 복사와 빈 상태 복사를 구분한다.</p></li><li><p><strong>복사 범위와 사유를 확인한다.</strong></p><p>작업값·대표 근거가 남고 원측정은 보존된다.</p></li><li><p><strong>저장하려면 현재 Cell 일괄 보정을 별도로 수행한다.</strong></p><p>검증 후 대상 B에 현재 잔여편차가 한 번 반영된다.</p></li></ol>
+<blockquote><p><strong>NG 대표와 값 없는 대표</strong></p><p>복사로 대상이 숫자를 갖게 되더라도 정상 실측이나 무조건 적용 가능한 상태가 되는 것은 아니다. NG·미측정·문맥 불일치는 저장 후보 검증에서 구분된다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-28</ac:parameter></ac:structured-macro>
+<h2>5.28 내부 기능: 수동 편차 입력·최종 Offset 편집·Init</h2>
+<p><strong>숫자를 입력하는 서로 다른 조작의 의미를 명확히 한다.</strong></p>
+<blockquote><p><strong>입력 단위를 작업별로 구분</strong></p><p>이 절의 절대 Offset Draft와 내부 측정 편차는 DESIGN-µm 모델을 설명한다. 현재 RESULT EDIT의 결과값 수기 입력 대화상자는 mm를 입력받는다. 화면과 내부 모델의 단위를 혼용하지 않는다.</p></blockquote>
+<p>수동 측정 완료는 X/Y 편차와 사유를 명시적으로 확정하는 동작이다. X/Y는 둘 다 유효한 숫자이거나 기존 수치를 승인할 수 있는 근거가 있어야 한다. 입력만으로 카메라 원측정이 생기는 것은 아니며, 현재 B와 파일은 그대로 보존하고 저장 검증은 별도다.</p>
+<p>절대 Offset 편집은 현재 Cell의 유효 Shot 한 점에 저장할 최종 DESIGN-µm 값을 Draft로 연다. 같은 Cell/Shot의 Beam은 저장 키를 공유하므로 동반 표시값도 같은 최종값을 사용한다. 이것은 편차 M을 입력해 B에 더하는 작업과 다르다.</p>
+<p>Offset Init은 0이라는 숫자와 함께 초기화 상태를 명시한다. 실제 측정 오차가 0인 상태와 구별해야 한다. Init·파일 Offset 교체 Draft는 영향을 받는 Cell/Shot과 보호할 나머지 Offset을 분리하며, 취소와 저장을 구분한다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>행동</th><th>값 의미</th><th>저장 전 확인</th></tr><tr><td>편차 입력</td><td>잔여편차 M</td><td>사유·동일 관측 중복 소비</td></tr><tr><td>절대 Offset 편집</td><td>최종 F</td><td>현재 Cell·단일 Shot·단위</td></tr><tr><td>Offset Init</td><td>명시적 초기화 0</td><td>초기화 표식·보호 범위</td></tr><tr><td>Draft 취소</td><td>미저장 편집 취소</td><td>활성 B·원측정 유지</td></tr></tbody></table>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-29</ac:parameter></ac:structured-macro>
+<h2>5.29 내부 기능: 현재 Cell 일괄 보정의 범위와 제외 수</h2>
+<p><strong>지도 필터·선택점 수와 실제 저장할 Cell 집합을 구분한다.</strong></p>
+<p>단일 Cell을 열었으면 그 Cell의 일괄 범위를 사용한다. 전체 Cell 보기에서는 명시적으로 선택한 Cell 집합이 필요하며, 빈 선택을 전체 모델로 해석하지 않는다. 지도 필터 때문에 숨은 점도 저장 범위와 자격 판단은 별도로 계산된다.</p>
+<p>일괄 미리보기는 Mask, NG, 미측정, 측정 계보·문맥 불일치, 이미 누적된 관측, 동일값과 수치 한계 등의 제외 수를 계산한다. 이 개수를 &#x27;검사 실패 수&#x27; 하나로 합치지 않는다. 유효점이 없으면 저장을 진행하지 않으며 현재 B를 그대로 유지한다.</p>
+<ol><li><p><strong>열린 Cell 또는 명시한 선택 Cell 집합을 확인한다.</strong></p><p>현재 Cell과 선택 범위가 충돌하지 않는다.</p></li><li><p><strong>현재 Cell 일괄 보정 · CSV 저장을 요청한다.</strong></p><p>범위와 자격을 다시 계산하고 후보를 검증한다.</p></li><li><p><strong>저장 완료와 제외 내역을 확인한다.</strong></p><p>선택 Cell의 유효 변경만 한 번의 CSV 작업과 Undo Revision으로 남는다.</p></li></ol>
+<blockquote><p><strong>미저장 Offset Draft가 있을 때</strong></p><p>현재 Cell의 절대 Offset/파일 편집 Draft가 있으면 그 Cell 하나의 변경을 먼저 저장한다. 편집 중인 범위를 다른 Cell로 임의 확대하지 않는다. 다른 Cell과 보호 Offset은 정확히 유지한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-30</ac:parameter></ac:structured-macro>
+<h2>5.30 내부 기능: 후보 검증·수치 한계·실제 Field 평가</h2>
+<p><strong>UI에서 후보가 보여도 저장할 수 있는 상태인지 다시 검사한다.</strong></p>
+<p>후보는 B·변화량 C·최종 F가 유한한지, B+C=F인지, 현재 활성 B와 같은 기준인지 검사한다. Recipe·Run·Revision·좌표 서명과 측정 Fingerprint가 달라지면 재계산이 필요하다. 이미 적용했거나 저장 중인 후보도 다시 적용하지 않는다.</p>
+<p>입력 편차 상한 µm, 저장값 상한 µm와 Scanner Field mm는 다른 한계다. 현재 실제 Head 좌표 변환과 Field 평가기가 연결되지 않으면 적용을 허용하지 않는다. Field 검증은 MOF의 이상적인 이동 Stage 추종 성분을 제거하고 정지 가공 기여분과 새 최종 보정의 실제 소비값을 평가한다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[Field 평가의 새 Review 기여 = DesignToScanner(저장 후 실제 소비 자릿수로 맞춘 F) × REVIEW_OFFSET_SCALE
+정지 명령 기여에서 기존 Review 기여를 빼고 새 기여를 더함
+반폭 = min(Head 실제 설정 폭, 작업 검증 폭) / 2]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>파일 정밀도와 실행 소비 정밀도 차이도 평가한다. 이 검사는 실제 Controller의 물리 Soft Limit을 대신하지 않는다.</em></p>
+<blockquote><p><strong>작은 증분이면 항상 안전한가</strong></p><p>작은 C라도 기존 B와 다른 보정이 큰 경우 최종 Field를 벗어날 수 있다. 반대로 큰 MOF 추종 Y 전체를 정지 Field 오차로 오인해 잘못 거부하지 않도록 현재 평가 경계를 따른다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-31</ac:parameter></ac:structured-macro>
+<h2>5.31 내부 기능: 원측정 중복 소비·Fingerprint·실제 저장 확정</h2>
+<p><strong>같은 결과를 다시 적용하거나 저장 실패를 성공으로 반영하지 않는다.</strong></p>
+<p>직접 측정은 RawToken과 문맥으로 동일 관측을 식별한다. 같은 관측의 수동 편차를 다시 승인하거나 대화상자를 새로 열었다고 새 보정 권한이 생기지 않는다. 대표 복사의 포착 근거와 동반 원측정의 소비 식별도 함께 보존해 다른 경로를 통한 재누적을 막는다.</p>
+<p>적용은 먼저 검증된 Snapshot을 예약하고 저장 중 상태로 바꾼다. 실제 파일 저장이 성공하고 기록값이 기대 Snapshot과 맞을 때 활성 B와 Revision, 소비 이력의 저장을 확정한다. 실패하면 예약을 해제하고 성공한 활성값처럼 UI를 바꾸지 않는다.</p>
+<p><ac:image ac:width="1400" ac:alt="후보에서 저장 확정까지"><ri:attachment ri:filename="p05-save-transaction.png"/></ac:image></p><p><em>파일 I/O 성공 전후의 경계를 따라 읽는다. 표시된 후보와 활성 B는 저장 전까지 다르다.</em></p>
+<blockquote><p><strong>저장 성공과 준비된 공정</strong></p><p>새 보정본 저장은 다음 준비의 입력이다. 이미 준비한 공정 모델의 보정본 일치 검사와 재준비 요구가 별도로 있으므로 저장 메시지만 보고 기존 Task를 계속 실행하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-32</ac:parameter></ac:structured-macro>
+<h2>5.32 내부 기능: Beam 공유 저장키·보호 Offset·파일 교체</h2>
+<p><strong>화면의 점 수와 CSV의 저장 행 수가 같지 않을 수 있다.</strong></p>
+<p>수동 지도의 표시 Point는 Beam별이지만 저장 OffsetKey는 Cell/Shot이다. 따라서 한 Beam에서 보정한 값이 같은 Shot의 형제 Beam에 표시되는 B에도 반영된다. 같은 Shot의 여러 Beam이 서로 다른 최종값을 요구하면 하나의 저장행으로 만들 수 없어 거부한다.</p>
+<p>현재 Cell의 결과 갱신·누적이나 Offset 파일 편집은 다른 Cell 행을 OFFSET_KEEP으로 정확히 보존한다. 절대 Offset 파일 가져오기는 측정 결과 가져오기와 다르다. 원측정 패킷·측정 상태를 새로 만든다고 해석하지 않는다.</p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>대상</th><th>식별/값</th><th>저장 시 영향</th></tr><tr><td>표시 Point</td><td>Cell·Shot·Head·Beam</td><td>Beam별 결과·선택</td></tr><tr><td>보정 저장행</td><td>Cell/Shot</td><td>형제 Beam의 B 공유</td></tr><tr><td>현재 Cell 교체</td><td>해당 Cell의 유효 저장키</td><td>다른 Cell 정확히 유지</td></tr><tr><td>초기화 키</td><td>0과 별도 상태</td><td>실측 0과 구분</td></tr></tbody></table>
+<blockquote><p><strong>다른 Beam이 바뀌어 보일 때</strong></p><p>같은 Shot의 B가 공유되는 정상 동작인지, 측정 편차까지 덮였는지 구분한다. 최종 Offset의 공유와 각 Beam의 원측정 이력은 다른 데이터다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-33</ac:parameter></ac:structured-macro>
+<h2>5.33 내부 기능: 되돌리기·다시 적용·Init·세션 복원</h2>
+<p><strong>보정 Revision의 이동과 결과 원본의 복원을 같은 동작으로 보지 않는다.</strong></p>
+<p>되돌리기와 다시 적용은 보정 상태의 시간선을 이동한다. 현재 상태와 최대 열 번의 이전 적용을 보존하는 구조가 있으며, 파일에 실제로 쓴 새 Revision과 활성값 검증을 거친다. Init 상태와 0인 최종값도 별도 표식으로 복원한다.</p>
+<p>대표 복사 취소는 직전 작업 복사에 관한 기능이고 Offset 롤백·Undo/Redo는 저장 보정 이력에 관한 기능이다. RESULT나 세션을 다시 열어도 장치 운전 허가와 자동 보정 자격이 자동 복원되지 않는다. 현재 Recipe·좌표 서명·보정 기준이 같은지 다시 확인한다.</p>
+<ol><li><p><strong>되돌릴 대상이 작업 편차인지 저장 Offset인지 확인한다.</strong></p><p>다른 이력 기능을 잘못 실행하지 않는다.</p></li><li><p><strong>현재 Cell·Revision과 복원 미리보기·보호 범위를 본다.</strong></p><p>원측정·다른 Cell과 초기화 상태의 보존 범위가 분명하다.</p></li><li><p><strong>실제 저장과 활성 Revision 확인 뒤 필요한 재준비를 수행한다.</strong></p><p>오래된 공정 사본을 계속 쓰지 않는다.</p></li></ol>
+<blockquote><p><strong>외부 파일 변경 감지</strong></p><p>외부에서 보정 파일이나 결과가 바뀌면 현재 작업 기준이 달라질 수 있다. 자동 발견된 새 자료는 관찰 정보이며 현재 작업에 명시적으로 채택한 값과 다르다. 경고를 닫는 것만으로 보정 권한을 복구하지 않는다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-34</ac:parameter></ac:structured-macro>
+<h2>5.34 내부 기능: 산포도·통계·필터의 모집단</h2>
+<p><strong>그림이 달라졌을 때 측정값 변화와 보기 범위 변화를 구분한다.</strong></p>
+<p>산포도 축 설정은 최소값·최대값·한 칸 또는 고정 반범위 ±µm 등을 조정한다. Auto, 맞춤, 확대·축 적용은 화면의 범위를 바꾸는 동작이다. 큰 오차가 화면 밖으로 나갔다고 값이 삭제된 것은 아니며, 축을 키웠다고 품질이 좋아진 것도 아니다.</p>
+<ac:structured-macro ac:name="code" ac:schema-version="1"><ac:parameter ac:name="language">text</ac:parameter><ac:plain-text-body><![CDATA[평균 X = 유효 X의 합 / N
+모집단 표준편차 σX = sqrt(Σ(X−평균X)²/N)
+벡터 크기 = sqrt(X²+Y²)]]></ac:plain-text-body></ac:structured-macro><p class="caption"><em>현재 유효 모집단과 제외 수를 먼저 확인한다. 표시 목적에 따라 원측정/작업값·대표값 포함 여부가 다를 수 있다.</em></p>
+<p>Mask, 미측정, 오류, 비유한 값을 유효 편차와 섞지 않는다. 대표 복사점이 포함되면 새로 측정한 점 수가 늘어난 것처럼 보고하지 않는다. 현재 Cell, 선택 Cell들, 전체 Cell·Head별 보기와 측정/보정 Level 필터가 무엇을 숨기는지 함께 읽는다.</p>
+<blockquote><p><strong>최종값과 잔여편차</strong></p><p>B의 산포와 M의 산포는 다른 통계다. 저장 Offset이 균일해졌다는 사실만으로 새 가공의 잔여 오차가 줄었다고 판정하지 않는다. 새 측정 회차로 검증한다.</p></blockquote>
+<ac:structured-macro ac:name="anchor" ac:schema-version="1"><ac:parameter ac:name="">p05-35</ac:parameter></ac:structured-macro>
+<h2>5.35 검사·보정 문제의 단계별 대응 사례</h2>
+<p><strong>원측정·계산·저장·소비 중 어느 단계가 달라졌는지 추적한다.</strong></p>
+<table class="wrapped" style="width:100%;"><tbody><tr><th>현상</th><th>우선 확인</th><th>판단·다음 행동</th></tr><tr><td>오차 Y만 반대</td><td>Target−Hole·Vision Flip·StageDirection</td><td>Stage→Design과 실행 변환의 중복 여부</td></tr><tr><td>일부 열만 안 바뀜</td><td>Fine 유효 앵커·Mask/CHESS</td><td>없는 열은 기존값 유지인지 확인</td></tr><tr><td>복사했는데 CSV 안 바뀜</td><td>작업 편차와 저장 동작</td><td>현재 Cell 일괄 저장·검증 결과 확인</td></tr><tr><td>반복 저장 거부</td><td>같은 관측 Token·후보·Revision</td><td>새 측정 없이 재누적하려는지 확인</td></tr><tr><td>Beam별 최종값 충돌</td><td>같은 Cell/Shot 저장키</td><td>하나의 최종값으로 저장 가능한지 확인</td></tr><tr><td>결과는 완료, 보정 미저장</td><td>전체 OK·파일 저장·0선 후속</td><td>정상적인 보정 유지 예외인지 구분</td></tr><tr><td>저장 후 가공 준비 거부</td><td>준비 당시와 현재 보정본</td><td>새 조건으로 재준비</td></tr></tbody></table>
+<p>교육 사례로 B=(10,−2) µm에서 새 직접 편차 M=(3,1) µm를 얻었다면 잔여편차 일괄 보정 F는 (13,−1) µm다. 같은 관측을 새로 저장하면 다시 (16,0)이 되는 것이 아니라 중복 소비를 확인해야 한다. 새 가공 후 새 관측이 들어온 경우만 그 회차의 편차로 다시 판단한다.</p>
+<p>문제를 남길 때 Recipe·기판·Run·Cell·Shot·Head·Beam, 선택 범위, 단위·좌표계, 원측정과 작업값, 적용 전 B·후보 F·저장 Revision을 함께 보존한다. 값이 0인지보다 그 값이 어디서 왔고 어느 작업에 이미 쓰였는지가 중요하다. 실제 장치 정지·복구는 해당 운전 절차와 상태 확인을 따른다.</p>
+<h2>다른 기능 페이지</h2><p><ac:link><ri:page ri:content-title="2) PROCESS SW 개발"/><ac:plain-text-link-body><![CDATA[2) PROCESS SW 개발]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="01. 화면별 조작과 운전"/><ac:plain-text-link-body><![CDATA[01. 화면별 조작과 운전]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="02. Recipe·설정·PPID 관리"/><ac:plain-text-link-body><![CDATA[02. Recipe·설정·PPID 관리]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="03. 좌표·Scanner·MOF·Script"/><ac:plain-text-link-body><![CDATA[03. 좌표·Scanner·MOF·Script]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="05. 광학·Power·통신"/><ac:plain-text-link-body><![CDATA[05. 광학·Power·통신]]></ac:plain-text-link-body></ac:link> · <ac:link><ri:page ri:content-title="06. Auto·Alarm·복구·개발 검증"/><ac:plain-text-link-body><![CDATA[06. Auto·Alarm·복구·개발 검증]]></ac:plain-text-link-body></ac:link></p></div>
