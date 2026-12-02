@@ -1,0 +1,734 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs">Git 원본</a></p><h1>tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>eab594197a562615b34ed61d87a795199ff9e6c76f69d1fbe6c675d4df177cc1</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>12,113 bytes / 123 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/3efb71703ae5b8185939.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>9–123</td><td>Program</td></tr>
+<tr><td>ExtraResultRoots</td><td>ClassDeclaration</td><td>116–122</td><td>ExtraResultRoots:CReviewResultFileBase</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunFinalOffsetSnapshotChecks</td><td>MethodDeclaration</td><td>L11–114</td><td>System.Threading.Tasks.Task Program.RunFinalOffsetSnapshotChecks()</td></tr>
+<tr><td>RootPath</td><td>PropertyDeclaration</td><td>L118–118</td><td>string Program.ExtraResultRoots.RootPath</td></tr>
+<tr><td>SearchRootPaths</td><td>PropertyDeclaration</td><td>L119–119</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Program.ExtraResultRoots.SearchRootPaths</td></tr>
+<tr><td>Load</td><td>MethodDeclaration</td><td>L120–120</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA&gt; Program.ExtraResultRoots.Load(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>Save</td><td>MethodDeclaration</td><td>L121–121</td><td>System.Threading.Tasks.Task Program.ExtraResultRoots.Save(Drilling.Common.Review.ST_REVIEW_RESULT_DATA, System.Threading.CancellationToken)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L11">MethodDeclaration <code>RunFinalOffsetSnapshotChecks</code> · L11–114</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L11-L114">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:11–114</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.RunFinalOffsetSnapshotChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:214:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>13</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>15</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>15</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>15</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>16</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>final.ValuesByPointKey.Values.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.All&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, bool&gt;)</td></tr>
+<tr><td>18</td><td>final.InitializedOffsetKeys.SetEquals</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlySet&lt;string&gt;.SetEquals(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>18</td><td>source.Points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;)</td></tr>
+<tr><td>20</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>22</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>22</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>23</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>23</td><td>Task.Delay</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int)</td></tr>
+<tr><td>23</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>23</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>24</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>25</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>source.Points.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>26</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>27</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>27</td><td>new ST_MANUAL_OFFSET</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>27</td><td>new ST_MANUAL_OFFSET</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>27</td><td>System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;byte&gt;.SequenceEqual&lt;byte&gt;(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>27</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>29</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>31</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>31</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>names.Select(name=&gt;typeof(CManualInspectionBackend).GetField(name,BindingFlags.Instance|BindingFlags.NonPublic)!).ToArray</td><td>resolved</td><td>System.Reflection.FieldInfo[] System.Collections.Generic.IEnumerable&lt;System.Reflection.FieldInfo&gt;.ToArray&lt;System.Reflection.FieldInfo&gt;()</td></tr>
+<tr><td>33</td><td>names.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Reflection.FieldInfo&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Select&lt;string, System.Reflection.FieldInfo&gt;(System.Func&lt;string, System.Reflection.FieldInfo&gt;)</td></tr>
+<tr><td>33</td><td>typeof(CManualInspectionBackend).GetField</td><td>resolved</td><td>System.Reflection.FieldInfo? System.Type.GetField(string, System.Reflection.BindingFlags)</td></tr>
+<tr><td>34</td><td>fields.Select(field=&gt;field.GetValue(f.Backend)).ToArray</td><td>resolved</td><td>object?[] System.Collections.Generic.IEnumerable&lt;object?&gt;.ToArray&lt;object?&gt;()</td></tr>
+<tr><td>34</td><td>fields.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;object?&gt; System.Collections.Generic.IEnumerable&lt;System.Reflection.FieldInfo&gt;.Select&lt;System.Reflection.FieldInfo, object?&gt;(System.Func&lt;System.Reflection.FieldInfo, object?&gt;)</td></tr>
+<tr><td>34</td><td>field.GetValue</td><td>resolved</td><td>object? System.Reflection.FieldInfo.GetValue(object?)</td></tr>
+<tr><td>35</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>35</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>fields.Select((field,index)=&gt;ReferenceEquals(before[index],field.GetValue(f.Backend))).All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;bool&gt;.All&lt;bool&gt;(System.Func&lt;bool, bool&gt;)</td></tr>
+<tr><td>36</td><td>fields.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;bool&gt; System.Collections.Generic.IEnumerable&lt;System.Reflection.FieldInfo&gt;.Select&lt;System.Reflection.FieldInfo, bool&gt;(System.Func&lt;System.Reflection.FieldInfo, int, bool&gt;)</td></tr>
+<tr><td>36</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>36</td><td>field.GetValue</td><td>resolved</td><td>object? System.Reflection.FieldInfo.GetValue(object?)</td></tr>
+<tr><td>37</td><td>Reject</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>37</td><td>f.Backend.EnsureCurrentAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>source.Points.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>43</td><td>source.Points.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>44</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>44</td><td>final.AppliedPointKeys.Contains</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlySet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>44</td><td>final.InitializedOffsetKeys.Contains</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlySet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>45</td><td>final.InitializedOffsetKeys.Contains</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlySet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>45</td><td>final.ValuesByPointKey.Values.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.All&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, bool&gt;)</td></tr>
+<tr><td>46</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>50</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>50</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;.Dictionary()</td></tr>
+<tr><td>51</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>51</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>source.Points.Take(1).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.ToArray&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;()</td></tr>
+<tr><td>52</td><td>source.Points.Take</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Take&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(int)</td></tr>
+<tr><td>52</td><td>source.Values.Take(1).ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;&gt;.ToDictionary&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;(System.Func&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;, string&gt;, System.Func&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;)</td></tr>
+<tr><td>52</td><td>source.Values.Take</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;&gt; System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;&gt;.Take&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;&gt;(int)</td></tr>
+<tr><td>53</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>53</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>54</td><td>f.Backend.ExportFinalOffsetBundleAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>CManualInspectionOffsetBundle.Deserialize</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Deserialize(string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:108</td></tr>
+<tr><td>54</td><td>System.IO.File.ReadAllTextAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;string&gt; System.IO.File.ReadAllTextAsync(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>55</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>55</td><td>source.Points.Select(point=&gt;point.OffsetKey).Distinct().Count</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;string&gt;.Count&lt;string&gt;()</td></tr>
+<tr><td>55</td><td>source.Points.Select(point=&gt;point.OffsetKey).Distinct</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Distinct&lt;string&gt;()</td></tr>
+<tr><td>55</td><td>source.Points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;)</td></tr>
+<tr><td>57</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>57</td><td>bundle.ReviewRows.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW, bool&gt;)</td></tr>
+<tr><td>57</td><td>bundle.ReviewRows.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW, bool&gt;)</td></tr>
+<tr><td>59</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>59</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>61</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>64</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>65</td><td>f.Backend.ExportFinalOffsetBundleAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>CManualInspectionOffsetBundle.Deserialize</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Deserialize(string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:108</td></tr>
+<tr><td>65</td><td>System.IO.File.ReadAllTextAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;string&gt; System.IO.File.ReadAllTextAsync(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>66</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>66</td><td>bundle.RetainedHistoricalRows.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt;.Any&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW, bool&gt;)</td></tr>
+<tr><td>67</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;byte&gt;.SequenceEqual&lt;byte&gt;(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>67</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>69</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>71</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>71</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>71</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>71</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>System.IO.File.GetLastWriteTimeUtc</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>72</td><td>System.IO.File.ReadAllTextAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>System.IO.File.WriteAllTextAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>text.Replace</td><td>unresolved</td><td>None</td></tr>
+<tr><td>73</td><td>System.IO.File.SetLastWriteTimeUtc</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>74</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>75</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>75</td><td>source.Points.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>77</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>79</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>82</td><td>source.Points.Select((point,index)=&gt;index==0?point with { XMm=point.XMm+1 }:point).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.ToArray&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;()</td></tr>
+<tr><td>82</td><td>source.Points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;)</td></tr>
+<tr><td>83</td><td>Reject</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>83</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>84</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>84</td><td>Reject</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>84</td><td>f.Backend.ExportFinalOffsetBundleAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>84</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>84</td><td>System.IO.File.Exists</td><td>resolved</td><td>bool System.IO.File.Exists(string?)</td></tr>
+<tr><td>86</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>88</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>88</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>89</td><td>new CManualInspectionBackend</td><td>candidate</td><td>NotCreatable</td></tr>
+<tr><td>89</td><td>new</td><td>unresolved</td><td>None</td></tr>
+<tr><td>89</td><td>new RecipesFile</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>89</td><td>new Exception</td><td>resolved</td><td>System.Exception.Exception(string?)</td></tr>
+<tr><td>90</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION&gt;(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>90</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER[]&gt;(Drilling.Common.Managers.ST_SYSTEM_PARAMETER[], System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>90</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>91</td><td>backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>91</td><td>backend.ExportFinalOffsetBundleAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>92</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>92</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION&gt;(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>92</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER[]&gt;(Drilling.Common.Managers.ST_SYSTEM_PARAMETER[], System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>92</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>94</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>96</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>96</td><td>new ExtraResultRoots</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>96</td><td>new CManualInspectionBackend</td><td>candidate</td><td>NotCreatable</td></tr>
+<tr><td>96</td><td>new</td><td>unresolved</td><td>None</td></tr>
+<tr><td>96</td><td>new RecipesFile</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>97</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>97</td><td>results.SearchRootPaths.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.All&lt;string&gt;(System.Func&lt;string, bool&gt;)</td></tr>
+<tr><td>97</td><td>backend.WatchRoots.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Contains&lt;string&gt;(string, System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>97</td><td>backend.WatchRoots.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Contains&lt;string&gt;(string, System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>99</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>101</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>101</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;.Dictionary()</td></tr>
+<tr><td>102</td><td>f.Review.CreateAllPlan(f.Recipe,11).Points.First</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.First&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool&gt;)</td></tr>
+<tr><td>102</td><td>f.Review.CreateAllPlan</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>103</td><td>CReviewShotNameFormatter.ToMatrixName</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>104</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>104</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>104</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>105</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>105</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>106</td><td>Reject</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>106</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>106</td><td>Reject</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>106</td><td>f.Backend.ExportFinalOffsetBundleAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>107</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>107</td><td>System.IO.File.Exists</td><td>resolved</td><td>bool System.IO.File.Exists(string?)</td></tr>
+<tr><td>107</td><td>System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;byte&gt;.SequenceEqual&lt;byte&gt;(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>107</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>108</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>108</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>109</td><td>f.Backend.ReadSavedOffsetSnapshotAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>110</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>110</td><td>source.Points.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>110</td><td>new ST_MANUAL_OFFSET</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>111</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>111</td><td>source.Points.Select(point=&gt;point.OffsetKey).Distinct().Count</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;string&gt;.Count&lt;string&gt;()</td></tr>
+<tr><td>111</td><td>source.Points.Select(point=&gt;point.OffsetKey).Distinct</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Distinct&lt;string&gt;()</td></tr>
+<tr><td>111</td><td>source.Points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;)</td></tr>
+<tr><td>112</td><td>f.Backend.ExportFinalOffsetBundleAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>112</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>112</td><td>System.IO.File.Exists</td><td>resolved</td><td>bool System.IO.File.Exists(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>13</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_empty_model_is_no_file_and_no_measured_zero&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!; T</td></tr>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_empty_model_is_no_file_and_no_measured_zero&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))…</td></tr>
+<tr><td>15</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>15</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>15</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>15</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>15</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!;</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.FilePath==&quot;&quot;&amp;&amp;final.FileName==&quot;&quot;&amp;&amp;final.SavedAt is null&amp;&amp;final.RowCount==0&amp;&amp;final.AppliedPointKeys.Count==0)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.ValuesByPointKey.Values.All(value=&gt;value==ST_MANUAL_OFFSET.Zero)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.ValuesByPointKey.Count==source.Points.Count&amp;&amp;final.ValuesByPointKey.Values.All(value=&gt;value==ST_MANUAL_OFFSET.Zero) &amp;&amp;final.InitializedOffsetKeys.SetEquals(source.Points.Select(point=&gt;point.OffsetKey)))</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.InitializedOffsetKeys.SetEquals(source.Points.Select(point=&gt;point.OffsetKey))</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey)</td></tr>
+<tr><td>20</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_saved_map_has_actual_byte_identity_and_ignores_old_raw&quot;,async()=&gt; { var f=new Fixture();var old=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);var source=await f.Backend.Lo</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_saved_map_has_actual_byte_identity_and_ignores_old_raw&quot;,async()=&gt; { var f=new Fixture();var old=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);var source=await f.Backen…</td></tr>
+<tr><td>22</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>22</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>22</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var old=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: old=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>23</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>23</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Delay(2)</td></tr>
+<tr><td>23</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.014,-.009){IsDesignCoordinate=true}])</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(2)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.014,-.009){IsDesignCoordinate=true}])</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.014,-.009){IsDesignCoordinate=true}</td></tr>
+<tr><td>23</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bytes=System.IO.File.ReadAllBytes(old.FilePath);</td></tr>
+<tr><td>23</td><td>local-declaration</td><td>지역 변수를 선언합니다: var latest=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.014,-.009){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>23</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bytes=System.IO.File.ReadAllBytes(old.FilePath)</td></tr>
+<tr><td>23</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: latest=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.014,-.009){IsDesignCoordinate=true}])</td></tr>
+<tr><td>24</td><td>assignment</td><td>값을 대상에 대입합니다: latest=await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>24</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>25</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(point=&gt;point.ShotNo==1)</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!;</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var key=source.Points.First(point=&gt;point.ShotNo==1).Key;</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: key=source.Points.First(point=&gt;point.ShotNo==1).Key</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.FilePath==latest.FilePath&amp;&amp;final.FileName==latest.FileName&amp;&amp;final.SavedAt==latest.SavedAt&amp;&amp;final.ContentSha256==latest.ContentSha256&amp;&amp;final.RowCount==1)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.ValuesByPointKey[key]==new ST_MANUAL_OFFSET(14,-9)&amp;&amp;source.Values[key]==new ST_MANUAL_OFFSET(2,3)&amp;&amp;System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes))</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(14,-9)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(2,3)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)</td></tr>
+<tr><td>29</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_read_does_not_mutate_live_adapter_or_authorize_old_revision&quot;,async()=&gt; { var f=new Fixture();await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);var source=await f.Backend.LoadA</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_read_does_not_mutate_live_adapter_or_authorize_old_revision&quot;,async()=&gt; { var f=new Fixture();await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);var source=await f.Backend.L…</td></tr>
+<tr><td>31</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>31</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>31</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var names=new[]{&quot;_recipe&quot;,&quot;_latest&quot;,&quot;_parameters&quot;,&quot;_targets&quot;,&quot;_plans&quot;,&quot;_shots&quot;,&quot;_baseline&quot;,&quot;_resultCache&quot;};</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: names=new[]{&quot;_recipe&quot;,&quot;_latest&quot;,&quot;_parameters&quot;,&quot;_targets&quot;,&quot;_plans&quot;,&quot;_shots&quot;,&quot;_baseline&quot;,&quot;_resultCache&quot;}</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: names.Select(name=&gt;typeof(CManualInspectionBackend).GetField(name,BindingFlags.Instance|BindingFlags.NonPublic)!).ToArray()</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: names.Select(name=&gt;typeof(CManualInspectionBackend).GetField(name,BindingFlags.Instance|BindingFlags.NonPublic)!)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionBackend).GetField(name,BindingFlags.Instance|BindingFlags.NonPublic)</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fields=names.Select(name=&gt;typeof(CManualInspectionBackend).GetField(name,BindingFlags.Instance|BindingFlags.NonPublic)!).ToArray();</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fields=names.Select(name=&gt;typeof(CManualInspectionBackend).GetField(name,BindingFlags.Instance|BindingFlags.NonPublic)!).ToArray()</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select(field=&gt;field.GetValue(f.Backend)).ToArray()</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select(field=&gt;field.GetValue(f.Backend))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: field.GetValue(f.Backend)</td></tr>
+<tr><td>34</td><td>local-declaration</td><td>지역 변수를 선언합니다: var before=fields.Select(field=&gt;field.GetValue(f.Backend)).ToArray();</td></tr>
+<tr><td>34</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: before=fields.Select(field=&gt;field.GetValue(f.Backend)).ToArray()</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>35</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.011,.012){IsDesignCoordinate=true}])</td></tr>
+<tr><td>35</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.011,.012){IsDesignCoordinate=true}])</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.011,.012){IsDesignCoordinate=true}</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(fields.Select((field,index)=&gt;ReferenceEquals(before[index],field.GetValue(f.Backend))).All(value=&gt;value))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select((field,index)=&gt;ReferenceEquals(before[index],field.GetValue(f.Backend))).All(value=&gt;value)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fields.Select((field,index)=&gt;ReferenceEquals(before[index],field.GetValue(f.Backend)))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(before[index],field.GetValue(f.Backend))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: field.GetValue(f.Backend)</td></tr>
+<tr><td>37</td><td>await</td><td>비동기 완료를 기다립니다: await Reject(()=&gt;f.Backend.EnsureCurrentAsync(source,default))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=&gt;f.Backend.EnsureCurrentAsync(source,default))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.EnsureCurrentAsync(source,default)</td></tr>
+<tr><td>39</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_read_distinguishes_real_zero_init_and_missing_row&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true},new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=true,</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_read_distinguishes_real_zero_init_and_missing_row&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true},new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=t…</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true},new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}])</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true},new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}])</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true}</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true},new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]);</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,0,0){IsDesignCoordinate=true},new(1,&quot;A2&quot;,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}])</td></tr>
+<tr><td>42</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>42</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>42</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>42</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!;</td></tr>
+<tr><td>42</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>42</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Single(point=&gt;point.Row==0&amp;&amp;point.Column==0)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Single(point=&gt;point.Row==1&amp;&amp;point.Column==0)</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var real=source.Points.Single(point=&gt;point.Row==0&amp;&amp;point.Column==0);</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var init=source.Points.Single(point=&gt;point.Row==1&amp;&amp;point.Column==0);</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: real=source.Points.Single(point=&gt;point.Row==0&amp;&amp;point.Column==0)</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: init=source.Points.Single(point=&gt;point.Row==1&amp;&amp;point.Column==0)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.AppliedPointKeys.Contains(real.Key)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.InitializedOffsetKeys.Contains(real.OffsetKey)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.RowCount==2&amp;&amp;final.InitializedRowCount==1&amp;&amp;final.AppliedPointKeys.Contains(real.Key)&amp;&amp;!final.InitializedOffsetKeys.Contains(real.OffsetKey) &amp;&amp;final.InitializedOffsetKeys.Contains(init.OffsetKey)&amp;&amp;final.ValuesB…</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.InitializedOffsetKeys.Contains(init.OffsetKey)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.ValuesByPointKey.Values.All(value=&gt;value==ST_MANUAL_OFFSET.Zero)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.FilePath==saved.FilePath)</td></tr>
+<tr><td>48</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_export_reloads_latest_full_model_from_filtered_old_workspace&quot;,async()=&gt; { var f=new Fixture(settingOverrides:new(){[&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;,[&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;}); await f.Offsets.SaveNew(</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_export_reloads_latest_full_model_from_filtered_old_workspace&quot;,async()=&gt; { var f=new Fixture(settingOverrides:new(){[&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;,[&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;}); await f.Offsets.Save…</td></tr>
+<tr><td>50</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;</td></tr>
+<tr><td>50</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){[&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;,[&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;})</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;,[&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;}</td></tr>
+<tr><td>50</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){[&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;,[&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;});</td></tr>
+<tr><td>50</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture(settingOverrides:new(){[&quot;H01_DEFAULT_OFFSET_X&quot;]=&quot;0.025&quot;,[&quot;H01_FIRST_BEAM_OFFSET_X&quot;]=&quot;0.012&quot;})</td></tr>
+<tr><td>51</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>51</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>51</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>52</td><td>assignment</td><td>값을 대상에 대입합니다: Points=source.Points.Take(1).ToArray()</td></tr>
+<tr><td>52</td><td>assignment</td><td>값을 대상에 대입합니다: Values=source.Values.Take(1).ToDictionary(pair=&gt;pair.Key,pair=&gt;pair.Value)</td></tr>
+<tr><td>52</td><td>assignment</td><td>값을 대상에 대입합니다: SourcePath=&quot;historical-work-file.csv&quot;</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Take(1).ToArray()</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Take(1)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Values.Take(1).ToDictionary(pair=&gt;pair.Key,pair=&gt;pair.Value)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Values.Take(1)</td></tr>
+<tr><td>52</td><td>local-declaration</td><td>지역 변수를 선언합니다: var subset=source with { Points=source.Points.Take(1).ToArray(),Values=source.Values.Take(1).ToDictionary(pair=&gt;pair.Key,pair=&gt;pair.Value),SourcePath=&quot;historical-work-file.csv&quot; };</td></tr>
+<tr><td>52</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: subset=source with { Points=source.Points.Take(1).ToArray(),Values=source.Values.Take(1).ToDictionary(pair=&gt;pair.Key,pair=&gt;pair.Value),SourcePath=&quot;historical-work-file.csv&quot; }</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>53</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.021,-.008){IsDesignCoordinate=true}])</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.021,-.008){IsDesignCoordinate=true}])</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.021,-.008){IsDesignCoordinate=true}</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,&quot;final.json&quot;)</td></tr>
+<tr><td>53</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.021,-.008){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>53</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path=Path.Combine(f.Root,&quot;final.json&quot;);</td></tr>
+<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.021,-.008){IsDesignCoordinate=true}])</td></tr>
+<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path=Path.Combine(f.Root,&quot;final.json&quot;)</td></tr>
+<tr><td>54</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ExportFinalOffsetBundleAsync(subset,path,default)</td></tr>
+<tr><td>54</td><td>await</td><td>비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(path)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportFinalOffsetBundleAsync(subset,path,default)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path))</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(path)</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(await f.Backend.ExportFinalOffsetBundleAsync(subset,path,default))!;</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bundle=CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path));</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(await f.Backend.ExportFinalOffsetBundleAsync(subset,path,default))!</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bundle=CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path))</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey).Distinct().Count()</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey).Distinct()</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!bundle.IsDraft&amp;&amp;bundle.Points.Count==source.Points.Count&amp;&amp;bundle.ReviewRows.Count==source.Points.Select(point=&gt;point.OffsetKey).Distinct().Count() &amp;&amp;bundle.ActiveOffsetFileName==saved.FileName&amp;&amp;bundle.ActiveOffsetC…</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bundle.ReviewRows.Single(row=&gt;row.ShotId==&quot;A1&quot;)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bundle.ReviewRows.Single(row=&gt;row.ShotId==&quot;A1&quot;)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(bundle.ReviewRows.Single(row=&gt;row.ShotId==&quot;A1&quot;).XMm==.021&amp;&amp;bundle.ReviewRows.Single(row=&gt;row.ShotId==&quot;A1&quot;).YMm==-.008 &amp;&amp;bundle.ProtectedParameters[&quot;H01_DEFAULT_OFFSET_X&quot;]==&quot;0.025&quot;&amp;&amp;bundle.ProtectedParameters[&quot;H01_FI…</td></tr>
+<tr><td>59</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.ValuesByPointKey.Count==source.Points.Count&amp;&amp;(await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath==saved.FilePath)</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>61</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_export_preserves_hidden_historical_rows_and_original_csv&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true},new(99,&quot;Z99&quot;,.017,-.019){IsDesignC</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_export_preserves_hidden_historical_rows_and_original_csv&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true},new(99,&quot;Z99&quot;,.017,-.019){IsDes…</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=false</td></tr>
+<tr><td>63</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true},new(99,&quot;Z99&quot;,.017,-.019){IsDesignCoordinate=false}])</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true},new(99,&quot;Z99&quot;,.017,-.019){IsDesignCoordinate=false}])</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true}</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(99,&quot;Z99&quot;,.017,-.019){IsDesignCoordinate=false}</td></tr>
+<tr><td>63</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>63</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true},new(99,&quot;Z99&quot;,.017,-.019){IsDesignCoordinate=false}]);</td></tr>
+<tr><td>63</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>63</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.005,.006){IsDesignCoordinate=true},new(99,&quot;Z99&quot;,.017,-.019){IsDesignCoordinate=false}])</td></tr>
+<tr><td>64</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,&quot;final-history.json&quot;)</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bytes=System.IO.File.ReadAllBytes(saved.FilePath);</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path=Path.Combine(f.Root,&quot;final-history.json&quot;);</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bytes=System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path=Path.Combine(f.Root,&quot;final-history.json&quot;)</td></tr>
+<tr><td>65</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>65</td><td>await</td><td>비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(path)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path))</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(path)</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bundle=CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path));</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bundle=CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path))</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(bundle.RetainedHistoricalRows.Any(row=&gt;row.CellNo==99&amp;&amp;row.ShotId==&quot;Z99&quot;&amp;&amp;row.XMm==.017&amp;&amp;row.YMm==-.019&amp;&amp;!row.IsDesignCoordinate))</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bundle.RetainedHistoricalRows.Any(row=&gt;row.CellNo==99&amp;&amp;row.ShotId==&quot;Z99&quot;&amp;&amp;row.XMm==.017&amp;&amp;row.YMm==-.019&amp;&amp;!row.IsDesignCoordinate)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes))</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>69</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_same_path_same_stamp_replacement_refreshes_sha_and_value&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);var source=await f.Backen</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_same_path_same_stamp_replacement_refreshes_sha_and_value&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);var source=await f.Ba…</td></tr>
+<tr><td>71</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>71</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>71</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>71</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>71</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>71</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>71</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>71</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.002,.003){IsDesignCoordinate=true}])</td></tr>
+<tr><td>71</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>72</td><td>await</td><td>비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(saved.FilePath)</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.GetLastWriteTimeUtc(saved.FilePath)</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(saved.FilePath)</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var stamp=System.IO.File.GetLastWriteTimeUtc(saved.FilePath);</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var text=await System.IO.File.ReadAllTextAsync(saved.FilePath);</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: stamp=System.IO.File.GetLastWriteTimeUtc(saved.FilePath)</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: text=await System.IO.File.ReadAllTextAsync(saved.FilePath)</td></tr>
+<tr><td>73</td><td>await</td><td>비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(saved.FilePath,text.Replace(&quot;0.002000&quot;,&quot;0.007000&quot;,StringComparison.Ordinal))</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(saved.FilePath,text.Replace(&quot;0.002000&quot;,&quot;0.007000&quot;,StringComparison.Ordinal))</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.Replace(&quot;0.002000&quot;,&quot;0.007000&quot;,StringComparison.Ordinal)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.SetLastWriteTimeUtc(saved.FilePath,stamp)</td></tr>
+<tr><td>74</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!;</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.ContentSha256!=saved.ContentSha256&amp;&amp;final.FilePath==saved.FilePath&amp;&amp;final.ValuesByPointKey[source.Points.Single(point=&gt;point.ShotNo==1).Key].XUm==7)</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Single(point=&gt;point.ShotNo==1)</td></tr>
+<tr><td>77</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_model_coordinate_run_and_geometry_mismatch_are_rejected&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default); foreach(var bad in new[]{source with { Context=source.Context w</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_model_coordinate_run_and_geometry_mismatch_are_rejected&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default); foreach(var bad in new[]{source with { Context=source.Conte…</td></tr>
+<tr><td>79</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>79</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>79</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>79</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>79</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: Context=source.Context with { RecipeId=&quot;OTHER&quot; }</td></tr>
+<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: RecipeId=&quot;OTHER&quot;</td></tr>
+<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: Context=source.Context with { RunId=&quot;OTHER&quot; }</td></tr>
+<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: RunId=&quot;OTHER&quot;</td></tr>
+<tr><td>80</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var bad in new[]{source with { Context=source.Context with { RecipeId=&quot;OTHER&quot; } },source with { Context=source.Context with { RunId=&quot;OTHER&quot; } }, source with { Context=source.Context with { CoordinateSignature=&quot;OTHER&quot; } },</td></tr>
+<tr><td>81</td><td>assignment</td><td>값을 대상에 대입합니다: Context=source.Context with { CoordinateSignature=&quot;OTHER&quot; }</td></tr>
+<tr><td>81</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateSignature=&quot;OTHER&quot;</td></tr>
+<tr><td>81</td><td>assignment</td><td>값을 대상에 대입합니다: ShiftOffsetXmm=1</td></tr>
+<tr><td>82</td><td>assignment</td><td>값을 대상에 대입합니다: Points=source.Points.Select((point,index)=&gt;index==0?point with { XMm=point.XMm+1 }:point).ToArray()</td></tr>
+<tr><td>82</td><td>assignment</td><td>값을 대상에 대입합니다: XMm=point.XMm+1</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select((point,index)=&gt;index==0?point with { XMm=point.XMm+1 }:point).ToArray()</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select((point,index)=&gt;index==0?point with { XMm=point.XMm+1 }:point)</td></tr>
+<tr><td>82</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: index==0?point with { XMm=point.XMm+1 }:point</td></tr>
+<tr><td>83</td><td>await</td><td>비동기 완료를 기다립니다: await Reject(()=&gt;f.Backend.ReadSavedOffsetSnapshotAsync(bad,default))</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=&gt;f.Backend.ReadSavedOffsetSnapshotAsync(bad,default))</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(bad,default)</td></tr>
+<tr><td>84</td><td>assignment</td><td>값을 대상에 대입합니다: f.Selected=&quot;OTHER&quot;</td></tr>
+<tr><td>84</td><td>await</td><td>비동기 완료를 기다립니다: await Reject(()=&gt;f.Backend.ExportFinalOffsetBundleAsync(source,path,default))</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,&quot;must-not-export.json&quot;)</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=&gt;f.Backend.ExportFinalOffsetBundleAsync(source,path,default))</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!System.IO.File.Exists(path))</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(path)</td></tr>
+<tr><td>84</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path=Path.Combine(f.Root,&quot;must-not-export.json&quot;);</td></tr>
+<tr><td>84</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path=Path.Combine(f.Root,&quot;must-not-export.json&quot;)</td></tr>
+<tr><td>86</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_reads_do_not_call_operation_guard_or_write_recipe&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var guards=0; var backend=new CManualInspectionBackend(f.Review,new(ne</td></tr>
+<tr><td>86</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_reads_do_not_call_operation_guard_or_write_recipe&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var guards=0; var backend=new CManualInspectionBackend(f.Review,ne…</td></tr>
+<tr><td>88</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var guards=0;</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: guards=0</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionBackend(f.Review,new(new RecipesFile(f)),f.Settings,f.Results,f.Offsets,()=&gt;f.Selected,null,()=&gt;{guards++;throw new Exception(&quot;device guard must not execute&quot;);})</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(new RecipesFile(f))</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RecipesFile(f)</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Exception(&quot;device guard must not execute&quot;)</td></tr>
+<tr><td>89</td><td>local-declaration</td><td>지역 변수를 선언합니다: var backend=new CManualInspectionBackend(f.Review,new(new RecipesFile(f)),f.Settings,f.Results,f.Offsets,()=&gt;f.Selected,null,()=&gt;{guards++;throw new Exception(&quot;device guard must not execute&quot;);});</td></tr>
+<tr><td>89</td><td>throw</td><td>예외를 발생/전달합니다: throw new Exception(&quot;device guard must not execute&quot;);</td></tr>
+<tr><td>89</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: backend=new CManualInspectionBackend(f.Review,new(new RecipesFile(f)),f.Settings,f.Results,f.Offsets,()=&gt;f.Selected,null,()=&gt;{guards++;throw new Exception(&quot;device guard must not execute&quot;);})</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(f.Recipe)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(f.SettingRows)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,&quot;final-readonly.json&quot;)</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var recipe=JsonSerializer.Serialize(f.Recipe);</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var settings=JsonSerializer.Serialize(f.SettingRows);</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path=Path.Combine(f.Root,&quot;final-readonly.json&quot;);</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: recipe=JsonSerializer.Serialize(f.Recipe)</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: settings=JsonSerializer.Serialize(f.SettingRows)</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path=Path.Combine(f.Root,&quot;final-readonly.json&quot;)</td></tr>
+<tr><td>91</td><td>await</td><td>비동기 완료를 기다립니다: await backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>91</td><td>await</td><td>비동기 완료를 기다립니다: await backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>92</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(guards==0&amp;&amp;JsonSerializer.Serialize(f.Recipe)==recipe&amp;&amp;JsonSerializer.Serialize(f.SettingRows)==settings&amp;&amp;(await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath==&quot;&quot;)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(f.Recipe)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(f.SettingRows)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>94</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_watch_roots_include_all_declared_result_roots_and_offset_store&quot;,async()=&gt; { var f=new Fixture();var results=new ExtraResultRoots(f.Root);var backend=new CManualInspectionBackend(f.Review,new(new RecipesFi</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_watch_roots_include_all_declared_result_roots_and_offset_store&quot;,async()=&gt; { var f=new Fixture();var results=new ExtraResultRoots(f.Root);var backend=new CManualInspectionBackend(f.Review,new(new Recip…</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ExtraResultRoots(f.Root)</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionBackend(f.Review,new(new RecipesFile(f)),f.Settings,results,f.Offsets,()=&gt;f.Selected,null,()=&gt;{})</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(new RecipesFile(f))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RecipesFile(f)</td></tr>
+<tr><td>96</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>96</td><td>local-declaration</td><td>지역 변수를 선언합니다: var results=new ExtraResultRoots(f.Root);</td></tr>
+<tr><td>96</td><td>local-declaration</td><td>지역 변수를 선언합니다: var backend=new CManualInspectionBackend(f.Review,new(new RecipesFile(f)),f.Settings,results,f.Offsets,()=&gt;f.Selected,null,()=&gt;{});</td></tr>
+<tr><td>96</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>96</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: results=new ExtraResultRoots(f.Root)</td></tr>
+<tr><td>96</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: backend=new CManualInspectionBackend(f.Review,new(new RecipesFile(f)),f.Settings,results,f.Offsets,()=&gt;f.Selected,null,()=&gt;{})</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.WatchRoots.Count==4&amp;&amp;results.SearchRootPaths.All(path=&gt;backend.WatchRoots.Contains(path,StringComparer.OrdinalIgnoreCase))&amp;&amp;backend.WatchRoots.Contains(f.Offsets.RootPath,StringComparer.OrdinalIgnoreCase))</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: results.SearchRootPaths.All(path=&gt;backend.WatchRoots.Contains(path,StringComparer.OrdinalIgnoreCase))</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: backend.WatchRoots.Contains(path,StringComparer.OrdinalIgnoreCase)</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: backend.WatchRoots.Contains(f.Offsets.RootPath,StringComparer.OrdinalIgnoreCase)</td></tr>
+<tr><td>99</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;final_native_unassigned_legacy_scanner_row_is_never_guessed_as_head1_design&quot;,async()=&gt; { var f=new Fixture(settingOverrides:new(){[&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;,[&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;}); var target=f.Review.Crea</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;final_native_unassigned_legacy_scanner_row_is_never_guessed_as_head1_design&quot;,async()=&gt; { var f=new Fixture(settingOverrides:new(){[&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;,[&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;}); var target=f.Review.…</td></tr>
+<tr><td>101</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;</td></tr>
+<tr><td>101</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){[&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;,[&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;})</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;,[&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;}</td></tr>
+<tr><td>101</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){[&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;,[&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;});</td></tr>
+<tr><td>101</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture(settingOverrides:new(){[&quot;H01_AK_POSITION_X&quot;]=&quot;1000&quot;,[&quot;H01_SCAN_FIELD_WIDTH_X&quot;]=&quot;1&quot;})</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,11).Points.First(point=&gt;point.HeadNo==0)</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,11)</td></tr>
+<tr><td>102</td><td>local-declaration</td><td>지역 변수를 선언합니다: var target=f.Review.CreateAllPlan(f.Recipe,11).Points.First(point=&gt;point.HeadNo==0);</td></tr>
+<tr><td>102</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: target=f.Review.CreateAllPlan(f.Recipe,11).Points.First(point=&gt;point.HeadNo==0)</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX)</td></tr>
+<tr><td>103</td><td>local-declaration</td><td>지역 변수를 선언합니다: var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX);</td></tr>
+<tr><td>103</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX)</td></tr>
+<tr><td>104</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=false</td></tr>
+<tr><td>104</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}])</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}])</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>104</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]);</td></tr>
+<tr><td>104</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bytes=System.IO.File.ReadAllBytes(saved.FilePath);</td></tr>
+<tr><td>104</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}])</td></tr>
+<tr><td>104</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bytes=System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>105</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,&quot;invalid-head-final.json&quot;)</td></tr>
+<tr><td>105</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>105</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path=Path.Combine(f.Root,&quot;invalid-head-final.json&quot;);</td></tr>
+<tr><td>105</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>105</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path=Path.Combine(f.Root,&quot;invalid-head-final.json&quot;)</td></tr>
+<tr><td>106</td><td>await</td><td>비동기 완료를 기다립니다: await Reject(()=&gt;f.Backend.ReadSavedOffsetSnapshotAsync(source,default))</td></tr>
+<tr><td>106</td><td>await</td><td>비동기 완료를 기다립니다: await Reject(()=&gt;f.Backend.ExportFinalOffsetBundleAsync(source,path,default))</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=&gt;f.Backend.ReadSavedOffsetSnapshotAsync(source,default))</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=&gt;f.Backend.ExportFinalOffsetBundleAsync(source,path,default))</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!System.IO.File.Exists(path)&amp;&amp;System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes))</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(path)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>108</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>108</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=true}])</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=true}])</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.CellNo,name,.004,.002){IsDesignCoordinate=true}</td></tr>
+<tr><td>108</td><td>local-declaration</td><td>지역 변수를 선언합니다: var design=await f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>108</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: design=await f.Offsets.SaveNew(&quot;QA&quot;,[new(target.CellNo,name,.004,.002){IsDesignCoordinate=true}])</td></tr>
+<tr><td>109</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ReadSavedOffsetSnapshotAsync(source,default)</td></tr>
+<tr><td>109</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!;</td></tr>
+<tr><td>109</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(await f.Backend.ReadSavedOffsetSnapshotAsync(source,default))!</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.FilePath==design.FilePath&amp;&amp;final.ValuesByPointKey[source.Points.Single(point=&gt;point.ShotNo==target.ShotNo).Key]==new ST_MANUAL_OFFSET(4,2))</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Single(point=&gt;point.ShotNo==target.ShotNo)</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(4,2)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.InitializedOffsetKeys.Count==source.Points.Select(point=&gt;point.OffsetKey).Distinct().Count()-1)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey).Distinct().Count()</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey).Distinct()</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=&gt;point.OffsetKey)</td></tr>
+<tr><td>112</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportFinalOffsetBundleAsync(source,path,default)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.Exists(path))</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(path)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunFinalOffsetSnapshotChecks&quot;]
+ N0[&quot;L80 foreach&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L118">PropertyDeclaration <code>RootPath</code> · L118–118</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L118-L118">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:118–118</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Program.ExtraResultRoots.RootPath</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:11501:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>118</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,&quot;Review&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L119">PropertyDeclaration <code>SearchRootPaths</code> · L119–119</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L119-L119">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:119–119</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Program.ExtraResultRoots.SearchRootPaths</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:11501:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>119</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>119</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,&quot;ReviewResult&quot;)</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,&quot;InspectionArchive&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L120">MethodDeclaration <code>Load</code> · L120–120</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L120-L120">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:120–120</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA&gt; Program.ExtraResultRoots.Load(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:11501:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>120</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>120</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L121">MethodDeclaration <code>Save</code> · L121–121</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L121-L121">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:121–121</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.ExtraResultRoots.Save(Drilling.Common.Review.ST_REVIEW_RESULT_DATA, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:11501:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>result</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_DATA</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>121</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>121</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

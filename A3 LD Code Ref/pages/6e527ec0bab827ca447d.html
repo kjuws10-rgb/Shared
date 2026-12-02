@@ -1,0 +1,409 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs">Git 원본</a></p><h1>tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>c9aac7fdc17c51a2c45ebd937772477eba91ff91f4c29105bd52a01b795df3a9</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>6,297 bytes / 80 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/6e527ec0bab827ca447d.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>9–80</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>MasterCompatibilityCases</td><td>MethodDeclaration</td><td>L11–79</td><td>System.Threading.Tasks.Task Program.MasterCompatibilityCases()</td></tr>
+<tr><td>StageFields</td><td>LocalFunctionStatement</td><td>L13–18</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt; StageFields()</td></tr>
+<tr><td>Info</td><td>LocalFunctionStatement</td><td>L21–23</td><td>Drilling.Common.Product.ST_PRODUCT_INFO Info(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, System.DateTimeOffset, string)</td></tr>
+<tr><td>Product</td><td>LocalFunctionStatement</td><td>L24–28</td><td>Drilling.Common.Product.ST_PRODUCT_DATA Product(Drilling.Common.Product.ST_PRODUCT_INFO)</td></tr>
+<tr><td>Store</td><td>LocalFunctionStatement</td><td>L29–33</td><td>(Drilling.File.Product.CProductFile File, string Root) Store()</td></tr>
+<tr><td>Run</td><td>LocalFunctionStatement</td><td>L70–71</td><td>string Run(Drilling.Common.Product.ST_PRODUCT_DATA, string)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L11">MethodDeclaration <code>MasterCompatibilityCases</code> · L11–79</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L11-L79">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:11–79</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.MasterCompatibilityCases()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:202:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>34</td><td>DateTimeOffset.Parse</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.Parse(string, System.IFormatProvider?)</td></tr>
+<tr><td>35</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>37</td><td>StageFields</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>38</td><td>new ST_STAGE_GLASS_DATA_SNAPSHOT</td><td>resolved</td><td>Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT.ST_STAGE_GLASS_DATA_SNAPSHOT(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, System.DateTimeOffset) · Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:17</td></tr>
+<tr><td>38</td><td>Info</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>40</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>40</td><td>info.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>40</td><td>info.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>40</td><td>info.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>41</td><td>Store</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>store.SaveActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:98</td></tr>
+<tr><td>41</td><td>Product</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>42</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>42</td><td>CStageGlassDataMap.ProductFieldNames.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.All&lt;string&gt;(System.Func&lt;string, bool&gt;)</td></tr>
+<tr><td>42</td><td>loaded.Product.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>43</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>44</td><td>loaded.Parameters.ContainsKey</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;.ContainsKey(string)</td></tr>
+<tr><td>44</td><td>loaded.Parameters.ContainsKey</td><td>resolved · 동적 구현 선택 가능</td><td>bool System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;.ContainsKey(string)</td></tr>
+<tr><td>45</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>Info(snapshot.Values,created,&quot;SELECTED-OVERRIDE&quot;).Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>45</td><td>Info</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>51</td><td>StageFields</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>Product</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>Info(stage,created).Set(&quot;PRODUCT_RESULT&quot;,values.Process).Set</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_INFO Drilling.Common.Product.ST_PRODUCT_INFO.Set(string, string) · Drilling.Common/Product/CProductManager.cs:968</td></tr>
+<tr><td>52</td><td>Info(stage,created).Set</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_INFO Drilling.Common.Product.ST_PRODUCT_INFO.Set(string, string) · Drilling.Common/Product/CProductManager.cs:968</td></tr>
+<tr><td>52</td><td>Info</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>Store</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>store.SaveActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:98</td></tr>
+<tr><td>53</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>54</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>loaded.Product.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>54</td><td>loaded.Product.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>55</td><td>store.SaveActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:98</td></tr>
+<tr><td>55</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>55</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>58</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>Store</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string, string)</td></tr>
+<tr><td>60</td><td>Directory.CreateDirectory</td><td>resolved</td><td>System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string)</td></tr>
+<tr><td>61</td><td>System.IO.File.WriteAllTextAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.IO.File.WriteAllTextAsync(string, string?, System.Threading.CancellationToken)</td></tr>
+<tr><td>61</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>63</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>63</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>old.Product.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>64</td><td>store.SaveActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:98</td></tr>
+<tr><td>64</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>65</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>loaded.Product.Get</td><td>resolved</td><td>string Drilling.Common.Product.ST_PRODUCT_INFO.Get(string) · Drilling.Common/Product/CProductManager.cs:963</td></tr>
+<tr><td>67</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>69</td><td>typeof(CManualInspectionBackend).GetMethod</td><td>resolved</td><td>System.Reflection.MethodInfo? System.Type.GetMethod(string, System.Reflection.BindingFlags)</td></tr>
+<tr><td>72</td><td>Product</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>Info</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>StageFields</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>Product</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>Info</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>StageFields</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>created.AddSeconds</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.AddSeconds(double)</td></tr>
+<tr><td>73</td><td>Store</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>73</td><td>store.SaveActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:98</td></tr>
+<tr><td>73</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>74</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>74</td><td>Run</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>74</td><td>Run</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>75</td><td>store.SaveActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:98</td></tr>
+<tr><td>75</td><td>store.LoadActive</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) · Drilling.File/Product/CProductFile.cs:12</td></tr>
+<tr><td>76</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>76</td><td>Run</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>76</td><td>Run</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>77</td><td>Run</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>Run</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.Parse(&quot;2026-11-24T10:20:30+09:00&quot;,CultureInfo.InvariantCulture)</td></tr>
+<tr><td>34</td><td>local-declaration</td><td>지역 변수를 선언합니다: var created=DateTimeOffset.Parse(&quot;2026-11-24T10:20:30+09:00&quot;,CultureInfo.InvariantCulture);</td></tr>
+<tr><td>34</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: created=DateTimeOffset.Parse(&quot;2026-11-24T10:20:30+09:00&quot;,CultureInfo.InvariantCulture)</td></tr>
+<tr><td>35</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;master_stage_product_fields_roundtrip_preserves_ppid_and_separate_recipe_parameters&quot;,async()=&gt; { var stage=StageFields();stage[&quot;UNTRUSTED_EXTRA&quot;]=&quot;not-a-host-field&quot;;stage[&quot;PRODUCT_RESULT&quot;]=&quot;OK&quot;; var snapshot=new ST_ST</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;master_stage_product_fields_roundtrip_preserves_ppid_and_separate_recipe_parameters&quot;,async()=&gt; { var stage=StageFields();stage[&quot;UNTRUSTED_EXTRA&quot;]=&quot;not-a-host-field&quot;;stage[&quot;PRODUCT_RESULT&quot;]=&quot;OK&quot;; var snapshot=new S…</td></tr>
+<tr><td>37</td><td>assignment</td><td>값을 대상에 대입합니다: stage[&quot;UNTRUSTED_EXTRA&quot;]=&quot;not-a-host-field&quot;</td></tr>
+<tr><td>37</td><td>assignment</td><td>값을 대상에 대입합니다: stage[&quot;PRODUCT_RESULT&quot;]=&quot;OK&quot;</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields()</td></tr>
+<tr><td>37</td><td>local-declaration</td><td>지역 변수를 선언합니다: var stage=StageFields();</td></tr>
+<tr><td>37</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: stage=StageFields()</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(snapshot.Values,created)</td></tr>
+<tr><td>38</td><td>local-declaration</td><td>지역 변수를 선언합니다: var snapshot=new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created);</td></tr>
+<tr><td>38</td><td>local-declaration</td><td>지역 변수를 선언합니다: var info=Info(snapshot.Values,created);</td></tr>
+<tr><td>38</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: snapshot=new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created)</td></tr>
+<tr><td>38</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: info=Info(snapshot.Values,created)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(snapshot.GlassId==&quot;SYNTHETIC-GLASS&quot;&amp;&amp;snapshot.LotId==&quot;SYNTHETIC-LOT&quot;&amp;&amp;snapshot.Ppid==&quot;QA&quot;)</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(info.Get(&quot;PPID&quot;)==snapshot.Ppid&amp;&amp;info.Get(&quot;PRODUCT_RESULT&quot;)==&quot;PENDING&quot;&amp;&amp;info.Get(&quot;UNTRUSTED_EXTRA&quot;)==&quot;&quot;)</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: info.Get(&quot;PPID&quot;)</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: info.Get(&quot;PRODUCT_RESULT&quot;)</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: info.Get(&quot;UNTRUSTED_EXTRA&quot;)</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: var(store,_)=Store()</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveActive(Product(info))</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Store()</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(Product(info))</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Product(info)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var loaded=(await store.LoadActive())!;</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: loaded=(await store.LoadActive())!</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(CStageGlassDataMap.ProductFieldNames.All(name=&gt;loaded.Product.Get(name)==stage[name]))</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.ProductFieldNames.All(name=&gt;loaded.Product.Get(name)==stage[name])</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get(name)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.GlassId==snapshot.GlassId&amp;&amp;loaded.RecipeId==snapshot.Ppid&amp;&amp;loaded.CreatedAt==created &amp;&amp;loaded.Parameters[&quot;CUSTOM_PROCESS_FACTOR&quot;]==&quot;1.25&quot;&amp;&amp;!loaded.Parameters.ContainsKey(&quot;JUDGEMENT&quot;)&amp;&amp;!loaded.Parameters.Conta…</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Parameters.ContainsKey(&quot;JUDGEMENT&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Parameters.ContainsKey(&quot;PPID&quot;)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Info(snapshot.Values,created,&quot;SELECTED-OVERRIDE&quot;).Get(&quot;PPID&quot;)==&quot;SELECTED-OVERRIDE&quot;)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(snapshot.Values,created,&quot;SELECTED-OVERRIDE&quot;).Get(&quot;PPID&quot;)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(snapshot.Values,created,&quot;SELECTED-OVERRIDE&quot;)</td></tr>
+<tr><td>47</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;master_product_result_and_stage_judgement_remain_distinct_after_actual_file_roundtrip&quot;,async()=&gt; { foreach(var values in new[]{(Stage:&quot;NG&quot;,Process:&quot;OK&quot;,Expected:EN_PRODUCT_RESULT.OK),(Stage:&quot;OK&quot;,Process:&quot;NG&quot;,Expected:</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;master_product_result_and_stage_judgement_remain_distinct_after_actual_file_roundtrip&quot;,async()=&gt; { foreach(var values in new[]{(Stage:&quot;NG&quot;,Process:&quot;OK&quot;,Expected:EN_PRODUCT_RESULT.OK),(Stage:&quot;OK&quot;,Process:&quot;NG&quot;,Expec…</td></tr>
+<tr><td>49</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var values in new[]{(Stage:&quot;NG&quot;,Process:&quot;OK&quot;,Expected:EN_PRODUCT_RESULT.OK),(Stage:&quot;OK&quot;,Process:&quot;NG&quot;,Expected:EN_PRODUCT_RESULT.NG)})</td></tr>
+<tr><td>51</td><td>assignment</td><td>값을 대상에 대입합니다: stage[&quot;JUDGEMENT&quot;]=values.Stage</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields()</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var stage=StageFields();</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: stage=StageFields()</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Product(Info(stage,created).Set(&quot;PRODUCT_RESULT&quot;,values.Process).Set(&quot;PRODUCT_STATE&quot;,&quot;COMPLETED&quot;))</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(stage,created).Set(&quot;PRODUCT_RESULT&quot;,values.Process).Set(&quot;PRODUCT_STATE&quot;,&quot;COMPLETED&quot;)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(stage,created).Set(&quot;PRODUCT_RESULT&quot;,values.Process)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(stage,created)</td></tr>
+<tr><td>52</td><td>local-declaration</td><td>지역 변수를 선언합니다: var product=Product(Info(stage,created).Set(&quot;PRODUCT_RESULT&quot;,values.Process).Set(&quot;PRODUCT_STATE&quot;,&quot;COMPLETED&quot;));</td></tr>
+<tr><td>52</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: product=Product(Info(stage,created).Set(&quot;PRODUCT_RESULT&quot;,values.Process).Set(&quot;PRODUCT_STATE&quot;,&quot;COMPLETED&quot;))</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: var(store,_)=Store()</td></tr>
+<tr><td>53</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveActive(product)</td></tr>
+<tr><td>53</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Store()</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(product)</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>53</td><td>local-declaration</td><td>지역 변수를 선언합니다: var loaded=(await store.LoadActive())!;</td></tr>
+<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: loaded=(await store.LoadActive())!</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.Result==values.Expected&amp;&amp;loaded.Product.Get(&quot;JUDGEMENT&quot;)==values.Stage&amp;&amp;loaded.Product.Get(&quot;PRODUCT_RESULT&quot;)==values.Process&amp;&amp;loaded.State==EN_PRODUCT_STATE.Completed)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get(&quot;JUDGEMENT&quot;)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get(&quot;PRODUCT_RESULT&quot;)</td></tr>
+<tr><td>55</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveActive(loaded)</td></tr>
+<tr><td>55</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(loaded)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True((await store.LoadActive())!.Result==values.Expected)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>58</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;master_legacy_judgement_only_active_product_fallback_survives_new_writer&quot;,async()=&gt; { var(store,root)=Store();var directory=Path.Combine(root,&quot;Data&quot;,&quot;Product&quot;);Directory.CreateDirectory(directory); await System.IO.Fil</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;master_legacy_judgement_only_active_product_fallback_survives_new_writer&quot;,async()=&gt; { var(store,root)=Store();var directory=Path.Combine(root,&quot;Data&quot;,&quot;Product&quot;);Directory.CreateDirectory(directory); await System.IO…</td></tr>
+<tr><td>60</td><td>assignment</td><td>값을 대상에 대입합니다: var(store,root)=Store()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Store()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,&quot;Data&quot;,&quot;Product&quot;)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(directory)</td></tr>
+<tr><td>60</td><td>local-declaration</td><td>지역 변수를 선언합니다: var directory=Path.Combine(root,&quot;Data&quot;,&quot;Product&quot;);</td></tr>
+<tr><td>60</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: directory=Path.Combine(root,&quot;Data&quot;,&quot;Product&quot;)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory,&quot;ActiveProduct.csv&quot;)</td></tr>
+<tr><td>61</td><td>await</td><td>비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(Path.Combine(directory,&quot;ActiveProduct.csv&quot;), &quot;TYPE,NAME,VALUE\r\nPRODUCT,H_GLASSID,LEGACY-SYNTHETIC\r\nPRODUCT,PPID,QA\r\nPRODUCT,JUDGEMENT,NG\r\nPRODUCT,PRODUCT_STATE,COMPLETED\r\nRECIPE,CUS</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(Path.Combine(directory,&quot;ActiveProduct.csv&quot;), &quot;TYPE,NAME,VALUE\r\nPRODUCT,H_GLASSID,LEGACY-SYNTHETIC\r\nPRODUCT,PPID,QA\r\nPRODUCT,JUDGEMENT,NG\r\nPRODUCT,PRODUCT_STATE,COMPLETED\r\nRECIPE…</td></tr>
+<tr><td>63</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(old.Result==EN_PRODUCT_RESULT.NG&amp;&amp;old.Product.Get(&quot;PRODUCT_RESULT&quot;)==&quot;&quot;&amp;&amp;old.RecipeId==&quot;QA&quot;)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: old.Product.Get(&quot;PRODUCT_RESULT&quot;)</td></tr>
+<tr><td>63</td><td>local-declaration</td><td>지역 변수를 선언합니다: var old=(await store.LoadActive())!;</td></tr>
+<tr><td>63</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: old=(await store.LoadActive())!</td></tr>
+<tr><td>64</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveActive(old)</td></tr>
+<tr><td>64</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(old)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var loaded=(await store.LoadActive())!;</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: loaded=(await store.LoadActive())!</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.Result==EN_PRODUCT_RESULT.NG&amp;&amp;loaded.Product.Get(&quot;JUDGEMENT&quot;)==&quot;NG&quot;&amp;&amp;loaded.Parameters[&quot;CUSTOM_PROCESS_FACTOR&quot;]==&quot;1.25&quot;)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get(&quot;JUDGEMENT&quot;)</td></tr>
+<tr><td>67</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;master_stage_product_roundtrip_retains_review_run_identity_and_separates_repeated_glass_runs&quot;,async()=&gt; { var mapper=typeof(CManualInspectionBackend).GetMethod(&quot;CreateRunIdentity&quot;,BindingFlags.NonPublic|BindingFlags.S</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;master_stage_product_roundtrip_retains_review_run_identity_and_separates_repeated_glass_runs&quot;,async()=&gt; { var mapper=typeof(CManualInspectionBackend).GetMethod(&quot;CreateRunIdentity&quot;,BindingFlags.NonPublic|BindingFla…</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionBackend).GetMethod(&quot;CreateRunIdentity&quot;,BindingFlags.NonPublic|BindingFlags.Static)</td></tr>
+<tr><td>69</td><td>local-declaration</td><td>지역 변수를 선언합니다: var mapper=typeof(CManualInspectionBackend).GetMethod(&quot;CreateRunIdentity&quot;,BindingFlags.NonPublic|BindingFlags.Static)!;</td></tr>
+<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mapper=typeof(CManualInspectionBackend).GetMethod(&quot;CreateRunIdentity&quot;,BindingFlags.NonPublic|BindingFlags.Static)!</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Product(Info(StageFields(),created))</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(StageFields(),created)</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Product(Info(StageFields(),created.AddSeconds(1)))</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Info(StageFields(),created.AddSeconds(1))</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: created.AddSeconds(1)</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first=Product(Info(StageFields(),created));</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var second=Product(Info(StageFields(),created.AddSeconds(1)));</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first=Product(Info(StageFields(),created))</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: second=Product(Info(StageFields(),created.AddSeconds(1)))</td></tr>
+<tr><td>73</td><td>assignment</td><td>값을 대상에 대입합니다: var(store,_)=Store()</td></tr>
+<tr><td>73</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveActive(first)</td></tr>
+<tr><td>73</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Store()</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(first)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var loadedFirst=(await store.LoadActive())!;</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: loadedFirst=(await store.LoadActive())!</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Run(first)==Run(loadedFirst)&amp;&amp;loadedFirst.ProductId==&quot;PRODUCT-1&quot;&amp;&amp;loadedFirst.CreatedAt==created)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Run(first)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedFirst)</td></tr>
+<tr><td>75</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveActive(second)</td></tr>
+<tr><td>75</td><td>await</td><td>비동기 완료를 기다립니다: await store.LoadActive()</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(second)</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var loadedSecond=(await store.LoadActive())!;</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: loadedSecond=(await store.LoadActive())!</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(loadedFirst.GlassId==loadedSecond.GlassId&amp;&amp;loadedFirst.ProductId==loadedSecond.ProductId&amp;&amp;Run(loadedFirst)!=Run(loadedSecond))</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedFirst)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedSecond)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Run(loadedSecond,&quot;OTHER-SELECTED-RECIPE&quot;)!=Run(loadedSecond))</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedSecond,&quot;OTHER-SELECTED-RECIPE&quot;)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedSecond)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;MasterCompatibilityCases&quot;]
+ N0[&quot;L49 foreach&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L13">LocalFunctionStatement <code>StageFields</code> · L13–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L13-L18">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:13–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt; StageFields()</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:202:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>13</td><td>CStageGlassDataMap.ProductFieldNames.Select((name,index)=&gt;(name,index)) .ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt; System.Collections.Generic.IEnumerable&lt;(string name, int index)&gt;.ToDictionary&lt;(string name, int index), string, string&gt;(System.Func&lt;(string name, int index), string&gt;, System.Func&lt;(string name, int index), string&gt;, System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>13</td><td>CStageGlassDataMap.ProductFieldNames.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;(string name, int index)&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Select&lt;string, (string name, int index)&gt;(System.Func&lt;string, int, (string name, int index)&gt;)</td></tr>
+<tr><td>17</td><td>pair.index.ToString</td><td>resolved</td><td>string int.ToString(System.IFormatProvider?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.ProductFieldNames.Select((name,index)=&gt;(name,index))</td></tr>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.ProductFieldNames.Select((name,index)=&gt;(name,index)) .ToDictionary(pair=&gt;pair.name,pair=&gt;pair.name switch { &quot;H_GLASSID&quot;=&gt;&quot;SYNTHETIC-GLASS&quot;, &quot;LOTID&quot;=&gt;&quot;SYNTHETIC-LOT&quot;, &quot;PPID&quot;=&gt;&quot;QA&quot;, &quot;PRODUCTID&quot;=&gt;&quot;PRODUCT…</td></tr>
+<tr><td>14</td><td>switch-expression</td><td>값별 결과식을 선택합니다: pair.name switch { &quot;H_GLASSID&quot;=&gt;&quot;SYNTHETIC-GLASS&quot;, &quot;LOTID&quot;=&gt;&quot;SYNTHETIC-LOT&quot;, &quot;PPID&quot;=&gt;&quot;QA&quot;, &quot;PRODUCTID&quot;=&gt;&quot;PRODUCT-1&quot;, &quot;JUDGEMENT&quot;=&gt;&quot;NG&quot;, _=&gt;&quot;V&quot;+pair.index.ToString(CultureInfo.InvariantCulture) }</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: pair.index.ToString(CultureInfo.InvariantCulture)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;StageFields&quot;]
+ N0[&quot;L14 switch-expression&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">LocalFunctionStatement <code>Info</code> · L21–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L21-L23">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:21–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Product.ST_PRODUCT_INFO Info(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, System.DateTimeOffset, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Product.ST_PRODUCT_INFO</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:202:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>fields</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>created</td><td>System.DateTimeOffset</td><td>None</td><td>False /</td></tr>
+<tr><td>ppid</td><td>string</td><td>None</td><td>True / &quot;&quot;</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>22</td><td>typeof(CProductManager).GetMethod(&quot;CreateProductInfo&quot;,BindingFlags.NonPublic|BindingFlags.Static)! .Invoke</td><td>resolved</td><td>object? System.Reflection.MethodBase.Invoke(object?, object?[]?)</td></tr>
+<tr><td>22</td><td>typeof(CProductManager).GetMethod</td><td>resolved</td><td>System.Reflection.MethodInfo? System.Type.GetMethod(string, System.Reflection.BindingFlags)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CProductManager).GetMethod(&quot;CreateProductInfo&quot;,BindingFlags.NonPublic|BindingFlags.Static)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CProductManager).GetMethod(&quot;CreateProductInfo&quot;,BindingFlags.NonPublic|BindingFlags.Static)! .Invoke(null,[fields[&quot;H_GLASSID&quot;],fields[&quot;LOTID&quot;],&quot;SYNTHETIC-PROCESS&quot;,ppid,fields,created])</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">LocalFunctionStatement <code>Product</code> · L24–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L24-L28">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:24–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Product.ST_PRODUCT_DATA Product(Drilling.Common.Product.ST_PRODUCT_INFO)</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Product.ST_PRODUCT_DATA</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:202:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>info</td><td>Drilling.Common.Product.ST_PRODUCT_INFO</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>24</td><td>new</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_DATA.ST_PRODUCT_DATA(Drilling.Common.Product.ST_PRODUCT_INFO, Drilling.Common.Product.ST_PRODUCT_RECIPE_DATA, Drilling.Common.Product.ST_PRODUCT_ALIGN_DATA, Drilling.Common.Product.ST_PRODUCT_DISTORTION_DATA, Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA, Drilling.Common.Product.ST_PRODUCT_RUNTIME_DATA) · Drilling.Common/Product/CProductManager.cs:991</td></tr>
+<tr><td>25</td><td>new</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_RECIPE_DATA.ST_PRODUCT_RECIPE_DATA(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;) · Drilling.Common/Product/CProductManager.cs:978</td></tr>
+<tr><td>25</td><td>new Dictionary&lt;string,string&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;.Dictionary()</td></tr>
+<tr><td>26</td><td>new</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_ALIGN_DATA.ST_PRODUCT_ALIGN_DATA(Drilling.Common.Product.EN_PRODUCT_PROCESS_STATE, string, double?, double?, double?) · Drilling.Common/Product/CProductManager.cs:940</td></tr>
+<tr><td>27</td><td>new</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_DISTORTION_DATA.ST_PRODUCT_DISTORTION_DATA(Drilling.Common.Product.EN_PRODUCT_PROCESS_STATE, string, double?) · Drilling.Common/Product/CProductManager.cs:941</td></tr>
+<tr><td>28</td><td>new</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA.ST_PRODUCT_REVIEW_DATA(Drilling.Common.Product.EN_PRODUCT_PROCESS_STATE, System.DateTimeOffset?, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT&gt;) · Drilling.Common/Product/CProductManager.cs:947</td></tr>
+<tr><td>28</td><td>new</td><td>resolved</td><td>Drilling.Common.Product.ST_PRODUCT_RUNTIME_DATA.ST_PRODUCT_RUNTIME_DATA(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Product.ST_PRODUCT_HEAD_RESULT&gt;) · Drilling.Common/Product/CProductManager.cs:979</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(info, new(new Dictionary&lt;string,string&gt;{{&quot;CUSTOM_PROCESS_FACTOR&quot;,&quot;1.25&quot;}}), new(EN_PRODUCT_PROCESS_STATE.NotStarted,&quot;PENDING&quot;,null,null,null), new(EN_PRODUCT_PROCESS_STATE.NotStarted,&quot;PENDING&quot;,null), new(EN_PRODUCT_P…</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(new Dictionary&lt;string,string&gt;{{&quot;CUSTOM_PROCESS_FACTOR&quot;,&quot;1.25&quot;}})</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string,string&gt;{{&quot;CUSTOM_PROCESS_FACTOR&quot;,&quot;1.25&quot;}}</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_PRODUCT_PROCESS_STATE.NotStarted,&quot;PENDING&quot;,null,null,null)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_PRODUCT_PROCESS_STATE.NotStarted,&quot;PENDING&quot;,null)</td></tr>
+<tr><td>28</td><td>assignment</td><td>값을 대상에 대입합니다: RecipeId=&quot;QA&quot;</td></tr>
+<tr><td>28</td><td>assignment</td><td>값을 대상에 대입합니다: BeamNo=11</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_PRODUCT_PROCESS_STATE.NotStarted,null,[]){RecipeId=&quot;QA&quot;,BeamNo=11}</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new([])</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">LocalFunctionStatement <code>Store</code> · L29–33</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L29-L33">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:29–33</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>(Drilling.File.Product.CProductFile File, string Root) Store()</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>(Drilling.File.Product.CProductFile File, string Root)</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:202:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>31</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string, string)</td></tr>
+<tr><td>31</td><td>Path.GetTempPath</td><td>resolved</td><td>string System.IO.Path.GetTempPath()</td></tr>
+<tr><td>31</td><td>Guid.NewGuid().ToString</td><td>resolved</td><td>string System.Guid.ToString(string?)</td></tr>
+<tr><td>31</td><td>Guid.NewGuid</td><td>resolved</td><td>System.Guid System.Guid.NewGuid()</td></tr>
+<tr><td>32</td><td>new CProductFile</td><td>resolved</td><td>Drilling.File.Product.CProductFile.CProductFile(string) · Drilling.File/Product/CProductFile.cs:6</td></tr>
+<tr><td>32</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetTempPath(),&quot;A3MasterCompatibilityTests&quot;,Guid.NewGuid().ToString(&quot;N&quot;))</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetTempPath()</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString(&quot;N&quot;)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid()</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var root=Path.Combine(Path.GetTempPath(),&quot;A3MasterCompatibilityTests&quot;,Guid.NewGuid().ToString(&quot;N&quot;));</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: root=Path.Combine(Path.GetTempPath(),&quot;A3MasterCompatibilityTests&quot;,Guid.NewGuid().ToString(&quot;N&quot;))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CProductFile(Path.Combine(root,&quot;Config&quot;))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,&quot;Config&quot;)</td></tr>
+<tr><td>32</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return(new CProductFile(Path.Combine(root,&quot;Config&quot;)),root);</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L70">LocalFunctionStatement <code>Run</code> · L70–71</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L70-L71">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:70–71</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Run(Drilling.Common.Product.ST_PRODUCT_DATA, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:202:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>p</td><td>Drilling.Common.Product.ST_PRODUCT_DATA</td><td>None</td><td>False /</td></tr>
+<tr><td>selected</td><td>string</td><td>None</td><td>True / &quot;QA&quot;</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>70</td><td>mapper.Invoke</td><td>resolved</td><td>object? System.Reflection.MethodBase.Invoke(object?, object?[]?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: mapper.Invoke(null, [selected,p.ProductId,p.GlassId,p.RecipeId,p.CreatedAt,null,0d,0d])</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | efec9cad32b02c68f4007a4491772b41960b0e3fbf4856c0aa2bdb373be73e55 |
 | 파일 분류 | code |
 | 원본 크기/행 | 15,344 bytes / 300 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -133,14 +133,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_sync` · L16–16
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.UI.Menu.Menus.CManualStageMoveOperation._sync |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -161,14 +161,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_cancellation` · L17–17
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CManualStageMoveOperation._cancellation |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Threading.CancellationTokenSource? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -176,14 +176,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_completion` · L18–18
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.TaskCompletionSource<bool>? Drilling.UI.Menu.Menus.CManualStageMoveOperation._completion |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Threading.Tasks.TaskCompletionSource<bool>? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -191,14 +191,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### EventFieldDeclaration `Changed` · L19–19
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Action? Drilling.UI.Menu.Menus.CManualStageMoveOperation.Changed |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.Action? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -206,14 +206,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsRunning` · L20–20
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsRunning |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -221,14 +221,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsRunning` · L20–20
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsRunning.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -252,14 +252,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsStopping` · L21–21
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsStopping |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -267,14 +267,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStopping` · L21–21
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.IsStopping.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -298,14 +298,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanStop` · L22–22
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L22-L22)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualStageMoveOperation.CanStop |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -325,14 +325,14 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L24–47
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:24–47](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L24-L47)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:24–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L24-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualStageMoveOperation.Move(Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS, double, bool, double) |
 | 접근/수식자 | Public / public, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 입력 계약:
 
@@ -347,9 +347,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L225-L225) | _stageMove.Move | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3920–3920](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L3920-L3920) | ManualStageMoveOperation.Move | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7453–7453](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L7453-L7453) | _stageMove.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L225-L225) | _stageMove.Move | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3920–3920](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L3920-L3920) | ManualStageMoveOperation.Move | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7453–7453](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L7453-L7453) | _stageMove.Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -413,20 +413,20 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L49–49
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L49-L49)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualStageMoveOperation.StopAsync() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L61-L61) | StopAsync | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L61-L61) | StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -444,14 +444,14 @@ flowchart TD
 
 ### MethodDeclaration `StopAsync` · L50–60
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:50–60](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L50-L60)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:50–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L50-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualStageMoveOperation.StopAsync(bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 입력 계약:
 
@@ -463,8 +463,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L49-L49) | StopAsync | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L62-L62) | StopAsync | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L49-L49) | StopAsync | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L62-L62) | StopAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -510,20 +510,20 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L61–61
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L61-L61)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualStageMoveOperation.Stop() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:446–446](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L446-L446) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:446–446](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L446-L446) | .Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -542,14 +542,14 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L62–62
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L62-L62)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L62-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualStageMoveOperation.Stop(bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualStageMoveOperation |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:380:ClassDeclaration |
 
 입력 계약:
 
@@ -561,9 +561,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L253-L253) | .Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3943–3943](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L3943-L3943) | ManualStageMoveOperation.Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7478–7478](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L7478-L7478) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L253-L253) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3943–3943](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L3943-L3943) | ManualStageMoveOperation.Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7478–7478](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L7478-L7478) | .Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -582,14 +582,14 @@ flowchart TD
 
 ### FieldDeclaration `_readCachedStatus` · L67–67
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L67-L67)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_MOTOR_STATUS_ITEM>> Drilling.UI.Menu.Menus.CManualPowerStagePanel._readCachedStatus |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Func<System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_MOTOR_STATUS_ITEM>> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -597,14 +597,14 @@ flowchart TD
 
 ### FieldDeclaration `_readConnectionState` · L68–68
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L68-L68)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<Drilling.Common.Interface.EN_COMM_STATE> Drilling.UI.Menu.Menus.CManualPowerStagePanel._readConnectionState |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Func<Drilling.Common.Interface.EN_COMM_STATE> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -612,14 +612,14 @@ flowchart TD
 
 ### FieldDeclaration `_confirm` · L69–69
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L69-L69)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<string, bool> Drilling.UI.Menu.Menus.CManualPowerStagePanel._confirm |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Func<string, bool> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -627,14 +627,14 @@ flowchart TD
 
 ### FieldDeclaration `_warn` · L70–70
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L70-L70)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Action<string> Drilling.UI.Menu.Menus.CManualPowerStagePanel._warn |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Action<string> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -642,14 +642,14 @@ flowchart TD
 
 ### FieldDeclaration `_simulation` · L71–71
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L71-L71)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Motion.CManualStageMotionSimulation Drilling.UI.Menu.Menus.CManualPowerStagePanel._simulation |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Motion.CManualStageMotionSimulation |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -657,14 +657,14 @@ flowchart TD
 
 ### FieldDeclaration `_stageMove` · L72–72
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L72-L72)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CManualStageMoveOperation? Drilling.UI.Menu.Menus.CManualPowerStagePanel._stageMove |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CManualStageMoveOperation? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -672,14 +672,14 @@ flowchart TD
 
 ### FieldDeclaration `_animation` · L73–73
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L73-L73)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DispatcherTimer Drilling.UI.Menu.Menus.CManualPowerStagePanel._animation |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | DispatcherTimer |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -687,14 +687,14 @@ flowchart TD
 
 ### FieldDeclaration `_connectionState` · L74–74
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L74-L74)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_COMM_STATE Drilling.UI.Menu.Menus.CManualPowerStagePanel._connectionState |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.EN_COMM_STATE |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -708,14 +708,14 @@ flowchart TD
 
 ### FieldDeclaration `_active` · L75–75
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L75-L75)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._active |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -723,14 +723,14 @@ flowchart TD
 
 ### FieldDeclaration `_activeViews` · L76–76
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L76-L76)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.HashSet<object> Drilling.UI.Menu.Menus.CManualPowerStagePanel._activeViews |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.HashSet<object> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -751,14 +751,14 @@ flowchart TD
 
 ### FieldDeclaration `_measurementRunning` · L77–77
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L77-L77)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._measurementRunning |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -766,14 +766,14 @@ flowchart TD
 
 ### FieldDeclaration `_confirming` · L78–78
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L78-L78)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._confirming |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -781,14 +781,14 @@ flowchart TD
 
 ### FieldDeclaration `_generation` · L79–79
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L79-L79)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.CManualPowerStagePanel._generation |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -796,14 +796,14 @@ flowchart TD
 
 ### FieldDeclaration `_reserved` · L80–80
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L80-L80)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._reserved |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -811,14 +811,14 @@ flowchart TD
 
 ### FieldDeclaration `_sharedMoveRunning` · L81–81
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L81-L81)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel._sharedMoveRunning |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -826,14 +826,14 @@ flowchart TD
 
 ### FieldDeclaration `_motionMessage` · L82–82
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L82-L82)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStagePanel._motionMessage |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -847,14 +847,14 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L83–83
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L83-L83)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Menu.Menus.CManualPowerStagePanel.PropertyChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.ComponentModel.PropertyChangedEventHandler? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -862,14 +862,14 @@ flowchart TD
 
 ### PropertyDeclaration `Axes` · L84–84
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.CManualPowerStageAxis> Drilling.UI.Menu.Menus.CManualPowerStagePanel.Axes |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.CManualPowerStageAxis> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -877,14 +877,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Axes` · L84–84
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.CManualPowerStageAxis> Drilling.UI.Menu.Menus.CManualPowerStagePanel.Axes.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.CManualPowerStageAxis> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -892,14 +892,14 @@ flowchart TD
 
 ### PropertyDeclaration `StopCommand` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStagePanel.StopCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -907,14 +907,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StopCommand` · L85–85
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStagePanel.StopCommand.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -922,14 +922,14 @@ flowchart TD
 
 ### PropertyDeclaration `MoveAllowed` · L86–86
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<bool>? Drilling.UI.Menu.Menus.CManualPowerStagePanel.MoveAllowed |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Func<bool>? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -937,14 +937,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MoveAllowed` · L86–86
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<bool>? Drilling.UI.Menu.Menus.CManualPowerStagePanel.MoveAllowed.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Func<bool>? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -952,14 +952,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_MoveAllowed` · L86–86
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.MoveAllowed.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -973,14 +973,14 @@ flowchart TD
 
 ### PropertyDeclaration `Mode` · L87–87
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L87-L87)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStagePanel.Mode |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1003,14 +1003,14 @@ flowchart TD
 
 ### PropertyDeclaration `ModeBackground` · L88–93
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:88–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L88-L93)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:88–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L88-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Menu.Menus.CManualPowerStagePanel.ModeBackground |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1033,14 +1033,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L94–94
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L94-L94)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.IsSimulation |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1048,14 +1048,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanMove` · L95–96
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:95–96](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L95-L96)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:95–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L95-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanMove |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1063,14 +1063,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanJog` · L97–97
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L97-L97)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanJog |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1078,14 +1078,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanStop` · L98–98
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L98-L98)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L98-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanStop |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1093,14 +1093,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanEdit` · L99–99
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L99-L99)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L99-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.CanEdit |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1108,14 +1108,14 @@ flowchart TD
 
 ### PropertyDeclaration `StatusText` · L100–107
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:100–107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L100-L107)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:100–107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L100-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStagePanel.StatusText |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1136,14 +1136,14 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L109–131
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:109–131](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L109-L131)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:109–131](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L109-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CManualPowerStagePanel.CManualPowerStagePanel(System.Func<System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_MOTOR_STATUS_ITEM>>, System.Action<string>, System.Func<string, bool>, Drilling.Common.Motion.CManualStageMotionSimulation?, System.Func<Drilling.Common.Interface.EN_COMM_STATE>?, Drilling.UI.Menu.Menus.CManualStageMoveOperation?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1160,7 +1160,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L89-L89) | new | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L89-L89) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1216,14 +1216,14 @@ flowchart TD
 
 ### MethodDeclaration `SetViewActive` · L135–140
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:135–140](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L135-L140)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:135–140](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L135-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.SetViewActive(object, bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1236,8 +1236,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L27-L27) | .SetViewActive | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L39-L39) | .SetViewActive | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L27-L27) | .SetViewActive | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L39-L39) | .SetViewActive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1272,14 +1272,14 @@ flowchart TD
 
 ### MethodDeclaration `SetActive` · L142–154
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:142–154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L142-L154)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:142–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L142-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.SetActive(bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1291,10 +1291,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L139-L139) | SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L449-L449) | .StageMotion.SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6207–6207](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6207-L6207) | .StageMotion.SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6398–6398](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6398-L6398) | .StageMotion.SetActive | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L139-L139) | SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:449–449](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L449-L449) | .StageMotion.SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6207–6207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6207-L6207) | .StageMotion.SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6398–6398](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6398-L6398) | .StageMotion.SetActive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1331,14 +1331,14 @@ flowchart TD
 
 ### MethodDeclaration `SetMeasurementRunning` · L156–162
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:156–162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L156-L162)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:156–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L156-L162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.SetMeasurementRunning(bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1350,7 +1350,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L211-L211) | StageMotion.SetMeasurementRunning | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L211-L211) | StageMotion.SetMeasurementRunning | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1385,27 +1385,27 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L164–188
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:164–188](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L164-L188)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:164–188](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L164-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.Refresh() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L135-L135) | StageMotion.Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L129-L129) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L153-L153) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L206-L206) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L219-L219) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L231-L231) | Refresh | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L237-L237) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerMeasurePanel.cs#L135-L135) | StageMotion.Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L129-L129) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L130-L130) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L153-L153) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L206-L206) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L219-L219) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L231-L231) | Refresh | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:237–237](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L237-L237) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1492,22 +1492,22 @@ flowchart TD
 
 ### MethodDeclaration `RefreshSimulation` · L190–201
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:190–201](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L190-L201)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:190–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L190-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.RefreshSimulation() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L175-L175) | RefreshSimulation | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L246-L246) | RefreshSimulation | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L256-L256) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L175-L175) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L246-L246) | RefreshSimulation | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L256-L256) | RefreshSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1560,14 +1560,14 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L203–232
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:203–232](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L203-L232)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:203–232](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L203-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualPowerStagePanel.Move(Drilling.UI.Menu.Menus.CManualPowerStageAxis, bool) |
 | 접근/수식자 | Internal / internal, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1580,8 +1580,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L290-L290) | panel.Move | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L291-L291) | panel.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L290-L290) | panel.Move | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L291-L291) | panel.Move | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1709,14 +1709,14 @@ flowchart TD
 
 ### MethodDeclaration `StartJog` · L234–248
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:234–248](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L234-L248)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:234–248](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L234-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CManualPowerStagePanel.StartJog(string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1784,14 +1784,14 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L250–258
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:250–258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L250-L258)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:250–258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L250-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.Stop(bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1803,12 +1803,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L126-L126) | Stop | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160) | Stop | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L172-L172) | Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L448-L448) | .StageMotion.Stop | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6354–6354](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6354-L6354) | .StageMotion.Stop | False |
-| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L92-L92) | .Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L126-L126) | Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L160-L160) | Stop | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L172-L172) | Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L448-L448) | .StageMotion.Stop | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6354–6354](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6354-L6354) | .StageMotion.Stop | False |
+| [Drilling.UI/Views/CManualPowerStageView.xaml.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualPowerStageView.xaml.cs#L92-L92) | .Stop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1847,28 +1847,28 @@ flowchart TD
 
 ### MethodDeclaration `UpdateCommands` · L260–265
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:260–265](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L260-L265)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:260–265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L260-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.UpdateCommands() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L153-L153) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L161-L161) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L167-L167) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L168-L168) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L215-L215) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L218-L218) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L231-L231) | UpdateCommands | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L257-L257) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L153-L153) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L161-L161) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L167-L167) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L168-L168) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L215-L215) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L218-L218) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:231–231](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L231-L231) | UpdateCommands | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L257-L257) | UpdateCommands | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1920,14 +1920,14 @@ flowchart TD
 
 ### MethodDeclaration `Notify` · L266–266
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L266-L266)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L266-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStagePanel.Notify(string?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStagePanel |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:2652:ClassDeclaration |
 
 입력 계약:
 
@@ -1939,14 +1939,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L173-L173) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:262–262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L262-L262) | Notify | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1966,14 +1966,14 @@ flowchart TD
 
 ### FieldDeclaration `_absolute` · L271–271
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L271)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis._absolute |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1987,14 +1987,14 @@ flowchart TD
 
 ### FieldDeclaration `_relative` · L271–271
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L271)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L271-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis._relative |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2008,14 +2008,14 @@ flowchart TD
 
 ### FieldDeclaration `_absoluteSpeed` · L272–272
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L272-L272)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis._absoluteSpeed |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2029,14 +2029,14 @@ flowchart TD
 
 ### FieldDeclaration `_relativeSpeed` · L272–272
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L272-L272)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis._relativeSpeed |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2050,14 +2050,14 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L273–273
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L273-L273)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L273-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Menu.Menus.CManualPowerStageAxis.PropertyChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.ComponentModel.PropertyChangedEventHandler? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2065,14 +2065,14 @@ flowchart TD
 
 ### PropertyDeclaration `Axis` · L274–274
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L274-L274)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L274-L274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS Drilling.UI.Menu.Menus.CManualPowerStageAxis.Axis |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2080,14 +2080,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Axis` · L274–274
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L274-L274)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L274-L274)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS Drilling.UI.Menu.Menus.CManualPowerStageAxis.Axis.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2095,14 +2095,14 @@ flowchart TD
 
 ### PropertyDeclaration `Name` · L275–275
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Name |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2110,14 +2110,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Name` · L275–275
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L275-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Name.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2125,14 +2125,14 @@ flowchart TD
 
 ### PropertyDeclaration `SnapshotName` · L276–276
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L276-L276)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L276-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SnapshotName |
 | 접근/수식자 | Internal / internal |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2140,14 +2140,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SnapshotName` · L276–276
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L276-L276)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L276-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SnapshotName.get |
 | 접근/수식자 | Internal / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2155,14 +2155,14 @@ flowchart TD
 
 ### PropertyDeclaration `Absolute` · L277–277
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Absolute |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2170,14 +2170,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Absolute` · L277–277
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Absolute.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2185,14 +2185,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Absolute` · L277–277
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Absolute.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2219,14 +2219,14 @@ flowchart TD
 
 ### PropertyDeclaration `Relative` · L278–278
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Relative |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2234,14 +2234,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Relative` · L278–278
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Relative.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2249,14 +2249,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Relative` · L278–278
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Relative.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2283,14 +2283,14 @@ flowchart TD
 
 ### PropertyDeclaration `AbsoluteSpeed` · L279–279
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteSpeed |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2298,14 +2298,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AbsoluteSpeed` · L279–279
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteSpeed.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2313,14 +2313,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AbsoluteSpeed` · L279–279
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteSpeed.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2347,14 +2347,14 @@ flowchart TD
 
 ### PropertyDeclaration `RelativeSpeed` · L280–280
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeSpeed |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2362,14 +2362,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RelativeSpeed` · L280–280
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeSpeed.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2377,14 +2377,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_RelativeSpeed` · L280–280
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeSpeed.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2411,14 +2411,14 @@ flowchart TD
 
 ### PropertyDeclaration `Position` · L281–281
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L281-L281)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L281-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Position |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2426,14 +2426,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Position` · L281–281
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L281-L281)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L281-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Position.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2441,14 +2441,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Position` · L281–281
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L281-L281)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L281-L281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Position.set |
 | 접근/수식자 | Private / private, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2462,14 +2462,14 @@ flowchart TD
 
 ### PropertyDeclaration `Speed` · L282–282
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L282-L282)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L282-L282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Speed |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2477,14 +2477,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Speed` · L282–282
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L282-L282)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L282-L282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.Speed.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2492,14 +2492,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Speed` · L282–282
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L282-L282)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L282-L282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Speed.set |
 | 접근/수식자 | Private / private, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2513,14 +2513,14 @@ flowchart TD
 
 ### PropertyDeclaration `PositionMessage` · L283–283
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L283-L283)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L283-L283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.PositionMessage |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2528,14 +2528,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_PositionMessage` · L283–283
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L283-L283)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L283-L283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.PositionMessage.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2543,14 +2543,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_PositionMessage` · L283–283
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L283-L283)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L283-L283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.PositionMessage.set |
 | 접근/수식자 | Private / private, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2564,14 +2564,14 @@ flowchart TD
 
 ### PropertyDeclaration `SpeedMessage` · L284–284
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SpeedMessage |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2579,14 +2579,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SpeedMessage` · L284–284
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CManualPowerStageAxis.SpeedMessage.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2594,14 +2594,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SpeedMessage` · L284–284
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L284-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.SpeedMessage.set |
 | 접근/수식자 | Private / private, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2615,14 +2615,14 @@ flowchart TD
 
 ### PropertyDeclaration `AbsoluteCommand` · L285–285
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L285-L285)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L285-L285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2630,14 +2630,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AbsoluteCommand` · L285–285
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L285-L285)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:285–285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L285-L285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.AbsoluteCommand.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2645,14 +2645,14 @@ flowchart TD
 
 ### PropertyDeclaration `RelativeCommand` · L286–286
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L286-L286)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L286-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2660,14 +2660,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RelativeCommand` · L286–286
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L286-L286)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L286-L286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Menu.Menus.CManualPowerStageAxis.RelativeCommand.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2675,14 +2675,14 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L287–292
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:287–292](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L287-L292)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:287–292](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L287-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CManualPowerStageAxis.CManualPowerStageAxis(Drilling.UI.Menu.Menus.CManualPowerStagePanel, Drilling.Common.Motion.EN_MANUAL_STAGE_AXIS, string, string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2697,8 +2697,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125) | new | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125) | new | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125) | new | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L125-L125) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2729,14 +2729,14 @@ flowchart TD
 
 ### MethodDeclaration `SetFeedback` · L293–298
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:293–298](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L293-L298)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:293–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L293-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.SetFeedback(string, string, string, string) |
 | 접근/수식자 | Internal / internal |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2751,9 +2751,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L178-L178) | axis.SetFeedback | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L185-L186) | axis.SetFeedback | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:197–198](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L197-L198) | axis.SetFeedback | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L178-L178) | axis.SetFeedback | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L185-L186) | axis.SetFeedback | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:197–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L197-L198) | axis.SetFeedback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2797,14 +2797,14 @@ flowchart TD
 
 ### MethodDeclaration `Notify` · L299–299
 
-[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L299-L299)
+[Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:299–299](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L299-L299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CManualPowerStageAxis.Notify(string?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CManualPowerStageAxis |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:12818:ClassDeclaration |
 
 입력 계약:
 
@@ -2816,11 +2816,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280) | Notify | False |
-| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L297-L297) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L277-L277) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:278–278](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L278-L278) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:279–279](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L279-L279) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L280-L280) | Notify | False |
+| [Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualPowerStagePanel.cs#L297-L297) | Notify | False |
 
 호출하는 대상과 해석 범위:
 

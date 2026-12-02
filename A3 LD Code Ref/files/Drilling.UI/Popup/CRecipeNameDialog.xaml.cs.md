@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 07e9020cb1b26dcf10c4d0cb82ab83adfe413dc34237bd8668e954e2ed1d025b |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,381 bytes / 79 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -42,14 +42,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_validate` · L8–8
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<string, string>? Drilling.UI.Popup.CRecipeNameDialog._validate |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Func<string, string>? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -57,14 +57,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L9–20
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:9–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L9-L20)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:9–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L9-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CRecipeNameDialog.CRecipeNameDialog(string, string, string, System.Func<string, string>?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 입력 계약:
 
@@ -79,9 +79,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:1288–1295](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L1288-L1295) | new CRecipeNameDialog | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6058–6061](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6058-L6061) | new CRecipeNameDialog | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3119–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3119-L3122) | new CRecipeNameDialog | False |
+| [Drilling.UI/CRootView.cs:1303–1310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L1303-L1310) | new CRecipeNameDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6058–6061](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6058-L6061) | new CRecipeNameDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:3213–3216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L3213-L3216) | new CRecipeNameDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -110,14 +110,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `RecipeName` · L22–28
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:22–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L22-L28)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:22–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L22-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CRecipeNameDialog.RecipeName |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -125,14 +125,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_RecipeName` · L24–27
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L24-L27)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CRecipeNameDialog.RecipeName.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -153,14 +153,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OpenScreenKeyboard` · L30–41
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:30–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L30-L41)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:30–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L30-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CRecipeNameDialog.OpenScreenKeyboard(object, MouseButtonEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 입력 계약:
 
@@ -206,14 +206,14 @@ flowchart TD
 
 ### MethodDeclaration `OnRecipeNameTextChanged` · L43–46
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:43–46](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L43-L46)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:43–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L43-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CRecipeNameDialog.OnRecipeNameTextChanged(object, System.Windows.Controls.TextChangedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 입력 계약:
 
@@ -240,14 +240,14 @@ flowchart TD
 
 ### MethodDeclaration `OnRecipeNameKeyDown` · L48–60
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:48–60](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L48-L60)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:48–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L48-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CRecipeNameDialog.OnRecipeNameKeyDown(object, KeyEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 입력 계약:
 
@@ -283,14 +283,14 @@ flowchart TD
 
 ### MethodDeclaration `OnOkClicked` · L62–65
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:62–65](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L62-L65)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:62–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L62-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CRecipeNameDialog.OnOkClicked(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 입력 계약:
 
@@ -311,14 +311,14 @@ flowchart TD
 
 ### MethodDeclaration `OnCancelClicked` · L67–70
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:67–70](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L67-L70)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:67–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L67-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CRecipeNameDialog.OnCancelClicked(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 입력 계약:
 
@@ -339,21 +339,21 @@ flowchart TD
 
 ### MethodDeclaration `UpdateOkState` · L72–78
 
-[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:72–78](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L72-L78)
+[Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:72–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L72-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CRecipeNameDialog.UpdateOkState() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CRecipeNameDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:117:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L19-L19) | UpdateOkState | False |
-| [Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L45-L45) | UpdateOkState | False |
+| [Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L19-L19) | UpdateOkState | False |
+| [Drilling.UI/Popup/CRecipeNameDialog.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeNameDialog.xaml.cs#L45-L45) | UpdateOkState | False |
 
 호출하는 대상과 해석 범위:
 

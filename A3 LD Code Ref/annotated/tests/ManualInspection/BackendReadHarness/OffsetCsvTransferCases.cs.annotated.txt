@@ -1,0 +1,382 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/OffsetCsvTransferCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000002 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text;
+L000003 | using System.Text; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000004 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000005 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000006 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.File.ReviewOffset;
+L000007 | using Drilling.File.ReviewOffset; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000008 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000010 | internal static partial class Program ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000012 |     private static async Task RunOffsetCsvTransferChecks() ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000013 |     { ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Program.Fixture F, Drilling.UI.Menu.Menus.CManualInspectionSource Source, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Saved)> Saved()
+L000014 |         static async Task<(Fixture F,CManualInspectionSource Source,ST_REVIEW_OFFSET_FILE_DATA Saved)> Saved() ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다 · 소속 Saved.
+L000015 |         { ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[ new(1,"A1",.012,-.023){IsDesignCoordinate=true}, new(1,"B1",0,0){IsDesignCoordinate=true}, new(1,"A2",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}, new(99,"Z99",.234567,-.345678) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[ new(1,"A1",.012,-.023){IsDesignCoordinate=true}, new(1,"B1",0,0){IsDesignCoordinate=true}, new(1,"A2",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}, new(99,"Z99",.234567,-.345…
+L000016 |             var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[ ⟦EOL⟧
+// 해설 L17: 값을 대상에 대입합니다: IsDesignCoordinate=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.012,-.023){IsDesignCoordinate=true}
+L000017 |                 new(1,"A1",.012,-.023){IsDesignCoordinate=true}, ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: IsDesignCoordinate=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"B1",0,0){IsDesignCoordinate=true}
+L000018 |                 new(1,"B1",0,0){IsDesignCoordinate=true}, ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A2",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}
+L000019 |                 new(1,"A2",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}, ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: IsDesignCoordinate=false / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(99,"Z99",.234567,-.345678){IsDesignCoordinate=false}
+L000020 |                 new(99,"Z99",.234567,-.345678){IsDesignCoordinate=false}]); ⟦EOL⟧
+// 해설 L21: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 호출자에게 값 또는 제어를 반환합니다: return (f,await f.Backend.LoadAsync(null,default),saved);
+L000021 |             return (f,await f.Backend.LoadAsync(null,default),saved); ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 Saved.
+L000022 |         } ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task ExportCopy(Program.Fixture, Drilling.UI.Menu.Menus.CManualInspectionSource, string, bool)
+L000023 |         static async Task ExportCopy(Fixture f,CManualInspectionSource source,string target,bool overwrite=false) ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: _=await f.Backend.ExportCurrentOffsetCsvAsync(source,target,default,overwrite) / 비동기 완료를 기다립니다: await f.Backend.ExportCurrentOffsetCsvAsync(source,target,default,overwrite) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportCurrentOffsetCsvAsync(source,target,default,overwrite)
+L000024 |             => _=await f.Backend.ExportCurrentOffsetCsvAsync(source,target,default,overwrite); ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT At(Drilling.UI.Menu.Menus.CManualInspectionSource, string)
+L000025 |         static ST_MANUAL_POINT At(CManualInspectionSource source,string shot) ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(p=>CReviewShotNameFormatter.ToMatrixName(p.ShotNo,2)==shot) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(p.ShotNo,2)
+L000026 |             => source.Points.First(p=>CReviewShotNameFormatter.ToMatrixName(p.ShotNo,2)==shot); ⟦EOL⟧
+// 해설 L27: 비동기 완료를 기다립니다: await Check("offset_csv_export_preserves_original_bytes_sha_headers_space_state_and_hidden_rows",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"user files","renamed.csv"); var result=await f.Backend.Expor / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_preserves_original_bytes_sha_headers_space_state_and_hidden_rows",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"user files","renamed.csv"); var result=await f.Backend.E…
+L000027 |         await Check("offset_csv_export_preserves_original_bytes_sha_headers_space_state_and_hidden_rows",async()=> ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000028 |         { ⟦EOL⟧
+// 해설 L29: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"user files","renamed.csv") / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"user files","renamed.csv"); / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"user files","renamed.csv")
+L000029 |             var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"user files","renamed.csv"); ⟦EOL⟧
+// 해설 L30: 비동기 완료를 기다립니다: await f.Backend.ExportCurrentOffsetCsvAsync(s,target,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportCurrentOffsetCsvAsync(s,target,default) / 지역 변수를 선언합니다: var result=await f.Backend.ExportCurrentOffsetCsvAsync(s,target,default); / 변수의 초기값을 지정합니다: result=await f.Backend.ExportCurrentOffsetCsvAsync(s,target,default)
+L000030 |             var result=await f.Backend.ExportCurrentOffsetCsvAsync(s,target,default); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)
+L000031 |             True(System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath))); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetFile.ReadSnapshotFile("QA",target) / 지역 변수를 선언합니다: var copy=CReviewOffsetFile.ReadSnapshotFile("QA",target); / 변수의 초기값을 지정합니다: copy=CReviewOffsetFile.ReadSnapshotFile("QA",target)
+L000032 |             var copy=CReviewOffsetFile.ReadSnapshotFile("QA",target); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result!.ContentSha256==copy.ContentSha256&&copy.Rows.Count==4&&copy.Rows.Single(r=>r.CellId==99).ReviewOffsetX==.234567) / 함수·델리게이트 또는 객체 생성자를 호출합니다: copy.Rows.Single(r=>r.CellId==99)
+L000033 |             True(result!.ContentSha256==copy.ContentSha256&&copy.Rows.Count==4&&copy.Rows.Single(r=>r.CellId==99).ReviewOffsetX==.234567); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!copy.Rows.Single(r=>r.CellId==99).IsDesignCoordinate&&copy.Rows.Single(r=>r.ShotId=="A2").IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: copy.Rows.Single(r=>r.CellId==99) / 함수·델리게이트 또는 객체 생성자를 호출합니다: copy.Rows.Single(r=>r.ShotId=="A2")
+L000034 |             True(!copy.Rows.Single(r=>r.CellId==99).IsDesignCoordinate&&copy.Rows.Single(r=>r.ShotId=="A2").IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!copy.Rows.Single(r=>r.ShotId=="B1").IsMeasurementOffsetInitialized&&copy.Rows.Single(r=>r.ShotId=="B1").ReviewOffsetX==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: copy.Rows.Single(r=>r.ShotId=="B1")
+L000035 |             True(!copy.Rows.Single(r=>r.ShotId=="B1").IsMeasurementOffsetInitialized&&copy.Rows.Single(r=>r.ShotId=="B1").ReviewOffsetX==0); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(copy.HasMeasurementStateMetadata&&copy.Rows.Single(r=>r.ShotId=="A2").MeasurementInitializedAt==saved.Rows.Single(r=>r.ShotId=="A2").MeasurementInitializedAt) / 함수·델리게이트 또는 객체 생성자를 호출합니다: copy.Rows.Single(r=>r.ShotId=="A2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.Rows.Single(r=>r.ShotId=="A2")
+L000036 |             True(copy.HasMeasurementStateMetadata&&copy.Rows.Single(r=>r.ShotId=="A2").MeasurementInitializedAt==saved.Rows.Single(r=>r.ShotId=="A2").MeasurementInitializedAt); ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000037 |         }); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Check("offset_csv_safe_export_name_in_current_folder_never_activates_and_future_writer_still_succeeds",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(Path.GetDirectoryName(saved.FilePath)!,Path.GetFileNameW / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_safe_export_name_in_current_folder_never_activates_and_future_writer_still_succeeds",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(Path.GetDirectoryName(saved.FilePath)!,Path.GetFileN…
+L000038 |         await Check("offset_csv_safe_export_name_in_current_folder_never_activates_and_future_writer_still_succeeds",async()=> ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetDirectoryName(saved.FilePath)!,Path.GetFileNameWithoutExtension(saved.FileName)+"_export.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileNameWithoutExtension(saved.FileName) / 지역 변수를 선언합니다: var target=Path.Combine(Path.GetDirectoryName(saved.FilePath)!,Path.GetFileNameWithoutExtension(saved.FileName)+"_export.cs
+L000040 |             var(f,s,saved)=await Saved();var target=Path.Combine(Path.GetDirectoryName(saved.FilePath)!,Path.GetFileNameWithoutExtension(saved.FileName)+"_export.csv"); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await ExportCopy(f,s,target) / 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000041 |             await ExportCopy(f,s,target);True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath); ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",saved.Rows) / 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",saved.Rows) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(next.FilePath!=saved.FilePath&&(await f.Offsets.LoadLatest("QA")).FilePath==next.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 지역 변수를 선언합니다: var next=await f.Offsets.SaveNew("QA",saved.Rows); / 변수의 초기값을 지정합니다: next=await f.Offsets.SaveNew("QA",saved.Rows)
+L000042 |             var next=await f.Offsets.SaveNew("QA",saved.Rows);True(next.FilePath!=saved.FilePath&&(await f.Offsets.LoadLatest("QA")).FilePath==next.FilePath); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)
+L000043 |             True(System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath))); ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000044 |         }); ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await Check("offset_csv_same_active_path_is_verified_no_write_and_other_live_candidate_names_are_refused",async()=> { var(f,s,saved)=await Saved();var bytes=System.IO.File.ReadAllBytes(saved.FilePath);var at=System.IO.File.GetLast / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_same_active_path_is_verified_no_write_and_other_live_candidate_names_are_refused",async()=> { var(f,s,saved)=await Saved();var bytes=System.IO.File.ReadAllBytes(saved.FilePath);var at=System.IO.File.Get…
+L000045 |         await Check("offset_csv_same_active_path_is_verified_no_write_and_other_live_candidate_names_are_refused",async()=> ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.GetLastWriteTimeUtc(saved.FilePath) / 지역 변수를 선언합니다: var bytes=System.IO.File.ReadAllBytes(saved.FilePath); / 지역 변수를 선언합니다: var at=System.IO.File.GetLastWriteTimeUtc(saved.FilePath); / 변수의 초기값을 지정합니다: bytes=System.IO.File.ReadAllBytes(saved.FilePath) / 변수의 초기값을 지정합니다: at=System.IO.File.GetLastWriteTimeUtc(saved.
+L000047 |             var(f,s,saved)=await Saved();var bytes=System.IO.File.ReadAllBytes(saved.FilePath);var at=System.IO.File.GetLastWriteTimeUtc(saved.FilePath); ⟦EOL⟧
+// 해설 L48: 비동기 완료를 기다립니다: await ExportCopy(f,s,saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)&&System.IO.File.GetLastWriteTimeUtc(saved.FilePath)==at) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.GetLastWriteTimeUtc(saved.FilePath)
+L000048 |             await ExportCopy(f,s,saved.FilePath);True(System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)&&System.IO.File.GetLastWriteTimeUtc(saved.FilePath)==at); ⟦EOL⟧
+// 해설 L49: 컬렉션 요소를 순회합니다: foreach (var name in new[]{"20991231_235959_999_reviewoffset.csv","custom_reviewoffset.csv"})
+L000049 |             foreach(var name in new[]{"20991231_235959_999_reviewoffset.csv","custom_reviewoffset.csv"}) ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,Path.Combine(Path.GetDirectoryName(saved.FilePath)!,name),true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,Path.Combine(Path.GetDirectoryName(saved.FilePath)!,name),true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,Path.Combine(Path.GetDirectoryName(saved.FilePath)!,name),true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetDirectoryName(saved.FilePath)!,name) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(saved.FilePath)
+L000050 |                 await Reject(()=>ExportCopy(f,s,Path.Combine(Path.GetDirectoryName(saved.FilePath)!,name),true)); ⟦EOL⟧
+// 해설 L51: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000051 |             True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath); ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000052 |         }); ⟦EOL⟧
+// 해설 L53: 비동기 완료를 기다립니다: await Check("offset_csv_export_refuses_other_timestamp_history_even_with_overwrite_confirmation",async()=> { var(f,_,old)=await Saved();var newer=await f.Offsets.SaveNew("QA",old.Rows);var s=await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_refuses_other_timestamp_history_even_with_overwrite_confirmation",async()=> { var(f,_,old)=await Saved();var newer=await f.Offsets.SaveNew("QA",old.Rows);var s=await f.Backend.LoadAsync(null,defa…
+L000053 |         await Check("offset_csv_export_refuses_other_timestamp_history_even_with_overwrite_confirmation",async()=> ⟦EOL⟧
+// 해설 L54: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000054 |         { ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: var(f,_,old)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",old.Rows) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",old.Rows) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath) / 지역 변수를 선언합니다: var newer=await f.Offsets.SaveNew("QA",old.Rows); / 지역 변수를 선언합니다: var s=await f.Backend.LoadAsync(null,def
+L000055 |             var(f,_,old)=await Saved();var newer=await f.Offsets.SaveNew("QA",old.Rows);var s=await f.Backend.LoadAsync(null,default);var bytes=System.IO.File.ReadAllBytes(old.FilePath); ⟦EOL⟧
+// 해설 L56: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,old.FilePath,true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,old.FilePath,true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,old.FilePath,true)
+L000056 |             await Reject(()=>ExportCopy(f,s,old.FilePath,true)); ⟦EOL⟧
+// 해설 L57: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)&&(await f.Offsets.LoadLatest("QA")).FilePath==newer.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000057 |             True(System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)&&(await f.Offsets.LoadLatest("QA")).FilePath==newer.FilePath); ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000058 |         }); ⟦EOL⟧
+// 해설 L59: 비동기 완료를 기다립니다: await Check("offset_csv_export_external_timestamp_name_is_allowed_without_modifying_live_latest",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"user files",saved.FileName);await ExportCopy(f,s,target); Tr / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_external_timestamp_name_is_allowed_without_modifying_live_latest",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"user files",saved.FileName);await ExportCopy(f,s,target)…
+L000059 |         await Check("offset_csv_export_external_timestamp_name_is_allowed_without_modifying_live_latest",async()=> ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000060 |         { ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await ExportCopy(f,s,target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"user files",saved.FileName) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target) / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"user files",saved.FileName); / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"user files",saved.FileName)
+L000061 |             var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"user files",saved.FileName);await ExportCopy(f,s,target); ⟦EOL⟧
+// 해설 L62: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.Exists(target)&&(await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000062 |             True(System.IO.File.Exists(target)&&(await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath); ⟦EOL⟧
+// 해설 L63: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000063 |         }); ⟦EOL⟧
+// 해설 L64: 비동기 완료를 기다립니다: await Check("offset_csv_custom_overwrite_requires_explicit_confirmation_and_replaces_only_copy",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"custom.csv");await System.IO.File.WriteAllTextAsync(target,"p / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_custom_overwrite_requires_explicit_confirmation_and_replaces_only_copy",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"custom.csv");await System.IO.File.WriteAllTextAsync(targe…
+L000064 |         await Check("offset_csv_custom_overwrite_requires_explicit_confirmation_and_replaces_only_copy",async()=> ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000065 |         { ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(target,"previous user copy") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"custom.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(target,"previous user copy") / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"custom.csv"); / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"custom.csv")
+L000066 |             var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"custom.csv");await System.IO.File.WriteAllTextAsync(target,"previous user copy"); ⟦EOL⟧
+// 해설 L67: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,target)) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await System.IO.File.ReadAllTextAsync(target)=="previous user copy") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(target)
+L000067 |             await Reject(()=>ExportCopy(f,s,target));True(await System.IO.File.ReadAllTextAsync(target)=="previous user copy"); ⟦EOL⟧
+// 해설 L68: 비동기 완료를 기다립니다: await ExportCopy(f,s,target,true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target,true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)
+L000068 |             await ExportCopy(f,s,target,true);True(System.IO.File.ReadAllBytes(target).SequenceEqual(System.IO.File.ReadAllBytes(saved.FilePath))); ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000069 |         }); ⟦EOL⟧
+// 해설 L70: 비동기 완료를 기다립니다: await Check("offset_csv_locked_custom_overwrite_fails_atomically_and_cleans_temporary_copy",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"locked.csv");await System.IO.File.WriteAllTextAsync(target,"previ / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_locked_custom_overwrite_fails_atomically_and_cleans_temporary_copy",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"locked.csv");await System.IO.File.WriteAllTextAsync(target,"p…
+L000070 |         await Check("offset_csv_locked_custom_overwrite_fails_atomically_and_cleans_temporary_copy",async()=> ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000071 |         { ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(target,"previous retained copy") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"locked.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(target,"previous retained copy") / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"locked.csv"); / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"locked.csv")
+L000072 |             var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"locked.csv");await System.IO.File.WriteAllTextAsync(target,"previous retained copy"); ⟦EOL⟧
+// 해설 L73: 지역 변수를 선언합니다: bool failed=false; / 변수의 초기값을 지정합니다: failed=false
+L000073 |             bool failed=false; ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(target,FileMode.Open,FileAccess.Read,FileShare.None) / 자원 사용과 정리 범위를 지정합니다: using (var held=new FileStream(target,FileMode.Open,FileAccess.Read,FileShare.None)) / 변수의 초기값을 지정합니다: held=new FileStream(target,FileMode.Open,FileAccess.Read,FileShare.None)
+L000074 |             using(var held=new FileStream(target,FileMode.Open,FileAccess.Read,FileShare.None)) ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: failed=true / 비동기 완료를 기다립니다: await ExportCopy(f,s,target,true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target,true) / 지정 예외를 처리합니다: catch (Exception error) when(error is IOException or UnauthorizedAccessException) / 예외 처리 범위입니다: try
+L000075 |                 try{await ExportCopy(f,s,target,true);}catch(Exception error) when(error is IOException or UnauthorizedAccessException){failed=true;} ⟦EOL⟧
+// 해설 L76: 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(failed&&await System.IO.File.ReadAllTextAsync(target)=="previous retained copy"&&!Directory.GetFiles(f.Root,"*.tmp").Any()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(f.Root,"*.tmp").Any() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(f.Root,"*.tmp")
+L000076 |             True(failed&&await System.IO.File.ReadAllTextAsync(target)=="previous retained copy"&&!Directory.GetFiles(f.Root,"*.tmp").Any()); ⟦EOL⟧
+// 해설 L77: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).ContentSha256==saved.ContentSha256) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000077 |             True((await f.Offsets.LoadLatest("QA")).ContentSha256==saved.ContentSha256); ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000078 |         }); ⟦EOL⟧
+// 해설 L79: 비동기 완료를 기다립니다: await Check("offset_csv_export_protects_config_data_state_and_other_project_destinations",async()=> { var(f,s,saved)=await Saved();var other=Path.Combine(f.Root,"other project");Directory.CreateDirectory(Path.Combine(other,".git") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_protects_config_data_state_and_other_project_destinations",async()=> { var(f,s,saved)=await Saved();var other=Path.Combine(f.Root,"other project");Directory.CreateDirectory(Path.Combine(other,".g…
+L000079 |         await Check("offset_csv_export_protects_config_data_state_and_other_project_destinations",async()=> ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000080 |         { ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"other project") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.Combine(other,".git")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(other,".git") / 지역 변수를 선언합니다: var other=Path.Combine(f.Root,"other project"); / 변수의 초기값을 지정합니다: other=Path.Combine(f.Root,"other project")
+L000081 |             var(f,s,saved)=await Saved();var other=Path.Combine(f.Root,"other project");Directory.CreateDirectory(Path.Combine(other,".git")); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"Config","replace.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Offsets.RootPath,"OTHER_reviewoffset","replace.csv") / 컬렉션 요소를 순회합니다: foreach (var target in new[]{Path.Combine(f.Root,"Config","replace.csv"),Path.Combine(f.Offsets.RootPath,"OTHER_reviewoffset","replace.csv"), Path.Combine(f.Results.RootPath,"replace.csv"),Path.Combine(f.Backend.StateDirectory,"re
+L000082 |             foreach(var target in new[]{Path.Combine(f.Root,"Config","replace.csv"),Path.Combine(f.Offsets.RootPath,"OTHER_reviewoffset","replace.csv"), ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Results.RootPath,"replace.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Backend.StateDirectory,"replace.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(other,"replace.csv")
+L000083 |                 Path.Combine(f.Results.RootPath,"replace.csv"),Path.Combine(f.Backend.StateDirectory,"replace.csv"),Path.Combine(other,"replace.csv")}) ⟦EOL⟧
+// 해설 L84: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,target,true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,target,true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target,true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!System.IO.File.Exists(target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(target)
+L000084 |             {await Reject(()=>ExportCopy(f,s,target,true));True(!System.IO.File.Exists(target));} ⟦EOL⟧
+// 해설 L85: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,Path.Combine(f.Root,"wrong.json"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,Path.Combine(f.Root,"wrong.json"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,Path.Combine(f.Root,"wrong.json")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"wrong.json")
+L000085 |             await Reject(()=>ExportCopy(f,s,Path.Combine(f.Root,"wrong.json"))); ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000086 |         }); ⟦EOL⟧
+// 해설 L87: 비동기 완료를 기다립니다: await Check("offset_csv_export_parent_junction_cannot_bypass_operating_folder_guards",async()=> { var(f,s,_)=await Saved();var link=Path.Combine(f.Root,"linked folder");var data=Path.Combine(f.Root,"Data");Directory.CreateDirector / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_parent_junction_cannot_bypass_operating_folder_guards",async()=> { var(f,s,_)=await Saved();var link=Path.Combine(f.Root,"linked folder");var data=Path.Combine(f.Root,"Data");Directory.CreateDire…
+L000087 |         await Check("offset_csv_export_parent_junction_cannot_bypass_operating_folder_guards",async()=> ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000088 |         { ⟦EOL⟧
+// 해설 L89: 값을 대상에 대입합니다: var(f,s,_)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"linked folder") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"Data") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(data) / 지역 변수를 선언합니다: var link=Path.Combine(f.Root,"linked folder"); / 지역 변수를 선언합니다: var data=Path.Combine(f.Root,"Data"); / 변수의 초기값을 지정합니다: link=Path.Combine(f.Root,"linked folder") / 변수의 초기값을 지정합니다: data=Path.Combine(f.Root,"Data")
+L000089 |             var(f,s,_)=await Saved();var link=Path.Combine(f.Root,"linked folder");var data=Path.Combine(f.Root,"Data");Directory.CreateDirectory(data); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ProcessStartInfo(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System),"WindowsPowerShell","v1.0","powershell.exe")) {UseShellExecute=false,CreateNoWindow=true,WindowStyle=ProcessWindowStyle.Hidden… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System),"WindowsPowerShell","v1.0","powershell.exe") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Environment.GetFolderPath(Environment.SpecialFolder.System) / 지역 변수를 선언합니다: var start=new ProcessStartInfo(Path.Com
+L000090 |             var start=new ProcessStartInfo(Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.System),"WindowsPowerShell","v1.0","powershell.exe")) ⟦EOL⟧
+// 해설 L91: 값을 대상에 대입합니다: UseShellExecute=false / 값을 대상에 대입합니다: CreateNoWindow=true / 값을 대상에 대입합니다: WindowStyle=ProcessWindowStyle.Hidden / 값을 대상에 대입합니다: RedirectStandardOutput=true / 값을 대상에 대입합니다: RedirectStandardError=true
+L000091 |             {UseShellExecute=false,CreateNoWindow=true,WindowStyle=ProcessWindowStyle.Hidden,RedirectStandardOutput=true,RedirectStandardError=true}; ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: start.ArgumentList.Add(value) / 컬렉션 요소를 순회합니다: foreach (var value in new[]{"-NoProfile","-NonInteractive","-Command","$ErrorActionPreference='Stop'; New-Item -ItemType Junction -Path $env:A3_CSV_LINK -Target $env:A3_CSV_TARGET | Out-Null"})
+L000092 |             foreach(var value in new[]{"-NoProfile","-NonInteractive","-Command","$ErrorActionPreference='Stop'; New-Item -ItemType Junction -Path $env:A3_CSV_LINK -Target $env:A3_CSV_TARGET | Out-Null"})start.ArgumentList.Add(value); ⟦EOL⟧
+// 해설 L93: 값을 대상에 대입합니다: start.Environment["A3_CSV_LINK"]=link / 값을 대상에 대입합니다: start.Environment["A3_CSV_TARGET"]=data
+L000093 |             start.Environment["A3_CSV_LINK"]=link;start.Environment["A3_CSV_TARGET"]=data; ⟦EOL⟧
+// 해설 L94: 비동기 완료를 기다립니다: await process.WaitForExitAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Process.Start(start) / 함수·델리게이트 또는 객체 생성자를 호출합니다: process.WaitForExitAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(process.ExitCode==0) / 정리할 자원을 선언합니다: using var process=Process.Start(start)!; / 변수의 초기값을 지정합니다: process=Process.Start(start)!
+L000094 |             using var process=Process.Start(start)!;await process.WaitForExitAsync();True(process.ExitCode==0); ⟦EOL⟧
+// 해설 L95: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,Path.Combine(link,"escaped.csv"),true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,Path.Combine(link,"escaped.csv"),true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,Path.Combine(link,"escaped.csv"),true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(link,"escaped.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!System.IO.File.Exists(Path.Combine(data,"escaped.csv"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(Path.Combine(data,"escaped.csv")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Co
+L000095 |             await Reject(()=>ExportCopy(f,s,Path.Combine(link,"escaped.csv"),true));True(!System.IO.File.Exists(Path.Combine(data,"escaped.csv"))); ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000096 |         }); ⟦EOL⟧
+// 해설 L97: 비동기 완료를 기다립니다: await Check("offset_csv_export_cancel_or_model_switch_leaves_no_new_or_half_written_file",async()=> { var(f,s,_)=await Saved();var target=Path.Combine(f.Root,"cancel.csv");using var cancel=new CancellationTokenSource();cancel.Canc / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_cancel_or_model_switch_leaves_no_new_or_half_written_file",async()=> { var(f,s,_)=await Saved();var target=Path.Combine(f.Root,"cancel.csv");using var cancel=new CancellationTokenSource();cancel.…
+L000097 |         await Check("offset_csv_export_cancel_or_model_switch_leaves_no_new_or_half_written_file",async()=> ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000098 |         { ⟦EOL⟧
+// 해설 L99: 값을 대상에 대입합니다: var(f,s,_)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"cancel.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 함수·델리게이트 또는 객체 생성자를 호출합니다: cancel.Cancel() / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"cancel.csv"); / 정리할 자원을 선언합니다: using var cancel=new CancellationTokenSource(); / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"cancel.csv") / 변수의 초기값을 지정합니다: cancel=new CancellationTokenSource()
+L000099 |             var(f,s,_)=await Saved();var target=Path.Combine(f.Root,"cancel.csv");using var cancel=new CancellationTokenSource();cancel.Cancel(); ⟦EOL⟧
+// 해설 L100: 값을 대상에 대입합니다: cancelled=true / 비동기 완료를 기다립니다: await f.Backend.ExportCurrentOffsetCsvAsync(s,target,cancel.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportCurrentOffsetCsvAsync(s,target,cancel.Token) / 지정 예외를 처리합니다: catch (OperationCanceledException) / 지역 변수를 선언합니다: bool cancelled=false; / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: cancelled=false
+L000100 |             bool cancelled=false;try{await f.Backend.ExportCurrentOffsetCsvAsync(s,target,cancel.Token);}catch(OperationCanceledException){cancelled=true;} ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cancelled&&!System.IO.File.Exists(target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(target)
+L000101 |             True(cancelled&&!System.IO.File.Exists(target)); ⟦EOL⟧
+// 해설 L102: 값을 대상에 대입합니다: f.Selected="OTHER" / 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!System.IO.File.Exists(target)&&!Directory.GetFiles(f.Root,"*.tmp").Any()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(f.Root,"*.tmp").Any() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(f.Root,"*.tmp")
+L000102 |             f.Selected="OTHER";await Reject(()=>ExportCopy(f,s,target));True(!System.IO.File.Exists(target)&&!Directory.GetFiles(f.Root,"*.tmp").Any()); ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000103 |         }); ⟦EOL⟧
+// 해설 L104: 비동기 완료를 기다립니다: await Check("offset_csv_mid_copy_model_switch_or_cancel_preserves_existing_copy_and_removes_temporary",async()=> { foreach(var cancelDuringCopy in new[]{false,true}) { var(f,_,saved)=await Saved();var directory=Path.Combine(f.Root / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_mid_copy_model_switch_or_cancel_preserves_existing_copy_and_removes_temporary",async()=> { foreach(var cancelDuringCopy in new[]{false,true}) { var(f,_,saved)=await Saved();var directory=Path.Combine(f.…
+L000104 |         await Check("offset_csv_mid_copy_model_switch_or_cancel_preserves_existing_copy_and_removes_temporary",async()=> ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000105 |         { ⟦EOL⟧
+// 해설 L106: 컬렉션 요소를 순회합니다: foreach (var cancelDuringCopy in new[]{false,true})
+L000106 |             foreach(var cancelDuringCopy in new[]{false,true}) ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000107 |             { ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: var(f,_,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"during copy") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(directory) / 지역 변수를 선언합니다: var directory=Path.Combine(f.Root,"during copy"); / 변수의 초기값을 지정합니다: directory=Path.Combine(f.Root,"during copy")
+L000108 |                 var(f,_,saved)=await Saved();var directory=Path.Combine(f.Root,"during copy");Directory.CreateDirectory(directory); ⟦EOL⟧
+// 해설 L109: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(destination,"existing user copy retained") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory,"chosen.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(destination,"existing user copy retained") / 지역 변수를 선언합니다: var destination=Path.Combine(directory,"chosen.csv"); / 변수의 초기값을 지정합니다: destination=Path.Combine(directory,"chosen.csv")
+L000109 |                 var destination=Path.Combine(directory,"chosen.csv");await System.IO.File.WriteAllTextAsync(destination,"existing user copy retained"); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 지역 변수를 선언합니다: var original=System.IO.File.ReadAllBytes(saved.FilePath); / 지역 변수를 선언합니다: var triggered=false; / 정리할 자원을 선언합니다: using var cancellation=new CancellationTokenSource(); / 변수의 초기값을 지정합니다: original=System.IO.File.ReadAllBytes(saved.FilePath) / 변수의 초기값을 지정합니다: cancellation=new CancellationTokenSource() / 변수의 초기값을 지정합니다: triggered=false
+L000110 |                 var original=System.IO.File.ReadAllBytes(saved.FilePath);using var cancellation=new CancellationTokenSource();var triggered=false; ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · string Selected()
+L000111 |                 string Selected() ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 Selected.
+L000112 |                 { ⟦EOL⟧
+// 해설 L113: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000113 |                     // Use the real final EnsureCurrent callback. No production hook or timing race: ⟦EOL⟧
+// 해설 L114: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000114 |                     // the source stays stable until the exporter has created its temporary copy. ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(directory,"*.tmp") / 조건에 따라 분기합니다: if (!triggered && Directory.GetFiles(directory,"*.tmp").Length>0)
+L000115 |                     if(!triggered && Directory.GetFiles(directory,"*.tmp").Length>0) ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 Selected.
+L000116 |                     { ⟦EOL⟧
+// 해설 L117: 값을 대상에 대입합니다: triggered=true
+L000117 |                         triggered=true; ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: f.Selected="OTHER" / 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Cancel() / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (cancelDuringCopy)
+L000118 |                         if(cancelDuringCopy)cancellation.Cancel();else f.Selected="OTHER"; ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 Selected.
+L000119 |                     } ⟦EOL⟧
+// 해설 L120: 호출자에게 값 또는 제어를 반환합니다: return f.Selected;
+L000120 |                     return f.Selected; ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 Selected.
+L000121 |                 } ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionBackend(f.Review,new Drilling.Common.Managers.CRecipeManager(new RecipesFile(f)), f.Settings,f.Results,f.Offsets,Selected,null,()=>{}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Drilling.Common.Managers.CRecipeManager(new RecipesFile(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RecipesFile(f) / 지역 변수를 선언합니다: var backend=new CManualInspectionBackend(f.Review,new Drilling.Common.Managers.CRecipeManager(new RecipesFile(f)), f.Settings,f.Results,f.Offsets,Selected,null,()=>{}); / 변수의 초기값을 지정합니다: backend=new C
+L000122 |                 var backend=new CManualInspectionBackend(f.Review,new Drilling.Common.Managers.CRecipeManager(new RecipesFile(f)), ⟦EOL⟧
+// 해설 L123: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000123 |                     f.Settings,f.Results,f.Offsets,Selected,null,()=>{}); ⟦EOL⟧
+// 해설 L124: 비동기 완료를 기다립니다: await backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LoadAsync(null,default) / 지역 변수를 선언합니다: var source=await backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var refused=false; / 변수의 초기값을 지정합니다: source=await backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: refused=false
+L000124 |                 var source=await backend.LoadAsync(null,default);var refused=false; ⟦EOL⟧
+// 해설 L125: 비동기 완료를 기다립니다: await backend.ExportCurrentOffsetCsvAsync(source,destination,cancellation.Token,overwriteConfirmed:true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.ExportCurrentOffsetCsvAsync(source,destination,cancellation.Token,overwriteConfirmed:true) / 예외 처리 범위입니다: try
+L000125 |                 try{await backend.ExportCurrentOffsetCsvAsync(source,destination,cancellation.Token,overwriteConfirmed:true);} ⟦EOL⟧
+// 해설 L126: 값을 대상에 대입합니다: refused=true / 지정 예외를 처리합니다: catch (OperationCanceledException) when(cancelDuringCopy)
+L000126 |                 catch(OperationCanceledException) when(cancelDuringCopy){refused=true;} ⟦EOL⟧
+// 해설 L127: 값을 대상에 대입합니다: refused=true / 지정 예외를 처리합니다: catch (InvalidOperationException) when(!cancelDuringCopy)
+L000127 |                 catch(InvalidOperationException) when(!cancelDuringCopy){refused=true;} ⟦EOL⟧
+// 해설 L128: 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(destination) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(triggered&&refused&&await System.IO.File.ReadAllTextAsync(destination)=="existing user copy retained") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(destination)
+L000128 |                 True(triggered&&refused&&await System.IO.File.ReadAllTextAsync(destination)=="existing user copy retained"); ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Directory.GetFiles(directory,"*.tmp").Length==0&&System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(original)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(directory,"*.tmp") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(original) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)
+L000129 |                 True(Directory.GetFiles(directory,"*.tmp").Length==0&&System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(original)); ⟦EOL⟧
+// 해설 L130: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000130 |                 True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath); ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000131 |             } ⟦EOL⟧
+// 해설 L132: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000132 |         }); ⟦EOL⟧
+// 해설 L133: 비동기 완료를 기다립니다: await Check("offset_csv_export_without_saved_file_does_not_invent_measured_zero_csv",async()=> { var f=new Fixture();var s=await f.Backend.LoadAsync(null,default);var target=Path.Combine(f.Root,"empty.csv"); await Reject(()=>Expor / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_export_without_saved_file_does_not_invent_measured_zero_csv",async()=> { var f=new Fixture();var s=await f.Backend.LoadAsync(null,default);var target=Path.Combine(f.Root,"empty.csv"); await Reject(()=>E…
+L000133 |         await Check("offset_csv_export_without_saved_file_does_not_invent_measured_zero_csv",async()=> ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000134 |         { ⟦EOL⟧
+// 해설 L135: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"empty.csv") / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var s=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"empty.csv"); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: s=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"empty.csv")
+L000135 |             var f=new Fixture();var s=await f.Backend.LoadAsync(null,default);var target=Path.Combine(f.Root,"empty.csv"); ⟦EOL⟧
+// 해설 L136: 비동기 완료를 기다립니다: await Reject(()=>ExportCopy(f,s,target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>ExportCopy(f,s,target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!System.IO.File.Exists(target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Exists(target)
+L000136 |             await Reject(()=>ExportCopy(f,s,target));True(!System.IO.File.Exists(target)); ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000137 |         }); ⟦EOL⟧
+// 해설 L138: 비동기 완료를 기다립니다: await Check("offset_csv_roundtrip_import_is_absolute_sparse_and_preserves_measured_zero_vs_init",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"renamed.csv");await ExportCopy(f,s,target); var imported=awa / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_roundtrip_import_is_absolute_sparse_and_preserves_measured_zero_vs_init",async()=> { var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"renamed.csv");await ExportCopy(f,s,target); var imported…
+L000138 |         await Check("offset_csv_roundtrip_import_is_absolute_sparse_and_preserves_measured_zero_vs_init",async()=> ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000139 |         { ⟦EOL⟧
+// 해설 L140: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await ExportCopy(f,s,target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"renamed.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportCopy(f,s,target) / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"renamed.csv"); / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"renamed.csv")
+L000140 |             var(f,s,saved)=await Saved();var target=Path.Combine(f.Root,"renamed.csv");await ExportCopy(f,s,target); ⟦EOL⟧
+// 해설 L141: 비동기 완료를 기다립니다: await f.Backend.ImportOffsetBundleAsync(s,target,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,target,default) / 지역 변수를 선언합니다: var imported=await f.Backend.ImportOffsetBundleAsync(s,target,default); / 변수의 초기값을 지정합니다: imported=await f.Backend.ImportOffsetBundleAsync(s,target,default)
+L000141 |             var imported=await f.Backend.ImportOffsetBundleAsync(s,target,default); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: At(s,"A1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: At(s,"B1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: At(s,"A2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: At(s,"B2") / 지역 변수를 선언합니다: var a=At(s,"A1"); / 지역 변수를 선언합니다: var zero=At(s,"B1"); / 지역 변수를 선언합니다: var init=At(s,"A2"); / 지역 변수를 선언합니다: var missing=At(s,"B2"); / 변수의 초기값을 지정합니다: a=At(s,"A1") / 변수의 초기값을 지정합니다: zero=At(s,"B1") / 변수의 초기값을 지정합니다: init=At(s,"A2") / 변수의 초기값을 지정합니다: missing=At(s,"B2")
+L000142 |             var a=At(s,"A1");var zero=At(s,"B1");var init=At(s,"A2");var missing=At(s,"B2"); ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(imported[a.Key]==new ST_MANUAL_OFFSET(12,-23)&&imported[zero.Key]==ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(12,-23)
+L000143 |             True(imported[a.Key]==new ST_MANUAL_OFFSET(12,-23)&&imported[zero.Key]==ST_MANUAL_OFFSET.Zero); ⟦EOL⟧
+// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!f.Backend.ImportedInitializedOffsetKeys.Contains(zero.OffsetKey)&&f.Backend.ImportedInitializedOffsetKeys.Contains(init.OffsetKey)&&f.Backend.ImportedInitializedOffsetKeys.Contains(missing.OffsetKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedInitializedOffsetKeys.Contains(zero.OffsetKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedInitializedOffsetKeys.Contains(init.OffsetKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedInitializedOffsetKeys.Contains(missing.OffsetKey)
+L000144 |             True(!f.Backend.ImportedInitializedOffsetKeys.Contains(zero.OffsetKey)&&f.Backend.ImportedInitializedOffsetKeys.Contains(init.OffsetKey)&&f.Backend.ImportedInitializedOffsetKeys.Contains(missing.OffsetKey)); ⟦EOL⟧
+// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Backend.ImportedOffsetDescription.Contains("모델 정보 없음")&&f.Backend.ImportedOffsetDescription.Contains("모델 QA")&&f.Backend.ImportedOffsetDescription.Contains("초안")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedOffsetDescription.Contains("모델 정보 없음") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedOffsetDescription.Contains("모델 QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedOffsetDescription.Contains("초안")
+L000145 |             True(f.Backend.ImportedOffsetDescription.Contains("모델 정보 없음")&&f.Backend.ImportedOffsetDescription.Contains("모델 QA")&&f.Backend.ImportedOffsetDescription.Contains("초안")); ⟦EOL⟧
+// 해설 L146: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).ContentSha256==saved.ContentSha256) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000146 |             True((await f.Offsets.LoadLatest("QA")).ContentSha256==saved.ContentSha256); ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000147 |         }); ⟦EOL⟧
+// 해설 L148: 비동기 완료를 기다립니다: await Check("offset_csv_legacy_scanner_rows_convert_once_without_reapplying_scale_or_current_B",async()=> { var f=new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]="200"});var s=await f.Backend.LoadAsync(null,default); va / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_legacy_scanner_rows_convert_once_without_reapplying_scale_or_current_B",async()=> { var f=new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]="200"});var s=await f.Backend.LoadAsync(null,default)…
+L000148 |         await Check("offset_csv_legacy_scanner_rows_convert_once_without_reapplying_scale_or_current_B",async()=> ⟦EOL⟧
+// 해설 L149: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000149 |         { ⟦EOL⟧
+// 해설 L150: 값을 대상에 대입합니다: ["REVIEW_OFFSET_SCALE"]="200" / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]="200"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["REVIEW_OFFSET_SCALE"]="200"} / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]="200"}); / 지역 변수를 선언합니다: var s=await f.Backend.LoadAsync(null,default); / 변수의 초기값을 지정합니다: f=new Fixture(settingOverrides:new(){["REVI
+L000150 |             var f=new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]="200"});var s=await f.Backend.LoadAsync(null,default); ⟦EOL⟧
+// 해설 L151: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(input,"CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE\n1,A1,0.012,-0.023,SCANNER\n") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"legacy.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(input,"CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE\n1,A1,0.012,-0.023,SCANNER\n") / 지역 변수를 선언합니다: var input=Path.Combine(f.Root,"legacy.csv"); / 변수의 초기값을 지정합니다: input=Path.Combine(f.Root,"legacy.csv")
+L000151 |             var input=Path.Combine(f.Root,"legacy.csv");await System.IO.File.WriteAllTextAsync(input,"CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE\n1,A1,0.012,-0.023,SCANNER\n"); ⟦EOL⟧
+// 해설 L152: 비동기 완료를 기다립니다: await f.Backend.ImportOffsetBundleAsync(s,input,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,input,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: At(s,"A1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(values[a.Key]==new ST_MANUAL_OFFSET(12,23)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(12,23) / 지역 변수를 선언합니다: var values=await f.Backend.ImportOffsetBundleAsync(s,input,default); / 지역 변수를 선언합니다: var a=At(s,"A1"); / 변수의 초기값을 지정합니다: values=await f.Backend.ImportOffsetBundleAsync(s,input,default) / 변수의 초기값을 지
+L000152 |             var values=await f.Backend.ImportOffsetBundleAsync(s,input,default);var a=At(s,"A1");True(values[a.Key]==new ST_MANUAL_OFFSET(12,23)); ⟦EOL⟧
+// 해설 L153: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).Rows.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000153 |             True((await f.Offsets.LoadLatest("QA")).Rows.Count==0); ⟦EOL⟧
+// 해설 L154: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000154 |         }); ⟦EOL⟧
+// 해설 L155: 비동기 완료를 기다립니다: await Check("offset_csv_import_rejects_named_foreign_model_and_unknown_or_changed_hidden_rows",async()=> { var(f,s,saved)=await Saved();var foreign=await f.Offsets.SaveNew("OTHER",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_import_rejects_named_foreign_model_and_unknown_or_changed_hidden_rows",async()=> { var(f,s,saved)=await Saved();var foreign=await f.Offsets.SaveNew("OTHER",[new(1,"A1",.012,-.023){IsDesignCoordinate=tru…
+L000155 |         await Check("offset_csv_import_rejects_named_foreign_model_and_unknown_or_changed_hidden_rows",async()=> ⟦EOL⟧
+// 해설 L156: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000156 |         { ⟦EOL⟧
+// 해설 L157: 값을 대상에 대입합니다: var(f,s,saved)=await Saved() / 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("OTHER",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("OTHER",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.012,-.023){IsDesignCoordinate=true} / 지역 변수를 선언합니다: var foreign=await f.Offsets.SaveNew("OTHER",[new(1,"A1",.012,-.023){IsDesignCoordinate=tru
+L000157 |             var(f,s,saved)=await Saved();var foreign=await f.Offsets.SaveNew("OTHER",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L158: 비동기 완료를 기다립니다: await Reject(()=>f.Backend.ImportOffsetBundleAsync(s,foreign.FilePath,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>f.Backend.ImportOffsetBundleAsync(s,foreign.FilePath,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,foreign.FilePath,default)
+L000158 |             await Reject(()=>f.Backend.ImportOffsetBundleAsync(s,foreign.FilePath,default)); ⟦EOL⟧
+// 해설 L159: 컬렉션 요소를 순회합니다: foreach (var tail in new[]{"100,Z99,0.001,0.002,DESIGN,MEASURED,","99,Z99,0.999,-0.345678,SCANNER,MEASURED,"})
+L000159 |             foreach(var tail in new[]{"100,Z99,0.001,0.002,DESIGN,MEASURED,","99,Z99,0.999,-0.345678,SCANNER,MEASURED,"}) ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000160 |             { ⟦EOL⟧
+// 해설 L161: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(target,"CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE,MEASUREMENT_STATE,MEASUREMENT_INITIALIZED_AT\n1,A1,0.012,-0.023,DESIGN,MEASURED,\n"+tail+"\n") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"foreign.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(target,"CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE,MEASUREMENT_STATE,MEASUREMENT_INITIALIZED_AT\n1,A1,0.012,-0.023,DESIGN,MEASURED,\n"+tail+"\n") / 지역 변수를 선언합니다: var target=Path.Comb
+L000161 |                 var target=Path.Combine(f.Root,"foreign.csv");await System.IO.File.WriteAllTextAsync(target,"CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE,MEASUREMENT_STATE,MEASUREMENT_INITIALIZED_AT\n1,A1,0.012,-0.023,DESIGN,MEASURED,\n"+tail+"\n"); ⟦EOL⟧
+// 해설 L162: 비동기 완료를 기다립니다: await Reject(()=>f.Backend.ImportOffsetBundleAsync(s,target,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>f.Backend.ImportOffsetBundleAsync(s,target,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,target,default)
+L000162 |                 await Reject(()=>f.Backend.ImportOffsetBundleAsync(s,target,default)); ⟦EOL⟧
+// 해설 L163: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000163 |             } ⟦EOL⟧
+// 해설 L164: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).ContentSha256==saved.ContentSha256) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000164 |             True((await f.Offsets.LoadLatest("QA")).ContentSha256==saved.ContentSha256); ⟦EOL⟧
+// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000165 |         }); ⟦EOL⟧
+// 해설 L166: 비동기 완료를 기다립니다: await Check("offset_csv_import_rejects_invalid_header_duplicates_nan_space_and_init_nonzero",async()=> { var f=new Fixture();var s=await f.Backend.LoadAsync(null,default);var target=Path.Combine(f.Root,"bad.csv"); foreach(var text / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_import_rejects_invalid_header_duplicates_nan_space_and_init_nonzero",async()=> { var f=new Fixture();var s=await f.Backend.LoadAsync(null,default);var target=Path.Combine(f.Root,"bad.csv"); foreach(var …
+L000166 |         await Check("offset_csv_import_rejects_invalid_header_duplicates_nan_space_and_init_nonzero",async()=> ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000167 |         { ⟦EOL⟧
+// 해설 L168: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"bad.csv") / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var s=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var target=Path.Combine(f.Root,"bad.csv"); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: s=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: target=Path.Combine(f.Root,"bad.csv")
+L000168 |             var f=new Fixture();var s=await f.Backend.LoadAsync(null,default);var target=Path.Combine(f.Root,"bad.csv"); ⟦EOL⟧
+// 해설 L169: 컬렉션 요소를 순회합니다: foreach (var text in new[]{"wrong,header\n1,2\n", "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY\n1,A1,0,0\n1,A1,1,2\n", "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY\n1,A1,0,0\n1,A-1,1,2\n", "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY\n1
+L000169 |             foreach(var text in new[]{"wrong,header\n1,2\n", ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000170 |                 "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY\n1,A1,0,0\n1,A1,1,2\n", ⟦EOL⟧
+// 해설 L171: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000171 |                 "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY\n1,A1,0,0\n1,A-1,1,2\n", ⟦EOL⟧
+// 해설 L172: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000172 |                 "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY\n1,A1,NaN,0\n", ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000173 |                 "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,COORDINATE_SPACE\n1,A1,1,2,STAGE\n", ⟦EOL⟧
+// 해설 L174: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000174 |                 "CELLID,SHOTID,REVIEWOFFSETX,REVIEWOFFSETY,MEASUREMENT_STATE\n1,A1,1,0,INITIALIZED\n"}) ⟦EOL⟧
+// 해설 L175: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(target,text) / 비동기 완료를 기다립니다: await Reject(()=>f.Backend.ImportOffsetBundleAsync(s,target,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(target,text) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>f.Backend.ImportOffsetBundleAsync(s,target,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,target,default)
+L000175 |             {await System.IO.File.WriteAllTextAsync(target,text);await Reject(()=>f.Backend.ImportOffsetBundleAsync(s,target,default));} ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000176 |         }); ⟦EOL⟧
+// 해설 L177: 비동기 완료를 기다립니다: await Check("offset_csv_reader_wrapper_matches_actual_latest_reader_without_publishing_or_reformatting",async()=> { var(f,_,saved)=await Saved();var actual=await f.Offsets.LoadLatest("QA");var raw=CReviewOffsetFile.ReadSnapshotFil / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_reader_wrapper_matches_actual_latest_reader_without_publishing_or_reformatting",async()=> { var(f,_,saved)=await Saved();var actual=await f.Offsets.LoadLatest("QA");var raw=CReviewOffsetFile.ReadSnapsho…
+L000177 |         await Check("offset_csv_reader_wrapper_matches_actual_latest_reader_without_publishing_or_reformatting",async()=> ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000178 |         { ⟦EOL⟧
+// 해설 L179: 값을 대상에 대입합니다: var(f,_,saved)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetFile.ReadSnapshotFile("QA",saved.FilePath) / 지역 변수를 선언합니다: var actual=await f.Offsets.LoadLatest("QA"); / 지역 변수를 선언합니다: var raw=CReviewOffsetFile.ReadSnapshotFile("QA",saved.FilePath); / 변수의 초기값을 지정합니다: actual=await f.Offsets.LoadLatest("QA") / 변수의 초기값을 지정합니다: raw=CReviewOffsetFil
+L000179 |             var(f,_,saved)=await Saved();var actual=await f.Offsets.LoadLatest("QA");var raw=CReviewOffsetFile.ReadSnapshotFile("QA",saved.FilePath); ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(raw.ContentSha256==actual.ContentSha256&&raw.Rows.SequenceEqual(actual.Rows)&&raw.HasMeasurementStateMetadata==actual.HasMeasurementStateMetadata) / 함수·델리게이트 또는 객체 생성자를 호출합니다: raw.Rows.SequenceEqual(actual.Rows)
+L000180 |             True(raw.ContentSha256==actual.ContentSha256&&raw.Rows.SequenceEqual(actual.Rows)&&raw.HasMeasurementStateMetadata==actual.HasMeasurementStateMetadata); ⟦EOL⟧
+// 해설 L181: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000181 |             True((await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath); ⟦EOL⟧
+// 해설 L182: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000182 |         }); ⟦EOL⟧
+// 해설 L183: 비동기 완료를 기다립니다: await Check("offset_csv_json_bundle_import_remains_compatible_and_validates_original_identity",async()=> { var(f,s,_)=await Saved();var path=Path.Combine(f.Root,"old compatible.json");await f.Backend.ExportOffsetBundleAsync(s,s.Va / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_csv_json_bundle_import_remains_compatible_and_validates_original_identity",async()=> { var(f,s,_)=await Saved();var path=Path.Combine(f.Root,"old compatible.json");await f.Backend.ExportOffsetBundleAsync(s,…
+L000183 |         await Check("offset_csv_json_bundle_import_remains_compatible_and_validates_original_identity",async()=> ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000184 |         { ⟦EOL⟧
+// 해설 L185: 값을 대상에 대입합니다: var(f,s,_)=await Saved() / 비동기 완료를 기다립니다: await Saved() / 비동기 완료를 기다립니다: await f.Backend.ExportOffsetBundleAsync(s,s.Values,path,false,false,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"old compatible.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportOffsetBundleAsync(s,s.Values,path,false,false,default) / 지역 변수를 선언합니다: var path=Path.Combine(f.Root,"old compatible.json"); / 변수의 초기값을 지정합니다: path=Path.Combine(f.Root,"old compatible.json")
+L000185 |             var(f,s,_)=await Saved();var path=Path.Combine(f.Root,"old compatible.json");await f.Backend.ExportOffsetBundleAsync(s,s.Values,path,false,false,default); ⟦EOL⟧
+// 해설 L186: 비동기 완료를 기다립니다: await f.Backend.ImportOffsetBundleAsync(s,path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(imported.All(pair=>pair.Value==s.Values[pair.Key])&&f.Backend.ImportedOffsetDescription.Contains("JSON")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: imported.All(pair=>pair.Value==s.Values[pair.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedOffsetDescription.Contains("JSON") / 지역 변수를 선언합니다: var imported=await f.Backend.ImportOffsetBundleAsync(s,path,default); /
+L000186 |             var imported=await f.Backend.ImportOffsetBundleAsync(s,path,default);True(imported.All(pair=>pair.Value==s.Values[pair.Key])&&f.Backend.ImportedOffsetDescription.Contains("JSON")); ⟦EOL⟧
+// 해설 L187: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunOffsetCsvTransferChecks()
+L000187 |         }); ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 RunOffsetCsvTransferChecks.
+L000188 |     } ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다.
+L000189 | } ⟦EOL⟧

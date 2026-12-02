@@ -1,0 +1,636 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Views/CManualInspectionUiContract.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Views;
+L000001 | namespace Drilling.UI.Views; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000003 | using System.Globalization; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000005 | /// <summary> ⟦EOL⟧
+// 해설 L6: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000006 | /// The native workspace reads an immutable projection and delegates every operation to ⟦EOL⟧
+// 해설 L7: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000007 | /// its controller. Painting, selection and panning never call a motion/vision driver. ⟦EOL⟧
+// 해설 L8: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000008 | /// </summary> ⟦EOL⟧
+// 해설 L9: 타입의 구조/상속 선언입니다: public interface IManualInspectionController
+L000009 | public interface IManualInspectionController ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | { ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiSnapshot Drilling.UI.Views.IManualInspectionController.Snapshot
+L000011 |     CManualInspectionUiSnapshot Snapshot { get; } ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · System.EventHandler? Drilling.UI.Views.IManualInspectionController.Changed
+L000012 |     event EventHandler? Changed; ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.IManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.Cancellati
+L000013 |     Task ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION action, CManualInspectionUiRequest request, ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.IManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.Cancellati
+L000014 |         CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다.
+L000015 | } ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 타입의 구조/상속 선언입니다: public enum EN_MANUAL_INSPECTION_UI_ACTION
+L000017 | public enum EN_MANUAL_INSPECTION_UI_ACTION ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다.
+L000018 | { ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe
+L000019 |     LoadCurrentRecipe, LoadResultFile, Refresh, NewSimulation, ImportSession, ExportSession, ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION.ExportCsv
+L000020 |     ExportCsv, Move, MoveMeasure, MoveMeasureCorrect, Measure, RetryRemaining, Stop, ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION.Calculate
+L000021 |     Calculate, Validate, Apply, Rollback, CopyReference, UndoCopy, UpdateLimits, SetAllowManual, UpdateLevels, ShowPoint, ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace
+L000022 |     ReturnToPreviousWorkspace, InitializeOffsets, CancelOffsetEdit, ExportOffsetBundle, ImportOffsetBundle, ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION.BulkApply
+L000023 |     BulkApply, UndoOffsets, RedoOffsets, ApplySelectedOffsets, ExportFinalOffsets, ForceMeasurement, ExportCurrentOffsetCsv, ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION.LocateCurrentPosition
+L000024 |     LocateCurrentPosition, StageOffsetValue, RecalculateOffsetsReplace, RecalculateOffsetsAccumulate ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다.
+L000025 | } ⟦EOL⟧
+L000026 |  ⟦EOL⟧
+// 해설 L27: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000027 | /// <summary>Display-only DESIGN-µm value read from the authoritative saved model file.</summary> ⟦EOL⟧
+// 해설 L28: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiOffset(double XUm, double YUm);
+L000028 | public sealed record CManualInspectionUiOffset(double XUm, double YUm); ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000030 | /// <summary>Recipe preview's global DESIGN-mm polygon, before scanner/stage transforms.</summary> ⟦EOL⟧
+// 해설 L31: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiLayoutVertex(double Xmm, double Ymm);
+L000031 | public sealed record CManualInspectionUiLayoutVertex(double Xmm, double Ymm); ⟦EOL⟧
+// 해설 L32: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiCellLayout
+L000032 | public sealed record CManualInspectionUiCellLayout ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다.
+L000033 | { ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiCellLayout.CellNo
+L000034 |     public int CellNo { get; init; } ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiCellLayout.ModelType
+L000035 |     public int ModelType { get; init; } ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiLayoutVertex> Drilling.UI.Views.CManualInspectionUiCellLayout.BoundaryMm
+L000036 |     public IReadOnlyList<CManualInspectionUiLayoutVertex> BoundaryMm { get; init; } = []; ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiCellLayout.Enabled
+L000037 |     public bool Enabled { get; init; } = true; ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다.
+L000038 | } ⟦EOL⟧
+L000039 |  ⟦EOL⟧
+// 해설 L40: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000040 | /// <summary>All offsets/errors in this UI contract are micrometres; positions are millimetres.</summary> ⟦EOL⟧
+// 해설 L41: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiPoint
+L000041 | public sealed record CManualInspectionUiPoint ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다.
+L000042 | { ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.IsOperatorResult
+L000043 |     public bool IsOperatorResult { get; init; } ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.OperatorReason
+L000044 |     public string OperatorReason { get; init; } = ""; ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.Key
+L000045 |     public string Key { get; init; } = ""; ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiPoint.CellNo
+L000046 |     public int CellNo { get; init; } ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiPoint.HeadNo
+L000047 |     public int HeadNo { get; init; } ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiPoint.ShotNo
+L000048 |     public int ShotNo { get; init; } ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiPoint.BeamNo
+L000049 |     public int BeamNo { get; init; } ⟦EOL⟧
+// 해설 L50: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiPoint.Row
+L000050 |     public int Row { get; init; } ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiPoint.Column
+L000051 |     public int Column { get; init; } ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.IsMasked
+L000052 |     public bool IsMasked { get; init; } ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.IsMeasurementOffsetInitialized
+L000053 |     public bool IsMeasurementOffsetInitialized { get; init; } ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.IsMeasurementStateCleared
+L000054 |     public bool IsMeasurementStateCleared { get; init; } ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.CanCopyReferenceState
+L000055 |     public bool CanCopyReferenceState { get; init; } ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiPoint.DesignXmm
+L000056 |     public double DesignXmm { get; init; } ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiPoint.DesignYmm
+L000057 |     public double DesignYmm { get; init; } ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.WorkingJudge
+L000058 |     public string WorkingJudge { get; init; } = "UNMEASURED"; ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.OriginalJudge
+L000059 |     public string OriginalJudge { get; init; } = "UNMEASURED"; ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.WorkingXUm
+L000060 |     public double? WorkingXUm { get; init; } ⟦EOL⟧
+// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.WorkingYUm
+L000061 |     public double? WorkingYUm { get; init; } ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.OriginalXUm
+L000062 |     public double? OriginalXUm { get; init; } ⟦EOL⟧
+// 해설 L63: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.OriginalYUm
+L000063 |     public double? OriginalYUm { get; init; } ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiPoint.BaseXUm
+L000064 |     public double BaseXUm { get; init; } ⟦EOL⟧
+// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiPoint.BaseYUm
+L000065 |     public double BaseYUm { get; init; } ⟦EOL⟧
+// 해설 L66: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000066 |     /// <summary>An actual active offset row exists, including an explicitly saved zero row.</summary> ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.HasAppliedOffset
+L000067 |     public bool HasAppliedOffset { get; init; } ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Views.CManualInspectionUiPoint.AppliedLevel
+L000068 |     public int? AppliedLevel { get; init; } ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.AppliedMetricUm
+L000069 |     public double? AppliedMetricUm { get; init; } ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.DisplayedMeasurementOrigin
+L000070 |     public string DisplayedMeasurementOrigin { get; init; } = ""; ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.MeasurementSourcePath
+L000071 |     public string MeasurementSourcePath { get; init; } = ""; ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.CandidateXUm
+L000072 |     public double? CandidateXUm { get; init; } ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.CandidateYUm
+L000073 |     public double? CandidateYUm { get; init; } ⟦EOL⟧
+// 해설 L74: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000074 |     /// <summary>저장 후보의 현재값 대비 변화량입니다. Offset 파일 Draft 비교 표시에만 사용합니다.</summary> ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.CandidateDeltaXUm
+L000075 |     public double? CandidateDeltaXUm { get; init; } ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.CandidateDeltaYUm
+L000076 |     public double? CandidateDeltaYUm { get; init; } ⟦EOL⟧
+// 해설 L77: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000077 |     /// <summary>Manual-resolved absolute replacement value: current measured deviation, never B + deviation.</summary> ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.ReferenceFinalXUm
+L000078 |     public double? ReferenceFinalXUm { get; init; } ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiPoint.ReferenceFinalYUm
+L000079 |     public double? ReferenceFinalYUm { get; init; } ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.ReferenceValueKind
+L000080 |     public string ReferenceValueKind { get; init; } = ""; ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.ReferenceValueJudge
+L000081 |     public string ReferenceValueJudge { get; init; } = ""; ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.ReferenceValueUnavailableReason
+L000082 |     public string ReferenceValueUnavailableReason { get; init; } = ""; ⟦EOL⟧
+// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.Source
+L000083 |     public string Source { get; init; } = "KEPT"; ⟦EOL⟧
+// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.IsProxy
+L000084 |     public bool IsProxy { get; init; } ⟦EOL⟧
+// 해설 L85: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.ReferenceKey
+L000085 |     public string ReferenceKey { get; init; } = ""; ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.MeasurementToken
+L000086 |     public string MeasurementToken { get; init; } = ""; ⟦EOL⟧
+// 해설 L87: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.Details
+L000087 |     public string Details { get; init; } = ""; ⟦EOL⟧
+// 해설 L88: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.CanUseImportedForCorrection
+L000088 |     public bool CanUseImportedForCorrection { get; init; } ⟦EOL⟧
+// 해설 L89: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000089 |     /// <summary> ⟦EOL⟧
+// 해설 L90: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000090 |     /// Measurement deviation coverage is independent of the inspection menu that produced it. ⟦EOL⟧
+// 해설 L91: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000091 |     /// Stored offsets alone cannot reconstruct an original deviation. Raw/operator/proxy values ⟦EOL⟧
+// 해설 L92: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000092 |     /// retain their provenance; these display properties do not change raw or eligibility. ⟦EOL⟧
+// 해설 L93: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000093 |     /// </summary> ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(WorkingXUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(WorkingYUm)
+L000094 |     public bool HasWorkingMeasurement => !IsMeasurementOffsetInitialized && !IsMeasurementStateCleared && WorkingJudge is "OK" or "NG" && Finite(WorkingXUm) && Finite(WorkingYUm); ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.HasMeasurementHistory
+L000095 |     public bool HasMeasurementHistory => !IsMasked && !IsMeasurementOffsetInitialized && !IsMeasurementStateCleared ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.HasMeasurementHistory
+L000096 |         && HasWorkingMeasurement; ⟦EOL⟧
+// 해설 L97: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000097 |     // Retained for source compatibility with older diagnostics. A stored correction alone ⟦EOL⟧
+// 해설 L98: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000098 |     // is never presented as a newly measured deviation in this workspace. ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.UsesAppliedMeasurement
+L000099 |     public bool UsesAppliedMeasurement => false; ⟦EOL⟧
+// 해설 L100: 조건에 따라 결과식을 선택합니다: HasWorkingMeasurement ? WorkingXUm : null
+L000100 |     public double? MeasurementXUm => HasWorkingMeasurement ? WorkingXUm : null; ⟦EOL⟧
+// 해설 L101: 조건에 따라 결과식을 선택합니다: HasWorkingMeasurement ? WorkingYUm : null
+L000101 |     public double? MeasurementYUm => HasWorkingMeasurement ? WorkingYUm : null; ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pair(MeasurementXUm, MeasurementYUm)
+L000102 |     public string MeasurementErrorText => Pair(MeasurementXUm, MeasurementYUm); ⟦EOL⟧
+// 해설 L103: 조건에 따라 결과식을 선택합니다: IsMasked ? "Masking" : IsMeasurementStateCleared ? (WorkingJudge=="ERROR"?"오류 상태 복사":WorkingJudge=="NG"?"NG · 값 없음":"미측정 상태 복사") : IsMeasurementOffsetInitialized ? "초기화 · 미측정" : !HasWorkingMeasurement ? "미측정 · 편차 없음" : IsOperatorR / 조건에 따라 결과식을 선택합니다: IsMeasurementStateCleared ? (WorkingJudge=="ERROR"?"오류 상태 복사":WorkingJudge=="NG"?"NG · 값 없음":"미측정 상태 복사") : IsMeasurementOffsetInitialized ? "초기화 · 미측정" : !HasWorkingMeasurement ? "미측정 · 편차 없음" : IsOperatorResult ? WorkingJudge +  / 조건에 따라 결과식을 선택합니다: WorkingJudge=="ER
+L000103 |     public string MeasurementStatusText => IsMasked ? "Masking" : IsMeasurementStateCleared ? (WorkingJudge=="ERROR"?"오류 상태 복사":WorkingJudge=="NG"?"NG · 값 없음":"미측정 상태 복사") : IsMeasurementOffsetInitialized ? "초기화 · 미측정" : !HasWorkingMeasurement ? "미측정 · 편차 없음" : IsOperatorResult ? WorkingJudge + " · 수동 확정" ⟦EOL⟧
+// 해설 L104: 값별 결과식을 선택합니다: WorkingJudge switch { "OK" => "OK · 측정됨", "NG" => "NG · 측정됨", "ERROR" => "수신 오류", "UNMEASURED" => "미측정", _ => WorkingJudge }
+L000104 |         : WorkingJudge switch { "OK" => "OK · 측정됨", "NG" => "NG · 측정됨", "ERROR" => "수신 오류", "UNMEASURED" => "미측정", _ => WorkingJudge }; ⟦EOL⟧
+// 해설 L105: 조건에 따라 결과식을 선택합니다: IsMeasurementStateCleared ? "대표의 빈 상태 · 저장 보정은 유지" : IsMeasurementOffsetInitialized ? "측정 Offset 초기화" : IsOperatorResult ? "사용자 확정 편차 · 원측정 보존" : HasWorkingMeasurement ? IsProxy ? "대표값 복사 편차" : "측정 결과 편차" : "유효 편차 없음" / 조건에 따라 결과식을 선택합니다: IsMeasurementOffsetInitialized ? "측정 Offset 초기화" : IsOperatorResult ? "사용자 확정 편차 · 원측정 보존" : HasWorkingMeasurement ? IsProxy ? "대표값 복사 편차" : "측정 결과 편차" : "유효 편차 없음" / 조건에 따라 결과식을 선택합니다: IsOperatorResult ? "사용자 확정 편차 · 원측정 보존" : HasWorkingMeasurement ? IsProxy ? "대표값 복사 편차" : "측정 결과
+L000105 |     public string MeasurementBasisText => IsMeasurementStateCleared ? "대표의 빈 상태 · 저장 보정은 유지" : IsMeasurementOffsetInitialized ? "측정 Offset 초기화" : IsOperatorResult ? "사용자 확정 편차 · 원측정 보존" ⟦EOL⟧
+// 해설 L106: 조건에 따라 결과식을 선택합니다: HasWorkingMeasurement ? IsProxy ? "대표값 복사 편차" : "측정 결과 편차" : "유효 편차 없음" / 조건에 따라 결과식을 선택합니다: IsProxy ? "대표값 복사 편차" : "측정 결과 편차"
+L000106 |         : HasWorkingMeasurement ? IsProxy ? "대표값 복사 편차" : "측정 결과 편차" : "유효 편차 없음"; ⟦EOL⟧
+// 해설 L107: 조건에 따라 결과식을 선택합니다: IsMeasurementStateCleared ? "MANUAL" : IsOperatorResult ? "OPERATOR" : UsesAppliedMeasurement ? "CORRECTION_BASED" : IsProxy ? "MANUAL" : Source / 조건에 따라 결과식을 선택합니다: IsOperatorResult ? "OPERATOR" : UsesAppliedMeasurement ? "CORRECTION_BASED" : IsProxy ? "MANUAL" : Source / 조건에 따라 결과식을 선택합니다: UsesAppliedMeasurement ? "CORRECTION_BASED" : IsProxy ? "MANUAL" : Source / 조건에 따라 결과식을 선택합니다: IsProxy ? "MANUAL" : Source
+L000107 |     public string MeasurementSourceCode => IsMeasurementStateCleared ? "MANUAL" : IsOperatorResult ? "OPERATOR" : UsesAppliedMeasurement ? "CORRECTION_BASED" : IsProxy ? "MANUAL" : Source; ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(Key)
+L000108 |     public bool CanBeReference => !string.IsNullOrWhiteSpace(Key); ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(ReferenceValueUnavailableReason)
+L000109 |     public bool CanCopyAsReference => HasWorkingMeasurement && !IsMeasurementOffsetInitialized && !IsMeasurementStateCleared && string.IsNullOrEmpty(ReferenceValueUnavailableReason) ⟦EOL⟧
+// 해설 L110: 조건에 따라 결과식을 선택합니다: ReferenceFinalXUm.HasValue || ReferenceFinalYUm.HasValue ? Finite(ReferenceFinalXUm) && Finite(ReferenceFinalYUm) : HeadNo is >= 1 and <= 8 && !IsProxy && (Source == "MEASURED" || CanUseImportedForCorrection) && HasWorkingMeasurem
+L000110 |         && (ReferenceFinalXUm.HasValue || ReferenceFinalYUm.HasValue ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(ReferenceFinalXUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(ReferenceFinalYUm)
+L000111 |             ? Finite(ReferenceFinalXUm) && Finite(ReferenceFinalYUm) ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.CanCopyAsReference
+L000112 |             : HeadNo is >= 1 and <= 8 && !IsProxy && (Source == "MEASURED" || CanUseImportedForCorrection) && HasWorkingMeasurement ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiPoint.CanCopyAsReference
+L000113 |                 ); ⟦EOL⟧
+// 해설 L114: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiPoint.Identity
+L000114 |     public string Identity => $"C{CellNo} / H{HeadNo:00} / S{ShotNo} / B{BeamNo}"; ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pair(WorkingXUm, WorkingYUm)
+L000115 |     public string WorkingErrorText => Pair(WorkingXUm, WorkingYUm); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pair(OriginalXUm, OriginalYUm)
+L000116 |     public string OriginalErrorText => Pair(OriginalXUm, OriginalYUm); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pair(BaseXUm, BaseYUm)
+L000117 |     public string BaseOffsetText => Pair(BaseXUm, BaseYUm); ⟦EOL⟧
+// 해설 L118: 조건에 따라 결과식을 선택합니다: CandidateXUm.HasValue && CandidateYUm.HasValue ? Pair(CandidateXUm, CandidateYUm) : "—"
+L000118 |     public string CandidateOffsetText => CandidateXUm.HasValue && CandidateYUm.HasValue ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pair(CandidateXUm, CandidateYUm)
+L000119 |         ? Pair(CandidateXUm, CandidateYUm) : "—"; ⟦EOL⟧
+// 해설 L120: 조건에 따라 결과식을 선택합니다: IsMeasurementStateCleared ? "빈 상태 복사" : IsMeasurementOffsetInitialized ? "초기화" : IsOperatorResult ? "사용자 수동 확정" : UsesAppliedMeasurement ? "보정기반 측정 · 적용 이력" : IsProxy ? "대표값 복사" : Source == "MEASURED" ? "직접 측정" : Source == "IMPORT / 조건에 따라 결과식을 선택합니다: IsMeasurementOffsetInitialized ? "초기화" : IsOperatorResult ? "사용자 수동 확정" : UsesAppliedMeasurement ? "보정기반 측정 · 적용 이력" : IsProxy ? "대표값 복사" : Source == "MEASURED" ? "직접 측정" : Source == "IMPORTED" ? "불러온 측정" : Source / 조건에 따라 결과식을 선택합니다: IsOperatorResult ? "사용자 수동 확정" : U
+L000120 |     public string SourceText => IsMeasurementStateCleared ? "빈 상태 복사" : IsMeasurementOffsetInitialized ? "초기화" : IsOperatorResult ? "사용자 수동 확정" : UsesAppliedMeasurement ? "보정기반 측정 · 적용 이력" ⟦EOL⟧
+// 해설 L121: 조건에 따라 결과식을 선택합니다: IsProxy ? "대표값 복사" : Source == "MEASURED" ? "직접 측정" : Source == "IMPORTED" ? "불러온 측정" : Source / 조건에 따라 결과식을 선택합니다: Source == "MEASURED" ? "직접 측정" : Source == "IMPORTED" ? "불러온 측정" : Source / 조건에 따라 결과식을 선택합니다: Source == "IMPORTED" ? "불러온 측정" : Source
+L000121 |         : IsProxy ? "대표값 복사" : Source == "MEASURED" ? "직접 측정" : Source == "IMPORTED" ? "불러온 측정" : Source; ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(ReferenceKey) / 조건에 따라 결과식을 선택합니다: string.IsNullOrEmpty(ReferenceKey) ? "—" : ReferenceKey
+L000122 |     public string ReferenceText => string.IsNullOrEmpty(ReferenceKey) ? "—" : ReferenceKey; ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Value)
+L000123 |     public static bool Finite(double? value) => value.HasValue && double.IsFinite(value.Value); ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(value) / 조건에 따라 결과식을 선택합니다: Finite(value) ? value!.Value.ToString(sign ? "+0.000;-0.000;0.000" : "0.000", CultureInfo.InvariantCulture) : "—"
+L000124 |     public static string Number(double? value, bool sign = false) => Finite(value) ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: value!.Value.ToString(sign ? "+0.000;-0.000;0.000" : "0.000", CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: sign ? "+0.000;-0.000;0.000" : "0.000"
+L000125 |         ? value!.Value.ToString(sign ? "+0.000;-0.000;0.000" : "0.000", CultureInfo.InvariantCulture) : "—"; ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(x, true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(y, true)
+L000126 |     public static string Pair(double? x, double? y) => $"{Number(x, true)} / {Number(y, true)}"; ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다.
+L000127 | } ⟦EOL⟧
+L000128 |  ⟦EOL⟧
+// 해설 L129: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiCandidateRow
+L000129 | public sealed record CManualInspectionUiCandidateRow ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다.
+L000130 | { ⟦EOL⟧
+// 해설 L131: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiCandidateRow.Key
+L000131 |     public string Key { get; init; } = ""; ⟦EOL⟧
+// 해설 L132: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiCandidateRow.Source
+L000132 |     public string Source { get; init; } = ""; ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiCandidateRow.BaseXUm
+L000133 |     public double BaseXUm { get; init; } ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiCandidateRow.BaseYUm
+L000134 |     public double BaseYUm { get; init; } ⟦EOL⟧
+// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiCandidateRow.DeltaXUm
+L000135 |     public double DeltaXUm { get; init; } ⟦EOL⟧
+// 해설 L136: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiCandidateRow.DeltaYUm
+L000136 |     public double DeltaYUm { get; init; } ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiCandidateRow.FinalXUm
+L000137 |     public double FinalXUm { get; init; } ⟦EOL⟧
+// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiCandidateRow.FinalYUm
+L000138 |     public double FinalYUm { get; init; } ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiCandidateRow.Reason
+L000139 |     public string Reason { get; init; } = ""; ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Pair(BaseXUm, BaseYUm)
+L000140 |     public string BaseText => CManualInspectionUiPoint.Pair(BaseXUm, BaseYUm); ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Pair(DeltaXUm, DeltaYUm)
+L000141 |     public string DeltaText => CManualInspectionUiPoint.Pair(DeltaXUm, DeltaYUm); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionUiPoint.Pair(FinalXUm, FinalYUm)
+L000142 |     public string FinalText => CManualInspectionUiPoint.Pair(FinalXUm, FinalYUm); ⟦EOL⟧
+// 해설 L143: 구문 블록 경계입니다.
+L000143 | } ⟦EOL⟧
+L000144 |  ⟦EOL⟧
+// 해설 L145: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiRevision
+L000145 | public sealed record CManualInspectionUiRevision ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다.
+L000146 | { ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRevision.Id
+L000147 |     public string Id { get; init; } = ""; ⟦EOL⟧
+// 해설 L148: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRevision.CreatedAt
+L000148 |     public string CreatedAt { get; init; } = ""; ⟦EOL⟧
+// 해설 L149: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRevision.Reason
+L000149 |     public string Reason { get; init; } = ""; ⟦EOL⟧
+// 해설 L150: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRevision.DisplayText
+L000150 |     public string DisplayText => $"{CreatedAt} · {Id} · {Reason}"; ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다.
+L000151 | } ⟦EOL⟧
+L000152 |  ⟦EOL⟧
+// 해설 L153: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiResultFile(string Path, string DisplayText, string GlassId,
+L000153 | public sealed record CManualInspectionUiResultFile(string Path, string DisplayText, string GlassId, ⟦EOL⟧
+// 해설 L154: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000154 |     DateTimeOffset SavedAt, string Origin); ⟦EOL⟧
+L000155 |  ⟦EOL⟧
+// 해설 L156: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000156 | /// <summary>One inclusive measured-deviation Level scale for every Cell/Head. No device calls.</summary> ⟦EOL⟧
+// 해설 L157: 타입의 구조/상속 선언입니다: public static class CManualInspectionLevels
+L000157 | public static class CManualInspectionLevels ⟦EOL⟧
+// 해설 L158: 구문 블록 경계입니다.
+L000158 | { ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionLevels.Metric(double?, double?, string)
+L000159 |     public static double? Metric(double? x, double? y, string metric) ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 Metric.
+L000160 |     { ⟦EOL⟧
+// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(a) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(b) / 조건에 따라 분기합니다: if (x is not double a || y is not double b || !double.IsFinite(a) || !double.IsFinite(b)) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000161 |         if (x is not double a || y is not double b || !double.IsFinite(a) || !double.IsFinite(b)) return null; ⟦EOL⟧
+// 해설 L162: 값을 대상에 대입합니다: a = Math.Abs(a) / 값을 대상에 대입합니다: b = Math.Abs(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(a) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(b)
+L000162 |         a = Math.Abs(a); b = Math.Abs(b); ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(a, b) / 조건에 따라 분기합니다: if (metric == "MAX_AXIS") / 호출자에게 값 또는 제어를 반환합니다: return Math.Max(a, b);
+L000163 |         if (metric == "MAX_AXIS") return Math.Max(a, b); ⟦EOL⟧
+// 해설 L164: 조건에 따라 분기합니다: if (metric != "RADIAL") / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000164 |         if (metric != "RADIAL") return null; ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(a, b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(a, b) / 지역 변수를 선언합니다: var high = Math.Max(a, b); / 지역 변수를 선언합니다: var low = Math.Min(a, b); / 변수의 초기값을 지정합니다: high = Math.Max(a, b) / 변수의 초기값을 지정합니다: low = Math.Min(a, b)
+L000165 |         var high = Math.Max(a, b); var low = Math.Min(a, b); ⟦EOL⟧
+// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sqrt(1 + (low / high) * (low / high)) / 조건에 따라 결과식을 선택합니다: high == 0 ? 0 : high * Math.Sqrt(1 + (low / high) * (low / high)) / 지역 변수를 선언합니다: var value = high == 0 ? 0 : high * Math.Sqrt(1 + (low / high) * (low / high)); / 변수의 초기값을 지정합니다: value = high == 0 ? 0 : high * Math.Sqrt(1 + (low / high) * (low / high))
+L000166 |         var value = high == 0 ? 0 : high * Math.Sqrt(1 + (low / high) * (low / high)); ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 조건에 따라 결과식을 선택합니다: double.IsFinite(value) ? value : null / 호출자에게 값 또는 제어를 반환합니다: return double.IsFinite(value) ? value : null;
+L000167 |         return double.IsFinite(value) ? value : null; ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다 · 소속 Metric.
+L000168 |     } ⟦EOL⟧
+L000169 |  ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Views.CManualInspectionLevels.Evaluate(double?, double?, string, System.Collections.Generic.IReadOnlyList<double>)
+L000170 |     public static int? Evaluate(double? x, double? y, string metric, IReadOnlyList<double> bounds) ⟦EOL⟧
+// 해설 L171: 구문 블록 경계입니다 · 소속 Evaluate.
+L000171 |     { ⟦EOL⟧
+// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: Metric(x, y, metric) / 지역 변수를 선언합니다: var value = Metric(x, y, metric); / 변수의 초기값을 지정합니다: value = Metric(x, y, metric)
+L000172 |         var value = Metric(x, y, metric); ⟦EOL⟧
+// 해설 L173: 함수·델리게이트 또는 객체 생성자를 호출합니다: bounds.Any(n => !double.IsFinite(n) || n <= 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(n) / 조건에 따라 분기합니다: if (value is null || bounds.Count != 3 || bounds.Any(n => !double.IsFinite(n) || n <= 0) || bounds[0] >= bounds[1] || bounds[1] >= bounds[2])
+L000173 |         if (value is null || bounds.Count != 3 || bounds.Any(n => !double.IsFinite(n) || n <= 0) ⟦EOL⟧
+// 해설 L174: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000174 |             || bounds[0] >= bounds[1] || bounds[1] >= bounds[2]) return null; ⟦EOL⟧
+// 해설 L175: 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < bounds.Count; i++) / 조건에 따라 분기합니다: if (value.Value <= bounds[i]) / 호출자에게 값 또는 제어를 반환합니다: return i; / 변수의 초기값을 지정합니다: i = 0
+L000175 |         for (var i = 0; i < bounds.Count; i++) if (value.Value <= bounds[i]) return i; ⟦EOL⟧
+// 해설 L176: 호출자에게 값 또는 제어를 반환합니다: return 3;
+L000176 |         return 3; ⟦EOL⟧
+// 해설 L177: 구문 블록 경계입니다 · 소속 Evaluate.
+L000177 |     } ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다.
+L000178 | } ⟦EOL⟧
+L000179 |  ⟦EOL⟧
+// 해설 L180: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000180 | /// <summary> ⟦EOL⟧
+// 해설 L181: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000181 | /// Version changes whenever the operation/candidate/source/active revision changes. ⟦EOL⟧
+// 해설 L182: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000182 | /// A request captured by a dialog or context menu must be rejected if its version is stale. ⟦EOL⟧
+// 해설 L183: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000183 | /// </summary> ⟦EOL⟧
+// 해설 L184: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiSnapshot
+L000184 | public sealed record CManualInspectionUiSnapshot ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다.
+L000185 | { ⟦EOL⟧
+// 해설 L186: 선언·서명/매개변수·접근 조건입니다 · long Drilling.UI.Views.CManualInspectionUiSnapshot.Version
+L000186 |     public long Version { get; init; } ⟦EOL⟧
+// 해설 L187: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.RecipeId
+L000187 |     public string RecipeId { get; init; } = "—"; ⟦EOL⟧
+// 해설 L188: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.RunId
+L000188 |     public string RunId { get; init; } = "—"; ⟦EOL⟧
+// 해설 L189: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.CoordinateSignature
+L000189 |     public string CoordinateSignature { get; init; } = ""; ⟦EOL⟧
+// 해설 L190: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.ActiveRevisionId
+L000190 |     public string ActiveRevisionId { get; init; } = "—"; ⟦EOL⟧
+// 해설 L191: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000191 |     /// <summary>The saved model view is independent of unsaved measurements, candidates and file workspaces.</summary> ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.HasFinalOffsetSnapshot
+L000192 |     public bool HasFinalOffsetSnapshot { get; init; } ⟦EOL⟧
+// 해설 L193: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, Drilling.UI.Views.CManualInspectionUiOffset> Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetPoints.get
+L000193 |     public IReadOnlyDictionary<string,CManualInspectionUiOffset> FinalOffsetPoints { get; init; } ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,CManualInspectionUiOffset>(StringComparer.Ordinal)
+L000194 |         = new Dictionary<string,CManualInspectionUiOffset>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal)
+L000195 |     public IReadOnlySet<string> FinalInitializedOffsetKeys { get; init; } = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L196: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal)
+L000196 |     public IReadOnlySet<string> FinalInitializedPointKeys { get; init; } = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L197: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal)
+L000197 |     public IReadOnlySet<string> FinalAppliedPointKeys { get; init; } = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L198: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetFilePath
+L000198 |     public string FinalOffsetFilePath { get; init; } = ""; ⟦EOL⟧
+// 해설 L199: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetFileName
+L000199 |     public string FinalOffsetFileName { get; init; } = ""; ⟦EOL⟧
+// 해설 L200: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetSavedAt
+L000200 |     public DateTimeOffset? FinalOffsetSavedAt { get; init; } ⟦EOL⟧
+// 해설 L201: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetContentSha256
+L000201 |     public string FinalOffsetContentSha256 { get; init; } = ""; ⟦EOL⟧
+// 해설 L202: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetRevisionId
+L000202 |     public string FinalOffsetRevisionId { get; init; } = ""; ⟦EOL⟧
+// 해설 L203: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetRowCount
+L000203 |     public int FinalOffsetRowCount { get; init; } ⟦EOL⟧
+// 해설 L204: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetInitializedRowCount
+L000204 |     public int FinalOffsetInitializedRowCount { get; init; } ⟦EOL⟧
+// 해설 L205: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.FinalOffsetStatusText
+L000205 |     public string FinalOffsetStatusText { get; init; } = "최종 저장 보정 확인 전"; ⟦EOL⟧
+// 해설 L206: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000206 |     // A successful CSV commit and its later read-back are separate outcomes. Never invite ⟦EOL⟧
+// 해설 L207: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000207 |     // another accumulation merely because a committed file cannot currently be displayed. ⟦EOL⟧
+// 해설 L208: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.LastSaveVerificationCode
+L000208 |     public string LastSaveVerificationCode { get; init; } = "NONE"; ⟦EOL⟧
+// 해설 L209: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.LastSaveVerificationText
+L000209 |     public string LastSaveVerificationText { get; init; } = ""; ⟦EOL⟧
+// 해설 L210: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.LastSavedRevisionId
+L000210 |     public string LastSavedRevisionId { get; init; } = ""; ⟦EOL⟧
+// 해설 L211: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.SourcePath
+L000211 |     public string SourcePath { get; init; } = ""; ⟦EOL⟧
+// 해설 L212: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.IsSimulation
+L000212 |     public bool IsSimulation { get; init; } ⟦EOL⟧
+// 해설 L213: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.IsBusy
+L000213 |     public bool IsBusy { get; init; } ⟦EOL⟧
+// 해설 L214: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000214 |     /// <summary>Presentation-only operation phase. It never asserts motion arrival or a successful save.</summary> ⟦EOL⟧
+// 해설 L215: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.ProgressStage
+L000215 |     public string ProgressStage { get; init; } = "IDLE"; ⟦EOL⟧
+// 해설 L216: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.ProgressText
+L000216 |     public string ProgressText { get; init; } = ""; ⟦EOL⟧
+// 해설 L217: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.IsProgressIndeterminate
+L000217 |     public bool IsProgressIndeterminate { get; init; } ⟦EOL⟧
+// 해설 L218: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.IsReadOnly
+L000218 |     public bool IsReadOnly { get; init; } ⟦EOL⟧
+// 해설 L219: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanReturnToPreviousWorkspace
+L000219 |     public bool CanReturnToPreviousWorkspace { get; init; } ⟦EOL⟧
+// 해설 L220: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.IsOffsetEditPending
+L000220 |     public bool IsOffsetEditPending { get; init; } ⟦EOL⟧
+// 해설 L221: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Views.CManualInspectionUiSnapshot.PendingOffsetCellNo
+L000221 |     public int? PendingOffsetCellNo { get; init; } ⟦EOL⟧
+// 해설 L222: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.OffsetInitPending
+L000222 |     public bool OffsetInitPending { get; init; } ⟦EOL⟧
+// 해설 L223: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.OffsetSummaryText
+L000223 |     public string OffsetSummaryText { get; init; } = "모델별 최신 누적 Review Offset 하나를 사용합니다."; ⟦EOL⟧
+// 해설 L224: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiSnapshot.LastMeasuredPointKey
+L000224 |     public string? LastMeasuredPointKey { get; init; } ⟦EOL⟧
+// 해설 L225: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000225 |     /// <summary>Point matching verified feedback or arrival in this workspace/frame. Locate refreshes the feedback; it is not continuously polled. Null means no match, never a nearest-point guess.</summary> ⟦EOL⟧
+// 해설 L226: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiSnapshot.CurrentPositionPointKey
+L000226 |     public string? CurrentPositionPointKey { get; init; } ⟦EOL⟧
+// 해설 L227: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000227 |     /// <summary>Transient measurement targets; not a motor-arrival assertion or saved result.</summary> ⟦EOL⟧
+// 해설 L228: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.IsMeasurementInProgress
+L000228 |     public bool IsMeasurementInProgress { get; init; } ⟦EOL⟧
+// 해설 L229: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiSnapshot.ActiveMeasurementPointKey
+L000229 |     public string? ActiveMeasurementPointKey { get; init; } ⟦EOL⟧
+// 해설 L230: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiSnapshot.ActiveMeasurementPointKeys
+L000230 |     public IReadOnlyList<string> ActiveMeasurementPointKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L231: 선언·서명/매개변수·접근 조건입니다 · long Drilling.UI.Views.CManualInspectionUiSnapshot.MeasurementSequence
+L000231 |     public long MeasurementSequence { get; init; } ⟦EOL⟧
+// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.LastMeasurementText
+L000232 |     public string LastMeasurementText { get; init; } = ""; ⟦EOL⟧
+// 해설 L233: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiCellLayout> Drilling.UI.Views.CManualInspectionUiSnapshot.CellLayouts
+L000233 |     public IReadOnlyList<CManualInspectionUiCellLayout> CellLayouts { get; init; } = []; ⟦EOL⟧
+// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CellLayoutYDown
+L000234 |     public bool CellLayoutYDown { get; init; } = true; ⟦EOL⟧
+// 해설 L235: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.GlassWidthMm
+L000235 |     public double GlassWidthMm { get; init; } ⟦EOL⟧
+// 해설 L236: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.GlassHeightMm
+L000236 |     public double GlassHeightMm { get; init; } ⟦EOL⟧
+// 해설 L237: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.HasIncomplete
+L000237 |     public bool HasIncomplete { get; init; } ⟦EOL⟧
+// 해설 L238: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.RemainingCount
+L000238 |     public int RemainingCount { get; init; } ⟦EOL⟧
+// 해설 L239: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.CompletedCount
+L000239 |     public int CompletedCount { get; init; } ⟦EOL⟧
+// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.TotalCount
+L000240 |     public int TotalCount { get; init; } ⟦EOL⟧
+// 해설 L241: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000241 |     /// <summary>Last verified feedback or arrival. Locate refreshes it; this is not continuously polled. NaN means unknown.</summary> ⟦EOL⟧
+// 해설 L242: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.StageXmm
+L000242 |     public double StageXmm { get; init; } = double.NaN; ⟦EOL⟧
+// 해설 L243: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.StageYmm
+L000243 |     public double StageYmm { get; init; } = double.NaN; ⟦EOL⟧
+// 해설 L244: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.StatusText
+L000244 |     public string StatusText { get; init; } = "현재 Recipe 또는 측정 결과를 불러오세요."; ⟦EOL⟧
+// 해설 L245: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.Message
+L000245 |     public string Message { get; init; } = ""; ⟦EOL⟧
+// 해설 L246: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.PersistenceText
+L000246 |     public string PersistenceText { get; init; } = "작업 상태 · 로컬 파일 보관"; ⟦EOL⟧
+// 해설 L247: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.SyncPending
+L000247 |     public bool SyncPending { get; init; } ⟦EOL⟧
+// 해설 L248: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.SynchronizationText
+L000248 |     public string SynchronizationText { get; init; } = "같은 Recipe·기판의 최근 측정 결과와 활성 보정을 자동으로 확인합니다."; ⟦EOL⟧
+// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.ImportedResultCount
+L000249 |     public int ImportedResultCount { get; init; } ⟦EOL⟧
+// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiResultFile> Drilling.UI.Views.CManualInspectionUiSnapshot.RecentResults
+L000250 |     public IReadOnlyList<CManualInspectionUiResultFile> RecentResults { get; init; } = []; ⟦EOL⟧
+// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint> Drilling.UI.Views.CManualInspectionUiSnapshot.Points
+L000251 |     public IReadOnlyList<CManualInspectionUiPoint> Points { get; init; } = []; ⟦EOL⟧
+// 해설 L252: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiCandidateRow> Drilling.UI.Views.CManualInspectionUiSnapshot.CandidateRows
+L000252 |     public IReadOnlyList<CManualInspectionUiCandidateRow> CandidateRows { get; init; } = []; ⟦EOL⟧
+// 해설 L253: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiRevision> Drilling.UI.Views.CManualInspectionUiSnapshot.Revisions
+L000253 |     public IReadOnlyList<CManualInspectionUiRevision> Revisions { get; init; } = []; ⟦EOL⟧
+// 해설 L254: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.CandidateStatus
+L000254 |     public string CandidateStatus { get; init; } = "후보 없음"; ⟦EOL⟧
+// 해설 L255: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.ValidationPassed
+L000255 |     public bool ValidationPassed { get; init; } ⟦EOL⟧
+// 해설 L256: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanApply
+L000256 |     public bool CanApply { get; init; } ⟦EOL⟧
+// 해설 L257: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanRollback
+L000257 |     public bool CanRollback { get; init; } ⟦EOL⟧
+// 해설 L258: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanBulkApply
+L000258 |     public bool CanBulkApply { get; init; } ⟦EOL⟧
+// 해설 L259: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanUndoOffsets
+L000259 |     public bool CanUndoOffsets { get; init; } ⟦EOL⟧
+// 해설 L260: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanRedoOffsets
+L000260 |     public bool CanRedoOffsets { get; init; } ⟦EOL⟧
+// 해설 L261: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.UndoOffsetCount
+L000261 |     public int UndoOffsetCount { get; init; } ⟦EOL⟧
+// 해설 L262: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.RedoOffsetCount
+L000262 |     public int RedoOffsetCount { get; init; } ⟦EOL⟧
+// 해설 L263: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CManualInspectionUiSnapshot.BulkEligibleCount
+L000263 |     public int BulkEligibleCount { get; init; } ⟦EOL⟧
+// 해설 L264: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,int>()
+L000264 |     public IReadOnlyDictionary<int,int> CellBulkEligibleCounts { get; init; } = new Dictionary<int,int>(); ⟦EOL⟧
+// 해설 L265: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000265 |     /// <summary>Cell별 일괄 저장에 실제 포함되는 Point 키입니다. 미리보기와 CSV 저장 범위를 동일하게 표시할 때 사용합니다.</summary> ⟦EOL⟧
+// 해설 L266: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<int, System.Collections.Generic.IReadOnlyList<string>> Drilling.UI.Views.CManualInspectionUiSnapshot.CellBulkEligiblePointKeys.get
+L000266 |     public IReadOnlyDictionary<int,IReadOnlyList<string>> CellBulkEligiblePointKeys { get; init; } ⟦EOL⟧
+// 해설 L267: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,IReadOnlyList<string>>()
+L000267 |         = new Dictionary<int,IReadOnlyList<string>>(); ⟦EOL⟧
+// 해설 L268: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,string>()
+L000268 |     public IReadOnlyDictionary<int,string> CellBulkSummaryTexts { get; init; } = new Dictionary<int,string>(); ⟦EOL⟧
+// 해설 L269: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.BulkSummaryText
+L000269 |     public string BulkSummaryText { get; init; } = "측정된 보정 대상 없음"; ⟦EOL⟧
+// 해설 L270: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.OffsetHistoryText
+L000270 |     public string OffsetHistoryText { get; init; } = "되돌릴 적용 이력 없음"; ⟦EOL⟧
+// 해설 L271: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.CanUndoCopy
+L000271 |     public bool CanUndoCopy { get; init; } ⟦EOL⟧
+// 해설 L272: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiSnapshot.AllowManual
+L000272 |     public bool AllowManual { get; init; } ⟦EOL⟧
+// 해설 L273: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiSnapshot.ValidationErrors
+L000273 |     public IReadOnlyList<string> ValidationErrors { get; init; } = []; ⟦EOL⟧
+// 해설 L274: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiSnapshot.ValidationWarnings
+L000274 |     public IReadOnlyList<string> ValidationWarnings { get; init; } = []; ⟦EOL⟧
+// 해설 L275: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.MaxCandidateDeltaUm
+L000275 |     public double MaxCandidateDeltaUm { get; init; } ⟦EOL⟧
+// 해설 L276: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.MaxCandidateTotalUm
+L000276 |     public double MaxCandidateTotalUm { get; init; } ⟦EOL⟧
+// 해설 L277: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.ToleranceXUm
+L000277 |     public double ToleranceXUm { get; init; } = 5; ⟦EOL⟧
+// 해설 L278: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.ToleranceYUm
+L000278 |     public double ToleranceYUm { get; init; } = 5; ⟦EOL⟧
+// 해설 L279: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.DeltaLimitUm
+L000279 |     public double DeltaLimitUm { get; init; } = 100; ⟦EOL⟧
+// 해설 L280: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.TotalLimitUm
+L000280 |     public double TotalLimitUm { get; init; } = 1000; ⟦EOL⟧
+// 해설 L281: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiSnapshot.ScannerFieldMm
+L000281 |     public double ScannerFieldMm { get; init; } = 10; ⟦EOL⟧
+// 해설 L282: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiSnapshot.LevelMetric
+L000282 |     public string LevelMetric { get; init; } = "MAX_AXIS"; ⟦EOL⟧
+// 해설 L283: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<double> Drilling.UI.Views.CManualInspectionUiSnapshot.LevelBoundsUm
+L000283 |     public IReadOnlyList<double> LevelBoundsUm { get; init; } = [5, 10, 20]; ⟦EOL⟧
+// 해설 L284: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiSnapshot.LevelNames
+L000284 |     public IReadOnlyList<string> LevelNames { get; init; } = ["정상", "관찰", "주의", "점검"]; ⟦EOL⟧
+// 해설 L285: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiSnapshot.LevelColors
+L000285 |     public IReadOnlyList<string> LevelColors { get; init; } = ["#2E9076", "#B88B2A", "#CA754A", "#BE4F68"]; ⟦EOL⟧
+// 해설 L286: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<double> Drilling.UI.Views.CManualInspectionUiSnapshot.CommonReviewLevelBoundsUm
+L000286 |     public IReadOnlyList<double> CommonReviewLevelBoundsUm { get; init; } = [10, 20, 30]; ⟦EOL⟧
+// 해설 L287: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiSnapshot.CommonReviewLevelColors
+L000287 |     public IReadOnlyList<string> CommonReviewLevelColors { get; init; } = ["#22C55E", "#84CC16", "#F59E0B", "#EF4444"]; ⟦EOL⟧
+// 해설 L288: 구문 블록 경계입니다.
+L000288 | } ⟦EOL⟧
+L000289 |  ⟦EOL⟧
+// 해설 L290: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionUiRequest
+L000290 | public sealed record CManualInspectionUiRequest ⟦EOL⟧
+// 해설 L291: 구문 블록 경계입니다.
+L000291 | { ⟦EOL⟧
+// 해설 L292: 선언·서명/매개변수·접근 조건입니다 · long Drilling.UI.Views.CManualInspectionUiRequest.ExpectedVersion
+L000292 |     public long ExpectedVersion { get; init; } ⟦EOL⟧
+// 해설 L293: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Views.CManualInspectionUiRequest.Keys
+L000293 |     public IReadOnlyList<string> Keys { get; init; } = []; ⟦EOL⟧
+// 해설 L294: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000294 |     /// <summary>The opened single Cell, if any. Overview bulk uses the explicit CellNos set; null never means all Cells.</summary> ⟦EOL⟧
+// 해설 L295: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Views.CManualInspectionUiRequest.CurrentCellNo
+L000295 |     public int? CurrentCellNo { get; init; } ⟦EOL⟧
+// 해설 L296: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000296 |     /// <summary>Explicit bulk scope: the opened Cell, or Cells containing selected points in overview. Empty never means all Cells.</summary> ⟦EOL⟧
+// 해설 L297: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<int> Drilling.UI.Views.CManualInspectionUiRequest.CellNos
+L000297 |     public IReadOnlyList<int> CellNos { get; init; } = []; ⟦EOL⟧
+// 해설 L298: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiRequest.FocusKey
+L000298 |     public string? FocusKey { get; init; } ⟦EOL⟧
+// 해설 L299: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiRequest.ReferenceKey
+L000299 |     public string? ReferenceKey { get; init; } ⟦EOL⟧
+// 해설 L300: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiRequest.ResultPath
+L000300 |     public string? ResultPath { get; init; } ⟦EOL⟧
+// 해설 L301: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRequest.MeasurementMode
+L000301 |     public string MeasurementMode { get; init; } = "P2P"; ⟦EOL⟧
+// 해설 L302: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRequest.Scenario
+L000302 |     public string Scenario { get; init; } = "recover"; ⟦EOL⟧
+// 해설 L303: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRequest.Fault
+L000303 |     public string Fault { get; init; } = "NONE"; ⟦EOL⟧
+// 해설 L304: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CManualInspectionUiRequest.Speed
+L000304 |     public double Speed { get; init; } = 1; ⟦EOL⟧
+// 해설 L305: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CManualInspectionUiRequest.AllowManual
+L000305 |     public bool AllowManual { get; init; } ⟦EOL⟧
+// 해설 L306: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRequest.Reason
+L000306 |     public string Reason { get; init; } = ""; ⟦EOL⟧
+// 해설 L307: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000307 |     /// <summary>Explicit DESIGN-µm deviation; both null approve an existing value without inventing a zero.</summary> ⟦EOL⟧
+// 해설 L308: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.ForcedXUm
+L000308 |     public double? ForcedXUm { get; init; } ⟦EOL⟧
+// 해설 L309: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.ForcedYUm
+L000309 |     public double? ForcedYUm { get; init; } ⟦EOL⟧
+// 해설 L310: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000310 |     /// <summary>선택 Shot에 저장할 절대 DESIGN-µm Review Offset입니다. 저장 전 Cell Draft로만 사용합니다.</summary> ⟦EOL⟧
+// 해설 L311: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.OffsetXUm
+L000311 |     public double? OffsetXUm { get; init; } ⟦EOL⟧
+// 해설 L312: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.OffsetYUm
+L000312 |     public double? OffsetYUm { get; init; } ⟦EOL⟧
+// 해설 L313: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CManualInspectionUiRequest.OffsetInitScope
+L000313 |     public string OffsetInitScope { get; init; } = "ALL"; ⟦EOL⟧
+// 해설 L314: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Views.CManualInspectionUiRequest.OffsetInitCellNo
+L000314 |     public int? OffsetInitCellNo { get; init; } ⟦EOL⟧
+// 해설 L315: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.UI.Views.CManualInspectionUiRequest.OffsetInitHeadNo
+L000315 |     public int? OffsetInitHeadNo { get; init; } ⟦EOL⟧
+// 해설 L316: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.DeltaLimitUm
+L000316 |     public double? DeltaLimitUm { get; init; } ⟦EOL⟧
+// 해설 L317: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.TotalLimitUm
+L000317 |     public double? TotalLimitUm { get; init; } ⟦EOL⟧
+// 해설 L318: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.UI.Views.CManualInspectionUiRequest.ScannerFieldMm
+L000318 |     public double? ScannerFieldMm { get; init; } ⟦EOL⟧
+// 해설 L319: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.UI.Views.CManualInspectionUiRequest.LevelMetric
+L000319 |     public string? LevelMetric { get; init; } ⟦EOL⟧
+// 해설 L320: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<double>? Drilling.UI.Views.CManualInspectionUiRequest.LevelBoundsUm
+L000320 |     public IReadOnlyList<double>? LevelBoundsUm { get; init; } ⟦EOL⟧
+// 해설 L321: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string>? Drilling.UI.Views.CManualInspectionUiRequest.LevelNames
+L000321 |     public IReadOnlyList<string>? LevelNames { get; init; } ⟦EOL⟧
+// 해설 L322: 구문 블록 경계입니다.
+L000322 | } ⟦EOL⟧

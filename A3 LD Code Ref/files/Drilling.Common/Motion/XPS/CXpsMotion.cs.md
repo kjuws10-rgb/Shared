@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 12ab7c97f0ebda44599e20f36ca37bf9e24d8c8eaf7c5d6f9cde0d7865b69c5d |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,847 bytes / 125 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -44,14 +44,14 @@
 
 ### FieldDeclaration `MinusEndOfRunMask` · L12–12
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L12-L12)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Motion.CXpsMotion.MinusEndOfRunMask |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -65,14 +65,14 @@
 
 ### FieldDeclaration `PlusEndOfRunMask` · L13–13
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L13-L13)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Motion.CXpsMotion.PlusEndOfRunMask |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -86,14 +86,14 @@
 
 ### PropertyDeclaration `CommandPrefix` · L14–20
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:14–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L14-L20)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:14–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L14-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Motion.CXpsMotion.CommandPrefix |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -101,14 +101,14 @@
 
 ### GetAccessorDeclaration `get_CommandPrefix` · L16–19
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:16–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L16-L19)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:16–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L16-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Motion.CXpsMotion.CommandPrefix.get |
 | 접근/수식자 | Protected / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -122,14 +122,14 @@
 
 ### MethodDeclaration `BuildAxisCommand` · L22–41
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:22–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L22-L41)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:22–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L22-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Motion.CXpsMotion.BuildAxisCommand(Drilling.Common.Motion.ST_MOTOR_DATA, Drilling.Common.Motion.EN_MOTION_COMMAND, double, double?) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -201,14 +201,14 @@ flowchart TD
 
 ### MethodDeclaration `GetGroupName` · L43–48
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:43–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L43-L48)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:43–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L43-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Motion.CXpsMotion.GetGroupName(Drilling.Common.Motion.ST_MOTOR_DATA) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -220,7 +220,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L40-L40) | GetGroupName | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L40-L40) | GetGroupName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -246,14 +246,14 @@ flowchart TD
 
 ### MethodDeclaration `TryParseAxisStatus` · L50–91
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:50–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L50-L91)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:50–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L50-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? Drilling.Common.Motion.CXpsMotion.TryParseAxisStatus(Drilling.Common.Motion.ST_MOTOR_DATA, string) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS? |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -356,14 +356,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadTokenValue` · L93–104
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:93–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L93-L104)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:93–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L93-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Motion.CXpsMotion.ReadTokenValue(System.Collections.Generic.IReadOnlyList<string>, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -376,9 +376,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L58-L58) | ReadTokenValue | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L108-L108) | ReadTokenValue | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L113-L113) | ReadTokenValue | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L58-L58) | ReadTokenValue | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L108-L108) | ReadTokenValue | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L113-L113) | ReadTokenValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -412,14 +412,14 @@ flowchart TD
 
 ### MethodDeclaration `TryReadTokenDouble` · L106–109
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:106–109](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L106-L109)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:106–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L106-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenDouble(System.Collections.Generic.IReadOnlyList<string>, string, out double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -433,8 +433,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L64-L64) | TryReadTokenDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -457,14 +457,14 @@ flowchart TD
 
 ### MethodDeclaration `TryReadTokenInt` · L111–114
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:111–114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L111-L114)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:111–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L111-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Motion.CXpsMotion.TryReadTokenInt(System.Collections.Generic.IReadOnlyList<string>, string, out int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -478,8 +478,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L59-L59) | TryReadTokenInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -500,14 +500,14 @@ flowchart TD
 
 ### MethodDeclaration `ContainsAny` · L116–124
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:116–124](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L116-L124)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:116–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L116-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Motion.CXpsMotion.ContainsAny(string, params string[]) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 
@@ -520,9 +520,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L69-L69) | ContainsAny | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L70-L70) | ContainsAny | False |
-| [Drilling.Common/Motion/XPS/CXpsMotion.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L71-L71) | ContainsAny | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L69-L69) | ContainsAny | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L70-L70) | ContainsAny | False |
+| [Drilling.Common/Motion/XPS/CXpsMotion.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L71-L71) | ContainsAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -541,14 +541,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L118–121
 
-[Drilling.Common/Motion/XPS/CXpsMotion.cs:118–121](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsMotion.cs#L118-L121)
+[Drilling.Common/Motion/XPS/CXpsMotion.cs:118–121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsMotion.cs#L118-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesItem(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Motion.CXpsMotion |
+| 소속 타입 | source:Drilling.Common/Motion/XPS/CXpsMotion.cs:231:ClassDeclaration |
 
 입력 계약:
 

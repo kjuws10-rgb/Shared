@@ -1,0 +1,339 @@
+{
+  "schemaVersion": "a3-manual-formatting-audit/1",
+  "passed": true,
+  "files": 41,
+  "byteEqual": 17,
+  "normalizationOnly": 24,
+  "contentDifferences": 0,
+  "checks": [
+    {
+      "path": "architecture/01-startup-and-composition.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 167,
+      "sourceBytes": 24605,
+      "stageBytes": 24438
+    },
+    {
+      "path": "architecture/02-recipe-settings-and-csv.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 223,
+      "sourceBytes": 37411,
+      "stageBytes": 37187
+    },
+    {
+      "path": "architecture/03-coordinate-script-and-mof.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 252,
+      "sourceBytes": 38949,
+      "stageBytes": 38696
+    },
+    {
+      "path": "architecture/04-product-and-station-lifecycle.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 40792,
+      "stageBytes": 40792
+    },
+    {
+      "path": "architecture/05-device-interfaces-and-drivers.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 23816,
+      "stageBytes": 23816
+    },
+    {
+      "path": "architecture/06-threading-snapshots-and-logs.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 219,
+      "sourceBytes": 37802,
+      "stageBytes": 37582
+    },
+    {
+      "path": "architecture/07-change-impact-and-offline-reference.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 210,
+      "sourceBytes": 26049,
+      "stageBytes": 25838
+    },
+    {
+      "path": "architecture/08-alarm-cause-analysis.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 19914,
+      "stageBytes": 19914
+    },
+    {
+      "path": "architecture/09_Log_PM_큐와_이력추적.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 64274,
+      "stageBytes": 64274
+    },
+    {
+      "path": "architecture/10-stage-glass-data-and-product-fields.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 19372,
+      "stageBytes": 19372
+    },
+    {
+      "path": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 160,
+      "sourceBytes": 28095,
+      "stageBytes": 27935
+    },
+    {
+      "path": "architecture/diagram-spec.json",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 1166,
+      "sourceBytes": 31359,
+      "stageBytes": 30193
+    },
+    {
+      "path": "architecture/diagrams/01-startup.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4284,
+      "stageBytes": 4284
+    },
+    {
+      "path": "architecture/diagrams/02-recipe.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4407,
+      "stageBytes": 4408
+    },
+    {
+      "path": "architecture/diagrams/03-coordinate.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4409,
+      "stageBytes": 4410
+    },
+    {
+      "path": "architecture/diagrams/04-product.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5970,
+      "stageBytes": 5970
+    },
+    {
+      "path": "architecture/diagrams/05-device.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4225,
+      "stageBytes": 4225
+    },
+    {
+      "path": "architecture/diagrams/06-thread.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4405,
+      "stageBytes": 4406
+    },
+    {
+      "path": "architecture/diagrams/07-change.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4397,
+      "stageBytes": 4398
+    },
+    {
+      "path": "architecture/diagrams/08-alarm.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4292,
+      "stageBytes": 4292
+    },
+    {
+      "path": "architecture/diagrams/09-log.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4815,
+      "stageBytes": 4815
+    },
+    {
+      "path": "architecture/diagrams/10-stage-glass.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 6307,
+      "stageBytes": 6307
+    },
+    {
+      "path": "architecture/diagrams/11-manual-inspection.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 4388,
+      "stageBytes": 4389
+    },
+    {
+      "path": "architecture/README.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 6353,
+      "stageBytes": 6353
+    },
+    {
+      "path": "review/01_Review_계획과_좌표계.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 265,
+      "sourceBytes": 36273,
+      "stageBytes": 36008
+    },
+    {
+      "path": "review/02_Masking_Sampling_IOF.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 137,
+      "sourceBytes": 21972,
+      "stageBytes": 21835
+    },
+    {
+      "path": "review/03_Vision_패킷과_단위.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 180,
+      "sourceBytes": 26686,
+      "stageBytes": 26506
+    },
+    {
+      "path": "review/04_ReviewOffset_적용과_롤백.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 306,
+      "sourceBytes": 49527,
+      "stageBytes": 49221
+    },
+    {
+      "path": "review/05_결과_Revision_Product_연결.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 359,
+      "sourceBytes": 53859,
+      "stageBytes": 53500
+    },
+    {
+      "path": "review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 180,
+      "sourceBytes": 28271,
+      "stageBytes": 28091
+    },
+    {
+      "path": "review/07_Align_Distortion_윈도우_복구.md",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 25912,
+      "stageBytes": 25912
+    },
+    {
+      "path": "review/08_ManualInspection_최종보정_연결.md",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 196,
+      "sourceBytes": 34175,
+      "stageBytes": 33979
+    },
+    {
+      "path": "review/diagram-spec.json",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 1019,
+      "sourceBytes": 26299,
+      "stageBytes": 25280
+    },
+    {
+      "path": "review/diagrams/review-01.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5462,
+      "stageBytes": 5463
+    },
+    {
+      "path": "review/diagrams/review-02.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5812,
+      "stageBytes": 5812
+    },
+    {
+      "path": "review/diagrams/review-03.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5589,
+      "stageBytes": 5589
+    },
+    {
+      "path": "review/diagrams/review-04.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5524,
+      "stageBytes": 5525
+    },
+    {
+      "path": "review/diagrams/review-05.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5438,
+      "stageBytes": 5439
+    },
+    {
+      "path": "review/diagrams/review-06.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5696,
+      "stageBytes": 5696
+    },
+    {
+      "path": "review/diagrams/review-07.svg",
+      "byteEqual": true,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5663,
+      "stageBytes": 5663
+    },
+    {
+      "path": "review/diagrams/review-08.svg",
+      "byteEqual": false,
+      "normalizedEqual": true,
+      "sourceCRLF": 0,
+      "sourceBytes": 5527,
+      "stageBytes": 5528
+    }
+  ],
+  "scope": "Compare exact bytes and independently expected UTF8/LF/trailing whitespace normalization; no output edits."
+}

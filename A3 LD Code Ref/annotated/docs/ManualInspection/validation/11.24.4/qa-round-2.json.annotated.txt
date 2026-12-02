@@ -1,0 +1,373 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: docs/ManualInspection/validation/11.24.4/qa-round-2.json
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 구문 블록 경계입니다.
+L000001 | { ⟦EOL⟧
+// 해설 L2: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000002 |   "schemaVersion": 1, ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 |   "version": "11.24.4", ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 |   "round": 2, ⟦EOL⟧
+// 해설 L5: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000005 |   "checkedAt": "2026-11-24T04:41:35.781199+00:00", ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 |   "sourceCommit": "b9659de850691ff677a1e7caf2093c499cd42f28", ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 |   "status": "passed", ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 |   "passed": true, ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |   "analysisOnly": true, ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 |   "noProductionOrGitMutation": true, ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |   "noDeviceVendorAppRootExecution": true, ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |   "sourceFiles": [ ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다.
+L000013 |     { ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 |       "path": "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs", ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |       "sha256": "31da1cb21dd9aaa9fc2d91d88fbb2a39f37dd6de4480b7087e5da77929100501" ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |     }, ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다.
+L000017 |     { ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 |       "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs", ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 |       "sha256": "1796875aa282bb0efd83e9c9fc4d2e8e3b42788dc712438687c84753314f6377" ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |     }, ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다.
+L000021 |     { ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 |       "path": "Drilling.UI/CRootView.cs", ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 |       "sha256": "d1b229746ae3fa204af774a5718970be70abc2ea8da8f1e5be4a534ec4cabe1d" ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |     }, ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다.
+L000025 |     { ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 |       "path": "Drilling.UI/Views/CManualInspectionView.xaml", ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |       "sha256": "7010f4694d8c8ee58f1227c51e349963328f3e7ca8df646b643dd00ef3983083" ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |     }, ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다.
+L000029 |     { ⟦EOL⟧
+// 해설 L30: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000030 |       "path": "Drilling.UI/Views/CManualInspectionView.xaml.cs", ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |       "sha256": "2bd5f393fdad18b9422c1ba341d001ca3a1492db3af508fe18efc7382fdb6774" ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |     }, ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다.
+L000033 |     { ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 |       "path": "tests/ManualInspection/InitRecoveryCases.cs", ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |       "sha256": "db65524ed9bf2e71f70f55b571995e9747ad061e59bb3445b766b6ec1185c0a1" ⟦EOL⟧
+// 해설 L36: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000036 |     }, ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다.
+L000037 |     { ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |       "path": "tests/ManualInspection/ControllerHarness/InitRecoveryCases.cs", ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |       "sha256": "befced421fbf42c4a802574d7e4e0904d91b3aed100628eb7c22e91195162ff3" ⟦EOL⟧
+// 해설 L40: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000040 |     }, ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다.
+L000041 |     { ⟦EOL⟧
+// 해설 L42: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000042 |       "path": "tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs", ⟦EOL⟧
+// 해설 L43: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000043 |       "sha256": "0fd0066a1feaed5666b238cdabf58db8f4c542c1537b8772890b4ae9efa203f2" ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다.
+L000044 |     } ⟦EOL⟧
+// 해설 L45: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000045 |   ], ⟦EOL⟧
+// 해설 L46: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000046 |   "checks": [ ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다.
+L000047 |     { ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |       "name": "init_keep_exemption_requires_exact_base_zero_delta_and_same_empty_metadata", ⟦EOL⟧
+// 해설 L49: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000049 |       "passed": true ⟦EOL⟧
+// 해설 L50: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000050 |     }, ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다.
+L000051 |     { ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |       "name": "init_target_zero_and_finite_and_cell_shot_guards_remain", ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |       "passed": true ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |     }, ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다.
+L000055 |     { ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |       "name": "init_changed_scope_validation_matches_snapshot_and_written_validation", ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |       "passed": true ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |     }, ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다.
+L000059 |     { ⟦EOL⟧
+// 해설 L60: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000060 |       "name": "init_kept_scope_does_not_reapprove_old_total_or_field_request", ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |       "passed": true ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |     }, ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다.
+L000063 |     { ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |       "name": "normal_candidate_and_absolute_import_limits_remain", ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |       "passed": true ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |     }, ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다.
+L000067 |     { ⟦EOL⟧
+// 해설 L68: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000068 |       "name": "exact_or_quantized_legacy_kept_values_allowed_but_new_drift_rejected", ⟦EOL⟧
+// 해설 L69: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000069 |       "passed": true ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |     }, ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다.
+L000071 |     { ⟦EOL⟧
+// 해설 L72: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000072 |       "name": "init_sandbox_validates_before_retiring_live_operation", ⟦EOL⟧
+// 해설 L73: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000073 |       "passed": true ⟦EOL⟧
+// 해설 L74: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000074 |     }, ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다.
+L000075 |     { ⟦EOL⟧
+// 해설 L76: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000076 |       "name": "second_init_validation_failure_cancels_replacement", ⟦EOL⟧
+// 해설 L77: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000077 |       "passed": true ⟦EOL⟧
+// 해설 L78: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000078 |     }, ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다.
+L000079 |     { ⟦EOL⟧
+// 해설 L80: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000080 |       "name": "history_total_exception_is_runtime_proof_not_session_serialization", ⟦EOL⟧
+// 해설 L81: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000081 |       "passed": true ⟦EOL⟧
+// 해설 L82: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000082 |     }, ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다.
+L000083 |     { ⟦EOL⟧
+// 해설 L84: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000084 |       "name": "history_restore_keeps_field_identity_write_digest_and_revision_guards", ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 |       "passed": true ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |     }, ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다.
+L000087 |     { ⟦EOL⟧
+// 해설 L88: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000088 |       "name": "startup_hook_runs_only_after_actual_recipe_process_resolution", ⟦EOL⟧
+// 해설 L89: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000089 |       "passed": true ⟦EOL⟧
+// 해설 L90: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000090 |     }, ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다.
+L000091 |     { ⟦EOL⟧
+// 해설 L92: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000092 |       "name": "startup_display_failures_are_isolated_and_cancellation_propagates", ⟦EOL⟧
+// 해설 L93: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000093 |       "passed": true ⟦EOL⟧
+// 해설 L94: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000094 |     }, ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다.
+L000095 |     { ⟦EOL⟧
+// 해설 L96: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000096 |       "name": "startup_does_not_invoke_motion_or_review_offset_write", ⟦EOL⟧
+// 해설 L97: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000097 |       "passed": true ⟦EOL⟧
+// 해설 L98: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000098 |     }, ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다.
+L000099 |     { ⟦EOL⟧
+// 해설 L100: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000100 |       "name": "ui_15_mode_917_reports_match_current_five_ui_sources", ⟦EOL⟧
+// 해설 L101: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000101 |       "passed": true ⟦EOL⟧
+// 해설 L102: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000102 |     }, ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다.
+L000103 |     { ⟦EOL⟧
+// 해설 L104: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000104 |       "name": "original_137_csv_names_lengths_raw_sha_unchanged", ⟦EOL⟧
+// 해설 L105: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000105 |       "passed": true ⟦EOL⟧
+// 해설 L106: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000106 |     }, ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다.
+L000107 |     { ⟦EOL⟧
+// 해설 L108: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000108 |       "name": "same_frame_runtime_proof_retention_requires_actual_revision_and_every_value_and_init_key_match", ⟦EOL⟧
+// 해설 L109: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000109 |       "passed": true ⟦EOL⟧
+// 해설 L110: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000110 |     }, ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다.
+L000111 |     { ⟦EOL⟧
+// 해설 L112: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000112 |       "name": "same_frame_ensureloaded_notify_then_large_undo_redo_regression_passed", ⟦EOL⟧
+// 해설 L113: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000113 |       "passed": true ⟦EOL⟧
+// 해설 L114: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000114 |     }, ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다.
+L000115 |     { ⟦EOL⟧
+// 해설 L116: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000116 |       "name": "modified_actual_contents_or_untrusted_external_history_does_not_gain_total_exemption", ⟦EOL⟧
+// 해설 L117: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000117 |       "passed": true ⟦EOL⟧
+// 해설 L118: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000118 |     }, ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다.
+L000119 |     { ⟦EOL⟧
+// 해설 L120: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000120 |       "name": "only_current_absolute_draft_rebases_limit_fingerprint_and_requires_new_validation", ⟦EOL⟧
+// 해설 L121: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000121 |       "passed": true ⟦EOL⟧
+// 해설 L122: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000122 |     }, ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다.
+L000123 |     { ⟦EOL⟧
+// 해설 L124: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000124 |       "name": "normal_or_already_stale_candidate_cannot_be_resurrected_by_limit_edit", ⟦EOL⟧
+// 해설 L125: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000125 |       "passed": true ⟦EOL⟧
+// 해설 L126: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000126 |     }, ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다.
+L000127 |     { ⟦EOL⟧
+// 해설 L128: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000128 |       "name": "core_source_233_checks_current_and_passed", ⟦EOL⟧
+// 해설 L129: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000129 |       "passed": true ⟦EOL⟧
+// 해설 L130: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000130 |     }, ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다.
+L000131 |     { ⟦EOL⟧
+// 해설 L132: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000132 |       "name": "controller_source_246_checks_current_and_passed", ⟦EOL⟧
+// 해설 L133: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000133 |       "passed": true ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다.
+L000134 |     } ⟦EOL⟧
+// 해설 L135: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000135 |   ], ⟦EOL⟧
+// 해설 L136: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000136 |   "findings": [ ⟦EOL⟧
+// 해설 L137: 구문 블록 경계입니다.
+L000137 |     { ⟦EOL⟧
+// 해설 L138: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000138 |       "id": "INIT-HISTORY-01", ⟦EOL⟧
+// 해설 L139: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000139 |       "priority": "P1", ⟦EOL⟧
+// 해설 L140: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000140 |       "status": "resolved", ⟦EOL⟧
+// 해설 L141: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000141 |       "type": "static_control_flow_edge", ⟦EOL⟧
+// 해설 L142: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000142 |       "detail": "Runtime verified history is cleared by Workspace.Load. Controller LoadSource calls Load then RestoreSession even on same frame, so a post-Init EnsureLoaded/Notify/Refresh can discard old >200 proof and block previously permitted Undo. No arbitrary session JSON proof should be trusted.", ⟦EOL⟧
+// 해설 L143: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000143 |       "source": "CManualInspectionWorkspace.Load/_verifiedStoredRevisions.Clear and CManualInspectionController.LoadSource sameFrame Load→RestoreSession", ⟦EOL⟧
+// 해설 L144: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000144 |       "suggestedRegression": "Large existing B -> scoped/all Init save -> EnsureLoaded or external Notify -> Undo/Redo; include changed observation fingerprint so automatic early-return does not hide the branch.", ⟦EOL⟧
+// 해설 L145: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000145 |       "resolution": { ⟦EOL⟧
+// 해설 L146: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000146 |         "source": "Load retains process-local proofs only when Recipe/Run/CoordinateSignature/current Revision and entire fresh actual values/initialized keys exactly match the prior current proof. RestoreSession still filters each proof against actual history. No trusted proof is serialized.", ⟦EOL⟧
+// 해설 L147: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000147 |         "regression": "init_recovery_controller_same_frame_ensureloaded_preserves_verified_large_undo_redo", ⟦EOL⟧
+// 해설 L148: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000148 |         "sourceLinkedResult": "passed in controller-source.json count246", ⟦EOL⟧
+// 해설 L149: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000149 |         "finalActualDllVerification": "deferred to Round 3" ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다.
+L000150 |       } ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다.
+L000151 |     } ⟦EOL⟧
+// 해설 L152: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000152 |   ], ⟦EOL⟧
+// 해설 L153: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000153 |   "executedEvidence": { ⟦EOL⟧
+// 해설 L154: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000154 |     "uiModes": 15, ⟦EOL⟧
+// 해설 L155: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000155 |     "uiChecks": 917, ⟦EOL⟧
+// 해설 L156: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000156 |     "uiNewCases": 39, ⟦EOL⟧
+// 해설 L157: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000157 |     "originalCsvFiles": 137, ⟦EOL⟧
+// 해설 L158: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000158 |     "newInitAndStartupFinalRuntimeResults": "Current source-linked Core233 and Controller246 passed. Final actual production DLL verification remains Round 3.", ⟦EOL⟧
+// 해설 L159: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000159 |     "sourceLinkedReports": [ ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다.
+L000160 |       { ⟦EOL⟧
+// 해설 L161: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000161 |         "path": "init-fix/core-source.json", ⟦EOL⟧
+// 해설 L162: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000162 |         "sha256": "b011cb5d129fd49f3bc5d7447cc22dd745a6442d69ad2d939153ea1c84e95d7e", ⟦EOL⟧
+// 해설 L163: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000163 |         "count": 233, ⟦EOL⟧
+// 해설 L164: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000164 |         "passed": true, ⟦EOL⟧
+// 해설 L165: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000165 |         "scope": "source-linked synthetic regressions; not added to final production-DLL counts" ⟦EOL⟧
+// 해설 L166: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000166 |       }, ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다.
+L000167 |       { ⟦EOL⟧
+// 해설 L168: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000168 |         "path": "init-fix/controller-source.json", ⟦EOL⟧
+// 해설 L169: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000169 |         "sha256": "8f7ab9ad7f818b5e6811fad9c7564de6682b549442270353b8ed43a17fe60eb6", ⟦EOL⟧
+// 해설 L170: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000170 |         "count": 246, ⟦EOL⟧
+// 해설 L171: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000171 |         "passed": true, ⟦EOL⟧
+// 해설 L172: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000172 |         "scope": "source-linked synthetic regressions; not added to final production-DLL counts" ⟦EOL⟧
+// 해설 L173: 구문 블록 경계입니다.
+L000173 |       } ⟦EOL⟧
+// 해설 L174: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000174 |     ], ⟦EOL⟧
+// 해설 L175: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000175 |     "sourceProofPath": "init-fix/source-hashes.json", ⟦EOL⟧
+// 해설 L176: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000176 |     "sourceProofSha256": "2d82a8bbffe1553088aeea318fc1e40545323bbc9c50b4b407f78d411741e628" ⟦EOL⟧
+// 해설 L177: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000177 |   }, ⟦EOL⟧
+// 해설 L178: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000178 |   "limitations": [ ⟦EOL⟧
+// 해설 L179: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000179 |     "No actual equipment/App/Root instance was created. Startup hook placement is a source-order check plus actual Controller synthetic Backend tests.", ⟦EOL⟧
+// 해설 L180: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000180 |     "The final freeze sources and fresh production DLL reports require Round 3.", ⟦EOL⟧
+// 해설 L181: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000181 |     "A failed actual file write retains the retryable draft and original active file; explicit CancelOffsetEdit releases it. Invalid Init preflight creates no draft.", ⟦EOL⟧
+// 해설 L182: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000182 |     "Process-local proof is not reconstructed from a session JSON after a cold restart; total-limit exemption applies only to exact independently loaded/committed runtime history. Physical Field validation is always retained on Undo/Redo." ⟦EOL⟧
+// 해설 L183: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000183 |   ] ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다.
+L000184 | } ⟦EOL⟧

@@ -1,0 +1,192 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000002 | using System.Windows.Threading; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000003 | using Drilling.Common.Managers; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000004 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000005 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000007 | internal static partial class Program ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 |     // Deliberately gated synchronous store entry tests scheduling/ordering, not speed. ⟦EOL⟧
+// 해설 L10: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000010 |     // They must never be presented as real disk/vision performance improvements. ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeIoSchedulingChecks()
+L000011 |     private static async Task RunNativeIoSchedulingChecks() ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · (Program.Fixture Fixture, Program.SchedulingOffsets Store, Drilling.UI.Menu.Menus.CManualInspectionBackend Backend) Setup()
+L000013 |         static (Fixture Fixture,SchedulingOffsets Store,CManualInspectionBackend Backend) Setup() ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 Setup.
+L000014 |         { ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new SchedulingOffsets(f.Offsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.FromThread(Thread.CurrentThread) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var store=new SchedulingOffsets(f.Offsets); / 지역 변수를 선언합니다: var owner=Dispatcher.FromThread(Thread.CurrentThread); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: store=new SchedulingOffsets(f.Offsets) / 변수의 초기값을 지정합니다: owner=Dispatcher.FromThread(Thread.CurrentThread)
+L000015 |             var f=new Fixture();var store=new SchedulingOffsets(f.Offsets);var owner=Dispatcher.FromThread(Thread.CurrentThread); ⟦EOL⟧
+// 해설 L16: 값을 대상에 대입합니다: store.SelectionOutsideOwner=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(f.Review,new CRecipeManager(new RecipesFile(f)),f.Settings,f.Results,store,()=>{if(owner is not null&&!owner.CheckAccess())store.SelectionOutsideOwner=true;return f.Selected;},null,()=>{}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeManager(new RecipesFile(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RecipesFile(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.CheckAccess() / 조건에 따라 분기합니다: if (owner is not null&&!owner.CheckAccess()) / 호출자에게 값 또는 제어를 반환합니다: return(f,store,new(f.
+L000016 |             return(f,store,new(f.Review,new CRecipeManager(new RecipesFile(f)),f.Settings,f.Results,store,()=>{if(owner is not null&&!owner.CheckAccess())store.SelectionOutsideOwner=true;return f.Selected;},null,()=>{})); ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다 · 소속 Setup.
+L000017 |         } ⟦EOL⟧
+// 해설 L18: 비동기 완료를 기다립니다: await Check("native_load_synchronous_offset_store_entry_runs_off_dispatcher_and_keeps_input_alive",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();store.Arm();var ui=Environment.CurrentManagedThreadId; Task<CManualInspecti / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_load_synchronous_offset_store_entry_runs_off_dispatcher_and_keeps_input_alive",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();store.Arm();var ui=Environment.CurrentManagedThreadId; Task<CManualInsp… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000018 |         await Check("native_load_synchronous_offset_store_entry_runs_off_dispatcher_and_keeps_input_alive",()=>MonitorSta(async()=> ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000019 |         { ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: var(f,store,backend)=Setup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Setup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Arm() / 지역 변수를 선언합니다: var ui=Environment.CurrentManagedThreadId; / 변수의 초기값을 지정합니다: ui=Environment.CurrentManagedThreadId
+L000020 |             var(f,store,backend)=Setup();store.Arm();var ui=Environment.CurrentManagedThreadId; ⟦EOL⟧
+// 해설 L21: 지역 변수를 선언합니다: Task<CManualInspectionSource>? pending=null; / 변수의 초기값을 지정합니다: pending=null
+L000021 |             Task<CManualInspectionSource>? pending=null; ⟦EOL⟧
+// 해설 L22: 예외 처리 범위입니다: try
+L000022 |             try ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000023 |             { ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: pending=backend.LoadAsync(null,default) / 비동기 완료를 기다립니다: await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)
+L000024 |                 pending=backend.LoadAsync(null,default);await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)); ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: pulse=true / 비동기 완료를 기다립니다: await Dispatcher.CurrentDispatcher.InvokeAsync(()=>pulse=true,DispatcherPriority.Input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.CurrentDispatcher.InvokeAsync(()=>pulse=true,DispatcherPriority.Input) / 지역 변수를 선언합니다: var pulse=false; / 변수의 초기값을 지정합니다: pulse=false
+L000025 |                 var pulse=false;await Dispatcher.CurrentDispatcher.InvokeAsync(()=>pulse=true,DispatcherPriority.Input); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(pulse&&!pending.IsCompleted&&store.ReadThreadId!=ui)
+L000026 |                 True(pulse&&!pending.IsCompleted&&store.ReadThreadId!=ui); ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000027 |             } ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Release.Set() / 종료 정리 구간입니다: finally
+L000028 |             finally {store.Release.Set();} ⟦EOL⟧
+// 해설 L29: 비동기 완료를 기다립니다: await pending! / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.Context.RecipeId=="QA"&&loaded.Points.Count>0&&store.Writes==0&&!store.SelectionOutsideOwner) / 지역 변수를 선언합니다: var loaded=await pending!; / 변수의 초기값을 지정합니다: loaded=await pending!
+L000029 |             var loaded=await pending!;True(loaded.Context.RecipeId=="QA"&&loaded.Points.Count>0&&store.Writes==0&&!store.SelectionOutsideOwner); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeIoSchedulingChecks()
+L000030 |         })); ⟦EOL⟧
+// 해설 L31: 비동기 완료를 기다립니다: await Check("native_ensure_current_synchronous_offset_entry_does_not_block_dispatcher",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();var ui=Environment.Current / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_ensure_current_synchronous_offset_entry_does_not_block_dispatcher",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();var ui=Environment.Cur… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000031 |         await Check("native_ensure_current_synchronous_offset_entry_does_not_block_dispatcher",()=>MonitorSta(async()=> ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: var(f,store,backend)=Setup() / 비동기 완료를 기다립니다: await backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Setup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Arm() / 지역 변수를 선언합니다: var source=await backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var ui=Environment.CurrentManagedThreadId; / 변수의 초기값을 지정합니다: source=await backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: ui=Environment.CurrentManagedThreadId
+L000033 |             var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();var ui=Environment.CurrentManagedThreadId; ⟦EOL⟧
+// 해설 L34: 지역 변수를 선언합니다: Task? pending=null; / 변수의 초기값을 지정합니다: pending=null
+L000034 |             Task? pending=null; ⟦EOL⟧
+// 해설 L35: 예외 처리 범위입니다: try
+L000035 |             try ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000036 |             { ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: pending=backend.EnsureCurrentAsync(source,default) / 비동기 완료를 기다립니다: await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)
+L000037 |                 pending=backend.EnsureCurrentAsync(source,default);await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)); ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: pulse=true / 비동기 완료를 기다립니다: await Dispatcher.CurrentDispatcher.InvokeAsync(()=>pulse=true,DispatcherPriority.Input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.CurrentDispatcher.InvokeAsync(()=>pulse=true,DispatcherPriority.Input) / 지역 변수를 선언합니다: var pulse=false; / 변수의 초기값을 지정합니다: pulse=false
+L000038 |                 var pulse=false;await Dispatcher.CurrentDispatcher.InvokeAsync(()=>pulse=true,DispatcherPriority.Input); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(pulse&&!pending.IsCompleted&&store.ReadThreadId!=ui)
+L000039 |                 True(pulse&&!pending.IsCompleted&&store.ReadThreadId!=ui); ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000040 |             } ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Release.Set() / 종료 정리 구간입니다: finally
+L000041 |             finally {store.Release.Set();} ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await pending! / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(store.Writes==0&&!store.SelectionOutsideOwner)
+L000042 |             await pending!;True(store.Writes==0&&!store.SelectionOutsideOwner); ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeIoSchedulingChecks()
+L000043 |         })); ⟦EOL⟧
+// 해설 L44: 비동기 완료를 기다립니다: await Check("native_ensure_current_cancelled_during_worker_io_propagates_without_write_or_cached_success",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();using v / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_ensure_current_cancelled_during_worker_io_propagates_without_write_or_cached_success",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();usi… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000044 |         await Check("native_ensure_current_cancelled_during_worker_io_propagates_without_write_or_cached_success",()=>MonitorSta(async()=> ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000045 |         { ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: var(f,store,backend)=Setup() / 비동기 완료를 기다립니다: await backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Setup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Arm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 지역 변수를 선언합니다: var source=await backend.LoadAsync(null,default); / 정리할 자원을 선언합니다: using var cancel=new CancellationTokenSource(); / 변수의 초기값을 지정합니다: source=await backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: cancel=new CancellationTokenSour
+L000046 |             var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();using var cancel=new CancellationTokenSource(); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,cancel.Token) / 지역 변수를 선언합니다: var pending=backend.EnsureCurrentAsync(source,cancel.Token); / 변수의 초기값을 지정합니다: pending=backend.EnsureCurrentAsync(source,cancel.Token)
+L000047 |             var pending=backend.EnsureCurrentAsync(source,cancel.Token); ⟦EOL⟧
+// 해설 L48: 예외 처리 범위입니다: try
+L000048 |             try ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000049 |             { ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cancel.Cancel()
+L000050 |                 await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5));cancel.Cancel(); ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: cancelled=true / 비동기 완료를 기다립니다: await pending / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cancelled&&store.Writes==0) / 지정 예외를 처리합니다: catch (OperationCanceledException) / 지역 변수를 선언합니다: var cancelled=false; / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: cancelled=false
+L000051 |                 var cancelled=false;try{await pending;}catch(OperationCanceledException){cancelled=true;}True(cancelled&&store.Writes==0); ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000052 |             } ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Release.Set() / 종료 정리 구간입니다: finally
+L000053 |             finally {store.Release.Set();} ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Disarm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(store.Writes==0)
+L000054 |             store.Disarm();await backend.EnsureCurrentAsync(source,default);True(store.Writes==0); ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeIoSchedulingChecks()
+L000055 |         })); ⟦EOL⟧
+// 해설 L56: 비동기 완료를 기다립니다: await Check("native_ensure_current_rechecks_selected_recipe_after_off_thread_file_read",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();var pending=backend.Ensur / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_ensure_current_rechecks_selected_recipe_after_off_thread_file_read",()=>MonitorSta(async()=> { var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();var pending=backend.E… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000056 |         await Check("native_ensure_current_rechecks_selected_recipe_after_off_thread_file_read",()=>MonitorSta(async()=> ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000057 |         { ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: var(f,store,backend)=Setup() / 비동기 완료를 기다립니다: await backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Setup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Arm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default) / 지역 변수를 선언합니다: var source=await backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var pending=backend.EnsureCurrentAsync(source,default); / 변수의 초기값을 지정합니다: source=await backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: pending=back
+L000058 |             var(f,store,backend)=Setup();var source=await backend.LoadAsync(null,default);store.Arm();var pending=backend.EnsureCurrentAsync(source,default); ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: f.Selected="OTHER" / 비동기 완료를 기다립니다: await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 예외 처리 범위입니다: try
+L000059 |             try {await store.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5));f.Selected="OTHER";} ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Release.Set() / 종료 정리 구간입니다: finally
+L000060 |             finally {store.Release.Set();} ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: f.Selected="QA" / 비동기 완료를 기다립니다: await Reject(()=>pending) / 비동기 완료를 기다립니다: await backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>pending) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(store.Writes==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.Disarm() / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default)
+L000061 |             await Reject(()=>pending);True(store.Writes==0);f.Selected="QA";store.Disarm();await backend.EnsureCurrentAsync(source,default); ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeIoSchedulingChecks()
+L000062 |         })); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await Check("native_worker_io_error_is_not_cached_and_same_path_same_stamp_changed_sha_stays_stale",async()=> { var(f,store,backend)=Setup();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.002,.003){IsDesignCoordinate=true}]); / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_worker_io_error_is_not_cached_and_same_path_same_stamp_changed_sha_stays_stale",async()=> { var(f,store,backend)=Setup();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.002,.003){IsDesignCoordinate=true…
+L000063 |         await Check("native_worker_io_error_is_not_cached_and_same_path_same_stamp_changed_sha_stays_stale",async()=> ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: var(f,store,backend)=Setup() / 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.002,.003){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Setup() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.002,.003){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.002,.003){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LoadAsync(null,default) / 지역 변수를 선언합니다: var saved=awai
+L000065 |             var(f,store,backend)=Setup();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.002,.003){IsDesignCoordinate=true}]);var source=await backend.LoadAsync(null,default); ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: store.Fault=new IOException("synthetic synchronous store read failure") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("synthetic synchronous store read failure") / 지역 변수를 선언합니다: var failed=false; / 변수의 초기값을 지정합니다: failed=false
+L000066 |             store.Fault=new IOException("synthetic synchronous store read failure");var failed=false; ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: failed=error.Message.Contains("synthetic synchronous") / 비동기 완료를 기다립니다: await backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.Message.Contains("synthetic synchronous") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(failed&&store.Writes==0) / 지정 예외를 처리합니다: catch (IOException error) / 예외 처리 범위입니다: try
+L000067 |             try{await backend.EnsureCurrentAsync(source,default);}catch(IOException error){failed=error.Message.Contains("synthetic synchronous");}True(failed&&store.Writes==0); ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: store.Fault=null / 비동기 완료를 기다립니다: await backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default)
+L000068 |             store.Fault=null;await backend.EnsureCurrentAsync(source,default); ⟦EOL⟧
+// 해설 L69: 비동기 완료를 기다립니다: await System.IO.File.ReadAllBytesAsync(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytesAsync(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Text.Encoding.UTF8.GetString(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: original.Replace("0.002000","0.004000") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Text.Encoding.UTF8.GetBytes(changed) / 지역 변수를 선언합니다: var bytes=await System.IO.File.ReadAllBytesAsync(saved.FilePath); / 지역 변수를 선언합니다: var original=System.Text.Encoding.UTF8.GetString(bytes); / 지역 변수를 선언합니다: var cha
+L000069 |             var bytes=await System.IO.File.ReadAllBytesAsync(saved.FilePath);var original=System.Text.Encoding.UTF8.GetString(bytes);var changed=original.Replace("0.002000","0.004000");var replacement=System.Text.Encoding.UTF8.GetBytes(changed); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(changed!=original&&replacement.Length==bytes.Length)
+L000070 |             True(changed!=original&&replacement.Length==bytes.Length); // Preserve an existing BOM and byte length, too. ⟦EOL⟧
+// 해설 L71: 비동기 완료를 기다립니다: await System.IO.File.WriteAllBytesAsync(saved.FilePath,replacement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.GetLastWriteTimeUtc(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllBytesAsync(saved.FilePath,replacement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.SetLastWriteTimeUtc(saved.FilePath,stamp) / 지역 변수를 선언합니다: var stamp=System.IO.File.GetLastWriteTimeUtc(saved.FilePath); / 변수의 초기값을 지정합니다: stamp=System.IO.File.GetLastWriteTimeUtc(saved.FilePath)
+L000071 |             var stamp=System.IO.File.GetLastWriteTimeUtc(saved.FilePath);await System.IO.File.WriteAllBytesAsync(saved.FilePath,replacement);System.IO.File.SetLastWriteTimeUtc(saved.FilePath,stamp); ⟦EOL⟧
+// 해설 L72: 비동기 완료를 기다립니다: await Reject(()=>backend.EnsureCurrentAsync(source,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>backend.EnsureCurrentAsync(source,default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.EnsureCurrentAsync(source,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(store.Writes==0)
+L000072 |             await Reject(()=>backend.EnsureCurrentAsync(source,default));True(store.Writes==0); ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeIoSchedulingChecks()
+L000073 |         }); ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunNativeIoSchedulingChecks.
+L000074 |     } ⟦EOL⟧
+// 해설 L75: 타입의 구조/상속 선언입니다: private sealed class SchedulingOffsets(CReviewOffsetFileBase inner):CReviewOffsetFileBase
+L000075 |     private sealed class SchedulingOffsets(CReviewOffsetFileBase inner):CReviewOffsetFileBase ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다.
+L000076 |     { ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously)
+L000077 |         public TaskCompletionSource Entered{get;private set;}=new(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false) / 변수의 초기값을 지정합니다: Release=new(false)
+L000078 |         public readonly ManualResetEventSlim Release=new(false);public int ReadThreadId,Writes;public bool SelectionOutsideOwner;public Exception? Fault;private volatile bool armed; ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: Entered=new(TaskCreationOptions.RunContinuationsAsynchronously) / 값을 대상에 대입합니다: armed=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Release.Reset() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(TaskCreationOptions.RunContinuationsAsynchronously)
+L000079 |         public void Arm(){Release.Reset();Entered=new(TaskCreationOptions.RunContinuationsAsynchronously);armed=true;} ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: armed=false / 함수·델리게이트 또는 객체 생성자를 호출합니다: Release.Set()
+L000080 |         public void Disarm(){armed=false;Release.Set();} ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · string Program.SchedulingOffsets.RootPath
+L000081 |         public override string RootPath=>inner.RootPath; ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Program.SchedulingOffsets.LoadLatest(string, System.Threading.CancellationToken)
+L000082 |         public override Task<ST_REVIEW_OFFSET_FILE_DATA> LoadLatest(string id,CancellationToken token=default) ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 LoadLatest.
+L000083 |         { ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 조건에 따라 분기합니다: if (Fault is { } fault) / 예외를 발생/전달합니다: throw fault;
+L000084 |             token.ThrowIfCancellationRequested();if(Fault is { } fault)throw fault; ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: ReadThreadId=Environment.CurrentManagedThreadId / 함수·델리게이트 또는 객체 생성자를 호출합니다: Entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Release.Wait(TimeSpan.FromSeconds(5),token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Synchronous read gate was not released; dispatcher remained blocked.") / 조건에 따라 분기합니다: if (armed) / 조건에 따라 분기합니다: if (!Release.Wait(TimeSpan.FromSeconds(5),token)) / 예외를 발생/전달합니다: throw new TimeoutException("Synchronous read gate was not released; d
+L000085 |             if(armed){ReadThreadId=Environment.CurrentManagedThreadId;Entered.TrySetResult();if(!Release.Wait(TimeSpan.FromSeconds(5),token))throw new TimeoutException("Synchronous read gate was not released; dispatcher remained blocked.");} ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.LoadLatest(id,token) / 호출자에게 값 또는 제어를 반환합니다: return inner.LoadLatest(id,token);
+L000086 |             return inner.LoadLatest(id,token); ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 LoadLatest.
+L000087 |         } ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException();
+L000088 |         public override Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNew(string id,IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows,CancellationToken token=default){Writes++;throw new NotSupportedException();} ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.FindSourceApplication(id,path,token)
+L000089 |         public override Task<ST_REVIEW_OFFSET_SOURCE_APPLICATION?> FindSourceApplication(string id,string path,CancellationToken token=default)=>inner.FindSourceApplication(id,path,token); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.FindCommittedSourceApplication(id,path,token)
+L000090 |         public override Task<ST_REVIEW_OFFSET_SOURCE_APPLICATION?> FindCommittedSourceApplication(string id,string path,CancellationToken token=default)=>inner.FindCommittedSourceApplication(id,path,token); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException();
+L000091 |         public override Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNewFromSource(string id,IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows,string path,bool duplicate,CancellationToken token=default){Writes++;throw new NotSupportedException();} ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException();
+L000092 |         public override Task<ST_REVIEW_OFFSET_ROLLBACK_RESULT> RollbackLatest(string id,string path,CancellationToken token=default){Writes++;throw new NotSupportedException();} ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다.
+L000093 |     } ⟦EOL⟧
+// 해설 L94: 구문 블록 경계입니다.
+L000094 | } ⟦EOL⟧

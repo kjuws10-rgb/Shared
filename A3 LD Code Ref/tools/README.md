@@ -35,7 +35,7 @@ python tools\validate_reference.py --source D:\A3RefWork\source-readonly --outpu
 
 첫 추출은 코드 전체를 한 문서 분석용 부분 컴파일로 구성합니다. WPF·벤더 SDK·프로젝트별 정식 빌드를 재현하지 않습니다. 따라서 분석 진단 수를 장비 빌드 오류 수로 보고하면 안 됩니다. 로컬 함수는 원본 경로/선언 위치를 ID에 포함해 동명 함수가 섞이지 않게 합니다. 18개 추출기 합성 회귀검사에는 동명 로컬 함수, record·primary constructor·partial·init, enum/operator/indexer 및 다중 필드 초기화 호출·연산 소속 검사가 포함됩니다. 기존 Python 합성 회귀 11개는 XAML 이벤트/생성 필드 후보, 민감 셀 미복제, 원문 복원과 생성 출력의 선택 자료 분리, 물리 CRLF→LF 정규화와 EOL 마커 앞 원문 공백 보존, 추가 XAML 이벤트 5종과 PasswordChanged, 생성기 목록과 독립된 XML 검증, 코드 비하인드 EventArgs 핸들러 후보, 원본/수동 입력과 출력의 양방향 중첩 차단, backtick/tilde 코드 블록과 같은 문자로 된 닫기 경계를 임시 fixture에서 확인합니다.
 
-현재 문서 생성기는 1.1.5, 검증기는 1.1.4, Roslyn 추출기는 1.0.3입니다. manifest의 `generatorVersion`과 `extractorVersion`을 따로 기록합니다. 기존 UTF-8/LF·경로 중첩 차단과 PasswordChanged 보존을 유지하며, 생성기 1.1.4는 backtick과 tilde 코드 블록을 모두 HTML pre/code로 렌더링합니다. 검증기 1.1.3도 같은 문자·충분한 길이로 닫힌 두 종류의 코드 블록을 인식해 내부 예제 링크를 문서 이동 링크로 오인하지 않습니다. 비밀번호 값이나 입력 내용을 추출하는 변경이 아닙니다. 검증기는 생성기에서 가져오지 않는 독립 이벤트 목록과 기존 XML/코드 비하인드 EventArgs 후보 검사를 유지합니다. 이 후보는 런타임 이벤트 연결 확정이 아닙니다. 멤버 수는 명시적인 C# 원문 선언 기준이며 컴파일러가 합성하는 record 속성·primary constructor 멤버와 WPF 생성 필드를 원문 멤버로 주장하지 않습니다. XAML의 이름 있는 요소·이벤트·Binding은 원본 줄 범위를 포함해 `metadata/xaml/`에 별도로 보존합니다. 이 목록은 런타임 바인딩 성공을 증명하지 않습니다.
+현재 문서 생성기·검증기·Roslyn 추출기는 같은 작업 버전 `12.02.0`입니다. manifest의 `generatorVersion`과 `extractorVersion`을 따로 기록합니다. 기존 UTF-8/LF·경로 중첩 차단·PasswordChanged·backtick/tilde 코드 블록 지원을 유지합니다. 비밀번호 값이나 입력 내용을 추출하는 변경이 아닙니다. 검증기는 생성기에서 가져오지 않는 독립 이벤트 목록과 XML/코드 비하인드 EventArgs 후보 검사를 유지합니다. 이 후보는 런타임 이벤트 연결 확정이 아닙니다. 멤버 수는 명시적인 C# 원문 선언 기준이며 컴파일러가 합성하는 record 속성·primary constructor 멤버와 WPF 생성 필드를 원문 멤버로 주장하지 않습니다. XAML의 이름 있는 요소·이벤트·Binding은 원본 줄 범위를 포함해 `metadata/xaml/`에 별도로 보존합니다. 이 목록은 런타임 바인딩 성공을 증명하지 않습니다.
 
 ## 검증과 게시
 
@@ -73,4 +73,14 @@ CSV·bak 파일은 개별 문서/그림/목차에 포함하되 annotation 원문
 
 생성 스크립트가 많이 추가되면 선택 Markdown을 8MB 전송 단위로 분할합니다. 기존 `A3_LD_Generated_Output_Optional.md`는 목차가 되고 `...-part-001.md`부터 연속 조각이 생깁니다. 작은 자료는 기존 단일 파일을 유지합니다. 근거 레코드 중간을 자르거나 자료를 버리지 않으며 JSONL에도 전량 남깁니다. 기본 코드 Markdown과 생성 스크립트 선택 자료의 구분은 유지합니다. 재생성은 빈 staging에서 수행하므로 옛 조각이 끼어들지 않습니다.
 
-추가 합성 회귀 3개를 포함해 Python은 현재 14개입니다. 운영 JSON 값·동적 키·깨진 JSON의 미공개, 조각별 순서/정확히 한 번 보존, 완전 생성→분할→검증 및 provenance/문자 변조 거절을 확인합니다. 검증기는 JSONL 원문/SHA/행 범위와 모든 Markdown 조각의 경로·범위·분류/건수를 독립 대조합니다. 이 도구 검증은 장비 통신·런타임 원자성·모델 정확도 시험이 아닙니다.
+이 보완 당시 추가 합성 회귀 3개를 포함해 Python은 14개였습니다. 운영 JSON 값·동적 키·깨진 JSON의 미공개, 조각별 순서/정확히 한 번 보존, 완전 생성→분할→검증 및 provenance/문자 변조 거절을 확인합니다. 검증기는 JSONL 원문/SHA/행 범위와 모든 Markdown 조각의 경로·범위·분류/건수를 독립 대조합니다. 이 도구 검증은 장비 통신·런타임 원자성·모델 정확도 시험이 아닙니다.
+
+## 12.02.0 · 소스 선언 ID와 보조 자료 구분
+
+여러 테스트 프로젝트의 namespace 없는 Program·동명 타입/멤버를 한 부분 컴파일에서 분석하면 표시 서명만으로 ID가 충돌할 수 있습니다. 이제 모든 명시적 타입·멤버는 Git 경로·syntax span·구문 종류로 식별하며, 컨테이너·호출자·대상·후보도 같은 선언 ID를 사용합니다. partial 선언은 별도 ID를 갖고 논리 표시 그룹만 공유합니다. 가장 가까운 csproj는 소유 범위 힌트이며 정확한 Compile 항목·프로젝트 참조·실행 바인딩을 재현하지 않습니다. 여러 선언이나 충돌 컨테이너로 해석되는 호출은 candidate로 보존합니다. 추출기 합성 검사는 기존 18개에서 29개로 늘어 동명 프로젝트, partial 메서드, 자기호출, 오버로드와 reduced extension의 참조 일관성을 확인합니다.
+
+`.py`와 `.html`은 바이너리가 아닌 코드 텍스트로 분류해 모든 원문 행의 annotation·RAG를 제공합니다. 해당 소스를 실행하거나 Python/HTML의 의미 분석을 완료했다는 뜻은 아닙니다. HTML 원문은 코드 블록에 넣어 문서에서 실행되지 않게 합니다.
+
+`docs/`의 설명·과거 검증 보고서는 기존 Data 생성 자료와 함께 선택 Markdown으로 보냅니다. 개별 문서·annotation·JSONL과 모든 원문 근거는 그대로 유지하며 `retrievalScope`/`retrieval_scope`에 분류를 기록합니다. Data 밖 docs JSON을 운영 JSON schema-only 정책으로 확대하지 않으며 원문 값도 임의 변경하지 않습니다. 과거 보고서의 내부 인용은 원문 코드 블록의 증거이며 이번 실행의 검증으로 승격하지 않습니다. Python 회귀는 현재 17개이며, 이전의 잘못된 py/html 바이너리 분류와 docs 기본 검색 routing을 주입해 독립 검증기가 거절하는 경우도 포함합니다.
+
+원본 `.md`는 docs/ 밖의 테스트 README·QA 보고서도 원문 RAG를 Markdown 코드 블록으로 감쌉니다. 원본 상대 링크와 코드 fence는 증거 텍스트로 보존되며 생성 문서의 탐색 링크로 실행되지 않습니다. 추가 회귀는 tests/ 원본의 상대 링크·닫히지 않은 원본 fence·끝 공백 보존을 확인합니다.

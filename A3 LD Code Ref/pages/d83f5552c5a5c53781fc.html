@@ -1,0 +1,194 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs">Git 원본</a></p><h1>tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>c36e558ab85ed55ce600c90230c907cc3303f912b1b2e1e8a6eb7f925e6784bb</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>2,905 bytes / 37 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/d83f5552c5a5c53781fc.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>4–37</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunNativeFirstLoadChecks</td><td>MethodDeclaration</td><td>L6–36</td><td>System.Threading.Tasks.Task Program.RunNativeFirstLoadChecks()</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L6">MethodDeclaration <code>RunNativeFirstLoadChecks</code> · L6–36</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs#L6-L36">tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs:6–36</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.RunNativeFirstLoadChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs:81:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>8</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>10</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>10</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>10</td><td>Engine</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>11</td><td>engine.Points.Where(p=&gt;!p.Masked).Take(2).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.ToArray&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;()</td></tr>
+<tr><td>11</td><td>engine.Points.Where(p=&gt;!p.Masked).Take</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Take&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(int)</td></tr>
+<tr><td>11</td><td>engine.Points.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Where&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>11</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>12</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>13</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>13</td><td>engine.CanCopyReferenceState</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CanCopyReferenceState(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:870</td></tr>
+<tr><td>14</td><td>engine.PreviewReferenceStateCopy</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewReferenceStateCopy(string, System.Collections.Generic.IEnumerable&lt;string&gt;, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:884</td></tr>
+<tr><td>15</td><td>engine.ConfirmReferenceStateCopy</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ConfirmReferenceStateCopy(Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY_PREVIEW, System.Collections.Generic.IEnumerable&lt;string&gt;, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:903</td></tr>
+<tr><td>16</td><td>engine.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>17</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>18</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>18</td><td>engine.PreviewBulkCorrection().Keys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Contains&lt;string&gt;(string)</td></tr>
+<tr><td>18</td><td>engine.PreviewBulkCorrection</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewBulkCorrection(System.Collections.Generic.IEnumerable&lt;string&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:361</td></tr>
+<tr><td>19</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>19</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>20</td><td>engine.UndoReferenceCopy</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.UndoReferenceCopy() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:855</td></tr>
+<tr><td>20</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>20</td><td>engine.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>22</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>24</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>24</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>24</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>25</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>Engine</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>engine.Points.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>27</td><td>engine.Points.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>27</td><td>engine.CanCopyReferenceState</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CanCopyReferenceState(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:870</td></tr>
+<tr><td>28</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>28</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+<tr><td>28</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+<tr><td>29</td><td>engine.ConfirmReferenceStateCopy</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ConfirmReferenceStateCopy(Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY_PREVIEW, System.Collections.Generic.IEnumerable&lt;string&gt;, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:903</td></tr>
+<tr><td>29</td><td>engine.PreviewReferenceStateCopy</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewReferenceStateCopy(string, System.Collections.Generic.IEnumerable&lt;string&gt;, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:884</td></tr>
+<tr><td>30</td><td>engine.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>31</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>engine.PreviewBulkCorrection().Keys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Contains&lt;string&gt;(string)</td></tr>
+<tr><td>32</td><td>engine.PreviewBulkCorrection</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewBulkCorrection(System.Collections.Generic.IEnumerable&lt;string&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:361</td></tr>
+<tr><td>33</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>33</td><td>System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;byte&gt;.SequenceEqual&lt;byte&gt;(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>33</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>33</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>engine.UndoReferenceCopy</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.UndoReferenceCopy() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:855</td></tr>
+<tr><td>34</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>engine.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>8</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;native_first_load_without_review_file_can_copy_empty_state_without_saving_fake_zero&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var engine=Engine(source); var points=engine.Poin</td></tr>
+<tr><td>8</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;native_first_load_without_review_file_can_copy_empty_state_without_saving_fake_zero&quot;,async()=&gt; { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var engine=Engine(source); var points=engine.…</td></tr>
+<tr><td>10</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>10</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>10</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>10</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source)</td></tr>
+<tr><td>10</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>10</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>10</td><td>local-declaration</td><td>지역 변수를 선언합니다: var engine=Engine(source);</td></tr>
+<tr><td>10</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>10</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>10</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: engine=Engine(source)</td></tr>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.Where(p=&gt;!p.Masked).Take(2).ToArray()</td></tr>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.Where(p=&gt;!p.Masked).Take(2)</td></tr>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.Where(p=&gt;!p.Masked)</td></tr>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(points.Length==2)</td></tr>
+<tr><td>11</td><td>local-declaration</td><td>지역 변수를 선언합니다: var points=engine.Points.Where(p=&gt;!p.Masked).Take(2).ToArray();</td></tr>
+<tr><td>11</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: points=engine.Points.Where(p=&gt;!p.Masked).Take(2).ToArray()</td></tr>
+<tr><td>12</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>12</td><td>local-declaration</td><td>지역 변수를 선언합니다: var reference=points[0];</td></tr>
+<tr><td>12</td><td>local-declaration</td><td>지역 변수를 선언합니다: var target=points[1];</td></tr>
+<tr><td>12</td><td>local-declaration</td><td>지역 변수를 선언합니다: var before=(await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath;</td></tr>
+<tr><td>12</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: reference=points[0]</td></tr>
+<tr><td>12</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: target=points[1]</td></tr>
+<tr><td>12</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: before=(await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath</td></tr>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(engine.CanCopyReferenceState(reference.Key))</td></tr>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.CanCopyReferenceState(reference.Key)</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewReferenceStateCopy(reference.Key,[target.Key])</td></tr>
+<tr><td>14</td><td>local-declaration</td><td>지역 변수를 선언합니다: var preview=engine.PreviewReferenceStateCopy(reference.Key,[target.Key]);</td></tr>
+<tr><td>14</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: preview=engine.PreviewReferenceStateCopy(reference.Key,[target.Key])</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.ConfirmReferenceStateCopy(preview,[target.Key],&quot;native initial empty state&quot;)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key)</td></tr>
+<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var copied=engine.GetPoint(target.Key);</td></tr>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: copied=engine.GetPoint(target.Key)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(copied.IsMeasurementStateCleared&amp;&amp;copied.StateCopySource is not null&amp;&amp;copied.ErrorXUm is null&amp;&amp;copied.ErrorYUm is null&amp;&amp;copied.Judge==&quot;UNMEASURED&quot;)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!engine.PreviewBulkCorrection().Keys.Contains(target.Key)&amp;&amp;engine.CanUndoReferenceCopy)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection().Keys.Contains(target.Key)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection()</td></tr>
+<tr><td>19</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath==before)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.UndoReferenceCopy()</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!engine.GetPoint(target.Key).IsMeasurementStateCleared)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key)</td></tr>
+<tr><td>22</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;native_empty_reference_copies_working_state_while_nonzero_saved_model_offset_remains_exact&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}]); va</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;native_empty_reference_copies_working_state_while_nonzero_saved_model_offset_remains_exact&quot;,async()=&gt; { var f=new Fixture();var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}])…</td></tr>
+<tr><td>24</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>24</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}])</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}])</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}</td></tr>
+<tr><td>24</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>24</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>24</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>24</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,&quot;A1&quot;,.025,-.014){IsDesignCoordinate=true}])</td></tr>
+<tr><td>25</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source)</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bytes=System.IO.File.ReadAllBytes(saved.FilePath);</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var engine=Engine(source);</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bytes=System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: engine=Engine(source)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.First(p=&gt;!p.Masked&amp;&amp;p.HasAppliedOffsetEvidence)</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var target=engine.Points.First(p=&gt;!p.Masked&amp;&amp;p.HasAppliedOffsetEvidence);</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: target=engine.Points.First(p=&gt;!p.Masked&amp;&amp;p.HasAppliedOffsetEvidence)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.First(p=&gt;!p.Masked&amp;&amp;p.OffsetKey!=target.OffsetKey&amp;&amp;engine.CanCopyReferenceState(p.Key))</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.CanCopyReferenceState(p.Key)</td></tr>
+<tr><td>27</td><td>local-declaration</td><td>지역 변수를 선언합니다: var reference=engine.Points.First(p=&gt;!p.Masked&amp;&amp;p.OffsetKey!=target.OffsetKey&amp;&amp;engine.CanCopyReferenceState(p.Key));</td></tr>
+<tr><td>27</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: reference=engine.Points.First(p=&gt;!p.Masked&amp;&amp;p.OffsetKey!=target.OffsetKey&amp;&amp;engine.CanCopyReferenceState(p.Key))</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Math.Abs(active.XUm-25)&lt;1e-8&amp;&amp;Math.Abs(active.YUm+14)&lt;1e-8)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(active.XUm-25)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(active.YUm+14)</td></tr>
+<tr><td>28</td><td>local-declaration</td><td>지역 변수를 선언합니다: var active=engine.ActiveOffsets[target.Key];</td></tr>
+<tr><td>28</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: active=engine.ActiveOffsets[target.Key]</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.ConfirmReferenceStateCopy(engine.PreviewReferenceStateCopy(reference.Key,[target.Key]),[target.Key],&quot;preserve native active B&quot;)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewReferenceStateCopy(reference.Key,[target.Key])</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key)</td></tr>
+<tr><td>30</td><td>local-declaration</td><td>지역 변수를 선언합니다: var point=engine.GetPoint(target.Key);</td></tr>
+<tr><td>30</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: point=engine.GetPoint(target.Key)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(point.IsMeasurementStateCleared&amp;&amp;!point.IsMeasurementOffsetInitialized&amp;&amp;point.HasAppliedOffsetEvidence)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(engine.ActiveOffsets[target.Key]==active&amp;&amp;!engine.PreviewBulkCorrection().Keys.Contains(target.Key))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection().Keys.Contains(target.Key)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection()</td></tr>
+<tr><td>33</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)&amp;&amp;(await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath==saved.FilePath)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.UndoReferenceCopy()</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!engine.GetPoint(target.Key).IsMeasurementStateCleared&amp;&amp;engine.ActiveOffsets[target.Key]==active)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

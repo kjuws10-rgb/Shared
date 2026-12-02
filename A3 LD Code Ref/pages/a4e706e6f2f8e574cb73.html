@@ -1,0 +1,861 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>2ded8102126e083b3493ba33ef71b9a91d0e34874e05ac8de11dd1d65d610e78</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>10,061 bytes / 149 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/a4e706e6f2f8e574cb73.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>CManualInspectionReplayBackend</td><td>ClassDeclaration</td><td>10–149</td><td>CManualInspectionReplayBackend: IManualInspectionBackend</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>_scenario</td><td>FieldDeclaration</td><td>L12–12</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._scenario</td></tr>
+<tr><td>_imported</td><td>FieldDeclaration</td><td>L13–13</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION? Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._imported</td></tr>
+<tr><td>_source</td><td>FieldDeclaration</td><td>L14–14</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource? Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._source</td></tr>
+<tr><td>_values</td><td>FieldDeclaration</td><td>L15–15</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._values</td></tr>
+<tr><td>_truth</td><td>FieldDeclaration</td><td>L16–16</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._truth</td></tr>
+<tr><td>_request</td><td>FieldDeclaration</td><td>L17–17</td><td>Drilling.UI.Views.CManualInspectionUiRequest Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._request</td></tr>
+<tr><td>_stop</td><td>FieldDeclaration</td><td>L18–18</td><td>bool Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._stop</td></tr>
+<tr><td>_attempt</td><td>FieldDeclaration</td><td>L19–19</td><td>int Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._attempt</td></tr>
+<tr><td>_faultAt</td><td>FieldDeclaration</td><td>L20–20</td><td>int Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._faultAt</td></tr>
+<tr><td>_positionKey</td><td>FieldDeclaration</td><td>L21–21</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._positionKey</td></tr>
+<tr><td>IsSimulation</td><td>PropertyDeclaration</td><td>L22–22</td><td>bool Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.IsSimulation</td></tr>
+<tr><td>StateDirectory</td><td>PropertyDeclaration</td><td>L23–23</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.StateDirectory</td></tr>
+<tr><td>get_StateDirectory</td><td>GetAccessorDeclaration</td><td>L23–23</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.StateDirectory.get</td></tr>
+<tr><td>LastSavedValues</td><td>PropertyDeclaration</td><td>L24–24</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LastSavedValues</td></tr>
+<tr><td>.ctor</td><td>ConstructorDeclaration</td><td>L25–29</td><td>Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.CManualInspectionReplayBackend(string, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?)</td></tr>
+<tr><td>Configure</td><td>MethodDeclaration</td><td>L30–36</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest)</td></tr>
+<tr><td>LoadAsync</td><td>MethodDeclaration</td><td>L37–79</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyList&lt;string&gt;?)</td></tr>
+<tr><td>Field</td><td>LocalFunctionStatement</td><td>L70–76</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, Drilling.Common.Review.ManualInspection.ST_MANUAL_LIMITS)</td></tr>
+<tr><td>GuardOperation</td><td>MethodDeclaration</td><td>L80–80</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.GuardOperation()</td></tr>
+<tr><td>EnsureCurrentAsync</td><td>MethodDeclaration</td><td>L81–82</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.EnsureCurrentAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken)</td></tr>
+<tr><td>ReadCurrentPositionAsync</td><td>MethodDeclaration</td><td>L83–88</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionPosition&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ReadCurrentPositionAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken)</td></tr>
+<tr><td>ExecutePointAsync</td><td>MethodDeclaration</td><td>L89–107</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND, System.Action&lt;string&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>ExecuteFlyingAsync</td><td>MethodDeclaration</td><td>L108–110</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>ExecuteFlyingAsync</td><td>MethodDeclaration</td><td>L111–114</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>ExecuteFlyingAsync</td><td>MethodDeclaration</td><td>L115–132</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveAsync</td><td>MethodDeclaration</td><td>L133–141</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;, string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE_ROW&gt;, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;?)</td></tr>
+<tr><td>Stop</td><td>MethodDeclaration</td><td>L142–142</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Stop()</td></tr>
+<tr><td>Measure</td><td>MethodDeclaration</td><td>L143–148</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Measure(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L12">FieldDeclaration <code>_scenario</code> · L12–12</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L12-L12">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:12–12</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._scenario</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L13">FieldDeclaration <code>_imported</code> · L13–13</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L13-L13">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:13–13</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION? Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._imported</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L14">FieldDeclaration <code>_source</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L14-L14">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:14–14</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource? Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._source</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L15">FieldDeclaration <code>_values</code> · L15–15</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L15-L15">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:15–15</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._values</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _values = []</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L16">FieldDeclaration <code>_truth</code> · L16–16</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L16-L16">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:16–16</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._truth</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _truth = []</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">FieldDeclaration <code>_request</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L17-L17">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionUiRequest Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._request</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.CManualInspectionUiRequest</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>17</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new()</td></tr>
+<tr><td>17</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _request = new()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L18">FieldDeclaration <code>_stop</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L18-L18">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:18–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._stop</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">FieldDeclaration <code>_attempt</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L19-L19">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._attempt</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">FieldDeclaration <code>_faultAt</code> · L20–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L20-L20">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:20–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._faultAt</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">FieldDeclaration <code>_positionKey</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L21-L21">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._positionKey</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>21</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _positionKey = &quot;&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">PropertyDeclaration <code>IsSimulation</code> · L22–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L22-L22">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:22–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.IsSimulation</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L23">PropertyDeclaration <code>StateDirectory</code> · L23–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L23-L23">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:23–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.StateDirectory</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L23">GetAccessorDeclaration <code>get_StateDirectory</code> · L23–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L23-L23">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:23–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.StateDirectory.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">PropertyDeclaration <code>LastSavedValues</code> · L24–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L24-L24">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:24–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LastSavedValues</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L25">ConstructorDeclaration <code>.ctor</code> · L25–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L25-L29">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:25–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.CManualInspectionReplayBackend(string, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>scenario</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>directory</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>imported</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L107-L107">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:107–107</a></td><td>new CManualInspectionReplayBackend</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L119-L119">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:119–119</a></td><td>new CManualInspectionReplayBackend</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>27</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>28</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;지원하지 않는 SIM 예제입니다.&quot;)</td></tr>
+<tr><td>27</td><td>if</td><td>조건에 따라 분기합니다: if (scenario is not (&quot;normal&quot; or &quot;good&quot; or &quot;stress&quot;))</td></tr>
+<tr><td>27</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;지원하지 않는 SIM 예제입니다.&quot;);</td></tr>
+<tr><td>28</td><td>assignment</td><td>값을 대상에 대입합니다: _scenario = scenario</td></tr>
+<tr><td>28</td><td>assignment</td><td>값을 대상에 대입합니다: _imported = imported</td></tr>
+<tr><td>28</td><td>assignment</td><td>값을 대상에 대입합니다: StateDirectory = Path.Combine(directory, &quot;Simulation&quot;)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory, &quot;Simulation&quot;)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;.ctor&quot;]
+ N0[&quot;L27 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">MethodDeclaration <code>Configure</code> · L30–36</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L30-L36">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:30–36</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>request</td><td>Drilling.UI.Views.CManualInspectionUiRequest</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1035-L1035">Drilling.UI/Menu/Menus/CManualInspectionController.cs:1035–1035</a></td><td>replay.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L109-L109">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:109–109</a></td><td>replay.Configure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L121-L121">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:121–121</a></td><td>replay.Configure</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>32</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>34</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>35</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(request.Speed)</td></tr>
+<tr><td>32</td><td>if</td><td>조건에 따라 분기합니다: if (!double.IsFinite(request.Speed) || request.Speed &lt;= 0 || request.Speed &gt; 16 || request.Fault is not (&quot;NONE&quot; or &quot;VISION_TIMEOUT&quot; or &quot;PLC_STALE&quot; or &quot;UID_MISMATCH&quot;))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;SIM 속도/오류 조건을 확인하세요.&quot;)</td></tr>
+<tr><td>34</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;SIM 속도/오류 조건을 확인하세요.&quot;);</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: _request = request</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: _attempt = 0</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: _faultAt = Math.Max(0, request.Keys.Count / 2)</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: _stop = false</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, request.Keys.Count / 2)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Configure&quot;]
+ N0[&quot;L32 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L37">MethodDeclaration <code>LoadAsync</code> · L37–79</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L37-L79">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:37–79</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyList&lt;string&gt;?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>resultPath</td><td>string?</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+<tr><td>displayKeys</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L108-L108">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:108–108</a></td><td>replay.LoadAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L120-L120">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:120–120</a></td><td>replay.LoadAsync</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>39</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>41</td><td>new ST_MANUAL_CONTEXT</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT.ST_MANUAL_CONTEXT(string, string, string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:13</td></tr>
+<tr><td>41</td><td>Guid.NewGuid().ToString</td><td>resolved</td><td>string System.Guid.ToString(string?)</td></tr>
+<tr><td>41</td><td>Guid.NewGuid</td><td>resolved</td><td>System.Guid System.Guid.NewGuid()</td></tr>
+<tr><td>42</td><td>new List&lt;ST_MANUAL_POINT&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.List(int)</td></tr>
+<tr><td>42</td><td>_truth.Clear</td><td>resolved</td><td>void System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Clear()</td></tr>
+<tr><td>45</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>48</td><td>new ST_MANUAL_OFFSET</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>48</td><td>Math.Sin</td><td>resolved</td><td>double System.Math.Sin(double)</td></tr>
+<tr><td>49</td><td>Math.Cos</td><td>resolved</td><td>double System.Math.Cos(double)</td></tr>
+<tr><td>51</td><td>new ST_MANUAL_POINT</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ST_MANUAL_POINT(string, int, int, int, int, double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:77</td></tr>
+<tr><td>57</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.ST_MANUAL_MEASUREMENT(string, double?, double?, string, string, string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:27</td></tr>
+<tr><td>62</td><td>Measure</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Measure(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:143</td></tr>
+<tr><td>66</td><td>points.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Add(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT)</td></tr>
+<tr><td>68</td><td>points.ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.ToDictionary&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;, System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;)</td></tr>
+<tr><td>68</td><td>.ActiveValuesByPointKey.GetValueOrDefault</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.GetValueOrDefault&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;(string)</td></tr>
+<tr><td>69</td><td>new ST_MANUAL_LIMITS</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_LIMITS.ST_MANUAL_LIMITS(double, double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:20</td></tr>
+<tr><td>77</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Dictionary(System.Collections.Generic.IDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;)</td></tr>
+<tr><td>78</td><td>Task.FromResult</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt; System.Threading.Tasks.Task.FromResult&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt;(Drilling.UI.Menu.Menus.CManualInspectionSource)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;SIM 예제는 실제 결과 파일과 섞지 않습니다.&quot;)</td></tr>
+<tr><td>39</td><td>if</td><td>조건에 따라 분기합니다: if (resultPath is not null)</td></tr>
+<tr><td>39</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;SIM 예제는 실제 결과 파일과 섞지 않습니다.&quot;);</td></tr>
+<tr><td>40</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _scenario == &quot;stress&quot; ? 25 : 8</td></tr>
+<tr><td>40</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: n == 25 ? .16 : .5</td></tr>
+<tr><td>40</td><td>local-declaration</td><td>지역 변수를 선언합니다: var n = _scenario == &quot;stress&quot; ? 25 : 8;</td></tr>
+<tr><td>40</td><td>local-declaration</td><td>지역 변수를 선언합니다: var spacing = n == 25 ? .16 : .5;</td></tr>
+<tr><td>40</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: n = _scenario == &quot;stress&quot; ? 25 : 8</td></tr>
+<tr><td>40</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: spacing = n == 25 ? .16 : .5</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_CONTEXT(&quot;SIM_A3_REVIEW&quot;, &quot;SIM-RUN-&quot; + Guid.NewGuid().ToString(&quot;N&quot;), &quot;SIM-INITIAL&quot;, &quot;SIM-DESIGN-UM-v1&quot;)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString(&quot;N&quot;)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid()</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var context = _imported?.Context ?? new ST_MANUAL_CONTEXT(&quot;SIM_A3_REVIEW&quot;, &quot;SIM-RUN-&quot; + Guid.NewGuid().ToString(&quot;N&quot;), &quot;SIM-INITIAL&quot;, &quot;SIM-DESIGN-UM-v1&quot;);</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: context = _imported?.Context ?? new ST_MANUAL_CONTEXT(&quot;SIM_A3_REVIEW&quot;, &quot;SIM-RUN-&quot; + Guid.NewGuid().ToString(&quot;N&quot;), &quot;SIM-INITIAL&quot;, &quot;SIM-DESIGN-UM-v1&quot;)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;ST_MANUAL_POINT&gt;(16 * n * n)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _truth.Clear()</td></tr>
+<tr><td>42</td><td>local-declaration</td><td>지역 변수를 선언합니다: var points = new List&lt;ST_MANUAL_POINT&gt;(16 * n * n);</td></tr>
+<tr><td>42</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: points = new List&lt;ST_MANUAL_POINT&gt;(16 * n * n)</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: cell = 1</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: row = 0</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: col = 0</td></tr>
+<tr><td>43</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var cell = 1; cell &lt;= 16; cell++)</td></tr>
+<tr><td>43</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var row = 0; row &lt; n; row++)</td></tr>
+<tr><td>43</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var col = 0; col &lt; n; col++)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>45</td><td>local-declaration</td><td>지역 변수를 선언합니다: var head = (cell - 1) % 8 + 1;</td></tr>
+<tr><td>45</td><td>local-declaration</td><td>지역 변수를 선언합니다: var shot = row * n + col + 1;</td></tr>
+<tr><td>45</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: head = (cell - 1) % 8 + 1</td></tr>
+<tr><td>45</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: shot = row * n + col + 1</td></tr>
+<tr><td>46</td><td>local-declaration</td><td>지역 변수를 선언합니다: var key = $&quot;C{cell}/H{head}/S{shot}/B11&quot;;</td></tr>
+<tr><td>46</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: key = $&quot;C{cell}/H{head}/S{shot}/B11&quot;</td></tr>
+<tr><td>47</td><td>local-declaration</td><td>지역 변수를 선언합니다: var u = (double)col / (n - 1);</td></tr>
+<tr><td>47</td><td>local-declaration</td><td>지역 변수를 선언합니다: var v = (double)row / (n - 1);</td></tr>
+<tr><td>47</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: u = (double)col / (n - 1)</td></tr>
+<tr><td>47</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: v = (double)row / (n - 1)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(u * Math.PI)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), -(-1.4 + .11 * (cell % 5) + .5 * Math.Cos(u * Math.PI) - .45 * v))</td></tr>
+<tr><td>48</td><td>local-declaration</td><td>지역 변수를 선언합니다: var truth = new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), -(-1.4 + .11 * (cell % 5) + .5 * Math.Cos(u * Math.PI) - .45 * v));</td></tr>
+<tr><td>48</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: truth = new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), -(-1.4 + .11 * (cell % 5) + .5 * Math.Cos(u * Math.PI) - .45 * v))</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(u * Math.PI)</td></tr>
+<tr><td>50</td><td>assignment</td><td>값을 대상에 대입합니다: _truth[key] = truth</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_POINT(key, cell, head, shot, 11, ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 * 40 + row * spacing) { Row = row, Column = col, Masked = row == 0 &amp;&amp; col == 0 }</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var p = new ST_MANUAL_POINT(key, cell, head, shot, 11, ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 * 40 + row * spacing) { Row = row, Column = col, Masked = row == 0 &amp;&amp; col == 0 };</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: p = new ST_MANUAL_POINT(key, cell, head, shot, 11, ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 * 40 + row * spacing) { Row = row, Column = col, Masked = row == 0 &amp;&amp; col == 0 }</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: Row = row</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: Column = col</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: Masked = row == 0 &amp;&amp; col == 0</td></tr>
+<tr><td>54</td><td>if</td><td>조건에 따라 분기합니다: if (!p.Masked &amp;&amp; !(_scenario != &quot;good&quot; &amp;&amp; shot % 23 == 0))</td></tr>
+<tr><td>56</td><td>if</td><td>조건에 따라 분기합니다: if (_scenario != &quot;good&quot; &amp;&amp; shot % 37 == 0)</td></tr>
+<tr><td>57</td><td>assignment</td><td>값을 대상에 대입합니다: Judge = &quot;ERROR&quot;</td></tr>
+<tr><td>57</td><td>assignment</td><td>값을 대상에 대입합니다: Source = &quot;MEASURED&quot;</td></tr>
+<tr><td>57</td><td>assignment</td><td>값을 대상에 대입합니다: p = p with { Judge = &quot;ERROR&quot;, Source = &quot;MEASURED&quot;, OriginalMeasurement = new(&quot;ERROR&quot;, null, null, &quot;&quot;, context.RecipeId, context.RunId, context.CoordinateSignature) { RawData = &quot;SIM 촬영 오류&quot; }, MeasurementVersion = 1 }</td></tr>
+<tr><td>57</td><td>assignment</td><td>값을 대상에 대입합니다: OriginalMeasurement = new(&quot;ERROR&quot;, null, null, &quot;&quot;, context.RecipeId, context.RunId, context.CoordinateSignature) { RawData = &quot;SIM 촬영 오류&quot; }</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(&quot;ERROR&quot;, null, null, &quot;&quot;, context.RecipeId, context.RunId, context.CoordinateSignature) { RawData = &quot;SIM 촬영 오류&quot; }</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: RawData = &quot;SIM 촬영 오류&quot;</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementVersion = 1</td></tr>
+<tr><td>59</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>61</td><td>assignment</td><td>값을 대상에 대입합니다: XUm = -(11 + cell / 10.0)</td></tr>
+<tr><td>61</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _scenario != &quot;good&quot; &amp;&amp; shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth</td></tr>
+<tr><td>61</td><td>local-declaration</td><td>지역 변수를 선언합니다: var error = _scenario != &quot;good&quot; &amp;&amp; shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth;</td></tr>
+<tr><td>61</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: error = _scenario != &quot;good&quot; &amp;&amp; shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Measure(context, p.Key, error)</td></tr>
+<tr><td>62</td><td>local-declaration</td><td>지역 변수를 선언합니다: var m = Measure(context, p.Key, error);</td></tr>
+<tr><td>62</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: m = Measure(context, p.Key, error)</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: p = p with { Judge = m.Judge, Source = &quot;MEASURED&quot;, ErrorXUm = error.XUm, ErrorYUm = error.YUm, OriginalMeasurement = m, MeasurementVersion = 1 }</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: Judge = m.Judge</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: Source = &quot;MEASURED&quot;</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: ErrorXUm = error.XUm</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: ErrorYUm = error.YUm</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: OriginalMeasurement = m</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementVersion = 1</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.Add(p)</td></tr>
+<tr><td>68</td><td>assignment</td><td>값을 대상에 대입합니다: _values = points.ToDictionary(p =&gt; p.Key, p =&gt; _imported?.ActiveValuesByPointKey.GetValueOrDefault(p.Key) ?? ST_MANUAL_OFFSET.Zero)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToDictionary(p =&gt; p.Key, p =&gt; _imported?.ActiveValuesByPointKey.GetValueOrDefault(p.Key) ?? ST_MANUAL_OFFSET.Zero)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .ActiveValuesByPointKey.GetValueOrDefault(p.Key)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_LIMITS(30, 200, 5)</td></tr>
+<tr><td>69</td><td>local-declaration</td><td>지역 변수를 선언합니다: var limits = new ST_MANUAL_LIMITS(30, 200, 5);</td></tr>
+<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: limits = new ST_MANUAL_LIMITS(30, 200, 5)</td></tr>
+<tr><td>77</td><td>assignment</td><td>값을 대상에 대입합니다: _source = new(context, points, new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;(_values), limits, Field, 5, 5, &quot;&quot;, $&quot;SIM · {_scenario} · {points.Count:N0}점 · 설비와 활성 보정 미연결&quot;)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(context, points, new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;(_values), limits, Field, 5, 5, &quot;&quot;, $&quot;SIM · {_scenario} · {points.Count:N0}점 · 설비와 활성 보정 미연결&quot;)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;(_values)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(_source)</td></tr>
+<tr><td>78</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(_source);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;LoadAsync&quot;]
+ N0[&quot;L39 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L43 for&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L43 for&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L43 for&quot;]
+ M --&gt;|포함| N3
+ N4[&quot;L54 if&quot;]
+ N1 --&gt;|포함| N4
+ N5[&quot;L56 if&quot;]
+ N4 --&gt;|포함| N5
+ N6[&quot;L59 else&quot;]
+ N5 --&gt;|포함| N6</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L70">LocalFunctionStatement <code>Field</code> · L70–76</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L70-L76">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:70–76</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, Drilling.Common.Review.ManualInspection.ST_MANUAL_LIMITS)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>p</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT</td><td>None</td><td>False /</td></tr>
+<tr><td>f</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET</td><td>None</td><td>False /</td></tr>
+<tr><td>l</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_LIMITS</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>74</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT.ST_MANUAL_FIELD_RESULT(bool, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:257</td></tr>
+<tr><td>74</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+<tr><td>74</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = (p.Column - (n - 1) / 2.0) * spacing + f.XUm / 1000;</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = (p.Column - (n - 1) / 2.0) * spacing + f.XUm / 1000</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = (p.Row - (n - 1) / 2.0) * spacing + f.YUm / 1000;</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = (p.Row - (n - 1) / 2.0) * spacing + f.YUm / 1000</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(x)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(Math.Abs(x) &lt;= l.FieldWidthMm / 2 &amp;&amp; Math.Abs(y) &lt;= l.FieldWidthMm / 2, &quot;SIM Field 범위 확인&quot;) { ScannerXMm = x, ScannerYMm = y }</td></tr>
+<tr><td>74</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new(Math.Abs(x) &lt;= l.FieldWidthMm / 2 &amp;&amp; Math.Abs(y) &lt;= l.FieldWidthMm / 2, &quot;SIM Field 범위 확인&quot;) { ScannerXMm = x, ScannerYMm = y };</td></tr>
+<tr><td>75</td><td>assignment</td><td>값을 대상에 대입합니다: ScannerXMm = x</td></tr>
+<tr><td>75</td><td>assignment</td><td>값을 대상에 대입합니다: ScannerYMm = y</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L80">MethodDeclaration <code>GuardOperation</code> · L80–80</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L80-L80">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:80–80</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.GuardOperation()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L81">MethodDeclaration <code>EnsureCurrentAsync</code> · L81–82</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L81-L82">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:81–82</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.EnsureCurrentAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L85-L85">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:85–85</a></td><td>EnsureCurrentAsync</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>82</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>82</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;SIM Run이 다릅니다.&quot;)</td></tr>
+<tr><td>82</td><td>if</td><td>조건에 따라 분기합니다: if (_source?.Context.RunId != source.Context.RunId)</td></tr>
+<tr><td>82</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>82</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;SIM Run이 다릅니다.&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;EnsureCurrentAsync&quot;]
+ N0[&quot;L82 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L83">MethodDeclaration <code>ReadCurrentPositionAsync</code> · L83–88</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L83-L88">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:83–88</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionPosition&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ReadCurrentPositionAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionPosition&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>85</td><td>EnsureCurrentAsync</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.EnsureCurrentAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:81</td></tr>
+<tr><td>86</td><td>source.Points.FirstOrDefault</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.FirstOrDefault&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>87</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>87</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>85</td><td>await</td><td>비동기 완료를 기다립니다: await EnsureCurrentAsync(source,token)</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureCurrentAsync(source,token)</td></tr>
+<tr><td>86</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.FirstOrDefault(point=&gt;point.Key==_positionKey)</td></tr>
+<tr><td>86</td><td>local-declaration</td><td>지역 변수를 선언합니다: var point=source.Points.FirstOrDefault(point=&gt;point.Key==_positionKey);</td></tr>
+<tr><td>86</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: point=source.Points.FirstOrDefault(point=&gt;point.Key==_positionKey)</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(null,double.NaN,double.NaN)</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.Key,point.XMm,point.YMm)</td></tr>
+<tr><td>87</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: point is null?new(null,double.NaN,double.NaN):new(point.Key,point.XMm,point.YMm)</td></tr>
+<tr><td>87</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return point is null?new(null,double.NaN,double.NaN):new(point.Key,point.XMm,point.YMm);</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L89">MethodDeclaration <code>ExecutePointAsync</code> · L89–107</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L89-L107">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:89–107</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND, System.Action&lt;string&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>key</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>kind</td><td>Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND</td><td>None</td><td>False /</td></tr>
+<tr><td>progress</td><td>System.Action&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L127-L127">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:127–127</a></td><td>ExecutePointAsync</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>92</td><td>new OperationCanceledException</td><td>resolved</td><td>System.OperationCanceledException.OperationCanceledException(string?, System.Threading.CancellationToken)</td></tr>
+<tr><td>94</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>95</td><td>Task.Delay</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int, System.Threading.CancellationToken)</td></tr>
+<tr><td>95</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+<tr><td>96</td><td>progress</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>98</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>98</td><td>new TimeoutException</td><td>resolved</td><td>System.TimeoutException.TimeoutException(string?)</td></tr>
+<tr><td>99</td><td>source.Points.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>104</td><td>new ST_MANUAL_OFFSET</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>106</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>106</td><td>Measure</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Measure(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:143</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new OperationCanceledException(&quot;SIM STOP&quot;, token)</td></tr>
+<tr><td>92</td><td>if</td><td>조건에 따라 분기합니다: if (_stop)</td></tr>
+<tr><td>92</td><td>throw</td><td>예외를 발생/전달합니다: throw new OperationCanceledException(&quot;SIM STOP&quot;, token);</td></tr>
+<tr><td>93</td><td>if</td><td>조건에 따라 분기합니다: if (kind == EN_MANUAL_OPERATION_KIND.Measure &amp;&amp; _positionKey != key)</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;SIM 현재 위치와 선택점이 다릅니다. 먼저 해당 위치로 이동하세요.&quot;)</td></tr>
+<tr><td>94</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;SIM 현재 위치와 선택점이 다릅니다. 먼저 해당 위치로 이동하세요.&quot;);</td></tr>
+<tr><td>95</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Delay(Math.Max(1, (int)(40 / _request.Speed)), token)</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(Math.Max(1, (int)(40 / _request.Speed)), token)</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, (int)(40 / _request.Speed))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: progress(&quot;SIM 이동/측정 · 설비 명령 없음&quot;)</td></tr>
+<tr><td>97</td><td>if</td><td>조건에 따라 분기합니다: if (_request.Fault != &quot;NONE&quot; &amp;&amp; _attempt++ == _faultAt)</td></tr>
+<tr><td>98</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;SIM 결과 식별 정보 불일치&quot;)</td></tr>
+<tr><td>98</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException(&quot;SIM &quot; + _request.Fault)</td></tr>
+<tr><td>98</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _request.Fault == &quot;UID_MISMATCH&quot; ? new InvalidDataException(&quot;SIM 결과 식별 정보 불일치&quot;) : new TimeoutException(&quot;SIM &quot; + _request.Fault)</td></tr>
+<tr><td>98</td><td>throw</td><td>예외를 발생/전달합니다: throw _request.Fault == &quot;UID_MISMATCH&quot; ? new InvalidDataException(&quot;SIM 결과 식별 정보 불일치&quot;) : new TimeoutException(&quot;SIM &quot; + _request.Fault);</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(p =&gt; p.Key == key)</td></tr>
+<tr><td>99</td><td>local-declaration</td><td>지역 변수를 선언합니다: var point = source.Points.First(p =&gt; p.Key == key);</td></tr>
+<tr><td>99</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: point = source.Points.First(p =&gt; p.Key == key)</td></tr>
+<tr><td>100</td><td>local-declaration</td><td>지역 변수를 선언합니다: var truth = _truth[key];</td></tr>
+<tr><td>100</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: truth = _truth[key]</td></tr>
+<tr><td>103</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _request.Scenario == &quot;same&quot; &amp;&amp; point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ? new ST_MANUAL_OFFSET(x, y) : truth</td></tr>
+<tr><td>103</td><td>local-declaration</td><td>지역 변수를 선언합니다: var error = _request.Scenario == &quot;same&quot; &amp;&amp; point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ? new ST_MANUAL_OFFSET(x, y) : truth;</td></tr>
+<tr><td>103</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: error = _request.Scenario == &quot;same&quot; &amp;&amp; point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ? new ST_MANUAL_OFFSET(x, y) : truth</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(x, y)</td></tr>
+<tr><td>105</td><td>assignment</td><td>값을 대상에 대입합니다: _positionKey = key</td></tr>
+<tr><td>105</td><td>if</td><td>조건에 따라 분기합니다: if (kind != EN_MANUAL_OPERATION_KIND.Measure)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(key, Measure(source.Context, key, error), point.XMm, point.YMm)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Measure(source.Context, key, error)</td></tr>
+<tr><td>106</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new(key, Measure(source.Context, key, error), point.XMm, point.YMm);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ExecutePointAsync&quot;]
+ N0[&quot;L92 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L93 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L97 if&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L105 if&quot;]
+ M --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L108">MethodDeclaration <code>ExecuteFlyingAsync</code> · L108–110</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L108-L110">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:108–110</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>keys</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>measured</td><td>System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>progress</td><td>System.Action&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>110</td><td>ExecuteFlyingAsync</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:111</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFlyingAsync(source,keys,measured,progress,_=&gt;{},token)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L111">MethodDeclaration <code>ExecuteFlyingAsync</code> · L111–114</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L111-L114">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:111–114</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>keys</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>measured</td><td>System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>progress</td><td>System.Action&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>activeTargets</td><td>System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L110-L110">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:110–110</a></td><td>ExecuteFlyingAsync</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L123-L124">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:123–124</a></td><td>replay.ExecuteFlyingAsync</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>114</td><td>ExecuteFlyingAsync</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:115</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>114</td><td>await</td><td>비동기 완료를 기다립니다: await ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,_=&gt;Task.CompletedTask,token)</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,_=&gt;Task.CompletedTask,token)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L115">MethodDeclaration <code>ExecuteFlyingAsync</code> · L115–132</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L115-L132">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:115–132</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>keys</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>measured</td><td>System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>progress</td><td>System.Action&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>activeTargets</td><td>System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>afterLine</td><td>System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L114-L114">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:114–114</a></td><td>ExecuteFlyingAsync</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>123</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>126</td><td>activeTargets</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;.Invoke(System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
+<tr><td>127</td><td>measured</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;.Invoke(Drilling.UI.Menu.Menus.CManualInspectionMeasurement)</td></tr>
+<tr><td>127</td><td>ExecutePointAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND, System.Action&lt;string&gt;, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:89</td></tr>
+<tr><td>128</td><td>afterLine</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&gt;.Invoke(System.Threading.CancellationToken)</td></tr>
+<tr><td>131</td><td>activeTargets</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;.Invoke(System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>119</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>121</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var key in keys)</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: activeTargets([key])</td></tr>
+<tr><td>127</td><td>await</td><td>비동기 완료를 기다립니다: await ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token)</td></tr>
+<tr><td>127</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured(await ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token))</td></tr>
+<tr><td>127</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token)</td></tr>
+<tr><td>128</td><td>await</td><td>비동기 완료를 기다립니다: await afterLine(token)</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: afterLine(token)</td></tr>
+<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: activeTargets([])</td></tr>
+<tr><td>131</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ExecuteFlyingAsync&quot;]
+ N0[&quot;L119 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L121 foreach&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L131 finally&quot;]
+ N0 --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L133">MethodDeclaration <code>SaveAsync</code> · L133–141</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L133-L141">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:133–141</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;, string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE_ROW&gt;, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>source</td><td>Drilling.UI.Menu.Menus.CManualInspectionSource</td><td>None</td><td>False /</td></tr>
+<tr><td>values</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>sourceIdentity</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>measuredRows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+<tr><td>consumedMeasurements</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>137</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>137</td><td>Guid.NewGuid().ToString</td><td>resolved</td><td>string System.Guid.ToString(string?)</td></tr>
+<tr><td>137</td><td>Guid.NewGuid</td><td>resolved</td><td>System.Guid System.Guid.NewGuid()</td></tr>
+<tr><td>138</td><td>CManualInspectionBackend.AtomicText</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>138</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string, string)</td></tr>
+<tr><td>138</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;&gt;(System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>139</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Dictionary(System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.KeyValuePair&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;&gt;)</td></tr>
+<tr><td>139</td><td>new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Dictionary(System.Collections.Generic.IDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;)</td></tr>
+<tr><td>140</td><td>Task.FromResult</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;string&gt; System.Threading.Tasks.Task.FromResult&lt;string&gt;(string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString(&quot;N&quot;)</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid()</td></tr>
+<tr><td>137</td><td>local-declaration</td><td>지역 변수를 선언합니다: var id = &quot;SIM-REV-&quot; + Guid.NewGuid().ToString(&quot;N&quot;);</td></tr>
+<tr><td>137</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: id = &quot;SIM-REV-&quot; + Guid.NewGuid().ToString(&quot;N&quot;)</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionBackend.AtomicText(Path.Combine(StateDirectory, &quot;Revisions&quot;, id + &quot;.json&quot;), JsonSerializer.Serialize(values))</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(StateDirectory, &quot;Revisions&quot;, id + &quot;.json&quot;)</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(values)</td></tr>
+<tr><td>139</td><td>assignment</td><td>값을 대상에 대입합니다: _values = new(values)</td></tr>
+<tr><td>139</td><td>assignment</td><td>값을 대상에 대입합니다: _source = _source! with { Context = _source.Context with { RevisionId = id }, Values = new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;(_values) }</td></tr>
+<tr><td>139</td><td>assignment</td><td>값을 대상에 대입합니다: Context = _source.Context with { RevisionId = id }</td></tr>
+<tr><td>139</td><td>assignment</td><td>값을 대상에 대입합니다: RevisionId = id</td></tr>
+<tr><td>139</td><td>assignment</td><td>값을 대상에 대입합니다: Values = new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;(_values)</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(values)</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string, ST_MANUAL_OFFSET&gt;(_values)</td></tr>
+<tr><td>140</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(id)</td></tr>
+<tr><td>140</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(id);</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L142">MethodDeclaration <code>Stop</code> · L142–142</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L142-L142">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:142–142</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Stop()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>142</td><td>assignment</td><td>값을 대상에 대입합니다: _stop = true</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L143">MethodDeclaration <code>Measure</code> · L143–148</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L143-L148">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:143–148</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Measure(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:294:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>c</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT</td><td>None</td><td>False /</td></tr>
+<tr><td>key</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>error</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L62-L62">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:62–62</a></td><td>Measure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs#L106-L106">Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:106–106</a></td><td>Measure</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>145</td><td>FormattableString.Invariant</td><td>resolved</td><td>string System.FormattableString.Invariant(System.FormattableString)</td></tr>
+<tr><td>146</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.ST_MANUAL_MEASUREMENT(string, double?, double?, string, string, string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:27</td></tr>
+<tr><td>146</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+<tr><td>146</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
+<tr><td>147</td><td>CManualInspectionBackend.Digest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($&quot;SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}&quot;)</td></tr>
+<tr><td>145</td><td>local-declaration</td><td>지역 변수를 선언합니다: var raw = FormattableString.Invariant($&quot;SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}&quot;);</td></tr>
+<tr><td>145</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: raw = FormattableString.Invariant($&quot;SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}&quot;)</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(error.XUm)</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(error.YUm)</td></tr>
+<tr><td>146</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: Math.Abs(error.XUm) &lt;= 5 &amp;&amp; Math.Abs(error.YUm) &lt;= 5 ? &quot;OK&quot; : &quot;NG&quot;</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(Math.Abs(error.XUm) &lt;= 5 &amp;&amp; Math.Abs(error.YUm) &lt;= 5 ? &quot;OK&quot; : &quot;NG&quot;, error.XUm, error.YUm, CManualInspectionBackend.Digest(c.RunId + key + raw), c.RecipeId, c.RunId, c.CoordinateSignature) { RawData = raw }</td></tr>
+<tr><td>146</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new(Math.Abs(error.XUm) &lt;= 5 &amp;&amp; Math.Abs(error.YUm) &lt;= 5 ? &quot;OK&quot; : &quot;NG&quot;, error.XUm, error.YUm, CManualInspectionBackend.Digest(c.RunId + key + raw), c.RecipeId, c.RunId, c.CoordinateSignature) { RawData = raw };</td></tr>
+<tr><td>147</td><td>assignment</td><td>값을 대상에 대입합니다: RawData = raw</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionBackend.Digest(c.RunId + key + raw)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

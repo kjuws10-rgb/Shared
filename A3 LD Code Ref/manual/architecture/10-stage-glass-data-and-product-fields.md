@@ -37,7 +37,7 @@ flowchart TD
 | 영속화 소비자 | `CProductFile` | `TYPE,NAME,VALUE` 형식의 PRODUCT/RECIPE 구역 분리 |
 | 표시 소비자 | `CMenuMonitor.ApplyProductDetails` | Stage 필드 목록 + 별도 내부 공정 상태·결과 |
 
-근거: [필드·주소 정의](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L5-L84), [기본 맵 생성](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CMelsecMapFile.cs#L322-L343), [Product 생성 호출](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4429-L4496).
+근거: [필드·주소 정의](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L5-L84), [기본 맵 생성](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CMelsecMapFile.cs#L322-L343), [Product 생성 호출](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4560-L4627).
 
 ## 2. 43개 Product 필드와 44개 MELSEC 항목
 
@@ -66,9 +66,9 @@ flowchart TD
 
 필드 수가 43인데 맵 항목이 44인 이유는 `GLASS_SIZE` 한 필드만 두 WORD로 나누어 읽기 때문이다. `ST_STAGE_GLASS_DATA_MAP_FIELD.ComponentIndex`가 순서를 보존한다. `FormatValue`는 `InvariantCulture`로 숫자를 문자열로 바꾸고, `ReadAsync`는 같은 Product 이름의 구성 항목을 `","`로 연결한다. **GLASS_SIZE/THICKNESS를 mm로 환산하거나 축 방향을 결정하는 코드는 이 경로에 없다.** 고객 규격의 단위·Word 순서·문자열 길이를 별도로 확인해야 한다.
 
-근거: [전체 Specs·공개 목록](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L26-L84), [주소 증가·SplitWords·문자열 조립](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L105-L157).
+근거: [전체 Specs·공개 목록](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L26-L84), [주소 증가·SplitWords·문자열 조립](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L105-L157).
 
-`CMelsecMapFile.EnsureFile`은 `JHMI_MELSEC_MAP.csv`가 이미 있으면 그대로 반환한다. 따라서 실행 파일만 교체했다고 기존 현장 맵에 새 44개 항목이 자동 추가되는 것은 아니다. 이번 Git의 맵 정의 변경과 현장 적용 파일을 별도로 대조해야 한다. [기존 파일 보존 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CMelsecMapFile.cs#L101-L111).
+`CMelsecMapFile.EnsureFile`은 `JHMI_MELSEC_MAP.csv`가 이미 있으면 그대로 반환한다. 따라서 실행 파일만 교체했다고 기존 현장 맵에 새 44개 항목이 자동 추가되는 것은 아니다. 이번 Git의 맵 정의 변경과 현장 적용 파일을 별도로 대조해야 한다. [기존 파일 보존 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CMelsecMapFile.cs#L101-L111).
 
 ## 3. ReadAsync의 성공·실패 조건
 
@@ -81,7 +81,7 @@ flowchart TD
 
 기본 맵은 같은 MELSEC 장치의 연속 W 주소·동일 Poll 간격이고, 720 byte는 코드의 단일 전송 상한 1920 byte 이내다. 따라서 기본 구성이 유지되면 같은 Poll Block으로 합쳐질 수 있다. **사용자 맵을 다른 장치·주소·간격으로 바꾸면 첫 필드 새로 읽기만으로 다른 모든 필드도 새 샘플이 되었다고 단정할 수 없다.** ReadAsync에는 모든 항목 UpdatedAt의 일치나 별도 Glass 거래 번호를 검사하는 조건이 없다. 또한 단일 통신 읽기와 물류 PC의 다중 필드 갱신 트랜잭션 일관성은 다르다.
 
-근거: [ReadAsync 전체 검사](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L87-L123), [선택 캐시·읽기 갱신 대기](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2551-L2640), [Poll Block 합침](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2693-L2722).
+근거: [ReadAsync 전체 검사](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L87-L123), [선택 캐시·읽기 갱신 대기](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2551-L2640), [Poll Block 합침](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2693-L2722).
 
 ## 4. Monitor에서 STAGE PC DATA와 DUMMY를 선택할 때
 
@@ -91,7 +91,7 @@ flowchart TD
 - **DUMMY**: 실제/SIM 상태에 따라 `DUMMY_...` 또는 `SIM_...` 로컬 ID만 만든다. Lot·PPID·외부 필드는 빈 값이며 현재 선택한 Recipe의 이름을 몰래 채우지 않는다.
 - **두 경로 공통**: `CreateProduct`에 전달하는 `parameters`와 `headPointCounts`는 빈 사전이다. 이 버튼은 실행 Recipe 준비·Shot 계획·Head 배정·가공 시작 버튼이 아니다.
 
-근거: [원본 선택 대화상자](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L51-L73), [Monitor 생성 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4429-L4496).
+근거: [원본 선택 대화상자](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs#L71-L93), [Monitor 생성 분기](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4560-L4627).
 
 ## 5. Product 정보와 Recipe 조건의 분리
 
@@ -101,7 +101,7 @@ flowchart TD
 
 `CreateProduct`는 `_updateGate`로 직렬화하고, ActiveProduct 로드 실패 기록이 있거나 기존 미완료 Product가 있으면 새 생성을 거부한다. 성공 후 저장·공개·History 경계는 [기존 Product 생명주기](04-product-and-station-lifecycle.md)를 따른다.
 
-근거: [CreateProduct의 새 매개변수·스냅샷](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Product/CProductManager.cs#L129-L200), [필드 허용 목록·내부 상태 설정](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Product/CProductManager.cs#L823-L878).
+근거: [CreateProduct의 새 매개변수·스냅샷](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Product/CProductManager.cs#L129-L200), [필드 허용 목록·내부 상태 설정](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Product/CProductManager.cs#L823-L878).
 
 ## 6. JUDGEMENT와 PRODUCT_RESULT를 혼동하지 않기
 
@@ -113,7 +113,7 @@ flowchart TD
 
 `ST_PRODUCT_DATA.Result`는 PRODUCT_RESULT가 있으면 그것을 읽고, 비어 있으면 이전 ActiveProduct 호환을 위해 JUDGEMENT를 읽는다. **새 외부 JUDGEMENT가 곧 레이저 가공의 OK/NG라는 뜻은 아니다.** Monitor도 두 이름을 별도 항목으로 표시한다.
 
-근거: [상태 쓰기와 이름 목록](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Product/CProductManager.cs#L844-L878), [이전 결과 필드 읽기 호환](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Product/CProductManager.cs#L1050-L1058), [Monitor 별도 결과 표시](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4613-L4630).
+근거: [상태 쓰기와 이름 목록](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Product/CProductManager.cs#L844-L878), [이전 결과 필드 읽기 호환](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Product/CProductManager.cs#L1050-L1058), [Monitor 별도 결과 표시](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4744-L4761).
 
 ## 7. ActiveProduct CSV의 보존 구역
 
@@ -121,7 +121,7 @@ flowchart TD
 
 PRODUCT_RESULT가 없는 구형 파일의 Result fallback과 새 파일에 JUDGEMENT/PRODUCT_RESULT가 함께 있는 경우를 구분해 round-trip 확인해야 한다. 이 변경은 ReviewResult CSV·ReviewOffset CSV의 헤더 변경을 의미하지 않는다. 추적된 운영/보정 CSV가 많이 늘어난 것과 코드의 파일 형식 변경도 구분한다.
 
-근거: [compact 로드·구역 분리](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L42-L92), [Product/Recipe 저장](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L100-L134), [공통 Core 이름 판정](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L386-L390).
+근거: [compact 로드·구역 분리](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L42-L92), [Product/Recipe 저장](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L100-L134), [공통 Core 이름 판정](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L386-L390).
 
 ## 8. MELSEC 그룹 표시와 SIM 입력
 
@@ -129,7 +129,7 @@ Monitor의 GROUP ComboBox는 `SelectedMelsecGroupOption`에 선택값을 보관�
 
 SIM 화면은 STRING과 WORD를 값 입력 대상으로 구분한다. STRING은 ASCII·최대 `Length*2` byte, WORD는 0~65535 정수만 허용한다. `SetStageGlassDataSimulationValue`는 해당 MELSEC 장치가 SIMULATION일 때만 WriteSimulationValue를 호출한다. 실제 PLC에 Glass Data를 쓰는 신규 API가 아니다. 실패는 경고로 표시하며 `_pollLock`과 해당 Poll Block 갱신 요청을 사용한다.
 
-근거: [그룹 선택 적용](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2912-L2941), [그룹/행 목록](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4283-L4355), [그룹 ComboBox와 REFRESH](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorView.xaml#L2926-L2986), [SIM 전용 값 설정](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3060-L3097), [SIM 행/문자열 입력](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L254-L367), [입력 종류 XAML 연결](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml#L83-L104).
+근거: [그룹 선택 적용](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2977-L3006), [그룹/행 목록](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4414-L4486), [그룹 ComboBox와 REFRESH](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorView.xaml#L2916-L2976), [SIM 전용 값 설정](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3060-L3097), [SIM 행/문자열 입력](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L254-L367), [입력 종류 XAML 연결](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml#L83-L104).
 
 ## 9. 아직 확인해야 하는 경계와 가상 검증 시나리오
 
@@ -147,6 +147,6 @@ SIM 화면은 STRING과 WORD를 값 입력 대상으로 구분한다. STRING은 
 
 ## 10. Stage 정보 저장과 가공 결과 연결은 별도 경계
 
-Stage PC DATA는 외부 필드를 Product에 보관하는 입력 경로다. Monitor의 Glass 생성은 `CreateProduct`의 Process ID에 빈 문자열을 전달한다. 반면 Root의 가공 준비는 새 `SCAN-...-GUID` Process ID를 만들고 기존 Product에서는 Glass ID·Lot ID만 재사용한다. `GetCurrentProcessProductId`는 Product와 ProcessModel의 Process ID가 일치할 때만 기판 ID를 반환하며, 완료·정지 등의 Product 갱신은 이 ID가 없으면 저장 없이 반환하는 직접 경로가 있다. [Monitor Product 생성의 빈 Process ID](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4480-L4488) [새 SCAN Process ID와 기존 Glass/Lot만 재사용](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L1641-L1653) [Process ID 일치 검사와 완료/정지 Product 갱신의 null 반환 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L1415-L1516)
+Stage PC DATA는 외부 필드를 Product에 보관하는 입력 경로다. Monitor의 Glass 생성은 `CreateProduct`의 Process ID에 빈 문자열을 전달한다. 반면 Root의 가공 준비는 새 `SCAN-...-GUID` Process ID를 만들고 기존 Product에서는 Glass ID·Lot ID만 재사용한다. `GetCurrentProcessProductId`는 Product와 ProcessModel의 Process ID가 일치할 때만 기판 ID를 반환하며, 완료·정지 등의 Product 갱신은 이 ID가 없으면 저장 없이 반환하는 직접 경로가 있다. [Monitor Product 생성의 빈 Process ID](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4611-L4619) [새 SCAN Process ID와 기존 Glass/Lot만 재사용](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L1669-L1681) [Process ID 일치 검사와 완료/정지 Product 갱신의 null 반환 경계](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L1415-L1516)
 
 이는 `0219666`의 추적 가능한 C# 직접 호출 경로에서 확인한 기존 연결 공백이다. 이번 Stage 정보 입력 추가 때문에 새로 생긴 회귀라고 단정하지 않으며, 다른 런타임 호스트·Reflection 연결의 부재나 고객 설비에서 실제로 어떤 결과가 발생하는지까지 검증한 것은 아니다. Stage Glass 정보 저장 성공을 가공 상태·결과의 Product 연결 완료로 취급하지 말고 별도 확인해야 한다.

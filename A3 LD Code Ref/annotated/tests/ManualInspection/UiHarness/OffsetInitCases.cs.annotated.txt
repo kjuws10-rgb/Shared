@@ -1,0 +1,119 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/OffsetInitCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000002 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000004 | using System.Windows; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000005 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · int Program.OffsetInit()
+L000010 |     private static int OffsetInit() ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 OffsetInit.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 예외 처리 범위입니다: try
+L000012 |         try ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 OffsetInit.
+L000013 |         { ⟦EOL⟧
+// 해설 L14: 값을 대상에 대입합니다: DataContext=fake / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReplacementUiState() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake} / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view,1120,560) / 지역 변수를 선언합니다: var state=ReplacementUiState(); / 지역 변수를 선언합니다: var fake=new FakeController(state); / 지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake}; / 지역 변수를 선언합니다: var host=HostRepresentative
+L000014 |             LoadResources("Dark");var state=ReplacementUiState();var fake=new FakeController(state);var view=new CManualInspectionView{DataContext=fake};var host=HostRepresentativeView(view,1120,560); ⟦EOL⟧
+// 해설 L15: 예외 처리 범위입니다: try
+L000015 |             try ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 OffsetInit.
+L000016 |             { ⟦EOL⟧
+// 해설 L17: 값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=>{popups++;return true;} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetMapCellScope",1) / 지역 변수를 선언합니다: var popups=0; / 호출자에게 값 또는 제어를 반환합니다: return true; / 변수의 초기값을 지정합니다: popups=0
+L000017 |                 var popups=0;view.ConfirmationForTesting=(_,_,_)=>{popups++;return true;};Invoke(view,"SetMapCellScope",1); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("OffsetInitButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: init.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 지역 변수를 선언합니다: var init=(Button)view.FindName("OffsetInitButton"); / 변수의 초기값을 지정합니다: init=(Button)view.FindName("OffsetInitButton")
+L000018 |                 var init=(Button)view.FindName("OffsetInitButton");init.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));Pump(); ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_current_cell_request_is_explicit_and_immediate",fake.Calls.Count==1&&popups==0&&fake.Calls[0].Request.CurrentCellNo==1&&fake.Calls[0].Request.OffsetInitCellNo==1&&fake.Calls[0].Request.OffsetInitScope==…
+L000019 |                 Test("offset_init_current_cell_request_is_explicit_and_immediate",fake.Calls.Count==1&&popups==0&&fake.Calls[0].Request.CurrentCellNo==1&&fake.Calls[0].Request.OffsetInitCellNo==1&&fake.Calls[0].Request.OffsetInitScope=="CELL"); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_no_head_or_whole_model_controls",new[]{"InitScopeCombo","InitCellCombo","InitHeadCombo","ApplyButton"}.All(name=>view.FindName(name)is null)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new[]{"InitScopeCombo","InitCellCombo","InitHeadCombo","ApplyButton"}.All(name=>view.FindName(name)is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(name)
+L000020 |                 Test("offset_init_no_head_or_whole_model_controls",new[]{"InitScopeCombo","InitCellCombo","InitHeadCombo","ApplyButton"}.All(name=>view.FindName(name)is null)); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionView.DescribeAction(EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets,state,0) / 지역 변수를 선언합니다: var explain=CManualInspectionView.DescribeAction(EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets,state,0); / 변수의 초기값을 지정합니다: explain=CManualInspectionView.DescribeAction(EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets,state,0)
+L000021 |                 var explain=CManualInspectionView.DescribeAction(EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets,state,0); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_protected_offset_families_are_explicit",new[]{"하드웨어","Default","First","Distortion"}.All(explain.Contains)&&explain.Contains("다른 Cell")&&explain.Contains("값 없음")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new[]{"하드웨어","Default","First","Distortion"}.All(explain.Contains) / 함수·델리게이트 또는 객체 생성자를 호출합니다: explain.Contains("다른 Cell") / 함수·델리게이트 또는 객체 생성자를 호출합니다: explain.Contains("값 없음")
+L000022 |                 Test("offset_init_protected_offset_families_are_explicit",new[]{"하드웨어","Default","First","Distortion"}.All(explain.Contains)&&explain.Contains("다른 Cell")&&explain.Contains("값 없음")); ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: Version=801 / 값을 대상에 대입합니다: IsOffsetEditPending=true / 값을 대상에 대입합니다: OffsetInitPending=true / 값을 대상에 대입합니다: PendingOffsetCellNo=1 / 값을 대상에 대입합니다: Points=state.Points.Select(point=>point.CellNo==1?point with{WorkingXUm=null,WorkingYUm=null,WorkingJudge="UNMEASURED",IsMeasurementOffsetInitialized=true}:point).ToArray() / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Select(
+L000023 |                 var pending=state with{Version=801,IsOffsetEditPending=true,OffsetInitPending=true,PendingOffsetCellNo=1,Points=state.Points.Select(point=>point.CellNo==1?point with{WorkingXUm=null,WorkingYUm=null,WorkingJudge="UNMEASURED",IsMeasurementOffsetInitialized=true}:point).ToArray()};fake.Replace(pending);Pump(); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_staged_points_are_empty_not_precision_zero",pending.Points.Where(point=>point.CellNo==1).All(point=>!point.HasMeasurementHistory&&point.MeasurementXUm is null&&CManualInspectionDrawing.Level(point,pendi… / 함수·델리게이트 또는 객체 생성자를 호출합니다: pending.Points.Where(point=>point.CellNo==1).All(point=>!point.HasMeasurementHistory&&point.MeasurementXUm is null&&CManualInspectionDrawing.Level(point,pending)==-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: pending.Points.Where(point=>point.CellNo==1) / 함수·델리게이트 또는 객체 생성자를
+L000024 |                 Test("offset_init_staged_points_are_empty_not_precision_zero",pending.Points.Where(point=>point.CellNo==1).All(point=>!point.HasMeasurementHistory&&point.MeasurementXUm is null&&CManualInspectionDrawing.Level(point,pending)==-1)); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_other_cell_measurements_remain_unchanged",pending.Points.Where(point=>point.CellNo!=1).SequenceEqual(state.Points.Where(point=>point.CellNo!=1))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: pending.Points.Where(point=>point.CellNo!=1).SequenceEqual(state.Points.Where(point=>point.CellNo!=1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: pending.Points.Where(point=>point.CellNo!=1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Where(point=>point.CellNo!=1)
+L000025 |                 Test("offset_init_other_cell_measurements_remain_unchanged",pending.Points.Where(point=>point.CellNo!=1).SequenceEqual(state.Points.Where(point=>point.CellNo!=1))); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_pending_reuses_init_button_as_cancel",init.Tag?.ToString()=="CancelOffsetEdit"&&init.Content.ToString()!.Contains("취소")&&((Button)view.FindName("BulkApplyButton")).IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: init.Content.ToString()!.Contains("취소") / 함수·델리게이트 또는 객체 생성자를 호출합니다: init.Content.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("BulkApplyButton")
+L000026 |                 Test("offset_init_pending_reuses_init_button_as_cancel",init.Tag?.ToString()=="CancelOffsetEdit"&&init.Content.ToString()!.Contains("취소")&&((Button)view.FindName("BulkApplyButton")).IsEnabled); ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: ExpectedVersion=801 / 값을 대상에 대입합니다: Keys=[state.Points[0].Key] / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view,"Execute",EN_MANUAL_INSPECTION_UI_ACTION.Move,new CManualInspectionUiRequest{ExpectedVersion=801,Keys=[state.Points[0].Key]})!).GetAwaiter().GetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view,"Execute",EN_MANUAL_INSPECTION_UI_ACTION.Move,new CManualInspectionUiRequest{ExpectedVersion=801,Keys=[state.Points[0].Key]})!).GetAwaiter() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"Execute",EN_MANUAL_INSPECTION_U
+L000027 |                 var before=fake.Calls.Count;((Task)Invoke(view,"Execute",EN_MANUAL_INSPECTION_UI_ACTION.Move,new CManualInspectionUiRequest{ExpectedVersion=801,Keys=[state.Points[0].Key]})!).GetAwaiter().GetResult(); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_pending_blocks_moving_plan",fake.Calls.Count==before)
+L000028 |                 Test("offset_init_pending_blocks_moving_plan",fake.Calls.Count==before); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: init.RaiseEvent(new RoutedEventArgs(Button.ClickEvent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_cancel_does_not_save_or_confirm",fake.Calls.Count==before+1&&fake.Calls.Last().Action==EN_MANUAL_INSPECTION_UI_ACTION.CancelOffsetEdit&&popups==0&&fake.Snapshot.FinalOffsetRevisionId==state.FinalOffsetR… / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Calls.Last()
+L000029 |                 init.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));Pump();Test("offset_init_cancel_does_not_save_or_confirm",fake.Calls.Count==before+1&&fake.Calls.Last().Action==EN_MANUAL_INSPECTION_UI_ACTION.CancelOffsetEdit&&popups==0&&fake.Snapshot.FinalOffsetRevisionId==state.FinalOffsetRevisionId); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Button)view.FindName("BulkApplyButton")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("BulkApplyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_single_bulk_saves_staged_current_cell",fake.Calls.Last().Action==EN_MANUAL_INSPECTION_UI_ACTION.BulkApply&&fake.Calls.Last().Request.CurrentCellNo==1&&popups==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Calls.Last
+L000030 |                 ((Button)view.FindName("BulkApplyButton")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));Pump();Test("offset_init_single_bulk_saves_staged_current_cell",fake.Calls.Last().Action==EN_MANUAL_INSPECTION_UI_ACTION.BulkApply&&fake.Calls.Last().Request.CurrentCellNo==1&&popups==1); ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: Version=802 / 값을 대상에 대입합니다: IsReadOnly=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=802,IsReadOnly=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_legacy_readonly_flag_does_not_disable_current_cell_init",init.IsEnabled)
+L000031 |                 fake.Replace(state with{Version=802,IsReadOnly=true});Pump();Test("offset_init_legacy_readonly_flag_does_not_disable_current_cell_init",init.IsEnabled); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetMapCellScope",0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_overview_disables_scope_ambiguous_init",!init.IsEnabled)
+L000032 |                 Invoke(view,"SetMapCellScope",0);Test("offset_init_overview_disables_scope_ambiguous_init",!init.IsEnabled); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: host.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000033 |             }finally{host.Close();Pump();} ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunCumulativeScatterChecks()
+L000034 |             RunCumulativeScatterChecks(); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("offset_init_unexpected_exception",false,error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000035 |         }catch(Exception error){Test("offset_init_unexpected_exception",false,error.ToString());} ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReplacementReport("offset-init") / 호출자에게 값 또는 제어를 반환합니다: return ReplacementReport("offset-init");
+L000036 |         return ReplacementReport("offset-init"); ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 OffsetInit.
+L000037 |     } ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCumulativeScatterChecks()
+L000039 |     private static void RunCumulativeScatterChecks() ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 RunCumulativeScatterChecks.
+L000040 |     { ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=true / 값을 대상에 대입합니다: BaseXUm=999 / 값을 대상에 대입합니다: BaseYUm=-999 / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReplacementUiState() / 지역 변수를 선언합니다: var state=ReplacementUiState(); / 지역 변수를 선언합니다: var savedOnly=state.Points[0] with{WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=999,BaseYUm=-999}; / 변수의 초기값을 지정합니다: state=ReplacementUiState() / 변수의 초기값을 지정합니다: savedOnly=state.Points
+L000041 |         var state=ReplacementUiState();var savedOnly=state.Points[0] with{WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=999,BaseYUm=-999}; ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: state=state with{Points=state.Points.Select((point,i)=>i==0?savedOnly:point).ToArray()} / 값을 대상에 대입합니다: Points=state.Points.Select((point,i)=>i==0?savedOnly:point).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Select((point,i)=>i==0?savedOnly:point).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Select((point,i)=>i==0?savedOnly:point) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(state.Points) / 조건에 따라 결과식을 선택합니다: i==0?savedOnly:point / 지역 변수를 선언합니다: var raw=JsonSerializer.Serialize(state.Points); / 변수
+L000042 |         state=state with{Points=state.Points.Select((point,i)=>i==0?savedOnly:point).ToArray()};var raw=JsonSerializer.Serialize(state.Points); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: DataContext=fake / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake} / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view) / 지역 변수를 선언합니다: var fake=new FakeController(state); / 지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake}; / 지역 변수를 선언합니다: var host=HostRepresentativeView(view); / 변수의 초기값을 지정합니다: fake=new FakeController(state) / 변수의 초기값을 지정합니다: view=new CManualInspectionView{DataContext=fake} / 변수의 초기값을 지정합니다: host=HostRep
+L000043 |         var fake=new FakeController(state);var view=new CManualInspectionView{DataContext=fake};var host=HostRepresentativeView(view); ⟦EOL⟧
+// 해설 L44: 예외 처리 범위입니다: try
+L000044 |         try ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 RunCumulativeScatterChecks.
+L000045 |         { ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot") / 지역 변수를 선언합니다: var plot=(CManualInspectionScatterControl)view.FindName("ScatterPlot"); / 변수의 초기값을 지정합니다: plot=(CManualInspectionScatterControl)view.FindName("ScatterPlot")
+L000046 |             var plot=(CManualInspectionScatterControl)view.FindName("ScatterPlot"); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_working_excludes_saved_B_only_history",plot.Metrics.Count==3&&!plot.Metrics.ValidPoints.Any(point=>point.Key==savedOnly.Key)&&plot.DataKind=="WORKING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: plot.Metrics.ValidPoints.Any(point=>point.Key==savedOnly.Key)
+L000047 |             Test("scatter_working_excludes_saved_B_only_history",plot.Metrics.Count==3&&!plot.Metrics.ValidPoints.Any(point=>point.Key==savedOnly.Key)&&plot.DataKind=="WORKING"); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_auto_scale_uses_current_error_not_large_saved_B",plot.MaxXUm<999&&plot.MaxYUm<999)
+L000048 |             Test("scatter_auto_scale_uses_current_error_not_large_saved_B",plot.MaxXUm<999&&plot.MaxYUm<999); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view,"_scatterScope","CELLS") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view,"_scatterFollowSelection",true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([state.Points[1].Key,state.Points[2].Key],state.Points[2].Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([state.Points[1].Key,state.Points[2].Key],state.Points[2].Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000049 |             Set(view,"_scatterScope","CELLS");Set(view,"_scatterFollowSelection",true);Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([state.Points[1].Key,state.Points[2].Key],state.Points[2].Key));Pump(); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_selected_cells_use_complete_current_populations",plot.Metrics.Total==4&&plot.Metrics.Count==3)
+L000050 |             Test("scatter_selected_cells_use_complete_current_populations",plot.Metrics.Total==4&&plot.Metrics.Count==3); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view,"_judge","NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view,"_query","no-match") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_current_population_independent_of_map_filter",plot.Metrics.Count==3)
+L000051 |             Set(view,"_judge","NG");Set(view,"_query","no-match");Invoke(view,"Refresh");Pump();Test("scatter_current_population_independent_of_map_filter",plot.Metrics.Count==3); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: plot.SetFixedHalfRange(10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_fixed_range_does_not_change_population",!plot.IsAutoScale&&plot.Metrics.Count==3&&plot.MaxXUm==10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plot.ResetView() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_fit_returns_to_auto_without_B_fallback",plot.IsAutoScale&&plot.MaxXUm<999)
+L000052 |             plot.SetFixedHalfRange(10);Test("scatter_fixed_range_does_not_change_population",!plot.IsAutoScale&&plot.Metrics.Count==3&&plot.MaxXUm==10);plot.ResetView();Test("scatter_fit_returns_to_auto_without_B_fallback",plot.IsAutoScale&&plot.MaxXUm<999); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","ORIGINAL") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_original_preserves_camera_raw_for_saved_only_point",plot.Metrics.Count==4&&plot.Metrics.ValidPoints.Any(point=>point.Key==savedOnly.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plot.Metrics.ValidPoints.Any(point=>point.Key==savedOnly.Key)
+L000053 |             SelectViewChoice(view,"ScatterDataCombo","ORIGINAL");Test("scatter_original_preserves_camera_raw_for_saved_only_point",plot.Metrics.Count==4&&plot.Metrics.ValidPoints.Any(point=>point.Key==savedOnly.Key)); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_population_changes_never_modify_raw_or_offset",raw==JsonSerializer.Serialize(fake.Snapshot.Points)&&fake.Calls.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(fake.Snapshot.Points)
+L000054 |             Test("scatter_population_changes_never_modify_raw_or_offset",raw==JsonSerializer.Serialize(fake.Snapshot.Points)&&fake.Calls.Count==0); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: host.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000055 |         }finally{host.Close();Pump();} ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 RunCumulativeScatterChecks.
+L000056 |     } ⟦EOL⟧
+L000057 |  ⟦EOL⟧
+L000058 |  ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다.
+L000059 | } ⟦EOL⟧

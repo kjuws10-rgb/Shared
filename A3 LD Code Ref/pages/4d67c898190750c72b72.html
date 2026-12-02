@@ -1,0 +1,1466 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs">Git 원본</a></p><h1>Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>8d5080ed5b55f6541ee5488e43cb416aee4d3a5da1c62aebb4318ef8fd6933b2</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>12,350 bytes / 189 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>리뷰 계획·측정·결과 해석 계층입니다. 물리 이동 좌표와 Vision 식별 패킷, 측정 저장의 역할을 별도로 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/4d67c898190750c72b72.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>ST_MANUAL_OFFSET_BUNDLE</td><td>RecordDeclaration</td><td>15–36</td><td>ST_MANUAL_OFFSET_BUNDLE</td></tr>
+<tr><td>ST_MANUAL_OFFSET_BUNDLE_POINT</td><td>RecordDeclaration</td><td>38–39</td><td>ST_MANUAL_OFFSET_BUNDLE_POINT</td></tr>
+<tr><td>ST_MANUAL_OFFSET_BUNDLE_ROW</td><td>RecordDeclaration</td><td>42–47</td><td>ST_MANUAL_OFFSET_BUNDLE_ROW</td></tr>
+<tr><td>ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW</td><td>RecordDeclaration</td><td>50–55</td><td>ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW</td></tr>
+<tr><td>ST_MANUAL_OFFSET_BUNDLE_SHOT</td><td>RecordDeclaration</td><td>62–72</td><td>ST_MANUAL_OFFSET_BUNDLE_SHOT</td></tr>
+<tr><td>CManualInspectionOffsetBundle</td><td>ClassDeclaration</td><td>74–189</td><td>CManualInspectionOffsetBundle</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>SchemaVersion</td><td>PropertyDeclaration</td><td>L17–17</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion</td></tr>
+<tr><td>get_SchemaVersion</td><td>GetAccessorDeclaration</td><td>L17–17</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion.get</td></tr>
+<tr><td>set_SchemaVersion</td><td>InitAccessorDeclaration</td><td>L17–17</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion.init</td></tr>
+<tr><td>ProgramVersion</td><td>PropertyDeclaration</td><td>L18–18</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion</td></tr>
+<tr><td>get_ProgramVersion</td><td>GetAccessorDeclaration</td><td>L18–18</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion.get</td></tr>
+<tr><td>set_ProgramVersion</td><td>InitAccessorDeclaration</td><td>L18–18</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion.init</td></tr>
+<tr><td>RecipeId</td><td>PropertyDeclaration</td><td>L19–19</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId</td></tr>
+<tr><td>get_RecipeId</td><td>GetAccessorDeclaration</td><td>L19–19</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId.get</td></tr>
+<tr><td>set_RecipeId</td><td>InitAccessorDeclaration</td><td>L19–19</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId.init</td></tr>
+<tr><td>CoordinateSignature</td><td>PropertyDeclaration</td><td>L20–20</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature</td></tr>
+<tr><td>get_CoordinateSignature</td><td>GetAccessorDeclaration</td><td>L20–20</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature.get</td></tr>
+<tr><td>set_CoordinateSignature</td><td>InitAccessorDeclaration</td><td>L20–20</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature.init</td></tr>
+<tr><td>ActiveOffsetFileName</td><td>PropertyDeclaration</td><td>L21–21</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName</td></tr>
+<tr><td>get_ActiveOffsetFileName</td><td>GetAccessorDeclaration</td><td>L21–21</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName.get</td></tr>
+<tr><td>set_ActiveOffsetFileName</td><td>InitAccessorDeclaration</td><td>L21–21</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName.init</td></tr>
+<tr><td>ActiveOffsetContentSha256</td><td>PropertyDeclaration</td><td>L22–22</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256</td></tr>
+<tr><td>get_ActiveOffsetContentSha256</td><td>GetAccessorDeclaration</td><td>L22–22</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256.get</td></tr>
+<tr><td>set_ActiveOffsetContentSha256</td><td>InitAccessorDeclaration</td><td>L22–22</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256.init</td></tr>
+<tr><td>ExportedAt</td><td>PropertyDeclaration</td><td>L23–23</td><td>System.DateTimeOffset Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt</td></tr>
+<tr><td>get_ExportedAt</td><td>GetAccessorDeclaration</td><td>L23–23</td><td>System.DateTimeOffset Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt.get</td></tr>
+<tr><td>set_ExportedAt</td><td>InitAccessorDeclaration</td><td>L23–23</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt.init</td></tr>
+<tr><td>IsDraft</td><td>PropertyDeclaration</td><td>L24–24</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft</td></tr>
+<tr><td>get_IsDraft</td><td>GetAccessorDeclaration</td><td>L24–24</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft.get</td></tr>
+<tr><td>set_IsDraft</td><td>InitAccessorDeclaration</td><td>L24–24</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft.init</td></tr>
+<tr><td>InitializeAllReviewRows</td><td>PropertyDeclaration</td><td>L25–25</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows</td></tr>
+<tr><td>get_InitializeAllReviewRows</td><td>GetAccessorDeclaration</td><td>L25–25</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows.get</td></tr>
+<tr><td>set_InitializeAllReviewRows</td><td>InitAccessorDeclaration</td><td>L25–25</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows.init</td></tr>
+<tr><td>ReviewCoordinateSpace</td><td>PropertyDeclaration</td><td>L26–26</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace</td></tr>
+<tr><td>get_ReviewCoordinateSpace</td><td>GetAccessorDeclaration</td><td>L26–26</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace.get</td></tr>
+<tr><td>set_ReviewCoordinateSpace</td><td>InitAccessorDeclaration</td><td>L26–26</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace.init</td></tr>
+<tr><td>ReviewUnit</td><td>PropertyDeclaration</td><td>L27–27</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit</td></tr>
+<tr><td>get_ReviewUnit</td><td>GetAccessorDeclaration</td><td>L27–27</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit.get</td></tr>
+<tr><td>set_ReviewUnit</td><td>InitAccessorDeclaration</td><td>L27–27</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit.init</td></tr>
+<tr><td>FinalCoordinateSpace</td><td>PropertyDeclaration</td><td>L28–28</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace</td></tr>
+<tr><td>get_FinalCoordinateSpace</td><td>GetAccessorDeclaration</td><td>L28–28</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace.get</td></tr>
+<tr><td>set_FinalCoordinateSpace</td><td>InitAccessorDeclaration</td><td>L28–28</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace.init</td></tr>
+<tr><td>FinalCoordinateUnit</td><td>PropertyDeclaration</td><td>L29–29</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit</td></tr>
+<tr><td>get_FinalCoordinateUnit</td><td>GetAccessorDeclaration</td><td>L29–29</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit.get</td></tr>
+<tr><td>set_FinalCoordinateUnit</td><td>InitAccessorDeclaration</td><td>L29–29</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit.init</td></tr>
+<tr><td>ProtectedSnapshotPolicy</td><td>PropertyDeclaration</td><td>L30–30</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy</td></tr>
+<tr><td>get_ProtectedSnapshotPolicy</td><td>GetAccessorDeclaration</td><td>L30–30</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy.get</td></tr>
+<tr><td>set_ProtectedSnapshotPolicy</td><td>InitAccessorDeclaration</td><td>L30–30</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy.init</td></tr>
+<tr><td>Points</td><td>PropertyDeclaration</td><td>L31–31</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points</td></tr>
+<tr><td>get_Points</td><td>GetAccessorDeclaration</td><td>L31–31</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points.get</td></tr>
+<tr><td>set_Points</td><td>InitAccessorDeclaration</td><td>L31–31</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points.init</td></tr>
+<tr><td>ReviewRows</td><td>PropertyDeclaration</td><td>L32–32</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows</td></tr>
+<tr><td>get_ReviewRows</td><td>GetAccessorDeclaration</td><td>L32–32</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows.get</td></tr>
+<tr><td>set_ReviewRows</td><td>InitAccessorDeclaration</td><td>L32–32</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows.init</td></tr>
+<tr><td>RetainedHistoricalRows</td><td>PropertyDeclaration</td><td>L33–33</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows</td></tr>
+<tr><td>get_RetainedHistoricalRows</td><td>GetAccessorDeclaration</td><td>L33–33</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows.get</td></tr>
+<tr><td>set_RetainedHistoricalRows</td><td>InitAccessorDeclaration</td><td>L33–33</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows.init</td></tr>
+<tr><td>ProtectedParameters</td><td>PropertyDeclaration</td><td>L34–34</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedParameters</td></tr>
+<tr><td>get_ProtectedParameters</td><td>GetAccessorDeclaration</td><td>L34–34</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedParameters.get</td></tr>
+<tr><td>set_ProtectedParameters</td><td>InitAccessorDeclaration</td><td>L34–34</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedParameters.init</td></tr>
+<tr><td>FinalCoordinates</td><td>PropertyDeclaration</td><td>L35–35</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates</td></tr>
+<tr><td>get_FinalCoordinates</td><td>GetAccessorDeclaration</td><td>L35–35</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates.get</td></tr>
+<tr><td>set_FinalCoordinates</td><td>InitAccessorDeclaration</td><td>L35–35</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates.init</td></tr>
+<tr><td>IsMeasurementOffsetInitialized</td><td>PropertyDeclaration</td><td>L45–45</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized</td></tr>
+<tr><td>get_IsMeasurementOffsetInitialized</td><td>GetAccessorDeclaration</td><td>L45–45</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized.get</td></tr>
+<tr><td>set_IsMeasurementOffsetInitialized</td><td>InitAccessorDeclaration</td><td>L45–45</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized.init</td></tr>
+<tr><td>MeasurementInitializedAt</td><td>PropertyDeclaration</td><td>L46–46</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt</td></tr>
+<tr><td>get_MeasurementInitializedAt</td><td>GetAccessorDeclaration</td><td>L46–46</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt.get</td></tr>
+<tr><td>set_MeasurementInitializedAt</td><td>InitAccessorDeclaration</td><td>L46–46</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt.init</td></tr>
+<tr><td>IsMeasurementOffsetInitialized</td><td>PropertyDeclaration</td><td>L53–53</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized</td></tr>
+<tr><td>get_IsMeasurementOffsetInitialized</td><td>GetAccessorDeclaration</td><td>L53–53</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized.get</td></tr>
+<tr><td>set_IsMeasurementOffsetInitialized</td><td>InitAccessorDeclaration</td><td>L53–53</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized.init</td></tr>
+<tr><td>MeasurementInitializedAt</td><td>PropertyDeclaration</td><td>L54–54</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt</td></tr>
+<tr><td>get_MeasurementInitializedAt</td><td>GetAccessorDeclaration</td><td>L54–54</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt.get</td></tr>
+<tr><td>set_MeasurementInitializedAt</td><td>InitAccessorDeclaration</td><td>L54–54</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt.init</td></tr>
+<tr><td>Schema</td><td>FieldDeclaration</td><td>L76–76</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Schema</td></tr>
+<tr><td>LegacySchema</td><td>FieldDeclaration</td><td>L77–77</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.LegacySchema</td></tr>
+<tr><td>ProgramVersion</td><td>FieldDeclaration</td><td>L78–78</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProgramVersion</td></tr>
+<tr><td>ReferenceOnly</td><td>FieldDeclaration</td><td>L79–79</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ReferenceOnly</td></tr>
+<tr><td>JsonOptions</td><td>FieldDeclaration</td><td>L80–84</td><td>System.Text.Json.JsonSerializerOptions Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.JsonOptions</td></tr>
+<tr><td>ProtectedGlobalKeys</td><td>FieldDeclaration</td><td>L85–92</td><td>System.Collections.Generic.HashSet&lt;string&gt; Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys</td></tr>
+<tr><td>IsProtectedParameter</td><td>MethodDeclaration</td><td>L93–100</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.IsProtectedParameter(string)</td></tr>
+<tr><td>Serialize</td><td>MethodDeclaration</td><td>L102–106</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Serialize(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)</td></tr>
+<tr><td>Deserialize</td><td>MethodDeclaration</td><td>L108–116</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Deserialize(string)</td></tr>
+<tr><td>Validate</td><td>MethodDeclaration</td><td>L118–170</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)</td></tr>
+<tr><td>RowKey</td><td>MethodDeclaration</td><td>L172–172</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string)</td></tr>
+<tr><td>ValidShot</td><td>MethodDeclaration</td><td>L173–174</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ValidShot(string?)</td></tr>
+<tr><td>Finite</td><td>MethodDeclaration</td><td>L175–175</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Finite(params double[])</td></tr>
+<tr><td>CheckUniqueProperties</td><td>MethodDeclaration</td><td>L176–188</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.CheckUniqueProperties(System.Text.Json.JsonElement)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L17">PropertyDeclaration <code>SchemaVersion</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">GetAccessorDeclaration <code>get_SchemaVersion</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">InitAccessorDeclaration <code>set_SchemaVersion</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L17-L17">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L18">PropertyDeclaration <code>ProgramVersion</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L18">GetAccessorDeclaration <code>get_ProgramVersion</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L18">InitAccessorDeclaration <code>set_ProgramVersion</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L18-L18">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:18–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">PropertyDeclaration <code>RecipeId</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">GetAccessorDeclaration <code>get_RecipeId</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">InitAccessorDeclaration <code>set_RecipeId</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L19-L19">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">PropertyDeclaration <code>CoordinateSignature</code> · L20–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">GetAccessorDeclaration <code>get_CoordinateSignature</code> · L20–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">InitAccessorDeclaration <code>set_CoordinateSignature</code> · L20–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L20-L20">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:20–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">PropertyDeclaration <code>ActiveOffsetFileName</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">GetAccessorDeclaration <code>get_ActiveOffsetFileName</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">InitAccessorDeclaration <code>set_ActiveOffsetFileName</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L21-L21">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">PropertyDeclaration <code>ActiveOffsetContentSha256</code> · L22–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">GetAccessorDeclaration <code>get_ActiveOffsetContentSha256</code> · L22–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">InitAccessorDeclaration <code>set_ActiveOffsetContentSha256</code> · L22–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L22-L22">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:22–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L23">PropertyDeclaration <code>ExportedAt</code> · L23–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L23">GetAccessorDeclaration <code>get_ExportedAt</code> · L23–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L23">InitAccessorDeclaration <code>set_ExportedAt</code> · L23–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L23-L23">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:23–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.DateTimeOffset</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">PropertyDeclaration <code>IsDraft</code> · L24–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">GetAccessorDeclaration <code>get_IsDraft</code> · L24–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">InitAccessorDeclaration <code>set_IsDraft</code> · L24–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L24-L24">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:24–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L25">PropertyDeclaration <code>InitializeAllReviewRows</code> · L25–25</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L25">GetAccessorDeclaration <code>get_InitializeAllReviewRows</code> · L25–25</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L25">InitAccessorDeclaration <code>set_InitializeAllReviewRows</code> · L25–25</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L25-L25">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:25–25</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L26">PropertyDeclaration <code>ReviewCoordinateSpace</code> · L26–26</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L26">GetAccessorDeclaration <code>get_ReviewCoordinateSpace</code> · L26–26</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L26">InitAccessorDeclaration <code>set_ReviewCoordinateSpace</code> · L26–26</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L26-L26">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:26–26</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">PropertyDeclaration <code>ReviewUnit</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">GetAccessorDeclaration <code>get_ReviewUnit</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">InitAccessorDeclaration <code>set_ReviewUnit</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L27-L27">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">PropertyDeclaration <code>FinalCoordinateSpace</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">GetAccessorDeclaration <code>get_FinalCoordinateSpace</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">InitAccessorDeclaration <code>set_FinalCoordinateSpace</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L28-L28">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">PropertyDeclaration <code>FinalCoordinateUnit</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">GetAccessorDeclaration <code>get_FinalCoordinateUnit</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L29">InitAccessorDeclaration <code>set_FinalCoordinateUnit</code> · L29–29</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L29-L29">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:29–29</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">PropertyDeclaration <code>ProtectedSnapshotPolicy</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">GetAccessorDeclaration <code>get_ProtectedSnapshotPolicy</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">InitAccessorDeclaration <code>set_ProtectedSnapshotPolicy</code> · L30–30</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L30-L30">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:30–30</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">PropertyDeclaration <code>Points</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">GetAccessorDeclaration <code>get_Points</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L31">InitAccessorDeclaration <code>set_Points</code> · L31–31</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L31-L31">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:31–31</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">PropertyDeclaration <code>ReviewRows</code> · L32–32</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">GetAccessorDeclaration <code>get_ReviewRows</code> · L32–32</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L32">InitAccessorDeclaration <code>set_ReviewRows</code> · L32–32</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L32-L32">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:32–32</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L33">PropertyDeclaration <code>RetainedHistoricalRows</code> · L33–33</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L33">GetAccessorDeclaration <code>get_RetainedHistoricalRows</code> · L33–33</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L33">InitAccessorDeclaration <code>set_RetainedHistoricalRows</code> · L33–33</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L33-L33">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:33–33</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L34">PropertyDeclaration <code>ProtectedParameters</code> · L34–34</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedParameters</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>34</td><td>new Dictionary&lt;string,string&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;.Dictionary()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string,string&gt;()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L34">GetAccessorDeclaration <code>get_ProtectedParameters</code> · L34–34</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedParameters.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L34">InitAccessorDeclaration <code>set_ProtectedParameters</code> · L34–34</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L34-L34">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:34–34</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedParameters.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L35">PropertyDeclaration <code>FinalCoordinates</code> · L35–35</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L35">GetAccessorDeclaration <code>get_FinalCoordinates</code> · L35–35</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt; Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L35">InitAccessorDeclaration <code>set_FinalCoordinates</code> · L35–35</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L35-L35">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:35–35</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:638:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L45">PropertyDeclaration <code>IsMeasurementOffsetInitialized</code> · L45–45</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2259:RecordDeclaration</td></tr>
+</tbody></table>
+<p>원본 XML 주석:</p>
+<pre data-language="xml"><code>/// &lt;summary&gt;True only for an explicit measurement-offset reset; a measured zero remains false.&lt;/summary&gt;</code></pre>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L45">GetAccessorDeclaration <code>get_IsMeasurementOffsetInitialized</code> · L45–45</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2259:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L45">InitAccessorDeclaration <code>set_IsMeasurementOffsetInitialized</code> · L45–45</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L45-L45">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:45–45</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2259:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L46">PropertyDeclaration <code>MeasurementInitializedAt</code> · L46–46</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2259:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L46">GetAccessorDeclaration <code>get_MeasurementInitializedAt</code> · L46–46</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2259:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L46">InitAccessorDeclaration <code>set_MeasurementInitializedAt</code> · L46–46</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L46-L46">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:46–46</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2259:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.DateTimeOffset?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L53">PropertyDeclaration <code>IsMeasurementOffsetInitialized</code> · L53–53</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2725:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L53">GetAccessorDeclaration <code>get_IsMeasurementOffsetInitialized</code> · L53–53</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2725:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L53">InitAccessorDeclaration <code>set_IsMeasurementOffsetInitialized</code> · L53–53</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L53-L53">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:53–53</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2725:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L54">PropertyDeclaration <code>MeasurementInitializedAt</code> · L54–54</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2725:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L54">GetAccessorDeclaration <code>get_MeasurementInitializedAt</code> · L54–54</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2725:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L54">InitAccessorDeclaration <code>set_MeasurementInitializedAt</code> · L54–54</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L54-L54">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:54–54</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:2725:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.DateTimeOffset?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L76">FieldDeclaration <code>Schema</code> · L76–76</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L76-L76">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:76–76</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Schema</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>76</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: Schema = &quot;a3-manual-inspection-offsets/2&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L77">FieldDeclaration <code>LegacySchema</code> · L77–77</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L77-L77">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:77–77</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.LegacySchema</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>77</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: LegacySchema = &quot;a3-manual-inspection-offsets/1&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L78">FieldDeclaration <code>ProgramVersion</code> · L78–78</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L78-L78">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:78–78</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProgramVersion</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>78</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ProgramVersion = &quot;11.26.0&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L79">FieldDeclaration <code>ReferenceOnly</code> · L79–79</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L79-L79">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:79–79</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ReferenceOnly</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>79</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ReferenceOnly = &quot;REFERENCE_ONLY_NEVER_APPLY_PROTECTED_SETTINGS&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L80">FieldDeclaration <code>JsonOptions</code> · L80–84</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L80-L84">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:80–84</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Text.Json.JsonSerializerOptions Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.JsonOptions</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Text.Json.JsonSerializerOptions</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>80</td><td>new</td><td>resolved</td><td>System.Text.Json.JsonSerializerOptions.JsonSerializerOptions()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new() { PropertyNamingPolicy = JsonNamingPolicy.CamelCase, WriteIndented = true, UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow }</td></tr>
+<tr><td>80</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: JsonOptions = new() { PropertyNamingPolicy = JsonNamingPolicy.CamelCase, WriteIndented = true, UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow }</td></tr>
+<tr><td>82</td><td>assignment</td><td>값을 대상에 대입합니다: PropertyNamingPolicy = JsonNamingPolicy.CamelCase</td></tr>
+<tr><td>82</td><td>assignment</td><td>값을 대상에 대입합니다: WriteIndented = true</td></tr>
+<tr><td>83</td><td>assignment</td><td>값을 대상에 대입합니다: UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L85">FieldDeclaration <code>ProtectedGlobalKeys</code> · L85–92</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L85-L92">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:85–92</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.HashSet&lt;string&gt; Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.HashSet&lt;string&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>85</td><td>new</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.OrdinalIgnoreCase) { &quot;HeadGapX&quot;, &quot;HeadGapY&quot;, &quot;REVIEW_TO_HEAD1_GAP_Y&quot;, &quot;SCAN_ENCODER_SCALE&quot;, &quot;STAGE_SCAN_DIRECTION_Y&quot;, &quot;ESC_EDGE_TO_GLASS_EDGE&quot;, &quot;ESC_EDGE_TO_GLASS_EDGE_X&quot;, &quot;GLASS_CENTER_TO_SCANNER_CENT…</td></tr>
+<tr><td>85</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ProtectedGlobalKeys = new(StringComparer.OrdinalIgnoreCase) { &quot;HeadGapX&quot;, &quot;HeadGapY&quot;, &quot;REVIEW_TO_HEAD1_GAP_Y&quot;, &quot;SCAN_ENCODER_SCALE&quot;, &quot;STAGE_SCAN_DIRECTION_Y&quot;, &quot;ESC_EDGE_TO_GLASS_EDGE&quot;, &quot;ESC_EDGE_TO_GLASS_EDGE_X&quot;, &quot;GLASS_CENTER_TO_</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L93">MethodDeclaration <code>IsProtectedParameter</code> · L93–100</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L93-L100">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:93–100</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.IsProtectedParameter(string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>key</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L156-L156">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:156–156</a></td><td>IsProtectedParameter</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1210-L1210">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1210–1210</a></td><td>CManualInspectionOffsetBundle.IsProtectedParameter</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>95</td><td>key.Contains</td><td>resolved</td><td>bool string.Contains(string, System.StringComparison)</td></tr>
+<tr><td>95</td><td>key.Contains</td><td>resolved</td><td>bool string.Contains(string, System.StringComparison)</td></tr>
+<tr><td>96</td><td>key.Contains</td><td>resolved</td><td>bool string.Contains(string, System.StringComparison)</td></tr>
+<tr><td>97</td><td>ProtectedGlobalKeys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>98</td><td>Regex.IsMatch</td><td>resolved</td><td>bool System.Text.RegularExpressions.Regex.IsMatch(string, string, System.Text.RegularExpressions.RegexOptions)</td></tr>
+<tr><td>99</td><td>Regex.IsMatch</td><td>resolved</td><td>bool System.Text.RegularExpressions.Regex.IsMatch(string, string, System.Text.RegularExpressions.RegexOptions)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: key.Contains(&quot;PASSWORD&quot;,StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: key.Contains(&quot;SECRET&quot;,StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>95</td><td>if</td><td>조건에 따라 분기합니다: if (key.Contains(&quot;PASSWORD&quot;,StringComparison.OrdinalIgnoreCase) || key.Contains(&quot;SECRET&quot;,StringComparison.OrdinalIgnoreCase) || key.Contains(&quot;TOKEN&quot;,StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: key.Contains(&quot;TOKEN&quot;,StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>96</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ProtectedGlobalKeys.Contains(key)</td></tr>
+<tr><td>97</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return ProtectedGlobalKeys.Contains(key) || Regex.IsMatch(key, @&quot;^H0[1-8]_(DEFAULT_OFFSET_[XY]|FIRST_BEAM_OFFSET_[XY]|AK_POSITION_[XY]|ENCODER_SCALE|SCANNER_(XY_FLIP|X_FLIP|Y_FLIP))$&quot;,RegexOptions.IgnoreCase|RegexOptions.CultureIn</td></tr>
+<tr><td>98</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Regex.IsMatch(key, @&quot;^H0[1-8]_(DEFAULT_OFFSET_[XY]|FIRST_BEAM_OFFSET_[XY]|AK_POSITION_[XY]|ENCODER_SCALE|SCANNER_(XY_FLIP|X_FLIP|Y_FLIP))$&quot;,RegexOptions.IgnoreCase|RegexOptions.CultureInvariant)</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Regex.IsMatch(key, @&quot;^CELL[1-9][0-9]*_.+_(ALIGN|RECIPE)_OFFSET_[XY]$&quot;,RegexOptions.IgnoreCase|RegexOptions.CultureInvariant)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;IsProtectedParameter&quot;]
+ N0[&quot;L95 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L102">MethodDeclaration <code>Serialize</code> · L102–106</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L102-L106">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:102–106</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Serialize(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1219-L1219">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1219–1219</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L85-L85">tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:85–85</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L62-L62">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:62–62</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L78-L78">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:78–78</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L90-L90">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:90–90</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L110-L110">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:110–110</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L115-L115">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:115–115</a></td><td>CManualInspectionOffsetBundle.Serialize</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>104</td><td>Validate</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:118</td></tr>
+<tr><td>105</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE&gt;(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE, System.Text.Json.JsonSerializerOptions?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value)</td></tr>
+<tr><td>105</td><td>assignment</td><td>값을 대상에 대입합니다: SchemaVersion = Schema</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(value with { SchemaVersion = Schema },JsonOptions)</td></tr>
+<tr><td>105</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return JsonSerializer.Serialize(value with { SchemaVersion = Schema },JsonOptions)+&quot;\n&quot;;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L108">MethodDeclaration <code>Deserialize</code> · L108–116</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L108-L116">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:108–116</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Deserialize(string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>json</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1237-L1237">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1237–1237</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs#L70-L70">tests/ManualInspection/BackendReadHarness/BulkHistoryCases.cs:70–70</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L54-L54">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:54–54</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs#L65-L65">tests/ManualInspection/BackendReadHarness/FinalOffsetSnapshotCases.cs:65–65</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L23-L23">tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:23–23</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L87-L87">tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:87–87</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L96-L96">tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:96–96</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L111-L111">tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:111–111</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L24-L24">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:24–24</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L30-L30">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:30–30</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L44-L44">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:44–44</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L80-L80">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:80–80</a></td><td>CManualInspectionOffsetBundle.Deserialize</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>110</td><td>JsonDocument.Parse</td><td>resolved</td><td>System.Text.Json.JsonDocument System.Text.Json.JsonDocument.Parse(string, System.Text.Json.JsonDocumentOptions)</td></tr>
+<tr><td>111</td><td>CheckUniqueProperties</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.CheckUniqueProperties(System.Text.Json.JsonElement) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:176</td></tr>
+<tr><td>112</td><td>parsed.RootElement.Deserialize&lt;ST_MANUAL_OFFSET_BUNDLE&gt;</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE? System.Text.Json.JsonElement.Deserialize&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE&gt;(System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>113</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>114</td><td>Validate</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:118</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonDocument.Parse(json)</td></tr>
+<tr><td>110</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var parsed = JsonDocument.Parse(json);</td></tr>
+<tr><td>110</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parsed = JsonDocument.Parse(json)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckUniqueProperties(parsed.RootElement)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: parsed.RootElement.Deserialize&lt;ST_MANUAL_OFFSET_BUNDLE&gt;(JsonOptions)</td></tr>
+<tr><td>112</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = parsed.RootElement.Deserialize&lt;ST_MANUAL_OFFSET_BUNDLE&gt;(JsonOptions) ?? throw new InvalidDataException(&quot;통합 Offset 파일이 비어 있습니다.&quot;);</td></tr>
+<tr><td>112</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = parsed.RootElement.Deserialize&lt;ST_MANUAL_OFFSET_BUNDLE&gt;(JsonOptions) ?? throw new InvalidDataException(&quot;통합 Offset 파일이 비어 있습니다.&quot;)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Offset 파일이 비어 있습니다.&quot;)</td></tr>
+<tr><td>113</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Offset 파일이 비어 있습니다.&quot;)</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value)</td></tr>
+<tr><td>115</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return value;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L118">MethodDeclaration <code>Validate</code> · L118–170</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L118-L170">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:118–170</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L104-L104">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:104–104</a></td><td>Validate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L114-L114">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:114–114</a></td><td>Validate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs#L92-L92">tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs:92–92</a></td><td>CManualInspectionOffsetBundle.Validate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs#L74-L74">tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs:74–74</a></td><td>CManualInspectionOffsetBundle.Validate</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>120</td><td>ArgumentNullException.ThrowIfNull</td><td>resolved</td><td>void System.ArgumentNullException.ThrowIfNull(object?, string?)</td></tr>
+<tr><td>121</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>122</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>122</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>126</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>129</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>130</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>131</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>133</td><td>ValidShot</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ValidShot(string?) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:173</td></tr>
+<tr><td>133</td><td>Finite</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Finite(params double[]) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175</td></tr>
+<tr><td>136</td><td>rowKeys.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Add(string)</td></tr>
+<tr><td>136</td><td>RowKey</td><td>resolved</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172</td></tr>
+<tr><td>137</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>138</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>141</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>141</td><td>pointKeys.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Add(string)</td></tr>
+<tr><td>142</td><td>Finite</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Finite(params double[]) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175</td></tr>
+<tr><td>142</td><td>ValidShot</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ValidShot(string?) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:173</td></tr>
+<tr><td>143</td><td>rowKeys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>143</td><td>RowKey</td><td>resolved</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172</td></tr>
+<tr><td>144</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>145</td><td>usedRows.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Add(string)</td></tr>
+<tr><td>145</td><td>RowKey</td><td>resolved</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172</td></tr>
+<tr><td>147</td><td>usedRows.SetEquals</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.SetEquals(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>147</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>148</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>150</td><td>ValidShot</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ValidShot(string?) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:173</td></tr>
+<tr><td>150</td><td>Finite</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Finite(params double[]) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175</td></tr>
+<tr><td>153</td><td>rowKeys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>153</td><td>RowKey</td><td>resolved</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172</td></tr>
+<tr><td>153</td><td>historicalKeys.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Add(string)</td></tr>
+<tr><td>153</td><td>RowKey</td><td>resolved</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172</td></tr>
+<tr><td>154</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>156</td><td>IsProtectedParameter</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.IsProtectedParameter(string) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:93</td></tr>
+<tr><td>156</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>157</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>158</td><td>new HashSet&lt;(int,int)&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;(int, int)&gt;.HashSet()</td></tr>
+<tr><td>161</td><td>coordinateKeys.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;(int, int)&gt;.Add((int, int))</td></tr>
+<tr><td>162</td><td>Finite</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Finite(params double[]) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175</td></tr>
+<tr><td>168</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(value)</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value.RecipeId)</td></tr>
+<tr><td>121</td><td>if</td><td>조건에 따라 분기합니다: if (value.SchemaVersion is not (Schema or LegacySchema) || string.IsNullOrWhiteSpace(value.RecipeId) || string.IsNullOrWhiteSpace(value.CoordinateSignature) || string.IsNullOrWhiteSpace(value.ProgramVersion) || value.Exporte…)</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value.CoordinateSignature)</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value.ProgramVersion)</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Offset 형식·Recipe·좌표계·단위·보호 설정 정책을 확인하세요.&quot;)</td></tr>
+<tr><td>126</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Offset 형식·Recipe·좌표계·단위·보호 설정 정책을 확인하세요.&quot;);</td></tr>
+<tr><td>127</td><td>if</td><td>조건에 따라 분기합니다: if (value.Points is null || value.ReviewRows is null || value.RetainedHistoricalRows is null || value.ProtectedParameters is null || value.FinalCoordinates is null)</td></tr>
+<tr><td>129</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Offset의 필수 목록이 없습니다.&quot;)</td></tr>
+<tr><td>129</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Offset의 필수 목록이 없습니다.&quot;);</td></tr>
+<tr><td>130</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>130</td><td>local-declaration</td><td>지역 변수를 선언합니다: var pointKeys = new HashSet&lt;string&gt;(StringComparer.Ordinal);</td></tr>
+<tr><td>130</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: pointKeys = new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>131</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rowKeys = new HashSet&lt;string&gt;(StringComparer.Ordinal);</td></tr>
+<tr><td>131</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rowKeys = new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>132</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var row in value.ReviewRows)</td></tr>
+<tr><td>133</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidShot(row.ShotId)</td></tr>
+<tr><td>133</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(row.XMm,row.YMm)</td></tr>
+<tr><td>133</td><td>if</td><td>조건에 따라 분기합니다: if (row is null || row.CellNo&lt;=0 || !ValidShot(row.ShotId) || !Finite(row.XMm,row.YMm) || row.IsMeasurementOffsetInitialized &amp;&amp; (row.XMm!=0 || row.YMm!=0 || value.SchemaVersion==LegacySchema) || !row.IsMeasurementOffsetIniti…)</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rowKeys.Add(RowKey(row.CellNo,row.ShotId))</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(row.CellNo,row.ShotId)</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Review Offset에 잘못된 값 또는 중복 Cell/Shot이 있습니다.&quot;)</td></tr>
+<tr><td>137</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Review Offset에 잘못된 값 또는 중복 Cell/Shot이 있습니다.&quot;);</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>138</td><td>local-declaration</td><td>지역 변수를 선언합니다: var usedRows = new HashSet&lt;string&gt;(StringComparer.Ordinal);</td></tr>
+<tr><td>138</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: usedRows = new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>139</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var p in value.Points)</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(p.Key)</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: pointKeys.Add(p.Key)</td></tr>
+<tr><td>141</td><td>if</td><td>조건에 따라 분기합니다: if (p is null || string.IsNullOrWhiteSpace(p.Key) || !pointKeys.Add(p.Key) || p.CellNo&lt;=0 || p.HeadNo is &lt;0 or &gt;8 || p.ShotNo&lt;=0 || p.BeamNo&lt;=0 || !Finite(p.XMm,p.YMm) || !ValidShot(p.ShotId) || !rowKeys.Contains(RowKey(p.Ce…)</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(p.XMm,p.YMm)</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidShot(p.ShotId)</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rowKeys.Contains(RowKey(p.CellNo,p.ShotId))</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(p.CellNo,p.ShotId)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Offset의 위치 또는 전체 Review 맵이 올바르지 않습니다.&quot;)</td></tr>
+<tr><td>144</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Offset의 위치 또는 전체 Review 맵이 올바르지 않습니다.&quot;);</td></tr>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: usedRows.Add(RowKey(p.CellNo,p.ShotId))</td></tr>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(p.CellNo,p.ShotId)</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: usedRows.SetEquals(rowKeys)</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;현재 위치에 없는 Review 행은 이력 영역으로 분리해야 합니다.&quot;)</td></tr>
+<tr><td>147</td><td>if</td><td>조건에 따라 분기합니다: if (!usedRows.SetEquals(rowKeys))</td></tr>
+<tr><td>147</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;현재 위치에 없는 Review 행은 이력 영역으로 분리해야 합니다.&quot;);</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>148</td><td>local-declaration</td><td>지역 변수를 선언합니다: var historicalKeys = new HashSet&lt;string&gt;(StringComparer.Ordinal);</td></tr>
+<tr><td>148</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: historicalKeys = new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>149</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var row in value.RetainedHistoricalRows)</td></tr>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidShot(row.ShotId)</td></tr>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(row.XMm,row.YMm)</td></tr>
+<tr><td>150</td><td>if</td><td>조건에 따라 분기합니다: if (row is null || row.CellNo&lt;=0 || !ValidShot(row.ShotId) || !Finite(row.XMm,row.YMm) || row.IsMeasurementOffsetInitialized &amp;&amp; (row.XMm!=0 || row.YMm!=0 || value.SchemaVersion==LegacySchema) || !row.IsMeasurementOffsetIniti…)</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rowKeys.Contains(RowKey(row.CellNo,row.ShotId))</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(row.CellNo,row.ShotId)</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: historicalKeys.Add(RowKey(row.CellNo,row.ShotId))</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(row.CellNo,row.ShotId)</td></tr>
+<tr><td>154</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;참고용 이전 Offset 행이 유효하지 않거나 현재 맵과 중복됩니다.&quot;)</td></tr>
+<tr><td>154</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;참고용 이전 Offset 행이 유효하지 않거나 현재 맵과 중복됩니다.&quot;);</td></tr>
+<tr><td>155</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var pair in value.ProtectedParameters)</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: IsProtectedParameter(pair.Key)</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(pair.Value)</td></tr>
+<tr><td>156</td><td>if</td><td>조건에 따라 분기합니다: if (!IsProtectedParameter(pair.Key) || string.IsNullOrWhiteSpace(pair.Value))</td></tr>
+<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Offset 보호 설정에 허용되지 않은 항목이 있습니다.&quot;)</td></tr>
+<tr><td>157</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Offset 보호 설정에 허용되지 않은 항목이 있습니다.&quot;);</td></tr>
+<tr><td>158</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;(int,int)&gt;()</td></tr>
+<tr><td>158</td><td>local-declaration</td><td>지역 변수를 선언합니다: var coordinateKeys = new HashSet&lt;(int,int)&gt;();</td></tr>
+<tr><td>158</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: coordinateKeys = new HashSet&lt;(int,int)&gt;()</td></tr>
+<tr><td>159</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var shot in value.FinalCoordinates)</td></tr>
+<tr><td>161</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: coordinateKeys.Add((shot.CellNo,shot.ShotNo))</td></tr>
+<tr><td>161</td><td>if</td><td>조건에 따라 분기합니다: if (shot is null || shot.CellNo&lt;=0 || shot.HeadNo is &lt;1 or &gt;8 || shot.ShotNo&lt;=0 || !coordinateKeys.Add((shot.CellNo,shot.ShotNo)) || !Finite(shot.DesignXmm,shot.DesignYmm,shot.ScannerGxMm,shot.ScannerGyMm,shot.StageXmm,shot.…)</td></tr>
+<tr><td>162</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(shot.DesignXmm,shot.DesignYmm,shot.ScannerGxMm,shot.ScannerGyMm,shot.StageXmm,shot.StageYmm, shot.RecipeScannerOffsetXmm,shot.RecipeScannerOffsetYmm,shot.DefaultRecipeOffsetXmm,shot.DefaultRecipeOffsetYmm, shot.Fi…</td></tr>
+<tr><td>168</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;참고용 최종 좌표에 잘못된 수치 또는 중복 Shot이 있습니다.&quot;)</td></tr>
+<tr><td>168</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;참고용 최종 좌표에 잘못된 수치 또는 중복 Shot이 있습니다.&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Validate&quot;]
+ N0[&quot;L121 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L127 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L132 foreach&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L133 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L139 foreach&quot;]
+ M --&gt;|포함| N4
+ N5[&quot;L141 if&quot;]
+ N4 --&gt;|포함| N5
+ N6[&quot;L147 if&quot;]
+ M --&gt;|포함| N6
+ N7[&quot;L149 foreach&quot;]
+ M --&gt;|포함| N7
+ N8[&quot;L150 if&quot;]
+ N7 --&gt;|포함| N8
+ N9[&quot;L155 foreach&quot;]
+ M --&gt;|포함| N9
+ N10[&quot;L156 if&quot;]
+ N9 --&gt;|포함| N10
+ N11[&quot;L159 foreach&quot;]
+ M --&gt;|포함| N11
+ N12[&quot;L161 if&quot;]
+ N11 --&gt;|포함| N12</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L172">MethodDeclaration <code>RowKey</code> · L172–172</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L172-L172">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:172–172</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.RowKey(int, string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>cell</td><td>int</td><td>None</td><td>False /</td></tr>
+<tr><td>shot</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L136-L136">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:136–136</a></td><td>RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L143-L143">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:143–143</a></td><td>RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L145-L145">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:145–145</a></td><td>RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L153-L153">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:153–153</a></td><td>RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L153-L153">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:153–153</a></td><td>RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1241-L1241">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1241–1241</a></td><td>CManualInspectionOffsetBundle.RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1242-L1243">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1242–1243</a></td><td>CManualInspectionOffsetBundle.RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1273-L1273">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1273–1273</a></td><td>CManualInspectionOffsetBundle.RowKey</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1280-L1281">Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1280–1281</a></td><td>CManualInspectionOffsetBundle.RowKey</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>172</td><td>cell.ToString</td><td>resolved</td><td>string int.ToString(System.IFormatProvider?)</td></tr>
+<tr><td>172</td><td>shot.ToUpperInvariant</td><td>resolved</td><td>string string.ToUpperInvariant()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>172</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: cell.ToString(CultureInfo.InvariantCulture)</td></tr>
+<tr><td>172</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: shot.ToUpperInvariant()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L173">MethodDeclaration <code>ValidShot</code> · L173–174</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L173-L174">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:173–174</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ValidShot(string?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L133-L133">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:133–133</a></td><td>ValidShot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L142-L142">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:142–142</a></td><td>ValidShot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L150-L150">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:150–150</a></td><td>ValidShot</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>173</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>174</td><td>value.Trim().ToUpperInvariant</td><td>resolved</td><td>string string.ToUpperInvariant()</td></tr>
+<tr><td>174</td><td>value.Trim</td><td>resolved</td><td>string string.Trim()</td></tr>
+<tr><td>174</td><td>value.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;char&gt;.All&lt;char&gt;(System.Func&lt;char, bool&gt;)</td></tr>
+<tr><td>174</td><td>char.IsAsciiLetterOrDigit</td><td>resolved</td><td>bool char.IsAsciiLetterOrDigit(char)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>173</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value)</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant()</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim()</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.All(c=&gt;char.IsAsciiLetterOrDigit(c)||c==&#x27;_&#x27;)</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetterOrDigit(c)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L175">MethodDeclaration <code>Finite</code> · L175–175</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L175-L175">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:175–175</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Finite(params double[])</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>values</td><td>double[]</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L133-L133">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:133–133</a></td><td>Finite</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L142-L142">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:142–142</a></td><td>Finite</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L150-L150">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:150–150</a></td><td>Finite</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L162-L167">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:162–167</a></td><td>Finite</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>175</td><td>values.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;double&gt;.All&lt;double&gt;(System.Func&lt;double, bool&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>175</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: values.All(double.IsFinite)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L176">MethodDeclaration <code>CheckUniqueProperties</code> · L176–188</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L176-L188">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:176–188</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.CheckUniqueProperties(System.Text.Json.JsonElement)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:4189:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Text.Json.JsonElement</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L111-L111">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:111–111</a></td><td>CheckUniqueProperties</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L184-L184">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:184–184</a></td><td>CheckUniqueProperties</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs#L187-L187">Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:187–187</a></td><td>CheckUniqueProperties</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>180</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>181</td><td>value.EnumerateObject</td><td>resolved</td><td>System.Text.Json.JsonElement.ObjectEnumerator System.Text.Json.JsonElement.EnumerateObject()</td></tr>
+<tr><td>183</td><td>names.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Add(string)</td></tr>
+<tr><td>183</td><td>new InvalidDataException</td><td>resolved</td><td>System.IO.InvalidDataException.InvalidDataException(string?)</td></tr>
+<tr><td>184</td><td>CheckUniqueProperties</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.CheckUniqueProperties(System.Text.Json.JsonElement) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:176</td></tr>
+<tr><td>187</td><td>value.EnumerateArray</td><td>resolved</td><td>System.Text.Json.JsonElement.ArrayEnumerator System.Text.Json.JsonElement.EnumerateArray()</td></tr>
+<tr><td>187</td><td>CheckUniqueProperties</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.CheckUniqueProperties(System.Text.Json.JsonElement) · Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs:176</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>178</td><td>if</td><td>조건에 따라 분기합니다: if (value.ValueKind==JsonValueKind.Object)</td></tr>
+<tr><td>180</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>180</td><td>local-declaration</td><td>지역 변수를 선언합니다: var names=new HashSet&lt;string&gt;(StringComparer.Ordinal);</td></tr>
+<tr><td>180</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: names=new HashSet&lt;string&gt;(StringComparer.Ordinal)</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.EnumerateObject()</td></tr>
+<tr><td>181</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var p in value.EnumerateObject())</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: names.Add(p.Name)</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException(&quot;통합 Offset JSON에 중복 항목이 있습니다.&quot;)</td></tr>
+<tr><td>183</td><td>if</td><td>조건에 따라 분기합니다: if (!names.Add(p.Name))</td></tr>
+<tr><td>183</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidDataException(&quot;통합 Offset JSON에 중복 항목이 있습니다.&quot;);</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckUniqueProperties(p.Value)</td></tr>
+<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: value.EnumerateArray()</td></tr>
+<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckUniqueProperties(p)</td></tr>
+<tr><td>187</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>187</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var p in value.EnumerateArray())</td></tr>
+<tr><td>187</td><td>if</td><td>조건에 따라 분기합니다: if (value.ValueKind==JsonValueKind.Array)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;CheckUniqueProperties&quot;]
+ N0[&quot;L178 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L181 foreach&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L183 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L187 else&quot;]
+ N0 --&gt;|포함| N3
+ N4[&quot;L187 foreach&quot;]
+ N0 --&gt;|포함| N4
+ N5[&quot;L187 if&quot;]
+ N0 --&gt;|포함| N5</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="940" viewBox="0 0 1560 940"><rect width="1560" height="940" fill="#f2f6fb"/>
+<text x="40" y="50" font-family="Malgun Gothic,sans-serif" font-size="35" font-weight="700" fill="#15304a">최종 Review 보정 F의 저장과 공유</text>
+<rect x="40" y="100" width="440" height="165" rx="14" fill="white" stroke="#008477" stroke-width="3"/>
+<text x="58" y="138" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#008477">① 설계·가공 계획</text>
+<text x="58" y="178" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Recipe/JHMI/Setting</text>
+<text x="58" y="209" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Cell·Model·Shot·Beam</text>
+<text x="58" y="240" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Head·Mask/Chess → Scanner/A1</text>
+<rect x="560" y="100" width="440" height="165" rx="14" fill="white" stroke="#1762ad" stroke-width="3"/>
+<text x="578" y="138" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#1762ad">② Review 측정</text>
+<text x="578" y="178" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Review Plan·Sampling</text>
+<text x="578" y="209" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Review X + Stage Y → Vision</text>
+<text x="578" y="240" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">raw → 변환 편차 Δ</text>
+<rect x="1080" y="100" width="440" height="165" rx="14" fill="white" stroke="#7541aa" stroke-width="3"/>
+<text x="1098" y="138" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#7541aa">③ Manual/SAMPLE</text>
+<text x="1098" y="178" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">현재 탭: SAMPLE/provider 경로</text>
+<text x="1098" y="209" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">갱신 F=Δ / 누적 F=B+Δ</text>
+<text x="1098" y="240" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">모드 선택 후 적용</text>
+<path d="M480,180 L560,180" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="560" cy="180" r="5" fill="#59738e"/>
+<path d="M1000,180 L1080,180" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="1080" cy="180" r="5" fill="#59738e"/>
+<rect x="1080" y="365" width="440" height="185" rx="14" fill="white" stroke="#7541aa" stroke-width="3"/>
+<text x="1098" y="403" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#7541aa">④ 저장과 보호 경계</text>
+<text x="1098" y="443" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Recipe·완료·기준 path/SHA</text>
+<text x="1098" y="474" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">공통 writer → 새 최종 CSV</text>
+<text x="1098" y="505" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">중복 출처: 재적용 확인</text>
+<text x="1098" y="536" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">별도 Controller API와 구분</text>
+<path d="M1300,265 L1300,365" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="1300" cy="365" r="5" fill="#59738e"/>
+<rect x="560" y="365" width="440" height="185" rx="14" fill="white" stroke="#b75d0a" stroke-width="3"/>
+<text x="578" y="403" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#b75d0a">⑤ 최종 Review CSV</text>
+<text x="578" y="443" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Recipe별 마지막 절대값 F</text>
+<text x="578" y="474" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">DESIGN/SCANNER + mm</text>
+<text x="578" y="505" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">이전 파일 모두 재합산하지 않음</text>
+<text x="578" y="536" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">운영 원문은 문서에 미복제</text>
+<path d="M1080,455 L1000,455" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="1000" cy="455" r="5" fill="#59738e"/>
+<rect x="40" y="365" width="440" height="185" rx="14" fill="white" stroke="#1762ad" stroke-width="3"/>
+<text x="58" y="403" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#1762ad">⑥ Monitor·Recipe·Manual</text>
+<text x="58" y="443" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">저장값 snapshot/overlay</text>
+<text x="58" y="474" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">원본 Recipe 편집값과 분리</text>
+<text x="58" y="505" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Δ색상·판정 / 최종 F 별도 표시</text>
+<text x="58" y="536" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">미적용 후보가 있으면 동기화 지연</text>
+<path d="M560,455 L480,455" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="480" cy="455" r="5" fill="#59738e"/>
+<rect x="560" y="675" width="440" height="165" rx="14" fill="white" stroke="#008477" stroke-width="3"/>
+<text x="578" y="713" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#008477">⑦ Station·Script 재준비</text>
+<text x="578" y="753" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">DoReady: 최신 F 재읽기</text>
+<text x="578" y="784" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">새 가공 좌표·A1 Script 준비</text>
+<text x="578" y="815" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">START 전 path/SavedAt 검사</text>
+<path d="M780,550 L780,675" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="780" cy="675" r="5" fill="#59738e"/>
+<rect x="1080" y="675" width="440" height="165" rx="14" fill="white" stroke="#1762ad" stroke-width="3"/>
+<text x="1098" y="713" font-family="Malgun Gothic,sans-serif" font-size="25" font-weight="700" fill="#1762ad">⑧ 결과와 이력</text>
+<text x="1098" y="753" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">ReviewResult CSV·Revision</text>
+<text x="1098" y="784" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">시뮬레이션 모드·Glass/Shift</text>
+<text x="1098" y="815" font-family="Malgun Gothic,sans-serif" font-size="21" font-weight="400" fill="#15304a">Product 연결은 별도 계약</text>
+<path d="M1300,550 L1300,675" stroke="#59738e" stroke-width="3" fill="none"/><circle cx="1300" cy="675" r="5" fill="#59738e"/>
+<text x="40" y="900" font-family="Malgun Gothic,sans-serif" font-size="24" font-weight="400" fill="#15304a">숫자 보정값·측정 편차·상태·기계 동작의 검증을 서로 구분합니다.</text>
+</svg>

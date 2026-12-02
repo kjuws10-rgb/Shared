@@ -1,0 +1,222 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/Contracts.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000002 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text;
+L000003 | using System.Text; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000004 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000005 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000008 | // Source-derived production seam only. No equipment manager/driver/SDK class is constructed. ⟦EOL⟧
+// 해설 L9: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus
+L000009 | namespace Drilling.UI.Menu.Menus ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | { ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: public interface IManualInspectionBackend
+L000011 |     public interface IManualInspectionBackend ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.IManualInspectionBackend.IsSimulation
+L000013 |         bool IsSimulation { get; } ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.IManualInspectionBackend.StateDirectory
+L000014 |         string StateDirectory { get; } ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.WatchRoots
+L000015 |         IReadOnlyList<string> WatchRoots => []; ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_MANUAL_OFFSET>()
+L000016 |         IReadOnlyDictionary<string, ST_MANUAL_OFFSET> LastSavedValues => new Dictionary<string, ST_MANUAL_OFFSET>(); ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string, string>> Drilling.UI.Menu.Menus.IManualInspectionBackend.ConsumedMeasurements
+L000017 |         IReadOnlyList<KeyValuePair<string, string>> ConsumedMeasurements => []; ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal)
+L000018 |         IReadOnlySet<string> ImportedInitializedOffsetKeys => new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.IManualInspectionBackend.ImportedOffsetDescription
+L000019 |         string ImportedOffsetDescription => ""; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSource> Drilling.UI.Menu.Menus.IManualInspectionBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generic.IRea
+L000020 |         Task<CManualInspectionSource> LoadAsync(string? resultPath, CancellationToken token, IReadOnlyList<string>? displayKeys = null); ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot?> Drilling.UI.Menu.Menus.IManualInspectionBackend.ReadSavedOffsetSnapshotAsync(Drilling.UI.Menu.Menus.CManualInspectionSou
+L000021 |         Task<CManualInspectionSavedOffsetSnapshot?> ReadSavedOffsetSnapshotAsync(CManualInspectionSource source,CancellationToken token) ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult<CManualInspectionSavedOffsetSnapshot?>(null)
+L000022 |             => Task.FromResult<CManualInspectionSavedOffsetSnapshot?>(null); ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot?> Drilling.UI.Menu.Menus.IManualInspectionBackend.ExportFinalOffsetBundleAsync(Drilling.UI.Menu.Menus.CManualInspectionSou
+L000023 |         Task<CManualInspectionSavedOffsetSnapshot?> ExportFinalOffsetBundleAsync(CManualInspectionSource source,string path,CancellationToken token) ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("Backend does not support final saved offset export.") / 예외를 발생/전달합니다: throw new NotSupportedException("Backend does not support final saved offset export.")
+L000024 |             => throw new NotSupportedException("Backend does not support final saved offset export."); ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot?> Drilling.UI.Menu.Menus.IManualInspectionBackend.ExportCurrentOffsetCsvAsync(Drilling.UI.Menu.Menus.CManualInspectionSour
+L000025 |         Task<CManualInspectionSavedOffsetSnapshot?> ExportCurrentOffsetCsvAsync(CManualInspectionSource source,string path,CancellationToken token,bool overwriteConfirmed=false) ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("Backend does not support current offset CSV export.") / 예외를 발생/전달합니다: throw new NotSupportedException("Backend does not support current offset CSV export.")
+L000026 |             => throw new NotSupportedException("Backend does not support current offset CSV export."); ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.EnsureCurrentAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken)
+L000027 |         Task EnsureCurrentAsync(CManualInspectionSource source, CancellationToken token); ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionPosition> Drilling.UI.Menu.Menus.IManualInspectionBackend.ReadCurrentPositionAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Thre
+L000028 |         Task<CManualInspectionPosition> ReadCurrentPositionAsync(CManualInspectionSource source,CancellationToken token) ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("Backend does not support fresh stationary position reading.") / 예외를 발생/전달합니다: throw new NotSupportedException("Backend does not support fresh stationary position reading.")
+L000029 |             => throw new NotSupportedException("Backend does not support fresh stationary position reading."); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.IManualInspectionBackend.GuardOperation()
+L000030 |         void GuardOperation(); ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drillin
+L000031 |         Task<CManualInspectionMeasurement> ExecutePointAsync(CManualInspectionSource source, string key, ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drillin
+L000032 |             EN_MANUAL_OPERATION_KIND kind, Action<string> progress, CancellationToken token); ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000033 |         Task ExecuteFlyingAsync(CManualInspectionSource source, IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000034 |             Action<CManualInspectionMeasurement> measured, Action<string> progress, CancellationToken token); ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000035 |         async Task ExecuteFlyingAsync(CManualInspectionSource source,IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000036 |             Action<CManualInspectionMeasurement> measured,Action<string> progress,Action<IReadOnlyList<string>> activeTargets,CancellationToken token) ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000037 |         { ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await ExecuteFlyingAsync(source,keys,measured,progress,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: activeTargets(keys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFlyingAsync(source,keys,measured,progress,token) / 예외 처리 범위입니다: try
+L000038 |             try { activeTargets(keys);await ExecuteFlyingAsync(source,keys,measured,progress,token); } ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: activeTargets([]) / 종료 정리 구간입니다: finally
+L000039 |             finally { activeTargets([]); } ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000040 |         } ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000041 |         async Task ExecuteFlyingAsync(CManualInspectionSource source,IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000042 |             Action<CManualInspectionMeasurement> measured,Action<string> progress,Action<IReadOnlyList<string>> activeTargets, ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Dri
+L000043 |             Func<CancellationToken,Task> afterLine,CancellationToken token) ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000044 |         { ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,token)
+L000045 |             await ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,token); ⟦EOL⟧
+// 해설 L46: 비동기 완료를 기다립니다: await afterLine(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: afterLine(token)
+L000046 |             await afterLine(token); ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000047 |         } ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Comm
+L000048 |         Task<string> SaveAsync(CManualInspectionSource source, IReadOnlyDictionary<string, ST_MANUAL_OFFSET> values, ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Comm
+L000049 |             string sourceIdentity, IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> measuredRows, CancellationToken token, ⟦EOL⟧
+// 해설 L50: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Comm
+L000050 |             IReadOnlyDictionary<string, string>? consumedMeasurements = null); ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.SaveCumulativeAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Dri
+L000051 |         Task<string> SaveCumulativeAsync(CManualInspectionSource source,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values, ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.SaveCumulativeAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Dri
+L000052 |             string sourceIdentity,IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> measuredRows,bool initializeAllReviewRows, ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.IManualInspectionBackend.SaveCumulativeAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Dri
+L000053 |             CancellationToken token,IReadOnlyDictionary<string,string>? consumedMeasurements=null) ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("Backend does not support whole-row initialization.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveAsync(source,values,sourceIdentity,measuredRows,token,consumedMeasurements) / 조건에 따라 결과식을 선택합니다: initializeAllReviewRows ? throw new NotSupportedException("Backend does not support whole-row initialization.") : SaveAsync(source,values,sourceIdentity,measuredRows,token,consumedMeasurements) / 예외를 발생/전달합니다: throw new NotSupportedException("Backend does not support whole-row initialization.")
+L000054 |             => initializeAllReviewRows ? throw new NotSupportedException("Backend does not support whole-row initialization.") : SaveAsync(source,values,sourceIdentity,measuredRows,token,consumedMeasurements); ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExportOffsetBundleAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drillin
+L000055 |         Task ExportOffsetBundleAsync(CManualInspectionSource source,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values, ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.IManualInspectionBackend.ExportOffsetBundleAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drillin
+L000056 |             string path,bool isDraft,bool initializeAllReviewRows,CancellationToken token) ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("Backend does not support portable offset export.") / 예외를 발생/전달합니다: throw new NotSupportedException("Backend does not support portable offset export.")
+L000057 |             => throw new NotSupportedException("Backend does not support portable offset export."); ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET>> Drilling.UI.Menu.Menus.IManualInspectionBackend.ImportOffsetBundleAs
+L000058 |         Task<IReadOnlyDictionary<string,ST_MANUAL_OFFSET>> ImportOffsetBundleAsync(CManualInspectionSource source,string path,CancellationToken token) ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("Backend does not support portable offset import.") / 예외를 발생/전달합니다: throw new NotSupportedException("Backend does not support portable offset import.")
+L000059 |             => throw new NotSupportedException("Backend does not support portable offset import."); ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.IManualInspectionBackend.Stop()
+L000060 |         void Stop(); ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다.
+L000061 |     } ⟦EOL⟧
+// 해설 L62: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionPosition(string? PointKey,double ReviewXmm,double StageYmm);
+L000062 |     public sealed record CManualInspectionPosition(string? PointKey,double ReviewXmm,double StageYmm); ⟦EOL⟧
+// 해설 L63: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionSource(ST_MANUAL_CONTEXT Context, IReadOnlyList<ST_MANUAL_POINT> Points,
+L000063 |     public sealed record CManualInspectionSource(ST_MANUAL_CONTEXT Context, IReadOnlyList<ST_MANUAL_POINT> Points, ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |         IReadOnlyDictionary<string, ST_MANUAL_OFFSET> Values, ST_MANUAL_LIMITS Limits, ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |         ManualInspectionFieldEvaluator FieldEvaluator, double ToleranceXUm, double ToleranceYUm, ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |         string SourcePath, string Description) ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다.
+L000067 |     { ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CManualInspectionSource.ReadOnly
+L000068 |         public bool ReadOnly { get; init; } ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal)
+L000069 |         public IReadOnlySet<string> AppliedOffsetKeys { get; init; } = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,CManualInspectionImportedResult>(StringComparer.Ordinal)
+L000070 |         public IReadOnlyDictionary<string,CManualInspectionImportedResult> ImportedResults { get; init; } = new Dictionary<string,CManualInspectionImportedResult>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_RESULT_CATALOG_ITEM> Drilling.UI.Menu.Menus.CManualInspectionSource.RecentResults
+L000071 |         public IReadOnlyList<ST_REVIEW_RESULT_CATALOG_ITEM> RecentResults { get; init; } = []; ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CManualInspectionSource.ObservationFingerprint
+L000072 |         public string ObservationFingerprint { get; init; } = ""; ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiCellLayout> Drilling.UI.Menu.Menus.CManualInspectionSource.CellLayouts
+L000073 |         public IReadOnlyList<CManualInspectionUiCellLayout> CellLayouts { get; init; } = []; ⟦EOL⟧
+// 해설 L74: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Menu.Menus.CManualInspectionSource.GlassWidthMm
+L000074 |         public double GlassWidthMm { get; init; } ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Menu.Menus.CManualInspectionSource.GlassHeightMm
+L000075 |         public double GlassHeightMm { get; init; } ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<int> Drilling.UI.Menu.Menus.CManualInspectionSource.InitializationCellNos
+L000076 |         public IReadOnlyList<int> InitializationCellNos { get; init; } = []; ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal)
+L000077 |         public IReadOnlySet<string> InitializationOffsetKeys { get; init; } = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CManualInspectionSource.HasExplicitMeasurementState
+L000078 |         public bool HasExplicitMeasurementState { get; init; } ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlySet<string>? Drilling.UI.Menu.Menus.CManualInspectionSource.StoredInitializedOffsetKeys
+L000079 |         public IReadOnlySet<string>? StoredInitializedOffsetKeys { get; init; } ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Menu.Menus.CManualInspectionSource.ShiftOffsetXmm
+L000080 |         public double ShiftOffsetXmm { get; init; } ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Menu.Menus.CManualInspectionSource.ShiftOffsetYmm
+L000081 |         public double ShiftOffsetYmm { get; init; } ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot? Drilling.UI.Menu.Menus.CManualInspectionSource.SavedOffsets
+L000082 |         public CManualInspectionSavedOffsetSnapshot? SavedOffsets { get; init; } ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다.
+L000083 |     } ⟦EOL⟧
+// 해설 L84: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionSavedOffsetSnapshot(string RecipeId,string RunId,string CoordinateSignature,string RevisionId,
+L000084 |     public sealed record CManualInspectionSavedOffsetSnapshot(string RecipeId,string RunId,string CoordinateSignature,string RevisionId, ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 |         string FilePath,string FileName,DateTimeOffset? SavedAt,string ContentSha256,int RowCount,int InitializedRowCount, ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |         IReadOnlyDictionary<string,ST_MANUAL_OFFSET> ValuesByPointKey,IReadOnlySet<string> InitializedOffsetKeys,IReadOnlySet<string> AppliedPointKeys); ⟦EOL⟧
+// 해설 L87: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionImportedResult(string Path, DateTimeOffset SavedAt, string Origin);
+L000087 |     public sealed record CManualInspectionImportedResult(string Path, DateTimeOffset SavedAt, string Origin); ⟦EOL⟧
+// 해설 L88: 타입의 구조/상속 선언입니다: public sealed record CManualInspectionMeasurement(string Key, ST_MANUAL_MEASUREMENT Measurement, double ReviewXmm, double StageYmm);
+L000088 |     public sealed record CManualInspectionMeasurement(string Key, ST_MANUAL_MEASUREMENT Measurement, double ReviewXmm, double StageYmm); ⟦EOL⟧
+// 해설 L89: 타입의 구조/상속 선언입니다: public static class CManualInspectionBackend
+L000089 |     public static class CManualInspectionBackend ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다.
+L000090 |     { ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(value))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(Encoding.UTF8.GetBytes(value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.UTF8.GetBytes(value)
+L000091 |         public static string Digest(string value) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(value))); ⟦EOL⟧
+// 해설 L92: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CManualInspectionBackend.AtomicText(string, string)
+L000092 |         public static void AtomicText(string path, string text) ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 AtomicText.
+L000093 |         { ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(path)!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var tmp=path+"."+Guid.NewGuid().ToString("N")+".tmp"; / 변수의 초기값을 지정합니다: tmp=path+"."+Guid.NewGuid().ToString("N")+".tmp"
+L000094 |             Directory.CreateDirectory(Path.GetDirectoryName(path)!); var tmp=path+"."+Guid.NewGuid().ToString("N")+".tmp"; ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(tmp,text,new UTF8Encoding(false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new UTF8Encoding(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Move(tmp,path,true) / 예외 처리 범위입니다: try
+L000095 |             try { File.WriteAllText(tmp,text,new UTF8Encoding(false)); File.Move(tmp,path,true); } ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(tmp) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Delete(tmp) / 종료 정리 구간입니다: finally / 조건에 따라 분기합니다: if (File.Exists(tmp))
+L000096 |             finally { if(File.Exists(tmp)) File.Delete(tmp); } ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 AtomicText.
+L000097 |         } ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다.
+L000098 |     } ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다.
+L000099 | } ⟦EOL⟧
+// 해설 L100: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review
+L000100 | namespace Drilling.Common.Review ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다.
+L000101 | { ⟦EOL⟧
+// 해설 L102: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_RESULT_CATALOG_ITEM(string FilePath,string FileName,string Source,string ResultType,
+L000102 |     public sealed record ST_REVIEW_RESULT_CATALOG_ITEM(string FilePath,string FileName,string Source,string ResultType, ⟦EOL⟧
+// 해설 L103: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000103 |         string RecipeId,DateTimeOffset SavedAt,string ResultStatus,string GlassId,string RunType,string Method,int? TotalCount,string ResultMessage); ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다.
+L000104 | } ⟦EOL⟧
+// 해설 L105: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup
+L000105 | namespace Drilling.UI.Popup ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다.
+L000106 | { ⟦EOL⟧
+// 해설 L107: 타입의 구조/상속 선언입니다: public static class CRecipeConfirmDialog
+L000107 |     public static class CRecipeConfirmDialog ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Unexpected real UI popup in isolated test: "+title) / 예외를 발생/전달합니다: throw new InvalidOperationException("Unexpected real UI popup in isolated test: "+title)
+L000108 |     { public static void ShowWarning(string title,string text) => throw new InvalidOperationException("Unexpected real UI popup in isolated test: "+title); } ⟦EOL⟧
+// 해설 L109: 구문 블록 경계입니다.
+L000109 | } ⟦EOL⟧

@@ -1,0 +1,206 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/InitRecoveryCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000003 | internal static partial class Program ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000005 |     private static void RunInitRecoveryChecks() ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000006 |     { ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace Large(Drilling.Common.Review.ManualInspection.ManualInspectionFieldEvaluator?)
+L000007 |         static CManualInspectionWorkspace Large(ManualInspectionFieldEvaluator? field=null) ⟦EOL⟧
+// 해설 L8: 값을 대상에 대입합니다: [Key(1)]=new(400,-700) / 값을 대상에 대입합니다: [Key(2,2,2)]=new(250,-900) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([Point(1),Point(2,cell:2,head:2)],new(){[Key(1)]=new(400,-700),[Key(2,2,2)]=new(250,-900)},field??InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,cell:2,head:2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[Key(1)]=new(400,-700),[Key(2,2,2)]=new(250,-900)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(400,-700) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2,2,2) / 함수·델리게이트 또는 객
+L000008 |             => Workspace([Point(1),Point(2,cell:2,head:2)],new(){[Key(1)]=new(400,-700),[Key(2,2,2)]=new(250,-900)},field??InsideField); ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_scoped_large_legacy_keep_is_not_a_new_total_or_field_request",()=> { var checkedKeys=new List<string>();var w=Large((p,f,_)=>{checkedKeys.Add(p.Key);return new(p.CellNo==1&&f==ST_MANUAL_OFFSET.Zero,"…
+L000009 |         Check("init_recovery_scoped_large_legacy_keep_is_not_a_new_total_or_field_request",()=> ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000010 |         { ⟦EOL⟧
+// 해설 L11: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Large((p,f,_)=>{checkedKeys.Add(p.Key);return new(p.CellNo==1&&f==ST_MANUAL_OFFSET.Zero,"unchanged legacy field");}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: checkedKeys.Add(p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(p.CellNo==1&&f==ST_MANUAL_OFFSET.Zero,"unchanged legacy field") / 지역 변수를 선언합니다: var checkedKeys=new List<string>(); / 지역 변수를 선언합니다: var w=Large((p,f,_)=>{checkedKeys.Add(p.Key);return new(p.CellNo==1&&f==ST_MANUAL_OFFSET.Zero,"unchanged legacy field");}); / 호출자에게
+L000011 |             var checkedKeys=new List<string>();var w=Large((p,f,_)=>{checkedKeys.Add(p.Key);return new(p.CellNo==1&&f==ST_MANUAL_OFFSET.Zero,"unchanged legacy field");}); ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)],[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(v.Ok&&v.MaxTotalUm==0&&checkedKeys.SequenceEqual([Key(1)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: checkedKeys.SequenceEqual([Key(1)]) / 지역 변수를 선언합니다: var v=w.ValidateCandidate(false); / 변수의 초기값을 지정합니다: v=w.ValidateCandidate(false)
+L000012 |             w.InitializeMeasurementOffsets([Key(1)],[1]);var v=w.ValidateCandidate(false);True(v.Ok&&v.MaxTotalUm==0&&checkedKeys.SequenceEqual([Key(1)])); ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(write,"SCOPED-LARGE-INIT","synthetic reset") / 지역 변수를 선언합니다: var write=w.CreateApplySnapshot(false); / 변수의 초기값을 지정합니다: write=w.CreateApplySnapshot(false)
+L000013 |             var write=w.CreateApplySnapshot(false);w.CommitApplied(write,"SCOPED-LARGE-INIT","synthetic reset"); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],0,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(2,2,2)],250,-900) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2,2,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(1)).IsMeasurementOffsetInitialized&&!w.GetPoint(Key(2,2,2)).IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2,2,2))
+L000014 |             Offset(w.ActiveOffsets[Key(1)],0,0);Offset(w.ActiveOffsets[Key(2,2,2)],250,-900);True(w.GetPoint(Key(1)).IsMeasurementOffsetInitialized&&!w.GetPoint(Key(2,2,2)).IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: restored.RestoreSession(w.CaptureSession(),w.Context!,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(restored.ActiveOffsets[Key(2,2,2)]==w.ActiveOffsets[Key(2,2,2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2,2,2) / 지역 변수를 선언합니다: var restored=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: restored=new CManualInspectionWorkspace()
+L000015 |             var restored=new CManualInspectionWorkspace();restored.RestoreSession(w.CaptureSession(),w.Context!,w.Points,w.ActiveOffsets,InsideField);True(restored.ActiveOffsets[Key(2,2,2)]==w.ActiveOffsets[Key(2,2,2)]); ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000016 |         }); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_all_removes_large_delta_without_increasing_limits",()=> { var w=Large();w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"ALL-LARGE-INIT"); True(w.ActiveOffsets.Values.All…
+L000017 |         Check("init_recovery_all_removes_large_delta_without_increasing_limits",()=> ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000018 |         { ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"ALL-LARGE-INIT") / 지역 변수를 선언합니다: var w=Large(); / 변수의 초기값을 지정합니다: w=Large()
+L000019 |             var w=Large();w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"ALL-LARGE-INIT"); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveOffsets.Values.All(v=>v==ST_MANUAL_OFFSET.Zero)&&w.Points.All(p=>p.IsMeasurementOffsetInitialized)&&w.Limits==DefaultLimits) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveOffsets.Values.All(v=>v==ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.All(p=>p.IsMeasurementOffsetInitialized)
+L000020 |             True(w.ActiveOffsets.Values.All(v=>v==ST_MANUAL_OFFSET.Zero)&&w.Points.All(p=>p.IsMeasurementOffsetInitialized)&&w.Limits==DefaultLimits); ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000021 |         }); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_head_scope_includes_shared_shot_siblings_but_keeps_other_large_cells",()=> { var a=Point(1);var sibling=Point(1,head:2,beam:12);var other=Point(2,cell:2,head:2); var w=Workspace([a,sibling,other],new…
+L000022 |         Check("init_recovery_head_scope_includes_shared_shot_siblings_but_keeps_other_large_cells",()=> ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000023 |         { ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,head:2,beam:12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,cell:2,head:2) / 지역 변수를 선언합니다: var a=Point(1); / 지역 변수를 선언합니다: var sibling=Point(1,head:2,beam:12); / 지역 변수를 선언합니다: var other=Point(2,cell:2,head:2); / 변수의 초기값을 지정합니다: a=Point(1) / 변수의 초기값을 지정합니다: sibling=Point(1,head:2,beam:12) / 변수의 초기값을 지정합니다: other=Point(2,cell:2,head:2)
+L000024 |             var a=Point(1);var sibling=Point(1,head:2,beam:12);var other=Point(2,cell:2,head:2); ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: [a.Key]=new(400,700) / 값을 대상에 대입합니다: [sibling.Key]=new(400,700) / 값을 대상에 대입합니다: [other.Key]=new(250,900) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,sibling,other],new(){[a.Key]=new(400,700),[sibling.Key]=new(400,700),[other.Key]=new(250,900)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[a.Key]=new(400,700),[sibling.Key]=new(400,700),[other.Key]=new(250,900)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(400,700) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(250,900) / 지역 변수를 선언합니다: var w=Workspace([a,sibling,other],new(){[a.Key]=new(400,700),[sibling.Key]
+L000025 |             var w=Workspace([a,sibling,other],new(){[a.Key]=new(400,700),[sibling.Key]=new(400,700),[other.Key]=new(250,900)}); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([a.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"HEAD-SHARED-INIT")
+L000026 |             w.InitializeMeasurementOffsets([a.Key]);True(w.ValidateCandidate(false).Ok);Apply(w,"HEAD-SHARED-INIT"); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(a.Key).IsMeasurementOffsetInitialized&&w.GetPoint(sibling.Key).IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(a.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(sibling.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[other.Key],250,900)
+L000027 |             True(w.GetPoint(a.Key).IsMeasurementOffsetInitialized&&w.GetPoint(sibling.Key).IsMeasurementOffsetInitialized);Offset(w.ActiveOffsets[other.Key],250,900); ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000028 |         }); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_cancel_returns_original_candidate_raw_and_large_active_base",()=> { var w=Large();var candidate=w.BuildDirectCandidate([Key(1)]);var original=w.GetPoint(Key(1));w.InitializeMeasurementOffsets([Key(1)…
+L000029 |         Check("init_recovery_cancel_returns_original_candidate_raw_and_large_active_base",()=> ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)],[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CancelOffsetReplacement() / 지역 변수를 선언합니다: var w=Large(); / 지역 변수를 선언합니다: var candidate=w.BuildDirectCandidate([Key(1)]); / 지역 변수를 선언합
+L000031 |             var w=Large();var candidate=w.BuildDirectCandidate([Key(1)]);var original=w.GetPoint(Key(1));w.InitializeMeasurementOffsets([Key(1)],[1]);True(w.ValidateCandidate(false).Ok);w.CancelOffsetReplacement(); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.HasPendingOffsetEdit&&w.Candidate!.Rows.SequenceEqual(candidate.Rows)&&w.GetPoint(Key(1))==original) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Candidate!.Rows.SequenceEqual(candidate.Rows) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],400,-700)
+L000032 |             True(!w.HasPendingOffsetEdit&&w.Candidate!.Rows.SequenceEqual(candidate.Rows)&&w.GetPoint(Key(1))==original);Offset(w.ActiveOffsets[Key(1)],400,-700); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(move.Keys.SequenceEqual([Key(1)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: move.Keys.SequenceEqual([Key(1)]) / 지역 변수를 선언합니다: var move=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); / 변수의 초기값을 지정합니다: move=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)])
+L000033 |             var move=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]);True(move.Keys.SequenceEqual([Key(1)])); ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000034 |         }); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_target_field_failure_still_blocks_and_can_cancel",()=> { var w=Large((_,_,_)=>new(false,"protected target field"));w.InitializeMeasurementOffsets([Key(1)],[1]);True(!w.ValidateCandidate(false).Ok);Th…
+L000035 |         Check("init_recovery_target_field_failure_still_blocks_and_can_cancel",()=> ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000036 |         { ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large((_,_,_)=>new(false,"protected target field")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false,"protected target field") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)],[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.CreateApplySnapshot(false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Cance
+L000037 |             var w=Large((_,_,_)=>new(false,"protected target field"));w.InitializeMeasurementOffsets([Key(1)],[1]);True(!w.ValidateCandidate(false).Ok);Throws(()=>w.CreateApplySnapshot(false));w.CancelOffsetReplacement(); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.HasPendingOffsetEdit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],400,-700) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1)
+L000038 |             True(!w.HasPendingOffsetEdit);Offset(w.ActiveOffsets[Key(1)],400,-700); ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000039 |         }); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_normal_measurement_and_absolute_file_do_not_inherit_keep_exemption",()=> { var w=Workspace(values:new(){[Key(1)]=new(200,0)});w.SetLimits(DefaultLimits with{MaxDeltaUm=500});w.RecordMeasurement(Key(1…
+L000040 |         Check("init_recovery_normal_measurement_and_absolute_file_do_not_inherit_keep_exemption",()=> ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000041 |         { ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: [Key(1)]=new(200,0) / 값을 대상에 대입합니다: MaxDeltaUm=500 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace(values:new(){[Key(1)]=new(200,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[Key(1)]=new(200,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(200,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.SetLimits(DefaultLimits with{MaxDeltaUm=500}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1),Measurement(1,0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 지역 변수를 선
+L000042 |             var w=Workspace(values:new(){[Key(1)]=new(200,0)});w.SetLimits(DefaultLimits with{MaxDeltaUm=500});w.RecordMeasurement(Key(1),Measurement(1,0));w.BuildDirectCandidate([Key(1)]); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok&&w.Candidate!.Validation!.Errors.Any(e=>e.Contains("누적 총량"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Candidate!.Validation!.Errors.Any(e=>e.Contains("누적 총량")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.Contains("누적 총량")
+L000043 |             True(!w.ValidateCandidate(false).Ok&&w.Candidate!.Validation!.Errors.Any(e=>e.Contains("누적 총량"))); ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: w=Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildOffsetReplacementCandidate(w.ActiveOffsets,"absolute input not init",false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000044 |             w=Large();w.BuildOffsetReplacementCandidate(w.ActiveOffsets,"absolute input not init",false);True(!w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000045 |         }); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_keep_forgery_or_metadata_change_is_rejected",()=> { var w=Large();w.InitializeMeasurementOffsets([Key(1)],[1]);var session=w.CaptureSession();var keep=session.Candidate!.Rows.Single(r=>r.Key==Key(2,2…
+L000046 |         Check("init_recovery_keep_forgery_or_metadata_change_is_rejected",()=> ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000047 |         { ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)],[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate!.Rows.Single(r=>r.Key==Key(2,2,2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2,2,2) / 지역 변수를 선언합니다: var w=Large(); / 지역 변수를 선언합니다: var session=w.CaptureSession(); / 지역 변수를 선언합니다: var keep=session.Candidate!.Rows.Single(r=>r.Key==Key(2,2,2)); / 변수의 초기값을 지정합니다: w=Large() / 변수의 초기값을 지정합니다: session=w.CaptureSess
+L000048 |             var w=Large();w.InitializeMeasurementOffsets([Key(1)],[1]);var session=w.CaptureSession();var keep=session.Candidate!.Rows.Single(r=>r.Key==Key(2,2,2)); ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: Candidate=session.Candidate with{Rows=session.Candidate.Rows.Select(r=>r.Key==keep.Key?r with{Final=new(251,-900),Delta=new(1,0)}:r).ToArray()} / 값을 대상에 대입합니다: Rows=session.Candidate.Rows.Select(r=>r.Key==keep.Key?r with{Final=new(251,-900),Delta=new(1,0)}:r).ToArray() / 값을 대상에 대입합니다: Final=new(251,-900) / 값을 대상에 대입합니다: Delta=new(1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate.Rows.Select(r=>r.Key==keep.Key?r with{Final=new(251,-900),Delta=new(1,0)}:r).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate.Rows.Sel
+L000049 |             foreach(var bad in new[]{session with{Candidate=session.Candidate with{Rows=session.Candidate.Rows.Select(r=>r.Key==keep.Key?r with{Final=new(251,-900),Delta=new(1,0)}:r).ToArray()}}, ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: Candidate=session.Candidate with{Rows=session.Candidate.Rows.Select(r=>r.Key==Key(1)?r with{Final=new(1,0),Delta=new(-399,700)}:r).ToArray()} / 값을 대상에 대입합니다: Rows=session.Candidate.Rows.Select(r=>r.Key==Key(1)?r with{Final=new(1,0),Delta=new(-399,700)}:r).ToArray() / 값을 대상에 대입합니다: Final=new(1,0) / 값을 대상에 대입합니다: Delta=new(-399,700) / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate.Rows.Select(r=>r.Key==Key(1)?r with{Final=new(1,0),Delta=new(-399,700)}:r).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate.Rows.Select(r=
+L000050 |                 session with{Candidate=session.Candidate with{Rows=session.Candidate.Rows.Select(r=>r.Key==Key(1)?r with{Final=new(1,0),Delta=new(-399,700)}:r).ToArray()}}}) ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000051 |             { ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: rejected=!f.ValidateCandidate(false).Ok / 값을 대상에 대입합니다: rejected=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(bad,Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(rejected) / 지정 예외를 처리합니다: catch (InvalidOperationException) / 지역 변수를 선언합니다: var rejected=false; / 지역 변수를 선언합니다: var f=new CManualInspectionWorkspace(); / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: rejected=false / 변수
+L000052 |                 var rejected=false;try{var f=new CManualInspectionWorkspace();f.RestoreSession(bad,Initial,w.Points,w.ActiveOffsets,InsideField);rejected=!f.ValidateCandidate(false).Ok;}catch(InvalidOperationException){rejected=true;}True(rejected); ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000053 |             } ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: w=Workspace(values:new(){[Key(1)]=new(400,0)}) / 값을 대상에 대입합니다: [Key(1)]=new(400,0) / 값을 대상에 대입합니다: session=w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace(values:new(){[Key(1)]=new(400,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[Key(1)]=new(400,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(400,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000054 |             w=Workspace(values:new(){[Key(1)]=new(400,0)});w.InitializeMeasurementOffsets([Key(1)]);session=w.CaptureSession();var outside=w.GetPoint(Key(2)).OffsetKey; ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: Candidate=session.Candidate! with{InitializedOffsetKeys=session.Candidate!.InitializedOffsetKeys.Append(outside).ToArray()} / 값을 대상에 대입합니다: InitializedOffsetKeys=session.Candidate!.InitializedOffsetKeys.Append(outside).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate!.InitializedOffsetKeys.Append(outside).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Candidate!.InitializedOffsetKeys.Append(outside) / 지역 변수를 선언합니다: var altered=session with{Candidate=session.Candidate! with{InitializedOffsetKeys=session.Candidate!
+L000055 |             var altered=session with{Candidate=session.Candidate! with{InitializedOffsetKeys=session.Candidate!.InitializedOffsetKeys.Append(outside).ToArray()}}; ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: restored.RestoreSession(altered,Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!restored.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: restored.ValidateCandidate(false) / 지역 변수를 선언합니다: var restored=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: restored=new CManualInspectionWorkspace()
+L000056 |             var restored=new CManualInspectionWorkspace();restored.RestoreSession(altered,Initial,w.Points,w.ActiveOffsets,InsideField);True(!restored.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000057 |         }); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_commit_keeps_exact_or_file_rounded_legacy_precision_but_rejects_drift",()=> { foreach(var originalPrecision in new[]{true,false}) { var w=Workspace([Point(1),Point(2)],new(){[Key(1)]=new(400,0),[Key(…
+L000058 |         Check("init_recovery_commit_keeps_exact_or_file_rounded_legacy_precision_but_rejects_drift",()=> ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000059 |         { ⟦EOL⟧
+// 해설 L60: 컬렉션 요소를 순회합니다: foreach (var originalPrecision in new[]{true,false})
+L000060 |             foreach(var originalPrecision in new[]{true,false}) ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000061 |             { ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: [Key(1)]=new(400,0) / 값을 대상에 대입합니다: [Key(2)]=new(250.123456,-300.654321) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([Point(1),Point(2)],new(){[Key(1)]=new(400,0),[Key(2)]=new(250.123456,-300.654321)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[Key(1)]=new(400,0),[Key(2)]=new(250.123456,-300.654321)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(400,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(250.123456,-300
+L000062 |                 var w=Workspace([Point(1),Point(2)],new(){[Key(1)]=new(400,0),[Key(2)]=new(250.123456,-300.654321)}); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: write.ValuesByPointKey.ToDictionary(p=>p.Key,p=>p.Value) / 지역 변수를 선언합니다: var write=w.CreateApplySnapshot(false); / 지역 변수를 선언합니다: var actual=write.ValuesByPointKey.ToDictionary(p=>p.Key,p=>p.Value); / 변수의 초기값을 지정합니다: write=w.Crea
+L000063 |                 w.InitializeMeasurementOffsets([Key(1)]);True(w.ValidateCandidate(false).Ok);var write=w.CreateApplySnapshot(false);var actual=write.ValuesByPointKey.ToDictionary(p=>p.Key,p=>p.Value); ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: actual[Key(2)]=w.ActiveOffsets[Key(2)] / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(write,"PRECISION-INIT","synthetic writer",actual) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveOffsets[Key(2)]==actual[Key(2)]) / 조건에 따라 분기합니다: if (originalPrecision)
+L000064 |                 if(originalPrecision)actual[Key(2)]=w.ActiveOffsets[Key(2)];w.CommitApplied(write,"PRECISION-INIT","synthetic writer",actual);True(w.ActiveOffsets[Key(2)]==actual[Key(2)]); ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000065 |             } ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: values[Key(2,2,2)]=new(250.0001,-900) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: bad.InitializeMeasurementOffsets([Key(1)],[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(bad.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bad.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bad.CreateApplySnapshot(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.ValuesByPointKey.ToDictionary(p=>p.Key,p=>p.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2,2,2) / 함수·델리게이트 또는 객체 생성자를 호출합
+L000066 |             var bad=Large();bad.InitializeMeasurementOffsets([Key(1)],[1]);True(bad.ValidateCandidate(false).Ok);var snapshot=bad.CreateApplySnapshot(false);var values=snapshot.ValuesByPointKey.ToDictionary(p=>p.Key,p=>p.Value);values[Key(2,2,2)]=new(250.0001,-900); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>bad.CommitApplied(snapshot,"BAD-KEEP","tampered writer",values)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bad.CommitApplied(snapshot,"BAD-KEEP","tampered writer",values) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bad.AbortApply(snapshot) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(bad.HasPendingOffsetEdit) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(bad.ActiveOffsets[Key(2,2,2)],250,-900) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2,2,2)
+L000067 |             Throws(()=>bad.CommitApplied(snapshot,"BAD-KEEP","tampered writer",values));bad.AbortApply(snapshot);True(bad.HasPendingOffsetEdit);Offset(bad.ActiveOffsets[Key(2,2,2)],250,-900); ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000068 |         }); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_verified_loaded_large_revision_can_undo_redo_but_field_guard_stays",()=> { var fieldOk=true;var w=Large((_,_,_)=>new(fieldOk,"protected field"));w.InitializeMeasurementOffsets();True(w.ValidateCandid…
+L000069 |         Check("init_recovery_verified_loaded_large_revision_can_undo_redo_but_field_guard_stays",()=> ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000070 |         { ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large((_,_,_)=>new(fieldOk,"protected field")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(fieldOk,"protected field") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"INIT-UNDO-LARGE") / 지역 변수를 선언합니다: var fieldOk=true; / 지역 변수를 선언합니다: var w=Large((_,_,_)=>new(fieldOk,"protected field")); / 변수의 초기값을 지정합니다: fieldOk=true / 변수의 초기값을 지정합니다: w=Large((_,_,_
+L000071 |             var fieldOk=true;var w=Large((_,_,_)=>new(fieldOk,"protected field"));w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"INIT-UNDO-LARGE"); ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: fieldOk=false / 값을 대상에 대입합니다: fieldOk=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.CreateRestorePreviousSnapshot()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot()
+L000072 |             fieldOk=false;Throws(()=>w.CreateRestorePreviousSnapshot());fieldOk=true; ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(undo,"UNDO-LARGE","known actual baseline") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],400,-700) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 지역 변수를 선언합니다: var undo=w.CreateRestorePreviousSnapshot(); / 변수의 초기값을 지정합니다: undo=w.CreateRestorePreviousSnapshot()
+L000073 |             var undo=w.CreateRestorePreviousSnapshot();w.CommitRestored(undo,"UNDO-LARGE","known actual baseline");Offset(w.ActiveOffsets[Key(1)],400,-700); ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestoreNextSnapshot() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(redo,"REDO-INIT","known committed init") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.Points.All(p=>p.IsMeasurementOffsetInitialized)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.All(p=>p.IsMeasurementOffsetInitialized) / 지역 변수를 선언합니다: var redo=w.CreateRestoreNextSnapshot(); / 변수의 초기값을 지정합니다: redo=w.CreateRestoreNextSnapshot()
+L000074 |             var redo=w.CreateRestoreNextSnapshot();w.CommitRestored(redo,"REDO-INIT","known committed init");True(w.Points.All(p=>p.IsMeasurementOffsetInitialized)); ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000075 |         }); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_external_or_tampered_large_history_cannot_forge_trusted_revision",()=> { var w=Large();w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"INIT-PROOF");var session=w.Capture…
+L000076 |         Check("init_recovery_external_or_tampered_large_history_cannot_forge_trusted_revision",()=> ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000077 |         { ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"INIT-PROOF") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 지역 변수를 선언합니다: var w=Large(); / 지역 변수를 선언합니다: var session=w.CaptureSession(); / 변수의 초기값을 지정합니다: w=Large() / 변수의 초기값을 지정합니다: session=w.CaptureSession()
+L000078 |             var w=Large();w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"INIT-PROOF");var session=w.CaptureSession(); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.RestoreSession(session,w.Context!,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>fresh.CreateRestorePreviousSnapshot()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.CreateRestorePreviousSnapshot() / 지역 변수를 선언합니다: var fresh=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: fresh=new CManualInspectionWorkspace()
+L000079 |             var fresh=new CManualInspectionWorkspace();fresh.RestoreSession(session,w.Context!,w.Points,w.ActiveOffsets,InsideField);Throws(()=>fresh.CreateRestorePreviousSnapshot()); ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: ValuesByPointKey=first.ValuesByPointKey.ToDictionary(p=>p.Key,p=>new ST_MANUAL_OFFSET(p.Value.XUm+1,p.Value.YUm)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: first.ValuesByPointKey.ToDictionary(p=>p.Key,p=>new ST_MANUAL_OFFSET(p.Value.XUm+1,p.Value.YUm)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(p.Value.XUm+1,p.Value.YUm) / 지역 변수를 선언합니다: var first=session.Revisions[0]; / 지역 변수를 선언합니다: var altered=first with{ValuesByPointKey=first.ValuesByPointKey.ToDictionary(p=>p.Key,p=>new ST_MANUAL_OFFSET(p.Value.XUm+1,p.Value.YUm))}; / 변수의
+L000080 |             var first=session.Revisions[0];var altered=first with{ValuesByPointKey=first.ValuesByPointKey.ToDictionary(p=>p.Key,p=>new ST_MANUAL_OFFSET(p.Value.XUm+1,p.Value.YUm))}; ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: Revisions=session.Revisions.Select(r=>r.Id==first.Id?altered:r).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Revisions.Select(r=>r.Id==first.Id?altered:r).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Revisions.Select(r=>r.Id==first.Id?altered:r) / 조건에 따라 결과식을 선택합니다: r.Id==first.Id?altered:r / 지역 변수를 선언합니다: var forged=session with{Revisions=session.Revisions.Select(r=>r.Id==first.Id?altered:r).ToArray()}; / 변수의 초기값을 지정합니다: forged=session with{Revisions=session.Revisions.Select(r=>r.Id==first.Id?altered:r).ToArray()}
+L000081 |             var forged=session with{Revisions=session.Revisions.Select(r=>r.Id==first.Id?altered:r).ToArray()}; ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RestoreSession(forged,w.Context!,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.CreateRestorePreviousSnapshot()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot()
+L000082 |             w.RestoreSession(forged,w.Context!,w.Points,w.ActiveOffsets,InsideField);Throws(()=>w.CreateRestorePreviousSnapshot()); ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: [Key(1)]=new(250,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace(values:new(){[Key(1)]=new(250,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[Key(1)]=new(250,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(250,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ordinary.BuildOffsetReplacementCandidate(ordinary.ActiveOffsets,"arbitrary import",false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!ordinary.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ordinary.ValidateCandidate(false) / 지역 변수를 선언합니다: var ordinary=Workspace(values
+L000083 |             var ordinary=Workspace(values:new(){[Key(1)]=new(250,0)});ordinary.BuildOffsetReplacementCandidate(ordinary.ActiveOffsets,"arbitrary import",false);True(!ordinary.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000084 |         }); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_same_native_load_keeps_only_process_known_exact_history",()=> { var w=Large();w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"INIT-REFRESH");var session=w.CaptureSession…
+L000085 |         Check("init_recovery_same_native_load_keeps_only_process_known_exact_history",()=> ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000086 |         { ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"INIT-REFRESH") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 지역 변수를 선언합니다: var w=Large(); / 지역 변수를 선언합니다: var session=w.CaptureSession(); / 변수의 초기값을 지정합니다: w=Large() / 변수의 초기값을 지정합니다: session=w.CaptureSession()
+L000087 |             var w=Large();w.InitializeMeasurementOffsets();True(w.ValidateCandidate(false).Ok);Apply(w,"INIT-REFRESH");var session=w.CaptureSession(); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Load(w.Context!,w.Points,w.ActiveOffsets,DefaultLimits,InsideField,w.ActiveInitializedOffsetKeys.ToHashSet(StringComparer.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveInitializedOffsetKeys.ToHashSet(StringComparer.Ordinal)
+L000088 |             w.Load(w.Context!,w.Points,w.ActiveOffsets,DefaultLimits,InsideField,w.ActiveInitializedOffsetKeys.ToHashSet(StringComparer.Ordinal)); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RestoreSession(session,w.Context!,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(undo,"UNDO-REFRESH","same native values") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],400,-700) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 지역 변수를 선언합니다: var undo=w.CreateRestorePreviousSnapshot(); / 변수의 초기값을 지정합니다: undo=w.CreateRestorePreviousSnapshot()
+L000089 |             w.RestoreSession(session,w.Context!,w.Points,w.ActiveOffsets,InsideField);var undo=w.CreateRestorePreviousSnapshot();w.CommitRestored(undo,"UNDO-REFRESH","same native values");Offset(w.ActiveOffsets[Key(1)],400,-700); ⟦EOL⟧
+// 해설 L90: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000090 |             // Same revision text with different actual contents cannot retain history permission. ⟦EOL⟧
+// 해설 L91: 값을 대상에 대입합니다: actual[Key(1)]=new(1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.InitializeMeasurementOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(f,"INIT-CHANGED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.ActiveOffsets.ToDictionary(p=>p.Key,p=>p.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,0) / 지역 변수를 선언합니다: var f=Large(
+L000091 |             var f=Large();f.InitializeMeasurementOffsets();True(f.ValidateCandidate(false).Ok);Apply(f,"INIT-CHANGED");var captured=f.CaptureSession();var actual=f.ActiveOffsets.ToDictionary(p=>p.Key,p=>p.Value);actual[Key(1)]=new(1,0); ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=false / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Points.Select(p=>p.Key==Key(1)?p with{IsMeasurementOffsetInitialized=false}:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Points.Select(p=>p.Key==Key(1)?p with{IsMeasurementOffsetInitialized=false}:p) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 조건에 따라 결과식을 선택합니다: p.Key==Key(1)?p with{IsMeasurementOffsetInitialized=false}:p / 지역 변수를 선언합니다: var actualPoints=f.Points.Select(p=>p.Key==Key(1)?p with{IsMeasurementOffsetInitialized=false}:p).ToArray(); / 변수의 초기값을 지정합니다
+L000092 |             var actualPoints=f.Points.Select(p=>p.Key==Key(1)?p with{IsMeasurementOffsetInitialized=false}:p).ToArray(); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Load(f.Context!,actualPoints,actual,DefaultLimits,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>f.RestoreSession(captured,f.Context!,actualPoints,actual,InsideField)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(captured,f.Context!,actualPoints,actual,InsideField)
+L000093 |             f.Load(f.Context!,actualPoints,actual,DefaultLimits,InsideField);Throws(()=>f.RestoreSession(captured,f.Context!,actualPoints,actual,InsideField)); ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000094 |         }); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("init_recovery_limit_edit_revalidates_current_absolute_draft_but_never_a_stale_measurement_candidate",()=> { var w=Large();w.InitializeMeasurementOffsets([Key(1)],[1]);True(w.ValidateCandidate(false).Ok);w.SetLimit…
+L000095 |         Check("init_recovery_limit_edit_revalidates_current_absolute_draft_but_never_a_stale_measurement_candidate",()=> ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000096 |         { ⟦EOL⟧
+// 해설 L97: 값을 대상에 대입합니다: MaxTotalUm=50 / 값을 대상에 대입합니다: MaxDeltaUm=1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Large() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)],[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.SetLimits(DefaultLimits with{MaxTotalUm=50,MaxDeltaUm=1}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.Candidate!.Validation is null&&w.ValidateCandidate(false).Ok) / 지역 변수를 선언합니다: var w=Large(
+L000097 |             var w=Large();w.InitializeMeasurementOffsets([Key(1)],[1]);True(w.ValidateCandidate(false).Ok);w.SetLimits(DefaultLimits with{MaxTotalUm=50,MaxDeltaUm=1});True(w.Candidate!.Validation is null&&w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: MaxTotalUm=50 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ordinary.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ordinary.SetLimits(DefaultLimits with{MaxTotalUm=50}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!ordinary.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ordinary.ValidateCandidate(false) / 지역 변수를 선언합니다: var ordinary=Workspace(); / 변수의 초기값을 지정합니다: ordinary=Workspace()
+L000098 |             var ordinary=Workspace();ordinary.BuildDirectCandidate([Key(1)]);ordinary.SetLimits(DefaultLimits with{MaxTotalUm=50});True(!ordinary.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · void Program.RunInitRecoveryChecks()
+L000099 |         }); ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 RunInitRecoveryChecks.
+L000100 |     } ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다.
+L000101 | } ⟦EOL⟧

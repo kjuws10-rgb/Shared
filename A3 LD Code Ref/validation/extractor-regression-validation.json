@@ -1,8 +1,9 @@
 {
+  "schemaVersion": "a3-extractor-self-test/1",
+  "generatorVersion": "12.02.0",
   "passed": true,
-  "tests": 18,
-  "scope": "Fresh-Shared-byte-identical copied Roslyn SymbolExtractor synthetic self-test only; source App/AeroScript/vendor binaries not built, executed or loaded.",
-  "toolCopyEvidence": "tool-copy-inputs.json",
-  "outputLog": "extractor-regression.log",
-  "toolProgramSha256": "6ce9c904a23779bda315d5080dd01f1187d0e2f8cef75b38660a2317697fa56e"
+  "exitCode": 0,
+  "passedAssertions": 29,
+  "elapsedSeconds": 5.2,
+  "scope": "Synthetic metadata-only fixtures; no equipment source execution or vendor assemblies."
 }

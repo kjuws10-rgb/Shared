@@ -1,0 +1,180 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000001 | using Drilling.Common.Review; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000003 | internal static partial class Program ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000005 |     private static void RunHardeningChecks() ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000006 |     { ⟦EOL⟧
+// 해설 L7: 값을 대상에 대입합니다: SavedAt = Start / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_run_cutoff_exact_time_is_inclusive", () => True(Merge(File("at-cutoff.csv", Row() with { SavedAt = Start })).Rows.Count == 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File("at-cutoff.csv", Row() with { SavedAt = Start })).Rows.Count == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("at-cutoff.csv", Row() with { SavedAt = Start })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("at-cutoff.csv", Row() with { SavedAt = Start }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row()
+L000007 |         Check("hardening_run_cutoff_exact_time_is_inclusive", () => True(Merge(File("at-cutoff.csv", Row() with { SavedAt = Start })).Rows.Count == 1)); ⟦EOL⟧
+// 해설 L8: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_one_tick_before_cutoff_cannot_enter_through_later_file", () => True(Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5))).Rows.Keys.Single().Contains("B11") && Mer…
+L000008 |         Check("hardening_one_tick_before_cutoff_cannot_enter_through_later_file", () => ⟦EOL⟧
+// 해설 L9: 값을 대상에 대입합니다: SavedAt = Start.AddTicks(-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5))).Rows.Keys.Single().Contains("B11") && Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, mi… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5))).Rows.Keys.Single().Contains("B11") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("later-file.csv", Row() with { SavedAt = Start.A
+L000009 |             True(Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5))).Rows.Keys.Single().Contains("B11") ⟦EOL⟧
+// 해설 L10: 값을 대상에 대입합니다: SavedAt = Start.AddTicks(-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Start.AddTicks(-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2, minute: 5)
+L000010 |                 && Merge(File("later-file.csv", Row() with { SavedAt = Start.AddTicks(-1) }, Row(2, minute: 5))).RejectedRowCount == 1)); ⟦EOL⟧
+// 해설 L11: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_row_timestamp_decides_across_newer_file_save", () => { var olderRowLaterFile = File("newer-file.csv", Row() with { ErrorX = .100 }, Row(2, minute: 8)); var latestRowEarlierFile = File("latest-observation…
+L000011 |         Check("hardening_row_timestamp_decides_across_newer_file_save", () => ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000012 |         { ⟦EOL⟧
+// 해설 L13: 값을 대상에 대입합니다: ErrorX = .100 / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("newer-file.csv", Row() with { ErrorX = .100 }, Row(2, minute: 8)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2, minute: 8) / 지역 변수를 선언합니다: var olderRowLaterFile = File("newer-file.csv", Row() with { ErrorX = .100 }, Row(2, minute: 8)); / 변수의 초기값을 지정합니다: olderRowLaterFile = File("newer-file.csv", Row() with { ErrorX = .100 }, Row(2, minute: 8))
+L000013 |             var olderRowLaterFile = File("newer-file.csv", Row() with { ErrorX = .100 }, Row(2, minute: 8)); ⟦EOL⟧
+// 해설 L14: 값을 대상에 대입합니다: ErrorX = .006 / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("latest-observation.csv", Row(minute: 6) with { ErrorX = .006 }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: 6) / 지역 변수를 선언합니다: var latestRowEarlierFile = File("latest-observation.csv", Row(minute: 6) with { ErrorX = .006 }); / 변수의 초기값을 지정합니다: latestRowEarlierFile = File("latest-observation.csv", Row(minute: 6) with { ErrorX = .006 })
+L000014 |             var latestRowEarlierFile = File("latest-observation.csv", Row(minute: 6) with { ErrorX = .006 }); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(olderRowLaterFile, latestRowEarlierFile) / 지역 변수를 선언합니다: var merged = Merge(olderRowLaterFile, latestRowEarlierFile); / 변수의 초기값을 지정합니다: merged = Merge(olderRowLaterFile, latestRowEarlierFile)
+L000015 |             var merged = Merge(olderRowLaterFile, latestRowEarlierFile); ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(merged.Rows[CManualInspectionResultProjection.RowKey(1, CReviewShotNameFormatter.ToMatrixName(1, 20), 11)].Row.ErrorX == .006) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.RowKey(1, CReviewShotNameFormatter.ToMatrixName(1, 20), 11) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(1, 20)
+L000016 |             True(merged.Rows[CManualInspectionResultProjection.RowKey(1, CReviewShotNameFormatter.ToMatrixName(1, 20), 11)].Row.ErrorX == .006); ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000017 |         }); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_file_order_permutations_produce_identical_current_observation", () => { var files = new[] { File("rough.csv", Row()), File("fine.csv", Row(minute: 2)), File("auto.csv", Row(2, minute: 3)) }; var expected…
+L000018 |         Check("hardening_file_order_permutations_produce_identical_current_observation", () => ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000019 |         { ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: File("rough.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("fine.csv", Row(minute: 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("auto.csv", Row(2, minute: 3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2, minute: 3) / 지역 변수를 선언합니다: var files = new[] { File("rough.csv", Row()), File("fine.csv", Row(minute: 2)), File("auto.csv", Row(2, minute: 3)) }; / 변수의 초기값을 지정합니다: files = new[] { File("rough.csv", Row()), File("fine.csv", Row(minute: 2)), File("
+L000020 |             var files = new[] { File("rough.csv", Row()), File("fine.csv", Row(minute: 2)), File("auto.csv", Row(2, minute: 3)) }; ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(files).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(files).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(files).Rows.OrderBy(p => p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(files) / 지역 변수를 선언합니다: var expected = Merge(files).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)).ToArray(); / 변수의 초기값을 지정합니다: expected = Merge(files).Rows.OrderB
+L000021 |             var expected = Merge(files).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)).ToArray(); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: files.Reverse().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: files.Reverse() / 컬렉션 요소를 순회합니다: foreach (var permutation in new[] { files.Reverse().ToArray(), new[] { files[1], files[2], files[0] }, new[] { files[2], files[0], files[1] } })
+L000022 |             foreach (var permutation in new[] { files.Reverse().ToArray(), new[] { files[1], files[2], files[0] }, new[] { files[2], files[0], files[1] } }) ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(permutation).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)).SequenceEqual(expected)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(permutation).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)).SequenceEqual(expected) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(permutation).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(permutation).Rows.OrderBy(p => p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(permu
+L000023 |                 True(Merge(permutation).Rows.OrderBy(p => p.Key).Select(p => (p.Key, p.Value.Row, p.Value.FilePath)).SequenceEqual(expected)); ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000024 |         }); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_duplicate_beam_fallback_rejects_file_atomically", () => { var result = Merge(File("duplicate-fallback.csv", Row(beam: 0), Row(beam: 11), Row(2))); True(result.RejectedFileCount == 1 && result.Rows.Count …
+L000025 |         Check("hardening_duplicate_beam_fallback_rejects_file_atomically", () => ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000026 |         { ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("duplicate-fallback.csv", Row(beam: 0), Row(beam: 11), Row(2))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("duplicate-fallback.csv", Row(beam: 0), Row(beam: 11), Row(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(beam: 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(beam: 11) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2) / 지역 변수를 선언합니다: var result = Merge(File("duplicate-fallback.csv", Row(beam: 0), Row(beam: 11), Row(2))); / 변수의 초기값을 지정합니다: result = Merge(File("duplicate-fallback.csv", Row(beam: 0), Row(beam: 11), Row(2)))
+L000027 |             var result = Merge(File("duplicate-fallback.csv", Row(beam: 0), Row(beam: 11), Row(2))); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.RejectedFileCount == 1 && result.Rows.Count == 0)
+L000028 |             True(result.RejectedFileCount == 1 && result.Rows.Count == 0); ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000029 |         }); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_previous_product_rows_never_join_current_cell_even_at_newest_time", () => { var result = Merge(File("previous-product.csv", Row(minute: 10)) with { GlassId = "GLASS-2" }, File("current-product.csv", Row(…
+L000030 |         Check("hardening_previous_product_rows_never_join_current_cell_even_at_newest_time", () => ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000031 |         { ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: GlassId = "GLASS-2" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("previous-product.csv", Row(minute: 10)) with { GlassId = "GLASS-2" }, File("current-product.csv", Row())) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("previous-product.csv", Row(minute: 10)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: 10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("current-product.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 지역 변수를 선언합니다: var result = Merge(File("previous-product.csv", Row(minute: 10)) with { GlassId = "GLASS-2" }, File("current-product.csv", R
+L000032 |             var result = Merge(File("previous-product.csv", Row(minute: 10)) with { GlassId = "GLASS-2" }, File("current-product.csv", Row())); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.RejectedFileCount == 1 && result.Rows.Values.Single().FilePath == "current-product.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Rows.Values.Single()
+L000033 |             True(result.RejectedFileCount == 1 && result.Rows.Values.Single().FilePath == "current-product.csv"); ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000034 |         }); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_row_from_other_recipe_cannot_shadow_earlier_valid_row", () => { var result = Merge(File("bad-recipe.csv", Row(minute: 10) with { RecipeId = "OTHER" }), File("valid.csv", Row())); True(result.Rows.Values.…
+L000035 |         Check("hardening_row_from_other_recipe_cannot_shadow_earlier_valid_row", () => ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000036 |         { ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: RecipeId = "OTHER" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("bad-recipe.csv", Row(minute: 10) with { RecipeId = "OTHER" }), File("valid.csv", Row())) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("bad-recipe.csv", Row(minute: 10) with { RecipeId = "OTHER" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: 10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("valid.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 지역 변수를 선언합니다: var result = Merge(File("bad-recipe.csv", Row(minute: 10) with { RecipeId = "OTHER" }), File("valid.csv", Row())); / 변수의 초기값을 지정합니
+L000037 |             var result = Merge(File("bad-recipe.csv", Row(minute: 10) with { RecipeId = "OTHER" }), File("valid.csv", Row())); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Rows.Values.Single().FilePath == "valid.csv" && result.RejectedRowCount == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Rows.Values.Single()
+L000038 |             True(result.Rows.Values.Single().FilePath == "valid.csv" && result.RejectedRowCount == 1); ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000039 |         }); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_recipe_and_glass_case_are_identity_insensitive", () => { var result = Merge(File("same-case.csv", Row() with { RecipeId = "r" }) with { RecipeId = "r", GlassId = "glass-1" }); True(result.Rows.Count == 1…
+L000040 |         Check("hardening_recipe_and_glass_case_are_identity_insensitive", () => ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000041 |         { ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: RecipeId = "r" / 값을 대상에 대입합니다: GlassId = "glass-1" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("same-case.csv", Row() with { RecipeId = "r" }) with { RecipeId = "r", GlassId = "glass-1" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("same-case.csv", Row() with { RecipeId = "r" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 지역 변수를 선언합니다: var result = Merge(File("same-case.csv", Row() with { RecipeId = "r" }) with { RecipeId = "r", GlassId = "glass-1" }); / 변수의 초기값을 지정합니다: result = Merge(File("same-case.csv", Row() with { RecipeId = "r" }) wit
+L000042 |             var result = Merge(File("same-case.csv", Row() with { RecipeId = "r" }) with { RecipeId = "r", GlassId = "glass-1" }); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Rows.Count == 1)
+L000043 |             True(result.Rows.Count == 1); ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000044 |         }); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_invalid_current_shift_disables_entire_automatic_projection", () => { foreach (var invalid in new[] { double.NaN, double.PositiveInfinity, double.NegativeInfinity }) True(CManualInspectionResultProjection…
+L000045 |         Check("hardening_invalid_current_shift_disables_entire_automatic_projection", () => ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 컬렉션 요소를 순회합니다: foreach (var invalid in new[] { double.NaN, double.PositiveInfinity, double.NegativeInfinity })
+L000047 |             foreach (var invalid in new[] { double.NaN, double.PositiveInfinity, double.NegativeInfinity }) ⟦EOL⟧
+// 해설 L48: 값을 대상에 대입합니다: ShiftYmm = invalid / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(CManualInspectionResultProjection.Merge(Frame with { ShiftYmm = invalid }, [new(File("f.csv", Row()), "FINE")], [Target()]).Rows.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame with { ShiftYmm = invalid }, [new(File("f.csv", Row()), "FINE")], [Target()]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("f.csv", Row()), "FINE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("f.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Ta
+L000048 |                 True(CManualInspectionResultProjection.Merge(Frame with { ShiftYmm = invalid }, [new(File("f.csv", Row()), "FINE")], [Target()]).Rows.Count == 0); ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000049 |         }); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_unknown_current_product_names_disable_automatic_projection", () => { foreach (var unknown in new[] { "", " ", "UNKNOWN", " none ", "-", "Unlinked" }) True(CManualInspectionResultProjection.Merge(Frame wi…
+L000050 |         Check("hardening_unknown_current_product_names_disable_automatic_projection", () => ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 컬렉션 요소를 순회합니다: foreach (var unknown in new[] { "", " ", "UNKNOWN", " none ", "-", "Unlinked" })
+L000052 |             foreach (var unknown in new[] { "", " ", "UNKNOWN", " none ", "-", "Unlinked" }) ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: GlassId = unknown / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(CManualInspectionResultProjection.Merge(Frame with { GlassId = unknown }, [new(File("f.csv", Row()), "FINE")], [Target()]).Rows.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame with { GlassId = unknown }, [new(File("f.csv", Row()), "FINE")], [Target()]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("f.csv", Row()), "FINE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("f.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Targe
+L000053 |                 True(CManualInspectionResultProjection.Merge(Frame with { GlassId = unknown }, [new(File("f.csv", Row()), "FINE")], [Target()]).Rows.Count == 0); ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000054 |         }); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_same_coordinates_do_not_cross_cell_or_beam_identity", () => { var onlyOneTarget = new[] { Target() }; foreach (var mismatch in new[] { Row(cell: 2), Row(beam: 1) }) True(CManualInspectionResultProjection…
+L000055 |         Check("hardening_same_coordinates_do_not_cross_cell_or_beam_identity", () => ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000056 |         { ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: Target() / 지역 변수를 선언합니다: var onlyOneTarget = new[] { Target() }; / 변수의 초기값을 지정합니다: onlyOneTarget = new[] { Target() }
+L000057 |             var onlyOneTarget = new[] { Target() }; ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(cell: 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(beam: 1) / 컬렉션 요소를 순회합니다: foreach (var mismatch in new[] { Row(cell: 2), Row(beam: 1) })
+L000058 |             foreach (var mismatch in new[] { Row(cell: 2), Row(beam: 1) }) ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(CManualInspectionResultProjection.Merge(Frame, [new(File("foreign-slot.csv", mismatch), "AUTO")], onlyOneTarget).Rows.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame, [new(File("foreign-slot.csv", mismatch), "AUTO")], onlyOneTarget) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("foreign-slot.csv", mismatch), "AUTO") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("foreign-slot.csv", mismatch)
+L000059 |                 True(CManualInspectionResultProjection.Merge(Frame, [new(File("foreign-slot.csv", mismatch), "AUTO")], onlyOneTarget).Rows.Count == 0); ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000060 |         }); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_geometry_just_outside_tolerance_is_excluded", () => True(Merge(File("geometry.csv", Row() with { DesignX = 1.0000011 })).Rows.Count == 0))
+L000061 |         Check("hardening_geometry_just_outside_tolerance_is_excluded", () => ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: DesignX = 1.0000011 / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File("geometry.csv", Row() with { DesignX = 1.0000011 })).Rows.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("geometry.csv", Row() with { DesignX = 1.0000011 })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("geometry.csv", Row() with { DesignX = 1.0000011 }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row()
+L000062 |             True(Merge(File("geometry.csv", Row() with { DesignX = 1.0000011 })).Rows.Count == 0)); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_newest_invalid_numeric_cannot_erase_old_valid_observation", () => { var result = Merge(File("old-valid.csv", Row()), File("new-invalid.csv", Row(minute: 4) with { ErrorY = double.NaN })); True(result.Row…
+L000063 |         Check("hardening_newest_invalid_numeric_cannot_erase_old_valid_observation", () => ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: ErrorY = double.NaN / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("old-valid.csv", Row()), File("new-invalid.csv", Row(minute: 4) with { ErrorY = double.NaN })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("old-valid.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("new-invalid.csv", Row(minute: 4) with { ErrorY = double.NaN }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: 4) / 지역 변수를 선언합니다: var result = Merge(File("old-valid.csv", Row()), File("new-invalid.csv", Row(minute: 4) with { ErrorY = double.NaN }));
+L000065 |             var result = Merge(File("old-valid.csv", Row()), File("new-invalid.csv", Row(minute: 4) with { ErrorY = double.NaN })); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Rows.Values.Single().FilePath == "old-valid.csv" && result.RejectedRowCount == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Rows.Values.Single()
+L000066 |             True(result.Rows.Values.Single().FilePath == "old-valid.csv" && result.RejectedRowCount == 1); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_error_remains_error_when_numeric_payload_is_zero", () => { var result = Merge(File("prior-ok.csv", Row()), File("failed.csv", Row(source: "ERROR", judge: "ERROR", minute: 5) with { ErrorX = 0, ErrorY = 0…
+L000068 |         Check("hardening_error_remains_error_when_numeric_payload_is_zero", () => ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000069 |         { ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: ErrorX = 0 / 값을 대상에 대입합니다: ErrorY = 0 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File("prior-ok.csv", Row()), File("failed.csv", Row(source: "ERROR", judge: "ERROR", minute: 5) with { ErrorX = 0, ErrorY = 0 })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("prior-ok.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("failed.csv", Row(source: "ERROR", judge: "ERROR", minute: 5) with { ErrorX = 0, ErrorY = 0 }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: "ERROR", judge: "ERROR", minute: 5) / 지역 변수를 선언합니다: var resul
+L000070 |             var result = Merge(File("prior-ok.csv", Row()), File("failed.csv", Row(source: "ERROR", judge: "ERROR", minute: 5) with { ErrorX = 0, ErrorY = 0 })); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Rows.Values.Single().Row.Judge == "ERROR" && result.Rows.Values.Single().Row.ResultSource == "ERROR") / 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Rows.Values.Single()
+L000071 |             True(result.Rows.Values.Single().Row.Judge == "ERROR" && result.Rows.Values.Single().Row.ResultSource == "ERROR"); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_per_row_origin_and_file_provenance_survive_multimenu_merge", () => { var merged = CManualInspectionResultProjection.Merge(Frame, [new(File("rough.csv", Row()), "ROUGH"), new(File("fine.csv", Row(2)), "FI…
+L000073 |         Check("hardening_per_row_origin_and_file_provenance_survive_multimenu_merge", () => ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame, [new(File("rough.csv", Row()), "ROUGH"), new(File("fine.csv", Row(2)), "FINE"), new(File("auto.csv", Row(cell: 2)), "AUTO")], [Target(), Target(2), Target(1, 2)]) / 지역 변수를 선언합니다: var merged = CManualInspectionResultProjection.Merge(Frame, [new(File("rough.csv", Row()), "ROUGH"), new(File("fine.csv", Row(2)), "FINE"), new(File("auto.csv", Row(cell: 2)), "AUTO")], [Target(), Target(2), Target(1, 2)]); / 변수의 초기값을 지정합니다: merged = CManualInspectionResultProjection.Me
+L000075 |             var merged = CManualInspectionResultProjection.Merge(Frame, ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("rough.csv", Row()), "ROUGH") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("rough.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("fine.csv", Row(2)), "FINE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("fine.csv", Row(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("auto.csv", Row(cell: 2)), "AUTO") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("auto.csv", Row(cell: 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row(cell: 2)
+L000076 |                 [new(File("rough.csv", Row()), "ROUGH"), new(File("fine.csv", Row(2)), "FINE"), new(File("auto.csv", Row(cell: 2)), "AUTO")], ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Target() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Target(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Target(1, 2)
+L000077 |                 [Target(), Target(2), Target(1, 2)]); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(merged.Rows.Values.Select(p => (p.FilePath, p.Origin)).ToHashSet().SetEquals(new[] { ("rough.csv", "ROUGH"), ("fine.csv", "FINE"), ("auto.csv", "AUTO") })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.Rows.Values.Select(p => (p.FilePath, p.Origin)).ToHashSet().SetEquals(new[] { ("rough.csv", "ROUGH"), ("fine.csv", "FINE"), ("auto.csv", "AUTO") }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.Rows.Values.Select(p => (p.FilePath, p.Origin)).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: merged.Rows.Values.Select(p => (p.FilePath,
+L000078 |             True(merged.Rows.Values.Select(p => (p.FilePath, p.Origin)).ToHashSet().SetEquals(new[] { ("rough.csv", "ROUGH"), ("fine.csv", "FINE"), ("auto.csv", "AUTO") })); ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000079 |         }); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("hardening_ambiguous_current_target_identity_fails_closed", () => { var rejected = false; try { CManualInspectionResultProjection.Merge(Frame, [new(File("f.csv", Row()), "FINE")], [Target(), Target()]); } catch (Ar…
+L000080 |         Check("hardening_ambiguous_current_target_identity_fails_closed", () => ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000081 |         { ⟦EOL⟧
+// 해설 L82: 지역 변수를 선언합니다: var rejected = false; / 변수의 초기값을 지정합니다: rejected = false
+L000082 |             var rejected = false; ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame, [new(File("f.csv", Row()), "FINE")], [Target(), Target()]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(File("f.csv", Row()), "FINE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File("f.csv", Row()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Row() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Target() / 예외 처리 범위입니다: try
+L000083 |             try { CManualInspectionResultProjection.Merge(Frame, [new(File("f.csv", Row()), "FINE")], [Target(), Target()]); } ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: rejected = true / 지정 예외를 처리합니다: catch (ArgumentException)
+L000084 |             catch (ArgumentException) { rejected = true; } ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(rejected)
+L000085 |             True(rejected); ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · void Program.RunHardeningChecks()
+L000086 |         }); ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 RunHardeningChecks.
+L000087 |     } ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다.
+L000088 | } ⟦EOL⟧

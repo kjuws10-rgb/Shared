@@ -1,0 +1,283 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000001 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000002 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000003 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.File.ReviewOffset;
+L000004 | using Drilling.File.ReviewOffset; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000006 | internal static partial class Program ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000008 |     private static async Task RunHardeningCases() ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 비동기 완료를 기다립니다: await CheckAsync("load_and_all_save_paths_return_actual_file_sha_and_precision", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1.234567, -2.345678)); var b = await f.Store.LoadLatest("QA"); True(a.Conte / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("load_and_all_save_paths_return_actual_file_sha_and_precision", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1.234567, -2.345678)); var b = await f.Store.LoadLatest("QA"); True(a.C…
+L000010 |         await CheckAsync("load_and_all_save_paths_return_actual_file_sha_and_precision", async () => ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000011 |         { ⟦EOL⟧
+// 해설 L12: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(1.234567, -2.345678)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(1.234567, -2.345678)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1.234567, -2.345678) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var a = await f.Store.SaveNew("QA", Rows(1.234567, -2.345678)); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: a = await f.Store.SaveNew("QA", Rows(1.234567, -2.345678))
+L000012 |             var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1.234567, -2.345678)); ⟦EOL⟧
+// 해설 L13: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 지역 변수를 선언합니다: var b = await f.Store.LoadLatest("QA"); / 변수의 초기값을 지정합니다: b = await f.Store.LoadLatest("QA")
+L000013 |             var b = await f.Store.LoadLatest("QA"); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(a.ContentSha256 == Hash(a.FilePath) && b.ContentSha256 == a.ContentSha256) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Hash(a.FilePath)
+L000014 |             True(a.ContentSha256 == Hash(a.FilePath) && b.ContentSha256 == a.ContentSha256); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(a.Rows[0].ReviewOffsetX, b.Rows[0].ReviewOffsetX, 1e-12)
+L000015 |             Near(a.Rows[0].ReviewOffsetX, b.Rows[0].ReviewOffsetX, 1e-12); ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await f.Store.SaveNewFromSource("QA", Rows(2.456789, -.123456), Source(f.Root, "precision"), false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource("QA", Rows(2.456789, -.123456), Source(f.Root, "precision"), false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2.456789, -.123456) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "precision") / 지역 변수를 선언합니다: var c = await f.Store.SaveNewFromSource("QA", Rows(2.456789, -.123456), Source(f.Root, "precision"), false); / 변수의 초기값을 지정합니다: c = await f.Store.SaveNewFromSource("QA", Rows(2
+L000016 |             var c = await f.Store.SaveNewFromSource("QA", Rows(2.456789, -.123456), Source(f.Root, "precision"), false); ⟦EOL⟧
+// 해설 L17: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 지역 변수를 선언합니다: var d = await f.Store.LoadLatest("QA"); / 변수의 초기값을 지정합니다: d = await f.Store.LoadLatest("QA")
+L000017 |             var d = await f.Store.LoadLatest("QA"); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.ContentSha256 == Hash(c.FilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Hash(c.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Rows[0].ReviewOffsetX, d.Rows[0].ReviewOffsetX, 1e-12)
+L000018 |             True(c.ContentSha256 == Hash(c.FilePath)); Near(c.Rows[0].ReviewOffsetX, d.Rows[0].ReviewOffsetX, 1e-12); ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000019 |         }); ⟦EOL⟧
+// 해설 L20: 비동기 완료를 기다립니다: await CheckAsync("cas_same_path_replacement_rejects_stale_content_hash", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1, 1)); var original = Hash(a.FilePath); var text = File.ReadAllText(a.FilePath); v / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_same_path_replacement_rejects_stale_content_hash", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1, 1)); var original = Hash(a.FilePath); var text = File.ReadAllText(a.FilePath…
+L000020 |         await CheckAsync("cas_same_path_replacement_rejects_stale_content_hash", async () => ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000021 |         { ⟦EOL⟧
+// 해설 L22: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Hash(a.FilePath) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var a = await f.Store.SaveNew("QA", Rows(1, 1)); / 지역 변수를 선언합니다: var original = Hash(a.FilePath); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: a = await f.Store.SaveNew("QA", Rows(1, 1)) / 변수의 초기값을 지정합니다: original = Hash(a.FilePath)
+L000022 |             var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1, 1)); var original = Hash(a.FilePath); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(a.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.GetLastWriteTimeUtc(a.FilePath) / 지역 변수를 선언합니다: var text = File.ReadAllText(a.FilePath); / 지역 변수를 선언합니다: var time = File.GetLastWriteTimeUtc(a.FilePath); / 변수의 초기값을 지정합니다: text = File.ReadAllText(a.FilePath) / 변수의 초기값을 지정합니다: time = File.GetLastWriteTimeUtc(a.FilePath)
+L000023 |             var text = File.ReadAllText(a.FilePath); var time = File.GetLastWriteTimeUtc(a.FilePath); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(a.FilePath, text.Replace("0.001000", "0.009000"), new System.Text.UTF8Encoding(true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Replace("0.001000", "0.009000") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new System.Text.UTF8Encoding(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.SetLastWriteTimeUtc(a.FilePath, time)
+L000024 |             File.WriteAllText(a.FilePath, text.Replace("0.001000", "0.009000"), new System.Text.UTF8Encoding(true)); File.SetLastWriteTimeUtc(a.FilePath, time); ⟦EOL⟧
+// 해설 L25: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", a.FilePath, Rows(2, 2), Source(f.Root, "same-path"), expectedLatestContentSha256: original)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", a.FilePath, Rows(2, 2), Source(f.Root, "same-path"), expectedLatestContentSha256: original)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", a.FilePath, Rows(2, 2), Source(f.Root, "same-path"), expectedLatestContentSha256: original) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게
+L000025 |             await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", a.FilePath, Rows(2, 2), Source(f.Root, "same-path"), expectedLatestContentSha256: original)); ⟦EOL⟧
+// 해설 L26: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(a) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(a) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near((await f.Store.LoadLatest("QA")).Rows[0].ReviewOffsetX, .009) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA")
+L000026 |             True(ActiveCount(a) == 1); Near((await f.Store.LoadLatest("QA")).Rows[0].ReviewOffsetX, .009); ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000027 |         }); ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await CheckAsync("shared_store_instances_allow_only_one_compare_and_save", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(0, 0)); using var entered = new ManualResetEventSlim(); using var release = new M / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("shared_store_instances_allow_only_one_compare_and_save", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(0, 0)); using var entered = new ManualResetEventSlim(); using var release = n…
+L000028 |         await CheckAsync("shared_store_instances_allow_only_one_compare_and_save", async () => ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000029 |         { ⟦EOL⟧
+// 해설 L30: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(0, 0) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var a = await f.Store.SaveNew("QA", Rows(0, 0)); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: a = await f.Store.SaveNew("QA", Rows(0, 0))
+L000030 |             var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(0, 0)); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ManualResetEventSlim() / 정리할 자원을 선언합니다: using var entered = new ManualResetEventSlim(); / 정리할 자원을 선언합니다: using var release = new ManualResetEventSlim(); / 변수의 초기값을 지정합니다: entered = new ManualResetEventSlim() / 변수의 초기값을 지정합니다: release = new ManualResetEventSlim()
+L000031 |             using var entered = new ManualResetEventSlim(); using var release = new ManualResetEventSlim(); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => { entered.Set(); True(release.Wait(TimeSpan.FromSeconds(5))); return FixedTime; }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Set() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(release.Wait(TimeSpan.FromSeconds(5))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Wait(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 지역 변수를 선언합니다: var slow = new CReviewOffsetFile(Path.Combine(f.Root, "Con
+L000032 |             var slow = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => { entered.Set(); True(release.Wait(TimeSpan.FromSeconds(5))); return FixedTime; }); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 지역 변수를 선언합니다: var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime); / 변수의 초기값을 지정합니다: peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime)
+L000033 |             var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime); ⟦EOL⟧
+// 해설 L34: 비동기 완료를 기다립니다: await store.SaveNewIfUnchanged("QA", a.FilePath, Rows(value, value), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveNewIfUnchanged("QA", a.FilePath, Rows(value, value), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(value, value) / 지정 예외를 처리합니다: catch (InvalidOperationException) / 호출자에게 값 또는 제어를 반환합니다: return true; / 호출자에게 값 또는 제어를 반환합니다: return false; / 예외 처리 범위입니다: try
+L000034 |             async Task<bool> Write(CReviewOffsetFile store, string source, int value) { try { await store.SaveNewIfUnchanged("QA", a.FilePath, Rows(value, value), source); return true; } catch (InvalidOperationException) { return false; } } ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => Write(slow, Source(f.Root, "shared-slow"), 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(slow, Source(f.Root, "shared-slow"), 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "shared-slow") / 지역 변수를 선언합니다: var first = Task.Run(() => Write(slow, Source(f.Root, "shared-slow"), 1)); / 변수의 초기값을 지정합니다: first = Task.Run(() => Write(slow, Source(f.Root, "shared-slow"), 1))
+L000035 |             var first = Task.Run(() => Write(slow, Source(f.Root, "shared-slow"), 1)); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(entered.Wait(TimeSpan.FromSeconds(3))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Wait(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)
+L000036 |             True(entered.Wait(TimeSpan.FromSeconds(3))); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => Write(peer, Source(f.Root, "shared-peer"), 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(peer, Source(f.Root, "shared-peer"), 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "shared-peer") / 지역 변수를 선언합니다: var second = Task.Run(() => Write(peer, Source(f.Root, "shared-peer"), 2)); / 변수의 초기값을 지정합니다: second = Task.Run(() => Write(peer, Source(f.Root, "shared-peer"), 2))
+L000037 |             var second = Task.Run(() => Write(peer, Source(f.Root, "shared-peer"), 2)); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Task.Delay(100) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(100) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Set()
+L000038 |             await Task.Delay(100); release.Set(); ⟦EOL⟧
+// 해설 L39: 비동기 완료를 기다립니다: await Task.WhenAll(first, second) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(first, second) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Count(p => p) == 1 && ActiveCount(a) == 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: result.Count(p => p) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(a) / 지역 변수를 선언합니다: var result = await Task.WhenAll(first, second); / 변수의 초기값을 지정합니다: result = await Task.WhenAll(first, second)
+L000039 |             var result = await Task.WhenAll(first, second); True(result.Count(p => p) == 1 && ActiveCount(a) == 2); ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000040 |         }); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await CheckAsync("warm_history_cache_observes_other_store_commit", async () => { var f = Fixture(); var source = Source(f.Root, "warm"); True(await f.Store.FindSourceApplication("QA", source) is null); var peer = new CReviewOffset / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("warm_history_cache_observes_other_store_commit", async () => { var f = Fixture(); var source = Source(f.Root, "warm"); True(await f.Store.FindSourceApplication("QA", source) is null); var peer = new CReviewOf…
+L000041 |         await CheckAsync("warm_history_cache_observes_other_store_commit", async () => ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000042 |         { ⟦EOL⟧
+// 해설 L43: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "warm") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication("QA", source) is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", source) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var source = Source(f.Root, "warm"); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: source = Source(f.Root, "warm")
+L000043 |             var f = Fixture(); var source = Source(f.Root, "warm"); True(await f.Store.FindSourceApplication("QA", source) is null); ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 지역 변수를 선언합니다: var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime); / 변수의 초기값을 지정합니다: peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime)
+L000044 |             var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime); ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await peer.SaveNewFromSource("QA", Rows(1, 1), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: peer.SaveNewFromSource("QA", Rows(1, 1), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var saved = await peer.SaveNewFromSource("QA", Rows(1, 1), source, false); / 변수의 초기값을 지정합니다: saved = await peer.SaveNewFromSource("QA", Rows(1, 1), source, false)
+L000045 |             var saved = await peer.SaveNewFromSource("QA", Rows(1, 1), source, false); ⟦EOL⟧
+// 해설 L46: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication("QA", source) is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", source)
+L000046 |             True(await f.Store.FindSourceApplication("QA", source) is not null); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewFromSource("QA", Rows(2, 2), source, false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNewFromSource("QA", Rows(2, 2), source, false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource("QA", Rows(2, 2), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(saved) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(saved)
+L000047 |             await ThrowsAsync(() => f.Store.SaveNewFromSource("QA", Rows(2, 2), source, false)); True(ActiveCount(saved) == 1); ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000048 |         }); ⟦EOL⟧
+// 해설 L49: 비동기 완료를 기다립니다: await CheckAsync("history_same_length_and_time_replacement_invalidates_digest_cache", async () => { var f = Fixture(); var a = Source(f.Root, "sameA"); var b = Source(f.Root, "sameB"); await f.Store.SaveNewFromSource("QA", Rows(1, / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("history_same_length_and_time_replacement_invalidates_digest_cache", async () => { var f = Fixture(); var a = Source(f.Root, "sameA"); var b = Source(f.Root, "sameB"); await f.Store.SaveNewFromSource("QA", Row…
+L000049 |         await CheckAsync("history_same_length_and_time_replacement_invalidates_digest_cache", async () => ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000050 |         { ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "sameA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "sameB") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var a = Source(f.Root, "sameA"); / 지역 변수를 선언합니다: var b = Source(f.Root, "sameB"); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: a = Source(f.Root, "sameA") / 변수의 초기값을 지정합니다: b = Source(f.Root, "sameB")
+L000051 |             var f = Fixture(); var a = Source(f.Root, "sameA"); var b = Source(f.Root, "sameB"); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await f.Store.SaveNewFromSource("QA", Rows(1, 1), a, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource("QA", Rows(1, 1), a, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)
+L000052 |             await f.Store.SaveNewFromSource("QA", Rows(1, 1), a, false); ⟦EOL⟧
+// 해설 L53: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", a) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", a) / 지역 변수를 선언합니다: var history = (await f.Store.FindSourceApplication("QA", a))!.HistoryFilePath; / 변수의 초기값을 지정합니다: history = (await f.Store.FindSourceApplication("QA", a))!.HistoryFilePath
+L000053 |             var history = (await f.Store.FindSourceApplication("QA", a))!.HistoryFilePath; ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication("QA", b) is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", b)
+L000054 |             True(await f.Store.FindSourceApplication("QA", b) is null); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.GetLastWriteTimeUtc(history) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(history) / 지역 변수를 선언합니다: var time = File.GetLastWriteTimeUtc(history); / 지역 변수를 선언합니다: var length = new FileInfo(history).Length; / 변수의 초기값을 지정합니다: time = File.GetLastWriteTimeUtc(history) / 변수의 초기값을 지정합니다: length = new FileInfo(history).Length
+L000055 |             var time = File.GetLastWriteTimeUtc(history); var length = new FileInfo(history).Length; ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(history, File.ReadAllText(history).Replace("sameA.csv", "sameB.csv"), new System.Text.UTF8Encoding(true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(history).Replace("sameA.csv", "sameB.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(history) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new System.Text.UTF8Encoding(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.SetLastWriteTimeUtc(history, time)
+L000056 |             File.WriteAllText(history, File.ReadAllText(history).Replace("sameA.csv", "sameB.csv"), new System.Text.UTF8Encoding(true)); File.SetLastWriteTimeUtc(history, time); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(new FileInfo(history).Length == length) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(history)
+L000057 |             True(new FileInfo(history).Length == length); ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", b) / 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", a) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication("QA", b) is not null && await f.Store.FindSourceApplication("QA", a) is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", a)
+L000058 |             True(await f.Store.FindSourceApplication("QA", b) is not null && await f.Store.FindSourceApplication("QA", a) is null); ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000059 |         }); ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await CheckAsync("backward_clock_save_is_the_new_active_revision", async () => { var f = Fixture(); var future = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(2)); var old = await future.SaveNew("QA / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("backward_clock_save_is_the_new_active_revision", async () => { var f = Fixture(); var future = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(2)); var old = await future.SaveNew…
+L000060 |         await CheckAsync("backward_clock_save_is_the_new_active_revision", async () => ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000061 |         { ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FixedTime.AddDays(2) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var future = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(2)); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: future = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDay
+L000062 |             var f = Fixture(); var future = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(2)); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await future.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: future.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var old = await future.SaveNew("QA", Rows(1, 1)); / 변수의 초기값을 지정합니다: old = await future.SaveNew("QA", Rows(1, 1))
+L000063 |             var old = await future.SaveNew("QA", Rows(1, 1)); ⟦EOL⟧
+// 해설 L64: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(2, 2)) / 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 지역 변수를 선언합니다: var saved = await f.Store.SaveNew("QA", Rows(2, 2)); / 지역 변수를 선언합니다: var actual = await f.Store.LoadLatest("QA"); / 변수의 초기값을 지정합니다: saved = await f.Store.SaveNew("QA", Rows(2, 2)) / 변수의 초기값을 지정합니다: actual = await f.Store.LoadLatest("QA")
+L000064 |             var saved = await f.Store.SaveNew("QA", Rows(2, 2)); var actual = await f.Store.LoadLatest("QA"); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(actual.FilePath == saved.FilePath && saved.SavedAt > old.SavedAt) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.Rows[0].ReviewOffsetX, .002)
+L000065 |             True(actual.FilePath == saved.FilePath && saved.SavedAt > old.SavedAt); Near(actual.Rows[0].ReviewOffsetX, .002); ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000066 |         }); ⟦EOL⟧
+// 해설 L67: 비동기 완료를 기다립니다: await CheckAsync("submillisecond_clock_collision_advances_version", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(1, 1)); var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => first / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("submillisecond_clock_collision_advances_version", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(1, 1)); var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => f…
+L000067 |         await CheckAsync("submillisecond_clock_collision_advances_version", async () => ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000068 |         { ⟦EOL⟧
+// 해설 L69: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var first = await f.Store.SaveNew("QA", Rows(1, 1)); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: first = await f.Store.SaveNew("QA", Rows(1, 1))
+L000069 |             var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(1, 1)); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => first.SavedAt.AddTicks(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: first.SavedAt.AddTicks(1) / 지역 변수를 선언합니다: var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => first.SavedAt.AddTicks(1)); / 변수의 초기값을 지정합니다: peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => first.SavedAt.AddTicks(1))
+L000070 |             var peer = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => first.SavedAt.AddTicks(1)); ⟦EOL⟧
+// 해설 L71: 비동기 완료를 기다립니다: await peer.SaveNew("QA", Rows(2, 2)) / 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: peer.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Store.LoadLatest("QA")).FilePath == second.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 지역 변수를 선언합니다: var second = await peer.SaveNew("QA", Rows(2, 2)); / 변수의 초기값을 지정합니다: second = await peer.SaveNew("QA", Rows(2, 2))
+L000071 |             var second = await peer.SaveNew("QA", Rows(2, 2)); True((await f.Store.LoadLatest("QA")).FilePath == second.FilePath); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 비동기 완료를 기다립니다: await CheckAsync("midnight_version_shift_keeps_history_and_rollback_evidence", async () => { var f = Fixture(); var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset); var store = new CReviewOffsetFi / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("midnight_version_shift_keeps_history_and_rollback_evidence", async () => { var f = Fixture(); var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset); var store = new CReviewOffs…
+L000073 |         await CheckAsync("midnight_version_shift_keeps_history_and_rollback_evidence", async () => ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset)
+L000075 |             var f = Fixture(); var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => at) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 지역 변수를 선언합니다: var store = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => at); / 변수의 초기값을 지정합니다: store = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => at)
+L000076 |             var store = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => at); ⟦EOL⟧
+// 해설 L77: 비동기 완료를 기다립니다: await store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "midnight") / 지역 변수를 선언합니다: var first = await store.SaveNew("QA", Rows(1, 1)); / 지역 변수를 선언합니다: var source = Source(f.Root, "midnight"); / 변수의 초기값을 지정합니다: first = await store.SaveNew("QA", Rows(1, 1)) / 변수의 초기값을 지정합니다: source = Source(f.Root, "midnight")
+L000077 |             var first = await store.SaveNew("QA", Rows(1, 1)); var source = Source(f.Root, "midnight"); ⟦EOL⟧
+// 해설 L78: 비동기 완료를 기다립니다: await store.SaveNewFromSource("QA", Rows(2, 2), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveNewFromSource("QA", Rows(2, 2), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 지역 변수를 선언합니다: var second = await store.SaveNewFromSource("QA", Rows(2, 2), source, false); / 변수의 초기값을 지정합니다: second = await store.SaveNewFromSource("QA", Rows(2, 2), source, false)
+L000078 |             var second = await store.SaveNewFromSource("QA", Rows(2, 2), source, false); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(second.SavedAt.Date > first.SavedAt.Date)
+L000079 |             True(second.SavedAt.Date > first.SavedAt.Date); ⟦EOL⟧
+// 해설 L80: 비동기 완료를 기다립니다: await store.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(app.AppliedAt == second.SavedAt) / 지역 변수를 선언합니다: var app = (await store.FindSourceApplication("QA", source))!; / 변수의 초기값을 지정합니다: app = (await store.FindSourceApplication("QA", source))!
+L000080 |             var app = (await store.FindSourceApplication("QA", source))!; True(app.AppliedAt == second.SavedAt); ⟦EOL⟧
+// 해설 L81: 비동기 완료를 기다립니다: await store.RollbackLatest("QA", second.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.RollbackLatest("QA", second.FilePath)
+L000081 |             await store.RollbackLatest("QA", second.FilePath); ⟦EOL⟧
+// 해설 L82: 비동기 완료를 기다립니다: await store.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await store.FindSourceApplication("QA", source) is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.FindSourceApplication("QA", source)
+L000082 |             True(await store.FindSourceApplication("QA", source) is null); ⟦EOL⟧
+// 해설 L83: 비동기 완료를 기다립니다: await store.FindCommittedSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await store.FindCommittedSourceApplication("QA", source) is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.FindCommittedSourceApplication("QA", source)
+L000083 |             True(await store.FindCommittedSourceApplication("QA", source) is not null); ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 지역 변수를 선언합니다: var fresh = new CReviewOffsetFile(Path.Combine(f.Root, "Config")); / 변수의 초기값을 지정합니다: fresh = new CReviewOffsetFile(Path.Combine(f.Root, "Config"))
+L000084 |             var fresh = new CReviewOffsetFile(Path.Combine(f.Root, "Config")); ⟦EOL⟧
+// 해설 L85: 비동기 완료를 기다립니다: await fresh.FindCommittedSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await fresh.FindCommittedSourceApplication("QA", source) is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.FindCommittedSourceApplication("QA", source)
+L000085 |             True(await fresh.FindCommittedSourceApplication("QA", source) is not null); ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000086 |         }); ⟦EOL⟧
+// 해설 L87: 비동기 완료를 기다립니다: await CheckAsync("legacy_rollback_preserves_immutable_source_receipt_for_fresh_store", async () => { var f = Fixture(); var source = Source(f.Root, "commit-proof"); var saved = await f.Store.SaveNewFromSource("QA", Rows(1, 1), sou / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("legacy_rollback_preserves_immutable_source_receipt_for_fresh_store", async () => { var f = Fixture(); var source = Source(f.Root, "commit-proof"); var saved = await f.Store.SaveNewFromSource("QA", Rows(1, 1),…
+L000087 |         await CheckAsync("legacy_rollback_preserves_immutable_source_receipt_for_fresh_store", async () => ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000088 |         { ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "commit-proof") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var source = Source(f.Root, "commit-proof"); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: source = Source(f.Root, "commit-proof")
+L000089 |             var f = Fixture(); var source = Source(f.Root, "commit-proof"); ⟦EOL⟧
+// 해설 L90: 비동기 완료를 기다립니다: await f.Store.SaveNewFromSource("QA", Rows(1, 1), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource("QA", Rows(1, 1), source, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var saved = await f.Store.SaveNewFromSource("QA", Rows(1, 1), source, false); / 변수의 초기값을 지정합니다: saved = await f.Store.SaveNewFromSource("QA", Rows(1, 1), source, false)
+L000090 |             var saved = await f.Store.SaveNewFromSource("QA", Rows(1, 1), source, false); ⟦EOL⟧
+// 해설 L91: 비동기 완료를 기다립니다: await f.Store.RollbackLatest("QA", saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.RollbackLatest("QA", saved.FilePath)
+L000091 |             await f.Store.RollbackLatest("QA", saved.FilePath); ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 지역 변수를 선언합니다: var fresh = new CReviewOffsetFile(Path.Combine(f.Root, "Config")); / 변수의 초기값을 지정합니다: fresh = new CReviewOffsetFile(Path.Combine(f.Root, "Config"))
+L000092 |             var fresh = new CReviewOffsetFile(Path.Combine(f.Root, "Config")); ⟦EOL⟧
+// 해설 L93: 비동기 완료를 기다립니다: await fresh.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await fresh.FindSourceApplication("QA", source) is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.FindSourceApplication("QA", source)
+L000093 |             True(await fresh.FindSourceApplication("QA", source) is null); ⟦EOL⟧
+// 해설 L94: 비동기 완료를 기다립니다: await fresh.FindCommittedSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.FindCommittedSourceApplication("QA", source) / 지역 변수를 선언합니다: var proof = await fresh.FindCommittedSourceApplication("QA", source); / 변수의 초기값을 지정합니다: proof = await fresh.FindCommittedSourceApplication("QA", source)
+L000094 |             var proof = await fresh.FindCommittedSourceApplication("QA", source); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(proof is not null && proof.OffsetFile == saved.FileName && File.Exists(proof.HistoryFilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(proof.HistoryFilePath)
+L000095 |             True(proof is not null && proof.OffsetFile == saved.FileName && File.Exists(proof.HistoryFilePath)); ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000096 |         }); ⟦EOL⟧
+// 해설 L97: 비동기 완료를 기다립니다: await CheckAsync("invalid_latest_name_cannot_report_a_nonactive_save_as_success", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(1, 1)); File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryName(f / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("invalid_latest_name_cannot_report_a_nonactive_save_as_success", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(1, 1)); File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryNa…
+L000097 |         await CheckAsync("invalid_latest_name_cannot_report_a_nonactive_save_as_success", async () => ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000098 |         { ⟦EOL⟧
+// 해설 L99: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var first = await f.Store.SaveNew("QA", Rows(1, 1)); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: first = await f.Store.SaveNew("QA", Rows(1, 1))
+L000099 |             var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(1, 1)); ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryName(first.FilePath)!, "Z_reviewoffset.csv")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetDirectoryName(first.FilePath)!, "Z_reviewoffset.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(first.FilePath)
+L000100 |             File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryName(first.FilePath)!, "Z_reviewoffset.csv")); ⟦EOL⟧
+// 해설 L101: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNew("QA", Rows(2, 2))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNew("QA", Rows(2, 2))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(first) == 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)
+L000101 |             await ThrowsAsync(() => f.Store.SaveNew("QA", Rows(2, 2))); True(ActiveCount(first) == 2); ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000102 |         }); ⟦EOL⟧
+// 해설 L103: 비동기 완료를 기다립니다: await CheckAsync("history_publish_failure_preserves_previous_bytes_and_active_offset", async () => { var f = Fixture(); var firstSource = Source(f.Root, "history-first"); var first = await f.Store.SaveNewFromSource("QA", Rows(1, 1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("history_publish_failure_preserves_previous_bytes_and_active_offset", async () => { var f = Fixture(); var firstSource = Source(f.Root, "history-first"); var first = await f.Store.SaveNewFromSource("QA", Rows(…
+L000103 |         await CheckAsync("history_publish_failure_preserves_previous_bytes_and_active_offset", async () => ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000104 |         { ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "history-first") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var firstSource = Source(f.Root, "history-first"); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: firstSource = Source(f.Root, "history-first")
+L000105 |             var f = Fixture(); var firstSource = Source(f.Root, "history-first"); ⟦EOL⟧
+// 해설 L106: 비동기 완료를 기다립니다: await f.Store.SaveNewFromSource("QA", Rows(1, 1), firstSource, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource("QA", Rows(1, 1), firstSource, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var first = await f.Store.SaveNewFromSource("QA", Rows(1, 1), firstSource, false); / 변수의 초기값을 지정합니다: first = await f.Store.SaveNewFromSource("QA", Rows(1, 1), firstSource, false)
+L000106 |             var first = await f.Store.SaveNewFromSource("QA", Rows(1, 1), firstSource, false); ⟦EOL⟧
+// 해설 L107: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", firstSource) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", firstSource) / 지역 변수를 선언합니다: var history = (await f.Store.FindSourceApplication("QA", firstSource))!.HistoryFilePath; / 변수의 초기값을 지정합니다: history = (await f.Store.FindSourceApplication("QA", firstSource))!.HistoryFilePath
+L000107 |             var history = (await f.Store.FindSourceApplication("QA", firstSource))!.HistoryFilePath; ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(history) / 지역 변수를 선언합니다: var originalBytes = File.ReadAllBytes(history); / 변수의 초기값을 지정합니다: originalBytes = File.ReadAllBytes(history)
+L000108 |             var originalBytes = File.ReadAllBytes(history); ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read) / 자원 사용과 정리 범위를 지정합니다: using (var reader = new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read)) / 변수의 초기값을 지정합니다: reader = new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read)
+L000109 |             using (var reader = new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read)) ⟦EOL⟧
+// 해설 L110: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewFromSource("QA", Rows(2, 2), Source(f.Root, "history-next"), false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNewFromSource("QA", Rows(2, 2), Source(f.Root, "history-next"), false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource("QA", Rows(2, 2), Source(f.Root, "history-next"), false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "history-next")
+L000110 |                 await ThrowsAsync(() => f.Store.SaveNewFromSource("QA", Rows(2, 2), Source(f.Root, "history-next"), false)); ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(File.ReadAllBytes(history).SequenceEqual(originalBytes)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(history).SequenceEqual(originalBytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(history)
+L000111 |             True(File.ReadAllBytes(history).SequenceEqual(originalBytes)); ⟦EOL⟧
+// 해설 L112: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Store.LoadLatest("QA")).FilePath == first.FilePath && ActiveCount(first) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)
+L000112 |             True((await f.Store.LoadLatest("QA")).FilePath == first.FilePath && ActiveCount(first) == 1); ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, "*.tmp", SearchOption.AllDirectories).Any()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, "*.tmp", SearchOption.AllDirectories).Any() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, "*.tmp", SearchOption.AllDirectories) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(first.FilePath)
+L000113 |             True(!Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, "*.tmp", SearchOption.AllDirectories).Any()); ⟦EOL⟧
+// 해설 L114: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000114 |         }); ⟦EOL⟧
+// 해설 L115: 비동기 완료를 기다립니다: await CheckAsync("cooperating_process_lock_wait_is_cancellable", async () => { var f = Fixture(); var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess. / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cooperating_process_lock_wait_is_cancellable", async () => { var f = Fixture(); var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAcc…
+L000115 |         await CheckAsync("cooperating_process_lock_wait_is_cancellable", async () => ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000116 |         { ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, ".reviewoffset.lock.tmp") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: path = Path.Combine(f.Root, ".reviewoffset.lock.tmp")
+L000117 |             var f = Fixture(); var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose) / 자원 사용과 정리 범위를 지정합니다: using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)) / 변수의 초기값을 지정합니다: held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)
+L000118 |             using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)) ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000119 |             { ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource(120) / 정리할 자원을 선언합니다: using var c = new CancellationTokenSource(120); / 변수의 초기값을 지정합니다: c = new CancellationTokenSource(120)
+L000120 |                 using var c = new CancellationTokenSource(120); ⟦EOL⟧
+// 해설 L121: 값을 대상에 대입합니다: cancelled = true / 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA", c.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA", c.Token) / 지정 예외를 처리합니다: catch (OperationCanceledException) / 지역 변수를 선언합니다: var cancelled = false; / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: cancelled = false
+L000121 |                 var cancelled = false; try { await f.Store.LoadLatest("QA", c.Token); } catch (OperationCanceledException) { cancelled = true; } ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cancelled)
+L000122 |                 True(cancelled); ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000123 |             } ⟦EOL⟧
+// 해설 L124: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!File.Exists(path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(path)
+L000124 |             await f.Store.LoadLatest("QA"); True(!File.Exists(path)); ⟦EOL⟧
+// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000125 |         }); ⟦EOL⟧
+// 해설 L126: 비동기 완료를 기다립니다: await CheckAsync("another_process_waits_for_the_same_store_file_lease", async () => { var f = Fixture(); var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); var output = Path.Combine(f.Root, "probe.loaded"); var info = new  / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("another_process_waits_for_the_same_store_file_lease", async () => { var f = Fixture(); var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); var output = Path.Combine(f.Root, "probe.loaded"); var info = …
+L000126 |         await CheckAsync("another_process_waits_for_the_same_store_file_lease", async () => ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000127 |         { ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, ".reviewoffset.lock.tmp") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "probe.loaded") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); / 지역 변수를 선언합니다: var output = Path.Combine(f.Root, "probe.loaded"); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: path = Path.Combine(f.Root, ".reviewoffset.lock.tmp") / 변수의 초기값을 지정합니다: output = Path.Combine(f.Root, "probe.loaded")
+L000128 |             var f = Fixture(); var path = Path.Combine(f.Root, ".reviewoffset.lock.tmp"); var output = Path.Combine(f.Root, "probe.loaded"); ⟦EOL⟧
+// 해설 L129: 값을 대상에 대입합니다: UseShellExecute = false / 값을 대상에 대입합니다: CreateNoWindow = true / 값을 대상에 대입합니다: WindowStyle = ProcessWindowStyle.Hidden / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden } / 지역 변수를 선언합니다: var info = new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden }; / 변수의 초기값을 지정합니다: info = new ProcessStartInfo(Environment.ProcessPath!) {
+L000129 |             var info = new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden }; ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: info.ArgumentList.Add("--probe-store-load") / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.ArgumentList.Add(Path.Combine(f.Root, "Config")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.ArgumentList.Add(output)
+L000130 |             info.ArgumentList.Add("--probe-store-load"); info.ArgumentList.Add(Path.Combine(f.Root, "Config")); info.ArgumentList.Add(output); ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose) / 정리할 자원을 선언합니다: using var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose); / 변수의 초기값을 지정합니다: held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)
+L000131 |             using var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose); ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: Process.Start(info) / 정리할 자원을 선언합니다: using var peer = Process.Start(info)!; / 변수의 초기값을 지정합니다: peer = Process.Start(info)!
+L000132 |             using var peer = Process.Start(info)!; ⟦EOL⟧
+// 해설 L133: 비동기 완료를 기다립니다: await Task.Delay(25) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output + ".started") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(25) / 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < 200 && !File.Exists(output + ".started"); i++) / 변수의 초기값을 지정합니다: i = 0
+L000133 |             for (var i = 0; i < 200 && !File.Exists(output + ".started"); i++) await Task.Delay(25); ⟦EOL⟧
+// 해설 L134: 비동기 완료를 기다립니다: await Task.Delay(150) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(File.Exists(output + ".started")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output + ".started") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(150) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!File.Exists(output)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output)
+L000134 |             True(File.Exists(output + ".started")); await Task.Delay(150); True(!File.Exists(output)); ⟦EOL⟧
+// 해설 L135: 비동기 완료를 기다립니다: await peer.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: held.Dispose() / 함수·델리게이트 또는 객체 생성자를 호출합니다: peer.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: peer.WaitForExitAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(peer.ExitCode == 0 && File.Exists(output)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output)
+L000135 |             held.Dispose(); await peer.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10)); True(peer.ExitCode == 0 && File.Exists(output)); ⟦EOL⟧
+// 해설 L136: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunHardeningCases()
+L000136 |         }); ⟦EOL⟧
+// 해설 L137: 구문 블록 경계입니다 · 소속 RunHardeningCases.
+L000137 |     } ⟦EOL⟧
+L000138 |  ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(File.ReadAllBytes(path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(path)
+L000139 |     private static string Hash(string path) => Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant(); ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다.
+L000140 | } ⟦EOL⟧

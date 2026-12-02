@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 0d6e2a5a06d85d5eb080923fa2ce8f837d2ecdf3da6f45ae7c489026fcbef15f |
 | 파일 분류 | code |
 | 원본 크기/행 | 18,362 bytes / 486 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -101,14 +101,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `HeadCount` · L11–11
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L11-L11)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.CMonitorStatusPollingService.HeadCount |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -122,14 +122,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `LoopInterval` · L12–12
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L12-L12)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.LoopInterval |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -150,14 +150,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ActiveInterval` · L13–13
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L13-L13)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.ActiveInterval |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -178,14 +178,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ActivePowerMeterMeasureInterval` · L14–14
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.ActivePowerMeterMeasureInterval |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -206,14 +206,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `SlowSafetyInterval` · L15–15
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.SlowSafetyInterval |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -234,14 +234,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CommunicationInterval` · L16–16
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.CommunicationInterval |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -262,14 +262,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_contextLock` · L17–17
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.UI.Menu.Menus.CMonitorStatusPollingService._contextLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -290,14 +290,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_snapshotLock` · L18–18
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.UI.Menu.Menus.CMonitorStatusPollingService._snapshotLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -318,14 +318,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isActive` · L19–19
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CMonitorStatusPollingService._isActive |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -333,14 +333,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_motorPollLock` · L20–20
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L20-L20)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.SemaphoreSlim Drilling.UI.Menu.Menus.CMonitorStatusPollingService._motorPollLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Threading.SemaphoreSlim |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -361,14 +361,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_context` · L21–21
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L21-L21)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT Drilling.UI.Menu.Menus.CMonitorStatusPollingService._context |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -382,14 +382,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_snapshot` · L22–22
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L22-L22)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT Drilling.UI.Menu.Menus.CMonitorStatusPollingService._snapshot |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -403,14 +403,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastCommunicationPoll` · L23–23
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastCommunicationPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -424,14 +424,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastSuccessfulMotorPollTimestamp` · L24–24
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long? Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastSuccessfulMotorPollTimestamp |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | long? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -439,14 +439,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastLaserPoll` · L25–25
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L25-L25)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastLaserPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -460,14 +460,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastAttenuatorPoll` · L26–26
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L26-L26)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastAttenuatorPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -481,14 +481,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastBetPoll` · L27–27
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L27-L27)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastBetPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -502,14 +502,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastPowerMeterPoll` · L28–28
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L28-L28)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastPowerMeterPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -523,14 +523,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastPicoMotorPoll` · L29–29
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L29-L29)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.UI.Menu.Menus.CMonitorStatusPollingService._lastPicoMotorPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -544,14 +544,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_communicationPollRunning` · L30–30
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L30-L30)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.CMonitorStatusPollingService._communicationPollRunning |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -559,14 +559,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_activeDevicePollRunning` · L31–31
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L31-L31)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.CMonitorStatusPollingService._activeDevicePollRunning |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -574,21 +574,21 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Start` · L32–35
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:32–35](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L32-L35)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:32–35](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L32-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.Start() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:764–764](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L764-L764) | _statusPollingService.Start | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:932–932](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L932-L932) | _statusPollingService.Start | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:774–774](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L774-L774) | _statusPollingService.Start | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L942-L942) | _statusPollingService.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -606,14 +606,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `UpdateContext` · L37–44
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:37–44](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L37-L44)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:37–44](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L37-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.UpdateContext(string, int, int, int, string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -629,7 +629,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1136–1136](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1136-L1136) | _statusPollingService.UpdateContext | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1201–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1201-L1201) | _statusPollingService.UpdateContext | False |
 
 호출하는 대상과 해석 범위:
 
@@ -670,14 +670,14 @@ flowchart TD
 
 ### MethodDeclaration `SetActive` · L46–52
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:46–52](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L46-L52)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:46–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L46-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.SetActive(bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -689,8 +689,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:738–738](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L738-L738) | _statusPollingService.SetActive | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2645–2645](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2645-L2645) | _statusPollingService.SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:748–748](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L748-L748) | _statusPollingService.SetActive | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2710–2710](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2710-L2710) | _statusPollingService.SetActive | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -712,24 +712,24 @@ flowchart TD
 
 ### MethodDeclaration `GetSnapshot` · L54–60
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:54–60](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L54-L60)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:54–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L54-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT Drilling.UI.Menu.Menus.CMonitorStatusPollingService.GetSnapshot() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:765–765](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L765-L765) | _statusPollingService.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:933–933](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L933-L933) | _statusPollingService.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3099–3099](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3099-L3099) | _statusPollingService.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5822–5822](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5822-L5822) | _statusPollingService.GetSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L413-L413) | GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:775–775](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L775-L775) | _statusPollingService.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:943–943](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L943-L943) | _statusPollingService.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3164-L3164) | _statusPollingService.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5953–5953](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5953-L5953) | _statusPollingService.GetSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L413-L413) | GetSnapshot | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -751,21 +751,21 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMelsecNow` · L62–62
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L62-L62)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L62-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.RefreshMelsecNow() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:2936–2936](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2936-L2936) | _statusPollingService.RefreshMelsecNow | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3098–3098](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3098-L3098) | _statusPollingService.RefreshMelsecNow | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3001–3001](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3001-L3001) | _statusPollingService.RefreshMelsecNow | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3163–3163](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3163-L3163) | _statusPollingService.RefreshMelsecNow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -785,14 +785,14 @@ flowchart TD
 
 ### MethodDeclaration `RefreshMotorNow` · L64–67
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L64-L67)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L64-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.RefreshMotorNow(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -804,7 +804,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1335–1335](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1335-L1335) | _statusPollingService.RefreshMotorNow | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1400–1400](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1400-L1400) | _statusPollingService.RefreshMotorNow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -822,14 +822,14 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L69–72
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:69–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L69-L72)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:69–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L69-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.Run() |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -849,14 +849,14 @@ flowchart TD
 
 ### MethodDeclaration `PollDue` · L74–137
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:74–137](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L74-L137)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:74–137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L74-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollDue(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -868,7 +868,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L71-L71) | PollDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L71-L71) | PollDue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -956,14 +956,14 @@ flowchart TD
 
 ### LocalFunctionStatement `PollLaserCallback` · L83–86
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:83–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L83-L86)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:83–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L83-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void PollLaserCallback(System.Threading.CancellationToken) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -989,14 +989,14 @@ flowchart TD
 
 ### LocalFunctionStatement `PollAttenuatorCallback` · L88–91
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:88–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L88-L91)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:88–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L88-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void PollAttenuatorCallback(System.Threading.CancellationToken) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1022,14 +1022,14 @@ flowchart TD
 
 ### LocalFunctionStatement `PollBetCallback` · L93–96
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:93–96](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L93-L96)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:93–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L93-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void PollBetCallback(System.Threading.CancellationToken) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1055,14 +1055,14 @@ flowchart TD
 
 ### LocalFunctionStatement `PollMelsecCallback` · L98–101
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:98–101](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L98-L101)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:98–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L98-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void PollMelsecCallback(System.Threading.CancellationToken) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1088,14 +1088,14 @@ flowchart TD
 
 ### MethodDeclaration `TryPoll` · L139–148
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:139–148](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L139-L148)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:139–148](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L139-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.TryPoll(System.Action<System.Threading.CancellationToken>, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1108,7 +1108,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L382-L382) | TryPoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L382-L382) | TryPoll | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1139,14 +1139,14 @@ flowchart TD
 
 ### MethodDeclaration `PollCommunication` · L150–162
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:150–162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L150-L162)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:150–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L150-L162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollCommunication(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1176,14 +1176,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L153–159
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:153–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L153-L159)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:153–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L153-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1204,14 +1204,14 @@ flowchart TD
 
 ### MethodDeclaration `PollMotorWhenDue` · L164–167
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:164–167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L164-L167)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:164–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L164-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollMotorWhenDue(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1237,14 +1237,14 @@ flowchart TD
 
 ### MethodDeclaration `PollMotorSerialized` · L169–186
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:169–186](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L169-L186)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:169–186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L169-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollMotorSerialized(bool, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1257,8 +1257,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L66-L66) | PollMotorSerialized | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L166-L166) | PollMotorSerialized | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L66-L66) | PollMotorSerialized | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L166-L166) | PollMotorSerialized | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1304,14 +1304,14 @@ flowchart TD
 
 ### MethodDeclaration `PollMotorCore` · L188–203
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:188–203](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L188-L203)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:188–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L188-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollMotorCore(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1323,7 +1323,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L179-L179) | PollMotorCore | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L179-L179) | PollMotorCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1345,14 +1345,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L191–200
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:191–200](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L191-L200)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:191–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L191-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1374,14 +1374,14 @@ flowchart TD
 
 ### MethodDeclaration `PollLaser` · L205–222
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:205–222](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L205-L222)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:205–222](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L205-L222)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollLaser(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1394,7 +1394,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L85-L85) | PollLaser | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L85-L85) | PollLaser | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1420,14 +1420,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L209–219
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:209–219](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L209-L219)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:209–219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L209-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1450,14 +1450,14 @@ flowchart TD
 
 ### MethodDeclaration `PollAttenuator` · L224–239
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:224–239](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L224-L239)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:224–239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L224-L239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollAttenuator(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1470,7 +1470,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L90-L90) | PollAttenuator | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L90-L90) | PollAttenuator | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1492,14 +1492,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L227–236
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:227–236](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L227-L236)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:227–236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L227-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1521,14 +1521,14 @@ flowchart TD
 
 ### MethodDeclaration `PollBet` · L241–256
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:241–256](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L241-L256)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:241–256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L241-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollBet(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1541,7 +1541,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L95-L95) | PollBet | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L95-L95) | PollBet | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1563,14 +1563,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L244–253
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:244–253](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L244-L253)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:244–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L244-L253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1592,14 +1592,14 @@ flowchart TD
 
 ### MethodDeclaration `PollPowerMeter` · L258–273
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:258–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L258-L273)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:258–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L258-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollPowerMeter(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1629,14 +1629,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L261–270
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:261–270](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L261-L270)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:261–270](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L261-L270)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1658,14 +1658,14 @@ flowchart TD
 
 ### MethodDeclaration `PollPicoMotor` · L275–287
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:275–287](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L275-L287)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:275–287](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L275-L287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollPicoMotor(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1695,14 +1695,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L278–284
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:278–284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L278-L284)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:278–284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L278-L284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT SelectValue(Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1723,14 +1723,14 @@ flowchart TD
 
 ### MethodDeclaration `PollMelsec` · L289–321
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:289–321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L289-L321)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:289–321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L289-L321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.PollMelsec(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1743,8 +1743,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L62-L62) | PollMelsec | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L100-L100) | PollMelsec | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L62-L62) | PollMelsec | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L100-L100) | PollMelsec | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1759,7 +1759,7 @@ flowchart TD
 | 307 | cached.State.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
 | 307 | cached.State.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
 | 308 | FormatMelsecValue | resolved | string Drilling.UI.Menu.Menus.CMonitorStatusPollingService.FormatMelsecValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, object?) · Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:348 |
-| 310 | CMelsecCachePresentation.Describe | resolved | string Drilling.UI.Menu.Menus.CMelsecCachePresentation.Describe(Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6774 |
+| 310 | CMelsecCachePresentation.Describe | resolved | string Drilling.UI.Menu.Menus.CMelsecCachePresentation.Describe(Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6905 |
 | 317 | new ST_MONITOR_MELSEC_VALUE | resolved | Drilling.UI.Menu.Menus.ST_MONITOR_MELSEC_VALUE.ST_MONITOR_MELSEC_VALUE(string, string, string, string, System.DateTimeOffset?) · Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:486 |
 | 320 | UpdateSnapshot | resolved | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.UpdateSnapshot(System.Func<Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT, Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT>) · Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:417 |
 
@@ -1824,14 +1824,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateMelsecPollingRows` · L323–346
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:323–346](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L323-L346)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:323–346](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L323-L346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.UI.Menu.Menus.CMonitorStatusPollingService.CreateMelsecPollingRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1844,7 +1844,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L293-L293) | CreateMelsecPollingRows | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L293-L293) | CreateMelsecPollingRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1902,14 +1902,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatMelsecValue` · L348–359
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:348–359](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L348-L359)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:348–359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L348-L359)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMonitorStatusPollingService.FormatMelsecValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, object?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -1922,16 +1922,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L308-L308) | FormatMelsecValue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L308-L308) | FormatMelsecValue | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 353 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 353 | CMelsecCachePresentation.NumericValue | resolved | double Drilling.UI.Menu.Menus.CMelsecCachePresentation.NumericValue(object?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6763 |
+| 353 | CMelsecCachePresentation.NumericValue | resolved | double Drilling.UI.Menu.Menus.CMelsecCachePresentation.NumericValue(object?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6894 |
 | 354 | CMelsecCachePresentation.NumericValue(value).ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 354 | CMelsecCachePresentation.NumericValue | resolved | double Drilling.UI.Menu.Menus.CMelsecCachePresentation.NumericValue(object?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6763 |
+| 354 | CMelsecCachePresentation.NumericValue | resolved | double Drilling.UI.Menu.Menus.CMelsecCachePresentation.NumericValue(object?) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:6894 |
 | 355 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 355 | number.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 
@@ -1962,21 +1962,21 @@ flowchart TD
 
 ### MethodDeclaration `GetContext` · L361–367
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:361–367](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L361-L367)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:361–367](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L361-L367)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT Drilling.UI.Menu.Menus.CMonitorStatusPollingService.GetContext() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L62-L62) | GetContext | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L81-L81) | GetContext | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L62-L62) | GetContext | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L81-L81) | GetContext | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1998,14 +1998,14 @@ flowchart TD
 
 ### MethodDeclaration `SchedulePoll` · L369–396
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:369–396](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L369-L396)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:369–396](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L369-L396)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.SchedulePoll(System.Action<System.Threading.CancellationToken>, bool) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -2018,13 +2018,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L105-L105) | SchedulePoll | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L111-L111) | SchedulePoll | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L114-L114) | SchedulePoll | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L117-L117) | SchedulePoll | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L120-L120) | SchedulePoll | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L126-L126) | SchedulePoll | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L129-L129) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L105-L105) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L111-L111) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L114-L114) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L117-L117) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L120-L120) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L126-L126) | SchedulePoll | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L129-L129) | SchedulePoll | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2077,20 +2077,20 @@ flowchart TD
 
 ### MethodDeclaration `IsActive` · L398–404
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:398–404](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L398-L404)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:398–404](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L398-L404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CMonitorStatusPollingService.IsActive() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L76-L76) | IsActive | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L76-L76) | IsActive | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2112,20 +2112,20 @@ flowchart TD
 
 ### MethodDeclaration `GetMotorInterval` · L406–409
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:406–409](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L406-L409)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:406–409](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L406-L409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.GetMotorInterval() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L174-L174) | GetMotorInterval | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L174-L174) | GetMotorInterval | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2138,20 +2138,20 @@ flowchart TD
 
 ### MethodDeclaration `GetPowerMeterInterval` · L411–415
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:411–415](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L411-L415)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:411–415](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L411-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Menu.Menus.CMonitorStatusPollingService.GetPowerMeterInterval() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L122-L122) | GetPowerMeterInterval | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L122-L122) | GetPowerMeterInterval | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2173,14 +2173,14 @@ flowchart TD
 
 ### MethodDeclaration `UpdateSnapshot` · L417–423
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:417–423](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L417-L423)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:417–423](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L417-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CMonitorStatusPollingService.UpdateSnapshot(System.Func<Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT, Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -2192,14 +2192,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L161-L161) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L202-L202) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L221-L221) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L238-L238) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L255-L255) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L272-L272) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L286-L286) | UpdateSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L320-L320) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L161-L161) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L202-L202) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L221-L221) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:238–238](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L238-L238) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L255-L255) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L272-L272) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L286-L286) | UpdateSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L320-L320) | UpdateSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2228,14 +2228,14 @@ flowchart TD
 
 ### MethodDeclaration `IsDue` · L425–434
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:425–434](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L425-L434)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:425–434](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L425-L434)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CMonitorStatusPollingService.IsDue(ref System.DateTimeOffset, System.DateTimeOffset, System.TimeSpan) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -2249,13 +2249,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L103-L103) | IsDue | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L113-L113) | IsDue | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L116-L116) | IsDue | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L119-L119) | IsDue | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L122-L122) | IsDue | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L125-L125) | IsDue | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L133-L133) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L103-L103) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L113-L113) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L116-L116) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L119-L119) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L122-L122) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L125-L125) | IsDue | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L133-L133) | IsDue | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2279,14 +2279,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeTab` · L436–449
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:436–449](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L436-L449)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:436–449](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L436-L449)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMonitorStatusPollingService.NormalizeTab(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -2298,7 +2298,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L39-L39) | NormalizeTab | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L39-L39) | NormalizeTab | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2334,14 +2334,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeMelsecGroup` · L451–454
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:451–454](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L451-L454)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:451–454](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L451-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CMonitorStatusPollingService.NormalizeMelsecGroup(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CMonitorStatusPollingService |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:225:ClassDeclaration |
 
 입력 계약:
 
@@ -2353,7 +2353,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L39-L39) | NormalizeMelsecGroup | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L39-L39) | NormalizeMelsecGroup | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2377,14 +2377,14 @@ flowchart TD
 
 ### PropertyDeclaration `Default` · L459–459
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L459-L459)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L459-L459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT.Default |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:17101:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2404,14 +2404,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Default` · L459–459
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L459-L459)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L459-L459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT.Default.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_MONITOR_POLLING_CONTEXT |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:17101:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2419,14 +2419,14 @@ flowchart TD
 
 ### PropertyDeclaration `Empty` · L470–483
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:470–483](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L470-L483)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:470–483](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L470-L483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT.Empty |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:17351:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2456,14 +2456,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Empty` · L470–470
 
-[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L470-L470)
+[Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L470-L470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT.Empty.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_MONITOR_STATUS_SNAPSHOT |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:17351:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

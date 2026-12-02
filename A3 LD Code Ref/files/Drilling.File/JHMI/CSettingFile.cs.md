@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | c049c9c77518b5df70fe76f234c4c5d952c9ef880aed3cd8cdd8845be89c0ab4 |
 | 파일 분류 | code |
 | 원본 크기/행 | 29,992 bytes / 608 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -90,14 +90,14 @@
 
 ### FieldDeclaration `FormHeaders` · L16–16
 
-[Drilling.File/JHMI/CSettingFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L16-L16)
+[Drilling.File/JHMI/CSettingFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.File.JHMI.CSettingFile.FormHeaders |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -111,14 +111,14 @@
 
 ### FieldDeclaration `ValueHeaders` · L17–17
 
-[Drilling.File/JHMI/CSettingFile.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L17-L17)
+[Drilling.File/JHMI/CSettingFile.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.File.JHMI.CSettingFile.ValueHeaders |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -132,14 +132,14 @@
 
 ### FieldDeclaration `_settingDirectory` · L18–18
 
-[Drilling.File/JHMI/CSettingFile.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L18-L18)
+[Drilling.File/JHMI/CSettingFile.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile._settingDirectory |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -160,14 +160,14 @@
 
 ### FieldDeclaration `_logManager` · L19–19
 
-[Drilling.File/JHMI/CSettingFile.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L19-L19)
+[Drilling.File/JHMI/CSettingFile.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Log.CLogManager Drilling.File.JHMI.CSettingFile._logManager |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Log.CLogManager |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -188,14 +188,14 @@
 
 ### MethodDeclaration `Load` · L20–51
 
-[Drilling.File/JHMI/CSettingFile.cs:20–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L20-L51)
+[Drilling.File/JHMI/CSettingFile.cs:20–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L20-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> Drilling.File.JHMI.CSettingFile.Load(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -204,11 +204,7 @@
 | section | Drilling.Common.Managers.EN_SETTING_TAB | None | False /  |
 | cancellationToken | System.Threading.CancellationToken | None | True / null |
 
-정적 호출자로 확인된 위치:
-
-| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
-| --- | --- | --- |
-| [Drilling.UI/CAppStartup.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CAppStartup.cs#L145-L145) | settingFile.Load | True |
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 호출하는 대상과 해석 범위:
 
@@ -239,14 +235,14 @@
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L24–27
 
-[Drilling.File/JHMI/CSettingFile.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L24-L27)
+[Drilling.File/JHMI/CSettingFile.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -275,14 +271,14 @@
 
 ### LocalFunctionStatement `BuildSystem` · L29–48
 
-[Drilling.File/JHMI/CSettingFile.cs:29–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L29-L48)
+[Drilling.File/JHMI/CSettingFile.cs:29–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L29-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.ST_SYSTEM_PARAMETER BuildSystem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.Managers.ST_SYSTEM_PARAMETER |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -296,7 +292,7 @@
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 31 | new ST_SYSTEM_PARAMETER | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER.ST_SYSTEM_PARAMETER(Drilling.Common.Managers.EN_SETTING_TAB, string, string, string, string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double, bool, bool, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/Managers/CSettingManager.cs:263 |
+| 31 | new ST_SYSTEM_PARAMETER | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 34 | GetValue | resolved | string Drilling.File.JHMI.CSettingFile.GetValue(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, string, string) · Drilling.File/JHMI/CSettingFile.cs:515 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -311,14 +307,14 @@
 
 ### MethodDeclaration `Save` · L53–134
 
-[Drilling.File/JHMI/CSettingFile.cs:53–134](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L53-L134)
+[Drilling.File/JHMI/CSettingFile.cs:53–134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L53-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.JHMI.CSettingFile.Save(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -420,14 +416,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L60–63
 
-[Drilling.File/JHMI/CSettingFile.cs:60–63](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L60-L63)
+[Drilling.File/JHMI/CSettingFile.cs:60–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L60-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -454,14 +450,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L65–68
 
-[Drilling.File/JHMI/CSettingFile.cs:65–68](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L65-L68)
+[Drilling.File/JHMI/CSettingFile.cs:65–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L65-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectName(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -481,14 +477,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L70–73
 
-[Drilling.File/JHMI/CSettingFile.cs:70–73](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L70-L73)
+[Drilling.File/JHMI/CSettingFile.cs:70–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L70-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectValue(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -515,14 +511,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeSystem` · L76–79
 
-[Drilling.File/JHMI/CSettingFile.cs:76–79](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L76-L79)
+[Drilling.File/JHMI/CSettingFile.cs:76–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L76-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeSystem(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -551,14 +547,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectEditedParameterValue` · L81–84
 
-[Drilling.File/JHMI/CSettingFile.cs:81–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L81-L84)
+[Drilling.File/JHMI/CSettingFile.cs:81–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L81-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectEditedParameterValue(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -578,14 +574,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeSetting` · L87–90
 
-[Drilling.File/JHMI/CSettingFile.cs:87–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L87-L90)
+[Drilling.File/JHMI/CSettingFile.cs:87–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L87-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeSetting(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -612,14 +608,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSystem` · L92–111
 
-[Drilling.File/JHMI/CSettingFile.cs:92–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L92-L111)
+[Drilling.File/JHMI/CSettingFile.cs:92–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L92-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.ST_SYSTEM_PARAMETER BuildSystem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.Managers.ST_SYSTEM_PARAMETER |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -633,7 +629,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 94 | new ST_SYSTEM_PARAMETER | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER.ST_SYSTEM_PARAMETER(Drilling.Common.Managers.EN_SETTING_TAB, string, string, string, string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double, bool, bool, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.Common/Managers/CSettingManager.cs:263 |
+| 94 | new ST_SYSTEM_PARAMETER | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 97 | editedValues.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
 | 97 | GetValue | resolved | string Drilling.File.JHMI.CSettingFile.GetValue(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, string, string) · Drilling.File/JHMI/CSettingFile.cs:515 |
 
@@ -651,14 +647,14 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L136–140
 
-[Drilling.File/JHMI/CSettingFile.cs:136–140](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L136-L140)
+[Drilling.File/JHMI/CSettingFile.cs:136–140](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L136-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> Drilling.File.JHMI.CSettingFile.LoadHistory(Drilling.Common.Managers.EN_SETTING_TAB, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SETTING_HISTORY> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -688,21 +684,21 @@ flowchart TD
 
 ### MethodDeclaration `LoadFormItems` · L142–194
 
-[Drilling.File/JHMI/CSettingFile.cs:142–194](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L142-L194)
+[Drilling.File/JHMI/CSettingFile.cs:142–194](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L142-L194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.LoadFormItems() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L50-L50) | LoadFormItems | False |
-| [Drilling.File/JHMI/CSettingFile.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L57-L57) | LoadFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L50-L50) | LoadFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L57-L57) | LoadFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -739,14 +735,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L144–150
 
-[Drilling.File/JHMI/CSettingFile.cs:144–150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L144-L150)
+[Drilling.File/JHMI/CSettingFile.cs:144–150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L144-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string[] SelectItem(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string[] |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -766,14 +762,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSetting` · L153–185
 
-[Drilling.File/JHMI/CSettingFile.cs:153–185](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L153-L185)
+[Drilling.File/JHMI/CSettingFile.cs:153–185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L153-L185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM BuildSetting(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -877,14 +873,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L187–190
 
-[Drilling.File/JHMI/CSettingFile.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L187-L190)
+[Drilling.File/JHMI/CSettingFile.cs:187–190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L187-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -913,14 +909,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendBuiltInFormItems` · L196–220
 
-[Drilling.File/JHMI/CSettingFile.cs:196–220](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L196-L220)
+[Drilling.File/JHMI/CSettingFile.cs:196–220](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L196-L220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.AppendBuiltInFormItems(System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -932,7 +928,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L193-L193) | AppendBuiltInFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L193-L193) | AppendBuiltInFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -948,9 +944,9 @@ flowchart TD
 | 205 | CreateScannerFormItems().Append(new ST_SETTING_FORM_ITEM( "OPTION", "REVIEW", CVisionProtocol.MaxHoleCountPerLineSettingKey, "MaxHoleCountPerLine", EN_RECIPE_DATA_TYPE.Int, "count", true, true, CVisionProtocol.DefaultMaxHoleCountPerLine.ToString(CultureInfo.InvariantCulture), 1, CVisionProtocol.MaximumMarkCount, "1001 송신·1003 수신 배열의 고정 칸 수; Count는 … | resolved | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>.Append<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 205 | CreateScannerFormItems().Append | resolved | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>.Append<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 205 | CreateScannerFormItems | resolved | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateScannerFormItems() · Drilling.File/JHMI/CSettingFile.cs:290 |
-| 205 | new ST_SETTING_FORM_ITEM | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 205 | new ST_SETTING_FORM_ITEM | candidate | OverloadResolutionFailure |
 | 207 | CVisionProtocol.DefaultMaxHoleCountPerLine.ToString | resolved | string int.ToString(System.IFormatProvider?) |
-| 208 | new ST_SETTING_FORM_ITEM | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 208 | new ST_SETTING_FORM_ITEM | candidate | OverloadResolutionFailure |
 | 210 | CSettingManager.DefaultVisionCameraResolution.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
 | 211 | CreateAlignFormItems | resolved | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateAlignFormItems() · Drilling.File/JHMI/CSettingFile.cs:266 |
 | 211 | CreateOffsetScaleFormItems | resolved | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateOffsetScaleFormItems() · Drilling.File/JHMI/CSettingFile.cs:230 |
@@ -1008,14 +1004,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L198–201
 
-[Drilling.File/JHMI/CSettingFile.cs:198–201](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L198-L201)
+[Drilling.File/JHMI/CSettingFile.cs:198–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L198-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectItem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1042,26 +1038,26 @@ flowchart TD
 
 ### MethodDeclaration `CreateDistortionRunOptionFormItems` · L222–228
 
-[Drilling.File/JHMI/CSettingFile.cs:222–228](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L222-L228)
+[Drilling.File/JHMI/CSettingFile.cs:222–228](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L222-L228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateDistortionRunOptionFormItems() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateDistortionRunOptionFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateDistortionRunOptionFormItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 226 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 226 | new | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1087,27 +1083,27 @@ flowchart TD
 
 ### MethodDeclaration `CreateOffsetScaleFormItems` · L230–236
 
-[Drilling.File/JHMI/CSettingFile.cs:230–236](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L230-L236)
+[Drilling.File/JHMI/CSettingFile.cs:230–236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L230-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateOffsetScaleFormItems() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateOffsetScaleFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateOffsetScaleFormItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 232 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
-| 234 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 232 | new | candidate | OverloadResolutionFailure |
+| 234 | new | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1122,35 +1118,35 @@ flowchart TD
 
 ### MethodDeclaration `CreateReviewLevelFormItems` · L238–264
 
-[Drilling.File/JHMI/CSettingFile.cs:238–264](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L238-L264)
+[Drilling.File/JHMI/CSettingFile.cs:238–264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L238-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateReviewLevelFormItems() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateReviewLevelFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateReviewLevelFormItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 240 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 240 | new | candidate | OverloadResolutionFailure |
 | 242 | CReviewResultLevelSettings.DefaultLevel1Maximum.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 244 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 244 | new | candidate | OverloadResolutionFailure |
 | 246 | CReviewResultLevelSettings.DefaultLevel2Maximum.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 248 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 248 | new | candidate | OverloadResolutionFailure |
 | 250 | CReviewResultLevelSettings.DefaultLevel3Maximum.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 252 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
-| 255 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
-| 258 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
-| 261 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 252 | new | candidate | OverloadResolutionFailure |
+| 255 | new | candidate | OverloadResolutionFailure |
+| 258 | new | candidate | OverloadResolutionFailure |
+| 261 | new | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1178,34 +1174,34 @@ flowchart TD
 
 ### MethodDeclaration `CreateAlignFormItems` · L266–288
 
-[Drilling.File/JHMI/CSettingFile.cs:266–288](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L266-L288)
+[Drilling.File/JHMI/CSettingFile.cs:266–288](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L266-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateAlignFormItems() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateAlignFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L211-L211) | CreateAlignFormItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 268 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 268 | new | candidate | OverloadResolutionFailure |
 | 270 | CSettingManager.DefaultAlignCameraResolution.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 272 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 272 | new | candidate | OverloadResolutionFailure |
 | 274 | CSettingManager.DefaultWapageAlignBaseTolerance.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 276 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 276 | new | candidate | OverloadResolutionFailure |
 | 278 | CAlignKeyMarginSettings.DefaultMarginX.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 280 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 280 | new | candidate | OverloadResolutionFailure |
 | 282 | CAlignKeyMarginSettings.DefaultMarginY.ToString | resolved | string double.ToString(string?, System.IFormatProvider?) |
-| 285 | new | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 285 | new | candidate | OverloadResolutionFailure |
 | 286 | (2000 - index * 500).ToString | resolved | string int.ToString(System.IFormatProvider?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -1243,28 +1239,28 @@ flowchart TD
 
 ### MethodDeclaration `CreateScannerFormItems` · L290–326
 
-[Drilling.File/JHMI/CSettingFile.cs:290–326](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L290-L326)
+[Drilling.File/JHMI/CSettingFile.cs:290–326](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L290-L326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> Drilling.File.JHMI.CSettingFile.CreateScannerFormItems() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IEnumerable<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L205-L205) | CreateScannerFormItems | False |
+| [Drilling.File/JHMI/CSettingFile.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L205-L205) | CreateScannerFormItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 294 | new ST_SETTING_FORM_ITEM | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
-| 309 | new ST_SETTING_FORM_ITEM | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
-| 310 | new ST_SETTING_FORM_ITEM | resolved | Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM.ST_SETTING_FORM_ITEM(string, string, string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int, System.Collections.Generic.IReadOnlyDictionary<string, string>?) · Drilling.File/JHMI/CSettingFile.cs:592 |
+| 294 | new ST_SETTING_FORM_ITEM | candidate | OverloadResolutionFailure |
+| 309 | new ST_SETTING_FORM_ITEM | candidate | OverloadResolutionFailure |
+| 310 | new ST_SETTING_FORM_ITEM | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1292,22 +1288,22 @@ flowchart TD
 
 ### MethodDeclaration `LoadSettingValues` · L328–365
 
-[Drilling.File/JHMI/CSettingFile.cs:328–365](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L328-L365)
+[Drilling.File/JHMI/CSettingFile.cs:328–365](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L328-L365)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, string> Drilling.File.JHMI.CSettingFile.LoadSettingValues() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L23-L23) | LoadSettingValues | False |
-| [Drilling.File/JHMI/CSettingFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L58-L58) | LoadSettingValues | False |
-| [Drilling.File/JHMI/CSettingFile.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L390-L390) | LoadSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L23-L23) | LoadSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L58-L58) | LoadSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:390–390](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L390-L390) | LoadSettingValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1354,14 +1350,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L331–337
 
-[Drilling.File/JHMI/CSettingFile.cs:331–337](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L331-L337)
+[Drilling.File/JHMI/CSettingFile.cs:331–337](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L331-L337)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string[] SelectItem(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string[] |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1381,14 +1377,14 @@ flowchart TD
 
 ### LocalFunctionStatement `HasSettingValueKey` · L344–347
 
-[Drilling.File/JHMI/CSettingFile.cs:344–347](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L344-L347)
+[Drilling.File/JHMI/CSettingFile.cs:344–347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L344-L347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool HasSettingValueKey(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1421,14 +1417,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroupKey` · L349–352
 
-[Drilling.File/JHMI/CSettingFile.cs:349–352](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L349-L352)
+[Drilling.File/JHMI/CSettingFile.cs:349–352](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L349-L352)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectGroupKey(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1459,14 +1455,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L354–357
 
-[Drilling.File/JHMI/CSettingFile.cs:354–357](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L354-L357)
+[Drilling.File/JHMI/CSettingFile.cs:354–357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L354-L357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectKey(System.Linq.IGrouping<string, System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1486,14 +1482,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L359–362
 
-[Drilling.File/JHMI/CSettingFile.cs:359–362](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L359-L362)
+[Drilling.File/JHMI/CSettingFile.cs:359–362](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L359-L362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectValue(System.Linq.IGrouping<string, System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1522,14 +1518,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteSettingValues` · L367–386
 
-[Drilling.File/JHMI/CSettingFile.cs:367–386](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L367-L386)
+[Drilling.File/JHMI/CSettingFile.cs:367–386](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L367-L386)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.JHMI.CSettingFile.WriteSettingValues(System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>, System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1542,7 +1538,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L122-L122) | WriteSettingValues | False |
+| [Drilling.File/JHMI/CSettingFile.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L122-L122) | WriteSettingValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1568,14 +1564,14 @@ flowchart TD
 
 ### LocalFunctionStatement `IsUse` · L369–372
 
-[Drilling.File/JHMI/CSettingFile.cs:369–372](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L369-L372)
+[Drilling.File/JHMI/CSettingFile.cs:369–372](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L369-L372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool IsUse(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1595,14 +1591,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildSettingValueRow` · L374–382
 
-[Drilling.File/JHMI/CSettingFile.cs:374–382](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L374-L382)
+[Drilling.File/JHMI/CSettingFile.cs:374–382](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L374-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, string> BuildSettingValueRow(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1634,14 +1630,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSavedSection` · L388–406
 
-[Drilling.File/JHMI/CSettingFile.cs:388–406](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L388-L406)
+[Drilling.File/JHMI/CSettingFile.cs:388–406](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L388-L406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.JHMI.CSettingFile.ValidateSavedSection(Drilling.Common.Managers.EN_SETTING_TAB, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1654,7 +1650,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L123-L123) | ValidateSavedSection | False |
+| [Drilling.File/JHMI/CSettingFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L123-L123) | ValidateSavedSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1712,14 +1708,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSectionParameters` · L408–452
 
-[Drilling.File/JHMI/CSettingFile.cs:408–452](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L408-L452)
+[Drilling.File/JHMI/CSettingFile.cs:408–452](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L408-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.JHMI.CSettingFile.ValidateSectionParameters(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, System.Collections.Generic.IReadOnlyList<Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1733,7 +1729,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L115-L115) | ValidateSectionParameters | False |
+| [Drilling.File/JHMI/CSettingFile.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L115-L115) | ValidateSectionParameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1816,14 +1812,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L410–413
 
-[Drilling.File/JHMI/CSettingFile.cs:410–413](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L410-L413)
+[Drilling.File/JHMI/CSettingFile.cs:410–413](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L410-L413)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1850,14 +1846,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L415–418
 
-[Drilling.File/JHMI/CSettingFile.cs:415–418](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L415-L418)
+[Drilling.File/JHMI/CSettingFile.cs:415–418](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L415-L418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectName(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1877,14 +1873,14 @@ flowchart TD
 
 ### MethodDeclaration `GetParameterKey` · L454–457
 
-[Drilling.File/JHMI/CSettingFile.cs:454–457](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L454-L457)
+[Drilling.File/JHMI/CSettingFile.cs:454–457](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L454-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.GetParameterKey(Drilling.Common.Managers.ST_SYSTEM_PARAMETER) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1896,11 +1892,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L78-L78) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L126-L126) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L394-L394) | GetParameterKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L423-L423) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L78-L78) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L126-L126) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L394-L394) | GetParameterKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L423-L423) | GetParameterKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1920,14 +1916,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateIntParameter` · L459–467
 
-[Drilling.File/JHMI/CSettingFile.cs:459–467](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L459-L467)
+[Drilling.File/JHMI/CSettingFile.cs:459–467](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L459-L467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.ValidateIntParameter(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1940,7 +1936,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L437-L437) | ValidateIntParameter | False |
+| [Drilling.File/JHMI/CSettingFile.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L437-L437) | ValidateIntParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1972,14 +1968,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateDoubleParameter` · L469–487
 
-[Drilling.File/JHMI/CSettingFile.cs:469–487](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L469-L487)
+[Drilling.File/JHMI/CSettingFile.cs:469–487](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L469-L487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.ValidateDoubleParameter(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -1992,7 +1988,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L438-L438) | ValidateDoubleParameter | False |
+| [Drilling.File/JHMI/CSettingFile.cs:438–438](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L438-L438) | ValidateDoubleParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2046,14 +2042,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateBoolParameter` · L489–493
 
-[Drilling.File/JHMI/CSettingFile.cs:489–493](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L489-L493)
+[Drilling.File/JHMI/CSettingFile.cs:489–493](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L489-L493)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.ValidateBoolParameter(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2066,7 +2062,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L439-L439) | ValidateBoolParameter | False |
+| [Drilling.File/JHMI/CSettingFile.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L439-L439) | ValidateBoolParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2090,14 +2086,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateNumericRange` · L495–503
 
-[Drilling.File/JHMI/CSettingFile.cs:495–503](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L495-L503)
+[Drilling.File/JHMI/CSettingFile.cs:495–503](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L495-L503)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.ValidateNumericRange(Drilling.File.JHMI.CSettingFile.ST_SETTING_FORM_ITEM, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2110,8 +2106,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L466-L466) | ValidateNumericRange | False |
-| [Drilling.File/JHMI/CSettingFile.cs:486–486](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L486-L486) | ValidateNumericRange | False |
+| [Drilling.File/JHMI/CSettingFile.cs:466–466](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L466-L466) | ValidateNumericRange | False |
+| [Drilling.File/JHMI/CSettingFile.cs:486–486](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L486-L486) | ValidateNumericRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2141,21 +2137,21 @@ flowchart TD
 
 ### MethodDeclaration `GetFormPath` · L505–508
 
-[Drilling.File/JHMI/CSettingFile.cs:505–508](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L505-L508)
+[Drilling.File/JHMI/CSettingFile.cs:505–508](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L505-L508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.GetFormPath() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L152-L152) | GetFormPath | False |
-| [Drilling.File/JHMI/CSettingFile.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L192-L192) | GetFormPath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L152-L152) | GetFormPath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L192-L192) | GetFormPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2174,22 +2170,22 @@ flowchart TD
 
 ### MethodDeclaration `GetValuePath` · L510–513
 
-[Drilling.File/JHMI/CSettingFile.cs:510–513](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L510-L513)
+[Drilling.File/JHMI/CSettingFile.cs:510–513](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L510-L513)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.GetValuePath() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L330-L330) | GetValuePath | False |
-| [Drilling.File/JHMI/CSettingFile.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L364-L364) | GetValuePath | False |
-| [Drilling.File/JHMI/CSettingFile.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L385-L385) | GetValuePath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L330-L330) | GetValuePath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L364-L364) | GetValuePath | False |
+| [Drilling.File/JHMI/CSettingFile.cs:385–385](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L385-L385) | GetValuePath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2208,14 +2204,14 @@ flowchart TD
 
 ### MethodDeclaration `GetValue` · L515–524
 
-[Drilling.File/JHMI/CSettingFile.cs:515–524](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L515-L524)
+[Drilling.File/JHMI/CSettingFile.cs:515–524](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L515-L524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.GetValue(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2230,10 +2226,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L34-L34) | GetValue | False |
-| [Drilling.File/JHMI/CSettingFile.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L72-L72) | GetValue | False |
-| [Drilling.File/JHMI/CSettingFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L97-L97) | GetValue | False |
-| [Drilling.File/JHMI/CSettingFile.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L380-L380) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L34-L34) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L72-L72) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L97-L97) | GetValue | False |
+| [Drilling.File/JHMI/CSettingFile.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L380-L380) | GetValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2277,14 +2273,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateKey` · L526–529
 
-[Drilling.File/JHMI/CSettingFile.cs:526–529](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L526-L529)
+[Drilling.File/JHMI/CSettingFile.cs:526–529](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L526-L529)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.CreateKey(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2297,13 +2293,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L200-L200) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L213-L213) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L351-L351) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L395-L395) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L517-L517) | CreateKey | False |
-| [Drilling.File/JHMI/CSettingFile.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L521-L521) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L118-L118) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L200-L200) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L213-L213) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L351-L351) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:395–395](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L395-L395) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:517–517](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L517-L517) | CreateKey | False |
+| [Drilling.File/JHMI/CSettingFile.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L521-L521) | CreateKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2326,14 +2322,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeTab` · L531–541
 
-[Drilling.File/JHMI/CSettingFile.cs:531–541](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L531-L541)
+[Drilling.File/JHMI/CSettingFile.cs:531–541](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L531-L541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.NormalizeTab(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2345,8 +2341,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L155-L155) | NormalizeTab | False |
-| [Drilling.File/JHMI/CSettingFile.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L528-L528) | NormalizeTab | False |
+| [Drilling.File/JHMI/CSettingFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L155-L155) | NormalizeTab | False |
+| [Drilling.File/JHMI/CSettingFile.cs:528–528](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L528-L528) | NormalizeTab | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2379,14 +2375,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeSettingText` · L543–546
 
-[Drilling.File/JHMI/CSettingFile.cs:543–546](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L543-L546)
+[Drilling.File/JHMI/CSettingFile.cs:543–546](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L543-L546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.NormalizeSettingText(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2399,7 +2395,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L156-L156) | NormalizeSettingText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L156-L156) | NormalizeSettingText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2423,14 +2419,14 @@ flowchart TD
 
 ### MethodDeclaration `GetOrDefault` · L548–551
 
-[Drilling.File/JHMI/CSettingFile.cs:548–551](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L548-L551)
+[Drilling.File/JHMI/CSettingFile.cs:548–551](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L548-L551)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.GetOrDefault(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2443,7 +2439,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L158-L158) | GetOrDefault | False |
+| [Drilling.File/JHMI/CSettingFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L158-L158) | GetOrDefault | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2463,14 +2459,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDataType` · L553–562
 
-[Drilling.File/JHMI/CSettingFile.cs:553–562](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L553-L562)
+[Drilling.File/JHMI/CSettingFile.cs:553–562](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L553-L562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.File.JHMI.CSettingFile.ReadDataType(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2482,7 +2478,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L174-L174) | ReadDataType | False |
+| [Drilling.File/JHMI/CSettingFile.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L174-L174) | ReadDataType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2513,14 +2509,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L564–572
 
-[Drilling.File/JHMI/CSettingFile.cs:564–572](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L564-L572)
+[Drilling.File/JHMI/CSettingFile.cs:564–572](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L564-L572)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.File.JHMI.CSettingFile.ReadBool(string, bool) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2533,8 +2529,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L176-L176) | ReadBool | False |
-| [Drilling.File/JHMI/CSettingFile.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L177-L177) | ReadBool | False |
+| [Drilling.File/JHMI/CSettingFile.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L176-L176) | ReadBool | False |
+| [Drilling.File/JHMI/CSettingFile.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L177-L177) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2572,14 +2568,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L574–577
 
-[Drilling.File/JHMI/CSettingFile.cs:574–577](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L574-L577)
+[Drilling.File/JHMI/CSettingFile.cs:574–577](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L574-L577)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.File.JHMI.CSettingFile.ReadInt(string, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2608,14 +2604,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L579–582
 
-[Drilling.File/JHMI/CSettingFile.cs:579–582](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L579-L582)
+[Drilling.File/JHMI/CSettingFile.cs:579–582](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L579-L582)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.File.JHMI.CSettingFile.ReadDouble(string, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2628,8 +2624,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L179-L179) | ReadDouble | False |
-| [Drilling.File/JHMI/CSettingFile.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L180-L180) | ReadDouble | False |
+| [Drilling.File/JHMI/CSettingFile.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L179-L179) | ReadDouble | False |
+| [Drilling.File/JHMI/CSettingFile.cs:180–180](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L180-L180) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2649,14 +2645,14 @@ flowchart TD
 
 ### MethodDeclaration `ToTabText` · L584–590
 
-[Drilling.File/JHMI/CSettingFile.cs:584–590](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L584-L590)
+[Drilling.File/JHMI/CSettingFile.cs:584–590](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L584-L590)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CSettingFile.ToTabText(Drilling.Common.Managers.EN_SETTING_TAB) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CSettingFile |
+| 소속 타입 | source:Drilling.File/JHMI/CSettingFile.cs:385:ClassDeclaration |
 
 입력 계약:
 
@@ -2668,16 +2664,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CSettingFile.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L26-L26) | ToTabText | False |
-| [Drilling.File/JHMI/CSettingFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L59-L59) | ToTabText | False |
-| [Drilling.File/JHMI/CSettingFile.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CSettingFile.cs#L391-L391) | ToTabText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L26-L26) | ToTabText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L59-L59) | ToTabText | False |
+| [Drilling.File/JHMI/CSettingFile.cs:391–391](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CSettingFile.cs#L391-L391) | ToTabText | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 589 | section.ToString().ToUpperInvariant | resolved | string string.ToUpperInvariant() |
-| 589 | section.ToString | resolved · 동적 구현 선택 가능 | string System.Enum.ToString() |
+| 589 | section.ToString().ToUpperInvariant | unresolved | None |
+| 589 | section.ToString | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

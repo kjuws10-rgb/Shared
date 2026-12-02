@@ -1,0 +1,234 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/MeasurementStateCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000002 | using System.Reflection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json.Nodes;
+L000004 | using System.Text.Json.Nodes; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000005 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000006 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000007 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000008 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L9: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.File.ReviewOffset;
+L000009 | using Drilling.File.ReviewOffset; ⟦EOL⟧
+L000010 |  ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000011 | internal static partial class Program ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 | { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000013 |     private static async Task RunMeasurementStateChecks() ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000014 |     { ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ST_REVIEW_OFFSET_ROW> Working(Program.Fixture, Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary
+L000015 |         static Dictionary<string,ST_REVIEW_OFFSET_ROW> Working(Fixture f,CManualInspectionSource s,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values,bool resetAll=false) ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionBackend).GetMethod("BuildWorkingRows",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(f.Backend,[s,values,resetAll]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionBackend).GetMethod("BuildWorkingRows",BindingFlags.Instance|BindingFlags.NonPublic)
+L000016 |             =>(Dictionary<string,ST_REVIEW_OFFSET_ROW>)typeof(CManualInspectionBackend).GetMethod("BuildWorkingRows",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(f.Backend,[s,values,resetAll])!; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSource Reset(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlySet<string>, System.Collections.Generic.IReadOnlyList<int>?)
+L000017 |         static CManualInspectionSource Reset(CManualInspectionSource s,IReadOnlySet<string> keys,IReadOnlyList<int>? cells=null)=>s with ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: Points=s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=p.IsMeasurementOffsetInitialized||keys.Contains(p.OffsetKey)}).ToArray() / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=p.IsMeasurementOffsetInitialized||keys.Contains(p.OffsetKey) / 값을 대상에 대입합니다: InitializationOffsetKeys=keys / 값을 대상에 대입합니다: InitializationCellNos=cells??[] / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=p.IsMeasurementOffsetInitialized||keys.Contains(p.OffsetKey)}).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000018 |         {Points=s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=p.IsMeasurementOffsetInitialized||keys.Contains(p.OffsetKey)}).ToArray(),InitializationOffsetKeys=keys,InitializationCellNos=cells??[]}; ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.ToDictionary(p=>p.Key,p=>keys.Contains(p.OffsetKey)?ST_MANUAL_OFFSET.Zero:s.Values[p.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.Contains(p.OffsetKey) / 조건에 따라 결과식을 선택합니다: keys.Contains(p.OffsetKey)?ST_MANUAL_OFFSET.Zero:s.Values[p.Key]
+L000019 |         static Dictionary<string,ST_MANUAL_OFFSET> Values(CManualInspectionSource s,IReadOnlySet<string> keys)=>s.Points.ToDictionary(p=>p.Key,p=>keys.Contains(p.OffsetKey)?ST_MANUAL_OFFSET.Zero:s.Values[p.Key]); ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Program.Fixture F, Drilling.UI.Menu.Menus.CManualInspectionSource S, string Path, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE Bundle)> ExportZero(bool)
+L000020 |         async Task<(Fixture F,CManualInspectionSource S,string Path,ST_MANUAL_OFFSET_BUNDLE Bundle)> ExportZero(bool init) ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 ExportZero.
+L000021 |         { ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=init / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=init}]) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=init}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInit
+L000022 |             var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=init}]);var s=await f.Backend.LoadAsync(null,default);var path=Path.Combine(f.Root,"state.json"); ⟦EOL⟧
+// 해설 L23: 비동기 완료를 기다립니다: await f.Backend.ExportOffsetBundleAsync(s,s.Values,path,false,false,default) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportOffsetBundleAsync(s,s.Values,path,false,false,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(path) / 호출자에게 값 또는 제어를 반환합니다: return(f,s,path,CManualInspectionOffsetBundle.Deserialize(await System.IO.File.R
+L000023 |             await f.Backend.ExportOffsetBundleAsync(s,s.Values,path,false,false,default);return(f,s,path,CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path))); ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 ExportZero.
+L000024 |         } ⟦EOL⟧
+// 해설 L25: 비동기 완료를 기다립니다: await Check("measurement_state_csv_preserves_explicit_init_zero_and_origin_time",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}] / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_csv_preserves_explicit_init_zero_and_origin_time",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=tr…
+L000025 |         await Check("measurement_state_csv_preserves_explicit_init_zero_and_origin_time",async()=> ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000026 |         { ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(saved.FilePath) / 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000027 |             var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]);var csv=await System.IO.File.ReadAllTextAsync(saved.FilePath);var row=(await f.Offsets.LoadLatest("QA")).Rows.Single(); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(csv.Contains("MEASUREMENT_STATE")&&csv.Contains("INITIALIZED")&&row.IsMeasurementOffsetInitialized&&row.MeasurementInitializedAt.HasValue) / 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Contains("MEASUREMENT_STATE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: csv.Contains("INITIALIZED")
+L000028 |             True(csv.Contains("MEASUREMENT_STATE")&&csv.Contains("INITIALIZED")&&row.IsMeasurementOffsetInitialized&&row.MeasurementInitializedAt.HasValue); ⟦EOL⟧
+// 해설 L29: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(s.Points.Single(p=>p.ShotNo==1).IsMeasurementOffsetInitialized&&s.Values.Values.All(v=>v.IsFinite)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Single(p=>p.ShotNo==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Values.Values.All(v=>v.IsFinite) / 지역 변수를 선언합니다: var s=await f.Backend.LoadAsync(null,default); / 변수의 초기값을 지정합니다: s=await f.Backend.LoadAsync(null,default)
+L000029 |             var s=await f.Backend.LoadAsync(null,default);True(s.Points.Single(p=>p.ShotNo==1).IsMeasurementOffsetInitialized&&s.Values.Values.All(v=>v.IsFinite)); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000030 |         }); ⟦EOL⟧
+// 해설 L31: 비동기 완료를 기다립니다: await Check("measurement_state_csv_keeps_real_measured_zero_distinct_from_init",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]);var row=(await f.Offsets.LoadLatest / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_csv_keeps_real_measured_zero_distinct_from_init",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]);var row=(await f.Offsets.LoadLa…
+L000031 |         await Check("measurement_state_csv_keeps_real_measured_zero_distinct_from_init",async()=> ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",0,0){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await f.Offsets.LoadLatest("QA")).Rows.Single() / 함수·델리게이트 또는 객체 생
+L000033 |             var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]);var row=(await f.Offsets.LoadLatest("QA")).Rows.Single();var s=await f.Backend.LoadAsync(null,default); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!row.IsMeasurementOffsetInitialized&&row.MeasurementInitializedAt is null&&!s.Points.Single(p=>p.ShotNo==1).IsMeasurementOffsetInitialized&&s.AppliedOffsetKeys.Count==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Single(p=>p.ShotNo==1)
+L000034 |             True(!row.IsMeasurementOffsetInitialized&&row.MeasurementInitializedAt is null&&!s.Points.Single(p=>p.ShotNo==1).IsMeasurementOffsetInitialized&&s.AppliedOffsetKeys.Count==1); ⟦EOL⟧
+// 해설 L35: 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await System.IO.File.ReadAllTextAsync(saved.FilePath)).Contains("MEASURED")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (await System.IO.File.ReadAllTextAsync(saved.FilePath)).Contains("MEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(saved.FilePath)
+L000035 |             True((await System.IO.File.ReadAllTextAsync(saved.FilePath)).Contains("MEASURED")); ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000036 |         }); ⟦EOL⟧
+// 해설 L37: 비동기 완료를 기다립니다: await Check("measurement_state_csv_legacy_header_without_optional_columns_still_loads_as_measured",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.001,-.002){IsDesignCoordinate=true}]);var lines / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_csv_legacy_header_without_optional_columns_still_loads_as_measured",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.001,-.002){IsDesignCoordinate=true}]);var l…
+L000037 |         await Check("measurement_state_csv_legacy_header_without_optional_columns_still_loads_as_measured",async()=> ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000038 |         { ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.001,-.002){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllLinesAsync(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.001,-.002){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.001,-.002){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllLinesAsync(saved.FilePath) / 지역 변수를 선언합니다: var f=new Fixtur
+L000039 |             var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.001,-.002){IsDesignCoordinate=true}]);var lines=await System.IO.File.ReadAllLinesAsync(saved.FilePath); ⟦EOL⟧
+// 해설 L40: 값을 대상에 대입합니다: lines[i]=string.Join(',',lines[i].Split(',').Take(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.FindIndex(lines,l=>l.StartsWith("CELLID,",StringComparison.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: l.StartsWith("CELLID,",StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(header>=0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(lines[i]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(',',lines[i].Split(',').Take(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: lines[i].Split(',').Take(5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: lines[i].Split(',')
+L000040 |             var header=Array.FindIndex(lines,l=>l.StartsWith("CELLID,",StringComparison.Ordinal));True(header>=0);for(var i=header;i<lines.Length;i++)if(!string.IsNullOrWhiteSpace(lines[i]))lines[i]=string.Join(',',lines[i].Split(',').Take(5)); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await System.IO.File.WriteAllLinesAsync(saved.FilePath,lines) / 비동기 완료를 기다립니다: await new CReviewOffsetFile(f.Root+"/Config").LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllLinesAsync(saved.FilePath,lines) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(f.Root+"/Config").LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(f.Root+"/Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(old.Rows.Single().ReviewOffsetX==.001&&!old.Rows.Single().IsMeasurementOffsetInitialized&&!old.HasMeasurement
+L000041 |             await System.IO.File.WriteAllLinesAsync(saved.FilePath,lines);var old=await new CReviewOffsetFile(f.Root+"/Config").LoadLatest("QA");True(old.Rows.Single().ReviewOffsetX==.001&&!old.Rows.Single().IsMeasurementOffsetInitialized&&!old.HasMeasurementStateMetadata); ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000042 |         }); ⟦EOL⟧
+// 해설 L43: 비동기 완료를 기다립니다: await Check("measurement_state_csv_state_only_transition_creates_new_file_and_preserves_old_bytes",async()=> { var f=new Fixture();var a=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]);var bytes=await Syst / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_csv_state_only_transition_creates_new_file_and_preserves_old_bytes",async()=> { var f=new Fixture();var a=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]);var bytes=await …
+L000043 |         await Check("measurement_state_csv_state_only_transition_creates_new_file_and_preserves_old_bytes",async()=> ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000044 |         { ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllBytesAsync(a.FilePath) / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다
+L000045 |             var f=new Fixture();var a=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]);var bytes=await System.IO.File.ReadAllBytesAsync(a.FilePath);var b=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(a.FilePath!=b.FilePath&&System.IO.File.ReadAllBytes(a.FilePath).SequenceEqual(bytes)&&b.Rows.Single().IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(a.FilePath).SequenceEqual(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(a.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: b.Rows.Single()
+L000046 |             True(a.FilePath!=b.FilePath&&System.IO.File.ReadAllBytes(a.FilePath).SequenceEqual(bytes)&&b.Rows.Single().IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000047 |         }); ⟦EOL⟧
+// 해설 L48: 비동기 완료를 기다립니다: await Check("measurement_state_csv_rejects_initialized_nonzero_instead_of_hiding_real_offset",async()=> { var f=new Fixture();await Reject(()=>f.Offsets.SaveNew("QA",[new(1,"A1",.001,0){IsDesignCoordinate=true,IsMeasurementOffsetI / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_csv_rejects_initialized_nonzero_instead_of_hiding_real_offset",async()=> { var f=new Fixture();await Reject(()=>f.Offsets.SaveNew("QA",[new(1,"A1",.001,0){IsDesignCoordinate=true,IsMeasurementOff…
+L000048 |         await Check("measurement_state_csv_rejects_initialized_nonzero_instead_of_hiding_real_offset",async()=> ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000049 |         { ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 비동기 완료를 기다립니다: await Reject(()=>f.Offsets.SaveNew("QA",[new(1,"A1",.001,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>f.Offsets.SaveNew("QA",[new(1,"A1",.001,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.001,0){IsDesignCoordinate=true,IsMeasurementOffsetInit
+L000050 |             var f=new Fixture();await Reject(()=>f.Offsets.SaveNew("QA",[new(1,"A1",.001,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}])); ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000051 |         }); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await Check("measurement_state_scoped_cell_init_resets_hidden_same_cell_legacy_but_preserves_other_cells",async()=> { var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999", / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_scoped_cell_init_resets_hidden_same_cell_legacy_but_preserves_other_cells",async()=> { var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ9…
+L000052 |         await Check("measurement_state_scoped_cell_init_resets_hidden_same_cell_legacy_but_preserves_other_cells",async()=> ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000053 |         { ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate=true},new(99,"ZZ999",.9,1){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate=true},new(99,"ZZ999",.9,1){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생
+L000054 |             var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate=true},new(99,"ZZ999",.9,1){IsDesignCoordinate=true}]);var s=await f.Backend.LoadAsync(null,default);var keys=s.Points.Select(p=>p.OffsetKey).ToHashSet(); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: Working(f,Reset(s,keys,[1]),Values(s,keys)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reset(s,keys,[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Values(s,keys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(next["1:ZZ999"].ReviewOffsetX==0&&next["1:ZZ999"].IsMeasurementOffsetInitialized&&next["99:ZZ999"].ReviewOffsetX==.9&&!next["99:ZZ999"].IsMeasurementOffsetInitialized) / 지역 변수를 선언합니다: var next=Working(f,Reset(s,keys,[1]),Values(s,keys)); / 변수의 초기값을 지정합니다: next=Working(f,Reset(s,keys,[1]),Values(s,keys))
+L000055 |             var next=Working(f,Reset(s,keys,[1]),Values(s,keys));True(next["1:ZZ999"].ReviewOffsetX==0&&next["1:ZZ999"].IsMeasurementOffsetInitialized&&next["99:ZZ999"].ReviewOffsetX==.9&&!next["99:ZZ999"].IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000056 |         }); ⟦EOL⟧
+// 해설 L57: 비동기 완료를 기다립니다: await Check("measurement_state_scoped_head_init_keeps_unknown_head_legacy_rows",async()=> { var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate= / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_scoped_head_init_keeps_unknown_head_legacy_rows",async()=> { var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordin…
+L000057 |         await Check("measurement_state_scoped_head_init_keeps_unknown_head_legacy_rows",async()=> ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000058 |         { ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.004,-.005){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(
+L000059 |             var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.004,-.005){IsDesignCoordinate=true},new(1,"ZZ999",.7,.8){IsDesignCoordinate=true}]);var s=await f.Backend.LoadAsync(null,default);var target=s.Points.First(p=>p.ShotNo==1);var keys=new HashSet<string>{target.OffsetKey};var next=Working(f,Reset(s,keys),Values(s,keys)); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(next["1:A1"].IsMeasurementOffsetInitialized&&next["1:A1"].ReviewOffsetX==0&&next["1:ZZ999"].ReviewOffsetX==.7&&!next["1:ZZ999"].IsMeasurementOffsetInitialized)
+L000060 |             True(next["1:A1"].IsMeasurementOffsetInitialized&&next["1:A1"].ReviewOffsetX==0&&next["1:ZZ999"].ReviewOffsetX==.7&&!next["1:ZZ999"].IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000061 |         }); ⟦EOL⟧
+// 해설 L62: 비동기 완료를 기다립니다: await Check("measurement_state_unrelated_partial_save_does_not_renew_old_init_timestamp",async()=> { var f=new Fixture();var oldTime=DateTimeOffset.Parse("2026-11-01T03:00:00+09:00");await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){I / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_unrelated_partial_save_does_not_renew_old_init_timestamp",async()=> { var f=new Fixture();var oldTime=DateTimeOffset.Parse("2026-11-01T03:00:00+09:00");await f.Offsets.SaveNew("QA",[new(1,"A1",0,…
+L000062 |         await Check("measurement_state_unrelated_partial_save_does_not_renew_old_init_timestamp",async()=> ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000063 |         { ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 값을 대상에 대입합니다: MeasurementInitializedAt=oldTime / 값을 대상에 대입합니다: values[other.Key]=new(1,2) / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true,MeasurementInitializedAt=oldTime}]) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.Parse("2026-11-01T03:00:00+09:00") / 함수·델리게이트 또는 객체 생성자
+L000064 |             var f=new Fixture();var oldTime=DateTimeOffset.Parse("2026-11-01T03:00:00+09:00");await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true,MeasurementInitializedAt=oldTime}]);var s=await f.Backend.LoadAsync(null,default);var other=s.Points.First(p=>p.ShotNo!=1);var values=s.Values.ToDictionary(p=>p.Key,p=>p.Value);values[other.Key]=new(1,2); ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: Points=s.Points.Select(p=>p.OffsetKey==other.OffsetKey?p with{IsMeasurementOffsetInitialized=false}:p).ToArray() / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=false / 값을 대상에 대입합니다: HasExplicitMeasurementState=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Select(p=>p.OffsetKey==other.OffsetKey?p with{IsMeasurementOffsetInitialized=false}:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Select(p=>p.OffsetKey==other.OffsetKey?p with{IsMeasurementOffsetInitialized=false}:p) / 조건에 따라 결과식을 선택합니다: p.OffsetKey==other.OffsetKey?p
+L000065 |             var measured=s with{Points=s.Points.Select(p=>p.OffsetKey==other.OffsetKey?p with{IsMeasurementOffsetInitialized=false}:p).ToArray(),HasExplicitMeasurementState=true}; ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: Working(f,measured,values) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(next["1:A1"].IsMeasurementOffsetInitialized&&next["1:A1"].MeasurementInitializedAt==oldTime) / 지역 변수를 선언합니다: var next=Working(f,measured,values); / 변수의 초기값을 지정합니다: next=Working(f,measured,values)
+L000066 |             var next=Working(f,measured,values);True(next["1:A1"].IsMeasurementOffsetInitialized&&next["1:A1"].MeasurementInitializedAt==oldTime); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 비동기 완료를 기다립니다: await Check("measurement_state_reinit_same_zero_explicitly_renews_only_its_scope_timestamp",async()=> { var f=new Fixture();var oldTime=DateTimeOffset.Parse("2026-11-01T03:00:00+09:00");await f.Offsets.SaveNew("QA",[new(1,"A1",0,0 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_reinit_same_zero_explicitly_renews_only_its_scope_timestamp",async()=> { var f=new Fixture();var oldTime=DateTimeOffset.Parse("2026-11-01T03:00:00+09:00");await f.Offsets.SaveNew("QA",[new(1,"A1"…
+L000068 |         await Check("measurement_state_reinit_same_zero_explicitly_renews_only_its_scope_timestamp",async()=> ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000069 |         { ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 값을 대상에 대입합니다: MeasurementInitializedAt=oldTime / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true,MeasurementInitializedAt=oldTime}]) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.Parse("2026-11-01T03:00:00+09:00") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1"
+L000070 |             var f=new Fixture();var oldTime=DateTimeOffset.Parse("2026-11-01T03:00:00+09:00");await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true,MeasurementInitializedAt=oldTime}]);var s=await f.Backend.LoadAsync(null,default);var target=s.Points.Single(p=>p.ShotNo==1);var keys=new HashSet<string>{target.OffsetKey};var next=Working(f,Reset(s,keys),Values(s,keys)); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(next["1:A1"].IsMeasurementOffsetInitialized&&next["1:A1"].MeasurementInitializedAt is null)
+L000071 |             True(next["1:A1"].IsMeasurementOffsetInitialized&&next["1:A1"].MeasurementInitializedAt is null); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 비동기 완료를 기다립니다: await Check("measurement_state_portable_schema_two_preserves_init_and_import_metadata",async()=> { var(f,s,path,b)=await ExportZero(true);True(b.SchemaVersion.EndsWith("/2")&&b.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOff / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_portable_schema_two_preserves_init_and_import_metadata",async()=> { var(f,s,path,b)=await ExportZero(true);True(b.SchemaVersion.EndsWith("/2")&&b.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasuremen…
+L000073 |         await Check("measurement_state_portable_schema_two_preserves_init_and_import_metadata",async()=> ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: var(f,s,path,b)=await ExportZero(true) / 비동기 완료를 기다립니다: await ExportZero(true) / 비동기 완료를 기다립니다: await f.Backend.ImportOffsetBundleAsync(s,path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportZero(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.SchemaVersion.EndsWith("/2")&&b.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: b.SchemaVersion.EndsWith("/2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: b.ReviewRows.Single(r=>r.ShotId=="A1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(
+L000075 |             var(f,s,path,b)=await ExportZero(true);True(b.SchemaVersion.EndsWith("/2")&&b.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOffsetInitialized);var imported=await f.Backend.ImportOffsetBundleAsync(s,path,default); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Single(p=>p.ShotNo==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(imported[target.Key]==ST_MANUAL_OFFSET.Zero&&f.Backend.ImportedInitializedOffsetKeys.Contains(target.OffsetKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedInitializedOffsetKeys.Contains(target.OffsetKey) / 지역 변수를 선언합니다: var target=s.Points.Single(p=>p.ShotNo==1); / 변수의 초기값을 지정합니다: target=s.Points.Single(p=>p.ShotNo==1)
+L000076 |             var target=s.Points.Single(p=>p.ShotNo==1);True(imported[target.Key]==ST_MANUAL_OFFSET.Zero&&f.Backend.ImportedInitializedOffsetKeys.Contains(target.OffsetKey)); ⟦EOL⟧
+// 해설 L77: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000077 |         }); ⟦EOL⟧
+// 해설 L78: 비동기 완료를 기다립니다: await Check("measurement_state_portable_measured_zero_has_no_initialized_import_metadata",async()=> { var(f,s,path,b)=await ExportZero(false);await f.Backend.ImportOffsetBundleAsync(s,path,default);var real=s.Points.Single(p=>p.Sh / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_portable_measured_zero_has_no_initialized_import_metadata",async()=> { var(f,s,path,b)=await ExportZero(false);await f.Backend.ImportOffsetBundleAsync(s,path,default);var real=s.Points.Single(p=>…
+L000078 |         await Check("measurement_state_portable_measured_zero_has_no_initialized_import_metadata",async()=> ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000079 |         { ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: var(f,s,path,b)=await ExportZero(false) / 비동기 완료를 기다립니다: await ExportZero(false) / 비동기 완료를 기다립니다: await f.Backend.ImportOffsetBundleAsync(s,path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportZero(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Single(p=>p.ShotNo==1) / 지역 변수를 선언합니다: var real=s.Points.Single(p=>p.ShotNo==1); / 변수의 초기값을 지정합니다: real=s.Points.Single(p=>p.ShotNo==1)
+L000080 |             var(f,s,path,b)=await ExportZero(false);await f.Backend.ImportOffsetBundleAsync(s,path,default);var real=s.Points.Single(p=>p.ShotNo==1); ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!b.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOffsetInitialized&&!f.Backend.ImportedInitializedOffsetKeys.Contains(real.OffsetKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: b.ReviewRows.Single(r=>r.ShotId=="A1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportedInitializedOffsetKeys.Contains(real.OffsetKey)
+L000081 |             True(!b.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOffsetInitialized&&!f.Backend.ImportedInitializedOffsetKeys.Contains(real.OffsetKey)); ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000082 |         }); ⟦EOL⟧
+// 해설 L83: 비동기 완료를 기다립니다: await Check("measurement_state_portable_schema_one_without_new_fields_remains_supported",async()=> { var(f,s,path,b)=await ExportZero(false);var node=JsonNode.Parse(CManualInspectionOffsetBundle.Serialize(b))!.AsObject();node["sch / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_portable_schema_one_without_new_fields_remains_supported",async()=> { var(f,s,path,b)=await ExportZero(false);var node=JsonNode.Parse(CManualInspectionOffsetBundle.Serialize(b))!.AsObject();node[…
+L000083 |         await Check("measurement_state_portable_schema_one_without_new_fields_remains_supported",async()=> ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000084 |         { ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: var(f,s,path,b)=await ExportZero(false) / 값을 대상에 대입합니다: node["schemaVersion"]=CManualInspectionOffsetBundle.LegacySchema / 비동기 완료를 기다립니다: await ExportZero(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportZero(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonNode.Parse(CManualInspectionOffsetBundle.Serialize(b))!.AsObject() / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonNode.Parse(CManualInspectionOffsetBundle.Serialize(b)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionOffsetBundle.Serialize(b) / 지역 변수를 선언합니다: var node=JsonNode.Parse(CManualInspection
+L000085 |             var(f,s,path,b)=await ExportZero(false);var node=JsonNode.Parse(CManualInspectionOffsetBundle.Serialize(b))!.AsObject();node["schemaVersion"]=CManualInspectionOffsetBundle.LegacySchema; ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: node["reviewRows"]!.AsArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row!.AsObject().Remove("isMeasurementOffsetInitialized") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row!.AsObject() / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.AsObject().Remove("measurementInitializedAt") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.AsObject() / 컬렉션 요소를 순회합니다: foreach (var row in node["reviewRows"]!.AsArray())
+L000086 |             foreach(var row in node["reviewRows"]!.AsArray()){row!.AsObject().Remove("isMeasurementOffsetInitialized");row.AsObject().Remove("measurementInitializedAt");} ⟦EOL⟧
+// 해설 L87: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(path,json) / 비동기 완료를 기다립니다: await f.Backend.ImportOffsetBundleAsync(s,path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: node.ToJsonString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(path,json) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionOffsetBundle.Deserialize(json) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ImportOffsetBundleAsync(s,path,default) / 지역 변수를 선언합니다: var json=node.ToJsonString(); / 지역 변수를 선언합니다: var old=CManualInspectionOffsetBundle.Deserialize(json); / 지역
+L000087 |             var json=node.ToJsonString();await System.IO.File.WriteAllTextAsync(path,json);var old=CManualInspectionOffsetBundle.Deserialize(json);var imported=await f.Backend.ImportOffsetBundleAsync(s,path,default); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(old.SchemaVersion==CManualInspectionOffsetBundle.LegacySchema&&old.ReviewRows.All(r=>!r.IsMeasurementOffsetInitialized)&&imported.Count==s.Points.Count) / 함수·델리게이트 또는 객체 생성자를 호출합니다: old.ReviewRows.All(r=>!r.IsMeasurementOffsetInitialized)
+L000088 |             True(old.SchemaVersion==CManualInspectionOffsetBundle.LegacySchema&&old.ReviewRows.All(r=>!r.IsMeasurementOffsetInitialized)&&imported.Count==s.Points.Count); ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000089 |         }); ⟦EOL⟧
+// 해설 L90: 비동기 완료를 기다립니다: await Check("measurement_state_portable_schema_one_cannot_inject_new_init_state",async()=> { var(_,_,_,b)=await ExportZero(true);await Reject(()=>Task.Run(()=>CManualInspectionOffsetBundle.Validate(b with{SchemaVersion=CManualInsp / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_portable_schema_one_cannot_inject_new_init_state",async()=> { var(_,_,_,b)=await ExportZero(true);await Reject(()=>Task.Run(()=>CManualInspectionOffsetBundle.Validate(b with{SchemaVersion=CManual…
+L000090 |         await Check("measurement_state_portable_schema_one_cannot_inject_new_init_state",async()=> ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000091 |         { ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: var(_,_,_,b)=await ExportZero(true) / 값을 대상에 대입합니다: SchemaVersion=CManualInspectionOffsetBundle.LegacySchema / 비동기 완료를 기다립니다: await ExportZero(true) / 비동기 완료를 기다립니다: await Reject(()=>Task.Run(()=>CManualInspectionOffsetBundle.Validate(b with{SchemaVersion=CManualInspectionOffsetBundle.LegacySchema}))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportZero(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Task.Run(()=>CManualInspectionOffsetBundle.Validate(b with{SchemaVersion=CManualInspectionOffsetBundle.LegacySchema}))) / 함수·델리게이트 또는 객체
+L000092 |             var(_,_,_,b)=await ExportZero(true);await Reject(()=>Task.Run(()=>CManualInspectionOffsetBundle.Validate(b with{SchemaVersion=CManualInspectionOffsetBundle.LegacySchema}))); ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000093 |         }); ⟦EOL⟧
+// 해설 L94: 비동기 완료를 기다립니다: await Check("measurement_state_portable_full_init_export_carries_gray_metadata_for_known_and_legacy_rows",async()=> { var(f,s,_,_)=await ExportZero(false);var path=Path.Combine(f.Root,"all-init.json");var zero=s.Points.ToDictionar / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_portable_full_init_export_carries_gray_metadata_for_known_and_legacy_rows",async()=> { var(f,s,_,_)=await ExportZero(false);var path=Path.Combine(f.Root,"all-init.json");var zero=s.Points.ToDicti…
+L000094 |         await Check("measurement_state_portable_full_init_export_carries_gray_metadata_for_known_and_legacy_rows",async()=> ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000095 |         { ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: var(f,s,_,_)=await ExportZero(false) / 비동기 완료를 기다립니다: await ExportZero(false) / 비동기 완료를 기다립니다: await f.Backend.ExportOffsetBundleAsync(s,zero,path,true,true,default) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportZero(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"all-init.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportOffsetBundleAsync(s,zero,path,true,true,default) / 함수·델
+L000096 |             var(f,s,_,_)=await ExportZero(false);var path=Path.Combine(f.Root,"all-init.json");var zero=s.Points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero);await f.Backend.ExportOffsetBundleAsync(s,zero,path,true,true,default);var b=CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path)); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.InitializeAllReviewRows&&b.ReviewRows.All(r=>r.IsMeasurementOffsetInitialized&&r.XMm==0&&r.YMm==0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: b.ReviewRows.All(r=>r.IsMeasurementOffsetInitialized&&r.XMm==0&&r.YMm==0)
+L000097 |             True(b.InitializeAllReviewRows&&b.ReviewRows.All(r=>r.IsMeasurementOffsetInitialized&&r.XMm==0&&r.YMm==0)); ⟦EOL⟧
+// 해설 L98: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000098 |         }); ⟦EOL⟧
+// 해설 L99: 비동기 완료를 기다립니다: await Check("measurement_state_csv_invalid_state_and_timestamp_are_not_silently_treated_as_measured",async()=> { foreach(var column in new[]{"MEASUREMENT_STATE","MEASUREMENT_INITIALIZED_AT"}) { var f=new Fixture();var saved=await  / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_csv_invalid_state_and_timestamp_are_not_silently_treated_as_measured",async()=> { foreach(var column in new[]{"MEASUREMENT_STATE","MEASUREMENT_INITIALIZED_AT"}) { var f=new Fixture();var saved=aw…
+L000099 |         await Check("measurement_state_csv_invalid_state_and_timestamp_are_not_silently_treated_as_measured",async()=> ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000100 |         { ⟦EOL⟧
+// 해설 L101: 컬렉션 요소를 순회합니다: foreach (var column in new[]{"MEASUREMENT_STATE","MEASUREMENT_INITIALIZED_AT"})
+L000101 |             foreach(var column in new[]{"MEASUREMENT_STATE","MEASUREMENT_INITIALIZED_AT"}) ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000102 |             { ⟦EOL⟧
+// 해설 L103: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllLinesAsync(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasur
+L000103 |                 var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]);var lines=await System.IO.File.ReadAllLinesAsync(saved.FilePath);var header=Array.FindIndex(lines,l=>l.StartsWith("CELLID,",StringComparison.Ordinal));var index=Array.IndexOf(lines[header].Split(','),column);True(index>=0); ⟦EOL⟧
+// 해설 L104: 값을 대상에 대입합니다: row[index]="INVALID_STATE_OR_TIMESTAMP" / 값을 대상에 대입합니다: lines[header+1]=string.Join(',',row) / 비동기 완료를 기다립니다: await System.IO.File.WriteAllLinesAsync(saved.FilePath,lines) / 함수·델리게이트 또는 객체 생성자를 호출합니다: lines[header+1].Split(',') / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(',',row) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllLinesAsync(saved.FilePath,lines) / 지역 변수를 선언합니다: var row=lines[header+1].Split(','); / 변수의 초기값을 지정합니다: row=lines[header+1].Split(',')
+L000104 |                 var row=lines[header+1].Split(',');row[index]="INVALID_STATE_OR_TIMESTAMP";lines[header+1]=string.Join(',',row);await System.IO.File.WriteAllLinesAsync(saved.FilePath,lines); ⟦EOL⟧
+// 해설 L105: 값을 대상에 대입합니다: rejected=true / 비동기 완료를 기다립니다: await new CReviewOffsetFile(f.Root+"/Config").LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(f.Root+"/Config").LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(f.Root+"/Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(rejected) / 지정 예외를 처리합니다: catch (CReviewOffsetValidationException) / 지정 예외를 처리합니다: catch (InvalidDataException) / 지정 예외를 처리합니다: catch (InvalidOperationException) / 지역 변수를 선언합니다: var rejected=false; / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: rejected
+L000105 |                 var rejected=false;try{await new CReviewOffsetFile(f.Root+"/Config").LoadLatest("QA");}catch(CReviewOffsetValidationException){rejected=true;}catch(InvalidDataException){rejected=true;}catch(InvalidOperationException){rejected=true;}True(rejected); ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000106 |             } ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000107 |         }); ⟦EOL⟧
+// 해설 L108: 비동기 완료를 기다립니다: await Check("measurement_state_active_export_keeps_saved_init_even_after_unsaved_new_measurement",async()=> { var(f,s,_,_)=await ExportZero(true);var fresh=s with{Points=s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=fal / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_state_active_export_keeps_saved_init_even_after_unsaved_new_measurement",async()=> { var(f,s,_,_)=await ExportZero(true);var fresh=s with{Points=s.Points.Select(p=>p with{IsMeasurementOffsetInitialized…
+L000108 |         await Check("measurement_state_active_export_keeps_saved_init_even_after_unsaved_new_measurement",async()=> ⟦EOL⟧
+// 해설 L109: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000109 |         { ⟦EOL⟧
+// 해설 L110: 값을 대상에 대입합니다: var(f,s,_,_)=await ExportZero(true) / 값을 대상에 대입합니다: Points=s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=false}).ToArray() / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=false / 비동기 완료를 기다립니다: await ExportZero(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExportZero(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=false}).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=false}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root,"activ
+L000110 |             var(f,s,_,_)=await ExportZero(true);var fresh=s with{Points=s.Points.Select(p=>p with{IsMeasurementOffsetInitialized=false}).ToArray()};var path=Path.Combine(f.Root,"active-after-unsaved-measurement.json"); ⟦EOL⟧
+// 해설 L111: 비동기 완료를 기다립니다: await f.Backend.ExportOffsetBundleAsync(fresh,fresh.Values,path,false,false,default) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllTextAsync(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExportOffsetBundleAsync(fresh,fresh.Values,path,false,false,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllTextAsync(path) / 지역 변수를 선언합니다: var bundle=CManualInspectionOffsetBundle.Deserialize(await System.IO.Fil
+L000111 |             await f.Backend.ExportOffsetBundleAsync(fresh,fresh.Values,path,false,false,default);var bundle=CManualInspectionOffsetBundle.Deserialize(await System.IO.File.ReadAllTextAsync(path)); ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(bundle.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOffsetInitialized&&!bundle.IsDraft) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bundle.ReviewRows.Single(r=>r.ShotId=="A1")
+L000112 |             True(bundle.ReviewRows.Single(r=>r.ShotId=="A1").IsMeasurementOffsetInitialized&&!bundle.IsDraft); ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementStateChecks()
+L000113 |         }); ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다 · 소속 RunMeasurementStateChecks.
+L000114 |     } ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다.
+L000115 | } ⟦EOL⟧

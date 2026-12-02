@@ -1,0 +1,1220 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Views/CManualInspectionView.xaml
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <UserControl x:Class="Drilling.UI.Views.CManualInspectionView"
+L000001 | <UserControl x:Class="Drilling.UI.Views.CManualInspectionView" ⟦EOL⟧
+// 해설 L2: XAML UI 구조·속성·리소스 선언입니다: xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+L000002 |              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" ⟦EOL⟧
+// 해설 L3: XAML UI 구조·속성·리소스 선언입니다: xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+L000003 |              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" ⟦EOL⟧
+// 해설 L4: XAML UI 구조·속성·리소스 선언입니다: xmlns:views="clr-namespace:Drilling.UI.Views"
+L000004 |              xmlns:views="clr-namespace:Drilling.UI.Views" ⟦EOL⟧
+// 해설 L5: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: FontFamily="Segoe UI" Loaded="View_Loaded" Unloaded="View_Unloaded"
+L000005 |              FontFamily="Segoe UI" Loaded="View_Loaded" Unloaded="View_Unloaded" ⟦EOL⟧
+// 해설 L6: XAML UI 구조·속성·리소스 선언입니다: DataContextChanged="View_DataContextChanged" PreviewKeyDown="View_PreviewKeyDown" LayoutUpdated="View_LayoutUpdated">
+L000006 |              DataContextChanged="View_DataContextChanged" PreviewKeyDown="View_PreviewKeyDown" LayoutUpdated="View_LayoutUpdated"> ⟦EOL⟧
+// 해설 L7: XAML UI 구조·속성·리소스 선언입니다: <UserControl.Resources>
+L000007 |     <UserControl.Resources> ⟦EOL⟧
+// 해설 L8: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000008 |         <!-- The combo templates below are copied from the existing Review screen; ⟦EOL⟧
+// 해설 L9: XAML UI 구조·속성·리소스 선언입니다: every surface continues to use the application's Light/Dark resources. -->
+L000009 |              every surface continues to use the application's Light/Dark resources. --> ⟦EOL⟧
+// 해설 L10: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate x:Key="ManualButtonTemplate" TargetType="Button">
+L000010 |         <ControlTemplate x:Key="ManualButtonTemplate" TargetType="Button"> ⟦EOL⟧
+// 해설 L11: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border x:Name="Shell" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+L000011 |             <Border x:Name="Shell" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" ⟦EOL⟧
+// 해설 L12: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="4" Padding="{TemplateBinding Padding}">
+L000012 |                     BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="4" Padding="{TemplateBinding Padding}"> ⟦EOL⟧
+// 해설 L13: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" RecognizesAccessKey="True" />
+L000013 |                 <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" RecognizesAccessKey="True" /> ⟦EOL⟧
+// 해설 L14: XAML 요소 범위를 닫습니다.
+L000014 |             </Border> ⟦EOL⟧
+// 해설 L15: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate.Triggers>
+L000015 |             <ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L16: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Shell" Property="Opacity" Value="0.44" /></Trigger>
+L000016 |                 <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Shell" Property="Opacity" Value="0.44" /></Trigger> ⟦EOL⟧
+// 해설 L17: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger>
+L000017 |                 <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger> ⟦EOL⟧
+// 해설 L18: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /><Setter TargetName="Shell" Property="Bo
+L000018 |                 <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /><Setter TargetName="Shell" Property="BorderThickness" Value="2" /></Trigger> ⟦EOL⟧
+// 해설 L19: XAML 요소 범위를 닫습니다.
+L000019 |             </ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L20: XAML 요소 범위를 닫습니다.
+L000020 |         </ControlTemplate> ⟦EOL⟧
+// 해설 L21: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualComboBoxItem" TargetType="ComboBoxItem">
+L000021 |         <Style x:Key="ManualComboBoxItem" TargetType="ComboBoxItem"> ⟦EOL⟧
+// 해설 L22: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}" />
+L000022 |             <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L23: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000023 |             <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L24: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="10,6" />
+L000024 |             <Setter Property="Padding" Value="10,6" /> ⟦EOL⟧
+// 해설 L25: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="13" />
+L000025 |             <Setter Property="FontSize" Value="13" /> ⟦EOL⟧
+// 해설 L26: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+L000026 |             <Setter Property="HorizontalContentAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L27: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template">
+L000027 |             <Setter Property="Template"> ⟦EOL⟧
+// 해설 L28: XAML UI 구조·속성·리소스 선언입니다: <Setter.Value>
+L000028 |                 <Setter.Value> ⟦EOL⟧
+// 해설 L29: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate TargetType="ComboBoxItem">
+L000029 |                     <ControlTemplate TargetType="ComboBoxItem"> ⟦EOL⟧
+// 해설 L30: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="ItemBorder"
+L000030 |                         <Border x:Name="ItemBorder" ⟦EOL⟧
+// 해설 L31: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Background="{TemplateBinding Background}"
+L000031 |                                 Background="{TemplateBinding Background}" ⟦EOL⟧
+// 해설 L32: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="Transparent"
+L000032 |                                 BorderBrush="Transparent" ⟦EOL⟧
+// 해설 L33: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1"
+L000033 |                                 BorderThickness="1" ⟦EOL⟧
+// 해설 L34: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Padding="{TemplateBinding Padding}">
+L000034 |                                 Padding="{TemplateBinding Padding}"> ⟦EOL⟧
+// 해설 L35: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+L000035 |                             <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" ⟦EOL⟧
+// 해설 L36: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center" />
+L000036 |                                               VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L37: XAML 요소 범위를 닫습니다.
+L000037 |                         </Border> ⟦EOL⟧
+// 해설 L38: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate.Triggers>
+L000038 |                         <ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L39: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsHighlighted" Value="True">
+L000039 |                             <Trigger Property="IsHighlighted" Value="True"> ⟦EOL⟧
+// 해설 L40: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="ItemBorder" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000040 |                                 <Setter TargetName="ItemBorder" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L41: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
+L000041 |                                 <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
+// 해설 L42: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000042 |                                 <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L43: XAML 요소 범위를 닫습니다.
+L000043 |                             </Trigger> ⟦EOL⟧
+// 해설 L44: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsSelected" Value="True">
+L000044 |                             <Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
+// 해설 L45: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="ItemBorder" Property="Background" Value="{DynamicResource ButtonPrimaryBrush}" />
+L000045 |                                 <Setter TargetName="ItemBorder" Property="Background" Value="{DynamicResource ButtonPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L46: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{DynamicResource ButtonPrimaryBorderBrush}" />
+L000046 |                                 <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{DynamicResource ButtonPrimaryBorderBrush}" /> ⟦EOL⟧
+// 해설 L47: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource ButtonTextOnColorBrush}" />
+L000047 |                                 <Setter Property="Foreground" Value="{DynamicResource ButtonTextOnColorBrush}" /> ⟦EOL⟧
+// 해설 L48: XAML 요소 범위를 닫습니다.
+L000048 |                             </Trigger> ⟦EOL⟧
+// 해설 L49: XAML 요소 범위를 닫습니다.
+L000049 |                         </ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L50: XAML 요소 범위를 닫습니다.
+L000050 |                     </ControlTemplate> ⟦EOL⟧
+// 해설 L51: XAML 요소 범위를 닫습니다.
+L000051 |                 </Setter.Value> ⟦EOL⟧
+// 해설 L52: XAML 요소 범위를 닫습니다.
+L000052 |             </Setter> ⟦EOL⟧
+// 해설 L53: XAML 요소 범위를 닫습니다.
+L000053 |         </Style> ⟦EOL⟧
+// 해설 L54: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualComboBox" TargetType="ComboBox">
+L000054 |         <Style x:Key="ManualComboBox" TargetType="ComboBox"> ⟦EOL⟧
+// 해설 L55: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="32" />
+L000055 |             <Setter Property="Height" Value="32" /> ⟦EOL⟧
+// 해설 L56: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalAlignment" Value="Stretch" />
+L000056 |             <Setter Property="HorizontalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L57: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Stretch" />
+L000057 |             <Setter Property="VerticalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L58: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000058 |             <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L59: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}" />
+L000059 |             <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L60: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource ButtonSecondaryBorderBrush}" />
+L000060 |             <Setter Property="BorderBrush" Value="{DynamicResource ButtonSecondaryBorderBrush}" /> ⟦EOL⟧
+// 해설 L61: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderThickness" Value="1" />
+L000061 |             <Setter Property="BorderThickness" Value="1" /> ⟦EOL⟧
+// 해설 L62: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="13" />
+L000062 |             <Setter Property="FontSize" Value="13" /> ⟦EOL⟧
+// 해설 L63: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontWeight" Value="SemiBold" />
+L000063 |             <Setter Property="FontWeight" Value="SemiBold" /> ⟦EOL⟧
+// 해설 L64: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="ItemContainerStyle" Value="{StaticResource ManualComboBoxItem}" />
+L000064 |             <Setter Property="ItemContainerStyle" Value="{StaticResource ManualComboBoxItem}" /> ⟦EOL⟧
+// 해설 L65: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template">
+L000065 |             <Setter Property="Template"> ⟦EOL⟧
+// 해설 L66: XAML UI 구조·속성·리소스 선언입니다: <Setter.Value>
+L000066 |                 <Setter.Value> ⟦EOL⟧
+// 해설 L67: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate TargetType="ComboBox">
+L000067 |                     <ControlTemplate TargetType="ComboBox"> ⟦EOL⟧
+// 해설 L68: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000068 |                         <Grid> ⟦EOL⟧
+// 해설 L69: XAML UI 구조·속성·리소스 선언입니다: <ToggleButton x:Name="ToggleButton"
+L000069 |                             <ToggleButton x:Name="ToggleButton" ⟦EOL⟧
+// 해설 L70: XAML UI 구조·속성·리소스 선언입니다: Focusable="False"
+L000070 |                                           Focusable="False" ⟦EOL⟧
+// 해설 L71: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: BorderBrush="{TemplateBinding BorderBrush}"
+L000071 |                                           BorderBrush="{TemplateBinding BorderBrush}" ⟦EOL⟧
+// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: ClickMode="Press"
+L000072 |                                           ClickMode="Press" ⟦EOL⟧
+// 해설 L73: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: IsChecked="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}">
+L000073 |                                           IsChecked="{Binding IsDropDownOpen, RelativeSource={RelativeSource TemplatedParent}, Mode=TwoWay}"> ⟦EOL⟧
+// 해설 L74: XAML UI 구조·속성·리소스 선언입니다: <ToggleButton.Template>
+L000074 |                                 <ToggleButton.Template> ⟦EOL⟧
+// 해설 L75: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate TargetType="ToggleButton">
+L000075 |                                     <ControlTemplate TargetType="ToggleButton"> ⟦EOL⟧
+// 해설 L76: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="Shell"
+L000076 |                                         <Border x:Name="Shell" ⟦EOL⟧
+// 해설 L77: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource GridBackgroundBrush}"
+L000077 |                                                 Background="{DynamicResource GridBackgroundBrush}" ⟦EOL⟧
+// 해설 L78: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: BorderBrush="{TemplateBinding BorderBrush}"
+L000078 |                                                 BorderBrush="{TemplateBinding BorderBrush}" ⟦EOL⟧
+// 해설 L79: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1"
+L000079 |                                                 BorderThickness="1" ⟦EOL⟧
+// 해설 L80: XAML UI 구조·속성·리소스 선언입니다: CornerRadius="2"
+L000080 |                                                 CornerRadius="2" ⟦EOL⟧
+// 해설 L81: XAML UI 구조·속성·리소스 선언입니다: TextElement.Foreground="{DynamicResource TextPrimaryBrush}">
+L000081 |                                                 TextElement.Foreground="{DynamicResource TextPrimaryBrush}"> ⟦EOL⟧
+// 해설 L82: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000082 |                                             <Grid> ⟦EOL⟧
+// 해설 L83: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter Margin="10,0,34,0"
+L000083 |                                                 <ContentPresenter Margin="10,0,34,0" ⟦EOL⟧
+// 해설 L84: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Left"
+L000084 |                                                                   HorizontalAlignment="Left" ⟦EOL⟧
+// 해설 L85: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center"
+L000085 |                                                                   VerticalAlignment="Center" ⟦EOL⟧
+// 해설 L86: XAML UI 구조·속성·리소스 선언입니다: RecognizesAccessKey="True"
+L000086 |                                                                   RecognizesAccessKey="True" ⟦EOL⟧
+// 해설 L87: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Content="{Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType=ComboBox}}"
+L000087 |                                                                   Content="{Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType=ComboBox}}" ⟦EOL⟧
+// 해설 L88: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ContentTemplate="{Binding SelectionBoxItemTemplate, RelativeSource={RelativeSource AncestorType=ComboBox}}"
+L000088 |                                                                   ContentTemplate="{Binding SelectionBoxItemTemplate, RelativeSource={RelativeSource AncestorType=ComboBox}}" ⟦EOL⟧
+// 해설 L89: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ContentStringFormat="{Binding SelectionBoxItemStringFormat, RelativeSource={RelativeSource AncestorType=ComboBox}}" />
+L000089 |                                                                   ContentStringFormat="{Binding SelectionBoxItemStringFormat, RelativeSource={RelativeSource AncestorType=ComboBox}}" /> ⟦EOL⟧
+// 해설 L90: XAML UI 구조·속성·리소스 선언입니다: <Path Data="M 0 0 L 5 5 L 10 0 Z"
+L000090 |                                                 <Path Data="M 0 0 L 5 5 L 10 0 Z" ⟦EOL⟧
+// 해설 L91: XAML UI 구조·속성·리소스 선언입니다: Fill="{DynamicResource TextSecondaryBrush}"
+L000091 |                                                       Fill="{DynamicResource TextSecondaryBrush}" ⟦EOL⟧
+// 해설 L92: XAML UI 구조·속성·리소스 선언입니다: Width="10"
+L000092 |                                                       Width="10" ⟦EOL⟧
+// 해설 L93: XAML UI 구조·속성·리소스 선언입니다: Height="5"
+L000093 |                                                       Height="5" ⟦EOL⟧
+// 해설 L94: XAML UI 구조·속성·리소스 선언입니다: Stretch="Fill"
+L000094 |                                                       Stretch="Fill" ⟦EOL⟧
+// 해설 L95: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Right"
+L000095 |                                                       HorizontalAlignment="Right" ⟦EOL⟧
+// 해설 L96: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center"
+L000096 |                                                       VerticalAlignment="Center" ⟦EOL⟧
+// 해설 L97: XAML UI 구조·속성·리소스 선언입니다: Margin="0,0,12,0" />
+L000097 |                                                       Margin="0,0,12,0" /> ⟦EOL⟧
+// 해설 L98: XAML 요소 범위를 닫습니다.
+L000098 |                                             </Grid> ⟦EOL⟧
+// 해설 L99: XAML 요소 범위를 닫습니다.
+L000099 |                                         </Border> ⟦EOL⟧
+// 해설 L100: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate.Triggers>
+L000100 |                                         <ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L101: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsMouseOver" Value="True">
+L000101 |                                             <Trigger Property="IsMouseOver" Value="True"> ⟦EOL⟧
+// 해설 L102: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Shell" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000102 |                                                 <Setter TargetName="Shell" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L103: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
+L000103 |                                                 <Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
+// 해설 L104: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Shell" Property="TextElement.Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000104 |                                                 <Setter TargetName="Shell" Property="TextElement.Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L105: XAML 요소 범위를 닫습니다.
+L000105 |                                             </Trigger> ⟦EOL⟧
+// 해설 L106: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsChecked" Value="True">
+L000106 |                                             <Trigger Property="IsChecked" Value="True"> ⟦EOL⟧
+// 해설 L107: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Shell" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000107 |                                                 <Setter TargetName="Shell" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L108: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource ButtonPrimaryBorderBrush}" />
+L000108 |                                                 <Setter TargetName="Shell" Property="BorderBrush" Value="{DynamicResource ButtonPrimaryBorderBrush}" /> ⟦EOL⟧
+// 해설 L109: XAML UI 구조·속성·리소스 선언입니다: <Setter TargetName="Shell" Property="TextElement.Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000109 |                                                 <Setter TargetName="Shell" Property="TextElement.Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L110: XAML 요소 범위를 닫습니다.
+L000110 |                                             </Trigger> ⟦EOL⟧
+// 해설 L111: XAML 요소 범위를 닫습니다.
+L000111 |                                         </ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L112: XAML 요소 범위를 닫습니다.
+L000112 |                                     </ControlTemplate> ⟦EOL⟧
+// 해설 L113: XAML 요소 범위를 닫습니다.
+L000113 |                                 </ToggleButton.Template> ⟦EOL⟧
+// 해설 L114: XAML 요소 범위를 닫습니다.
+L000114 |                             </ToggleButton> ⟦EOL⟧
+// 해설 L115: XAML UI 구조·속성·리소스 선언입니다: <Popup x:Name="PART_Popup"
+L000115 |                             <Popup x:Name="PART_Popup" ⟦EOL⟧
+// 해설 L116: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: IsOpen="{TemplateBinding IsDropDownOpen}"
+L000116 |                                    IsOpen="{TemplateBinding IsDropDownOpen}" ⟦EOL⟧
+// 해설 L117: XAML UI 구조·속성·리소스 선언입니다: Placement="Bottom"
+L000117 |                                    Placement="Bottom" ⟦EOL⟧
+// 해설 L118: XAML UI 구조·속성·리소스 선언입니다: AllowsTransparency="True"
+L000118 |                                    AllowsTransparency="True" ⟦EOL⟧
+// 해설 L119: XAML UI 구조·속성·리소스 선언입니다: Focusable="False"
+L000119 |                                    Focusable="False" ⟦EOL⟧
+// 해설 L120: XAML UI 구조·속성·리소스 선언입니다: PopupAnimation="Fade">
+L000120 |                                    PopupAnimation="Fade"> ⟦EOL⟧
+// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: <Border Background="{DynamicResource GridBackgroundBrush}"
+L000121 |                                 <Border Background="{DynamicResource GridBackgroundBrush}" ⟦EOL⟧
+// 해설 L122: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}"
+L000122 |                                         BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}" ⟦EOL⟧
+// 해설 L123: XAML UI 구조·속성·리소스 선언입니다: BorderThickness="1"
+L000123 |                                         BorderThickness="1" ⟦EOL⟧
+// 해설 L124: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: MinWidth="{Binding ActualWidth, ElementName=ToggleButton}">
+L000124 |                                         MinWidth="{Binding ActualWidth, ElementName=ToggleButton}"> ⟦EOL⟧
+// 해설 L125: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer MaxHeight="220">
+L000125 |                                     <ScrollViewer MaxHeight="220"> ⟦EOL⟧
+// 해설 L126: XAML UI 구조·속성·리소스 선언입니다: <ItemsPresenter />
+L000126 |                                         <ItemsPresenter /> ⟦EOL⟧
+// 해설 L127: XAML 요소 범위를 닫습니다.
+L000127 |                                     </ScrollViewer> ⟦EOL⟧
+// 해설 L128: XAML 요소 범위를 닫습니다.
+L000128 |                                 </Border> ⟦EOL⟧
+// 해설 L129: XAML 요소 범위를 닫습니다.
+L000129 |                             </Popup> ⟦EOL⟧
+// 해설 L130: XAML 요소 범위를 닫습니다.
+L000130 |                         </Grid> ⟦EOL⟧
+// 해설 L131: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate.Triggers>
+L000131 |                         <ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L132: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger>
+L000132 |                             <Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger> ⟦EOL⟧
+// 해설 L133: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsEnabled" Value="False">
+L000133 |                             <Trigger Property="IsEnabled" Value="False"> ⟦EOL⟧
+// 해설 L134: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Opacity" Value="0.45" />
+L000134 |                                 <Setter Property="Opacity" Value="0.45" /> ⟦EOL⟧
+// 해설 L135: XAML 요소 범위를 닫습니다.
+L000135 |                             </Trigger> ⟦EOL⟧
+// 해설 L136: XAML 요소 범위를 닫습니다.
+L000136 |                         </ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L137: XAML 요소 범위를 닫습니다.
+L000137 |                     </ControlTemplate> ⟦EOL⟧
+// 해설 L138: XAML 요소 범위를 닫습니다.
+L000138 |                 </Setter.Value> ⟦EOL⟧
+// 해설 L139: XAML 요소 범위를 닫습니다.
+L000139 |             </Setter> ⟦EOL⟧
+// 해설 L140: XAML 요소 범위를 닫습니다.
+L000140 |         </Style> ⟦EOL⟧
+// 해설 L141: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualPanel" TargetType="Border" BasedOn="{StaticResource PanelBorder}">
+L000141 |         <Style x:Key="ManualPanel" TargetType="Border" BasedOn="{StaticResource PanelBorder}"> ⟦EOL⟧
+// 해설 L142: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="CornerRadius" Value="6" /><Setter Property="Margin" Value="0,0,0,6" /><Setter Property="Padding" Value="8" />
+L000142 |             <Setter Property="CornerRadius" Value="6" /><Setter Property="Margin" Value="0,0,0,6" /><Setter Property="Padding" Value="8" /> ⟦EOL⟧
+// 해설 L143: XAML 요소 범위를 닫습니다.
+L000143 |         </Style> ⟦EOL⟧
+// 해설 L144: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualButton" TargetType="Button" BasedOn="{StaticResource SecondaryButton}">
+L000144 |         <Style x:Key="ManualButton" TargetType="Button" BasedOn="{StaticResource SecondaryButton}"> ⟦EOL⟧
+// 해설 L145: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template" Value="{StaticResource ManualButtonTemplate}" /><Setter Property="Cursor" Value="Hand" />
+L000145 |             <Setter Property="Template" Value="{StaticResource ManualButtonTemplate}" /><Setter Property="Cursor" Value="Hand" /> ⟦EOL⟧
+// 해설 L146: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="12" /><Setter Property="MinWidth" Value="0" />
+L000146 |             <Setter Property="FontSize" Value="12" /><Setter Property="MinWidth" Value="0" /> ⟦EOL⟧
+// 해설 L147: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="MinHeight" Value="32" /><Setter Property="Margin" Value="0,0,6,6" />
+L000147 |             <Setter Property="MinHeight" Value="32" /><Setter Property="Margin" Value="0,0,6,6" /> ⟦EOL⟧
+// 해설 L148: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="10,6" />
+L000148 |             <Setter Property="Padding" Value="10,6" /> ⟦EOL⟧
+// 해설 L149: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
+L000149 |             <Setter Property="ToolTipService.ShowOnDisabled" Value="True" /> ⟦EOL⟧
+// 해설 L150: XAML 요소 범위를 닫습니다.
+L000150 |         </Style> ⟦EOL⟧
+// 해설 L151: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualPrimaryButton" TargetType="Button" BasedOn="{StaticResource PrimaryButton}">
+L000151 |         <Style x:Key="ManualPrimaryButton" TargetType="Button" BasedOn="{StaticResource PrimaryButton}"> ⟦EOL⟧
+// 해설 L152: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template" Value="{StaticResource ManualButtonTemplate}" /><Setter Property="Cursor" Value="Hand" />
+L000152 |             <Setter Property="Template" Value="{StaticResource ManualButtonTemplate}" /><Setter Property="Cursor" Value="Hand" /> ⟦EOL⟧
+// 해설 L153: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="12" /><Setter Property="MinWidth" Value="0" />
+L000153 |             <Setter Property="FontSize" Value="12" /><Setter Property="MinWidth" Value="0" /> ⟦EOL⟧
+// 해설 L154: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="MinHeight" Value="32" /><Setter Property="Margin" Value="0,0,6,6" />
+L000154 |             <Setter Property="MinHeight" Value="32" /><Setter Property="Margin" Value="0,0,6,6" /> ⟦EOL⟧
+// 해설 L155: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="10,6" />
+L000155 |             <Setter Property="Padding" Value="10,6" /> ⟦EOL⟧
+// 해설 L156: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="ToolTipService.ShowOnDisabled" Value="True" />
+L000156 |             <Setter Property="ToolTipService.ShowOnDisabled" Value="True" /> ⟦EOL⟧
+// 해설 L157: XAML 요소 범위를 닫습니다.
+L000157 |         </Style> ⟦EOL⟧
+// 해설 L158: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualLabel" TargetType="TextBlock">
+L000158 |         <Style x:Key="ManualLabel" TargetType="TextBlock"> ⟦EOL⟧
+// 해설 L159: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextMutedBrush}" />
+L000159 |             <Setter Property="Foreground" Value="{DynamicResource TextMutedBrush}" /> ⟦EOL⟧
+// 해설 L160: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="11" /><Setter Property="Margin" Value="0,0,0,4" />
+L000160 |             <Setter Property="FontSize" Value="11" /><Setter Property="Margin" Value="0,0,0,4" /> ⟦EOL⟧
+// 해설 L161: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="TextWrapping" Value="Wrap" />
+L000161 |             <Setter Property="TextWrapping" Value="Wrap" /> ⟦EOL⟧
+// 해설 L162: XAML 요소 범위를 닫습니다.
+L000162 |         </Style> ⟦EOL⟧
+// 해설 L163: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualTitle" TargetType="TextBlock" BasedOn="{StaticResource PanelTitle}">
+L000163 |         <Style x:Key="ManualTitle" TargetType="TextBlock" BasedOn="{StaticResource PanelTitle}"> ⟦EOL⟧
+// 해설 L164: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="18" /><Setter Property="Margin" Value="0,0,0,5" />
+L000164 |             <Setter Property="FontSize" Value="18" /><Setter Property="Margin" Value="0,0,0,5" /> ⟦EOL⟧
+// 해설 L165: XAML 요소 범위를 닫습니다.
+L000165 |         </Style> ⟦EOL⟧
+// 해설 L166: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualInput" TargetType="TextBox">
+L000166 |         <Style x:Key="ManualInput" TargetType="TextBox"> ⟦EOL⟧
+// 해설 L167: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}" />
+L000167 |             <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L168: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000168 |             <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L169: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="CaretBrush" Value="{DynamicResource TextPrimaryBrush}" />
+L000169 |             <Setter Property="CaretBrush" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L170: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource ButtonSecondaryBorderBrush}" />
+L000170 |             <Setter Property="BorderBrush" Value="{DynamicResource ButtonSecondaryBorderBrush}" /> ⟦EOL⟧
+// 해설 L171: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="7,5" /><Setter Property="MinHeight" Value="32" />
+L000171 |             <Setter Property="Padding" Value="7,5" /><Setter Property="MinHeight" Value="32" /> ⟦EOL⟧
+// 해설 L172: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="12" /><Setter Property="VerticalContentAlignment" Value="Center" />
+L000172 |             <Setter Property="FontSize" Value="12" /><Setter Property="VerticalContentAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L173: XAML 요소 범위를 닫습니다.
+L000173 |         </Style> ⟦EOL⟧
+// 해설 L174: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualGrid" TargetType="DataGrid" BasedOn="{StaticResource PlainDataGrid}">
+L000174 |         <Style x:Key="ManualGrid" TargetType="DataGrid" BasedOn="{StaticResource PlainDataGrid}"> ⟦EOL⟧
+// 해설 L175: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="AutoGenerateColumns" Value="False" /><Setter Property="IsReadOnly" Value="True" />
+L000175 |             <Setter Property="AutoGenerateColumns" Value="False" /><Setter Property="IsReadOnly" Value="True" /> ⟦EOL⟧
+// 해설 L176: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="CanUserAddRows" Value="False" /><Setter Property="CanUserDeleteRows" Value="False" />
+L000176 |             <Setter Property="CanUserAddRows" Value="False" /><Setter Property="CanUserDeleteRows" Value="False" /> ⟦EOL⟧
+// 해설 L177: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="CanUserResizeRows" Value="False" /><Setter Property="HeadersVisibility" Value="Column" />
+L000177 |             <Setter Property="CanUserResizeRows" Value="False" /><Setter Property="HeadersVisibility" Value="Column" /> ⟦EOL⟧
+// 해설 L178: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="RowHeight" Value="30" /><Setter Property="ColumnHeaderHeight" Value="31" />
+L000178 |             <Setter Property="RowHeight" Value="30" /><Setter Property="ColumnHeaderHeight" Value="31" /> ⟦EOL⟧
+// 해설 L179: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="11" /><Setter Property="EnableRowVirtualization" Value="True" />
+L000179 |             <Setter Property="FontSize" Value="11" /><Setter Property="EnableRowVirtualization" Value="True" /> ⟦EOL⟧
+// 해설 L180: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="EnableColumnVirtualization" Value="True" />
+L000180 |             <Setter Property="EnableColumnVirtualization" Value="True" /> ⟦EOL⟧
+// 해설 L181: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VirtualizingPanel.IsVirtualizing" Value="True" />
+L000181 |             <Setter Property="VirtualizingPanel.IsVirtualizing" Value="True" /> ⟦EOL⟧
+// 해설 L182: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VirtualizingPanel.VirtualizationMode" Value="Recycling" />
+L000182 |             <Setter Property="VirtualizingPanel.VirtualizationMode" Value="Recycling" /> ⟦EOL⟧
+// 해설 L183: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="ScrollViewer.CanContentScroll" Value="True" />
+L000183 |             <Setter Property="ScrollViewer.CanContentScroll" Value="True" /> ⟦EOL⟧
+// 해설 L184: XAML 요소 범위를 닫습니다.
+L000184 |         </Style> ⟦EOL⟧
+// 해설 L185: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualCheck" TargetType="CheckBox">
+L000185 |         <Style x:Key="ManualCheck" TargetType="CheckBox"> ⟦EOL⟧
+// 해설 L186: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000186 |             <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L187: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="12" /><Setter Property="VerticalContentAlignment" Value="Center" />
+L000187 |             <Setter Property="FontSize" Value="12" /><Setter Property="VerticalContentAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L188: XAML 요소 범위를 닫습니다.
+L000188 |         </Style> ⟦EOL⟧
+L000189 |  ⟦EOL⟧
+// 해설 L190: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000190 |         <!-- Manual Inspection side pages reuse the existing theme brushes and flat button geometry. --> ⟦EOL⟧
+// 해설 L191: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualSideTab" TargetType="TabItem">
+L000191 |         <Style x:Key="ManualSideTab" TargetType="TabItem"> ⟦EOL⟧
+// 해설 L192: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /><Setter Property="FontSize" Value="11" />
+L000192 |             <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /><Setter Property="FontSize" Value="11" /> ⟦EOL⟧
+// 해설 L193: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="MinWidth" Value="66" /><Setter Property="Padding" Value="5,5" />
+L000193 |             <Setter Property="MinWidth" Value="66" /><Setter Property="Padding" Value="5,5" /> ⟦EOL⟧
+// 해설 L194: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TabItem">
+L000194 |             <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TabItem"> ⟦EOL⟧
+// 해설 L195: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border x:Name="SideTabSurface" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="3" Margin=
+L000195 |                 <Border x:Name="SideTabSurface" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="3" Margin="1" Padding="{TemplateBinding Padding}"> ⟦EOL⟧
+// 해설 L196: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
+L000196 |                     <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L197: XAML 요소 범위를 닫습니다.
+L000197 |                 </Border><ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L198: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsSelected" Value="True"><Setter TargetName="SideTabSurface" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /><Setter TargetName
+L000198 |                     <Trigger Property="IsSelected" Value="True"><Setter TargetName="SideTabSurface" Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /><Setter TargetName="SideTabSurface" Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /></Trigger> ⟦EOL⟧
+// 해설 L199: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="SideTabSurface" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger>
+L000199 |                     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="SideTabSurface" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger> ⟦EOL⟧
+// 해설 L200: XAML UI 구조·속성·리소스 선언입니다: <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="SideTabSurface" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger>
+L000200 |                     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="SideTabSurface" Property="BorderBrush" Value="{DynamicResource AccentBrush}" /></Trigger> ⟦EOL⟧
+// 해설 L201: XAML 요소 범위를 닫습니다.
+L000201 |                 </ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter> ⟦EOL⟧
+// 해설 L202: XAML 요소 범위를 닫습니다.
+L000202 |         </Style> ⟦EOL⟧
+// 해설 L203: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualSideTabs" TargetType="TabControl">
+L000203 |         <Style x:Key="ManualSideTabs" TargetType="TabControl"> ⟦EOL⟧
+// 해설 L204: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" /><Setter Property="BorderThickness" Value="0" />
+L000204 |             <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" /><Setter Property="BorderThickness" Value="0" /> ⟦EOL⟧
+// 해설 L205: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Stretch" /><Setter Property="VerticalContentAlignment" Value="Stretch" />
+L000205 |             <Setter Property="HorizontalContentAlignment" Value="Stretch" /><Setter Property="VerticalContentAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L206: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TabControl"><Grid>
+L000206 |             <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TabControl"><Grid> ⟦EOL⟧
+// 해설 L207: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+L000207 |                 <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L208: XAML UI 구조·속성·리소스 선언입니다: <TabPanel IsItemsHost="True" KeyboardNavigation.TabIndex="1" />
+L000208 |                 <TabPanel IsItemsHost="True" KeyboardNavigation.TabIndex="1" /> ⟦EOL⟧
+// 해설 L209: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter Grid.Row="1" x:Name="PART_SelectedContentHost" ContentSource="SelectedContent" Margin="0,4,0,0" />
+L000209 |                 <ContentPresenter Grid.Row="1" x:Name="PART_SelectedContentHost" ContentSource="SelectedContent" Margin="0,4,0,0" /> ⟦EOL⟧
+// 해설 L210: XAML 요소 범위를 닫습니다.
+L000210 |             </Grid></ControlTemplate></Setter.Value></Setter> ⟦EOL⟧
+// 해설 L211: XAML 요소 범위를 닫습니다.
+L000211 |         </Style> ⟦EOL⟧
+// 해설 L212: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="ManualSideSection" TargetType="Expander">
+L000212 |         <Style x:Key="ManualSideSection" TargetType="Expander"> ⟦EOL⟧
+// 해설 L213: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000213 |             <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L214: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Stretch" /><Setter Property="VerticalContentAlignment" Value="Stretch" />
+L000214 |             <Setter Property="HorizontalContentAlignment" Value="Stretch" /><Setter Property="VerticalContentAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L215: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Expander">
+L000215 |             <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Expander"> ⟦EOL⟧
+// 해설 L216: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter x:Name="SideSectionContent" ContentSource="Content" />
+L000216 |                 <ContentPresenter x:Name="SideSectionContent" ContentSource="Content" /> ⟦EOL⟧
+// 해설 L217: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate.Triggers><Trigger Property="IsExpanded" Value="False"><Setter TargetName="SideSectionContent" Property="Visibility" Value="Collapsed" /></Trigger></ControlTemplate
+L000217 |                 <ControlTemplate.Triggers><Trigger Property="IsExpanded" Value="False"><Setter TargetName="SideSectionContent" Property="Visibility" Value="Collapsed" /></Trigger></ControlTemplate.Triggers> ⟦EOL⟧
+// 해설 L218: XAML 요소 범위를 닫습니다.
+L000218 |             </ControlTemplate></Setter.Value></Setter> ⟦EOL⟧
+// 해설 L219: XAML 요소 범위를 닫습니다.
+L000219 |         </Style> ⟦EOL⟧
+// 해설 L220: XAML 요소 범위를 닫습니다.
+L000220 |     </UserControl.Resources> ⟦EOL⟧
+// 해설 L221: XAML UI 구조·속성·리소스 선언입니다: <Grid Background="{DynamicResource ShellBackgroundBrush}">
+L000221 |     <Grid Background="{DynamicResource ShellBackgroundBrush}"> ⟦EOL⟧
+// 해설 L222: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+L000222 |       <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L223: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="ToolbarPanel" Grid.Row="0" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius=
+L000223 |       <Border x:Name="ToolbarPanel" Grid.Row="0" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="5" Padding="6,4" Margin="0,0,0,4"> ⟦EOL⟧
+// 해설 L224: XAML UI 구조·속성·리소스 선언입니다: <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions>
+L000224 |         <Grid><Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="Auto" /></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L225: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" MinWidth="80" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Au
+L000225 |           <Grid Grid.Row="0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" MinWidth="80" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L226: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Column="0" ClipToBounds="True">
+L000226 |             <Grid Grid.Column="0" ClipToBounds="True"> ⟦EOL⟧
+// 해설 L227: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MinWidth="0"/></Grid.ColumnDefinitions>
+L000227 |               <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="*" MinWidth="0"/></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L228: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="2D 결과 지도" Foreground="{DynamicResource TextPrimaryBrush}" FontWeight="SemiBold" FontSize="16" VerticalAlignment="Center" ToolTip="MANUAL INSPECTION · 지도에서 선택하고 우클릭
+L000228 |               <TextBlock Text="2D 결과 지도" Foreground="{DynamicResource TextPrimaryBrush}" FontWeight="SemiBold" FontSize="16" VerticalAlignment="Center" ToolTip="MANUAL INSPECTION · 지도에서 선택하고 우클릭으로 동작합니다." /> ⟦EOL⟧
+// 해설 L229: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Column="1" x:Name="FinalCsvSourceBadge" Margin="8,0,4,0" Padding="6,2" CornerRadius="3" BorderThickness="1" BorderBrush="{DynamicResource PanelBorderBrush}" Background
+L000229 |               <Border Grid.Column="1" x:Name="FinalCsvSourceBadge" Margin="8,0,4,0" Padding="6,2" CornerRadius="3" BorderThickness="1" BorderBrush="{DynamicResource PanelBorderBrush}" Background="{DynamicResource PanelBackgroundBrush}" HorizontalAlignment="Left" MaxWidth="420"> ⟦EOL⟧
+// 해설 L230: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="FinalCsvSourceText" Text="Offset CSV 확인 중" FontSize="10" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"
+L000230 |                 <TextBlock x:Name="FinalCsvSourceText" Text="Offset CSV 확인 중" FontSize="10" Foreground="{DynamicResource TextSecondaryBrush}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" VerticalAlignment="Center"/> ⟦EOL⟧
+// 해설 L231: XAML 요소 범위를 닫습니다.
+L000231 |               </Border> ⟦EOL⟧
+// 해설 L232: XAML 요소 범위를 닫습니다.
+L000232 |             </Grid> ⟦EOL⟧
+L000233 |  ⟦EOL⟧
+L000234 |  ⟦EOL⟧
+// 해설 L235: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="3" Width="82" Margin="6,0,0,0"  x:Name="ZoomResetButton" Content="100% · 맞춤" Padding="5,2" FontSize="11" Style="{StaticResource ManualButton}" Click="ZoomReset
+L000235 |             <Button Grid.Column="3" Width="82" Margin="6,0,0,0"  x:Name="ZoomResetButton" Content="100% · 맞춤" Padding="5,2" FontSize="11" Style="{StaticResource ManualButton}" Click="ZoomReset_Click" ToolTip="전체 범위를 화면에 맞춥니다. 실제 장비 위치는 바뀌지 않습니다." /> ⟦EOL⟧
+// 해설 L236: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="4" Width="66" Content="선택 ▾" Style="{StaticResource ManualButton}" Click="SelectionTools_Click" Padding="5,2" Margin="6,0,0,0" ToolTip="보이는 점 전체 / NG만 / 선택 해제"
+L000236 |             <Button Grid.Column="4" Width="66" Content="선택 ▾" Style="{StaticResource ManualButton}" Click="SelectionTools_Click" Padding="5,2" Margin="6,0,0,0" ToolTip="보이는 점 전체 / NG만 / 선택 해제" /> ⟦EOL⟧
+// 해설 L237: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="5" Width="72" Margin="6,0,0,0"  x:Name="FilesButton" Content="파일 ▾" Padding="5,2" Style="{StaticResource ManualButton}" Click="Files_Click" ToolTip="통합 Offset
+L000237 |             <Button Grid.Column="5" Width="72" Margin="6,0,0,0"  x:Name="FilesButton" Content="파일 ▾" Padding="5,2" Style="{StaticResource ManualButton}" Click="Files_Click" ToolTip="통합 Offset 파일 가져오기 · 현재 Offset 데이터 CSV 내보내기" /> ⟦EOL⟧
+// 해설 L238: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="6" Width="32" Margin="6,0,0,0"  x:Name="LoadRecipeButton" Content="↻" Padding="0" FontSize="17" AutomationProperties.Name="결과 새로고침" Tag="Refresh" Style="{Stati
+L000238 |             <Button Grid.Column="6" Width="32" Margin="6,0,0,0"  x:Name="LoadRecipeButton" Content="↻" Padding="0" FontSize="17" AutomationProperties.Name="결과 새로고침" Tag="Refresh" Style="{StaticResource ManualButton}" Click="Action_Click" ToolTip="현재 표시한 자료를 다시 읽습니다. 파일 작업과 복귀 지점은 유지합니다." /> ⟦EOL⟧
+// 해설 L239: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="7" Width="68" Margin="6,0,0,0"  x:Name="StopButton" Content="■ 중지" Padding="5,2" Tag="Stop" Style="{StaticResource ManualButton}" Click="Action_Click" Backgrou
+L000239 |             <Button Grid.Column="7" Width="68" Margin="6,0,0,0"  x:Name="StopButton" Content="■ 중지" Padding="5,2" Tag="Stop" Style="{StaticResource ManualButton}" Click="Action_Click" Background="{DynamicResource ButtonDangerBrush}" Foreground="{DynamicResource ButtonTextOnColorBrush}" ToolTip="Esc · 현재 동작에 중지를 요청합니다. 정리 완료 전까지 새 동작을 시작하지 않습니다." AutomationProperties.Name="현재 동작 중지" /> ⟦EOL⟧
+// 해설 L240: XAML 요소 범위를 닫습니다.
+L000240 |           </Grid> ⟦EOL⟧
+// 해설 L241: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1" Margin="0,3,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" MinWidth="0" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /></Grid.Colu
+L000241 |           <Grid Grid.Row="1" Margin="0,3,0,0"><Grid.ColumnDefinitions><ColumnDefinition Width="*" MinWidth="0" /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L242: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="0" Margin="0,0,10,0" x:Name="ContextText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" TextWrapping="NoWrap" TextTrimming="CharacterEllip
+L000242 |             <TextBlock Grid.Column="0" Margin="0,0,10,0" x:Name="ContextText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" /> ⟦EOL⟧
+// 해설 L243: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Column="1" Height="20" MaxWidth="300" Margin="0,0,12,0">
+L000243 |             <Grid Grid.Column="1" Height="20" MaxWidth="300" Margin="0,0,12,0"> ⟦EOL⟧
+// 해설 L244: XAML UI 구조·속성·리소스 선언입니다: <TextBlock MaxHeight="18" x:Name="StatusText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="12" FontWeight="SemiBold" TextWrapping="NoWrap" TextTrimming="CharacterEllip
+L000244 |               <TextBlock MaxHeight="18" x:Name="StatusText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="12" FontWeight="SemiBold" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" /> ⟦EOL⟧
+// 해설 L245: XAML UI 구조·속성·리소스 선언입니다: <StackPanel x:Name="JobProgressPanel" Visibility="Collapsed" MinWidth="90" MaxWidth="300">
+L000245 |               <StackPanel x:Name="JobProgressPanel" Visibility="Collapsed" MinWidth="90" MaxWidth="300"> ⟦EOL⟧
+// 해설 L246: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="JobProgressText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="11" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+L000246 |                 <TextBlock x:Name="JobProgressText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="11" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L247: XAML UI 구조·속성·리소스 선언입니다: <ProgressBar x:Name="JobProgressBar" Height="3" Margin="0,2,0,0" Minimum="0" Maximum="100" Foreground="{DynamicResource AccentBrush}" AutomationProperties.Name="현재 작업 진행"/>
+L000247 |                 <ProgressBar x:Name="JobProgressBar" Height="3" Margin="0,2,0,0" Minimum="0" Maximum="100" Foreground="{DynamicResource AccentBrush}" AutomationProperties.Name="현재 작업 진행"/> ⟦EOL⟧
+// 해설 L248: XAML 요소 범위를 닫습니다.
+L000248 |               </StackPanel> ⟦EOL⟧
+// 해설 L249: XAML 요소 범위를 닫습니다.
+L000249 |             </Grid> ⟦EOL⟧
+// 해설 L250: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Column="2" MaxWidth="250" x:Name="SelectionCountText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="12" TextWrapping="NoWrap" TextTrimming="CharacterEll
+L000250 |             <TextBlock Grid.Column="2" MaxWidth="250" x:Name="SelectionCountText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="12" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" /> ⟦EOL⟧
+// 해설 L251: XAML 요소 범위를 닫습니다.
+L000251 |           </Grid> ⟦EOL⟧
+// 해설 L252: XAML 요소 범위를 닫습니다.
+L000252 |         </Grid> ⟦EOL⟧
+// 해설 L253: XAML 요소 범위를 닫습니다.
+L000253 |       </Border> ⟦EOL⟧
+// 해설 L254: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Grid.Row="1" MaxHeight="18" Margin="4,0,4,4" x:Name="MessageText" Foreground="{DynamicResource AccentTextBrush}" FontSize="12" TextWrapping="NoWrap" TextTrimming="Charac
+L000254 |       <TextBlock Grid.Row="1" MaxHeight="18" Margin="4,0,4,4" x:Name="MessageText" Foreground="{DynamicResource AccentTextBrush}" FontSize="12" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" /> ⟦EOL⟧
+// 해설 L255: XAML UI 구조·속성·리소스 선언입니다: <Grid x:Name="EditorBody" Grid.Row="2">
+L000255 |       <Grid x:Name="EditorBody" Grid.Row="2"> ⟦EOL⟧
+// 해설 L256: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000256 |         <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L257: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition x:Name="LeftInspectorColumn" Width="Auto"/>
+L000257 |           <ColumnDefinition x:Name="LeftInspectorColumn" Width="Auto"/> ⟦EOL⟧
+// 해설 L258: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="4"/>
+L000258 |           <ColumnDefinition Width="4"/> ⟦EOL⟧
+// 해설 L259: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" MinWidth="0"/>
+L000259 |           <ColumnDefinition Width="*" MinWidth="0"/> ⟦EOL⟧
+// 해설 L260: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="4"/>
+L000260 |           <ColumnDefinition Width="4"/> ⟦EOL⟧
+// 해설 L261: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition x:Name="InspectorColumn" Width="Auto"/>
+L000261 |           <ColumnDefinition x:Name="InspectorColumn" Width="Auto"/> ⟦EOL⟧
+// 해설 L262: XAML 요소 범위를 닫습니다.
+L000262 |         </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L263: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Column="0" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="5" Padding="2">
+L000263 |         <Border Grid.Column="0" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="5" Padding="2"> ⟦EOL⟧
+// 해설 L264: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="LeftInspectorSection" ExpandDirection="Right" IsExpanded="False" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Stretch" Expanded="SideSection
+L000264 |           <Expander x:Name="LeftInspectorSection" ExpandDirection="Right" IsExpanded="False" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Stretch" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L265: XAML UI 구조·속성·리소스 선언입니다: <Expander.Header>
+L000265 |             <Expander.Header> ⟦EOL⟧
+// 해설 L266: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="도구 · 조회" FontWeight="SemiBold" FontSize="12" Margin="2,6">
+L000266 |               <TextBlock Text="도구 · 조회" FontWeight="SemiBold" FontSize="12" Margin="2,6"> ⟦EOL⟧
+// 해설 L267: XAML UI 구조·속성·리소스 선언입니다: <TextBlock.LayoutTransform>
+L000267 |                 <TextBlock.LayoutTransform> ⟦EOL⟧
+// 해설 L268: XAML UI 구조·속성·리소스 선언입니다: <RotateTransform Angle="-90"/>
+L000268 |                   <RotateTransform Angle="-90"/> ⟦EOL⟧
+// 해설 L269: XAML 요소 범위를 닫습니다.
+L000269 |                 </TextBlock.LayoutTransform> ⟦EOL⟧
+// 해설 L270: XAML 요소 범위를 닫습니다.
+L000270 |               </TextBlock> ⟦EOL⟧
+// 해설 L271: XAML 요소 범위를 닫습니다.
+L000271 |             </Expander.Header> ⟦EOL⟧
+// 해설 L272: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="LeftInspectorScroll" Width="250" Margin="0,0,7,0" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled">
+L000272 |             <ScrollViewer x:Name="LeftInspectorScroll" Width="250" Margin="0,0,7,0" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L273: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000273 |               <Grid> ⟦EOL⟧
+// 해설 L274: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions>
+L000274 |                 <Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L275: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="Auto"/>
+L000275 |                   <RowDefinition Height="Auto"/> ⟦EOL⟧
+// 해설 L276: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="*"/>
+L000276 |                   <RowDefinition Height="*"/> ⟦EOL⟧
+// 해설 L277: XAML 요소 범위를 닫습니다.
+L000277 |                 </Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L278: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="FilterNoticeText" Foreground="{DynamicResource ButtonWarningBrush}" FontSize="11" TextWrapping="Wrap" MaxHeight="30" Margin="3,2,3,2"/>
+L000278 |                 <TextBlock x:Name="FilterNoticeText" Foreground="{DynamicResource ButtonWarningBrush}" FontSize="11" TextWrapping="Wrap" MaxHeight="30" Margin="3,2,3,2"/> ⟦EOL⟧
+// 해설 L279: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1">
+L000279 |                 <Grid Grid.Row="1"> ⟦EOL⟧
+// 해설 L280: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <TabControl x:Name="LeftPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="LeftPane_SelectionChanged">
+L000280 |                   <TabControl x:Name="LeftPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="LeftPane_SelectionChanged"> ⟦EOL⟧
+// 해설 L281: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="LeftFiltersTab" Header="필터" Style="{StaticResource ManualSideTab}">
+L000281 |                     <TabItem x:Name="LeftFiltersTab" Header="필터" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L282: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="WorkInfoSection" Header="필터" IsExpanded="True" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000282 |                       <Expander x:Name="WorkInfoSection" Header="필터" IsExpanded="True" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L283: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000283 |                         <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L284: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Cell · 표시 기준" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000284 |                           <TextBlock Text="Cell · 표시 기준" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L285: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <ComboBox Grid.Column="1" Width="Auto" Margin="0,0,0,4" x:Name="CellFilter" Style="{StaticResource ManualComboBox}" DisplayMemberPath="Label" SelectionChanged="Filter_Changed" Auto
+L000285 |                           <ComboBox Grid.Column="1" Width="Auto" Margin="0,0,0,4" x:Name="CellFilter" Style="{StaticResource ManualComboBox}" DisplayMemberPath="Label" SelectionChanged="Filter_Changed" AutomationProperties.Name="지도 Cell 범위" ToolTip="지도와 결과 표의 Cell 범위입니다. 산포도는 별도 범위를 사용합니다."/> ⟦EOL⟧
+// 해설 L286: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="MeasurementLevelLabel" Text="측정 편차 Level" Style="{StaticResource ManualLabel}" Margin="0,0,0,4"/>
+L000286 |                           <TextBlock x:Name="MeasurementLevelLabel" Text="측정 편차 Level" Style="{StaticResource ManualLabel}" Margin="0,0,0,4"/> ⟦EOL⟧
+// 해설 L287: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000287 |                           <Grid> ⟦EOL⟧
+// 해설 L288: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000288 |                             <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L289: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*"/>
+L000289 |                               <ColumnDefinition Width="*"/> ⟦EOL⟧
+// 해설 L290: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*"/>
+L000290 |                               <ColumnDefinition Width="*"/> ⟦EOL⟧
+// 해설 L291: XAML 요소 범위를 닫습니다.
+L000291 |                             </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L292: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="0,0,3,0">
+L000292 |                             <StackPanel Margin="0,0,3,0"> ⟦EOL⟧
+// 해설 L293: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="측정 상태" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000293 |                               <TextBlock Text="측정 상태" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L294: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <ComboBox x:Name="JudgeFilter" Style="{StaticResource ManualComboBox}" SelectionChanged="Filter_Changed" AutomationProperties.Name="지도 측정 상태 필터" ToolTip="현재 측정·복사 편차의 상태를 구분합니다. 저장
+L000294 |                               <ComboBox x:Name="JudgeFilter" Style="{StaticResource ManualComboBox}" SelectionChanged="Filter_Changed" AutomationProperties.Name="지도 측정 상태 필터" ToolTip="현재 측정·복사 편차의 상태를 구분합니다. 저장된 Offset만 있는 점은 새 측정 전까지 미측정입니다."/> ⟦EOL⟧
+// 해설 L295: XAML 요소 범위를 닫습니다.
+L000295 |                             </StackPanel> ⟦EOL⟧
+// 해설 L296: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="1" Margin="3,0,0,0">
+L000296 |                             <StackPanel Grid.Column="1" Margin="3,0,0,0"> ⟦EOL⟧
+// 해설 L297: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Head" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000297 |                               <TextBlock Text="Head" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L298: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <ComboBox x:Name="HeadFilter" Style="{StaticResource ManualComboBox}" DisplayMemberPath="Label" SelectionChanged="Filter_Changed"/>
+L000298 |                               <ComboBox x:Name="HeadFilter" Style="{StaticResource ManualComboBox}" DisplayMemberPath="Label" SelectionChanged="Filter_Changed"/> ⟦EOL⟧
+// 해설 L299: XAML 요소 범위를 닫습니다.
+L000299 |                             </StackPanel> ⟦EOL⟧
+// 해설 L300: XAML 요소 범위를 닫습니다.
+L000300 |                           </Grid> ⟦EOL⟧
+// 해설 L301: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="측정 출처" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000301 |                           <TextBlock Text="측정 출처" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L302: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <ComboBox x:Name="SourceFilter" Style="{StaticResource ManualComboBox}" SelectionChanged="Filter_Changed"/>
+L000302 |                           <ComboBox x:Name="SourceFilter" Style="{StaticResource ManualComboBox}" SelectionChanged="Filter_Changed"/> ⟦EOL⟧
+// 해설 L303: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="SearchSection" Header="위치 검색" IsExpanded="True" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000303 |                           <Expander x:Name="SearchSection" Header="위치 검색" IsExpanded="True" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L304: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000304 |                             <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L305: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="위치 검색" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000305 |                                 <TextBlock Text="위치 검색" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L306: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <TextBox x:Name="SearchBox" Style="{StaticResource ManualInput}" TextChanged="Search_Changed" AutomationProperties.Name="Cell Head Shot Beam 위치 검색" AutomationProperties.HelpText="C
+L000306 |                               <TextBox x:Name="SearchBox" Style="{StaticResource ManualInput}" TextChanged="Search_Changed" AutomationProperties.Name="Cell Head Shot Beam 위치 검색" AutomationProperties.HelpText="Ctrl F로 검색을 엽니다. 위치 키 또는 Cell Head Shot Beam 식별자를 입력합니다." ToolTip="위치 키 또는 C / H / S / B 식별자 · 검색은 지도·표만 필터합니다."/> ⟦EOL⟧
+// 해설 L307: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="결과 표 정렬" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000307 |                               <TextBlock Text="결과 표 정렬" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L308: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <ComboBox x:Name="SortFilter" Style="{StaticResource ManualComboBox}" SelectionChanged="Filter_Changed"/>
+L000308 |                               <ComboBox x:Name="SortFilter" Style="{StaticResource ManualComboBox}" SelectionChanged="Filter_Changed"/> ⟦EOL⟧
+// 해설 L309: XAML 요소 범위를 닫습니다.
+L000309 |                             </StackPanel> ⟦EOL⟧
+// 해설 L310: XAML 요소 범위를 닫습니다.
+L000310 |                           </Expander> ⟦EOL⟧
+// 해설 L311: XAML UI 구조·속성·리소스 선언입니다: <WrapPanel Margin="0,5,0,0">
+L000311 |                           <WrapPanel Margin="0,5,0,0"> ⟦EOL⟧
+// 해설 L312: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Content="필터 초기화" Style="{StaticResource ManualButton}" Click="ResetFilters_Click" FontSize="11" Padding="6,4"/>
+L000312 |                             <Button Content="필터 초기화" Style="{StaticResource ManualButton}" Click="ResetFilters_Click" FontSize="11" Padding="6,4"/> ⟦EOL⟧
+// 해설 L313: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Content="−" Style="{StaticResource ManualButton}" Click="ZoomOut_Click" ToolTip="지도 축소 · Ctrl 휠" AutomationProperties.Name="지도 축소"/>
+L000313 |                               <Button Content="−" Style="{StaticResource ManualButton}" Click="ZoomOut_Click" ToolTip="지도 축소 · Ctrl 휠" AutomationProperties.Name="지도 축소"/> ⟦EOL⟧
+// 해설 L314: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Content="+" Style="{StaticResource ManualButton}" Click="ZoomIn_Click" ToolTip="지도 확대 · Ctrl 휠" AutomationProperties.Name="지도 확대"/>
+L000314 |                               <Button Content="+" Style="{StaticResource ManualButton}" Click="ZoomIn_Click" ToolTip="지도 확대 · Ctrl 휠" AutomationProperties.Name="지도 확대"/> ⟦EOL⟧
+// 해설 L315: XAML 요소 범위를 닫습니다.
+L000315 |                           </WrapPanel> ⟦EOL⟧
+// 해설 L316: XAML 요소 범위를 닫습니다.
+L000316 |                         </StackPanel> ⟦EOL⟧
+// 해설 L317: XAML 요소 범위를 닫습니다.
+L000317 |                       </Expander> ⟦EOL⟧
+// 해설 L318: XAML 요소 범위를 닫습니다.
+L000318 |                     </TabItem> ⟦EOL⟧
+// 해설 L319: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="LeftLegendTab" Header="범례" Style="{StaticResource ManualSideTab}">
+L000319 |                     <TabItem x:Name="LeftLegendTab" Header="범례" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L320: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000320 |                       <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L321: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ColorDescriptionText" Style="{StaticResource ManualLabel}" TextWrapping="Wrap"/>
+L000321 |                         <TextBlock x:Name="ColorDescriptionText" Style="{StaticResource ManualLabel}" TextWrapping="Wrap"/> ⟦EOL⟧
+// 해설 L322: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="NG 빨강 · 미측정/초기화 회색" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000322 |                         <TextBlock Text="NG 빨강 · 미측정/초기화 회색" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L323: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="테두리: 선택 / 대표" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000323 |                         <TextBlock Text="테두리: 선택 / 대표" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L324: XAML UI 구조·속성·리소스 선언입니다: <WrapPanel x:Name="MapLegendItems"/>
+L000324 |                         <WrapPanel x:Name="MapLegendItems"/> ⟦EOL⟧
+// 해설 L325: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="MapLegendText" Style="{StaticResource ManualLabel}" Visibility="Collapsed"/>
+L000325 |                         <TextBlock x:Name="MapLegendText" Style="{StaticResource ManualLabel}" Visibility="Collapsed"/> ⟦EOL⟧
+// 해설 L326: XAML 요소 범위를 닫습니다.
+L000326 |                       </StackPanel> ⟦EOL⟧
+// 해설 L327: XAML 요소 범위를 닫습니다.
+L000327 |                     </TabItem> ⟦EOL⟧
+// 해설 L328: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="LeftInfoTab" Header="정보" Style="{StaticResource ManualSideTab}">
+L000328 |                     <TabItem x:Name="LeftInfoTab" Header="정보" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L329: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000329 |                       <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L330: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="저장된 최종 Review Offset" FontWeight="SemiBold" Style="{StaticResource ManualLabel}"/>
+L000330 |                         <TextBlock Text="저장된 최종 Review Offset" FontWeight="SemiBold" Style="{StaticResource ManualLabel}"/> ⟦EOL⟧
+// 해설 L331: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="FinalOffsetFileText" Style="{StaticResource ManualLabel}" TextTrimming="CharacterEllipsis"/>
+L000331 |                         <TextBlock x:Name="FinalOffsetFileText" Style="{StaticResource ManualLabel}" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L332: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="FinalOffsetInfoText" Style="{StaticResource ManualLabel}" TextWrapping="Wrap" MaxHeight="48"/>
+L000332 |                         <TextBlock x:Name="FinalOffsetInfoText" Style="{StaticResource ManualLabel}" TextWrapping="Wrap" MaxHeight="48"/> ⟦EOL⟧
+// 해설 L333: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="StagePositionText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" FontFamily="Consolas" ToolTip="마지막 도착 확인 목표입니다. 실시간 모터 피드백이 아닙니다."/>
+L000333 |                         <TextBlock x:Name="StagePositionText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" FontFamily="Consolas" ToolTip="마지막 도착 확인 목표입니다. 실시간 모터 피드백이 아닙니다."/> ⟦EOL⟧
+// 해설 L334: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PersistenceText" Foreground="{DynamicResource TextMutedBrush}" FontSize="10" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"/>
+L000334 |                         <TextBlock x:Name="PersistenceText" Foreground="{DynamicResource TextMutedBrush}" FontSize="10" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L335: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="방향키 한 점 · Ctrl 끝 · Shift 범위" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000335 |                         <TextBlock Text="방향키 한 점 · Ctrl 끝 · Shift 범위" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L336: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Ctrl+Shift 끝까지 · Space 동작 메뉴" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000336 |                         <TextBlock Text="Ctrl+Shift 끝까지 · Space 동작 메뉴" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L337: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Alt 방향키 보기 이동 · Ctrl 휠 확대" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000337 |                         <TextBlock Text="Alt 방향키 보기 이동 · Ctrl 휠 확대" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L338: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="더블클릭 맞춤 · Esc 메뉴 닫기" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000338 |                         <TextBlock Text="더블클릭 맞춤 · Esc 메뉴 닫기" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L339: XAML 요소 범위를 닫습니다.
+L000339 |                       </StackPanel> ⟦EOL⟧
+// 해설 L340: XAML 요소 범위를 닫습니다.
+L000340 |                     </TabItem> ⟦EOL⟧
+// 해설 L341: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="LeftScatterTab" Header="산포" Style="{StaticResource ManualSideTab}">
+L000341 |                     <TabItem x:Name="LeftScatterTab" Header="산포" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L342: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="ScatterSection" Header="산포도" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000342 |                       <Expander x:Name="ScatterSection" Header="산포도" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L343: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="ScatterSectionContent" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled">
+L000343 |                         <ScrollViewer x:Name="ScatterSectionContent" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L344: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <TabControl x:Name="ScatterPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="ScatterPane_SelectionChanged">
+L000344 |                           <TabControl x:Name="ScatterPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="ScatterPane_SelectionChanged"> ⟦EOL⟧
+// 해설 L345: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="ScatterGraphTab" Header="그래프" Style="{StaticResource ManualSideTab}">
+L000345 |                             <TabItem x:Name="ScatterGraphTab" Header="그래프" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L346: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000346 |                               <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L347: XAML UI 구조·속성·리소스 선언입니다: <StackPanel x:Name="ScatterQuickControls">
+L000347 |                                 <StackPanel x:Name="ScatterQuickControls"> ⟦EOL⟧
+// 해설 L348: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <ComboBox x:Name="ScatterDataCombo" Width="Auto" HorizontalAlignment="Left" Margin="0,0,6,6" Style="{StaticResource ManualComboBox}" SelectionChanged="Scatter_Changed"/>
+L000348 |                                   <ComboBox x:Name="ScatterDataCombo" Width="Auto" HorizontalAlignment="Left" Margin="0,0,6,6" Style="{StaticResource ManualComboBox}" SelectionChanged="Scatter_Changed"/> ⟦EOL⟧
+// 해설 L349: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Columns="3">
+L000349 |                                   <UniformGrid Columns="3"> ⟦EOL⟧
+// 해설 L350: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterCellButton" Content="현재 셀" Tag="CELL" Style="{StaticResource ManualButton}" Click="ScatterScope_Click" FontSize="10" Padding="3,3" Margin="0,0,2,3" MinHeight
+L000350 |                                     <Button x:Name="ScatterCellButton" Content="현재 셀" Tag="CELL" Style="{StaticResource ManualButton}" Click="ScatterScope_Click" FontSize="10" Padding="3,3" Margin="0,0,2,3" MinHeight="26"/> ⟦EOL⟧
+// 해설 L351: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterHeadButton" Content="전체 셀 · Head별" Tag="HEAD" Style="{StaticResource ManualButton}" Click="ScatterScope_Click" FontSize="10" Padding="3,3" Margin="0,0,2,3" M
+L000351 |                                     <Button x:Name="ScatterHeadButton" Content="전체 셀 · Head별" Tag="HEAD" Style="{StaticResource ManualButton}" Click="ScatterScope_Click" FontSize="10" Padding="3,3" Margin="0,0,2,3" MinHeight="26"/> ⟦EOL⟧
+// 해설 L352: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterCellsButton" Content="선택 셀들" Tag="CELLS" Style="{StaticResource ManualButton}" Click="ScatterScope_Click" FontSize="10" Padding="3,3" Margin="0,0,2,3" MinHei
+L000352 |                                     <Button x:Name="ScatterCellsButton" Content="선택 셀들" Tag="CELLS" Style="{StaticResource ManualButton}" Click="ScatterScope_Click" FontSize="10" Padding="3,3" Margin="0,0,2,3" MinHeight="26"/> ⟦EOL⟧
+// 해설 L353: XAML 요소 범위를 닫습니다.
+L000353 |                                   </UniformGrid> ⟦EOL⟧
+// 해설 L354: XAML 요소 범위를 닫습니다.
+L000354 |                                 </StackPanel> ⟦EOL⟧
+// 해설 L355: XAML UI 구조·속성·리소스 선언입니다: <Grid x:Name="ScatterPlotRow" Height="190">
+L000355 |                                 <Grid x:Name="ScatterPlotRow" Height="190"> ⟦EOL⟧
+// 해설 L356: XAML UI 구조·속성·리소스 선언입니다: <views:CManualInspectionScatterControl x:Name="ScatterPlot" MinHeight="150" Height="190" AutomationProperties.Name="측정 편차 산포도" AutomationProperties.HelpText="측정 편차를 현재 Cell·Head·선택
+L000356 |                                   <views:CManualInspectionScatterControl x:Name="ScatterPlot" MinHeight="150" Height="190" AutomationProperties.Name="측정 편차 산포도" AutomationProperties.HelpText="측정 편차를 현재 Cell·Head·선택 Cell 범위로 봅니다. 점을 클릭하면 지도와 선택이 연결됩니다. Ctrl 휠 또는 확대 축소 버튼으로 보기를 바꾸고 더블클릭하면 Auto로 맞춥니다. 원측정 기록은 기존 보정 기반 값을 포함하지 않습니다."/> ⟦EOL⟧
+// 해설 L357: XAML 요소 범위를 닫습니다.
+L000357 |                                 </Grid> ⟦EOL⟧
+// 해설 L358: XAML 요소 범위를 닫습니다.
+L000358 |                               </StackPanel> ⟦EOL⟧
+// 해설 L359: XAML 요소 범위를 닫습니다.
+L000359 |                             </TabItem> ⟦EOL⟧
+// 해설 L360: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="ScatterStatsTab" Header="통계" Style="{StaticResource ManualSideTab}">
+L000360 |                             <TabItem x:Name="ScatterStatsTab" Header="통계" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L361: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="ScatterStatisticsScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+L000361 |                               <ScrollViewer x:Name="ScatterStatisticsScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L362: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000362 |                                 <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L363: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ScatterMetricsText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="11" FontWeight="Normal" TextWrapping="Wrap"/>
+L000363 |                                   <TextBlock x:Name="ScatterMetricsText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="11" FontWeight="Normal" TextWrapping="Wrap"/> ⟦EOL⟧
+// 해설 L364: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ScatterExcludedText" Style="{StaticResource ManualLabel}" Margin="0,10,0,6" FontSize="10"/>
+L000364 |                                   <TextBlock x:Name="ScatterExcludedText" Style="{StaticResource ManualLabel}" Margin="0,10,0,6" FontSize="10"/> ⟦EOL⟧
+// 해설 L365: XAML UI 구조·속성·리소스 선언입니다: <DataGrid x:Name="ScatterGroupsGrid" Style="{StaticResource ManualGrid}" MaxHeight="110" RowHeight="26" FontSize="10">
+L000365 |                                   <DataGrid x:Name="ScatterGroupsGrid" Style="{StaticResource ManualGrid}" MaxHeight="110" RowHeight="26" FontSize="10"> ⟦EOL⟧
+// 해설 L366: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000366 |                                     <DataGrid.Columns> ⟦EOL⟧
+// 해설 L367: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="범위" Binding="{Binding Group}" Width="40"/>
+L000367 |                                       <DataGridTextColumn Header="범위" Binding="{Binding Group}" Width="40"/> ⟦EOL⟧
+// 해설 L368: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="점" Binding="{Binding Count}" Width="35"/>
+L000368 |                                       <DataGridTextColumn Header="점" Binding="{Binding Count}" Width="35"/> ⟦EOL⟧
+// 해설 L369: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="평균 X/Y µm" Binding="{Binding Mean}" Width="*"/>
+L000369 |                                       <DataGridTextColumn Header="평균 X/Y µm" Binding="{Binding Mean}" Width="*"/> ⟦EOL⟧
+// 해설 L370: XAML 요소 범위를 닫습니다.
+L000370 |                                     </DataGrid.Columns> ⟦EOL⟧
+// 해설 L371: XAML 요소 범위를 닫습니다.
+L000371 |                                   </DataGrid> ⟦EOL⟧
+// 해설 L372: XAML UI 구조·속성·리소스 선언입니다: <WrapPanel x:Name="ScatterLegendItems" Margin="0,4,0,2"/>
+L000372 |                                   <WrapPanel x:Name="ScatterLegendItems" Margin="0,4,0,2"/> ⟦EOL⟧
+// 해설 L373: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ScatterLegendText" Style="{StaticResource ManualLabel}"/>
+L000373 |                                   <TextBlock x:Name="ScatterLegendText" Style="{StaticResource ManualLabel}"/> ⟦EOL⟧
+// 해설 L374: XAML 요소 범위를 닫습니다.
+L000374 |                                 </StackPanel> ⟦EOL⟧
+// 해설 L375: XAML 요소 범위를 닫습니다.
+L000375 |                               </ScrollViewer> ⟦EOL⟧
+// 해설 L376: XAML 요소 범위를 닫습니다.
+L000376 |                             </TabItem> ⟦EOL⟧
+// 해설 L377: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="ScatterAxisTab" Header="축 설정" Style="{StaticResource ManualSideTab}">
+L000377 |                             <TabItem x:Name="ScatterAxisTab" Header="축 설정" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L378: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="ScatterSettingsSection" Header="축 설정" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000378 |                               <Expander x:Name="ScatterSettingsSection" Header="축 설정" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L379: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000379 |                                 <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L380: XAML UI 구조·속성·리소스 선언입니다: <WrapPanel>
+L000380 |                                   <WrapPanel> ⟦EOL⟧
+// 해설 L381: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterAutoButton" Content="Auto" Style="{StaticResource ManualButton}" Click="ScatterAuto_Click" ToolTip="현재 범위의 유효 오차와 원점을 포함해 두 축을 자동으로 맞춥니다."/>
+L000381 |                                     <Button x:Name="ScatterAutoButton" Content="Auto" Style="{StaticResource ManualButton}" Click="ScatterAuto_Click" ToolTip="현재 범위의 유효 오차와 원점을 포함해 두 축을 자동으로 맞춥니다."/> ⟦EOL⟧
+// 해설 L382: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterZoomOutButton" Content="−" Style="{StaticResource ManualButton}" Click="ScatterZoomOut_Click" AutomationProperties.Name="산포도 축소"/>
+L000382 |                                     <Button x:Name="ScatterZoomOutButton" Content="−" Style="{StaticResource ManualButton}" Click="ScatterZoomOut_Click" AutomationProperties.Name="산포도 축소"/> ⟦EOL⟧
+// 해설 L383: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterFitButton" Content="맞춤" Style="{StaticResource ManualButton}" Click="ScatterAuto_Click" ToolTip="더블클릭과 동일: 확대/고정축을 해제하고 현재 모집단을 Auto로 맞춥니다."/>
+L000383 |                                     <Button x:Name="ScatterFitButton" Content="맞춤" Style="{StaticResource ManualButton}" Click="ScatterAuto_Click" ToolTip="더블클릭과 동일: 확대/고정축을 해제하고 현재 모집단을 Auto로 맞춥니다."/> ⟦EOL⟧
+// 해설 L384: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterZoomInButton" Content="+" Style="{StaticResource ManualButton}" Click="ScatterZoomIn_Click" AutomationProperties.Name="산포도 확대"/>
+L000384 |                                     <Button x:Name="ScatterZoomInButton" Content="+" Style="{StaticResource ManualButton}" Click="ScatterZoomIn_Click" AutomationProperties.Name="산포도 확대"/> ⟦EOL⟧
+// 해설 L385: XAML 요소 범위를 닫습니다.
+L000385 |                                   </WrapPanel> ⟦EOL⟧
+// 해설 L386: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="고정 반범위 ± µm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000386 |                                   <TextBlock Text="고정 반범위 ± µm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L387: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000387 |                                   <Grid> ⟦EOL⟧
+// 해설 L388: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000388 |                                     <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L389: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*"/>
+L000389 |                                       <ColumnDefinition Width="*"/> ⟦EOL⟧
+// 해설 L390: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto"/>
+L000390 |                                       <ColumnDefinition Width="Auto"/> ⟦EOL⟧
+// 해설 L391: XAML 요소 범위를 닫습니다.
+L000391 |                                     </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L392: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="ScatterRangeInput" Text="20" Width="Auto" Style="{StaticResource ManualInput}" KeyDown="ScatterRange_KeyDown" Margin="0,0,4,6" AutomationProperties.Name="산포도 고정 축
+L000392 |                                     <TextBox x:Name="ScatterRangeInput" Text="20" Width="Auto" Style="{StaticResource ManualInput}" KeyDown="ScatterRange_KeyDown" Margin="0,0,4,6" AutomationProperties.Name="산포도 고정 축 반범위 마이크로미터" ToolTip="양수 µm를 입력한 뒤 Enter 또는 축 적용. X/Y 두 축에 같은 ±범위를 사용합니다."/> ⟦EOL⟧
+// 해설 L393: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ScatterRangeApplyButton" Content="축 적용" Style="{StaticResource ManualButton}" Click="ScatterRangeApply_Click" ToolTip="입력한 ±범위로 표시축만 고정합니다. 측정값과 보정값은 바뀌지 않습니다." Gri
+L000393 |                                     <Button x:Name="ScatterRangeApplyButton" Content="축 적용" Style="{StaticResource ManualButton}" Click="ScatterRangeApply_Click" ToolTip="입력한 ±범위로 표시축만 고정합니다. 측정값과 보정값은 바뀌지 않습니다." Grid.Column="1"/> ⟦EOL⟧
+// 해설 L394: XAML 요소 범위를 닫습니다.
+L000394 |                                   </Grid> ⟦EOL⟧
+// 해설 L395: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ScatterAxisText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" FontWeight="Normal" TextWrapping="Wrap" Margin="0,0,0,5"/>
+L000395 |                                   <TextBlock x:Name="ScatterAxisText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="11" FontWeight="Normal" TextWrapping="Wrap" Margin="0,0,0,5"/> ⟦EOL⟧
+// 해설 L396: XAML 요소 범위를 닫습니다.
+L000396 |                                 </StackPanel> ⟦EOL⟧
+// 해설 L397: XAML 요소 범위를 닫습니다.
+L000397 |                               </Expander> ⟦EOL⟧
+// 해설 L398: XAML 요소 범위를 닫습니다.
+L000398 |                             </TabItem> ⟦EOL⟧
+// 해설 L399: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="ScatterTargetsTab" Header="대상" Style="{StaticResource ManualSideTab}">
+L000399 |                             <TabItem x:Name="ScatterTargetsTab" Header="대상" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L400: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+L000400 |                               <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L401: XAML UI 구조·속성·리소스 선언입니다: <StackPanel x:Name="ScatterScopeControls" Margin="0,4,0,7"/>
+L000401 |                                 <StackPanel x:Name="ScatterScopeControls" Margin="0,4,0,7"/> ⟦EOL⟧
+// 해설 L402: XAML 요소 범위를 닫습니다.
+L000402 |                               </ScrollViewer> ⟦EOL⟧
+// 해설 L403: XAML 요소 범위를 닫습니다.
+L000403 |                             </TabItem> ⟦EOL⟧
+// 해설 L404: XAML 요소 범위를 닫습니다.
+L000404 |                           </TabControl> ⟦EOL⟧
+// 해설 L405: XAML 요소 범위를 닫습니다.
+L000405 |                         </ScrollViewer> ⟦EOL⟧
+// 해설 L406: XAML 요소 범위를 닫습니다.
+L000406 |                       </Expander> ⟦EOL⟧
+// 해설 L407: XAML 요소 범위를 닫습니다.
+L000407 |                     </TabItem> ⟦EOL⟧
+// 해설 L408: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="LeftSettingsTab" Header="설정" Style="{StaticResource ManualSideTab}">
+L000408 |                     <TabItem x:Name="LeftSettingsTab" Header="설정" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L409: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="SettingsSection" Header="설정" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000409 |                       <Expander x:Name="SettingsSection" Header="설정" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L410: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <TabControl x:Name="SettingsPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="SettingsPane_SelectionChanged">
+L000410 |                         <TabControl x:Name="SettingsPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="SettingsPane_SelectionChanged"> ⟦EOL⟧
+// 해설 L411: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="SettingsMeasureTab" Header="측정" Style="{StaticResource ManualSideTab}">
+L000411 |                           <TabItem x:Name="SettingsMeasureTab" Header="측정" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L412: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000412 |                             <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L413: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="측정 방식" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000413 |                               <TextBlock Text="측정 방식" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L414: XAML UI 구조·속성·리소스 선언입니다: <ComboBox x:Name="MeasurementModeCombo" Style="{StaticResource ManualComboBox}"/>
+L000414 |                               <ComboBox x:Name="MeasurementModeCombo" Style="{StaticResource ManualComboBox}"/> ⟦EOL⟧
+// 해설 L415: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Flying은 해당 Cell·Head·행·Beam의 유효점을 검사합니다." Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000415 |                               <TextBlock Text="Flying은 해당 Cell·Head·행·Beam의 유효점을 검사합니다." Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L416: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="LevelsButton" Content="Level 범위" Style="{StaticResource ManualButton}" Click="Levels_Click"/>
+L000416 |                               <Button x:Name="LevelsButton" Content="Level 범위" Style="{StaticResource ManualButton}" Click="Levels_Click"/> ⟦EOL⟧
+// 해설 L417: XAML 요소 범위를 닫습니다.
+L000417 |                             </StackPanel> ⟦EOL⟧
+// 해설 L418: XAML 요소 범위를 닫습니다.
+L000418 |                           </TabItem> ⟦EOL⟧
+// 해설 L419: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="SettingsLimitsTab" Header="한계" Style="{StaticResource ManualSideTab}">
+L000419 |                           <TabItem x:Name="SettingsLimitsTab" Header="한계" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L420: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000420 |                             <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L421: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="입력 편차 상한 µm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000421 |                               <TextBlock Text="입력 편차 상한 µm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L422: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="DeltaLimitInput" Style="{StaticResource ManualInput}"/>
+L000422 |                               <TextBox x:Name="DeltaLimitInput" Style="{StaticResource ManualInput}"/> ⟦EOL⟧
+// 해설 L423: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="저장값 상한 µm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000423 |                               <TextBlock Text="저장값 상한 µm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L424: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="TotalLimitInput" Style="{StaticResource ManualInput}"/>
+L000424 |                               <TextBox x:Name="TotalLimitInput" Style="{StaticResource ManualInput}"/> ⟦EOL⟧
+// 해설 L425: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="Scanner Field mm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000425 |                               <TextBlock Text="Scanner Field mm" Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L426: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="FieldLimitInput" Style="{StaticResource ManualInput}"/>
+L000426 |                               <TextBox x:Name="FieldLimitInput" Style="{StaticResource ManualInput}"/> ⟦EOL⟧
+// 해설 L427: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="SaveLimitsButton" Content="한계 설정 적용" Style="{StaticResource ManualButton}" Click="Limits_Click" Margin="0,7,0,8"/>
+L000427 |                               <Button x:Name="SaveLimitsButton" Content="한계 설정 적용" Style="{StaticResource ManualButton}" Click="Limits_Click" Margin="0,7,0,8"/> ⟦EOL⟧
+// 해설 L428: XAML 요소 범위를 닫습니다.
+L000428 |                             </StackPanel> ⟦EOL⟧
+// 해설 L429: XAML 요소 범위를 닫습니다.
+L000429 |                           </TabItem> ⟦EOL⟧
+// 해설 L430: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="SettingsLevelsTab" Header="Level" Style="{StaticResource ManualSideTab}">
+L000430 |                           <TabItem x:Name="SettingsLevelsTab" Header="Level" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L431: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000431 |                             <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L432: XAML UI 구조·속성·리소스 선언입니다: <StackPanel x:Name="LevelSettingsPanel" Visibility="Collapsed"/>
+L000432 |                               <StackPanel x:Name="LevelSettingsPanel" Visibility="Collapsed"/> ⟦EOL⟧
+// 해설 L433: XAML 요소 범위를 닫습니다.
+L000433 |                             </StackPanel> ⟦EOL⟧
+// 해설 L434: XAML 요소 범위를 닫습니다.
+L000434 |                           </TabItem> ⟦EOL⟧
+// 해설 L435: XAML 요소 범위를 닫습니다.
+L000435 |                         </TabControl> ⟦EOL⟧
+// 해설 L436: XAML 요소 범위를 닫습니다.
+L000436 |                       </Expander> ⟦EOL⟧
+// 해설 L437: XAML 요소 범위를 닫습니다.
+L000437 |                     </TabItem> ⟦EOL⟧
+// 해설 L438: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="LeftHistoryTab" Header="이력" Style="{StaticResource ManualSideTab}">
+L000438 |                     <TabItem x:Name="LeftHistoryTab" Header="이력" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L439: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="3,4,3,2">
+L000439 |                       <Grid Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L440: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+L000440 |                         <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L441: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="OffsetHistoryText" Style="{StaticResource ManualLabel}"/>
+L000441 |                         <TextBlock x:Name="OffsetHistoryText" Style="{StaticResource ManualLabel}"/> ⟦EOL⟧
+// 해설 L442: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="HistoryItemsScroll" Grid.Row="1" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled">
+L000442 |                         <ScrollViewer x:Name="HistoryItemsScroll" Grid.Row="1" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L443: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl x:Name="RevisionItems">
+L000443 |                           <ItemsControl x:Name="RevisionItems"> ⟦EOL⟧
+// 해설 L444: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemTemplate>
+L000444 |                             <ItemsControl.ItemTemplate> ⟦EOL⟧
+// 해설 L445: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000445 |                               <DataTemplate> ⟦EOL⟧
+// 해설 L446: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding DisplayText}" ToolTip="{Binding DisplayText}" Foreground="{DynamicResource TextMutedBrush}" FontSize="11" TextWrapping="NoWrap" TextTrimming="CharacterEll
+L000446 |                                 <TextBlock Text="{Binding DisplayText}" ToolTip="{Binding DisplayText}" Foreground="{DynamicResource TextMutedBrush}" FontSize="11" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Margin="0,2"/> ⟦EOL⟧
+// 해설 L447: XAML 요소 범위를 닫습니다.
+L000447 |                               </DataTemplate> ⟦EOL⟧
+// 해설 L448: XAML 요소 범위를 닫습니다.
+L000448 |                             </ItemsControl.ItemTemplate> ⟦EOL⟧
+// 해설 L449: XAML 요소 범위를 닫습니다.
+L000449 |                           </ItemsControl> ⟦EOL⟧
+// 해설 L450: XAML 요소 범위를 닫습니다.
+L000450 |                         </ScrollViewer> ⟦EOL⟧
+// 해설 L451: XAML 요소 범위를 닫습니다.
+L000451 |                       </Grid> ⟦EOL⟧
+// 해설 L452: XAML 요소 범위를 닫습니다.
+L000452 |                     </TabItem> ⟦EOL⟧
+// 해설 L453: XAML 요소 범위를 닫습니다.
+L000453 |                   </TabControl> ⟦EOL⟧
+// 해설 L454: XAML 요소 범위를 닫습니다.
+L000454 |                 </Grid> ⟦EOL⟧
+// 해설 L455: XAML 요소 범위를 닫습니다.
+L000455 |               </Grid> ⟦EOL⟧
+// 해설 L456: XAML 요소 범위를 닫습니다.
+L000456 |             </ScrollViewer> ⟦EOL⟧
+// 해설 L457: XAML 요소 범위를 닫습니다.
+L000457 |           </Expander> ⟦EOL⟧
+// 해설 L458: XAML 요소 범위를 닫습니다.
+L000458 |         </Border> ⟦EOL⟧
+// 해설 L459: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="WorkspaceScroll" Grid.Column="2" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled">
+L000459 |         <ScrollViewer x:Name="WorkspaceScroll" Grid.Column="2" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L460: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Grid x:Name="WorkspaceBody" Height="{Binding ViewportHeight,ElementName=WorkspaceScroll}">
+L000460 |           <Grid x:Name="WorkspaceBody" Height="{Binding ViewportHeight,ElementName=WorkspaceScroll}"> ⟦EOL⟧
+// 해설 L461: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions>
+L000461 |             <Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L462: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="*"/>
+L000462 |               <RowDefinition Height="*"/> ⟦EOL⟧
+// 해설 L463: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="Auto"/>
+L000463 |               <RowDefinition Height="Auto"/> ⟦EOL⟧
+// 해설 L464: XAML 요소 범위를 닫습니다.
+L000464 |             </Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L465: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="MapPanel" Grid.Row="0" Style="{StaticResource ManualPanel}" Padding="0" Margin="0,0,0,3" ClipToBounds="True">
+L000465 |             <Border x:Name="MapPanel" Grid.Row="0" Style="{StaticResource ManualPanel}" Padding="0" Margin="0,0,0,3" ClipToBounds="True"> ⟦EOL⟧
+// 해설 L466: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000466 |               <Grid> ⟦EOL⟧
+// 해설 L467: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="MapViewportFrame" ClipToBounds="True">
+L000467 |                 <Border x:Name="MapViewportFrame" ClipToBounds="True"> ⟦EOL⟧
+// 해설 L468: XAML UI 구조·속성·리소스 선언입니다: <views:CManualInspectionMapControl x:Name="PositionMap" MinHeight="80" AutomationProperties.Name="측정 결과 2D 지도" AutomationProperties.HelpText="전체 Cell에서 셀 내부나 번호 클릭은 해당 Cell을 엽니다. 드
+L000468 |                   <views:CManualInspectionMapControl x:Name="PositionMap" MinHeight="80" AutomationProperties.Name="측정 결과 2D 지도" AutomationProperties.HelpText="전체 Cell에서 셀 내부나 번호 클릭은 해당 Cell을 엽니다. 드래그로 점을 선택하고 Ctrl 드래그로 추가합니다. 방향키는 한 점, Ctrl 방향키는 행·열 끝, Shift 방향키는 범위 선택, Ctrl Shift 방향키는 끝까지 범위 선택입니다. Space는 동작 메뉴, Esc는 메뉴 닫기, Alt 방향키는 보기 이동, Ctrl 휠은 확대 축소입니다. 단일 Cell의 측정점 더블클릭은 편차 키패드 입력, 빈 공간 더블클릭은 맞춤입니다."/> ⟦EOL⟧
+// 해설 L469: XAML 요소 범위를 닫습니다.
+L000469 |                 </Border> ⟦EOL⟧
+// 해설 L470: XAML 요소 범위를 닫습니다.
+L000470 |               </Grid> ⟦EOL⟧
+// 해설 L471: XAML 요소 범위를 닫습니다.
+L000471 |             </Border> ⟦EOL⟧
+// 해설 L472: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Row="1" Style="{StaticResource ManualPanel}" Padding="4,2" Margin="0">
+L000472 |             <Border Grid.Row="1" Style="{StaticResource ManualPanel}" Padding="4,2" Margin="0"> ⟦EOL⟧
+// 해설 L473: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="ResultsSection" Header="측정 결과 표" IsExpanded="False" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="12" FontWeight="SemiBold">
+L000473 |               <Expander x:Name="ResultsSection" Header="측정 결과 표" IsExpanded="False" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="12" FontWeight="SemiBold"> ⟦EOL⟧
+// 해설 L474: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="ResultsSectionContent" MaxHeight="164" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+L000474 |                 <ScrollViewer x:Name="ResultsSectionContent" MaxHeight="164" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L475: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="0,6,0,0">
+L000475 |                   <StackPanel Margin="0,6,0,0"> ⟦EOL⟧
+// 해설 L476: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ResultStatsText" Style="{StaticResource ManualLabel}"/>
+L000476 |                     <TextBlock x:Name="ResultStatsText" Style="{StaticResource ManualLabel}"/> ⟦EOL⟧
+// 해설 L477: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <DataGrid x:Name="ResultGrid" Style="{StaticResource ManualGrid}" MaxHeight="112" MinHeight="80" SelectionChanged="ResultGrid_SelectionChanged" PreviewMouseLeftButtonDown="ResultGr
+L000477 |                     <DataGrid x:Name="ResultGrid" Style="{StaticResource ManualGrid}" MaxHeight="112" MinHeight="80" SelectionChanged="ResultGrid_SelectionChanged" PreviewMouseLeftButtonDown="ResultGrid_LeftButtonDown" PreviewMouseRightButtonDown="ResultGrid_RightButtonDown"> ⟦EOL⟧
+// 해설 L478: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.RowStyle>
+L000478 |                       <DataGrid.RowStyle> ⟦EOL⟧
+// 해설 L479: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridRow">
+L000479 |                         <Style TargetType="DataGridRow"> ⟦EOL⟧
+// 해설 L480: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}"/>
+L000480 |                           <Setter Property="Background" Value="{DynamicResource GridBackgroundBrush}"/> ⟦EOL⟧
+// 해설 L481: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}"/>
+L000481 |                           <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}"/> ⟦EOL⟧
+// 해설 L482: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000482 |                           <Style.Triggers> ⟦EOL⟧
+// 해설 L483: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsSelected}" Value="True">
+L000483 |                             <DataTrigger Binding="{Binding IsSelected}" Value="True"> ⟦EOL⟧
+// 해설 L484: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}"/>
+L000484 |                               <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}"/> ⟦EOL⟧
+// 해설 L485: XAML 요소 범위를 닫습니다.
+L000485 |                             </DataTrigger> ⟦EOL⟧
+// 해설 L486: XAML 요소 범위를 닫습니다.
+L000486 |                           </Style.Triggers> ⟦EOL⟧
+// 해설 L487: XAML 요소 범위를 닫습니다.
+L000487 |                         </Style> ⟦EOL⟧
+// 해설 L488: XAML 요소 범위를 닫습니다.
+L000488 |                       </DataGrid.RowStyle> ⟦EOL⟧
+// 해설 L489: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000489 |                       <DataGrid.Columns> ⟦EOL⟧
+// 해설 L490: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="선택" Width="42">
+L000490 |                         <DataGridTemplateColumn Header="선택" Width="42"> ⟦EOL⟧
+// 해설 L491: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellTemplate>
+L000491 |                           <DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L492: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000492 |                             <DataTemplate> ⟦EOL⟧
+// 해설 L493: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <CheckBox IsChecked="{Binding IsSelected,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}" IsEnabled="{Binding IsSelectable}" HorizontalAlignment="Center" VerticalAlignment="Center
+L000493 |                               <CheckBox IsChecked="{Binding IsSelected,Mode=TwoWay,UpdateSourceTrigger=PropertyChanged}" IsEnabled="{Binding IsSelectable}" HorizontalAlignment="Center" VerticalAlignment="Center"/> ⟦EOL⟧
+// 해설 L494: XAML 요소 범위를 닫습니다.
+L000494 |                             </DataTemplate> ⟦EOL⟧
+// 해설 L495: XAML 요소 범위를 닫습니다.
+L000495 |                           </DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L496: XAML 요소 범위를 닫습니다.
+L000496 |                         </DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L497: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="Cell / Head / Shot / Beam" Binding="{Binding Point.Identity}" Width="180"/>
+L000497 |                         <DataGridTextColumn Header="Cell / Head / Shot / Beam" Binding="{Binding Point.Identity}" Width="180"/> ⟦EOL⟧
+// 해설 L498: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="측정 상태" Binding="{Binding Point.MeasurementStatusText}" Width="145"/>
+L000498 |                         <DataGridTextColumn Header="측정 상태" Binding="{Binding Point.MeasurementStatusText}" Width="145"/> ⟦EOL⟧
+// 해설 L499: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="측정 편차 X/Y µm" Binding="{Binding Point.MeasurementErrorText}" Width="155"/>
+L000499 |                         <DataGridTextColumn Header="측정 편차 X/Y µm" Binding="{Binding Point.MeasurementErrorText}" Width="155"/> ⟦EOL⟧
+// 해설 L500: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="측정 Level" Binding="{Binding MeasurementLevelText}" Width="90"/>
+L000500 |                         <DataGridTextColumn Header="측정 Level" Binding="{Binding MeasurementLevelText}" Width="90"/> ⟦EOL⟧
+// 해설 L501: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Visibility="Collapsed" Header="보정 Level" Binding="{Binding AppliedLevelText}" Width="100"/>
+L000501 |                         <DataGridTextColumn Visibility="Collapsed" Header="보정 Level" Binding="{Binding AppliedLevelText}" Width="100"/> ⟦EOL⟧
+// 해설 L502: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="측정 출처" Binding="{Binding MeasurementOriginText}" Width="170"/>
+L000502 |                         <DataGridTextColumn Header="측정 출처" Binding="{Binding MeasurementOriginText}" Width="170"/> ⟦EOL⟧
+// 해설 L503: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataGridTextColumn Header="작업 상태" Binding="{Binding Point.SourceText}" Width="160"/>
+L000503 |                         <DataGridTextColumn Header="작업 상태" Binding="{Binding Point.SourceText}" Width="160"/> ⟦EOL⟧
+// 해설 L504: XAML 요소 범위를 닫습니다.
+L000504 |                       </DataGrid.Columns> ⟦EOL⟧
+// 해설 L505: XAML 요소 범위를 닫습니다.
+L000505 |                     </DataGrid> ⟦EOL⟧
+// 해설 L506: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+L000506 |                     <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0"> ⟦EOL⟧
+// 해설 L507: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="PreviousPageButton" Content="이전" Style="{StaticResource ManualButton}" Click="PreviousPage_Click"/>
+L000507 |                       <Button x:Name="PreviousPageButton" Content="이전" Style="{StaticResource ManualButton}" Click="PreviousPage_Click"/> ⟦EOL⟧
+// 해설 L508: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PageText" Foreground="{DynamicResource TextMutedBrush}" FontSize="11" Margin="8,8,14,0"/>
+L000508 |                       <TextBlock x:Name="PageText" Foreground="{DynamicResource TextMutedBrush}" FontSize="11" Margin="8,8,14,0"/> ⟦EOL⟧
+// 해설 L509: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="NextPageButton" Content="다음" Style="{StaticResource ManualButton}" Click="NextPage_Click"/>
+L000509 |                       <Button x:Name="NextPageButton" Content="다음" Style="{StaticResource ManualButton}" Click="NextPage_Click"/> ⟦EOL⟧
+// 해설 L510: XAML 요소 범위를 닫습니다.
+L000510 |                     </StackPanel> ⟦EOL⟧
+// 해설 L511: XAML 요소 범위를 닫습니다.
+L000511 |                   </StackPanel> ⟦EOL⟧
+// 해설 L512: XAML 요소 범위를 닫습니다.
+L000512 |                 </ScrollViewer> ⟦EOL⟧
+// 해설 L513: XAML 요소 범위를 닫습니다.
+L000513 |               </Expander> ⟦EOL⟧
+// 해설 L514: XAML 요소 범위를 닫습니다.
+L000514 |             </Border> ⟦EOL⟧
+// 해설 L515: XAML 요소 범위를 닫습니다.
+L000515 |           </Grid> ⟦EOL⟧
+// 해설 L516: XAML 요소 범위를 닫습니다.
+L000516 |         </ScrollViewer> ⟦EOL⟧
+// 해설 L517: XAML UI 구조·속성·리소스 선언입니다: <Border Grid.Column="4" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="5" Padding="2">
+L000517 |         <Border Grid.Column="4" Background="{DynamicResource PanelAltBackgroundBrush}" BorderBrush="{DynamicResource PanelBorderBrush}" BorderThickness="1" CornerRadius="5" Padding="2"> ⟦EOL⟧
+// 해설 L518: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="InspectorSection" ExpandDirection="Left" IsExpanded="False" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Stretch" Expanded="SideSection_Expa
+L000518 |           <Expander x:Name="InspectorSection" ExpandDirection="Left" IsExpanded="False" Foreground="{DynamicResource TextPrimaryBrush}" VerticalAlignment="Stretch" Expanded="SideSection_Expanded" ToolTip="선택점 요약 · 대표값 복사 · 보정 확인과 적용"> ⟦EOL⟧
+// 해설 L519: XAML UI 구조·속성·리소스 선언입니다: <Expander.Header>
+L000519 |             <Expander.Header> ⟦EOL⟧
+// 해설 L520: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="대표 · 보정" FontWeight="SemiBold" FontSize="12" Margin="2,6">
+L000520 |               <TextBlock Text="대표 · 보정" FontWeight="SemiBold" FontSize="12" Margin="2,6"> ⟦EOL⟧
+// 해설 L521: XAML UI 구조·속성·리소스 선언입니다: <TextBlock.LayoutTransform>
+L000521 |                 <TextBlock.LayoutTransform> ⟦EOL⟧
+// 해설 L522: XAML UI 구조·속성·리소스 선언입니다: <RotateTransform Angle="-90"/>
+L000522 |                   <RotateTransform Angle="-90"/> ⟦EOL⟧
+// 해설 L523: XAML 요소 범위를 닫습니다.
+L000523 |                 </TextBlock.LayoutTransform> ⟦EOL⟧
+// 해설 L524: XAML 요소 범위를 닫습니다.
+L000524 |               </TextBlock> ⟦EOL⟧
+// 해설 L525: XAML 요소 범위를 닫습니다.
+L000525 |             </Expander.Header> ⟦EOL⟧
+// 해설 L526: XAML UI 구조·속성·리소스 선언입니다: <ScrollViewer x:Name="InspectorScroll" Width="280" Margin="7,0,0,0" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled">
+L000526 |             <ScrollViewer x:Name="InspectorScroll" Width="280" Margin="7,0,0,0" VerticalScrollBarVisibility="Disabled" HorizontalScrollBarVisibility="Disabled"> ⟦EOL⟧
+// 해설 L527: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000527 |               <Grid> ⟦EOL⟧
+// 해설 L528: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions>
+L000528 |                 <Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L529: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="Auto"/>
+L000529 |                   <RowDefinition Height="Auto"/> ⟦EOL⟧
+// 해설 L530: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="*"/>
+L000530 |                   <RowDefinition Height="*"/> ⟦EOL⟧
+// 해설 L531: XAML 요소 범위를 닫습니다.
+L000531 |                 </Grid.RowDefinitions> ⟦EOL⟧
+// 해설 L532: XAML UI 구조·속성·리소스 선언입니다: <Border x:Name="PointSummaryPanel" Style="{StaticResource ManualPanel}" Padding="6" Margin="0,0,0,4">
+L000532 |                 <Border x:Name="PointSummaryPanel" Style="{StaticResource ManualPanel}" Padding="6" Margin="0,0,0,4"> ⟦EOL⟧
+// 해설 L533: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
+L000533 |                   <StackPanel> ⟦EOL⟧
+// 해설 L534: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointScopeText" Text="포커스 위치" Style="{StaticResource ManualLabel}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Visibility="Collapsed"/>
+L000534 |                     <TextBlock x:Name="PointScopeText" Text="포커스 위치" Style="{StaticResource ManualLabel}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Visibility="Collapsed"/> ⟦EOL⟧
+// 해설 L535: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointTitleText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="16" FontWeight="SemiBold" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+L000535 |                     <TextBlock x:Name="PointTitleText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="16" FontWeight="SemiBold" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L536: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointIdentityText" Style="{StaticResource ManualLabel}" Margin="0,2,0,4" FontSize="10" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/>
+L000536 |                     <TextBlock x:Name="PointIdentityText" Style="{StaticResource ManualLabel}" Margin="0,2,0,4" FontSize="10" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L537: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="LastMeasurementText" Foreground="{DynamicResource AccentTextBrush}" FontSize="11" TextWrapping="Wrap" Margin="0,0,0,3" MaxHeight="30"/>
+L000537 |                     <TextBlock x:Name="LastMeasurementText" Foreground="{DynamicResource AccentTextBrush}" FontSize="11" TextWrapping="Wrap" Margin="0,0,0,3" MaxHeight="30"/> ⟦EOL⟧
+// 해설 L538: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000538 |                     <Grid> ⟦EOL⟧
+// 해설 L539: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000539 |                       <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L540: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*"/>
+L000540 |                         <ColumnDefinition Width="*"/> ⟦EOL⟧
+// 해설 L541: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto"/>
+L000541 |                         <ColumnDefinition Width="Auto"/> ⟦EOL⟧
+// 해설 L542: XAML 요소 범위를 닫습니다.
+L000542 |                       </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L543: XAML UI 구조·속성·리소스 선언입니다: <StackPanel>
+L000543 |                       <StackPanel> ⟦EOL⟧
+// 해설 L544: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointJudgesText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="11" TextWrapping="NoWrap" Margin="0,0,0,3" TextTrimming="CharacterEllipsis"/>
+L000544 |                         <TextBlock x:Name="PointJudgesText" Foreground="{DynamicResource TextPrimaryBrush}" FontSize="11" TextWrapping="NoWrap" Margin="0,0,0,3" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L545: XAML 요소 범위를 닫습니다.
+L000545 |                       </StackPanel> ⟦EOL⟧
+// 해설 L546: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="1" Orientation="Horizontal">
+L000546 |                       <StackPanel Grid.Column="1" Orientation="Horizontal"> ⟦EOL⟧
+// 해설 L547: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="MeasureCurrentButton" Content="현 위치 측정" Tag="Measure" Style="{StaticResource ManualButton}" Click="Action_Click" ToolTip="현재 도착한 선택 위치 한 점을 측정합니다." FontSize="11" Pa
+L000547 |                         <Button x:Name="MeasureCurrentButton" Content="현 위치 측정" Tag="Measure" Style="{StaticResource ManualButton}" Click="Action_Click" ToolTip="현재 도착한 선택 위치 한 점을 측정합니다." FontSize="11" Padding="4,3" MinHeight="26" Margin="3,0,0,2"/> ⟦EOL⟧
+// 해설 L548: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="LocateCurrentButton" Content="현 위치 찾기" Style="{StaticResource ManualButton}" Click="LocateCurrent_Click" ToolTip="현재 정지 좌표와 일치하는 점을 지도에서 찾습니다. 설비는 이동하지 않습니다." FontS
+L000548 |                         <Button x:Name="LocateCurrentButton" Content="현 위치 찾기" Style="{StaticResource ManualButton}" Click="LocateCurrent_Click" ToolTip="현재 정지 좌표와 일치하는 점을 지도에서 찾습니다. 설비는 이동하지 않습니다." FontSize="11" Padding="4,3" MinHeight="26" Margin="3,0,0,2"/> ⟦EOL⟧
+// 해설 L549: XAML 요소 범위를 닫습니다.
+L000549 |                       </StackPanel> ⟦EOL⟧
+// 해설 L550: XAML 요소 범위를 닫습니다.
+L000550 |                     </Grid> ⟦EOL⟧
+// 해설 L551: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointErrorText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="10" TextWrapping="NoWrap" Margin="0,0,0,3" TextTrimming="CharacterEllipsis"/>
+L000551 |                     <TextBlock x:Name="PointErrorText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="10" TextWrapping="NoWrap" Margin="0,0,0,3" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L552: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointFinalOffsetText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="10" TextWrapping="NoWrap" Margin="0,0,0,3" TextTrimming="CharacterEllipsis"/>
+L000552 |                     <TextBlock x:Name="PointFinalOffsetText" Foreground="{DynamicResource TextSecondaryBrush}" FontSize="10" TextWrapping="NoWrap" Margin="0,0,0,3" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L553: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="RetryButton" Content="남은 위치만 재측정" Tag="RetryRemaining" Style="{StaticResource ManualButton}" Click="Action_Click" Margin="0,3,0,0" FontSize="11" MinHeight="26" Padd
+L000553 |                     <Button x:Name="RetryButton" Content="남은 위치만 재측정" Tag="RetryRemaining" Style="{StaticResource ManualButton}" Click="Action_Click" Margin="0,3,0,0" FontSize="11" MinHeight="26" Padding="4,3"/> ⟦EOL⟧
+// 해설 L554: XAML 요소 범위를 닫습니다.
+L000554 |                   </StackPanel> ⟦EOL⟧
+// 해설 L555: XAML 요소 범위를 닫습니다.
+L000555 |                 </Border> ⟦EOL⟧
+// 해설 L556: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1">
+L000556 |                 <Grid Grid.Row="1"> ⟦EOL⟧
+// 해설 L557: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <TabControl x:Name="RightPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="RightPane_SelectionChanged">
+L000557 |                   <TabControl x:Name="RightPaneTabs" Style="{StaticResource ManualSideTabs}" SelectionChanged="RightPane_SelectionChanged"> ⟦EOL⟧
+// 해설 L558: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="RightDetailsTab" Header="상세" Style="{StaticResource ManualSideTab}">
+L000558 |                     <TabItem x:Name="RightDetailsTab" Header="상세" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L559: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000559 |                       <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L560: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="PointDetailsSection" Header="좌표 · 보정 · 출처" IsExpanded="True" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000560 |                         <Expander x:Name="PointDetailsSection" Header="좌표 · 보정 · 출처" IsExpanded="True" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L561: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="PointDetailsText" Style="{StaticResource ManualLabel}" Margin="0,7,0,4" MaxHeight="150" TextTrimming="CharacterEllipsis"/>
+L000561 |                           <TextBlock x:Name="PointDetailsText" Style="{StaticResource ManualLabel}" Margin="0,7,0,4" MaxHeight="150" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L562: XAML 요소 범위를 닫습니다.
+L000562 |                         </Expander> ⟦EOL⟧
+// 해설 L563: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="SelectionSummaryText" Style="{StaticResource ManualLabel}" Margin="0,8,0,3" Visibility="Collapsed" MaxHeight="45"/>
+L000563 |                         <TextBlock x:Name="SelectionSummaryText" Style="{StaticResource ManualLabel}" Margin="0,8,0,3" Visibility="Collapsed" MaxHeight="45"/> ⟦EOL⟧
+// 해설 L564: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="SelectionLevelsText" Style="{StaticResource ManualLabel}" Margin="0,0,0,6" Visibility="Collapsed" MaxHeight="45"/>
+L000564 |                         <TextBlock x:Name="SelectionLevelsText" Style="{StaticResource ManualLabel}" Margin="0,0,0,6" Visibility="Collapsed" MaxHeight="45"/> ⟦EOL⟧
+// 해설 L565: XAML 요소 범위를 닫습니다.
+L000565 |                       </StackPanel> ⟦EOL⟧
+// 해설 L566: XAML 요소 범위를 닫습니다.
+L000566 |                     </TabItem> ⟦EOL⟧
+// 해설 L567: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="RightReferenceTab" Header="대표 복사" Style="{StaticResource ManualSideTab}">
+L000567 |                     <TabItem x:Name="RightReferenceTab" Header="대표 복사" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L568: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="ReferenceSection" Header="대표값 복사" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000568 |                       <Expander x:Name="ReferenceSection" Header="대표값 복사" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L569: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000569 |                         <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L570: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="ReferenceText" Foreground="{DynamicResource AccentTextBrush}" FontSize="11" FontWeight="Normal" TextWrapping="Wrap" Margin="0,0,0,8" MaxHeight="60" TextTrimming=
+L000570 |                           <TextBlock x:Name="ReferenceText" Foreground="{DynamicResource AccentTextBrush}" FontSize="11" FontWeight="Normal" TextWrapping="Wrap" Margin="0,0,0,8" MaxHeight="60" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L571: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="SetReferenceButton" Content="대표값으로 지정" Style="{StaticResource ManualButton}" Click="SetReference_Click" FontSize="11" Padding="5,4" MinHeight="28"/>
+L000571 |                           <Button x:Name="SetReferenceButton" Content="대표값으로 지정" Style="{StaticResource ManualButton}" Click="SetReference_Click" FontSize="11" Padding="5,4" MinHeight="28"/> ⟦EOL⟧
+// 해설 L572: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="CopyReasonInput" Text="대표값 동일 반영" Style="{StaticResource ManualInput}" ToolTip="복사 사유"/>
+L000572 |                           <TextBox x:Name="CopyReasonInput" Text="대표값 동일 반영" Style="{StaticResource ManualInput}" ToolTip="복사 사유"/> ⟦EOL⟧
+// 해설 L573: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="CopyReferenceButton" Content="선택점에 복사" Style="{StaticResource ManualPrimaryButton}" Click="CopyReference_Click" FontSize="11" Padding="5,4" MinHeight="28"/>
+L000573 |                           <Button x:Name="CopyReferenceButton" Content="선택점에 복사" Style="{StaticResource ManualPrimaryButton}" Click="CopyReference_Click" FontSize="11" Padding="5,4" MinHeight="28"/> ⟦EOL⟧
+// 해설 L574: XAML UI 구조·속성·리소스 선언입니다: <Grid>
+L000574 |                           <Grid> ⟦EOL⟧
+// 해설 L575: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000575 |                             <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L576: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*"/>
+L000576 |                               <ColumnDefinition Width="*"/> ⟦EOL⟧
+// 해설 L577: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*"/>
+L000577 |                               <ColumnDefinition Width="*"/> ⟦EOL⟧
+// 해설 L578: XAML 요소 범위를 닫습니다.
+L000578 |                             </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L579: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="ClearReferenceButton" Content="대표 해제" Style="{StaticResource ManualButton}" Click="ClearReference_Click" FontSize="11" Padding="3,4" MinHeight="28"/>
+L000579 |                             <Button x:Name="ClearReferenceButton" Content="대표 해제" Style="{StaticResource ManualButton}" Click="ClearReference_Click" FontSize="11" Padding="3,4" MinHeight="28"/> ⟦EOL⟧
+// 해설 L580: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="UndoCopyButton" Content="복사 취소" Tag="UndoCopy" Style="{StaticResource ManualButton}" Click="Action_Click" FontSize="11" Padding="3,4" MinHeight="28" Grid.Column="1"
+L000580 |                             <Button x:Name="UndoCopyButton" Content="복사 취소" Tag="UndoCopy" Style="{StaticResource ManualButton}" Click="Action_Click" FontSize="11" Padding="3,4" MinHeight="28" Grid.Column="1"/> ⟦EOL⟧
+// 해설 L581: XAML 요소 범위를 닫습니다.
+L000581 |                           </Grid> ⟦EOL⟧
+// 해설 L582: XAML UI 구조·속성·리소스 선언입니다: <TextBlock Text="대표 편차를 작업에 대체합니다. CSV 저장은 현재 Cell 일괄 보정에서 합니다." Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/>
+L000582 |                             <TextBlock Text="대표 편차를 작업에 대체합니다. CSV 저장은 현재 Cell 일괄 보정에서 합니다." Style="{StaticResource ManualLabel}" Margin="0,2,0,2"/> ⟦EOL⟧
+// 해설 L583: XAML 요소 범위를 닫습니다.
+L000583 |                         </StackPanel> ⟦EOL⟧
+// 해설 L584: XAML 요소 범위를 닫습니다.
+L000584 |                       </Expander> ⟦EOL⟧
+// 해설 L585: XAML 요소 범위를 닫습니다.
+L000585 |                     </TabItem> ⟦EOL⟧
+// 해설 L586: XAML UI 구조·속성·리소스 선언입니다: <TabItem x:Name="RightCorrectionTab" Header="보정" Style="{StaticResource ManualSideTab}">
+L000586 |                     <TabItem x:Name="RightCorrectionTab" Header="보정" Style="{StaticResource ManualSideTab}"> ⟦EOL⟧
+// 해설 L587: XAML UI 구조·속성·리소스 선언입니다: <Expander x:Name="CorrectionSection" Header="현재 Cell CSV 저장" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded">
+L000587 |                       <Expander x:Name="CorrectionSection" Header="현재 Cell CSV 저장" IsExpanded="False" Style="{StaticResource ManualSideSection}" Expanded="SideSection_Expanded"> ⟦EOL⟧
+// 해설 L588: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Margin="3,4,3,2">
+L000588 |                         <StackPanel Margin="3,4,3,2"> ⟦EOL⟧
+// 해설 L589: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="SaveStatusText" Style="{StaticResource ManualLabel}" MaxHeight="48" TextTrimming="CharacterEllipsis"/>
+L000589 |                           <TextBlock x:Name="SaveStatusText" Style="{StaticResource ManualLabel}" MaxHeight="48" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L590: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="BulkSummaryText" Style="{StaticResource ManualLabel}" MaxHeight="45" TextTrimming="CharacterEllipsis"/>
+L000590 |                           <TextBlock x:Name="BulkSummaryText" Style="{StaticResource ManualLabel}" MaxHeight="45" TextTrimming="CharacterEllipsis"/> ⟦EOL⟧
+// 해설 L591: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="BulkApplyButton" Content="현재 Cell 일괄 보정 · CSV 저장" Tag="BulkApply" Style="{StaticResource ManualPrimaryButton}" Click="Action_Click" MinHeight="28" Padding="5,4"/>
+L000591 |                           <Button x:Name="BulkApplyButton" Content="현재 Cell 일괄 보정 · CSV 저장" Tag="BulkApply" Style="{StaticResource ManualPrimaryButton}" Click="Action_Click" MinHeight="28" Padding="5,4"/> ⟦EOL⟧
+// 해설 L592: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="OffsetInitButton" Content="현재 Cell Offset Init" Tag="InitializeOffsets" Style="{StaticResource ManualButton}" Click="Action_Click" MinHeight="28" Padding="5,4" Marg
+L000592 |                           <Button x:Name="OffsetInitButton" Content="현재 Cell Offset Init" Tag="InitializeOffsets" Style="{StaticResource ManualButton}" Click="Action_Click" MinHeight="28" Padding="5,4" Margin="0,4,0,0"/> ⟦EOL⟧
+// 해설 L593: XAML UI 구조·속성·리소스 선언입니다: <Grid Margin="0,4,0,0">
+L000593 |                           <Grid Margin="0,4,0,0"> ⟦EOL⟧
+// 해설 L594: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+L000594 |                             <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L595: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="RollbackButton" Content="되돌리기 (0)" Style="{StaticResource ManualButton}" Click="Rollback_Click" MinHeight="28" Padding="3,4"/>
+L000595 |                             <Button x:Name="RollbackButton" Content="되돌리기 (0)" Style="{StaticResource ManualButton}" Click="Rollback_Click" MinHeight="28" Padding="3,4"/> ⟦EOL⟧
+// 해설 L596: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button x:Name="RedoOffsetsButton" Grid.Column="1" Content="다시 적용 (0)" Tag="RedoOffsets" Style="{StaticResource ManualButton}" Click="Action_Click" MinHeight="28" Padding="3,4"/>
+L000596 |                             <Button x:Name="RedoOffsetsButton" Grid.Column="1" Content="다시 적용 (0)" Tag="RedoOffsets" Style="{StaticResource ManualButton}" Click="Action_Click" MinHeight="28" Padding="3,4"/> ⟦EOL⟧
+// 해설 L597: XAML 요소 범위를 닫습니다.
+L000597 |                           </Grid> ⟦EOL⟧
+// 해설 L598: XAML 요소 범위를 닫습니다.
+L000598 |                         </StackPanel> ⟦EOL⟧
+// 해설 L599: XAML 요소 범위를 닫습니다.
+L000599 |                       </Expander> ⟦EOL⟧
+// 해설 L600: XAML 요소 범위를 닫습니다.
+L000600 |                     </TabItem> ⟦EOL⟧
+// 해설 L601: XAML 요소 범위를 닫습니다.
+L000601 |                   </TabControl> ⟦EOL⟧
+// 해설 L602: XAML 요소 범위를 닫습니다.
+L000602 |                 </Grid> ⟦EOL⟧
+// 해설 L603: XAML 요소 범위를 닫습니다.
+L000603 |               </Grid> ⟦EOL⟧
+// 해설 L604: XAML 요소 범위를 닫습니다.
+L000604 |             </ScrollViewer> ⟦EOL⟧
+// 해설 L605: XAML 요소 범위를 닫습니다.
+L000605 |           </Expander> ⟦EOL⟧
+// 해설 L606: XAML 요소 범위를 닫습니다.
+L000606 |         </Border> ⟦EOL⟧
+// 해설 L607: XAML 요소 범위를 닫습니다.
+L000607 |       </Grid> ⟦EOL⟧
+// 해설 L608: XAML 요소 범위를 닫습니다.
+L000608 |     </Grid> ⟦EOL⟧
+// 해설 L609: XAML 요소 범위를 닫습니다.
+L000609 | </UserControl> ⟦EOL⟧

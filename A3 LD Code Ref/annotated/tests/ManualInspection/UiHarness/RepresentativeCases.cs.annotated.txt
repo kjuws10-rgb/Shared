@@ -1,0 +1,198 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/RepresentativeCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000002 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000004 | using System.Windows; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000005 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · int Program.Representative()
+L000010 |     private static int Representative() ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 Representative.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 예외 처리 범위입니다: try
+L000012 |         try ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 Representative.
+L000013 |         { ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark")
+L000014 |             LoadResources("Dark"); ⟦EOL⟧
+// 해설 L15: 값을 대상에 대입합니다: CoordinateSignature="geometry-1" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(240) / 지역 변수를 선언합니다: var basis=Snapshot(240) with { CoordinateSignature="geometry-1" }; / 변수의 초기값을 지정합니다: basis=Snapshot(240) with { CoordinateSignature="geometry-1" }
+L000015 |             var basis=Snapshot(240) with { CoordinateSignature="geometry-1" }; ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.Points.First(p=>!p.IsProxy&&p.WorkingJudge=="OK") / 지역 변수를 선언합니다: var seed=basis.Points.First(p=>!p.IsProxy&&p.WorkingJudge=="OK"); / 변수의 초기값을 지정합니다: seed=basis.Points.First(p=>!p.IsProxy&&p.WorkingJudge=="OK")
+L000016 |             var seed=basis.Points.First(p=>!p.IsProxy&&p.WorkingJudge=="OK"); ⟦EOL⟧
+// 해설 L17: 지역 변수를 선언합니다: var cases=new (string Name,CManualInspectionUiPoint Point,bool Copy)[] { ("measured",seed with{ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="MEASURED"},true), ("ng",seed with{WorkingJudge="NG",ReferenceFinalXUm=12, / 변수의 초기값을 지정합니다: cases=new (string Name,CManualInspectionUiPoint Point,bool Copy)[] { ("measured",seed with{ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="MEASURED"},true), ("ng",seed with{WorkingJudge="NG",ReferenceFinalXUm=12,Refe
+L000017 |             var cases=new (string Name,CManualInspectionUiPoint Point,bool Copy)[] ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 Representative.
+L000018 |             { ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: ReferenceFinalXUm=12 / 값을 대상에 대입합니다: ReferenceFinalYUm=-3 / 값을 대상에 대입합니다: ReferenceValueKind="MEASURED"
+L000019 |                 ("measured",seed with{ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="MEASURED"},true), ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: WorkingJudge="NG" / 값을 대상에 대입합니다: ReferenceFinalXUm=12 / 값을 대상에 대입합니다: ReferenceFinalYUm=-3 / 값을 대상에 대입합니다: ReferenceValueKind="MEASURED"
+L000020 |                 ("ng",seed with{WorkingJudge="NG",ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="MEASURED"},true), ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: Source="MANUAL" / 값을 대상에 대입합니다: IsProxy=true / 값을 대상에 대입합니다: ReferenceFinalXUm=12 / 값을 대상에 대입합니다: ReferenceFinalYUm=-3 / 값을 대상에 대입합니다: ReferenceValueKind="PROXY"
+L000021 |                 ("proxy",seed with{Source="MANUAL",IsProxy=true,ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="PROXY"},true), ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=true / 값을 대상에 대입합니다: ReferenceFinalXUm=12 / 값을 대상에 대입합니다: ReferenceFinalYUm=-3 / 값을 대상에 대입합니다: ReferenceValueKind="APPLIED_OFFSET"
+L000022 |                 ("saved",seed with{Source="KEPT",WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="APPLIED_OFFSET"},false), ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: Source="IMPORTED" / 값을 대상에 대입합니다: CanUseImportedForCorrection=false / 값을 대상에 대입합니다: HasAppliedOffset=false / 값을 대상에 대입합니다: ReferenceFinalXUm=null / 값을 대상에 대입합니다: ReferenceFinalYUm=null / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="파일 기준 확인 필요"
+L000023 |                 ("unadopted_file",seed with{Source="IMPORTED",CanUseImportedForCorrection=false,HasAppliedOffset=false,ReferenceFinalXUm=null,ReferenceFinalYUm=null,ReferenceValueUnavailableReason="파일 기준 확인 필요"},false), ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=false / 값을 대상에 대입합니다: ReferenceFinalXUm=null / 값을 대상에 대입합니다: ReferenceFinalYUm=null / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="복사할 값 없음"
+L000024 |                 ("no_value",seed with{Source="KEPT",WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=false,ReferenceFinalXUm=null,ReferenceFinalYUm=null,ReferenceValueUnavailableReason="복사할 값 없음"},false), ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 값을 대상에 대입합니다: Source="OFFSET_INIT" / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=true / 값을 대상에 대입합니다: BaseXUm=0 / 값을 대상에 대입합니다: BaseYUm=0 / 값을 대상에 대입합니다: ReferenceFinalXUm=null / 값을 대상에 대입합니다: ReferenceFinalYUm=null / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="초기화 · 값 없음"
+L000025 |                 ("initialized",seed with{IsMeasurementOffsetInitialized=true,Source="OFFSET_INIT",WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=0,BaseYUm=0,ReferenceFinalXUm=null,ReferenceFinalYUm=null,ReferenceValueUnavailableReason="초기화 · 값 없음"},false), ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: WorkingJudge="ERROR" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=false / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="유효한 값 없음"
+L000026 |                 ("error",seed with{Source="KEPT",WorkingJudge="ERROR",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=false,ReferenceValueUnavailableReason="유효한 값 없음"},false), ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: WorkingXUm=double.NaN / 값을 대상에 대입합니다: WorkingYUm=double.PositiveInfinity / 값을 대상에 대입합니다: HasAppliedOffset=false / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="유효한 값 없음"
+L000027 |                 ("nonfinite",seed with{WorkingXUm=double.NaN,WorkingYUm=double.PositiveInfinity,HasAppliedOffset=false,ReferenceValueUnavailableReason="유효한 값 없음"},false), ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: IsMasked=true / 값을 대상에 대입합니다: ReferenceFinalXUm=12 / 값을 대상에 대입합니다: ReferenceFinalYUm=-3 / 값을 대상에 대입합니다: ReferenceValueKind="MEASURED"
+L000028 |                 ("masked",seed with{IsMasked=true,ReferenceFinalXUm=12,ReferenceFinalYUm=-3,ReferenceValueKind="MEASURED"},true), ⟦EOL⟧
+// 해설 L29: 값을 대상에 대입합니다: ReferenceFinalXUm=12 / 값을 대상에 대입합니다: ReferenceFinalYUm=null
+L000029 |                 ("partial_final",seed with{ReferenceFinalXUm=12,ReferenceFinalYUm=null},false), ⟦EOL⟧
+// 해설 L30: 값을 대상에 대입합니다: ReferenceFinalXUm=double.NaN / 값을 대상에 대입합니다: ReferenceFinalYUm=-3
+L000030 |                 ("nonfinite_final",seed with{ReferenceFinalXUm=double.NaN,ReferenceFinalYUm=-3},false) ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 Representative.
+L000031 |             }; ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(basis) / 지역 변수를 선언합니다: var fake=new FakeController(basis); / 변수의 초기값을 지정합니다: fake=new FakeController(basis)
+L000032 |             var fake=new FakeController(basis); ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: DataContext=fake / 값을 대상에 대입합니다: ConfirmationForTesting=(_,_,_)=>true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>true} / 지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>true}; / 변수의 초기값을 지정합니다: view=new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>true}
+L000033 |             var view=new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>true}; ⟦EOL⟧
+// 해설 L34: 값을 대상에 대입합니다: Width=1490 / 값을 대상에 대입합니다: Height=900 / 값을 대상에 대입합니다: Content=view / 값을 대상에 대입합니다: Left=-20000 / 값을 대상에 대입합니다: Top=-20000 / 값을 대상에 대입합니다: ShowInTaskbar=false / 값을 대상에 대입합니다: ShowActivated=false / 값을 대상에 대입합니다: WindowStyle=WindowStyle.None / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Window{Width=1490,Height=900,Content=view,Left=-20000,Top=-20000,ShowInTaskbar=false,ShowActivated=false,WindowStyle=WindowStyle.None} / 지역 변수를 선언합니다: var window=new Window{Width=1490,Height=900,Content=view,Left=-20000,Top=-20000,ShowInTaskbar=false,Sho
+L000034 |             var window=new Window{Width=1490,Height=900,Content=view,Left=-20000,Top=-20000,ShowInTaskbar=false,ShowActivated=false,WindowStyle=WindowStyle.None}; ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectMeasurementView(view)
+L000035 |             window.Show();Pump();SelectMeasurementView(view); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(name)
+L000036 |             T Find<T>(string name)=>(T)view.FindName(name); ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: Find<Expander>("InspectorSection").IsExpanded=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Expander>("InspectorSection")
+L000037 |             Find<Expander>("InspectorSection").IsExpanded=true; ⟦EOL⟧
+// 해설 L38: 지역 변수를 선언합니다: var version=basis.Version; / 변수의 초기값을 지정합니다: version=basis.Version
+L000038 |             var version=basis.Version; ⟦EOL⟧
+// 해설 L39: 컬렉션 요소를 순회합니다: foreach (var item in cases)
+L000039 |             foreach(var item in cases) ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 Representative.
+L000040 |             { ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.Points.Select(p=>p.Key==seed.Key?item.Point:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.Points.Select(p=>p.Key==seed.Key?item.Point:p) / 조건에 따라 결과식을 선택합니다: p.Key==seed.Key?item.Point:p / 지역 변수를 선언합니다: var points=basis.Points.Select(p=>p.Key==seed.Key?item.Point:p).ToArray(); / 변수의 초기값을 지정합니다: points=basis.Points.Select(p=>p.Key==seed.Key?item.Point:p).ToArray()
+L000041 |                 var points=basis.Points.Select(p=>p.Key==seed.Key?item.Point:p).ToArray(); ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: Version=++version / 값을 대상에 대입합니다: Points=points / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version,Points=points}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000042 |                 fake.Replace(basis with{Version=++version,Points=points});Pump(); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([seed.Key],seed.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000043 |                 Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([seed.Key],seed.Key));Pump(); ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("any_point_reference_button_enabled_"+item.Name,Find<Button>("SetReferenceButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("SetReferenceButton")
+L000044 |                 Test("any_point_reference_button_enabled_"+item.Name,Find<Button>("SetReferenceButton").IsEnabled); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetReference_Click",view,new RoutedEventArgs()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000045 |                 Invoke(view,"SetReference_Click",view,new RoutedEventArgs());Pump(); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("any_point_reference_marker_set_without_backend_"+item.Name,Field<string?>(view,"_representativeKey")==seed.Key&&fake.Calls.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view,"_representativeKey")
+L000046 |                 Test("any_point_reference_marker_set_without_backend_"+item.Name,Field<string?>(view,"_representativeKey")==seed.Key&&fake.Calls.Count==0); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("reference_copy_value_eligibility_separate_"+item.Name,item.Point.CanCopyAsReference==item.Copy)
+L000047 |                 Test("reference_copy_value_eligibility_separate_"+item.Name,item.Point.CanCopyAsReference==item.Copy); ⟦EOL⟧
+// 해설 L48: 조건에 따라 분기합니다: if (!item.Copy)
+L000048 |                 if(!item.Copy) ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("unavailable_reference_disables_copy_without_invented_value_"+item.Name,!Find<Button>("CopyReferenceButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("CopyReferenceButton")
+L000049 |                     Test("unavailable_reference_disables_copy_without_invented_value_"+item.Name,!Find<Button>("CopyReferenceButton").IsEnabled); ⟦EOL⟧
+// 해설 L50: 조건에 따라 분기합니다: if (item.Name=="masked")
+L000050 |                 if(item.Name=="masked") ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("masked_reference_focus_never_enters_measurement_selection",!Field<HashSet<string>>(view,"_selected").Contains(seed.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view,"_selected").Contains(seed.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view,"_selected")
+L000051 |                     Test("masked_reference_focus_never_enters_measurement_selection",!Field<HashSet<string>>(view,"_selected").Contains(seed.Key)); ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 Representative.
+L000052 |             } ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: Version=++version / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000053 |             fake.Replace(basis with{Version=++version});Pump(); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)
+L000054 |             Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetReference_Click",view,new RoutedEventArgs()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000055 |             Invoke(view,"SetReference_Click",view,new RoutedEventArgs());Pump(); ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: Source="IMPORTED" / 값을 대상에 대입합니다: WorkingJudge="ERROR" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=false / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="값 없음" / 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.Points.Select(p=>p.Key==seed.Key?p with{Source="IMPORTED",WorkingJudge="ERROR",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=false,ReferenceValueUnavailableReason="값 없음"}:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.Points.Select(p=>p.Key==seed.Key?p with{Source="IMPORTED
+L000056 |             var changed=basis.Points.Select(p=>p.Key==seed.Key?p with{Source="IMPORTED",WorkingJudge="ERROR",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=false,ReferenceValueUnavailableReason="값 없음"}:p).ToArray(); ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: Version=++version / 값을 대상에 대입합니다: Points=changed / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version,Points=changed}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000057 |             fake.Replace(basis with{Version=++version,Points=changed});Pump(); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("representative_marker_survives_source_judge_value_and_validation_changes",Field<string?>(view,"_representativeKey")==seed.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view,"_representativeKey")
+L000058 |             Test("representative_marker_survives_source_judge_value_and_validation_changes",Field<string?>(view,"_representativeKey")==seed.Key); ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: Version=++version / 값을 대상에 대입합니다: Points=changed / 값을 대상에 대입합니다: IsOffsetEditPending=true / 값을 대상에 대입합니다: OffsetInitPending=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version,Points=changed,IsOffsetEditPending=true,OffsetInitPending=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000059 |             fake.Replace(basis with{Version=++version,Points=changed,IsOffsetEditPending=true,OffsetInitPending=true});Pump(); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("representative_marking_allowed_during_unsaved_offset_edit",Find<Button>("SetReferenceButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("SetReferenceButton")
+L000060 |             Test("representative_marking_allowed_during_unsaved_offset_edit",Find<Button>("SetReferenceButton").IsEnabled); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetReference_Click",view,new RoutedEventArgs()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000061 |             Invoke(view,"SetReference_Click",view,new RoutedEventArgs());Pump(); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("representative_marking_never_saves_or_cancels_pending_edit",fake.Calls.Count==0&&fake.Snapshot.IsOffsetEditPending&&Field<string?>(view,"_representativeKey")==seed.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view,"_representativeKey")
+L000062 |             Test("representative_marking_never_saves_or_cancels_pending_edit",fake.Calls.Count==0&&fake.Snapshot.IsOffsetEditPending&&Field<string?>(view,"_representativeKey")==seed.Key); ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: Version=++version / 값을 대상에 대입합니다: CoordinateSignature="geometry-2" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version,CoordinateSignature="geometry-2"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000063 |             fake.Replace(basis with{Version=++version,CoordinateSignature="geometry-2"});Pump(); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("coordinate_frame_change_clears_old_representative",Field<string?>(view,"_representativeKey") is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view,"_representativeKey")
+L000064 |             Test("coordinate_frame_change_clears_old_representative",Field<string?>(view,"_representativeKey") is null); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetReference_Click",view,new RoutedEventArgs()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000065 |             Invoke(view,"SetReference_Click",view,new RoutedEventArgs());Pump(); ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: Version=++version / 값을 대상에 대입합니다: RecipeId="OTHER" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version,RecipeId="OTHER"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000066 |             fake.Replace(basis with{Version=++version,RecipeId="OTHER"});Pump(); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("model_change_clears_old_representative",Field<string?>(view,"_representativeKey") is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view,"_representativeKey")
+L000067 |             Test("model_change_clears_old_representative",Field<string?>(view,"_representativeKey") is null); ⟦EOL⟧
+// 해설 L68: 컬렉션 요소를 순회합니다: foreach (var theme in new[]{"Light","Dark"})
+L000068 |             foreach(var theme in new[]{"Light","Dark"}) ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 Representative.
+L000069 |             { ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: Version=++version / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000070 |                 LoadResources(theme);fake.Replace(basis with{Version=++version});Pump(); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)
+L000071 |                 Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([seed.Key],seed.Key)); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"SetReference_Click",view,new RoutedEventArgs()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000072 |                 Invoke(view,"SetReference_Click",view,new RoutedEventArgs());Pump(); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,"representative-any-point-"+theme.ToLowerInvariant()+".png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant()
+L000073 |                 Render(view,"representative-any-point-"+theme.ToLowerInvariant()+".png"); ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 Representative.
+L000074 |             } ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: Source="MANUAL_STATE" / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 지역 변수를 선언합니다: var cleared=seed with{Source="MANUAL_STATE",WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null, OriginalJudge="OK",OriginalXUm=2,OriginalYUm=-3,BaseXUm=7,BaseYUm=-9,HasAppliedOffset=true, IsProxy=false,IsMeasurementOffsetIn / 변수의 초기값을 지정합니다: cleared=seed with{Source="MANUAL_STATE",WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null, OriginalJudge="OK",OriginalXUm=2,O
+L000075 |             var cleared=seed with{Source="MANUAL_STATE",WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null, ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: OriginalJudge="OK" / 값을 대상에 대입합니다: OriginalXUm=2 / 값을 대상에 대입합니다: OriginalYUm=-3 / 값을 대상에 대입합니다: BaseXUm=7 / 값을 대상에 대입합니다: BaseYUm=-9 / 값을 대상에 대입합니다: HasAppliedOffset=true
+L000076 |                 OriginalJudge="OK",OriginalXUm=2,OriginalYUm=-3,BaseXUm=7,BaseYUm=-9,HasAppliedOffset=true, ⟦EOL⟧
+// 해설 L77: 값을 대상에 대입합니다: IsProxy=false / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=false / 값을 대상에 대입합니다: IsMeasurementStateCleared=true / 값을 대상에 대입합니다: CanCopyReferenceState=true
+L000077 |                 IsProxy=false,IsMeasurementOffsetInitialized=false,IsMeasurementStateCleared=true,CanCopyReferenceState=true, ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: ReferenceFinalXUm=null / 값을 대상에 대입합니다: ReferenceFinalYUm=null / 값을 대상에 대입합니다: ReferenceValueUnavailableReason="빈 상태"
+L000078 |                 ReferenceFinalXUm=null,ReferenceFinalYUm=null,ReferenceValueUnavailableReason="빈 상태"}; ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: Version=++version / 값을 대상에 대입합니다: Points=[cleared] / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(basis with{Version=++version,Points=[cleared]}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000079 |             fake.Replace(basis with{Version=++version,Points=[cleared]});Pump(); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view,"_scatterScope","HEAD") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view,"_scatterHead",0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","WORKING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000080 |             Set(view,"_scatterScope","HEAD");Set(view,"_scatterHead",0);SelectViewChoice(view,"ScatterDataCombo","WORKING");Invoke(view,"Refresh");Pump(); ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<CManualInspectionScatterControl>("ScatterPlot") / 지역 변수를 선언합니다: var scatter=Find<CManualInspectionScatterControl>("ScatterPlot"); / 변수의 초기값을 지정합니다: scatter=Find<CManualInspectionScatterControl>("ScatterPlot")
+L000081 |             var scatter=Find<CManualInspectionScatterControl>("ScatterPlot"); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("state_copy_working_scatter_has_no_fabricated_zero_or_old_B_sample",scatter.Metrics.Count==0&&cleared.MeasurementXUm is null&&cleared.MeasurementYUm is null)
+L000082 |             Test("state_copy_working_scatter_has_no_fabricated_zero_or_old_B_sample",scatter.Metrics.Count==0&&cleared.MeasurementXUm is null&&cleared.MeasurementYUm is null); ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","ORIGINAL") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000083 |             SelectViewChoice(view,"ScatterDataCombo","ORIGINAL");Invoke(view,"Refresh");Pump(); ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("state_copy_original_scatter_keeps_preserved_raw",scatter.Metrics.Count==1&&scatter.Metrics.MeanX==2&&scatter.Metrics.MeanY==-3)
+L000084 |             Test("state_copy_original_scatter_keeps_preserved_raw",scatter.Metrics.Count==1&&scatter.Metrics.MeanX==2&&scatter.Metrics.MeanY==-3); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","WORKING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000085 |             SelectViewChoice(view,"ScatterDataCombo","WORKING");Invoke(view,"Refresh");Pump(); ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("state_copy_offset_scatter_keeps_actual_saved_B",scatter.Metrics.Count==0&&cleared.MeasurementXUm is null)
+L000086 |             Test("state_copy_offset_scatter_keeps_actual_saved_B",scatter.Metrics.Count==0&&cleared.MeasurementXUm is null); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("state_copy_scatter_projections_do_not_modify_source_state_or_model_values",fake.Snapshot.Points.Single()==cleared&&fake.Calls.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.Single()
+L000087 |             Test("state_copy_scatter_projections_do_not_modify_source_state_or_model_values",fake.Snapshot.Points.Single()==cleared&&fake.Calls.Count==0); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close()
+L000088 |             window.Close(); ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 Representative.
+L000089 |         } ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("representative_unexpected_exception",false,error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000090 |         catch(Exception error){Test("representative_unexpected_exception",false,error.ToString());} ⟦EOL⟧
+// 해설 L91: 지역 변수를 선언합니다: var files=new[]{"Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs","Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs"}; / 변수의 초기값을 지정합니다: files=new[]{"Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs","Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs"}
+L000091 |         var files=new[]{"Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs","Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs"}; ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: files.ToDictionary(f=>f,f=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))).ToLowerInvariant()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(Pa
+L000092 |         var hashes=files.ToDictionary(f=>f,f=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))).ToLowerInvariant()); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output,"ui-representative-results.json"),JsonSerializer.Serialize(new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes, scope="Source-linked real… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output,"ui-representative-results.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes, scope="Source-linked real WPF controls; synthetic immuta
+L000093 |         File.WriteAllText(Path.Combine(_output,"ui-representative-results.json"),JsonSerializer.Serialize(new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes, ⟦EOL⟧
+// 해설 L94: 값을 대상에 대입합니다: WriteIndented=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions{WriteIndented=true}
+L000094 |             scope="Source-linked real WPF controls; synthetic immutable snapshots and inert controller. No equipment App/Root/Manager/SDK, motion, PLC, Vision or scripts."},new JsonSerializerOptions{WriteIndented=true})); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Representative UI: {Checks.Count-_failures}/{Checks.Count}") / 조건에 따라 결과식을 선택합니다: _failures==0?0:1 / 호출자에게 값 또는 제어를 반환합니다: return _failures==0?0:1;
+L000095 |         Console.WriteLine($"Representative UI: {Checks.Count-_failures}/{Checks.Count}");return _failures==0?0:1; ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 Representative.
+L000096 |     } ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다.
+L000097 | } ⟦EOL⟧

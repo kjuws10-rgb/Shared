@@ -1,0 +1,124 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/RepresentativeCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000001 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000002 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000003 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000005 | internal static partial class Program ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다.
+L000006 | { ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000007 |     private static async Task RunRepresentativeChecks() ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000008 |     { ⟦EOL⟧
+// 해설 L9: 비동기 완료를 기다립니다: await Check("native_reference_base_evidence_distinguishes_missing_zero_stored_zero_and_init",async()=> { var f=new Fixture();var missing=await f.Backend.LoadAsync(null,default);var first=missing.Points.First(p=>!p.Masked); True(mi / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_reference_base_evidence_distinguishes_missing_zero_stored_zero_and_init",async()=> { var f=new Fixture();var missing=await f.Backend.LoadAsync(null,default);var first=missing.Points.First(p=>!p.Masked); Tru…
+L000009 |         await Check("native_reference_base_evidence_distinguishes_missing_zero_stored_zero_and_init",async()=> ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000010 |         { ⟦EOL⟧
+// 해설 L11: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: missing.Points.First(p=>!p.Masked) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var missing=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var first=missing.Points.First(p=>!p.Masked); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: missing=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: first=missing.Points.First(p=
+L000011 |             var f=new Fixture();var missing=await f.Backend.LoadAsync(null,default);var first=missing.Points.First(p=>!p.Masked); ⟦EOL⟧
+// 해설 L12: 비동기 완료를 기다립니다: await Reject(()=>Task.Run(()=>Engine(missing).ResolveReferenceFinal(first.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(missing.Points.All(p=>!p.HasAppliedOffsetEvidence)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: missing.Points.All(p=>!p.HasAppliedOffsetEvidence) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Task.Run(()=>Engine(missing).ResolveReferenceFinal(first.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(()=>Engine(missing).ResolveReferenceFinal(first.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(missing).ResolveReferenceFinal(first.Key) / 함수
+L000012 |             True(missing.Points.All(p=>!p.HasAppliedOffsetEvidence));await Reject(()=>Task.Run(()=>Engine(missing).ResolveReferenceFinal(first.Key))); ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,11) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Single(p=>p.CellNo==first.CellNo&&p.ShotNo==first.ShotNo) / 지역 변수를 선언합니다: var plan=f.Review.CreateAllPlan(f.Recipe,11); / 지역 변수를 선언합니다: var target=plan.Points.Single(p=>p.CellNo==first.CellNo&&p.ShotNo==first.ShotNo); / 변수의 초기값을 지정합니다: plan=f.Review.CreateAllPlan(f.Recipe,11) / 변수의 초기값을 지정합니다: target=plan.Points.Single(p=>p.CellNo==first.CellNo&&p.ShotNo==first.ShotNo)
+L000013 |             var plan=f.Review.CreateAllPlan(f.Recipe,11);var target=plan.Points.Single(p=>p.CellNo==first.CellNo&&p.ShotNo==first.ShotNo); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX) / 지역 변수를 선언합니다: var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX); / 변수의 초기값을 지정합니다: name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX)
+L000014 |             var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX); ⟦EOL⟧
+// 해설 L15: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(first.CellNo,name,0,0){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(first.CellNo,name,0,0){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(first.CellNo,name,0,0){IsDesignCoordinate=true}
+L000015 |             await f.Offsets.SaveNew("QA",[new(first.CellNo,name,0,0){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: stored.Points.Single(p=>p.Key==first.Key) / 지역 변수를 선언합니다: var stored=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var known=stored.Points.Single(p=>p.Key==first.Key); / 변수의 초기값을 지정합니다: stored=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: known=stored.Points.Single(p=>p.Key==first.Key)
+L000016 |             var stored=await f.Backend.LoadAsync(null,default);var known=stored.Points.Single(p=>p.Key==first.Key); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(known.HasAppliedOffsetEvidence&&!known.IsMeasurementOffsetInitialized&&known.Judge=="UNMEASURED")
+L000017 |             True(known.HasAppliedOffsetEvidence&&!known.IsMeasurementOffsetInitialized&&known.Judge=="UNMEASURED"); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(stored).ResolveReferenceValue(known.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(stored) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(value.Final==ST_MANUAL_OFFSET.Zero&&value.Judge=="OK"&&value.Kind=="APPLIED_OFFSET"&&value.ErrorXUm is null&&known.OriginalMeasurement is null&&known.Judge=="UNMEASURED") / 지역 변수를 선언합니다: var value=Engine(stored).ResolveReferenceValue(known.Key); / 변수의 초기값을 지정합니다: value=Engine(stored).ResolveReferenceValue(known.Key)
+L000018 |             var value=Engine(stored).ResolveReferenceValue(known.Key);True(value.Final==ST_MANUAL_OFFSET.Zero&&value.Judge=="OK"&&value.Kind=="APPLIED_OFFSET"&&value.ErrorXUm is null&&known.OriginalMeasurement is null&&known.Judge=="UNMEASURED"); ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(first.CellNo,name,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(first.CellNo,name,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(first.CellNo,name,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}
+L000019 |             await f.Offsets.SaveNew("QA",[new(first.CellNo,name,0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]); ⟦EOL⟧
+// 해설 L20: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(initialized.Points.All(p=>!p.HasAppliedOffsetEvidence)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: initialized.Points.All(p=>!p.HasAppliedOffsetEvidence) / 지역 변수를 선언합니다: var initialized=await f.Backend.LoadAsync(null,default); / 변수의 초기값을 지정합니다: initialized=await f.Backend.LoadAsync(null,default)
+L000020 |             var initialized=await f.Backend.LoadAsync(null,default);True(initialized.Points.All(p=>!p.HasAppliedOffsetEvidence)); ⟦EOL⟧
+// 해설 L21: 비동기 완료를 기다립니다: await Reject(()=>Task.Run(()=>Engine(initialized).ResolveReferenceFinal(first.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Task.Run(()=>Engine(initialized).ResolveReferenceFinal(first.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(()=>Engine(initialized).ResolveReferenceFinal(first.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(initialized).ResolveReferenceFinal(first.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(initialized)
+L000021 |             await Reject(()=>Task.Run(()=>Engine(initialized).ResolveReferenceFinal(first.Key))); ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000022 |         }); ⟦EOL⟧
+// 해설 L23: 비동기 완료를 기다립니다: await Check("native_unadopted_sim_file_cannot_be_laundered_through_representative_copy",async()=> { var(f,path)=await ExplicitFile("MEASURED",simulation:true);var source=await f.Backend.LoadAsync(path,default); var imported=source / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_unadopted_sim_file_cannot_be_laundered_through_representative_copy",async()=> { var(f,path)=await ExplicitFile("MEASURED",simulation:true);var source=await f.Backend.LoadAsync(path,default); var imported=so…
+L000023 |         await Check("native_unadopted_sim_file_cannot_be_laundered_through_representative_copy",async()=> ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: var(f,path)=await ExplicitFile("MEASURED",simulation:true) / 비동기 완료를 기다립니다: await ExplicitFile("MEASURED",simulation:true) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExplicitFile("MEASURED",simulation:true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(path,default) / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(path,default); / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(path,default)
+L000025 |             var(f,path)=await ExplicitFile("MEASURED",simulation:true);var source=await f.Backend.LoadAsync(path,default); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(p=>p.Source=="IMPORTED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(imported.HasFiniteError&&imported.AdoptedFileMeasurement is null&&!imported.HasAppliedOffsetEvidence) / 지역 변수를 선언합니다: var imported=source.Points.First(p=>p.Source=="IMPORTED"); / 변수의 초기값을 지정합니다: imported=source.Points.First(p=>p.Source=="IMPORTED")
+L000026 |             var imported=source.Points.First(p=>p.Source=="IMPORTED");True(imported.HasFiniteError&&imported.AdoptedFileMeasurement is null&&!imported.HasAppliedOffsetEvidence); ⟦EOL⟧
+// 해설 L27: 비동기 완료를 기다립니다: await Reject(()=>Task.Run(()=>engine.ResolveReferenceFinal(imported.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Task.Run(()=>engine.ResolveReferenceFinal(imported.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(()=>engine.ResolveReferenceFinal(imported.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.ResolveReferenceFinal(imported.Key) / 지역 변수를 선언합니다: var engine=Engine(source); / 변수의 초기값을 지정합니다: engine=Engine(source)
+L000027 |             var engine=Engine(source);await Reject(()=>Task.Run(()=>engine.ResolveReferenceFinal(imported.Key))); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_MEASUREMENT("OK",0,0,"SYNTHETIC-CURRENT-RAW",source.Context.RecipeId,source.Context.RunId,source.Context.CoordinateSignature) / 지역 변수를 선언합니다: var fresh=new ST_MANUAL_MEASUREMENT("OK",0,0,"SYNTHETIC-CURRENT-RAW",source.Context.RecipeId,source.Context.RunId,source.Context.CoordinateSignature); / 변수의 초기값을 지정합니다: fresh=new ST_MANUAL_MEASUREMENT("OK",0,0,"SYNTHETIC-CURRENT-RAW",source.Context.RecipeId,source.Context.RunId,source.Context.CoordinateSignature)
+L000028 |             var fresh=new ST_MANUAL_MEASUREMENT("OK",0,0,"SYNTHETIC-CURRENT-RAW",source.Context.RecipeId,source.Context.RunId,source.Context.CoordinateSignature); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.RecordMeasurement(imported.Key,fresh) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(engine.ResolveReferenceFinal(imported.Key)==ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.ResolveReferenceFinal(imported.Key)
+L000029 |             engine.RecordMeasurement(imported.Key,fresh);True(engine.ResolveReferenceFinal(imported.Key)==ST_MANUAL_OFFSET.Zero); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000030 |         }); ⟦EOL⟧
+// 해설 L31: 비동기 완료를 기다립니다: await Check("native_adopted_file_can_supply_value_without_prior_candidate_validation",async()=> { var(f,path)=await ExplicitFile("MEASURED",simulation:false);var source=await f.Backend.LoadAsync(path,default); var imported=source. / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_adopted_file_can_supply_value_without_prior_candidate_validation",async()=> { var(f,path)=await ExplicitFile("MEASURED",simulation:false);var source=await f.Backend.LoadAsync(path,default); var imported=sou…
+L000031 |         await Check("native_adopted_file_can_supply_value_without_prior_candidate_validation",async()=> ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: var(f,path)=await ExplicitFile("MEASURED",simulation:false) / 비동기 완료를 기다립니다: await ExplicitFile("MEASURED",simulation:false) / 비동기 완료를 기다립니다: await f.Backend.LoadAsync(path,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExplicitFile("MEASURED",simulation:false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(path,default) / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(path,default); / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(path,default)
+L000033 |             var(f,path)=await ExplicitFile("MEASURED",simulation:false);var source=await f.Backend.LoadAsync(path,default); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(p=>p.Source=="IMPORTED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(imported.AdoptedFileMeasurement is not null) / 지역 변수를 선언합니다: var imported=source.Points.First(p=>p.Source=="IMPORTED"); / 변수의 초기값을 지정합니다: imported=source.Points.First(p=>p.Source=="IMPORTED")
+L000034 |             var imported=source.Points.First(p=>p.Source=="IMPORTED");True(imported.AdoptedFileMeasurement is not null); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source).ResolveReferenceValue(imported.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(value.Kind=="MEASURED"&&value.Final.IsFinite) / 지역 변수를 선언합니다: var value=Engine(source).ResolveReferenceValue(imported.Key); / 변수의 초기값을 지정합니다: value=Engine(source).ResolveReferenceValue(imported.Key)
+L000035 |             var value=Engine(source).ResolveReferenceValue(imported.Key);True(value.Kind=="MEASURED"&&value.Final.IsFinite); ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await Reject(()=>f.Backend.ExecutePointAsync(source,imported.Key,EN_MANUAL_OPERATION_KIND.MoveMeasure,_=>{},default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>f.Backend.ExecutePointAsync(source,imported.Key,EN_MANUAL_OPERATION_KIND.MoveMeasure,_=>{},default)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.ExecutePointAsync(source,imported.Key,EN_MANUAL_OPERATION_KIND.MoveMeasure,_=>{},default)
+L000036 |             await Reject(()=>f.Backend.ExecutePointAsync(source,imported.Key,EN_MANUAL_OPERATION_KIND.MoveMeasure,_=>{},default)); ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000037 |         }); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Check("native_unassigned_head_legacy_scanner_row_does_not_claim_authoritative_design_evidence",async()=> { // Keep the real planner's minimum enabled-Head prerequisite. This enabled Head is // deliberately outside the synthe / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_unassigned_head_legacy_scanner_row_does_not_claim_authoritative_design_evidence",async()=> { // Keep the real planner's minimum enabled-Head prerequisite. This enabled Head is // deliberately outside the sy…
+L000038 |         await Check("native_unassigned_head_legacy_scanner_row_does_not_claim_authoritative_design_evidence",async()=> ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000040 |             // Keep the real planner's minimum enabled-Head prerequisite. This enabled Head is ⟦EOL⟧
+// 해설 L41: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000041 |             // deliberately outside the synthetic Cell, so its points are truthfully unassigned. ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: ["H01_AK_POSITION_X"]="1000" / 값을 대상에 대입합니다: ["H01_SCAN_FIELD_WIDTH_X"]="1" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){["H01_AK_POSITION_X"]="1000",["H01_SCAN_FIELD_WIDTH_X"]="1"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["H01_AK_POSITION_X"]="1000",["H01_SCAN_FIELD_WIDTH_X"]="1"} / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,11) / 지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){["H01_AK_POSITION_X"]="1000",["H01_SCAN_FIELD_WIDTH_X"]="1"}); / 지역 변수를 선언합니다: var plan=f.Review.CreateAll
+L000042 |             var f=new Fixture(settingOverrides:new(){["H01_AK_POSITION_X"]="1000",["H01_SCAN_FIELD_WIDTH_X"]="1"});var plan=f.Review.CreateAllPlan(f.Recipe,11); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.First(p=>p.HeadNo==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX) / 지역 변수를 선언합니다: var target=plan.Points.First(p=>p.HeadNo==0); / 지역 변수를 선언합니다: var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX); / 변수의 초기값을 지정합니다: target=plan.Points.First(p=>p.HeadNo==0) / 변수의 초기값을 지정합니다: name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX)
+L000043 |             var target=plan.Points.First(p=>p.HeadNo==0);var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX); ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: IsDesignCoordinate=false / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}
+L000044 |             await f.Offsets.SaveNew("QA",[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]); ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==target.ShotNo) / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var point=source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==target.ShotNo); / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: point=source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==ta
+L000045 |             var source=await f.Backend.LoadAsync(null,default);var point=source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==target.ShotNo); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(point.HeadNo==0&&point.Masked&&!point.HasAppliedOffsetEvidence)
+L000046 |             True(point.HeadNo==0&&point.Masked&&!point.HasAppliedOffsetEvidence); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Reject(()=>Task.Run(()=>Engine(source).ResolveReferenceFinal(point.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Task.Run(()=>Engine(source).ResolveReferenceFinal(point.Key))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(()=>Engine(source).ResolveReferenceFinal(point.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source).ResolveReferenceFinal(point.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source)
+L000047 |             await Reject(()=>Task.Run(()=>Engine(source).ResolveReferenceFinal(point.Key))); ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000048 |         }); ⟦EOL⟧
+// 해설 L49: 비동기 완료를 기다립니다: await Check("native_assigned_head4_legacy_scanner_row_keeps_its_actual_axis_conversion",async()=> { var f=new Fixture(settingOverrides:new(){["H01_USE"]="OFF",["H04_USE"]="ON",["H01_AK_POSITION_X"]="-330",["H04_SCANNER_X_FLIP"]="O / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_assigned_head4_legacy_scanner_row_keeps_its_actual_axis_conversion",async()=> { var f=new Fixture(settingOverrides:new(){["H01_USE"]="OFF",["H04_USE"]="ON",["H01_AK_POSITION_X"]="-330",["H04_SCANNER_X_FLIP"…
+L000049 |         await Check("native_assigned_head4_legacy_scanner_row_keeps_its_actual_axis_conversion",async()=> ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000050 |         { ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: ["H01_USE"]="OFF" / 값을 대상에 대입합니다: ["H04_USE"]="ON" / 값을 대상에 대입합니다: ["H01_AK_POSITION_X"]="-330" / 값을 대상에 대입합니다: ["H04_SCANNER_X_FLIP"]="ON" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){["H01_USE"]="OFF",["H04_USE"]="ON",["H01_AK_POSITION_X"]="-330",["H04_SCANNER_X_FLIP"]="ON"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["H01_USE"]="OFF",["H04_USE"]="ON",["H01_AK_POSITION_X"]="-330",["H04_SCANNER_X_FLIP"]="ON"} / 지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){["H01_USE"]="OFF",["H04_USE"]="ON",["H01_AK
+L000051 |             var f=new Fixture(settingOverrides:new(){["H01_USE"]="OFF",["H04_USE"]="ON",["H01_AK_POSITION_X"]="-330",["H04_SCANNER_X_FLIP"]="ON"}); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,11) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.First(p=>p.HeadNo==4) / 지역 변수를 선언합니다: var plan=f.Review.CreateAllPlan(f.Recipe,11); / 지역 변수를 선언합니다: var target=plan.Points.First(p=>p.HeadNo==4); / 변수의 초기값을 지정합니다: plan=f.Review.CreateAllPlan(f.Recipe,11) / 변수의 초기값을 지정합니다: target=plan.Points.First(p=>p.HeadNo==4)
+L000052 |             var plan=f.Review.CreateAllPlan(f.Recipe,11);var target=plan.Points.First(p=>p.HeadNo==4); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX) / 지역 변수를 선언합니다: var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX); / 변수의 초기값을 지정합니다: name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX)
+L000053 |             var name=CReviewShotNameFormatter.ToMatrixName(target.ShotNo,target.PixelCountX); ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: IsDesignCoordinate=false / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}
+L000054 |             await f.Offsets.SaveNew("QA",[new(target.CellNo,name,.004,.002){IsDesignCoordinate=false}]); ⟦EOL⟧
+// 해설 L55: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==target.ShotNo) / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var point=source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==target.ShotNo); / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: point=source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==ta
+L000055 |             var source=await f.Backend.LoadAsync(null,default);var point=source.Points.Single(p=>p.CellNo==target.CellNo&&p.ShotNo==target.ShotNo); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source).ResolveReferenceValue(point.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source) / 지역 변수를 선언합니다: var value=Engine(source).ResolveReferenceValue(point.Key); / 변수의 초기값을 지정합니다: value=Engine(source).ResolveReferenceValue(point.Key)
+L000056 |             var value=Engine(source).ResolveReferenceValue(point.Key); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(point.HeadNo==4&&point.HasAppliedOffsetEvidence&&Math.Abs(value.Final.XUm+4)<1e-9&&Math.Abs(value.Final.YUm+2)<1e-9) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(value.Final.XUm+4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(value.Final.YUm+2)
+L000057 |             True(point.HeadNo==4&&point.HasAppliedOffsetEvidence&&Math.Abs(value.Final.XUm+4)<1e-9&&Math.Abs(value.Final.YUm+2)<1e-9); ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000058 |         }); ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000059 |     } ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다.
+L000060 | } ⟦EOL⟧

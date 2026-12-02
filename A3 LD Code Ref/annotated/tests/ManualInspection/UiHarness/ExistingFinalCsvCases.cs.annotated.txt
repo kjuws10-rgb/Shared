@@ -1,0 +1,217 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections;
+L000001 | using System.Collections; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000003 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000004 | using System.Text.Json; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000005 | using System.Windows; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000006 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
+L000007 | using System.Windows.Media; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000008 | using Drilling.UI.Views; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000010 | internal static partial class Program ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · int Program.ExistingFinalCsv()
+L000012 |     private static int ExistingFinalCsv() ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 ExistingFinalCsv.
+L000013 |     { ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<object>() / 지역 변수를 선언합니다: var observations=new List<object>(); / 변수의 초기값을 지정합니다: observations=new List<object>()
+L000014 |         var observations=new List<object>(); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunExistingFinalCsvBehavior(observations) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunExistingFinalCsvLayouts(observations) / 예외 처리 범위입니다: try
+L000015 |         try { RunExistingFinalCsvBehavior(observations);RunExistingFinalCsvLayouts(observations); } ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_unexpected_exception",false,error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000016 |         catch(Exception error) { Test("existing_csv_unexpected_exception",false,error.ToString()); } ⟦EOL⟧
+// 해설 L17: 지역 변수를 선언합니다: var files=new[]{"Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs","Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs"}; / 변수의 초기값을 지정합니다: files=new[]{"Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs","Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs"}
+L000017 |         var files=new[]{"Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs","Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs"}; ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: files.ToDictionary(file=>file,file=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,file)))).ToLowerInvariant()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,file)))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,file)))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,file))) / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000018 |         var hashes=files.ToDictionary(file=>file,file=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,file)))).ToLowerInvariant()); ⟦EOL⟧
+// 해설 L19: 지역 변수를 선언합니다: var report=new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,observations,sourceHashes=hashes, scope="Actual source-linked WPF control constructed directly, default selections and existing saved CSV metad / 변수의 초기값을 지정합니다: report=new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,observations,sourceHashes=hashes, scope="Actual source-linked WPF control constructed directly, default selections and existing saved CSV metadata;
+L000019 |         var report=new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,observations,sourceHashes=hashes, ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · int Program.ExistingFinalCsv()
+L000020 |             scope="Actual source-linked WPF control constructed directly, default selections and existing saved CSV metadata; fake Controller and synthetic records only. No production App/Root/Manager, equipment, vendor, motion, Vision, real CSV or export execution."}; ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: WriteIndented=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output,"ui-existing-final-csv-results.json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output,"ui-existing-final-csv-results.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions{WriteIndented=true}
+L000021 |         File.WriteAllText(Path.Combine(_output,"ui-existing-final-csv-results.json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true})); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Existing final CSV UI: {Checks.Count-_failures}/{Checks.Count}") / 조건에 따라 결과식을 선택합니다: _failures==0?0:1 / 호출자에게 값 또는 제어를 반환합니다: return _failures==0?0:1;
+L000022 |         Console.WriteLine($"Existing final CSV UI: {Checks.Count-_failures}/{Checks.Count}");return _failures==0?0:1; ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 ExistingFinalCsv.
+L000023 |     } ⟦EOL⟧
+L000024 |  ⟦EOL⟧
+// 해설 L25: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000025 |     // Existing measurement regressions explicitly select their intended old data population. ⟦EOL⟧
+// 해설 L26: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000026 |     // The new default tests below never call this helper before proving constructor/load defaults. ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · void Program.SelectMeasurementView(Drilling.UI.Views.CManualInspectionView)
+L000027 |     private static void SelectMeasurementView(CManualInspectionView view) ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 SelectMeasurementView.
+L000028 |     { ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","WORKING")
+L000029 |         SelectViewChoice(view,"ScatterDataCombo","WORKING"); ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 SelectMeasurementView.
+L000030 |     } ⟦EOL⟧
+L000031 |  ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · void Program.SelectViewChoice(Drilling.UI.Views.CManualInspectionView, string, string)
+L000032 |     private static void SelectViewChoice(CManualInspectionView view,string name,string value) ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 SelectViewChoice.
+L000033 |     { ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(name) / 지역 변수를 선언합니다: var combo=(ComboBox)view.FindName(name); / 변수의 초기값을 지정합니다: combo=(ComboBox)view.FindName(name)
+L000034 |         var combo=(ComboBox)view.FindName(name); ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: combo.SelectedItem=combo.Items.Cast<object>().Single(item=>item.GetType().GetProperty("Value")!.GetValue(item)?.ToString()==value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: combo.Items.Cast<object>().Single(item=>item.GetType().GetProperty("Value")!.GetValue(item)?.ToString()==value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: combo.Items.Cast<object>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.GetType().GetProperty("Value")!.GetValue(item) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.GetType().GetProperty("Value") / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.GetType() / 함수·델리게
+L000035 |         combo.SelectedItem=combo.Items.Cast<object>().Single(item=>item.GetType().GetProperty("Value")!.GetValue(item)?.ToString()==value); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000036 |         Pump(); ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 SelectViewChoice.
+L000037 |     } ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiSnapshot Program.ExistingCsvState()
+L000039 |     private static CManualInspectionUiSnapshot ExistingCsvState() ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 ExistingCsvState.
+L000040 |     { ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(160) / 지역 변수를 선언합니다: var seed=Snapshot(160); / 지역 변수를 선언합니다: var picked=new[]{1,2,3,4,5,80,81,82}; / 변수의 초기값을 지정합니다: seed=Snapshot(160) / 변수의 초기값을 지정합니다: picked=new[]{1,2,3,4,5,80,81,82}
+L000041 |         var seed=Snapshot(160);var picked=new[]{1,2,3,4,5,80,81,82}; ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: picked.Select((index,i)=>seed.Points[index] with { Source="MEASURED",IsProxy=false,ReferenceKey="",IsMasked=i==7,WorkingJudge=i==1?"NG":"OK", WorkingXUm=.2+i*.1,WorkingYUm=-.3-i*.1,OriginalJudge=i==1?"NG":"OK",OriginalXU… / 지역 변수를 선언합니다: var points=picked.Select((index,i)=>seed.Points[index] with { Source="MEASURED",IsProxy=false,ReferenceKey="",IsMasked=i==7,WorkingJudge=i==1?"NG":"OK", WorkingXUm=.2+i*.1,WorkingYUm=-.3-i*.1,OriginalJudge=i==1?"NG":"OK",OriginalX / 변수의 초기값을 지정합니다: points=picked.Select((inde
+L000042 |         var points=picked.Select((index,i)=>seed.Points[index] with ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 ExistingCsvState.
+L000043 |         { ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: Source="MEASURED" / 값을 대상에 대입합니다: IsProxy=false / 값을 대상에 대입합니다: ReferenceKey="" / 값을 대상에 대입합니다: IsMasked=i==7 / 값을 대상에 대입합니다: WorkingJudge=i==1?"NG":"OK" / 조건에 따라 결과식을 선택합니다: i==1?"NG":"OK"
+L000044 |             Source="MEASURED",IsProxy=false,ReferenceKey="",IsMasked=i==7,WorkingJudge=i==1?"NG":"OK", ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: WorkingXUm=.2+i*.1 / 값을 대상에 대입합니다: WorkingYUm=-.3-i*.1 / 값을 대상에 대입합니다: OriginalJudge=i==1?"NG":"OK" / 값을 대상에 대입합니다: OriginalXUm=.2+i*.1 / 값을 대상에 대입합니다: OriginalYUm=-.3-i*.1 / 조건에 따라 결과식을 선택합니다: i==1?"NG":"OK"
+L000045 |             WorkingXUm=.2+i*.1,WorkingYUm=-.3-i*.1,OriginalJudge=i==1?"NG":"OK",OriginalXUm=.2+i*.1,OriginalYUm=-.3-i*.1, ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: HasAppliedOffset=true / 값을 대상에 대입합니다: BaseXUm=900+i / 값을 대상에 대입합니다: BaseYUm=-800-i / 값을 대상에 대입합니다: CandidateXUm=1200+i / 값을 대상에 대입합니다: CandidateYUm=-1100-i
+L000046 |             HasAppliedOffset=true,BaseXUm=900+i,BaseYUm=-800-i,CandidateXUm=1200+i,CandidateYUm=-1100-i, ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=false / 값을 대상에 대입합니다: IsMeasurementStateCleared=false
+L000047 |             IsMeasurementOffsetInitialized=false,IsMeasurementStateCleared=false ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiSnapshot Program.ExistingCsvState()
+L000048 |         }).ToArray(); ⟦EOL⟧
+// 해설 L49: 지역 변수를 선언합니다: double[] xs=[10,2,20,0,0,-4,4,7],ys=[-5,3,7,0,0,6,2,-8]; / 변수의 초기값을 지정합니다: xs=[10,2,20,0,0,-4,4,7] / 변수의 초기값을 지정합니다: ys=[-5,3,7,0,0,6,2,-8]
+L000049 |         double[] xs=[10,2,20,0,0,-4,4,7],ys=[-5,3,7,0,0,6,2,-8]; ⟦EOL⟧
+// 해설 L50: 호출자에게 값 또는 제어를 반환합니다: return seed with { Version=400,RecipeId="test0929",RunId="NATIVE-SYNTHETIC-RUN",CoordinateSignature="EXISTING-CSV-COORD",Points=points, HasFinalOffsetSnapshot=true,FinalOffsetPoints=points.Select((point,i)=>(point.Key,Value:new CM
+L000050 |         return seed with ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 ExistingCsvState.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: Version=400 / 값을 대상에 대입합니다: RecipeId="test0929" / 값을 대상에 대입합니다: RunId="NATIVE-SYNTHETIC-RUN" / 값을 대상에 대입합니다: CoordinateSignature="EXISTING-CSV-COORD" / 값을 대상에 대입합니다: Points=points
+L000052 |             Version=400,RecipeId="test0929",RunId="NATIVE-SYNTHETIC-RUN",CoordinateSignature="EXISTING-CSV-COORD",Points=points, ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: HasFinalOffsetSnapshot=true / 값을 대상에 대입합니다: FinalOffsetPoints=points.Select((point,i)=>(point.Key,Value:new CManualInspectionUiOffset(xs[i],ys[i]))) .ToDictionary(pair=>pair.Key,pair=>pair.Value,StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select((point,i)=>(point.Key,Value:new CManualInspectionUiOffset(xs[i],ys[i]))) .ToDictionary(pair=>pair.Key,pair=>pair.Value,StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select((point,i)=>(point.Key,Value:new CManualInspectionUiOffset(xs[i],ys[i]))) / 함수·
+L000053 |             HasFinalOffsetSnapshot=true,FinalOffsetPoints=points.Select((point,i)=>(point.Key,Value:new CManualInspectionUiOffset(xs[i],ys[i]))) ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiSnapshot Program.ExistingCsvState()
+L000054 |                 .ToDictionary(pair=>pair.Key,pair=>pair.Value,StringComparer.Ordinal), ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: FinalAppliedPointKeys=points.Where((_,i)=>i!=4).Select(point=>point.Key).ToHashSet(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where((_,i)=>i!=4).Select(point=>point.Key).ToHashSet(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where((_,i)=>i!=4).Select(point=>point.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where((_,i)=>i!=4)
+L000055 |             FinalAppliedPointKeys=points.Where((_,i)=>i!=4).Select(point=>point.Key).ToHashSet(StringComparer.Ordinal), ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: FinalInitializedPointKeys=new HashSet<string>([points[4].Key],StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>([points[4].Key],StringComparer.Ordinal)
+L000056 |             FinalInitializedPointKeys=new HashSet<string>([points[4].Key],StringComparer.Ordinal), ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: FinalOffsetFilePath=@"C:\SyntheticOnly\Config\RECIPE\test0929_reviewoffset\20261124_171100_001_reviewoffset.csv"
+L000057 |             FinalOffsetFilePath=@"C:\SyntheticOnly\Config\RECIPE\test0929_reviewoffset\20261124_171100_001_reviewoffset.csv", ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: FinalOffsetFileName="20261124_171100_001_reviewoffset.csv" / 값을 대상에 대입합니다: FinalOffsetContentSha256=new string('c',64) / 값을 대상에 대입합니다: FinalOffsetRevisionId="EXISTING-CSV-A" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new string('c',64)
+L000058 |             FinalOffsetFileName="20261124_171100_001_reviewoffset.csv",FinalOffsetContentSha256=new string('c',64),FinalOffsetRevisionId="EXISTING-CSV-A", ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: FinalOffsetSavedAt=new DateTimeOffset(2026,11,24,17,11,0,TimeSpan.FromHours(9)) / 값을 대상에 대입합니다: FinalOffsetRowCount=7 / 값을 대상에 대입합니다: FinalOffsetInitializedRowCount=1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DateTimeOffset(2026,11,24,17,11,0,TimeSpan.FromHours(9)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromHours(9)
+L000059 |             FinalOffsetSavedAt=new DateTimeOffset(2026,11,24,17,11,0,TimeSpan.FromHours(9)),FinalOffsetRowCount=7,FinalOffsetInitializedRowCount=1, ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: FinalOffsetStatusText="기존 Review Offset CSV · 합성 검증 자료 · 원측정 및 미저장 후보 별도"
+L000060 |             FinalOffsetStatusText="기존 Review Offset CSV · 합성 검증 자료 · 원측정 및 미저장 후보 별도" ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 ExistingCsvState.
+L000061 |         }; ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 ExistingCsvState.
+L000062 |     } ⟦EOL⟧
+L000063 |  ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · void Program.RunExistingFinalCsvBehavior(System.Collections.Generic.List<object>)
+L000064 |     private static void RunExistingFinalCsvBehavior(List<object> observations) ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvBehavior.
+L000065 |     { ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: DataContext=fake / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExistingCsvState() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake} / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view) / 지역 변수를 선언합니다: var state=ExistingCsvState(); / 지역 변수를 선언합니다: var fake=new FakeController(state); / 지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake}; / 지역 변수를 선언합니다: var host=HostRepresentativeView(view); /
+L000066 |         LoadResources("Dark");var state=ExistingCsvState();var fake=new FakeController(state);var view=new CManualInspectionView{DataContext=fake};var host=HostRepresentativeView(view); ⟦EOL⟧
+// 해설 L67: 예외 처리 범위입니다: try
+L000067 |         try ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvBehavior.
+L000068 |         { ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot") / 지역 변수를 선언합니다: var plot=(CManualInspectionScatterControl)view.FindName("ScatterPlot"); / 변수의 초기값을 지정합니다: plot=(CManualInspectionScatterControl)view.FindName("ScatterPlot")
+L000069 |             var plot=(CManualInspectionScatterControl)view.FindName("ScatterPlot"); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(state.Points) / 지역 변수를 선언합니다: var original=JsonSerializer.Serialize(state.Points); / 변수의 초기값을 지정합니다: original=JsonSerializer.Serialize(state.Points)
+L000070 |             var original=JsonSerializer.Serialize(state.Points); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_constructor_fixed_measurement_mode",MeasurementMapMode(view)=="level"&&plot.DataKind=="WORKING"&&view.FindName("ColorFilter") is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ColorFilter")
+L000071 |             Test("existing_csv_constructor_fixed_measurement_mode",MeasurementMapMode(view)=="level"&&plot.DataKind=="WORKING"&&view.FindName("ColorFilter") is null); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_saved_data_is_metadata_not_measurement_projection",Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"),"_all").All(point=>point.WorkingXUm==state.Po… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"),"_all").All(point=>point.WorkingXUm==state.Points.Single(raw=>raw.Key==point.Key).WorkingXUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<IReadOnlyList<CManualInspect
+L000072 |             Test("existing_csv_saved_data_is_metadata_not_measurement_projection",Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"),"_all").All(point=>point.WorkingXUm==state.Points.Single(raw=>raw.Key==point.Key).WorkingXUm)); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_badge_visible_with_closed_side_panels",((Border)view.FindName("FinalCsvSourceBadge")).IsVisible&&((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains(state.FinalOffsetFileName)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceBadge") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains(state.FinalOffsetFileName) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceText")
+L000073 |             Test("existing_csv_badge_visible_with_closed_side_panels",((Border)view.FindName("FinalCsvSourceBadge")).IsVisible&&((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains(state.FinalOffsetFileName)); ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_badge_tooltip_preserves_path_sha",((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains(state.FinalOffsetFilePath)&&((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString… / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains(state.FinalOffsetFilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceBadge"
+L000074 |             Test("existing_csv_badge_tooltip_preserves_path_sha",((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains(state.FinalOffsetFilePath)&&((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains(state.FinalOffsetContentSha256)); ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_table_has_measurement_only_no_offset_column",view.FindName("ResultOffsetColumn") is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultOffsetColumn")
+L000075 |             Test("existing_csv_table_has_measurement_only_no_offset_column",view.FindName("ResultOffsetColumn") is null); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"JudgeFilter","NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","ORIGINAL")
+L000076 |             SelectViewChoice(view,"JudgeFilter","NG");SelectViewChoice(view,"ScatterDataCombo","ORIGINAL"); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"CaptureWorkspaceView") / 지역 변수를 선언합니다: var bookmark=Invoke(view,"CaptureWorkspaceView")!; / 변수의 초기값을 지정합니다: bookmark=Invoke(view,"CaptureWorkspaceView")!
+L000077 |             var bookmark=Invoke(view,"CaptureWorkspaceView")!; ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: Version=401 / 값을 대상에 대입합니다: FinalOffsetFileName="new_reviewoffset.csv" / 값을 대상에 대입합니다: FinalOffsetRevisionId="NEW" / 값을 대상에 대입합니다: FinalOffsetContentSha256=new string('f',64) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new string('f',64) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(changed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 지역 변수를 선언합니다: var changed=state with{Version=401,FinalOffsetFileName="new_reviewoffset.csv",FinalOffsetRevisionId="NEW",FinalOffsetContentSha256=new string('f',64)}; / 변수의 초기값을 지정합니다: changed=state with{Version=401
+L000078 |             var changed=state with{Version=401,FinalOffsetFileName="new_reviewoffset.csv",FinalOffsetRevisionId="NEW",FinalOffsetContentSha256=new string('f',64)};fake.Replace(changed);Pump(); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_metadata_updates_without_recoloring_measurement",((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("new_reviewoffset.csv")&&MeasurementMapMode(view)=="level"&&plot.DataKind=="ORIGINAL") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("new_reviewoffset.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceText") / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view)
+L000079 |             Test("existing_csv_metadata_updates_without_recoloring_measurement",((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("new_reviewoffset.csv")&&MeasurementMapMode(view)=="level"&&plot.DataKind=="ORIGINAL"); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_user_judge_and_original_scope_survive_same_frame_reload",Field<string>(view,"_judge")=="NG"&&Field<bool>(view,"_scatterOriginal")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string>(view,"_judge") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<bool>(view,"_scatterOriginal")
+L000080 |             Test("existing_csv_user_judge_and_original_scope_survive_same_frame_reload",Field<string>(view,"_judge")=="NG"&&Field<bool>(view,"_scatterOriginal")); ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"JudgeFilter","ALL") / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,"ScatterDataCombo","WORKING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"RestoreWorkspaceView",bookmark) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000081 |             SelectViewChoice(view,"JudgeFilter","ALL");SelectViewChoice(view,"ScatterDataCombo","WORKING");Invoke(view,"RestoreWorkspaceView",bookmark);Pump(); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_file_bookmark_restores_judge_and_original_scope",Field<string>(view,"_judge")=="NG"&&plot.DataKind=="ORIGINAL"&&MeasurementMapMode(view)=="level") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string>(view,"_judge") / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view)
+L000082 |             Test("existing_csv_file_bookmark_restores_judge_and_original_scope",Field<string>(view,"_judge")=="NG"&&plot.DataKind=="ORIGINAL"&&MeasurementMapMode(view)=="level"); ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: Version=402 / 값을 대상에 대입합니다: RecipeId="OTHER" / 값을 대상에 대입합니다: RunId="OTHER" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(changed with{Version=402,RecipeId="OTHER",RunId="OTHER"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000083 |             fake.Replace(changed with{Version=402,RecipeId="OTHER",RunId="OTHER"});Pump(); ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_new_model_defaults_measurement_working",MeasurementMapMode(view)=="level"&&plot.DataKind=="WORKING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view)
+L000084 |             Test("existing_csv_new_model_defaults_measurement_working",MeasurementMapMode(view)=="level"&&plot.DataKind=="WORKING"); ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: Version=403 / 값을 대상에 대입합니다: HasFinalOffsetSnapshot=true / 값을 대상에 대입합니다: FinalOffsetFileName="" / 값을 대상에 대입합니다: FinalOffsetFilePath="" / 값을 대상에 대입합니다: FinalOffsetStatusText="저장 파일 없음" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=403,HasFinalOffsetSnapshot=true,FinalOffsetFileName="",FinalOffsetFilePath="",FinalOffsetStatusText="저장 파일 없음"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000085 |             fake.Replace(state with{Version=403,HasFinalOffsetSnapshot=true,FinalOffsetFileName="",FinalOffsetFilePath="",FinalOffsetStatusText="저장 파일 없음"});Pump(); ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_no_file_is_explicit_but_does_not_erase_raw",((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("없음")&&plot.Metrics.Count>0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("없음") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceText")
+L000086 |             Test("existing_csv_no_file_is_explicit_but_does_not_erase_raw",((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("없음")&&plot.Metrics.Count>0); ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: Version=404 / 값을 대상에 대입합니다: HasFinalOffsetSnapshot=false / 값을 대상에 대입합니다: FinalOffsetFileName="" / 값을 대상에 대입합니다: FinalOffsetFilePath="" / 값을 대상에 대입합니다: FinalOffsetStatusText="최종 저장값 조회 실패" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=404,HasFinalOffsetSnapshot=false,FinalOffsetFileName="",FinalOffsetFilePath="",FinalOffsetStatusText="최종 저장값 조회 실패"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000087 |             fake.Replace(state with{Version=404,HasFinalOffsetSnapshot=false,FinalOffsetFileName="",FinalOffsetFilePath="",FinalOffsetStatusText="최종 저장값 조회 실패"});Pump(); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_failure_distinguished_from_no_file",((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("확인 필요")&&((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains("조회 실패")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("확인 필요") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceText") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains("조회 실패") / 함수·델리게이트 또는 객체 생성
+L000088 |             Test("existing_csv_failure_distinguished_from_no_file",((TextBlock)view.FindName("FinalCsvSourceText")).Text.Contains("확인 필요")&&((Border)view.FindName("FinalCsvSourceBadge")).ToolTip.ToString()!.Contains("조회 실패")); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_no_display_action_mutates_source_or_calls_backend",fake.Calls.Count==0&&JsonSerializer.Serialize(state.Points)==original) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(state.Points)
+L000089 |             Test("existing_csv_no_display_action_mutates_source_or_calls_backend",fake.Calls.Count==0&&JsonSerializer.Serialize(state.Points)==original); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new{existingCsvRemainsMetadata=true,workingPopulation=plot.Metrics.Count})
+L000090 |             observations.Add(new{existingCsvRemainsMetadata=true,workingPopulation=plot.Metrics.Count}); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: host.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000091 |         }finally{host.Close();Pump();} ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvBehavior.
+L000092 |     } ⟦EOL⟧
+L000093 |  ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · void Program.RunExistingFinalCsvLayouts(System.Collections.Generic.List<object>)
+L000094 |     private static void RunExistingFinalCsvLayouts(List<object> observations) ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvLayouts.
+L000095 |     { ⟦EOL⟧
+// 해설 L96: 컬렉션 요소를 순회합니다: foreach (var theme in new[]{"Dark","Light"}) / 컬렉션 요소를 순회합니다: foreach (var size in new[]{(W:1120d,H:560d,Name:"notebook"),(W:1490d,H:900d,Name:"wide")})
+L000096 |         foreach(var theme in new[]{"Dark","Light"})foreach(var size in new[]{(W:1120d,H:560d,Name:"notebook"),(W:1490d,H:900d,Name:"wide")}) ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvLayouts.
+L000097 |         { ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: DataContext=fake / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(ExistingCsvState()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExistingCsvState() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake} / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view,size.W,size.H) / 지역 변수를 선언합니다: var fake=new FakeController(ExistingCsvState()); / 지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake}; / 지역 변수를 선언합니다: var host=HostRepresentativeView(view,size.W,siz
+L000098 |             LoadResources(theme);var fake=new FakeController(ExistingCsvState());var view=new CManualInspectionView{DataContext=fake};var host=HostRepresentativeView(view,size.W,size.H); ⟦EOL⟧
+// 해설 L99: 예외 처리 범위입니다: try
+L000099 |             try ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvLayouts.
+L000100 |             { ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("PositionMap") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalCsvSourceBadge") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("WorkspaceScroll") / 지역 변수를 선언합니다: var map=(CManualInspectionMapControl)view.FindName("PositionMap"); / 지역 변수를 선언합니다: var badge=(Border)view.FindName("FinalCsvSourceBadge"); / 지역 변수를 선언합니다: var scroll=(ScrollViewer)view.FindName("WorkspaceScroll"); / 변수의 초기값을 지정합니다: map=(CManualInspectionMapControl)view.FindName("PositionMap") / 변수의 초기값을 지정합니다: badge=(Border)view.FindName(
+L000101 |                 var map=(CManualInspectionMapControl)view.FindName("PositionMap");var badge=(Border)view.FindName("FinalCsvSourceBadge");var scroll=(ScrollViewer)view.FindName("WorkspaceScroll"); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_metadata_badge_does_not_displace_map_"+theme+size.Name,badge.IsVisible&&badge.ActualHeight<35&&map.ActualWidth>=350&&map.ActualHeight>=350&&scroll.ScrollableHeight<=1)
+L000102 |                 Test("existing_csv_metadata_badge_does_not_displace_map_"+theme+size.Name,badge.IsVisible&&badge.ActualHeight<35&&map.ActualWidth>=350&&map.ActualHeight>=350&&scroll.ScrollableHeight<=1); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("existing_csv_theme_keeps_fixed_measurement_view_"+theme+size.Name,MeasurementMapMode(view)=="level"&&fake.Calls.Count==0&&ResourceColor("PanelBackgroundBrush")== (theme=="Dark"?"#FF20262D":"#FFFFFFFF")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ResourceColor("PanelBackgroundBrush") / 조건에 따라 결과식을 선택합니다: theme=="Dark"?"#FF20262D":"#FFFFFFFF"
+L000103 |                 Test("existing_csv_theme_keeps_fixed_measurement_view_"+theme+size.Name,MeasurementMapMode(view)=="level"&&fake.Calls.Count==0&&ResourceColor("PanelBackgroundBrush")== (theme=="Dark"?"#FF20262D":"#FFFFFFFF")); ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,"existing-csv-"+size.Name+"-"+theme.ToLowerInvariant()+".png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new{theme,size.Name,map.ActualWidth,map.ActualHeight})
+L000104 |                 Render(view,"existing-csv-"+size.Name+"-"+theme.ToLowerInvariant()+".png");observations.Add(new{theme,size.Name,map.ActualWidth,map.ActualHeight}); ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: host.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000105 |             }finally{host.Close();Pump();} ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvLayouts.
+L000106 |         } ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 RunExistingFinalCsvLayouts.
+L000107 |     } ⟦EOL⟧
+L000108 |  ⟦EOL⟧
+L000109 |  ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다.
+L000110 | } ⟦EOL⟧

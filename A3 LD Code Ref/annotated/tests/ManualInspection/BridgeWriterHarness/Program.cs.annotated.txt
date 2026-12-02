@@ -1,0 +1,434 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BridgeWriterHarness/Program.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000002 | using System.Text.Json; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000003 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000004 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000005 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.File.ReviewOffset;
+L000006 | using Drilling.File.ReviewOffset; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 변수의 초기값을 지정합니다: Results = []
+L000010 |     private static readonly List<object> Results = []; ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · int Program.Failed
+L000011 |     private static int Failed; ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · object? Program.OptionalSourcePlan
+L000012 |     private static object? OptionalSourcePlan; ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetTempPath(), "A3ManualInspectionWriterTests", Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetTempPath() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 변수의 초기값을 지정합니다: WorkRoot = Path.Combine(Path.GetTempPath(), "A3ManualInspectionWriterTests", Guid.NewGuid().ToString("N"))
+L000013 |     private static readonly string WorkRoot = Path.Combine(Path.GetTempPath(), "A3ManualInspectionWriterTests", Guid.NewGuid().ToString("N")); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(2026, 11, 20, 12, 0, 0, TimeSpan.FromHours(9)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromHours(9) / 변수의 초기값을 지정합니다: FixedTime = new(2026, 11, 20, 12, 0, 0, TimeSpan.FromHours(9))
+L000014 |     private static readonly DateTimeOffset FixedTime = new(2026, 11, 20, 12, 0, 0, TimeSpan.FromHours(9)); ⟦EOL⟧
+L000015 |  ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000016 |     private static async Task<int> Main(string[] args) ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다 · 소속 Main.
+L000017 |     { ⟦EOL⟧
+// 해설 L18: 조건에 따라 분기합니다: if (args.Length == 3 && args[0] == "--probe-store-load")
+L000018 |         if (args.Length == 3 && args[0] == "--probe-store-load") ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 Main.
+L000019 |         { ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(args[2] + ".started", "ready")
+L000020 |             File.WriteAllText(args[2] + ".started", "ready"); ⟦EOL⟧
+// 해설 L21: 비동기 완료를 기다립니다: await new CReviewOffsetFile(args[1]).LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(args[1]).LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(args[1])
+L000021 |             await new CReviewOffsetFile(args[1]).LoadLatest("QA"); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(args[2], "loaded")
+L000022 |             File.WriteAllText(args[2], "loaded"); ⟦EOL⟧
+// 해설 L23: 호출자에게 값 또는 제어를 반환합니다: return 0;
+L000023 |             return 0; ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 Main.
+L000024 |         } ⟦EOL⟧
+// 해설 L25: 비동기 완료를 기다립니다: await Check("vision_headflip_direction_matrix_128", () => { var cases = 0; for (var v = 0; v < 8; v++) for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) { var p = Parameters(h, direction); var expected = Flip( / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("vision_headflip_direction_matrix_128", () => { var cases = 0; for (var v = 0; v < 8; v++) for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) { var p = Parameters(h, direction); var expected = F…
+L000025 |         await Check("vision_headflip_direction_matrix_128", () => ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 Main.
+L000026 |         { ⟦EOL⟧
+// 해설 L27: 지역 변수를 선언합니다: var cases = 0; / 변수의 초기값을 지정합니다: cases = 0
+L000027 |             var cases = 0; ⟦EOL⟧
+// 해설 L28: 초기화·조건·증감이 있는 반복입니다: for (var v = 0; v < 8; v++) / 초기화·조건·증감이 있는 반복입니다: for (var h = 0; h < 8; h++) / 컬렉션 요소를 순회합니다: foreach (var direction in new[] { -1, 1 }) / 변수의 초기값을 지정합니다: v = 0 / 변수의 초기값을 지정합니다: h = 0
+L000028 |             for (var v = 0; v < 8; v++) for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 Main.
+L000029 |             { ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters(h, direction) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(.0013, -.0027, v) / 지역 변수를 선언합니다: var p = Parameters(h, direction); / 지역 변수를 선언합니다: var expected = Flip(.0013, -.0027, v); / 변수의 초기값을 지정합니다: p = Parameters(h, direction) / 변수의 초기값을 지정합니다: expected = Flip(.0013, -.0027, v)
+L000030 |                 var p = Parameters(h, direction); var expected = Flip(.0013, -.0027, v); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)v, p, 1) / 지역 변수를 선언합니다: var actual = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)v, p, 1); / 변수의 초기값을 지정합니다: actual = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)v, p, 1)
+L000031 |                 var actual = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)v, p, 1); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.XUm, expected.X * 1000) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.YUm, expected.Y / direction * 1000)
+L000032 |                 Near(actual.XUm, expected.X * 1000); Near(actual.YUm, expected.Y / direction * 1000); cases++; ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 Main.
+L000033 |             } ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cases == 128)
+L000034 |             True(cases == 128); ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000035 |         }); ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await Check("stage_result_does_not_apply_vision_flip_twice", () => { var p = Parameters(7, -1); var stage = Flip(.0013, -.0027, 5); var raw = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)5, p, 1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("stage_result_does_not_apply_vision_flip_twice", () => { var p = Parameters(7, -1); var stage = Flip(.0013, -.0027, 5); var raw = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)5, …
+L000036 |         await Check("stage_result_does_not_apply_vision_flip_twice", () => ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 Main.
+L000037 |         { ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters(7, -1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(.0013, -.0027, 5) / 지역 변수를 선언합니다: var p = Parameters(7, -1); / 지역 변수를 선언합니다: var stage = Flip(.0013, -.0027, 5); / 변수의 초기값을 지정합니다: p = Parameters(7, -1) / 변수의 초기값을 지정합니다: stage = Flip(.0013, -.0027, 5)
+L000038 |             var p = Parameters(7, -1); var stage = Flip(.0013, -.0027, 5); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)5, p, 1) / 지역 변수를 선언합니다: var raw = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)5, p, 1); / 변수의 초기값을 지정합니다: raw = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)5, p, 1)
+L000039 |             var raw = CManualInspectionCoordinateBridge.FromVision(.0013, -.0027, (EN_VISION_FLIP_TYPE)5, p, 1); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromStage(stage.X, stage.Y, p, 1) / 지역 변수를 선언합니다: var csv = CManualInspectionCoordinateBridge.FromStage(stage.X, stage.Y, p, 1); / 변수의 초기값을 지정합니다: csv = CManualInspectionCoordinateBridge.FromStage(stage.X, stage.Y, p, 1)
+L000040 |             var csv = CManualInspectionCoordinateBridge.FromStage(stage.X, stage.Y, p, 1); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(raw.XUm, csv.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(raw.YUm, csv.YUm)
+L000041 |             Near(raw.XUm, csv.XUm); Near(raw.YUm, csv.YUm); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromVision(stage.X, stage.Y, (EN_VISION_FLIP_TYPE)5, p, 1) / 지역 변수를 선언합니다: var doubleFlip = CManualInspectionCoordinateBridge.FromVision(stage.X, stage.Y, (EN_VISION_FLIP_TYPE)5, p, 1); / 변수의 초기값을 지정합니다: doubleFlip = CManualInspectionCoordinateBridge.FromVision(stage.X, stage.Y, (EN_VISION_FLIP_TYPE)5, p, 1)
+L000042 |             var doubleFlip = CManualInspectionCoordinateBridge.FromVision(stage.X, stage.Y, (EN_VISION_FLIP_TYPE)5, p, 1); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Math.Abs(doubleFlip.XUm - raw.XUm) > .1 || Math.Abs(doubleFlip.YUm - raw.YUm) > .1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(doubleFlip.XUm - raw.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(doubleFlip.YUm - raw.YUm)
+L000043 |             True(Math.Abs(doubleFlip.XUm - raw.XUm) > .1 || Math.Abs(doubleFlip.YUm - raw.YUm) > .1); ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000044 |         }); ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await Check("legacy_scanner_offsets_decode_with_inverse_head_transform", () => { for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) { var p = Parameters(h, direction); var row = new ST_REVIEW_OFFSET_ROW(1, "A1" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("legacy_scanner_offsets_decode_with_inverse_head_transform", () => { for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) { var p = Parameters(h, direction); var row = new ST_REVIEW_OFFSET_ROW(1, …
+L000045 |         await Check("legacy_scanner_offsets_decode_with_inverse_head_transform", () => ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 Main.
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 초기화·조건·증감이 있는 반복입니다: for (var h = 0; h < 8; h++) / 컬렉션 요소를 순회합니다: foreach (var direction in new[] { -1, 1 }) / 변수의 초기값을 지정합니다: h = 0
+L000047 |             for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 Main.
+L000048 |             { ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters(h, direction) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_ROW(1, "A1", .0013, -.0027) / 지역 변수를 선언합니다: var p = Parameters(h, direction); / 지역 변수를 선언합니다: var row = new ST_REVIEW_OFFSET_ROW(1, "A1", .0013, -.0027); / 변수의 초기값을 지정합니다: p = Parameters(h, direction) / 변수의 초기값을 지정합니다: row = new ST_REVIEW_OFFSET_ROW(1, "A1", .0013, -.0027)
+L000049 |                 var p = Parameters(h, direction); var row = new ST_REVIEW_OFFSET_ROW(1, "A1", .0013, -.0027); ⟦EOL⟧
+// 해설 L50: 지역 변수를 선언합니다: var x = row.ReviewOffsetX; / 지역 변수를 선언합니다: var y = row.ReviewOffsetY; / 변수의 초기값을 지정합니다: x = row.ReviewOffsetX / 변수의 초기값을 지정합니다: y = row.ReviewOffsetY
+L000050 |                 var x = row.ReviewOffsetX; var y = row.ReviewOffsetY; ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: x = -x / 값을 대상에 대입합니다: y = -y / 값을 대상에 대입합니다: (x, y) = (y, x) / 조건에 따라 분기합니다: if ((h & 1) != 0) / 조건에 따라 분기합니다: if ((h & 2) != 0) / 조건에 따라 분기합니다: if ((h & 4) != 0)
+L000051 |                 if ((h & 1) != 0) x = -x; if ((h & 2) != 0) y = -y; if ((h & 4) != 0) (x, y) = (y, x); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromFile(row, p, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.XUm, x * 1000) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.YUm, y / direction * 1000) / 지역 변수를 선언합니다: var actual = CManualInspectionCoordinateBridge.FromFile(row, p, 1); / 변수의 초기값을 지정합니다: actual = CManualInspectionCoordinateBridge.FromFile(row, p, 1)
+L000052 |                 var actual = CManualInspectionCoordinateBridge.FromFile(row, p, 1); Near(actual.XUm, x * 1000); Near(actual.YUm, y / direction * 1000); ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 Main.
+L000053 |             } ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000054 |         }); ⟦EOL⟧
+// 해설 L55: 비동기 완료를 기다립니다: await Check("design_file_offsets_have_no_double_axis_conversion", () => { var actual = CManualInspectionCoordinateBridge.FromFile(new(1, "A1", .0013, -.0027) { IsDesignCoordinate = true }, Parameters(7, -1), 1); Near(actual.XUm, 1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("design_file_offsets_have_no_double_axis_conversion", () => { var actual = CManualInspectionCoordinateBridge.FromFile(new(1, "A1", .0013, -.0027) { IsDesignCoordinate = true }, Parameters(7, -1), 1); Near(actual.XU…
+L000055 |         await Check("design_file_offsets_have_no_double_axis_conversion", () => ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 Main.
+L000056 |         { ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: IsDesignCoordinate = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromFile(new(1, "A1", .0013, -.0027) { IsDesignCoordinate = true }, Parameters(7, -1), 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, "A1", .0013, -.0027) { IsDesignCoordinate = true } / 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters(7, -1) / 지역 변수를 선언합니다: var actual = CManualInspectionCoordinateBridge.FromFile(new(1, "A1", .0013, -.0027) { IsDesignCoordinate = true }, Parameters(7, -1), 1); / 변수의 초기값을 지정합니다: actual = CManualInspectionCoordinateBridg
+L000057 |             var actual = CManualInspectionCoordinateBridge.FromFile(new(1, "A1", .0013, -.0027) { IsDesignCoordinate = true }, Parameters(7, -1), 1); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.XUm, 1.3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.YUm, -2.7)
+L000058 |             Near(actual.XUm, 1.3); Near(actual.YUm, -2.7); ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000059 |         }); ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await Check("to_file_converts_um_to_design_mm_and_matrix_identity", () => { var p = new ST_MANUAL_POINT("QA", 2, 1, 28, 11, 0, 0); var row = CManualInspectionCoordinateBridge.ToFile(p, 27, new(1.234567, -2.345678)); True(row.CellI / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("to_file_converts_um_to_design_mm_and_matrix_identity", () => { var p = new ST_MANUAL_POINT("QA", 2, 1, 28, 11, 0, 0); var row = CManualInspectionCoordinateBridge.ToFile(p, 27, new(1.234567, -2.345678)); True(row.C…
+L000060 |         await Check("to_file_converts_um_to_design_mm_and_matrix_identity", () => ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 Main.
+L000061 |         { ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_POINT("QA", 2, 1, 28, 11, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.ToFile(p, 27, new(1.234567, -2.345678)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1.234567, -2.345678) / 지역 변수를 선언합니다: var p = new ST_MANUAL_POINT("QA", 2, 1, 28, 11, 0, 0); / 지역 변수를 선언합니다: var row = CManualInspectionCoordinateBridge.ToFile(p, 27, new(1.234567, -2.345678)); / 변수의 초기값을 지정합니다: p = new ST_MANUAL_POINT("QA", 2, 1, 28, 11, 0, 0) / 변수의 초기값을 지정합니다: row = CManualInspectionCoordinateBridge.ToFile(p, 27
+L000062 |             var p = new ST_MANUAL_POINT("QA", 2, 1, 28, 11, 0, 0); var row = CManualInspectionCoordinateBridge.ToFile(p, 27, new(1.234567, -2.345678)); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.CellId == 2 && row.ShotId == "A2" && row.IsDesignCoordinate) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(row.ReviewOffsetX, .001234567) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(row.ReviewOffsetY, -.002345678)
+L000063 |             True(row.CellId == 2 && row.ShotId == "A2" && row.IsDesignCoordinate); Near(row.ReviewOffsetX, .001234567); Near(row.ReviewOffsetY, -.002345678); ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000064 |         }); ⟦EOL⟧
+// 해설 L65: 비동기 완료를 기다립니다: await Check("nonfinite_raw_and_file_output_rejected", () => { Throws(() => CManualInspectionCoordinateBridge.FromStage(double.NaN, 0, Parameters(), 1)); Throws(() => CManualInspectionCoordinateBridge.FromVision(0, double.PositiveI / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("nonfinite_raw_and_file_output_rejected", () => { Throws(() => CManualInspectionCoordinateBridge.FromStage(double.NaN, 0, Parameters(), 1)); Throws(() => CManualInspectionCoordinateBridge.FromVision(0, double.Posit…
+L000065 |         await Check("nonfinite_raw_and_file_output_rejected", () => ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 Main.
+L000066 |         { ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(() => CManualInspectionCoordinateBridge.FromStage(double.NaN, 0, Parameters(), 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromStage(double.NaN, 0, Parameters(), 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters()
+L000067 |             Throws(() => CManualInspectionCoordinateBridge.FromStage(double.NaN, 0, Parameters(), 1)); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(() => CManualInspectionCoordinateBridge.FromVision(0, double.PositiveInfinity, 0, Parameters(), 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromVision(0, double.PositiveInfinity, 0, Parameters(), 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters()
+L000068 |             Throws(() => CManualInspectionCoordinateBridge.FromVision(0, double.PositiveInfinity, 0, Parameters(), 1)); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(() => CManualInspectionCoordinateBridge.ToFile(new("QA", 1, 1, 1, 11, 0, 0), 1, new(double.NaN, 0))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.ToFile(new("QA", 1, 1, 1, 11, 0, 0), 1, new(double.NaN, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("QA", 1, 1, 1, 11, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(double.NaN, 0)
+L000069 |             Throws(() => CManualInspectionCoordinateBridge.ToFile(new("QA", 1, 1, 1, 11, 0, 0), 1, new(double.NaN, 0))); ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000070 |         }); ⟦EOL⟧
+// 해설 L71: 비동기 완료를 기다립니다: await Check("mof_following_y_removed_and_review_scale_applied_once_48", () => { var cases = 0; for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) foreach (var scale in new[] { 0d, .5, 1.5 }) { var p = Parameter / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("mof_following_y_removed_and_review_scale_applied_once_48", () => { var cases = 0; for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) foreach (var scale in new[] { 0d, .5, 1.5 }) { var p = Param…
+L000071 |         await Check("mof_following_y_removed_and_review_scale_applied_once_48", () => ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 Main.
+L000072 |         { ⟦EOL⟧
+// 해설 L73: 지역 변수를 선언합니다: var cases = 0; / 변수의 초기값을 지정합니다: cases = 0
+L000073 |             var cases = 0; ⟦EOL⟧
+// 해설 L74: 초기화·조건·증감이 있는 반복입니다: for (var h = 0; h < 8; h++) / 컬렉션 요소를 순회합니다: foreach (var direction in new[] { -1, 1 }) / 컬렉션 요소를 순회합니다: foreach (var scale in new[] { 0d, .5, 1.5 }) / 변수의 초기값을 지정합니다: h = 0
+L000074 |             for (var h = 0; h < 8; h++) foreach (var direction in new[] { -1, 1 }) foreach (var scale in new[] { 0d, .5, 1.5 }) ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 Main.
+L000075 |             { ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: p["REVIEW_OFFSET_SCALE"] = (scale * 100).ToString("R", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters(h, direction) / 함수·델리게이트 또는 객체 생성자를 호출합니다: (scale * 100).ToString("R", CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var p = Parameters(h, direction); / 변수의 초기값을 지정합니다: p = Parameters(h, direction)
+L000076 |                 var p = Parameters(h, direction); p["REVIEW_OFFSET_SCALE"] = (scale * 100).ToString("R", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(1.25, -1200, h) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(.4, 0, h) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(.003 * scale, -.002 * direction * scale, h) / 지역 변수를 선언합니다: var follow = Flip(1.25, -1200, h); / 지역 변수를 선언합니다: var shift = Flip(.4, 0, h); / 지역 변수를 선언합니다: var oldReview = Flip(.003 * scale, -.002 * direction * scale, h); / 변수의 초기값을 지정합니다: follow = Flip(1.25, -1200, h) / 변수의 초기값을 지정합니다: shift = Flip(.4, 0, h) / 변수의 초기값을 지정합니다: oldReview = Flip(.003 * scale, -.002 * direction * scale, h)
+L000077 |                 var follow = Flip(1.25, -1200, h); var shift = Flip(.4, 0, h); var oldReview = Flip(.003 * scale, -.002 * direction * scale, h); ⟦EOL⟧
+// 해설 L78: 지역 변수를 선언합니다: var oldFinalX = .11 + oldReview.X; / 지역 변수를 선언합니다: var oldFinalY = -.12 + oldReview.Y; / 변수의 초기값을 지정합니다: oldFinalX = .11 + oldReview.X / 변수의 초기값을 지정합니다: oldFinalY = -.12 + oldReview.Y
+L000078 |                 var oldFinalX = .11 + oldReview.X; var oldFinalY = -.12 + oldReview.Y; ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Shot(follow.X + shift.X + oldFinalX, follow.Y + shift.Y + oldFinalY, oldFinalX, oldFinalY, oldReview.X, oldReview.Y) / 지역 변수를 선언합니다: var shot = Shot(follow.X + shift.X + oldFinalX, follow.Y + shift.Y + oldFinalY, oldFinalX, oldFinalY, oldReview.X, oldReview.Y); / 변수의 초기값을 지정합니다: shot = Shot(follow.X + shift.X + oldFinalX, follow.Y + shift.Y + oldFinalY, oldFinalX, oldFinalY, oldReview.X, oldReview.Y)
+L000079 |                 var shot = Shot(follow.X + shift.X + oldFinalX, follow.Y + shift.Y + oldFinalY, oldFinalX, oldFinalY, oldReview.X, oldReview.Y); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(shot, new(3, -2), new(13, -22), p, new(100, 1000, 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(3, -2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(13, -22) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(100, 1000, 5) / 지역 변수를 선언합니다: var actual = CManualInspectionCoordinateBridge.EvaluateField(shot, new(3, -2), new(13, -22), p, new(100, 1000, 5)); / 변수의 초기값을 지정합니다: actual = CManualInspectionCoordinateBridge.EvaluateField(shot, new(3, -2), new(13, -22), p, new(100, 1000, 5))
+L000080 |                 var actual = CManualInspectionCoordinateBridge.EvaluateField(shot, new(3, -2), new(13, -22), p, new(100, 1000, 5)); ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(1.65, 0, h) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(.010 * scale, -.020 * direction * scale, h) / 지역 변수를 선언합니다: var stationary = Flip(1.65, 0, h); / 지역 변수를 선언합니다: var delta = Flip(.010 * scale, -.020 * direction * scale, h); / 변수의 초기값을 지정합니다: stationary = Flip(1.65, 0, h) / 변수의 초기값을 지정합니다: delta = Flip(.010 * scale, -.020 * direction * scale, h)
+L000081 |                 var stationary = Flip(1.65, 0, h); var delta = Flip(.010 * scale, -.020 * direction * scale, h); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(actual.Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.ScannerXMm!.Value, stationary.X + oldFinalX + delta.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.ScannerYMm!.Value, stationary.Y + oldFinalY + delta.Y)
+L000082 |                 True(actual.Ok); Near(actual.ScannerXMm!.Value, stationary.X + oldFinalX + delta.X); Near(actual.ScannerYMm!.Value, stationary.Y + oldFinalY + delta.Y); cases++; ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 Main.
+L000083 |             } ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cases == 48)
+L000084 |             True(cases == 48); ⟦EOL⟧
+// 해설 L85: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000085 |         }); ⟦EOL⟧
+// 해설 L86: 비동기 완료를 기다립니다: await Check("field_includes_current_static_offsets_and_new_delta", () => { var p = Parameters(); var shot = Shot(1 + .02, -1300 + .03, .02, .03, .002, -.003); var result = CManualInspectionCoordinateBridge.EvaluateField(shot, new( / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("field_includes_current_static_offsets_and_new_delta", () => { var p = Parameters(); var shot = Shot(1 + .02, -1300 + .03, .02, .03, .002, -.003); var result = CManualInspectionCoordinateBridge.EvaluateField(shot, …
+L000086 |         await Check("field_includes_current_static_offsets_and_new_delta", () => ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 Main.
+L000087 |         { ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Shot(1 + .02, -1300 + .03, .02, .03, .002, -.003) / 지역 변수를 선언합니다: var p = Parameters(); / 지역 변수를 선언합니다: var shot = Shot(1 + .02, -1300 + .03, .02, .03, .002, -.003); / 변수의 초기값을 지정합니다: p = Parameters() / 변수의 초기값을 지정합니다: shot = Shot(1 + .02, -1300 + .03, .02, .03, .002, -.003)
+L000088 |             var p = Parameters(); var shot = Shot(1 + .02, -1300 + .03, .02, .03, .002, -.003); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(shot, new(2, 3), new(12, 23), p, new(100, 1000, 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(2, 3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(12, 23) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(100, 1000, 5) / 지역 변수를 선언합니다: var result = CManualInspectionCoordinateBridge.EvaluateField(shot, new(2, 3), new(12, 23), p, new(100, 1000, 5)); / 변수의 초기값을 지정합니다: result = CManualInspectionCoordinateBridge.EvaluateField(shot, new(2, 3), new(12, 23), p, new(100, 1000, 5))
+L000089 |             var result = CManualInspectionCoordinateBridge.EvaluateField(shot, new(2, 3), new(12, 23), p, new(100, 1000, 5)); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(result.ScannerXMm!.Value, 1.03) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(result.ScannerYMm!.Value, .01)
+L000090 |             True(result.Ok); Near(result.ScannerXMm!.Value, 1.03); Near(result.ScannerYMm!.Value, .01); ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000091 |         }); ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await Check("field_rejects_missing_actual_head_width", () => { var p = Parameters(); p.Remove("H01_SCAN_FIELD_WIDTH_X"); True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(1, 1), p, new(100, / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("field_rejects_missing_actual_head_width", () => { var p = Parameters(); p.Remove("H01_SCAN_FIELD_WIDTH_X"); True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(1, 1), p, new(…
+L000092 |         await Check("field_rejects_missing_actual_head_width", () => ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 Main.
+L000093 |         { ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters() / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Remove("H01_SCAN_FIELD_WIDTH_X") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(1, 1), p, new(100, 1000, 5)).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(1, 1), p, new(100, 1000, 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Shot(0, -1000, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, 1) / 함수·델리게이트 또
+L000094 |             var p = Parameters(); p.Remove("H01_SCAN_FIELD_WIDTH_X"); True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(1, 1), p, new(100, 1000, 5)).Ok); ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000095 |         }); ⟦EOL⟧
+// 해설 L96: 비동기 완료를 기다립니다: await Check("field_rejects_stationary_offset_and_negative_scale", () => { var p = Parameters(); True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(3, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok); p["REVIEW / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("field_rejects_stationary_offset_and_negative_scale", () => { var p = Parameters(); True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(3, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok); p["RE…
+L000096 |         await Check("field_rejects_stationary_offset_and_negative_scale", () => ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 Main.
+L000097 |         { ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(3, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(Shot(3, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Shot(3, -1000, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(100, 1000, 5) / 지역 변수를 선언합니다: var p = Parameters(); / 변수의 초기값을 지정합니다: p = Paramete
+L000098 |             var p = Parameters(); True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(3, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok); ⟦EOL⟧
+// 해설 L99: 값을 대상에 대입합니다: p["REVIEW_OFFSET_SCALE"] = "-1" / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Shot(0, -1000, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(100, 1000, 5)
+L000099 |             p["REVIEW_OFFSET_SCALE"] = "-1"; True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(0, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok); ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000100 |         }); ⟦EOL⟧
+// 해설 L101: 비동기 완료를 기다립니다: await Check("field_uses_smaller_user_or_actual_width", () => { var p = Parameters(); p["H01_SCAN_FIELD_WIDTH_X"] = "2"; True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(1.01, -1000, 0, 0), new(0, 0), new(0, 0), p, new(10 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("field_uses_smaller_user_or_actual_width", () => { var p = Parameters(); p["H01_SCAN_FIELD_WIDTH_X"] = "2"; True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(1.01, -1000, 0, 0), new(0, 0), new(0, 0), p, ne…
+L000101 |         await Check("field_uses_smaller_user_or_actual_width", () => ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 Main.
+L000102 |         { ⟦EOL⟧
+// 해설 L103: 값을 대상에 대입합니다: p["H01_SCAN_FIELD_WIDTH_X"] = "2" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Parameters() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(1.01, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(Shot(1.01, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Shot(1.01, -1000, 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(100, 1000, 5) / 지역 변수를
+L000103 |             var p = Parameters(); p["H01_SCAN_FIELD_WIDTH_X"] = "2"; True(!CManualInspectionCoordinateBridge.EvaluateField(Shot(1.01, -1000, 0, 0), new(0, 0), new(0, 0), p, new(100, 1000, 5)).Ok); ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000104 |         }); ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: Environment.GetEnvironmentVariable("A3_MANUAL_QA_PARAMETERS") / 지역 변수를 선언합니다: var optionalParameters = Environment.GetEnvironmentVariable("A3_MANUAL_QA_PARAMETERS"); / 변수의 초기값을 지정합니다: optionalParameters = Environment.GetEnvironmentVariable("A3_MANUAL_QA_PARAMETERS")
+L000105 |         var optionalParameters = Environment.GetEnvironmentVariable("A3_MANUAL_QA_PARAMETERS"); ⟦EOL⟧
+// 해설 L106: 비동기 완료를 기다립니다: await Check("optional_source_plan_stationary_field_matches_independent_encoder_model", () => { var p = JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(optionalParameters))!; var plan = CShotCoordinatePlanBu / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(optionalParameters) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("optional_source_plan_stationary_field_matches_independent_encoder_model", () => { var p = JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(optionalParameters))!
+L000106 |         if (!string.IsNullOrWhiteSpace(optionalParameters)) await Check("optional_source_plan_stationary_field_matches_independent_encoder_model", () => ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 Main.
+L000107 |         { ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(optionalParameters)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(optionalParameters) / 지역 변수를 선언합니다: var p = JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(optionalParameters))!; / 변수의 초기값을 지정합니다: p = JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(optionalParameters))!
+L000108 |             var p = JsonSerializer.Deserialize<Dictionary<string, string>>(File.ReadAllText(optionalParameters))!; ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.Build(p) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<(ST_HEAD_SHOT_POINT Point, ST_MANUAL_FIELD_RESULT Field)>() / 지역 변수를 선언합니다: var plan = CShotCoordinatePlanBuilder.Build(p); / 지역 변수를 선언합니다: var outputs = new List<(ST_HEAD_SHOT_POINT Point, ST_MANUAL_FIELD_RESULT Field)>(); / 변수의 초기값을 지정합니다: plan = CShotCoordinatePlanBuilder.Build(p) / 변수의 초기값을 지정합니다: outputs = new List<(ST_HEAD_SHOT_POINT Point, ST_MANUAL_FIELD_RESULT Field)>()
+L000109 |             var plan = CShotCoordinatePlanBuilder.Build(p); var outputs = new List<(ST_HEAD_SHOT_POINT Point, ST_MANUAL_FIELD_RESULT Field)>(); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeShotMaskingPlan.Build(p) / 지역 변수를 선언합니다: var masking = CRecipeShotMaskingPlan.Build(p); / 변수의 초기값을 지정합니다: masking = CRecipeShotMaskingPlan.Build(p)
+L000110 |             var masking = CRecipeShotMaskingPlan.Build(p); ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Shots.Where(s => s.HeadNo > 0) / 컬렉션 요소를 순회합니다: foreach (var shot in plan.Shots.Where(s => s.HeadNo > 0))
+L000111 |             foreach (var shot in plan.Shots.Where(s => s.HeadNo > 0)) ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 Main.
+L000112 |             { ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(shot.CellShotNo, shot.GroupCountX) / 지역 변수를 선언합니다: var prefix = $"CELL{shot.CellNo}_{CReviewShotNameFormatter.ToMatrixName(shot.CellShotNo, shot.GroupCountX)}_REVIEW_OFFSET_"; / 변수의 초기값을 지정합니다: prefix = $"CELL{shot.CellNo}_{CReviewShotNameFormatter.ToMatrixName(shot.CellShotNo, shot.GroupCountX)}_REVIEW_OFFSET_"
+L000113 |                 var prefix = $"CELL{shot.CellNo}_{CReviewShotNameFormatter.ToMatrixName(shot.CellShotNo, shot.GroupCountX)}_REVIEW_OFFSET_"; ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: p.TryGetValue(prefix + "X", out var sx) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(sx, CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: p.TryGetValue(prefix + "X", out var sx) ? double.Parse(sx, CultureInfo.InvariantCulture) : 0 / 지역 변수를 선언합니다: var x = p.TryGetValue(prefix + "X", out var sx) ? double.Parse(sx, CultureInfo.InvariantCulture) : 0; / 변수의 초기값을 지정합니다: x = p.TryGetValue(prefix + "X", out var sx) ? double.Parse(sx, CultureInfo.InvariantCulture) : 0
+L000114 |                 var x = p.TryGetValue(prefix + "X", out var sx) ? double.Parse(sx, CultureInfo.InvariantCulture) : 0; ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: p.TryGetValue(prefix + "Y", out var sy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(sy, CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: p.TryGetValue(prefix + "Y", out var sy) ? double.Parse(sy, CultureInfo.InvariantCulture) : 0 / 지역 변수를 선언합니다: var y = p.TryGetValue(prefix + "Y", out var sy) ? double.Parse(sy, CultureInfo.InvariantCulture) : 0; / 변수의 초기값을 지정합니다: y = p.TryGetValue(prefix + "Y", out var sy) ? double.Parse(sy, CultureInfo.InvariantCulture) : 0
+L000115 |                 var y = p.TryGetValue(prefix + "Y", out var sy) ? double.Parse(sy, CultureInfo.InvariantCulture) : 0; ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ToDesign(p, shot.HeadNo, x, y, CReviewOffsetData.IsDesignCoordinate(p, prefix)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.IsDesignCoordinate(p, prefix) / 지역 변수를 선언합니다: var design = CReviewOffsetData.ToDesign(p, shot.HeadNo, x, y, CReviewOffsetData.IsDesignCoordinate(p, prefix)); / 변수의 초기값을 지정합니다: design = CReviewOffsetData.ToDesign(p, shot.HeadNo, x, y, CReviewOffsetData.IsDesignCoordinate(p, prefix))
+L000116 |                 var design = CReviewOffsetData.ToDesign(p, shot.HeadNo, x, y, CReviewOffsetData.IsDesignCoordinate(p, prefix)); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(design.X * 1000, design.Y * 1000) / 지역 변수를 선언합니다: var value = new ST_MANUAL_OFFSET(design.X * 1000, design.Y * 1000); / 변수의 초기값을 지정합니다: value = new ST_MANUAL_OFFSET(design.X * 1000, design.Y * 1000)
+L000117 |                 var value = new ST_MANUAL_OFFSET(design.X * 1000, design.Y * 1000); ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(p[$"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"], CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var width = double.Parse(p[$"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"], CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: width = double.Parse(p[$"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"], CultureInfo.InvariantCulture)
+L000118 |                 var width = double.Parse(p[$"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"], CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.EvaluateField(shot, value, value, p, new(100, 1000, width)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(100, 1000, width) / 지역 변수를 선언합니다: var actual = CManualInspectionCoordinateBridge.EvaluateField(shot, value, value, p, new(100, 1000, width)); / 변수의 초기값을 지정합니다: actual = CManualInspectionCoordinateBridge.EvaluateField(shot, value, value, p, new(100, 1000, width))
+L000119 |                 var actual = CManualInspectionCoordinateBridge.EvaluateField(shot, value, value, p, new(100, 1000, width)); ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsOn(p, $"H{shot.HeadNo:00}_SCANNER_X_FLIP") / 조건에 따라 결과식을 선택합니다: IsOn(p, $"H{shot.HeadNo:00}_SCANNER_X_FLIP") ? 1 : 0 / 지역 변수를 선언합니다: var flags = (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_X_FLIP") ? 1 : 0) | (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_Y_FLIP") ? 2 : 0) | (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_XY_FLIP") ? 4 : 0); / 변수의 초기값을 지정합니다: flags = (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_X_FLIP") ? 1 : 0) | (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_Y_FLIP") ? 2 : 0) | (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_XY_FLIP") ? 4 : 0)
+L000120 |                 var flags = (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_X_FLIP") ? 1 : 0) ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsOn(p, $"H{shot.HeadNo:00}_SCANNER_Y_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsOn(p, $"H{shot.HeadNo:00}_SCANNER_XY_FLIP") / 조건에 따라 결과식을 선택합니다: IsOn(p, $"H{shot.HeadNo:00}_SCANNER_Y_FLIP") ? 2 : 0 / 조건에 따라 결과식을 선택합니다: IsOn(p, $"H{shot.HeadNo:00}_SCANNER_XY_FLIP") ? 4 : 0
+L000121 |                     | (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_Y_FLIP") ? 2 : 0) | (IsOn(p, $"H{shot.HeadNo:00}_SCANNER_XY_FLIP") ? 4 : 0); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: p.TryGetValue($"H{shot.HeadNo:00}_ENCODER_SCALE", out var hs) / 조건에 따라 결과식을 선택합니다: p.TryGetValue($"H{shot.HeadNo:00}_ENCODER_SCALE", out var hs) ? double.Parse(hs, CultureInfo.InvariantCulture) : plan.EncoderScale / 지역 변수를 선언합니다: var headScale = p.TryGetValue($"H{shot.HeadNo:00}_ENCODER_SCALE", out var hs) ? double.Parse(hs, CultureInfo.InvariantCulture) : plan.EncoderScale; / 변수의 초기값을 지정합니다: headScale = p.TryGetValue($"H{shot.HeadNo:00}_ENCODER_SCALE", out var hs) ? double.Parse(hs, CultureInfo.InvariantCul
+L000122 |                 var headScale = p.TryGetValue($"H{shot.HeadNo:00}_ENCODER_SCALE", out var hs) ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(hs, CultureInfo.InvariantCulture)
+L000123 |                     ? double.Parse(hs, CultureInfo.InvariantCulture) : plan.EncoderScale; ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: Flip(0, -shot.EncoderWaitPosition / Math.Abs(headScale), flags) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(headScale) / 지역 변수를 선언합니다: var following = Flip(0, -shot.EncoderWaitPosition / Math.Abs(headScale), flags); / 변수의 초기값을 지정합니다: following = Flip(0, -shot.EncoderWaitPosition / Math.Abs(headScale), flags)
+L000124 |                 var following = Flip(0, -shot.EncoderWaitPosition / Math.Abs(headScale), flags); ⟦EOL⟧
+// 해설 L125: 지역 변수를 선언합니다: var expectedX = shot.ScannerGx - following.X; / 지역 변수를 선언합니다: var expectedY = shot.ScannerGy - following.Y; / 변수의 초기값을 지정합니다: expectedX = shot.ScannerGx - following.X / 변수의 초기값을 지정합니다: expectedY = shot.ScannerGy - following.Y
+L000125 |                 var expectedX = shot.ScannerGx - following.X; var expectedY = shot.ScannerGy - following.Y; ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.ScannerXMm!.Value, expectedX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.ScannerYMm!.Value, expectedY)
+L000126 |                 Near(actual.ScannerXMm!.Value, expectedX); Near(actual.ScannerYMm!.Value, expectedY); ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(actual.Ok == (Math.Abs(expectedX) <= width / 2 && Math.Abs(expectedY) <= width / 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(expectedX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(expectedY)
+L000127 |                 True(actual.Ok == (Math.Abs(expectedX) <= width / 2 && Math.Abs(expectedY) <= width / 2)); ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Add((shot, actual))
+L000128 |                 outputs.Add((shot, actual)); ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 Main.
+L000129 |             } ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Where(o => !masking.EvaluateShot(o.Point).ShouldSkipLaser).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Where(o => !masking.EvaluateShot(o.Point).ShouldSkipLaser) / 함수·델리게이트 또는 객체 생성자를 호출합니다: masking.EvaluateShot(o.Point) / 지역 변수를 선언합니다: var executable = outputs.Where(o => !masking.EvaluateShot(o.Point).ShouldSkipLaser).ToArray(); / 변수의 초기값을 지정합니다: executable = outputs.Where(o => !masking.EvaluateShot(o.Point).ShouldSkipLaser).ToArray()
+L000130 |             var executable = outputs.Where(o => !masking.EvaluateShot(o.Point).ShouldSkipLaser).ToArray(); ⟦EOL⟧
+// 해설 L131: 값을 대상에 대입합니다: OptionalSourcePlan = new { shots = plan.Shots.Count, evaluated = outputs.Count, cells = plan.CellCount, outside = outputs.Count(o => !o.Field.Ok), maxStationaryAbsXmm = outputs.Max(o => Math.Abs(o.Field.ScannerXMm ?? 0)), maxStati
+L000131 |             OptionalSourcePlan = new { shots = plan.Shots.Count, evaluated = outputs.Count, cells = plan.CellCount, ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Count(o => !o.Field.Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Max(o => Math.Abs(o.Field.ScannerXMm ?? 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(o.Field.ScannerXMm ?? 0)
+L000132 |                 outside = outputs.Count(o => !o.Field.Ok), maxStationaryAbsXmm = outputs.Max(o => Math.Abs(o.Field.ScannerXMm ?? 0)), ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Max(o => Math.Abs(o.Field.ScannerYMm ?? 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(o.Field.ScannerYMm ?? 0)
+L000133 |                 maxStationaryAbsYmm = outputs.Max(o => Math.Abs(o.Field.ScannerYMm ?? 0)), ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000134 |                 executable = executable.Length, excludedMaskingOrChess = outputs.Count - executable.Length, ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: executable.Count(o => !o.Field.Ok)
+L000135 |                 executableOutside = executable.Count(o => !o.Field.Ok), ⟦EOL⟧
+// 해설 L136: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000136 |                 executablePredicate = "Production Build excludes disabled Head; CreateAllPlan/BuildReviewExcludedShots excludes MaskingPlan.EvaluateShot.ShouldSkipLaser. Manager not instantiated.", ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Where(o => !o.Field.Ok).Take(12).Select(o => o.Point.ShotKey).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Where(o => !o.Field.Ok).Take(12).Select(o => o.Point.ShotKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Where(o => !o.Field.Ok).Take(12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: outputs.Where(o => !o.Field.Ok)
+L000137 |                 failedKeys = outputs.Where(o => !o.Field.Ok).Take(12).Select(o => o.Point.ShotKey).ToArray() }; ⟦EOL⟧
+// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(outputs.Count > 0)
+L000138 |             True(outputs.Count > 0); ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000139 |         }); ⟦EOL⟧
+L000140 |  ⟦EOL⟧
+// 해설 L141: 비동기 완료를 기다립니다: await CheckAsync("cas_initial_empty_revision_writes_exact_design_values", async () => { var f = Fixture(); var source = Source(f.Root, "one"); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.25, -2.5), source); var a / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_initial_empty_revision_writes_exact_design_values", async () => { var f = Fixture(); var source = Source(f.Root, "one"); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.25, -2.5), source); v…
+L000141 |         await CheckAsync("cas_initial_empty_revision_writes_exact_design_values", async () => ⟦EOL⟧
+// 해설 L142: 구문 블록 경계입니다 · 소속 Main.
+L000142 |         { ⟦EOL⟧
+// 해설 L143: 비동기 완료를 기다립니다: await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.25, -2.5), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "one") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", "", Rows(1.25, -2.5), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1.25, -2.5) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var source = Source(f.Root, "one"); / 지역 변수를 선언합니다: var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.25, -2.5), source); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을
+L000143 |             var f = Fixture(); var source = Source(f.Root, "one"); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.25, -2.5), source); ⟦EOL⟧
+// 해설 L144: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(actual.FilePath == saved.FilePath && actual.Rows.Single().IsDesignCoordinate) / 함수·델리게이트 또는 객체 생성자를 호출합니다: actual.Rows.Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.Rows[0].ReviewOffsetX, .00125) / 지역 변수를 선언합니다: var actual = await f.Store.LoadLatest("QA"); / 변수의 초기값을 지정합니다: actual = await f.Store.LoadLatest("QA")
+L000144 |             var actual = await f.Store.LoadLatest("QA"); True(actual.FilePath == saved.FilePath && actual.Rows.Single().IsDesignCoordinate); Near(actual.Rows[0].ReviewOffsetX, .00125); ⟦EOL⟧
+// 해설 L145: 비동기 완료를 기다립니다: await f.Store.FindSourceApplication("QA", source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication("QA", source) is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication("QA", source)
+L000145 |             True(await f.Store.FindSourceApplication("QA", source) is not null); ⟦EOL⟧
+// 해설 L146: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000146 |         }); ⟦EOL⟧
+// 해설 L147: 비동기 완료를 기다립니다: await CheckAsync("cas_stale_expected_path_never_overwrites_new_revision", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var newer = await f.Store.SaveNew("QA", Rows(2, 2)); await ThrowsAsync / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_stale_expected_path_never_overwrites_new_revision", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var newer = await f.Store.SaveNew("QA", Rows(2, 2)); await ThrowsA…
+L000147 |         await CheckAsync("cas_stale_expected_path_never_overwrites_new_revision", async () => ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 Main.
+L000148 |         { ⟦EOL⟧
+// 해설 L149: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(0, 0)) / 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var first = await f.Store.SaveNew("QA", Rows(0, 0)); / 지역 변수를 선언합니다: var newer = await f.Store.SaveNew("QA", Rows(2, 2)); / 변수의 초기값을
+L000149 |             var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var newer = await f.Store.SaveNew("QA", Rows(2, 2)); ⟦EOL⟧
+// 해설 L150: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(3, 3), Source(f.Root, "stale"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(3, 3), Source(f.Root, "stale"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(3, 3), Source(f.Root, "stale")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(3, 3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "stale")
+L000150 |             await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(3, 3), Source(f.Root, "stale"))); ⟦EOL⟧
+// 해설 L151: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(actual.FilePath == newer.FilePath && ActiveCount(newer) == 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(newer) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.Rows[0].ReviewOffsetX, .002) / 지역 변수를 선언합니다: var actual = await f.Store.LoadLatest("QA"); / 변수의 초기값을 지정합니다: actual = await f.Store.LoadLatest("QA")
+L000151 |             var actual = await f.Store.LoadLatest("QA"); True(actual.FilePath == newer.FilePath && ActiveCount(newer) == 2); Near(actual.Rows[0].ReviewOffsetX, .002); ⟦EOL⟧
+// 해설 L152: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000152 |         }); ⟦EOL⟧
+// 해설 L153: 비동기 완료를 기다립니다: await CheckAsync("cas_empty_expected_rejected_if_active_exists", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), Source / 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(0, 0)) / 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), Source(f.Root, "empty"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_empty_expected_rejected_if_active_exists", async () => { var f = Fixture();
+L000153 |         await CheckAsync("cas_empty_expected_rejected_if_active_exists", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), Source(f.Root, "empty"))); True(ActiveCount(first) == 1); }); ⟦EOL⟧
+// 해설 L154: 비동기 완료를 기다립니다: await CheckAsync("cas_same_source_duplicate_blocked_across_days", async () => { var f = Fixture(); var source = Source(f.Root, "same"); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source); var nextDay = new  / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_same_source_duplicate_blocked_across_days", async () => { var f = Fixture(); var source = Source(f.Root, "same"); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source); var nextDay = …
+L000154 |         await CheckAsync("cas_same_source_duplicate_blocked_across_days", async () => ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 Main.
+L000155 |         { ⟦EOL⟧
+// 해설 L156: 비동기 완료를 기다립니다: await f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "same") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var source = Source(f.Root, "same"); / 지역 변수를 선언합니다: var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: source = Source
+L000156 |             var f = Fixture(); var source = Source(f.Root, "same"); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source); ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, "Config") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FixedTime.AddDays(1) / 지역 변수를 선언합니다: var nextDay = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(1)); / 변수의 초기값을 지정합니다: nextDay = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(1))
+L000157 |             var nextDay = new CReviewOffsetFile(Path.Combine(f.Root, "Config"), () => FixedTime.AddDays(1)); ⟦EOL⟧
+// 해설 L158: 비동기 완료를 기다립니다: await ThrowsAsync(() => nextDay.SaveNewIfUnchanged("QA", saved.FilePath, Rows(2, 2), source)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => nextDay.SaveNewIfUnchanged("QA", saved.FilePath, Rows(2, 2), source)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nextDay.SaveNewIfUnchanged("QA", saved.FilePath, Rows(2, 2), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(saved) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(saved)
+L000158 |             await ThrowsAsync(() => nextDay.SaveNewIfUnchanged("QA", saved.FilePath, Rows(2, 2), source)); True(ActiveCount(saved) == 1); ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000159 |         }); ⟦EOL⟧
+// 해설 L160: 비동기 완료를 기다립니다: await CheckAsync("cas_missing_source_does_not_create_revision", async () => { var f = Fixture(); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), Path.Combine(f.Root, "missing.csv"))); True(!Directory.Exist / 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), Path.Combine(f.Root, "missing.csv"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_missing_source_does_not_create_revision", async () => { var f = Fixture(); await ThrowsAsync(() => f.Store.SaveNewIfUncha
+L000160 |         await CheckAsync("cas_missing_source_does_not_create_revision", async () => { var f = Fixture(); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), Path.Combine(f.Root, "missing.csv"))); True(!Directory.Exists(f.Store.RootPath)); }); ⟦EOL⟧
+// 해설 L161: 비동기 완료를 기다립니다: await CheckAsync("cas_cancelled_token_has_no_files", async () => { var f = Fixture(); var source = Source(f.Root, "cancel"); using var c = new CancellationTokenSource(); c.Cancel(); await ThrowsAsync(() => f.Store.SaveNewIfUnchang / 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source, c.Token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_cancelled_token_has_no_files", async () => { var f = Fixture(); var source = Source(f.Root, "cancel"); using var c = new CancellationTokenSou
+L000161 |         await CheckAsync("cas_cancelled_token_has_no_files", async () => { var f = Fixture(); var source = Source(f.Root, "cancel"); using var c = new CancellationTokenSource(); c.Cancel(); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", "", Rows(1, 1), source, c.Token)); True(!Directory.Exists(f.Store.RootPath)); }); ⟦EOL⟧
+// 해설 L162: 비동기 완료를 기다립니다: await CheckAsync("cas_invalid_rows_never_remove_previous_revision", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, new / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_invalid_rows_never_remove_previous_revision", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath,…
+L000162 |         await CheckAsync("cas_invalid_rows_never_remove_previous_revision", async () => ⟦EOL⟧
+// 해설 L163: 구문 블록 경계입니다 · 소속 Main.
+L000163 |         { ⟦EOL⟧
+// 해설 L164: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(0, 0) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var first = await f.Store.SaveNew("QA", Rows(0, 0)); / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: first = await f.Store.SaveNew("QA", Rows(0, 0))
+L000164 |             var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); ⟦EOL⟧
+// 해설 L165: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, new[] { new ST_REVIEW_OFFSET_ROW(1, "A1", double.NaN, 0) }, Source(f.Root, "invalid"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, new[] { new ST_REVIEW_OFFSET_ROW(1, "A1", double.NaN, 0) }, Source(f.Root, "invalid"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", first.FilePath, new[] { new ST_REVIEW_OFFSET_ROW(1, "A1", double.NaN, 0) }, Source(f.Root, "invalid")) / 함수·델리게이트 또는 객
+L000165 |             await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, new[] { new ST_REVIEW_OFFSET_ROW(1, "A1", double.NaN, 0) }, Source(f.Root, "invalid"))); ⟦EOL⟧
+// 해설 L166: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Store.LoadLatest("QA")).FilePath == first.FilePath && ActiveCount(first) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)
+L000166 |             True((await f.Store.LoadLatest("QA")).FilePath == first.FilePath && ActiveCount(first) == 1); ⟦EOL⟧
+// 해설 L167: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000167 |         }); ⟦EOL⟧
+// 해설 L168: 비동기 완료를 기다립니다: await CheckAsync("cas_history_failure_removes_only_new_offset", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var directory = Path.GetDirectoryName(first.FilePath)!; File.WriteAllText(Path.C / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_history_failure_removes_only_new_offset", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var directory = Path.GetDirectoryName(first.FilePath)!; File.WriteAllText(Pa…
+L000168 |         await CheckAsync("cas_history_failure_removes_only_new_offset", async () => ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 Main.
+L000169 |         { ⟦EOL⟧
+// 해설 L170: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(first.FilePath) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var first = await f.Store.SaveNew("QA", Rows(0, 0)); / 지역 변수를 선언합니다: var directory = Path.GetDirectoryName(first.FilePath)!; / 변수의 초기값을 지정합니다: f = Fixture() / 변수의 초기값을 지정합니다: first = await f.Store.SaveNew("QA", Rows(0, 0)) /
+L000170 |             var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var directory = Path.GetDirectoryName(first.FilePath)!; ⟦EOL⟧
+// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(directory, "_apply"), "synthetic blocked directory") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory, "_apply")
+L000171 |             File.WriteAllText(Path.Combine(directory, "_apply"), "synthetic blocked directory"); ⟦EOL⟧
+// 해설 L172: 비동기 완료를 기다립니다: await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(1, 1), Source(f.Root, "history-error"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(1, 1), Source(f.Root, "history-error"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(1, 1), Source(f.Root, "history-error")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "history-error")
+L000172 |             await ThrowsAsync(() => f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(1, 1), Source(f.Root, "history-error"))); ⟦EOL⟧
+// 해설 L173: 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Store.LoadLatest("QA")).FilePath == first.FilePath && ActiveCount(first) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)
+L000173 |             True((await f.Store.LoadLatest("QA")).FilePath == first.FilePath && ActiveCount(first) == 1); ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!Directory.EnumerateFiles(directory, "*.tmp", SearchOption.AllDirectories).Any()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(directory, "*.tmp", SearchOption.AllDirectories).Any() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(directory, "*.tmp", SearchOption.AllDirectories)
+L000174 |             True(!Directory.EnumerateFiles(directory, "*.tmp", SearchOption.AllDirectories).Any()); ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000175 |         }); ⟦EOL⟧
+// 해설 L176: 비동기 완료를 기다립니다: await CheckAsync("cas_same_instance_concurrent_compare_allows_one_writer", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var s1 = Source(f.Root, "parallel1"); var s2 = Source(f.Root, "parall / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_same_instance_concurrent_compare_allows_one_writer", async () => { var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var s1 = Source(f.Root, "parallel1"); var s2 = Source(f.Root, "pa…
+L000176 |         await CheckAsync("cas_same_instance_concurrent_compare_allows_one_writer", async () => ⟦EOL⟧
+// 해설 L177: 구문 블록 경계입니다 · 소속 Main.
+L000177 |         { ⟦EOL⟧
+// 해설 L178: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(0, 0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "parallel1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "parallel2") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var first = await f.Store.SaveNew("QA", Rows(0, 0)); / 지역 변수를 선언합니다: var s1 = Source(f.Root, "parallel1"); / 지역 변수를 선언합니다: var s2 = Source(f.Root, "parallel2"); / 변수의 초기값을 지정합니다:
+L000178 |             var f = Fixture(); var first = await f.Store.SaveNew("QA", Rows(0, 0)); var s1 = Source(f.Root, "parallel1"); var s2 = Source(f.Root, "parallel2"); ⟦EOL⟧
+// 해설 L179: 비동기 완료를 기다립니다: await Task.WhenAll(new[] { s1, s2 }.Select((source, i) => Task.Run(async () => { try { await f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(i + 1, i + 1), source); return true; } catch (InvalidOperationException) { return f / 비동기 완료를 기다립니다: await f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(i + 1, i + 1), source) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(new[] { s1, s2 }.Select((source, i) => Task.Run(async () => { try { await f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(i + 1, i + 1), source);
+L000179 |             var outcomes = await Task.WhenAll(new[] { s1, s2 }.Select((source, i) => Task.Run(async () => { try { await f.Store.SaveNewIfUnchanged("QA", first.FilePath, Rows(i + 1, i + 1), source); return true; } catch (InvalidOperationException) { return false; } }))); ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(outcomes.Count(x => x) == 1 && ActiveCount(first) == 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: outcomes.Count(x => x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)
+L000180 |             True(outcomes.Count(x => x) == 1 && ActiveCount(first) == 2); ⟦EOL⟧
+// 해설 L181: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000181 |         }); ⟦EOL⟧
+// 해설 L182: 비동기 완료를 기다립니다: await CheckAsync("cas_returned_values_equal_persisted_fractional_um", async () => { var f = Fixture(); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.234567, -2.345678), Source(f.Root, "fractional")); var actual = a / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("cas_returned_values_equal_persisted_fractional_um", async () => { var f = Fixture(); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.234567, -2.345678), Source(f.Root, "fractional")); var actual…
+L000182 |         await CheckAsync("cas_returned_values_equal_persisted_fractional_um", async () => ⟦EOL⟧
+// 해설 L183: 구문 블록 경계입니다 · 소속 Main.
+L000183 |         { ⟦EOL⟧
+// 해설 L184: 비동기 완료를 기다립니다: await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.234567, -2.345678), Source(f.Root, "fractional")) / 비동기 완료를 기다립니다: await f.Store.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged("QA", "", Rows(1.234567, -2.345678), Source(f.Root, "fractional")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1.234567, -2.345678) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, "fractional") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest("QA") / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니
+L000184 |             var f = Fixture(); var saved = await f.Store.SaveNewIfUnchanged("QA", "", Rows(1.234567, -2.345678), Source(f.Root, "fractional")); var actual = await f.Store.LoadLatest("QA"); ⟦EOL⟧
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.Rows[0].ReviewOffsetX * 1000, 1.235) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.Rows[0].ReviewOffsetY * 1000, -2.346)
+L000185 |             Near(actual.Rows[0].ReviewOffsetX * 1000, 1.235); Near(actual.Rows[0].ReviewOffsetY * 1000, -2.346); ⟦EOL⟧
+// 해설 L186: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(saved.Rows[0].ReviewOffsetX, actual.Rows[0].ReviewOffsetX, 1e-12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(saved.Rows[0].ReviewOffsetY, actual.Rows[0].ReviewOffsetY, 1e-12)
+L000186 |             Near(saved.Rows[0].ReviewOffsetX, actual.Rows[0].ReviewOffsetX, 1e-12); Near(saved.Rows[0].ReviewOffsetY, actual.Rows[0].ReviewOffsetY, 1e-12); ⟦EOL⟧
+// 해설 L187: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000187 |         }); ⟦EOL⟧
+// 해설 L188: 비동기 완료를 기다립니다: await CheckAsync("legacy_save_still_creates_new_files_without_source", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1, 1)); var b = await f.Store.SaveNew("QA", Rows(2, 2)); True(a.FilePath != b.FilePat / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync("legacy_save_still_creates_new_files_without_source", async () => { var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1, 1)); var b = await f.Store.SaveNew("QA", Rows(2, 2)); True(a.FilePath != b.Fil…
+L000188 |         await CheckAsync("legacy_save_still_creates_new_files_without_source", async () => ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다 · 소속 Main.
+L000189 |         { ⟦EOL⟧
+// 해설 L190: 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(1, 1)) / 비동기 완료를 기다립니다: await f.Store.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(1, 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew("QA", Rows(2, 2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(a.FilePath != b.FilePath && ActiveCount(b) == 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(b) / 지역 변수를 선언합니다: var f = Fixture(); / 지역 변수를 선언합니다: var a
+L000190 |             var f = Fixture(); var a = await f.Store.SaveNew("QA", Rows(1, 1)); var b = await f.Store.SaveNew("QA", Rows(2, 2)); True(a.FilePath != b.FilePath && ActiveCount(b) == 2); ⟦EOL⟧
+// 해설 L191: 비동기 완료를 기다립니다: await f.Store.RollbackLatest("QA", b.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.RollbackLatest("QA", b.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(rolled.Current.FilePath == a.FilePath && File.Exists(rolled.ArchivedFilePath)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(rolled.ArchivedFilePath) / 지역 변수를 선언합니다: var rolled = await f.Store.RollbackLatest("QA", b.FilePath); / 변수의 초기값을 지정합니다: rolled = await f.Store.RollbackLatest("QA", b.FilePath)
+L000191 |             var rolled = await f.Store.RollbackLatest("QA", b.FilePath); True(rolled.Current.FilePath == a.FilePath && File.Exists(rolled.ArchivedFilePath)); ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000192 |         }); ⟦EOL⟧
+L000193 |  ⟦EOL⟧
+// 해설 L194: 비동기 완료를 기다립니다: await RunHardeningCases() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunHardeningCases()
+L000194 |         await RunHardeningCases(); ⟦EOL⟧
+// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(AppContext.BaseDirectory, "bridge-writer-results.json") / 조건에 따라 결과식을 선택합니다: args.Length == 2 && args[0] == "--report" ? args[1] : Path.Combine(AppContext.BaseDirectory, "bridge-writer-results.json") / 지역 변수를 선언합니다: var output = args.Length == 2 && args[0] == "--report" ? args[1] : Path.Combine(AppContext.BaseDirectory, "bridge-writer-results.json"); / 변수의 초기값을 지정합니다: output = args.Length == 2 && args[0] == "--report" ? args[1] : Path.Combine(AppContext.BaseDirectory, "bridge-writer-results.json
+L000195 |         var output = args.Length == 2 && args[0] == "--report" ? args[1] : Path.Combine(AppContext.BaseDirectory, "bridge-writer-results.json"); ⟦EOL⟧
+// 해설 L196: 지역 변수를 선언합니다: var result = new { schemaVersion = "a3-manual-inspection-bridge-writer-tests/1", passed = Failed == 0, count = Results.Count, failed = Failed, tests = Results, optionalSourcePlan = OptionalSourcePlan, scope = "New production coord / 변수의 초기값을 지정합니다: result = new { schemaVersion = "a3-manual-inspection-bridge-writer-tests/1", passed = Failed == 0, count = Results.Count, failed = Failed, tests = Results, optionalSourcePlan = OptionalSourcePlan, scope = "New production coordinat
+L000196 |         var result = new { schemaVersion = "a3-manual-inspection-bridge-writer-tests/1", passed = Failed == 0, count = Results.Count, failed = Failed, tests = Results, optionalSourcePlan = OptionalSourcePlan, ⟦EOL⟧
+// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Main(string[])
+L000197 |             scope = "New production coordinate bridge, original pure planner/axis transform, production offset writer and CSV parser. Source-derived fixture contracts/static Vision conversion only. Synthetic temporary CSVs; no device, WPF, SDK or scripts." }; ⟦EOL⟧
+// 해설 L198: 값을 대상에 대입합니다: WriteIndented = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(output))!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(Path.GetFullPath(output)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(output) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(output, JsonSerializer.Serialize(result, new JsonSerializerOptions { WriteIndented = true }) + Environment.NewLine) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(result, new JsonSerializerOptions { WriteIndented =
+L000198 |         Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(output))!); File.WriteAllText(output, JsonSerializer.Serialize(result, new JsonSerializerOptions { WriteIndented = true }) + Environment.NewLine); ⟦EOL⟧
+// 해설 L199: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Bridge/writer tests: {Results.Count - Failed}/{Results.Count} passed. Report: {output}") / 조건에 따라 결과식을 선택합니다: Failed == 0 ? 0 : 1 / 호출자에게 값 또는 제어를 반환합니다: return Failed == 0 ? 0 : 1;
+L000199 |         Console.WriteLine($"Bridge/writer tests: {Results.Count - Failed}/{Results.Count} passed. Report: {output}"); return Failed == 0 ? 0 : 1; ⟦EOL⟧
+// 해설 L200: 구문 블록 경계입니다 · 소속 Main.
+L000200 |     } ⟦EOL⟧
+L000201 |  ⟦EOL⟧
+// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.OrdinalIgnoreCase) { ["H01_SCANNER_X_FLIP"] = (flags & 1) != 0 ? "ON" : "OFF", ["H01_SCANNER_Y_FLIP"] = (flags & 2) != 0 ? "ON" : "OFF", ["H01_SCANNER_XY_FLIP"] = (flags & 4) != 0 ? "ON" : "OFF", ["STA…
+L000202 |     private static Dictionary<string, string> Parameters(int flags = 0, int direction = -1) => new(StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L203: 값을 대상에 대입합니다: ["H01_SCANNER_X_FLIP"] = (flags & 1) != 0 ? "ON" : "OFF" / 값을 대상에 대입합니다: ["H01_SCANNER_Y_FLIP"] = (flags & 2) != 0 ? "ON" : "OFF" / 값을 대상에 대입합니다: ["H01_SCANNER_XY_FLIP"] = (flags & 4) != 0 ? "ON" : "OFF" / 값을 대상에 대입합니다: ["STAGE_SCAN_DIRECTION_Y"] = direction.ToString(CultureInfo.InvariantCulture) / 값을 대상에 대입합니다: ["H01_SCAN_FIELD_WIDTH_X"] = "110" / 값을 대상에 대입합니다: ["REVIEW_OFFSET_SCALE"] = "100" / 함수·델리게이트 또는 객체 생성자를 호출합니다: direction.ToString(CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: (flags & 1) != 0 ? "ON" : "OFF
+L000203 |     { ["H01_SCANNER_X_FLIP"] = (flags & 1) != 0 ? "ON" : "OFF", ["H01_SCANNER_Y_FLIP"] = (flags & 2) != 0 ? "ON" : "OFF", ["H01_SCANNER_XY_FLIP"] = (flags & 4) != 0 ? "ON" : "OFF", ["STAGE_SCAN_DIRECTION_Y"] = direction.ToString(CultureInfo.InvariantCulture), ["H01_SCAN_FIELD_WIDTH_X"] = "110", ["REVIEW_OFFSET_SCALE"] = "100" }; ⟦EOL⟧
+// 해설 L204: 값을 대상에 대입합니다: (x, y) = (y, x) / 값을 대상에 대입합니다: x = -x / 값을 대상에 대입합니다: y = -y / 조건에 따라 분기합니다: if ((flags & 4) != 0) / 조건에 따라 분기합니다: if ((flags & 1) != 0) / 조건에 따라 분기합니다: if ((flags & 2) != 0) / 호출자에게 값 또는 제어를 반환합니다: return (x, y);
+L000204 |     private static (double X, double Y) Flip(double x, double y, int flags) { if ((flags & 4) != 0) (x, y) = (y, x); if ((flags & 1) != 0) x = -x; if ((flags & 2) != 0) y = -y; return (x, y); } ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Trim()
+L000205 |     private static bool IsOn(IReadOnlyDictionary<string, string> values, string key) => values.TryGetValue(key, out var text) && text.Trim().ToUpperInvariant() is "ON" or "TRUE" or "1" or "YES"; ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, "CELL1_A1", 1, 1, 1, 0, 0, 1, 1, 0, 0, gx, gy, 0, 0, 0, 0, 0, 0, 0, 0, reviewX, reviewY, 0, 0, 0, 0, ox, oy, 0)
+L000206 |     private static ST_HEAD_SHOT_POINT Shot(double gx, double gy, double ox, double oy, double reviewX = 0, double reviewY = 0) => new(1, "CELL1_A1", 1, 1, 1, 0, 0, 1, 1, 0, 0, gx, gy, 0, 0, 0, 0, 0, 0, 0, 0, reviewX, reviewY, 0, 0, 0, 0, ox, oy, 0); ⟦EOL⟧
+// 해설 L207: 값을 대상에 대입합니다: IsDesignCoordinate = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, "A1", xUm / 1000, yUm / 1000) { IsDesignCoordinate = true }
+L000207 |     private static ST_REVIEW_OFFSET_ROW[] Rows(double xUm, double yUm) => [new(1, "A1", xUm / 1000, yUm / 1000) { IsDesignCoordinate = true }]; ⟦EOL⟧
+// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(WorkRoot, Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(root) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(Path.Combine(root, "Config"), () => FixedTime) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root, "Config") / 지역 변수를 선언합니다: var root = Path.Combine(WorkRoot, Guid.NewGuid().ToString("N")); / 호출자에게 값 또는 제어를 반환합니다: return (root, new(Path.Combine(root, "Config"), () =>
+L000208 |     private static (string Root, CReviewOffsetFile Store) Fixture() { var root = Path.Combine(WorkRoot, Guid.NewGuid().ToString("N")); Directory.CreateDirectory(root); return (root, new(Path.Combine(root, "Config"), () => FixedTime)); } ⟦EOL⟧
+// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root, "Data", name + ".csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(file)!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(file) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(file, "Synthetic QA source,not equipment data\n1,2\n") / 지역 변수를 선언합니다: var file = Path.Combine(root, "Data", name + ".csv"); / 호출자에게 값 또는 제어를 반환합니다: return file; / 변수의 초기값을 지정합니다: file = Path.Combine(root, "Data", name + ".csv")
+L000209 |     private static string Source(string root, string name) { var file = Path.Combine(root, "Data", name + ".csv"); Directory.CreateDirectory(Path.GetDirectoryName(file)!); File.WriteAllText(file, "Synthetic QA source,not equipment data\n1,2\n"); return file; } ⟦EOL⟧
+// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(Path.GetDirectoryName(file.FilePath)!, "*_reviewoffset.csv", SearchOption.TopDirectoryOnly).Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(Path.GetDirectoryName(file.FilePath)!, "*_reviewoffset.csv", SearchOption.TopDirectoryOnly) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(file.FilePath)
+L000210 |     private static int ActiveCount(ST_REVIEW_OFFSET_FILE_DATA file) => Directory.EnumerateFiles(Path.GetDirectoryName(file.FilePath)!, "*_reviewoffset.csv", SearchOption.TopDirectoryOnly).Count(); ⟦EOL⟧
+// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(actual) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(actual - expected) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Expected {expected:R}, actual {actual:R}") / 조건에 따라 분기합니다: if (!double.IsFinite(actual) || Math.Abs(actual - expected) > tolerance) / 예외를 발생/전달합니다: throw new InvalidOperationException($"Expected {expected:R}, actual {actual:R}");
+L000211 |     private static void Near(double actual, double expected, double tolerance = 1e-8) { if (!double.IsFinite(actual) || Math.Abs(actual - expected) > tolerance) throw new InvalidOperationException($"Expected {expected:R}, actual {actual:R}"); } ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Assertion failed") / 조건에 따라 분기합니다: if (!condition) / 예외를 발생/전달합니다: throw new InvalidOperationException("Assertion failed");
+L000212 |     private static void True(bool condition) { if (!condition) throw new InvalidOperationException("Assertion failed"); } ⟦EOL⟧
+// 해설 L213: 값을 대상에 대입합니다: failed = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Expected rejection") / 지정 예외를 처리합니다: catch  / 조건에 따라 분기합니다: if (!failed) / 지역 변수를 선언합니다: var failed = false; / 예외를 발생/전달합니다: throw new InvalidOperationException("Expected rejection"); / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: failed = false
+L000213 |     private static void Throws(Action action) { var failed = false; try { action(); } catch { failed = true; } if (!failed) throw new InvalidOperationException("Expected rejection"); } ⟦EOL⟧
+// 해설 L214: 값을 대상에 대입합니다: failed = true / 비동기 완료를 기다립니다: await action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Expected rejection") / 지정 예외를 처리합니다: catch  / 조건에 따라 분기합니다: if (!failed) / 지역 변수를 선언합니다: var failed = false; / 예외를 발생/전달합니다: throw new InvalidOperationException("Expected rejection"); / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: failed = false
+L000214 |     private static async Task ThrowsAsync(Func<Task> action) { var failed = false; try { await action(); } catch { failed = true; } if (!failed) throw new InvalidOperationException("Expected rejection"); } ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(name, () => { body(); return Task.CompletedTask; }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: body() / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
+L000215 |     private static Task Check(string name, Action body) => CheckAsync(name, () => { body(); return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L216: 비동기 완료를 기다립니다: await body() / 함수·델리게이트 또는 객체 생성자를 호출합니다: body() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Results.Add(new { name, passed = true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine("PASS " + name) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Results.Add(new { name, passed = false, error = e.ToString() }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine("FAIL " + name + ": " + e.Message) / 지정 예외를 처리합니다: catch (Exception e) / 예외 처리 범위입니다: try
+L000216 |     private static async Task CheckAsync(string name, Func<Task> body) { try { await body(); Results.Add(new { name, passed = true }); Console.WriteLine("PASS " + name); } catch (Exception e) { Failed++; Results.Add(new { name, passed = false, error = e.ToString() }); Console.WriteLine("FAIL " + name + ": " + e.Message); } } ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다.
+L000217 | } ⟦EOL⟧

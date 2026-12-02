@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs">Git 원본</a></p><h1>Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs">Git 원본</a></p><h1>Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>0219666f9053b907d96d7e0aa7d0c6c1be3a73d4</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
 <tr><td>원본 SHA256</td><td>4d63ccb44f16c33e57672fa63f88dd46a9ab26a9a27f490d41048f26bec8e712</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>22,116 bytes / 443 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
@@ -107,42 +107,42 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L17">FieldDeclaration <code>_timer</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L17-L17">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L17-L17">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>DispatcherTimer Drilling.UI.Popup.CMelsecStageSimulationDialog._timer</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
 <tr><td>반환/값 타입</td><td>DispatcherTimer</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">PropertyDeclaration <code>Panel</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Popup.CMelsecStageSimulationPanel Drilling.UI.Popup.CMelsecStageSimulationDialog.Panel</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">GetAccessorDeclaration <code>get_Panel</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Popup.CMelsecStageSimulationPanel Drilling.UI.Popup.CMelsecStageSimulationDialog.Panel.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">ConstructorDeclaration <code>.ctor</code> · L20–42</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L20-L42">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:20–42</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L20-L42">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:20–42</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Popup.CMelsecStageSimulationDialog.CMelsecStageSimulationDialog(Drilling.Common.Interface.CInterfaceManager, System.Func&lt;System.Threading.CancellationToken, System.Threading.Tasks.Task&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION?&gt;&gt;?)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -151,7 +151,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L3323-L3326">Drilling.UI/CRootView.cs:3323–3326</a></td><td>new CMelsecStageSimulationDialog</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3379-L3382">Drilling.UI/CRootView.cs:3379–3382</a></td><td>new CMelsecStageSimulationDialog</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -188,12 +188,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L45">MethodDeclaration <code>RefreshSnapshot</code> · L45–45</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationDialog.RefreshSnapshot(object?, System.EventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -211,12 +211,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L46">MethodDeclaration <code>CloseClicked</code> · L46–46</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L46-L46">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:46–46</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L46-L46">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:46–46</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationDialog.CloseClicked(object, RoutedEventArgs)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -234,12 +234,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L51">FieldDeclaration <code>_map</code> · L51–51</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L51-L51">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:51–51</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L51-L51">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:51–51</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Interface.ST_MELSEC_MAP_DATA&gt; Drilling.UI.Popup.CMelsecStageSimulationPanel._map</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Interface.ST_MELSEC_MAP_DATA&gt;</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -248,12 +248,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L52">FieldDeclaration <code>_connectionText</code> · L52–52</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L52-L52">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:52–52</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L52-L52">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:52–52</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel._connectionText</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -262,12 +262,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L53">FieldDeclaration <code>_lastCanChangeReplies</code> · L53–53</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastCanChangeReplies</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -276,12 +276,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L53">FieldDeclaration <code>_lastAutomaticReplies</code> · L53–53</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastAutomaticReplies</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -290,22 +290,22 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L53">FieldDeclaration <code>_lastCanSetZeroSegments</code> · L53–53</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastCanSetZeroSegments</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L54">FieldDeclaration <code>_zeroSegmentInput</code> · L54–54</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel._zeroSegmentInput</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -314,12 +314,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L54">FieldDeclaration <code>_lastZeroSegmentState</code> · L54–54</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel._lastZeroSegmentState</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -328,52 +328,52 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L55">FieldDeclaration <code>_setZeroSegments</code> · L55–55</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L55-L55">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:55–55</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L55-L55">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:55–55</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand? Drilling.UI.Popup.CMelsecStageSimulationPanel._setZeroSegments</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand?</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L56">FieldDeclaration <code>_seedMeasurements</code> · L56–56</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L56-L56">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:56–56</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L56-L56">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:56–56</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand? Drilling.UI.Popup.CMelsecStageSimulationPanel._seedMeasurements</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand?</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L57">FieldDeclaration <code>_seeding</code> · L57–57</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel._seeding</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L57">FieldDeclaration <code>_lastCanSeed</code> · L57–57</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastCanSeed</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L58">FieldDeclaration <code>_measurementStatus</code> · L58–58</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L58-L58">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:58–58</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L58-L58">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:58–58</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel._measurementStatus</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -382,22 +382,22 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L59">PropertyDeclaration <code>MeasurementStatus</code> · L59–59</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L59-L59">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:59–59</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L59-L59">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:59–59</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel.MeasurementStatus</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L60">PropertyDeclaration <code>CanSeedMeasurements</code> · L60–61</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L60-L61">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:60–61</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L60-L61">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:60–61</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel.CanSeedMeasurements</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
@@ -414,12 +414,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L62">PropertyDeclaration <code>SeedMeasurementsCommand</code> · L62–87</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L62-L87">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:62–87</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L62-L87">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:62–87</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationPanel.SeedMeasurementsCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
@@ -442,7 +442,7 @@
 <tr><td>82</td><td>new</td><td>resolved</td><td>System.ComponentModel.PropertyChangedEventArgs.PropertyChangedEventArgs(string?)</td></tr>
 <tr><td>82</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
 <tr><td>83</td><td>Refresh</td><td>resolved</td><td>void Drilling.UI.Popup.CMelsecStageSimulationPanel.Refresh() · Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:143</td></tr>
-<tr><td>85</td><td>CRecipeConfirmDialog.ShowWarning</td><td>resolved</td><td>void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110</td></tr>
+<tr><td>85</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>86</td><td>.NotifyCanExecuteChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -517,32 +517,32 @@
  N1 --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L89">PropertyDeclaration <code>ZeroSegmentInput</code> · L89–99</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L89-L99">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:89–99</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L89-L99">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:89–99</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentInput</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L91">GetAccessorDeclaration <code>get_ZeroSegmentInput</code> · L91–91</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L91-L91">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:91–91</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L91-L91">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:91–91</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentInput.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L92">SetAccessorDeclaration <code>set_ZeroSegmentInput</code> · L92–98</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L92-L98">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:92–98</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L92-L98">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:92–98</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentInput.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -571,12 +571,12 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L101">PropertyDeclaration <code>ZeroSegmentState</code> · L101–101</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L101-L101">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:101–101</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L101-L101">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:101–101</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentState</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -585,12 +585,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L102">PropertyDeclaration <code>CanSetZeroSegments</code> · L102–102</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L102-L102">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:102–102</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L102-L102">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:102–102</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel.CanSetZeroSegments</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
@@ -605,12 +605,12 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L103">PropertyDeclaration <code>SetZeroSegmentsCommand</code> · L103–115</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L103-L115">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:103–115</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L103-L115">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:103–115</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationPanel.SetZeroSegmentsCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
@@ -619,7 +619,7 @@
 <tr><td>107</td><td>int.TryParse</td><td>resolved</td><td>bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int)</td></tr>
 <tr><td>108</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
 <tr><td>109</td><td>interfaces.StageReviewSequences.SetSimulatedZeroLineCompletedSegments</td><td>resolved</td><td>void Drilling.Common.Station.CStageReviewSequences.SetSimulatedZeroLineCompletedSegments(int) · Drilling.Common/Station/CStageReviewSequences.cs:36</td></tr>
-<tr><td>113</td><td>CRecipeConfirmDialog.ShowWarning</td><td>resolved</td><td>void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110</td></tr>
+<tr><td>113</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -645,82 +645,82 @@
  N0 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L117">EventFieldDeclaration <code>PropertyChanged</code> · L117–117</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L117-L117">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:117–117</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L117-L117">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:117–117</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CMelsecStageSimulationPanel.PropertyChanged</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
 <tr><td>반환/값 타입</td><td>System.ComponentModel.PropertyChangedEventHandler?</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L118">PropertyDeclaration <code>Rows</code> · L118–118</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.ObjectModel.ObservableCollection&lt;Drilling.UI.Popup.CMelsecStageSimulationRow&gt; Drilling.UI.Popup.CMelsecStageSimulationPanel.Rows</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>System.Collections.ObjectModel.ObservableCollection&lt;Drilling.UI.Popup.CMelsecStageSimulationRow&gt;</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L118">GetAccessorDeclaration <code>get_Rows</code> · L118–118</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.ObjectModel.ObservableCollection&lt;Drilling.UI.Popup.CMelsecStageSimulationRow&gt; Drilling.UI.Popup.CMelsecStageSimulationPanel.Rows.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>System.Collections.ObjectModel.ObservableCollection&lt;Drilling.UI.Popup.CMelsecStageSimulationRow&gt;</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L119">PropertyDeclaration <code>ConnectionText</code> · L119–119</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L119-L119">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:119–119</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L119-L119">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:119–119</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationPanel.ConnectionText</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L120">PropertyDeclaration <code>CanChangeAutomaticReplies</code> · L120–120</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L120-L120">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:120–120</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L120-L120">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:120–120</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel.CanChangeAutomaticReplies</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L122">PropertyDeclaration <code>AutomaticReplies</code> · L122–141</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L122-L141">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:122–141</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L122-L141">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:122–141</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel.AutomaticReplies</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L124">GetAccessorDeclaration <code>get_AutomaticReplies</code> · L124–124</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L124-L124">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:124–124</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L124-L124">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:124–124</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationPanel.AutomaticReplies.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L125">SetAccessorDeclaration <code>set_AutomaticReplies</code> · L125–140</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L125-L140">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:125–140</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L125-L140">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:125–140</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationPanel.AutomaticReplies.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -729,7 +729,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>135</td><td>CRecipeConfirmDialog.ShowWarning</td><td>resolved</td><td>void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110</td></tr>
+<tr><td>135</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>139</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.ComponentModel.PropertyChangedEventHandler.Invoke(object?, System.ComponentModel.PropertyChangedEventArgs)</td></tr>
 <tr><td>139</td><td>new</td><td>resolved</td><td>System.ComponentModel.PropertyChangedEventArgs.PropertyChangedEventArgs(string?)</td></tr>
 <tr><td>139</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
@@ -758,19 +758,19 @@
  N1 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L143">MethodDeclaration <code>Refresh</code> · L143–218</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L143-L218">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:143–218</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L143-L218">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:143–218</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationPanel.Refresh()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L33-L33">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:33–33</a></td><td>Panel.Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L41-L41">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:41–41</a></td><td>Panel.Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45</a></td><td>Panel.Refresh</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L83-L83">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:83–83</a></td><td>Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L33-L33">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:33–33</a></td><td>Panel.Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L41-L41">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:41–41</a></td><td>Panel.Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45</a></td><td>Panel.Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L83-L83">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:83–83</a></td><td>Refresh</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -984,12 +984,12 @@
  M --&gt;|포함| N17</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L220">MethodDeclaration <code>ScenarioOrder</code> · L220–234</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L220-L234">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:220–234</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L220-L234">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:220–234</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Popup.CMelsecStageSimulationPanel.ScenarioOrder(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
 <tr><td>반환/값 타입</td><td>int</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -997,7 +997,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159</a></td><td>ScenarioOrder</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159</a></td><td>ScenarioOrder</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1015,12 +1015,12 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L235">MethodDeclaration <code>SignalOrder</code> · L235–235</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L235-L235">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:235–235</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L235-L235">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:235–235</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Popup.CMelsecStageSimulationPanel.SignalOrder(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
 <tr><td>반환/값 타입</td><td>int</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -1028,7 +1028,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159</a></td><td>SignalOrder</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159</a></td><td>SignalOrder</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1050,22 +1050,22 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L240">FieldDeclaration <code>_canSet</code> · L240–240</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L240-L240">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:240–240</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L240-L240">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:240–240</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow._canSet</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L241">FieldDeclaration <code>_currentValue</code> · L241–241</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L241-L241">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:241–241</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L241-L241">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:241–241</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow._currentValue</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -1074,32 +1074,32 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L242">FieldDeclaration <code>_inputValue</code> · L242–242</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L242-L242">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:242–242</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L242-L242">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:242–242</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow._inputValue</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L243">FieldDeclaration <code>_readScale</code> · L243–243</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L243-L243">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:243–243</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L243-L243">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:243–243</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Popup.CMelsecStageSimulationRow._readScale</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
 <tr><td>반환/값 타입</td><td>double</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L244">FieldDeclaration <code>_stateBrush</code> · L244–244</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L244-L244">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:244–244</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L244-L244">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:244–244</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Brush Drilling.UI.Popup.CMelsecStageSimulationRow._stateBrush</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>Brush</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -1108,262 +1108,262 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L245">EventFieldDeclaration <code>PropertyChanged</code> · L245–245</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L245-L245">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:245–245</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L245-L245">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:245–245</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CMelsecStageSimulationRow.PropertyChanged</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
 <tr><td>반환/값 타입</td><td>System.ComponentModel.PropertyChangedEventHandler?</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L246">PropertyDeclaration <code>Id</code> · L246–246</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Id</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L246">GetAccessorDeclaration <code>get_Id</code> · L246–246</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Id.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L247">PropertyDeclaration <code>DeviceNo</code> · L247–247</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Popup.CMelsecStageSimulationRow.DeviceNo</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>int</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L247">GetAccessorDeclaration <code>get_DeviceNo</code> · L247–247</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.UI.Popup.CMelsecStageSimulationRow.DeviceNo.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>int</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L248">PropertyDeclaration <code>Scenario</code> · L248–248</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Scenario</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L248">GetAccessorDeclaration <code>get_Scenario</code> · L248–248</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Scenario.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L249">PropertyDeclaration <code>Name</code> · L249–249</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Name</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L249">GetAccessorDeclaration <code>get_Name</code> · L249–249</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Name.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L250">PropertyDeclaration <code>Address</code> · L250–250</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Address</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L250">GetAccessorDeclaration <code>get_Address</code> · L250–250</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Address.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L251">PropertyDeclaration <code>Description</code> · L251–251</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Description</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L251">GetAccessorDeclaration <code>get_Description</code> · L251–251</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.Description.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L252">PropertyDeclaration <code>CurrentValue</code> · L252–252</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L252-L252">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:252–252</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L252-L252">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:252–252</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.CurrentValue</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L253">PropertyDeclaration <code>StateBrush</code> · L253–253</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L253-L253">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:253–253</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L253-L253">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:253–253</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Brush Drilling.UI.Popup.CMelsecStageSimulationRow.StateBrush</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Brush</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L254">PropertyDeclaration <code>CanSet</code> · L254–254</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L254-L254">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:254–254</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L254-L254">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:254–254</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.CanSet</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L255">PropertyDeclaration <code>IsNumeric</code> · L255–255</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsNumeric</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L255">GetAccessorDeclaration <code>get_IsNumeric</code> · L255–255</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsNumeric.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L256">PropertyDeclaration <code>IsText</code> · L256–256</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsText</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L256">GetAccessorDeclaration <code>get_IsText</code> · L256–256</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsText.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L257">PropertyDeclaration <code>HasValueInput</code> · L257–257</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L257-L257">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:257–257</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L257-L257">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:257–257</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.HasValueInput</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L258">PropertyDeclaration <code>IsCount</code> · L258–258</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsCount</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L258">GetAccessorDeclaration <code>get_IsCount</code> · L258–258</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsCount.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L259">PropertyDeclaration <code>IsMeasurement</code> · L259–259</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsMeasurement</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L259">GetAccessorDeclaration <code>get_IsMeasurement</code> · L259–259</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsMeasurement.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L260">PropertyDeclaration <code>InputHint</code> · L260–260</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L260-L260">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:260–260</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L260-L260">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:260–260</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.InputHint</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -1373,52 +1373,52 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L261">PropertyDeclaration <code>IsAlignBusyWord</code> · L261–261</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsAlignBusyWord</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L261">GetAccessorDeclaration <code>get_IsAlignBusyWord</code> · L261–261</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsAlignBusyWord.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>bool</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L263">PropertyDeclaration <code>InputValue</code> · L263–273</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L263-L273">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:263–273</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L263-L273">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:263–273</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.InputValue</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L265">GetAccessorDeclaration <code>get_InputValue</code> · L265–265</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L265-L265">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:265–265</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L265-L265">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:265–265</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.UI.Popup.CMelsecStageSimulationRow.InputValue.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>string</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L266">SetAccessorDeclaration <code>set_InputValue</code> · L266–272</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L266-L272">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:266–272</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L266-L272">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:266–272</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationRow.InputValue.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -1443,72 +1443,72 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L275">PropertyDeclaration <code>SetOnCommand</code> · L275–275</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOnCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L275">GetAccessorDeclaration <code>get_SetOnCommand</code> · L275–275</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOnCommand.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L276">PropertyDeclaration <code>SetOffCommand</code> · L276–276</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOffCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L276">GetAccessorDeclaration <code>get_SetOffCommand</code> · L276–276</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOffCommand.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L277">PropertyDeclaration <code>SetValueCommand</code> · L277–277</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetValueCommand</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L277">GetAccessorDeclaration <code>get_SetValueCommand</code> · L277–277</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetValueCommand.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
 <tr><td>반환/값 타입</td><td>Drilling.UI.Menu.CButtonCommand</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L279">ConstructorDeclaration <code>.ctor</code> · L279–376</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L279-L376">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:279–376</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L279-L376">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:279–376</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Popup.CMelsecStageSimulationRow.CMelsecStageSimulationRow(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, System.Action&lt;int&gt;, System.Action&lt;string&gt;?, System.Action&lt;double&gt;?, System.Action&lt;string&gt;?)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -1520,7 +1520,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L165-L178">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:165–178</a></td><td>new</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L165-L178">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:165–178</a></td><td>new</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1537,7 +1537,7 @@
 <tr><td>320</td><td>CMelsec.IsStageGlassDataSimulationValue</td><td>resolved</td><td>bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) · Drilling.Common/Interface/Melsec/CMelsec.cs:3060</td></tr>
 <tr><td>321</td><td>CMelsec.IsStageAlignSimulationSignal</td><td>resolved</td><td>bool Drilling.Common.Interface.CMelsec.IsStageAlignSimulationSignal(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) · Drilling.Common/Interface/Melsec/CMelsec.cs:3165</td></tr>
 <tr><td>322</td><td>CMelsec.IsStageGlassDataSimulationValue</td><td>resolved</td><td>bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) · Drilling.Common/Interface/Melsec/CMelsec.cs:3060</td></tr>
-<tr><td>325</td><td>CRecipeConfirmDialog.ShowWarning</td><td>resolved</td><td>void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110</td></tr>
+<tr><td>325</td><td>CRecipeConfirmDialog.ShowWarning</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>340</td><td>new</td><td>resolved</td><td>Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action&lt;object?&gt;, System.Predicate&lt;object?&gt;?) · Drilling.UI/Menu/CButtonCommand.cs:9</td></tr>
 <tr><td>340</td><td>Set</td><td>resolved</td><td>void Set(int) · Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:326</td></tr>
 <tr><td>341</td><td>new</td><td>resolved</td><td>Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action&lt;object?&gt;, System.Predicate&lt;object?&gt;?) · Drilling.UI/Menu/CButtonCommand.cs:9</td></tr>
@@ -1678,12 +1678,12 @@
  M --&gt;|포함| N13</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L326">LocalFunctionStatement <code>Set</code> · L326–338</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L326-L338">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:326–338</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L326-L338">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:326–338</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Set(int)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -1691,9 +1691,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L340-L340">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:340–340</a></td><td>Set</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L341-L341">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:341–341</a></td><td>Set</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L374-L374">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:374–374</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L340-L340">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:340–340</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L341-L341">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:341–341</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L374-L374">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:374–374</a></td><td>Set</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1720,12 +1720,12 @@
  N1 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L378">MethodDeclaration <code>Refresh</code> · L378–439</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L378-L439">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:378–439</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L378-L439">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:378–439</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationRow.Refresh(Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE?, bool)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -1734,7 +1734,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L198-L198">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:198–198</a></td><td>row.Refresh</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L198-L198">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:198–198</a></td><td>row.Refresh</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1842,12 +1842,12 @@
  M --&gt;|포함| N10</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L441">MethodDeclaration <code>Changed</code> · L441–441</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L441-L441">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:441–441</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L441-L441">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:441–441</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Popup.CMelsecStageSimulationRow.Changed(string?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
-<tr><td>소속 타입</td><td>NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration</td></tr>
 </tbody></table>
 <p>입력 계약:</p>
 <table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
@@ -1855,10 +1855,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L271-L271">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:271–271</a></td><td>Changed</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L383-L383">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:383–383</a></td><td>Changed</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L431-L431">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:431–431</a></td><td>Changed</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L437-L437">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:437–437</a></td><td>Changed</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L271-L271">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:271–271</a></td><td>Changed</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L383-L383">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:383–383</a></td><td>Changed</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L431-L431">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:431–431</a></td><td>Changed</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L437-L437">Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:437–437</a></td><td>Changed</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>

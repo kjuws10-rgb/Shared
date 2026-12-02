@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 9bb8fc8be490c371c1a9ac95f52c4de752d58cd48c9f7f903d197b3e0186e595 |
 | 파일 분류 | code |
 | 원본 크기/행 | 16,349 bytes / 479 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -99,14 +99,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `DefaultModelOption` · L14–14
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L14-L14)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CCellPlacementWizardDialog.DefaultModelOption |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -120,14 +120,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastAppliedResult` · L15–15
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L15-L15)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT? Drilling.UI.Popup.CCellPlacementWizardDialog._lastAppliedResult |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -135,14 +135,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_maxCellCount` · L16–16
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L16-L16)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CCellPlacementWizardDialog._maxCellCount |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -150,14 +150,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_modelTypeCount` · L17–17
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L17-L17)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CCellPlacementWizardDialog._modelTypeCount |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -165,14 +165,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_glassSizeX` · L18–18
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L18-L18)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Popup.CCellPlacementWizardDialog._glassSizeX |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -180,14 +180,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_glassSizeY` · L19–19
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L19-L19)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Popup.CCellPlacementWizardDialog._glassSizeY |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -195,14 +195,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_akMarginX` · L20–20
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L20-L20)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Popup.CCellPlacementWizardDialog._akMarginX |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -210,14 +210,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_akMarginY` · L21–21
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L21-L21)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Popup.CCellPlacementWizardDialog._akMarginY |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -225,14 +225,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_defaultModelOptions` · L22–22
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L22-L22)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string[] Drilling.UI.Popup.CCellPlacementWizardDialog._defaultModelOptions |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string[] |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -240,14 +240,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_overrideModelOptions` · L23–23
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L23-L23)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string[] Drilling.UI.Popup.CCellPlacementWizardDialog._overrideModelOptions |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string[] |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -255,14 +255,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isInitialized` · L24–24
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L24-L24)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CCellPlacementWizardDialog._isInitialized |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -270,14 +270,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_modelApplySequence` · L25–25
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L25-L25)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CCellPlacementWizardDialog._modelApplySequence |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -285,14 +285,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L27–72
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:27–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L27-L72)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:27–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L27-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CCellPlacementWizardDialog.CCellPlacementWizardDialog(Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_CONTEXT) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -304,7 +304,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CRecipeView.xaml.cs:318–321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CRecipeView.xaml.cs#L318-L321) | new CCellPlacementWizardDialog | False |
+| [Drilling.UI/Views/CRecipeView.xaml.cs:318–321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CRecipeView.xaml.cs#L318-L321) | new CCellPlacementWizardDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -397,14 +397,14 @@ flowchart TD
 
 ### PropertyDeclaration `RowModelRows` · L74–74
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L74-L74)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> Drilling.UI.Popup.CCellPlacementWizardDialog.RowModelRows |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -412,14 +412,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RowModelRows` · L74–74
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L74-L74)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> Drilling.UI.Popup.CCellPlacementWizardDialog.RowModelRows.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -427,14 +427,14 @@ flowchart TD
 
 ### PropertyDeclaration `ColumnModelRows` · L75–75
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L75-L75)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> Drilling.UI.Popup.CCellPlacementWizardDialog.ColumnModelRows |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -442,14 +442,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ColumnModelRows` · L75–75
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L75-L75)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> Drilling.UI.Popup.CCellPlacementWizardDialog.ColumnModelRows.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -457,14 +457,14 @@ flowchart TD
 
 ### PropertyDeclaration `Result` · L76–76
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L76-L76)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT Drilling.UI.Popup.CCellPlacementWizardDialog.Result |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -472,14 +472,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Result` · L76–76
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L76-L76)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT Drilling.UI.Popup.CCellPlacementWizardDialog.Result.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -487,14 +487,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Result` · L76–76
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L76-L76)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.Result.set |
 | 접근/수식자 | Private / private, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -508,14 +508,14 @@ flowchart TD
 
 ### MethodDeclaration `GridCountTextChanged` · L78–86
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:78–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L78-L86)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:78–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L78-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.GridCountTextChanged(object, System.Windows.Controls.TextChangedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -553,22 +553,22 @@ flowchart TD
 
 ### MethodDeclaration `RefreshModelRows` · L88–99
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:88–99](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L88-L99)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:88–99](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L88-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.RefreshModelRows() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L62-L62) | RefreshModelRows | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L85-L85) | RefreshModelRows | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L146-L146) | RefreshModelRows | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L62-L62) | RefreshModelRows | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L85-L85) | RefreshModelRows | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L146-L146) | RefreshModelRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -602,14 +602,14 @@ flowchart TD
 
 ### MethodDeclaration `SyncModelRows` · L101–114
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:101–114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L101-L114)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:101–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L101-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.SyncModelRows(System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW>, int, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -623,8 +623,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L97-L97) | SyncModelRows | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L98-L98) | SyncModelRows | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L97-L97) | SyncModelRows | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L98-L98) | SyncModelRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -662,14 +662,14 @@ flowchart TD
 
 ### MethodDeclaration `OnModelRuleChanged` · L116–121
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:116–121](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L116-L121)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:116–121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L116-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.OnModelRuleChanged(Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -697,14 +697,14 @@ flowchart TD
 
 ### MethodDeclaration `ApplyClick` · L123–134
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:123–134](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L123-L134)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:123–134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L123-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.ApplyClick(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -747,14 +747,14 @@ flowchart TD
 
 ### MethodDeclaration `ApplyInitialResult` · L136–169
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:136–169](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L136-L169)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:136–169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L136-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.ApplyInitialResult(Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -766,7 +766,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L58-L58) | ApplyInitialResult | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L58-L58) | ApplyInitialResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -852,14 +852,14 @@ flowchart TD
 
 ### MethodDeclaration `OpenWizardInputKeypad` · L171–188
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:171–188](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L171-L188)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:171–188](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L171-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.OpenWizardInputKeypad(object, MouseButtonEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -910,14 +910,14 @@ flowchart TD
 
 ### MethodDeclaration `GetInputKeypadInfo` · L190–219
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:190–219](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L190-L219)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:190–219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L190-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | (string Parameter, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE DataType, double Min, double Max) Drilling.UI.Popup.CCellPlacementWizardDialog.GetInputKeypadInfo(TextBox) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | (string Parameter, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE DataType, double Min, double Max) |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -929,7 +929,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L179-L179) | GetInputKeypadInfo | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L179-L179) | GetInputKeypadInfo | False |
 
 호출하는 대상과 해석 범위:
 
@@ -985,14 +985,14 @@ flowchart TD
 
 ### MethodDeclaration `TryCreateResult` · L221–301
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:221–301](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L221-L301)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:221–301](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L221-L301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CCellPlacementWizardDialog.TryCreateResult(out Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT, out string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1005,7 +1005,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L125-L125) | TryCreateResult | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L125-L125) | TryCreateResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1107,14 +1107,14 @@ flowchart TD
 
 ### MethodDeclaration `TryReadPositiveInt` · L303–306
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:303–306](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L303-L306)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:303–306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L303-L306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CCellPlacementWizardDialog.TryReadPositiveInt(string, out int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1144,14 +1144,14 @@ flowchart TD
 
 ### MethodDeclaration `TryReadDouble` · L308–311
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:308–311](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L308-L311)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:308–311](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L308-L311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CCellPlacementWizardDialog.TryReadDouble(string, out double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1183,14 +1183,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadModel` · L313–318
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:313–318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L313-L318)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:313–318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L313-L318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CCellPlacementWizardDialog.ReadModel(string?, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1203,9 +1203,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L118-L118) | ReadModel | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L295-L295) | ReadModel | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L297-L297) | ReadModel | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L118-L118) | ReadModel | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L295-L295) | ReadModel | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L297-L297) | ReadModel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1225,14 +1225,14 @@ flowchart TD
 
 ### MethodDeclaration `TryValidateGlassBounds` · L320–361
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:320–361](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L320-L361)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:320–361](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L320-L361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CCellPlacementWizardDialog.TryValidateGlassBounds(int, int, double, double, double, double, out string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1250,7 +1250,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L263-L263) | TryValidateGlassBounds | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:263–263](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L263-L263) | TryValidateGlassBounds | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1320,14 +1320,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatValidationDouble` · L363–366
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:363–366](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L363-L366)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:363–366](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L363-L366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CCellPlacementWizardDialog.FormatValidationDouble(double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1339,16 +1339,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L140-L140) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L141-L141) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L142-L142) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L143-L143) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L358-L358) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L358-L358) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L358-L358) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L359-L359) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L359-L359) | FormatValidationDouble | False |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L359-L359) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L140-L140) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L141-L141) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L142-L142) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L143-L143) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L358-L358) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L358-L358) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L358-L358) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L359-L359) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L359-L359) | FormatValidationDouble | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L359-L359) | FormatValidationDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1367,14 +1367,14 @@ flowchart TD
 
 ### MethodDeclaration `CancelClick` · L368–371
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:368–371](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L368-L371)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:368–371](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L368-L371)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.CancelClick(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1395,14 +1395,14 @@ flowchart TD
 
 ### MethodDeclaration `WindowKeyDown` · L373–380
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:373–380](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L373-L380)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:373–380](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L373-L380)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CCellPlacementWizardDialog.WindowKeyDown(object, KeyEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CCellPlacementWizardDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:289:ClassDeclaration |
 
 입력 계약:
 
@@ -1434,14 +1434,14 @@ flowchart TD
 
 ### PropertyDeclaration `Empty` · L416–416
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L416-L416)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L416-L416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT.Empty |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:13906:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1461,14 +1461,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Empty` · L416–416
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L416-L416)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:416–416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L416-L416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT.Empty.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_RESULT |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:13906:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1476,14 +1476,14 @@ flowchart TD
 
 ### FieldDeclaration `HorizontalFirst` · L423–423
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L423-L423)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:423–423](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L423-L423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION.HorizontalFirst |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14535:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1497,14 +1497,14 @@ flowchart TD
 
 ### FieldDeclaration `VerticalFirst` · L424–424
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L424-L424)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L424-L424)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION.VerticalFirst |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14535:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1518,14 +1518,14 @@ flowchart TD
 
 ### PropertyDeclaration `Options` · L426–430
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:426–430](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L426-L430)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:426–430](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L426-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION> Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION.Options |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14535:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1547,14 +1547,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Options` · L426–426
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L426-L426)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:426–426](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L426-L426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION> Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION.Options.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14535:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1562,14 +1562,14 @@ flowchart TD
 
 ### MethodDeclaration `ToString` · L432–435
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:432–435](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L432-L435)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:432–435](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L432-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION.ToString() |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_WIZARD_DIRECTION |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:14535:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1583,14 +1583,14 @@ flowchart TD
 
 ### FieldDeclaration `_selectedModel` · L440–440
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L440-L440)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:440–440](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L440-L440)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW._selectedModel |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1598,14 +1598,14 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L442–449
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:442–449](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L442-L449)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:442–449](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L442-L449)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW(string, int, string, System.Collections.Generic.IReadOnlyList<string>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 입력 계약:
 
@@ -1620,7 +1620,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L110-L110) | new ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L110-L110) | new ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1643,14 +1643,14 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L451–451
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L451-L451)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:451–451](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L451-L451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.PropertyChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.ComponentModel.PropertyChangedEventHandler? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1658,14 +1658,14 @@ flowchart TD
 
 ### EventFieldDeclaration `ModelChanged` · L452–452
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L452-L452)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L452-L452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Action<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW>? Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ModelChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.Action<Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW>? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1673,14 +1673,14 @@ flowchart TD
 
 ### PropertyDeclaration `Scope` · L453–453
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L453-L453)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L453-L453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.Scope |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1688,14 +1688,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Scope` · L453–453
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L453-L453)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:453–453](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L453-L453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.Scope.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1703,14 +1703,14 @@ flowchart TD
 
 ### PropertyDeclaration `Index` · L454–454
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L454-L454)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L454-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.Index |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1718,14 +1718,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Index` · L454–454
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L454-L454)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:454–454](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L454-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.Index.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1733,14 +1733,14 @@ flowchart TD
 
 ### PropertyDeclaration `Label` · L455–455
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L455-L455)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L455-L455)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.Label |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1748,14 +1748,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Label` · L455–455
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L455-L455)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:455–455](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L455-L455)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.Label.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1763,14 +1763,14 @@ flowchart TD
 
 ### PropertyDeclaration `ModelOptions` · L456–456
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L456-L456)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L456-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ModelOptions |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1778,14 +1778,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ModelOptions` · L456–456
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L456-L456)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:456–456](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L456-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ModelOptions.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1793,14 +1793,14 @@ flowchart TD
 
 ### PropertyDeclaration `ApplyOrder` · L457–457
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L457-L457)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L457-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ApplyOrder |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1808,14 +1808,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ApplyOrder` · L457–457
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L457-L457)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L457-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ApplyOrder.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1823,14 +1823,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ApplyOrder` · L457–457
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L457-L457)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:457–457](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L457-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.ApplyOrder.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 입력 계약:
 
@@ -1844,14 +1844,14 @@ flowchart TD
 
 ### PropertyDeclaration `SelectedModel` · L459–473
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:459–473](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L459-L473)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:459–473](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L459-L473)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.SelectedModel |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1859,14 +1859,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SelectedModel` · L461–461
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L461-L461)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:461–461](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L461-L461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.SelectedModel.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1874,14 +1874,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SelectedModel` · L462–472
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:462–472](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L462-L472)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:462–472](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L462-L472)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.SelectedModel.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 입력 계약:
 
@@ -1921,14 +1921,14 @@ flowchart TD
 
 ### MethodDeclaration `OnPropertyChanged` · L475–478
 
-[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:475–478](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L475-L478)
+[Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:475–478](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L475-L478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW.OnPropertyChanged(string?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.ST_CELL_PLACEMENT_MODEL_SELECTOR_ROW |
+| 소속 타입 | source:Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:15040:ClassDeclaration |
 
 입력 계약:
 
@@ -1940,7 +1940,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L470-L470) | OnPropertyChanged | False |
+| [Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CCellPlacementWizardDialog.xaml.cs#L470-L470) | OnPropertyChanged | False |
 
 호출하는 대상과 해석 범위:
 

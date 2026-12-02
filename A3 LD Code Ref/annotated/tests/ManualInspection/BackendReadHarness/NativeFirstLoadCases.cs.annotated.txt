@@ -1,0 +1,78 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/NativeFirstLoadCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000001 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000002 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000003 |  ⟦EOL⟧
+// 해설 L4: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000004 | internal static partial class Program ⟦EOL⟧
+// 해설 L5: 구문 블록 경계입니다.
+L000005 | { ⟦EOL⟧
+// 해설 L6: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeFirstLoadChecks()
+L000006 |     private static async Task RunNativeFirstLoadChecks() ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다 · 소속 RunNativeFirstLoadChecks.
+L000007 |     { ⟦EOL⟧
+// 해설 L8: 비동기 완료를 기다립니다: await Check("native_first_load_without_review_file_can_copy_empty_state_without_saving_fake_zero",async()=> { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var engine=Engine(source); var points=engine.Poin / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_first_load_without_review_file_can_copy_empty_state_without_saving_fake_zero",async()=> { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var engine=Engine(source); var points=engine.…
+L000008 |         await Check("native_first_load_without_review_file_can_copy_empty_state_without_saving_fake_zero",async()=> ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 RunNativeFirstLoadChecks.
+L000009 |         { ⟦EOL⟧
+// 해설 L10: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var engine=Engine(source); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: engine=Engine(source)
+L000010 |             var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var engine=Engine(source); ⟦EOL⟧
+// 해설 L11: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.Where(p=>!p.Masked).Take(2).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.Where(p=>!p.Masked).Take(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.Where(p=>!p.Masked) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(points.Length==2) / 지역 변수를 선언합니다: var points=engine.Points.Where(p=>!p.Masked).Take(2).ToArray(); / 변수의 초기값을 지정합니다: points=engine.Points.Where(p=>!p.Masked).Take(2).ToArray()
+L000011 |             var points=engine.Points.Where(p=>!p.Masked).Take(2).ToArray();True(points.Length==2); ⟦EOL⟧
+// 해설 L12: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 지역 변수를 선언합니다: var reference=points[0]; / 지역 변수를 선언합니다: var target=points[1]; / 지역 변수를 선언합니다: var before=(await f.Offsets.LoadLatest("QA")).FilePath; / 변수의 초기값을 지정합니다: reference=points[0] / 변수의 초기값을 지정합니다: target=points[1] / 변수의 초기값을 지정합니다: before=(await f.Offsets.LoadLatest("QA")).FilePath
+L000012 |             var reference=points[0];var target=points[1];var before=(await f.Offsets.LoadLatest("QA")).FilePath; ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(engine.CanCopyReferenceState(reference.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.CanCopyReferenceState(reference.Key)
+L000013 |             True(engine.CanCopyReferenceState(reference.Key)); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewReferenceStateCopy(reference.Key,[target.Key]) / 지역 변수를 선언합니다: var preview=engine.PreviewReferenceStateCopy(reference.Key,[target.Key]); / 변수의 초기값을 지정합니다: preview=engine.PreviewReferenceStateCopy(reference.Key,[target.Key])
+L000014 |             var preview=engine.PreviewReferenceStateCopy(reference.Key,[target.Key]); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.ConfirmReferenceStateCopy(preview,[target.Key],"native initial empty state")
+L000015 |             engine.ConfirmReferenceStateCopy(preview,[target.Key],"native initial empty state"); ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key) / 지역 변수를 선언합니다: var copied=engine.GetPoint(target.Key); / 변수의 초기값을 지정합니다: copied=engine.GetPoint(target.Key)
+L000016 |             var copied=engine.GetPoint(target.Key); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(copied.IsMeasurementStateCleared&&copied.StateCopySource is not null&&copied.ErrorXUm is null&&copied.ErrorYUm is null&&copied.Judge=="UNMEASURED")
+L000017 |             True(copied.IsMeasurementStateCleared&&copied.StateCopySource is not null&&copied.ErrorXUm is null&&copied.ErrorYUm is null&&copied.Judge=="UNMEASURED"); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!engine.PreviewBulkCorrection().Keys.Contains(target.Key)&&engine.CanUndoReferenceCopy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection().Keys.Contains(target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection()
+L000018 |             True(!engine.PreviewBulkCorrection().Keys.Contains(target.Key)&&engine.CanUndoReferenceCopy); ⟦EOL⟧
+// 해설 L19: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest("QA")).FilePath==before) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000019 |             True((await f.Offsets.LoadLatest("QA")).FilePath==before); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.UndoReferenceCopy() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!engine.GetPoint(target.Key).IsMeasurementStateCleared) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key)
+L000020 |             engine.UndoReferenceCopy();True(!engine.GetPoint(target.Key).IsMeasurementStateCleared); ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeFirstLoadChecks()
+L000021 |         }); ⟦EOL⟧
+// 해설 L22: 비동기 완료를 기다립니다: await Check("native_empty_reference_copies_working_state_while_nonzero_saved_model_offset_remains_exact",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.025,-.014){IsDesignCoordinate=true}]); va / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("native_empty_reference_copies_working_state_while_nonzero_saved_model_offset_remains_exact",async()=> { var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.025,-.014){IsDesignCoordinate=true}])…
+L000022 |         await Check("native_empty_reference_copies_working_state_while_nonzero_saved_model_offset_remains_exact",async()=> ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 RunNativeFirstLoadChecks.
+L000023 |         { ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.025,-.014){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.025,-.014){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.025,-.014){IsDesignCoordinate=true} / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.025,-.014){IsDesignCoordinate=true}]); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수
+L000024 |             var f=new Fixture();var saved=await f.Offsets.SaveNew("QA",[new(1,"A1",.025,-.014){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L25: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Engine(source) / 지역 변수를 선언합니다: var bytes=System.IO.File.ReadAllBytes(saved.FilePath); / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var engine=Engine(source); / 변수의 초기값을 지정합니다: bytes=System.IO.File.ReadAllBytes(saved.FilePath) / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null
+L000025 |             var bytes=System.IO.File.ReadAllBytes(saved.FilePath);var source=await f.Backend.LoadAsync(null,default);var engine=Engine(source); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.First(p=>!p.Masked&&p.HasAppliedOffsetEvidence) / 지역 변수를 선언합니다: var target=engine.Points.First(p=>!p.Masked&&p.HasAppliedOffsetEvidence); / 변수의 초기값을 지정합니다: target=engine.Points.First(p=>!p.Masked&&p.HasAppliedOffsetEvidence)
+L000026 |             var target=engine.Points.First(p=>!p.Masked&&p.HasAppliedOffsetEvidence); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.Points.First(p=>!p.Masked&&p.OffsetKey!=target.OffsetKey&&engine.CanCopyReferenceState(p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.CanCopyReferenceState(p.Key) / 지역 변수를 선언합니다: var reference=engine.Points.First(p=>!p.Masked&&p.OffsetKey!=target.OffsetKey&&engine.CanCopyReferenceState(p.Key)); / 변수의 초기값을 지정합니다: reference=engine.Points.First(p=>!p.Masked&&p.OffsetKey!=target.OffsetKey&&engine.CanCopyReferenceState(p.Key))
+L000027 |             var reference=engine.Points.First(p=>!p.Masked&&p.OffsetKey!=target.OffsetKey&&engine.CanCopyReferenceState(p.Key)); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Math.Abs(active.XUm-25)<1e-8&&Math.Abs(active.YUm+14)<1e-8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(active.XUm-25) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(active.YUm+14) / 지역 변수를 선언합니다: var active=engine.ActiveOffsets[target.Key]; / 변수의 초기값을 지정합니다: active=engine.ActiveOffsets[target.Key]
+L000028 |             var active=engine.ActiveOffsets[target.Key];True(Math.Abs(active.XUm-25)<1e-8&&Math.Abs(active.YUm+14)<1e-8); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.ConfirmReferenceStateCopy(engine.PreviewReferenceStateCopy(reference.Key,[target.Key]),[target.Key],"preserve native active B") / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewReferenceStateCopy(reference.Key,[target.Key])
+L000029 |             engine.ConfirmReferenceStateCopy(engine.PreviewReferenceStateCopy(reference.Key,[target.Key]),[target.Key],"preserve native active B"); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key) / 지역 변수를 선언합니다: var point=engine.GetPoint(target.Key); / 변수의 초기값을 지정합니다: point=engine.GetPoint(target.Key)
+L000030 |             var point=engine.GetPoint(target.Key); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(point.IsMeasurementStateCleared&&!point.IsMeasurementOffsetInitialized&&point.HasAppliedOffsetEvidence)
+L000031 |             True(point.IsMeasurementStateCleared&&!point.IsMeasurementOffsetInitialized&&point.HasAppliedOffsetEvidence); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(engine.ActiveOffsets[target.Key]==active&&!engine.PreviewBulkCorrection().Keys.Contains(target.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection().Keys.Contains(target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.PreviewBulkCorrection()
+L000032 |             True(engine.ActiveOffsets[target.Key]==active&&!engine.PreviewBulkCorrection().Keys.Contains(target.Key)); ⟦EOL⟧
+// 해설 L33: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)&&(await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(saved.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA")
+L000033 |             True(System.IO.File.ReadAllBytes(saved.FilePath).SequenceEqual(bytes)&&(await f.Offsets.LoadLatest("QA")).FilePath==saved.FilePath); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.UndoReferenceCopy() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!engine.GetPoint(target.Key).IsMeasurementStateCleared&&engine.ActiveOffsets[target.Key]==active) / 함수·델리게이트 또는 객체 생성자를 호출합니다: engine.GetPoint(target.Key)
+L000034 |             engine.UndoReferenceCopy();True(!engine.GetPoint(target.Key).IsMeasurementStateCleared&&engine.ActiveOffsets[target.Key]==active); ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunNativeFirstLoadChecks()
+L000035 |         }); ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunNativeFirstLoadChecks.
+L000036 |     } ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다.
+L000037 | } ⟦EOL⟧

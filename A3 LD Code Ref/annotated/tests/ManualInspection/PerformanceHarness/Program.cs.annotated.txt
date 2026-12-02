@@ -1,0 +1,266 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/PerformanceHarness/Program.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000001 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000003 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000004 | using System.Text.Json; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000005 | using System.Windows; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000006 | using System.Windows.Threading; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000007 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000008 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L9: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000009 | using Drilling.UI.Views; ⟦EOL⟧
+L000010 |  ⟦EOL⟧
+// 해설 L11: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000011 | // Real production Core/Controller/serialization, synthetic immediate async backend. ⟦EOL⟧
+// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000012 | // No production App, Root, Manager, device, SDK, movement or CSV writer is constructed. ⟦EOL⟧
+// 해설 L13: 타입의 구조/상속 선언입니다: internal static class Program
+L000013 | internal static class Program ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다.
+L000014 | { ⟦EOL⟧
+// 해설 L15: 변수의 초기값을 지정합니다: Cases=[]
+L000015 |     private static readonly List<object> Cases=[]; ⟦EOL⟧
+// 해설 L16: 값을 대상에 대입합니다: WriteIndented=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){WriteIndented=true} / 변수의 초기값을 지정합니다: JsonOptions=new(){WriteIndented=true}
+L000016 |     private static readonly JsonSerializerOptions JsonOptions=new(){WriteIndented=true}; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · bool Program.ForceCheckpointDue
+L000017 |     private static bool ForceCheckpointDue; ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · int Program.Main(string[])
+L000018 |     [STAThread] ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · int Program.Main(string[])
+L000019 |     private static int Main(string[] args) ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 Main.
+L000020 |     { ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: ShutdownMode=ShutdownMode.OnExplicitShutdown / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Application{ShutdownMode=ShutdownMode.OnExplicitShutdown} / 지역 변수를 선언합니다: var app=new Application{ShutdownMode=ShutdownMode.OnExplicitShutdown}; / 변수의 초기값을 지정합니다: app=new Application{ShutdownMode=ShutdownMode.OnExplicitShutdown}
+L000021 |         var app=new Application{ShutdownMode=ShutdownMode.OnExplicitShutdown}; ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(app.Dispatcher)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DispatcherSynchronizationContext(app.Dispatcher)
+L000022 |         SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(app.Dispatcher)); ⟦EOL⟧
+// 해설 L23: 지역 변수를 선언합니다: var exit=1; / 변수의 초기값을 지정합니다: exit=1
+L000023 |         var exit=1; ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: exit=await Run(args) / 비동기 완료를 기다립니다: await Run(args) / 함수·델리게이트 또는 객체 생성자를 호출합니다: app.Dispatcher.BeginInvoke(async()=>{try{exit=await Run(args);}finally{app.Shutdown(exit);}}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(args) / 함수·델리게이트 또는 객체 생성자를 호출합니다: app.Shutdown(exit) / 종료 정리 구간입니다: finally / 예외 처리 범위입니다: try
+L000024 |         app.Dispatcher.BeginInvoke(async()=>{try{exit=await Run(args);}finally{app.Shutdown(exit);}}); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: app.Run() / 호출자에게 값 또는 제어를 반환합니다: return exit;
+L000025 |         app.Run();return exit; ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 Main.
+L000026 |     } ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Run(string[])
+L000027 |     private static async Task<int> Run(string[] args) ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 Run.
+L000028 |     { ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(args[0]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(AppContext.BaseDirectory,"performance.json") / 조건에 따라 결과식을 선택합니다: args.Length>0?Path.GetFullPath(args[0]):Path.Combine(AppContext.BaseDirectory,"performance.json") / 지역 변수를 선언합니다: var path=args.Length>0?Path.GetFullPath(args[0]):Path.Combine(AppContext.BaseDirectory,"performance.json"); / 변수의 초기값을 지정합니다: path=args.Length>0?Path.GetFullPath(args[0]):Path.Combine(AppContext.BaseDirectory,"performance.json")
+L000029 |         var path=args.Length>0?Path.GetFullPath(args[0]):Path.Combine(AppContext.BaseDirectory,"performance.json"); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: args[1].Split(',').Select(int.Parse).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: args[1].Split(',').Select(int.Parse) / 함수·델리게이트 또는 객체 생성자를 호출합니다: args[1].Split(',') / 조건에 따라 결과식을 선택합니다: args.Length>1?args[1].Split(',').Select(int.Parse).ToArray():[1000,10000,20000,32000] / 지역 변수를 선언합니다: var sizes=args.Length>1?args[1].Split(',').Select(int.Parse).ToArray():[1000,10000,20000,32000]; / 변수의 초기값을 지정합니다: sizes=args.Length>1?args[1].Split(',').Select(int.Parse).ToArray():[1000,10000,20000,32000]
+L000030 |         var sizes=args.Length>1?args[1].Split(',').Select(int.Parse).ToArray():[1000,10000,20000,32000]; ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: int.Parse(args[2]) / 조건에 따라 결과식을 선택합니다: args.Length>2?int.Parse(args[2]):3 / 지역 변수를 선언합니다: var iterations=args.Length>2?int.Parse(args[2]):3; / 변수의 초기값을 지정합니다: iterations=args.Length>2?int.Parse(args[2]):3
+L000031 |         var iterations=args.Length>2?int.Parse(args[2]):3; ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: ForceCheckpointDue=args.Contains("--checkpoint-due",StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: args.Contains("--checkpoint-due",StringComparer.Ordinal)
+L000032 |         ForceCheckpointDue=args.Contains("--checkpoint-due",StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L33: 지역 변수를 선언합니다: var failed=0; / 변수의 초기값을 지정합니다: failed=0
+L000033 |         var failed=0; ⟦EOL⟧
+// 해설 L34: 예외 처리 범위입니다: try
+L000034 |         try ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다 · 소속 Run.
+L000035 |         { ⟦EOL⟧
+// 해설 L36: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000036 |             // JIT/serializer warm-up is separate from the reported model sizes and samples. ⟦EOL⟧
+// 해설 L37: 비동기 완료를 기다립니다: await RunSize(64,1,warmup:true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSize(64,1,warmup:true)
+L000037 |             await RunSize(64,1,warmup:true); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await RunSize(count,iterations,warmup:false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSize(count,iterations,warmup:false) / 컬렉션 요소를 순회합니다: foreach (var count in sizes)
+L000038 |             foreach(var count in sizes)await RunSize(count,iterations,warmup:false); ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 Run.
+L000039 |         } ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Cases.Add(new{kind="fatal",passed=false,error=error.ToString()}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000040 |         catch(Exception error){failed++;Cases.Add(new{kind="fatal",passed=false,error=error.ToString()});} ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Environment.GetEnvironmentVariable("A3_BENCH_SOURCE_ROOT") / 지역 변수를 선언합니다: var sourceRoot=Environment.GetEnvironmentVariable("A3_BENCH_SOURCE_ROOT"); / 변수의 초기값을 지정합니다: sourceRoot=Environment.GetEnvironmentVariable("A3_BENCH_SOURCE_ROOT")
+L000041 |         var sourceRoot=Environment.GetEnvironmentVariable("A3_BENCH_SOURCE_ROOT"); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,string>(StringComparer.Ordinal) / 지역 변수를 선언합니다: var sourceFiles=new Dictionary<string,string>(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: sourceFiles=new Dictionary<string,string>(StringComparer.Ordinal)
+L000042 |         var sourceFiles=new Dictionary<string,string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(sourceRoot) / 컬렉션 요소를 순회합니다: foreach (var name in new[]{"Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs","Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs","Drilling.UI/Menu/Menus/CManualInspectionController.cs","Drill / 조건에 따라 분기합니다: if (!string.IsNullOrEmpty(sourceRoot))
+L000043 |         if(!string.IsNullOrEmpty(sourceRoot))foreach(var name in new[]{"Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs","Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs","Drilling.UI/Menu/Menus/CManualInspectionController.cs","Drilling.UI/Views/CManualInspectionUiContract.cs","tests/ManualInspection/ControllerHarness/Contracts.cs"}) ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: sourceFiles[name]=Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(Path.Combine(sourceRoot,name)))).ToLowerInvariant() / 비동기 완료를 기다립니다: await File.ReadAllBytesAsync(Path.Combine(sourceRoot,name)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(Path.Combine(sourceRoot,name)))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(Path.Combine(sourceRoot,name)))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashD
+L000044 |             sourceFiles[name]=Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(Path.Combine(sourceRoot,name)))).ToLowerInvariant(); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(path)!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(path)
+L000045 |         Directory.CreateDirectory(Path.GetDirectoryName(path)!); ⟦EOL⟧
+// 해설 L46: 비동기 완료를 기다립니다: await File.WriteAllTextAsync(path,JsonSerializer.Serialize(new { schema="a3-manual-inspection-controller-performance/1",passed=failed==0,generatedAtUtc=DateTimeOffset.UtcNow, sizes,iterations,checkpointDueDiagnostic=ForceCheckpoin / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllTextAsync(path,JsonSerializer.Serialize(new { schema="a3-manual-inspection-controller-performance/1",passed=failed==0,generatedAtUtc=DateTimeOffset.UtcNow, sizes,iterations,checkpointDueDiagnostic=ForceCheck… / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer
+L000046 |         await File.WriteAllTextAsync(path,JsonSerializer.Serialize(new ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 Run.
+L000047 |         { ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Run(string[])
+L000048 |             schema="a3-manual-inspection-controller-performance/1",passed=failed==0,generatedAtUtc=DateTimeOffset.UtcNow, ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Run(string[])
+L000049 |             sizes,iterations,checkpointDueDiagnostic=ForceCheckpointDue,measurements=Cases,sourceFiles, ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await File.ReadAllBytesAsync(typeof(CManualInspectionController).Assembly.Location) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(typeof(CManualInspectionController).Assembly.Location))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(typeof(CManualInspectionController).Assembly.Location))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(await File.ReadAllBytesAsync(typeof(CManualInspectionController).Assembly.L
+L000050 |             assemblySha256=Convert.ToHexString(SHA256.HashData(await File.ReadAllBytesAsync(typeof(CManualInspectionController).Assembly.Location))).ToLowerInvariant(), ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Environment.Version.ToString()
+L000051 |             runtime=Environment.Version.ToString(),process64Bit=Environment.Is64BitProcess, ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Run(string[])
+L000052 |             scope="Source-linked actual Core/Controller plus actual checkpoint JSON/temp-file I/O. Generic STA WPF Application with a coalesced 10 ms Input dispatcher heartbeat. Synthetic async no-device backend uses Task.Yield, never artificial sleep. This excludes native Recipe/Setting/Review CSV I/O, real Vision latency, physical motion and production UIView rendering.", ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Run(string[])
+L000053 |             cautions=new[]{"Wall time includes real local temp-file I/O and GC. Scheduler/disk noise remains; compare repeated same-size samples.","No queued heartbeat sample does not prove a sub-millisecond UI stall. Longest dispatch gap includes measurement start/end boundaries.","Source-only and actual-assembly correctness suites are separate; timing samples must not be added to their case totals.","When checkpointDueDiagnostic=true, the fake response ages only the Controller checkpoint timestamp immediately before returning. This is a scheduling-state diagnostic without sleeping, not a real Vision time or normal speed-improvement sample."} ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<int> Program.Run(string[])
+L000054 |         },JsonOptions)); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Performance report: {path}; passed={failed==0}") / 조건에 따라 결과식을 선택합니다: failed==0?0:1 / 호출자에게 값 또는 제어를 반환합니다: return failed==0?0:1;
+L000055 |         Console.WriteLine($"Performance report: {path}; passed={failed==0}");return failed==0?0:1; ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 Run.
+L000056 |     } ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunSize(int, int, bool)
+L000057 |     private static async Task RunSize(int count,int iterations,bool warmup) ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunSize.
+L000058 |     { ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ImmediateBackend(count) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(backend) / 지역 변수를 선언합니다: var backend=new ImmediateBackend(count); / 지역 변수를 선언합니다: var controller=new CManualInspectionController(backend); / 변수의 초기값을 지정합니다: backend=new ImmediateBackend(count) / 변수의 초기값을 지정합니다: controller=new CManualInspectionController(backend)
+L000059 |         var backend=new ImmediateBackend(count);var controller=new CManualInspectionController(backend); ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: backend.BeforeReturn=()=>typeof(CManualInspectionController).GetField("_lastCheckpoint",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance)!.SetValue(controller,DateTimeOffset.UtcNow.AddSeconds(-3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionController).GetField("_lastCheckpoint",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance)!.SetValue(controller,DateTimeOffset.UtcNow.AddSeconds(-3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionController)
+L000060 |         if(ForceCheckpointDue)backend.BeforeReturn=()=>typeof(CManualInspectionController).GetField("_lastCheckpoint",System.Reflection.BindingFlags.NonPublic|System.Reflection.BindingFlags.Instance)!.SetValue(controller,DateTimeOffset.UtcNow.AddSeconds(-3)); ⟦EOL⟧
+// 해설 L61: 지역 변수를 선언합니다: var publications=0; / 지역 변수를 선언합니다: var pointsRebuilt=0; / 지역 변수를 선언합니다: object? oldPoints=null; / 변수의 초기값을 지정합니다: publications=0 / 변수의 초기값을 지정합니다: pointsRebuilt=0 / 변수의 초기값을 지정합니다: oldPoints=null
+L000061 |         var publications=0;var pointsRebuilt=0;object? oldPoints=null; ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: oldPoints=controller.Snapshot.Points / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(oldPoints,controller.Snapshot.Points) / 복합 대입 또는 이벤트 구독/해지 표현입니다: controller.Changed+=(_,_)=>{publications++;if(!ReferenceEquals(oldPoints,controller.Snapshot.Points)){pointsRebuilt++;oldPoints=controller.Snapshot.Points;}} / 조건에 따라 분기합니다: if (!ReferenceEquals(oldPoints,controller.Snapshot.Points))
+L000062 |         controller.Changed+=(_,_)=>{publications++;if(!ReferenceEquals(oldPoints,controller.Snapshot.Points)){pointsRebuilt++;oldPoints=controller.Snapshot.Points;}}; ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await Timed("load",()=>controller.EnsureLoaded()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Timed("load",()=>controller.EnsureLoaded()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.EnsureLoaded() / 지역 변수를 선언합니다: var loaded=await Timed("load",()=>controller.EnsureLoaded()); / 변수의 초기값을 지정합니다: loaded=await Timed("load",()=>controller.EnsureLoaded())
+L000063 |         var loaded=await Timed("load",()=>controller.EnsureLoaded()); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: Require(controller.Snapshot.Points.Count==count&&!controller.Snapshot.IsBusy,"loaded point population")
+L000064 |         Require(controller.Snapshot.Points.Count==count&&!controller.Snapshot.IsBusy,"loaded point population"); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Cases.Add(new{kind="load",count,timing=loaded,publications,pointsRebuilt}) / 조건에 따라 분기합니다: if (!warmup)
+L000065 |         if(!warmup)Cases.Add(new{kind="load",count,timing=loaded,publications,pointsRebuilt}); ⟦EOL⟧
+// 해설 L66: 초기화·조건·증감이 있는 반복입니다: for (var iteration=0; iteration<iterations; iteration++) / 변수의 초기값을 지정합니다: iteration=0
+L000066 |         for(var iteration=0;iteration<iterations;iteration++) ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 RunSize.
+L000067 |         { ⟦EOL⟧
+// 해설 L68: 지역 변수를 선언합니다: var publicationsBefore=publications; / 지역 변수를 선언합니다: var pointsBefore=pointsRebuilt; / 변수의 초기값을 지정합니다: publicationsBefore=publications / 변수의 초기값을 지정합니다: pointsBefore=pointsRebuilt
+L000068 |             var publicationsBefore=publications;var pointsBefore=pointsRebuilt; ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: ExpectedVersion=controller.Snapshot.Version / 값을 대상에 대입합니다: Keys=["P1"] / 값을 대상에 대입합니다: CurrentCellNo=1 / 비동기 완료를 기다립니다: await Timed("Measure",()=>controller.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.Measure,new(){ExpectedVersion=controller.Snapshot.Version,Keys=["P1"],CurrentCellNo=1})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Timed("Measure",()=>controller.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.Measure,new(){ExpectedVersion=controller.Snapshot.Version,Keys=["P1"],CurrentCellNo=1})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Ex
+L000069 |             var result=await Timed("Measure",()=>controller.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.Measure,new(){ExpectedVersion=controller.Snapshot.Version,Keys=["P1"],CurrentCellNo=1})); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Snapshot.Points.Single(p=>p.Key=="P1") / 지역 변수를 선언합니다: var point=controller.Snapshot.Points.Single(p=>p.Key=="P1"); / 변수의 초기값을 지정합니다: point=controller.Snapshot.Points.Single(p=>p.Key=="P1")
+L000070 |             var point=controller.Snapshot.Points.Single(p=>p.Key=="P1"); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: Require(point.OriginalXUm==2.25&&point.OriginalYUm==-1.5&&point.WorkingJudge=="OK"&&!controller.IsBusy&&!controller.Snapshot.HasIncomplete,"measurement/raw/completion")
+L000071 |             Require(point.OriginalXUm==2.25&&point.OriginalYUm==-1.5&&point.WorkingJudge=="OK"&&!controller.IsBusy&&!controller.Snapshot.HasIncomplete,"measurement/raw/completion"); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: Require(backend.Saves==0&&backend.MotionCalls==0&&backend.Measures==iteration+1,"no implicit movement or offset save")
+L000072 |             Require(backend.Saves==0&&backend.MotionCalls==0&&backend.Measures==iteration+1,"no implicit movement or offset save"); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Require(controller.Snapshot.Points.Where(p=>p.Key!="P1").All(p=>p.OriginalXUm is null&&p.BaseXUm==0),"unrelated points remain absent and baseline remains zero") / 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Snapshot.Points.Where(p=>p.Key!="P1").All(p=>p.OriginalXUm is null&&p.BaseXUm==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.Snapshot.Points.Where(p=>p.Key!="P1")
+L000073 |             Require(controller.Snapshot.Points.Where(p=>p.Key!="P1").All(p=>p.OriginalXUm is null&&p.BaseXUm==0),"unrelated points remain absent and baseline remains zero"); ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: Cases.Add(new{kind=ForceCheckpointDue?"current_position_measure_checkpoint_due":"current_position_measure",count,iteration=iteration+1,timing=result,publications=publications-publicationsBefore,pointsRebuilt=pointsRebuil… / 조건에 따라 결과식을 선택합니다: ForceCheckpointDue?"current_position_measure_checkpoint_due":"current_position_measure" / 조건에 따라 분기합니다: if (!warmup)
+L000074 |             if(!warmup)Cases.Add(new{kind=ForceCheckpointDue?"current_position_measure_checkpoint_due":"current_position_measure",count,iteration=iteration+1,timing=result,publications=publications-publicationsBefore,pointsRebuilt=pointsRebuilt-pointsBefore,backendCurrentChecks=backend.CurrentChecks,backendMeasures=backend.Measures,backendSaves=backend.Saves,passed=true}); ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"{(warmup?"warmup":"sample")} n={count} i={iteration+1}: {result.WallMs:0.0} ms, UI dispatch gap {result.MaxDispatcherGapMs:0.0} ms, total alloc {result.TotalAllocatedBytes:N0}") / 조건에 따라 결과식을 선택합니다: warmup?"warmup":"sample"
+L000075 |             Console.WriteLine($"{(warmup?"warmup":"sample")} n={count} i={iteration+1}: {result.WallMs:0.0} ms, UI dispatch gap {result.MaxDispatcherGapMs:0.0} ms, total alloc {result.TotalAllocatedBytes:N0}"); ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 RunSize.
+L000076 |         } ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Require(Directory.GetFiles(backend.StateDirectory,"*.json",SearchOption.AllDirectories).Length>0,"actual checkpoint JSON written") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(backend.StateDirectory,"*.json",SearchOption.AllDirectories)
+L000077 |         Require(Directory.GetFiles(backend.StateDirectory,"*.json",SearchOption.AllDirectories).Length>0,"actual checkpoint JSON written"); ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 RunSize.
+L000078 |     } ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Program.Sample> Program.Timed(string, System.Func<System.Threading.Tasks.Task>)
+L000079 |     private static async Task<Sample> Timed(string name,Func<Task> action) ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다 · 소속 Timed.
+L000080 |     { ⟦EOL⟧
+// 해설 L81: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000081 |         // Synchronize the preceding operation before starting the measured interval. ⟦EOL⟧
+// 해설 L82: 비동기 완료를 기다립니다: await Application.Current.Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ContextIdle) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ContextIdle)
+L000082 |         await Application.Current.Dispatcher.InvokeAsync(()=>{},DispatcherPriority.ContextIdle); ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Heartbeat(Application.Current.Dispatcher) / 정리할 자원을 선언합니다: using var heartbeat=new Heartbeat(Application.Current.Dispatcher); / 변수의 초기값을 지정합니다: heartbeat=new Heartbeat(Application.Current.Dispatcher)
+L000083 |         using var heartbeat=new Heartbeat(Application.Current.Dispatcher); ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.CollectionCount(0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.CollectionCount(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.CollectionCount(2) / 지역 변수를 선언합니다: var gc0=GC.CollectionCount(0); / 지역 변수를 선언합니다: var gc1=GC.CollectionCount(1); / 지역 변수를 선언합니다: var gc2=GC.CollectionCount(2); / 변수의 초기값을 지정합니다: gc0=GC.CollectionCount(0) / 변수의 초기값을 지정합니다: gc1=GC.CollectionCount(1) / 변수의 초기값을 지정합니다: gc2=GC.CollectionCount(2)
+L000084 |         var gc0=GC.CollectionCount(0);var gc1=GC.CollectionCount(1);var gc2=GC.CollectionCount(2); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.GetTotalAllocatedBytes(precise:true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.GetAllocatedBytesForCurrentThread() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 지역 변수를 선언합니다: var beforeAll=GC.GetTotalAllocatedBytes(precise:true); / 지역 변수를 선언합니다: var beforeUi=GC.GetAllocatedBytesForCurrentThread(); / 지역 변수를 선언합니다: var watch=Stopwatch.StartNew(); / 변수의 초기값을 지정합니다: beforeAll=GC.GetTotalAllocatedBytes(precise:true) / 변수의 초기값을 지정합니다: beforeUi=GC.GetAllocatedBytesForCurrentThread() / 변수의 초기값을 지정합니다: watch=Stopwatch
+L000085 |         var beforeAll=GC.GetTotalAllocatedBytes(precise:true);var beforeUi=GC.GetAllocatedBytesForCurrentThread();var watch=Stopwatch.StartNew(); ⟦EOL⟧
+// 해설 L86: 비동기 완료를 기다립니다: await action() / 비동기 완료를 기다립니다: await Application.Current.Dispatcher.InvokeAsync(()=>{},DispatcherPriority.Input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: heartbeat.Start() / 함수·델리게이트 또는 객체 생성자를 호출합니다: action() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Dispatcher.InvokeAsync(()=>{},DispatcherPriority.Input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: heartbeat.Finish() / 함수·델리게이트 또는 객체 생성자를 호출합니다: watch.Stop()
+L000086 |         heartbeat.Start();await action();await Application.Current.Dispatcher.InvokeAsync(()=>{},DispatcherPriority.Input);heartbeat.Finish();watch.Stop(); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(name,watch.Elapsed.TotalMilliseconds,heartbeat.MaxGapMs,heartbeat.MaxQueueDelayMs,heartbeat.Pulses,GC.GetTotalAllocatedBytes(true)-beforeAll,GC.GetAllocatedBytesForCurrentThread()-beforeUi,GC.CollectionCount(0)-gc0,G… / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.GetTotalAllocatedBytes(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.GetAllocatedBytesForCurrentThread() / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.CollectionCount(0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.CollectionCount(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GC.CollectionCount(2) / 호출자에게 값
+L000087 |         return new(name,watch.Elapsed.TotalMilliseconds,heartbeat.MaxGapMs,heartbeat.MaxQueueDelayMs,heartbeat.Pulses,GC.GetTotalAllocatedBytes(true)-beforeAll,GC.GetAllocatedBytesForCurrentThread()-beforeUi,GC.CollectionCount(0)-gc0,GC.CollectionCount(1)-gc1,GC.CollectionCount(2)-gc2); ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 Timed.
+L000088 |     } ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Benchmark state check failed: "+detail) / 조건에 따라 분기합니다: if (!value) / 예외를 발생/전달합니다: throw new InvalidOperationException("Benchmark state check failed: "+detail);
+L000089 |     private static void Require(bool value,string detail){if(!value)throw new InvalidOperationException("Benchmark state check failed: "+detail);} ⟦EOL⟧
+// 해설 L90: 타입의 구조/상속 선언입니다: private sealed record Sample(string Phase,double WallMs,double MaxDispatcherGapMs,double MaxDispatcherQueueDelayMs,int HeartbeatPulses,long TotalAllocatedBytes,long UiThreadAllocatedBytes,int Gen0,int
+L000090 |     private sealed record Sample(string Phase,double WallMs,double MaxDispatcherGapMs,double MaxDispatcherQueueDelayMs,int HeartbeatPulses,long TotalAllocatedBytes,long UiThreadAllocatedBytes,int Gen0,int Gen1,int Gen2); ⟦EOL⟧
+// 해설 L91: 타입의 구조/상속 선언입니다: private sealed class Heartbeat(Dispatcher dispatcher):IDisposable
+L000091 |     private sealed class Heartbeat(Dispatcher dispatcher):IDisposable ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다.
+L000092 |     { ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Timer? Program.Heartbeat.timer
+L000093 |         private System.Threading.Timer? timer;private int pending;private volatile bool stopped;private long last;private double gap,delay; ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · double Program.Heartbeat.MaxGapMs
+L000094 |         public double MaxGapMs=>gap;public double MaxQueueDelayMs=>delay;public int Pulses{get;private set;} ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · double Program.Heartbeat.Ms(long)
+L000095 |         private static double Ms(long ticks)=>ticks*1000d/Stopwatch.Frequency; ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: last=Stopwatch.GetTimestamp() / 값을 대상에 대입합니다: timer=new(_=>Queue(),null,10,10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_=>Queue(),null,10,10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Queue()
+L000096 |         public void Start(){last=Stopwatch.GetTimestamp();timer=new(_=>Queue(),null,10,10);} ⟦EOL⟧
+// 해설 L97: 선언·서명/매개변수·접근 조건입니다 · void Program.Heartbeat.Queue()
+L000097 |         private void Queue() ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 Queue.
+L000098 |         { ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.CompareExchange(ref pending,1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp() / 조건에 따라 분기합니다: if (stopped||Interlocked.CompareExchange(ref pending,1,0)!=0) / 지역 변수를 선언합니다: var sent=Stopwatch.GetTimestamp(); / 호출자에게 값 또는 제어를 반환합니다: return; / 변수의 초기값을 지정합니다: sent=Stopwatch.GetTimestamp()
+L000099 |             if(stopped||Interlocked.CompareExchange(ref pending,1,0)!=0)return;var sent=Stopwatch.GetTimestamp(); ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: dispatcher.BeginInvoke(DispatcherPriority.Input,new Action(()=> {if(!stopped){var now=Stopwatch.GetTimestamp();delay=Math.Max(delay,Ms(now-sent));gap=Math.Max(gap,Ms(now-last));last=now;Pulses++;}Interlocked.Exchange(ref… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Action(()=> {if(!stopped){var now=Stopwatch.GetTimestamp();delay=Math.Max(delay,Ms(now-sent));gap=Math.Max(gap,Ms(now-last));last=now;Pulses++;}Interlocked.Exchange(ref pending,0);})
+L000100 |             dispatcher.BeginInvoke(DispatcherPriority.Input,new Action(()=> ⟦EOL⟧
+// 해설 L101: 값을 대상에 대입합니다: delay=Math.Max(delay,Ms(now-sent)) / 값을 대상에 대입합니다: gap=Math.Max(gap,Ms(now-last)) / 값을 대상에 대입합니다: last=now / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(delay,Ms(now-sent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Ms(now-sent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(gap,Ms(now-last)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Ms(now-last) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Interlocked.Exchange(ref pending,0) / 조건에 따라 분기합니다: if (!stopped) / 지역 변수를 선언합니다: var now=Stopwatch.GetTimestamp(); / 변수의 초기값을 지정합니다: now=
+L000101 |             {if(!stopped){var now=Stopwatch.GetTimestamp();delay=Math.Max(delay,Ms(now-sent));gap=Math.Max(gap,Ms(now-last));last=now;Pulses++;}Interlocked.Exchange(ref pending,0);})); ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 Queue.
+L000102 |         } ⟦EOL⟧
+// 해설 L103: 값을 대상에 대입합니다: gap=Math.Max(gap,Ms(now-last)) / 값을 대상에 대입합니다: stopped=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.GetTimestamp() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(gap,Ms(now-last)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Ms(now-last) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Dispose() / 지역 변수를 선언합니다: var now=Stopwatch.GetTimestamp(); / 변수의 초기값을 지정합니다: now=Stopwatch.GetTimestamp()
+L000103 |         public void Finish(){var now=Stopwatch.GetTimestamp();gap=Math.Max(gap,Ms(now-last));stopped=true;timer?.Dispose();} ⟦EOL⟧
+// 해설 L104: 값을 대상에 대입합니다: stopped=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Dispose()
+L000104 |         public void Dispose(){stopped=true;timer?.Dispose();} ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다.
+L000105 |     } ⟦EOL⟧
+// 해설 L106: 타입의 구조/상속 선언입니다: private sealed class ImmediateBackend:IManualInspectionBackend
+L000106 |     private sealed class ImmediateBackend:IManualInspectionBackend ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다.
+L000107 |     { ⟦EOL⟧
+// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSource Program.ImmediateBackend.source
+L000108 |         private readonly CManualInspectionSource source;public int CurrentChecks,Measures,MotionCalls,Saves; ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · System.Action? Program.ImmediateBackend.BeforeReturn
+L000109 |         public Action? BeforeReturn; ⟦EOL⟧
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · Program.ImmediateBackend.ImmediateBackend(int)
+L000110 |         public ImmediateBackend(int count) ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다 · 소속 .ctor.
+L000111 |         { ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: StateDirectory=Path.Combine(Path.GetTempPath(),"A3Performance",Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetTempPath(),"A3Performance",Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetTempPath() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid()
+L000112 |             StateDirectory=Path.Combine(Path.GetTempPath(),"A3Performance",Guid.NewGuid().ToString("N")); ⟦EOL⟧
+// 해설 L113: 값을 대상에 대입합니다: Row=i/4500 / 값을 대상에 대입합니다: Column=i/45%100 / 값을 대상에 대입합니다: Judge="UNMEASURED" / 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0,count).Select(i=>new ST_MANUAL_POINT("P"+(i+1),i%45+1,1,i/45+1,11,(i/45%100)*.1,(i/4500)*.1){Row=i/4500,Column=i/45%100,Judge="UNMEASURED",Source="KEPT",IsMeasurementOffsetInitialized=true}).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0,count).Select(i=>new ST_MANUAL_POINT("P"+(i+1),i%45+1,1,i/45+1,11,(i/
+L000113 |             var points=Enumerable.Range(0,count).Select(i=>new ST_MANUAL_POINT("P"+(i+1),i%45+1,1,i/45+1,11,(i/45%100)*.1,(i/4500)*.1){Row=i/4500,Column=i/45%100,Judge="UNMEASURED",Source="KEPT",IsMeasurementOffsetInitialized=true}).ToArray(); ⟦EOL⟧
+// 해설 L114: 값을 대상에 대입합니다: source=new(new("PERF-SYNTHETIC","SYNTHETIC-RUN","INITIAL_ZERO","SYNTHETIC-COORD"),points,points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero),new(30,200,5),(_,_,_)=>new(true,"synthetic no-device field"),5,5,"","Synthetic perform / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(new("PERF-SYNTHETIC","SYNTHETIC-RUN","INITIAL_ZERO","SYNTHETIC-COORD"),points,points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero),new(30,200,5),(_,_,_)=>new(true,"synthetic no-device field"),5,5,"","Synthetic perf… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("PERF-SYNTH
+L000114 |             source=new(new("PERF-SYNTHETIC","SYNTHETIC-RUN","INITIAL_ZERO","SYNTHETIC-COORD"),points,points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero),new(30,200,5),(_,_,_)=>new(true,"synthetic no-device field"),5,5,"","Synthetic performance population") ⟦EOL⟧
+// 해설 L115: 값을 대상에 대입합니다: StoredInitializedOffsetKeys=points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(p=>p.OffsetKey)
+L000115 |             {StoredInitializedOffsetKeys=points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal)}; ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 .ctor.
+L000116 |         } ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · bool Program.ImmediateBackend.IsSimulation
+L000117 |         public bool IsSimulation=>false;public string StateDirectory{get;} ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(source) / 호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(source);
+L000118 |         public Task<CManualInspectionSource> LoadAsync(string? path,CancellationToken token,IReadOnlyList<string>? displayKeys=null){token.ThrowIfCancellationRequested();return Task.FromResult(source);} ⟦EOL⟧
+// 해설 L119: 비동기 완료를 기다립니다: await Task.Yield() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Yield() / 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Require(s.Context==source.Context,"same synthetic native context")
+L000119 |         public async Task EnsureCurrentAsync(CManualInspectionSource s,CancellationToken token){CurrentChecks++;await Task.Yield();token.ThrowIfCancellationRequested();Require(s.Context==source.Context,"same synthetic native context");} ⟦EOL⟧
+// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · void Program.ImmediateBackend.GuardOperation()
+L000120 |         public void GuardOperation(){} ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Program.ImmediateBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drilling.Common.Review.ManualI
+L000121 |         public async Task<CManualInspectionMeasurement> ExecutePointAsync(CManualInspectionSource s,string key,EN_MANUAL_OPERATION_KIND kind,Action<string> progress,CancellationToken token) ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다 · 소속 ExecutePointAsync.
+L000122 |         { ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Benchmark forbids movement") / 조건에 따라 분기합니다: if (kind!=EN_MANUAL_OPERATION_KIND.Measure) / 예외를 발생/전달합니다: throw new InvalidOperationException("Benchmark forbids movement");
+L000123 |             if(kind!=EN_MANUAL_OPERATION_KIND.Measure){MotionCalls++;throw new InvalidOperationException("Benchmark forbids movement");} ⟦EOL⟧
+// 해설 L124: 비동기 완료를 기다립니다: await Task.Yield() / 함수·델리게이트 또는 객체 생성자를 호출합니다: progress("Synthetic Vision response pending; no device") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Yield() / 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000124 |             progress("Synthetic Vision response pending; no device");await Task.Yield();token.ThrowIfCancellationRequested();Measures++; ⟦EOL⟧
+// 해설 L125: 값을 대상에 대입합니다: RawData="Synthetic observation "+Measures / 함수·델리게이트 또는 객체 생성자를 호출합니다: s.Points.First(p=>p.Key==key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(key,new("OK",2.25,-1.5,"PERF-RAW-"+Measures,s.Context.RecipeId,s.Context.RunId,s.Context.CoordinateSignature){RawData="Synthetic observation "+Measures},p.XMm,p.YMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("OK",2.25,-1.5,"PERF-RAW-"+Measures,s.Context.RecipeId,s.Context.RunId,s.Context.CoordinateSignature){RawData="Synthetic observation "+Measures} / 지역 변수를
+L000125 |             var p=s.Points.First(p=>p.Key==key);BeforeReturn?.Invoke();return new(key,new("OK",2.25,-1.5,"PERF-RAW-"+Measures,s.Context.RecipeId,s.Context.RunId,s.Context.CoordinateSignature){RawData="Synthetic observation "+Measures},p.XMm,p.YMm); ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 ExecutePointAsync.
+L000126 |         } ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Benchmark forbids flying") / 예외를 발생/전달합니다: throw new InvalidOperationException("Benchmark forbids flying")
+L000127 |         public Task ExecuteFlyingAsync(CManualInspectionSource s,IReadOnlyList<string> keys,Action<CManualInspectionMeasurement> measured,Action<string> progress,CancellationToken token)=>throw new InvalidOperationException("Benchmark forbids flying"); ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Benchmark forbids offset saving") / 예외를 발생/전달합니다: throw new InvalidOperationException("Benchmark forbids offset saving");
+L000128 |         public Task<string> SaveAsync(CManualInspectionSource s,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values,string identity,IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> rows,CancellationToken token,IReadOnlyDictionary<string,string>? consumed=null){Saves++;throw new InvalidOperationException("Benchmark forbids offset saving");} ⟦EOL⟧
+// 해설 L129: 선언·서명/매개변수·접근 조건입니다 · void Program.ImmediateBackend.Stop()
+L000129 |         public void Stop(){} ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다.
+L000130 |     } ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다.
+L000131 | } ⟦EOL⟧

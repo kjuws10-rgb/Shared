@@ -1,0 +1,301 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000004 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000005 | using Drilling.UI.Views; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000007 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 | /// <summary>Explicit fixture, isolated from equipment managers and active Recipe/Offset folders.</summary> ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public sealed class CManualInspectionReplayBackend : IManualInspectionBackend
+L000010 | public sealed class CManualInspectionReplayBackend : IManualInspectionBackend ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._scenario
+L000012 |     private readonly string _scenario; ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION? Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._imported
+L000013 |     private readonly ST_MANUAL_SESSION? _imported; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSource? Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._source
+L000014 |     private CManualInspectionSource? _source; ⟦EOL⟧
+// 해설 L15: 변수의 초기값을 지정합니다: _values = []
+L000015 |     private Dictionary<string, ST_MANUAL_OFFSET> _values = []; ⟦EOL⟧
+// 해설 L16: 변수의 초기값을 지정합니다: _truth = []
+L000016 |     private readonly Dictionary<string, ST_MANUAL_OFFSET> _truth = []; ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() / 변수의 초기값을 지정합니다: _request = new()
+L000017 |     private CManualInspectionUiRequest _request = new(); ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._stop
+L000018 |     private bool _stop; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._attempt
+L000019 |     private int _attempt; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Menu.Menus.CManualInspectionReplayBackend._faultAt
+L000020 |     private int _faultAt; ⟦EOL⟧
+// 해설 L21: 변수의 초기값을 지정합니다: _positionKey = ""
+L000021 |     private string _positionKey = ""; ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.IsSimulation
+L000022 |     public bool IsSimulation => true; ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.StateDirectory
+L000023 |     public string StateDirectory { get; } ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LastSavedValues
+L000024 |     public IReadOnlyDictionary<string, ST_MANUAL_OFFSET> LastSavedValues => _values; ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.CManualInspectionReplayBackend(string, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?)
+L000025 |     public CManualInspectionReplayBackend(string scenario, string directory, ST_MANUAL_SESSION? imported = null) ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 .ctor.
+L000026 |     { ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("지원하지 않는 SIM 예제입니다.") / 조건에 따라 분기합니다: if (scenario is not ("normal" or "good" or "stress")) / 예외를 발생/전달합니다: throw new InvalidOperationException("지원하지 않는 SIM 예제입니다.");
+L000027 |         if (scenario is not ("normal" or "good" or "stress")) throw new InvalidOperationException("지원하지 않는 SIM 예제입니다."); ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: _scenario = scenario / 값을 대상에 대입합니다: _imported = imported / 값을 대상에 대입합니다: StateDirectory = Path.Combine(directory, "Simulation") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory, "Simulation")
+L000028 |         _scenario = scenario; _imported = imported; StateDirectory = Path.Combine(directory, "Simulation"); ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 .ctor.
+L000029 |     } ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest)
+L000030 |     public void Configure(CManualInspectionUiRequest request) ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 Configure.
+L000031 |     { ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(request.Speed) / 조건에 따라 분기합니다: if (!double.IsFinite(request.Speed) || request.Speed <= 0 || request.Speed > 16 || request.Fault is not ("NONE" or "VISION_TIMEOUT" or "PLC_STALE" or "UID_MISMATCH"))
+L000032 |         if (!double.IsFinite(request.Speed) || request.Speed <= 0 || request.Speed > 16 ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest)
+L000033 |             || request.Fault is not ("NONE" or "VISION_TIMEOUT" or "PLC_STALE" or "UID_MISMATCH")) ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SIM 속도/오류 조건을 확인하세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("SIM 속도/오류 조건을 확인하세요.");
+L000034 |             throw new InvalidOperationException("SIM 속도/오류 조건을 확인하세요."); ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: _request = request / 값을 대상에 대입합니다: _attempt = 0 / 값을 대상에 대입합니다: _faultAt = Math.Max(0, request.Keys.Count / 2) / 값을 대상에 대입합니다: _stop = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, request.Keys.Count / 2)
+L000035 |         _request = request; _attempt = 0; _faultAt = Math.Max(0, request.Keys.Count / 2); _stop = false; ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 Configure.
+L000036 |     } ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSource> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generi
+L000037 |     public Task<CManualInspectionSource> LoadAsync(string? resultPath, CancellationToken token, IReadOnlyList<string>? displayKeys = null) ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000038 |     { ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SIM 예제는 실제 결과 파일과 섞지 않습니다.") / 조건에 따라 분기합니다: if (resultPath is not null) / 예외를 발생/전달합니다: throw new InvalidOperationException("SIM 예제는 실제 결과 파일과 섞지 않습니다.");
+L000039 |         if (resultPath is not null) throw new InvalidOperationException("SIM 예제는 실제 결과 파일과 섞지 않습니다."); ⟦EOL⟧
+// 해설 L40: 조건에 따라 결과식을 선택합니다: _scenario == "stress" ? 25 : 8 / 조건에 따라 결과식을 선택합니다: n == 25 ? .16 : .5 / 지역 변수를 선언합니다: var n = _scenario == "stress" ? 25 : 8; / 지역 변수를 선언합니다: var spacing = n == 25 ? .16 : .5; / 변수의 초기값을 지정합니다: n = _scenario == "stress" ? 25 : 8 / 변수의 초기값을 지정합니다: spacing = n == 25 ? .16 : .5
+L000040 |         var n = _scenario == "stress" ? 25 : 8; var spacing = n == 25 ? .16 : .5; ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_CONTEXT("SIM_A3_REVIEW", "SIM-RUN-" + Guid.NewGuid().ToString("N"), "SIM-INITIAL", "SIM-DESIGN-UM-v1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var context = _imported?.Context ?? new ST_MANUAL_CONTEXT("SIM_A3_REVIEW", "SIM-RUN-" + Guid.NewGuid().ToString("N"), "SIM-INITIAL", "SIM-DESIGN-UM-v1"); / 변수의 초기값을 지정합니다: context = _imported?.Context ?? new ST_MANUAL_CONTEXT("SIM_A3_REVIEW", "SIM-RUN-" + Guid.NewGuid().ToStrin
+L000041 |         var context = _imported?.Context ?? new ST_MANUAL_CONTEXT("SIM_A3_REVIEW", "SIM-RUN-" + Guid.NewGuid().ToString("N"), "SIM-INITIAL", "SIM-DESIGN-UM-v1"); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_MANUAL_POINT>(16 * n * n) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _truth.Clear() / 지역 변수를 선언합니다: var points = new List<ST_MANUAL_POINT>(16 * n * n); / 변수의 초기값을 지정합니다: points = new List<ST_MANUAL_POINT>(16 * n * n)
+L000042 |         var points = new List<ST_MANUAL_POINT>(16 * n * n); _truth.Clear(); ⟦EOL⟧
+// 해설 L43: 초기화·조건·증감이 있는 반복입니다: for (var cell = 1; cell <= 16; cell++) / 초기화·조건·증감이 있는 반복입니다: for (var row = 0; row < n; row++) / 초기화·조건·증감이 있는 반복입니다: for (var col = 0; col < n; col++) / 변수의 초기값을 지정합니다: cell = 1 / 변수의 초기값을 지정합니다: row = 0 / 변수의 초기값을 지정합니다: col = 0
+L000043 |         for (var cell = 1; cell <= 16; cell++) for (var row = 0; row < n; row++) for (var col = 0; col < n; col++) ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000044 |         { ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 지역 변수를 선언합니다: var head = (cell - 1) % 8 + 1; / 지역 변수를 선언합니다: var shot = row * n + col + 1; / 변수의 초기값을 지정합니다: head = (cell - 1) % 8 + 1 / 변수의 초기값을 지정합니다: shot = row * n + col + 1
+L000045 |             token.ThrowIfCancellationRequested(); var head = (cell - 1) % 8 + 1; var shot = row * n + col + 1; ⟦EOL⟧
+// 해설 L46: 지역 변수를 선언합니다: var key = $"C{cell}/H{head}/S{shot}/B11"; / 변수의 초기값을 지정합니다: key = $"C{cell}/H{head}/S{shot}/B11"
+L000046 |             var key = $"C{cell}/H{head}/S{shot}/B11"; ⟦EOL⟧
+// 해설 L47: 지역 변수를 선언합니다: var u = (double)col / (n - 1); / 지역 변수를 선언합니다: var v = (double)row / (n - 1); / 변수의 초기값을 지정합니다: u = (double)col / (n - 1) / 변수의 초기값을 지정합니다: v = (double)row / (n - 1)
+L000047 |             var u = (double)col / (n - 1); var v = (double)row / (n - 1); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), -(-1.4 + .11 * (cell % 5) + .5 * Math.Cos(u * Math.PI) - .45 * v)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Sin(u * Math.PI) / 지역 변수를 선언합니다: var truth = new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), -(-1.4 + .11 * (cell % 5) + .5 * Math.Cos(u * Math.PI) - .45 * v)); / 변수의 초기값을 지정합니다: truth = new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), -(-1.4 + .11
+L000048 |             var truth = new ST_MANUAL_OFFSET(-(1.2 + .13 * (cell % 4) + .7 * Math.Sin(u * Math.PI) + .55 * v), ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Cos(u * Math.PI)
+L000049 |                 -(-1.4 + .11 * (cell % 5) + .5 * Math.Cos(u * Math.PI) - .45 * v)); ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: _truth[key] = truth
+L000050 |             _truth[key] = truth; ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_POINT(key, cell, head, shot, 11, ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 * 40 + row * spacing) { Row = row, Column = col, Masked = row == 0 && col == 0 } / 지역 변수를 선언합니다: var p = new ST_MANUAL_POINT(key, cell, head, shot, 11, ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 * 40 + row * spacing) { Row = row, Column = col, Masked = row == 0 && col == 0 }; / 변수의 초기값을 지정합니다: p = new ST_MANUAL_POINT(key, cell, head, shot, 11, ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 *
+L000051 |             var p = new ST_MANUAL_POINT(key, cell, head, shot, 11, ⟦EOL⟧
+// 해설 L52: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSource> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generi
+L000052 |                 ((cell - 1) % 4) * 40 + col * spacing, (cell - 1) / 4 * 40 + row * spacing) ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: Row = row / 값을 대상에 대입합니다: Column = col / 값을 대상에 대입합니다: Masked = row == 0 && col == 0
+L000053 |             { Row = row, Column = col, Masked = row == 0 && col == 0 }; ⟦EOL⟧
+// 해설 L54: 조건에 따라 분기합니다: if (!p.Masked && !(_scenario != "good" && shot % 23 == 0))
+L000054 |             if (!p.Masked && !(_scenario != "good" && shot % 23 == 0)) ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000055 |             { ⟦EOL⟧
+// 해설 L56: 조건에 따라 분기합니다: if (_scenario != "good" && shot % 37 == 0)
+L000056 |                 if (_scenario != "good" && shot % 37 == 0) ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: p = p with { Judge = "ERROR", Source = "MEASURED", OriginalMeasurement = new("ERROR", null, null, "", context.RecipeId, context.RunId, context.CoordinateSignature) { RawData = "SIM 촬영 오류" }, MeasurementVersion = 1 } / 값을 대상에 대입합니다: Judge = "ERROR" / 값을 대상에 대입합니다: Source = "MEASURED" / 값을 대상에 대입합니다: OriginalMeasurement = new("ERROR", null, null, "", context.RecipeId, context.RunId, context.CoordinateSignature) { RawData = "SIM 촬영 오류" } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("ERROR", null, null, "", context.RecipeId, context.Run
+L000057 |                     p = p with { Judge = "ERROR", Source = "MEASURED", OriginalMeasurement = new("ERROR", null, null, "", context.RecipeId, context.RunId, context.CoordinateSignature) ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: RawData = "SIM 촬영 오류" / 값을 대상에 대입합니다: MeasurementVersion = 1
+L000058 |                     { RawData = "SIM 촬영 오류" }, MeasurementVersion = 1 }; ⟦EOL⟧
+// 해설 L59: 앞 조건이 거짓인 경로입니다: else
+L000059 |                 else ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000060 |                 { ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: XUm = -(11 + cell / 10.0) / 조건에 따라 결과식을 선택합니다: _scenario != "good" && shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth / 지역 변수를 선언합니다: var error = _scenario != "good" && shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth; / 변수의 초기값을 지정합니다: error = _scenario != "good" && shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth
+L000061 |                     var error = _scenario != "good" && shot % 11 == 0 ? truth with { XUm = -(11 + cell / 10.0) } : truth; ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Measure(context, p.Key, error) / 지역 변수를 선언합니다: var m = Measure(context, p.Key, error); / 변수의 초기값을 지정합니다: m = Measure(context, p.Key, error)
+L000062 |                     var m = Measure(context, p.Key, error); ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: p = p with { Judge = m.Judge, Source = "MEASURED", ErrorXUm = error.XUm, ErrorYUm = error.YUm, OriginalMeasurement = m, MeasurementVersion = 1 } / 값을 대상에 대입합니다: Judge = m.Judge / 값을 대상에 대입합니다: Source = "MEASURED" / 값을 대상에 대입합니다: ErrorXUm = error.XUm / 값을 대상에 대입합니다: ErrorYUm = error.YUm / 값을 대상에 대입합니다: OriginalMeasurement = m / 값을 대상에 대입합니다: MeasurementVersion = 1
+L000063 |                     p = p with { Judge = m.Judge, Source = "MEASURED", ErrorXUm = error.XUm, ErrorYUm = error.YUm, OriginalMeasurement = m, MeasurementVersion = 1 }; ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000064 |                 } ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000065 |             } ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Add(p)
+L000066 |             points.Add(p); ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000067 |         } ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: _values = points.ToDictionary(p => p.Key, p => _imported?.ActiveValuesByPointKey.GetValueOrDefault(p.Key) ?? ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToDictionary(p => p.Key, p => _imported?.ActiveValuesByPointKey.GetValueOrDefault(p.Key) ?? ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .ActiveValuesByPointKey.GetValueOrDefault(p.Key)
+L000068 |         _values = points.ToDictionary(p => p.Key, p => _imported?.ActiveValuesByPointKey.GetValueOrDefault(p.Key) ?? ST_MANUAL_OFFSET.Zero); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_LIMITS(30, 200, 5) / 지역 변수를 선언합니다: var limits = new ST_MANUAL_LIMITS(30, 200, 5); / 변수의 초기값을 지정합니다: limits = new ST_MANUAL_LIMITS(30, 200, 5)
+L000069 |         var limits = new ST_MANUAL_LIMITS(30, 200, 5); ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Field(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET, Drilling.Common.Review.Man
+L000070 |         ST_MANUAL_FIELD_RESULT Field(ST_MANUAL_POINT p, ST_MANUAL_OFFSET f, ST_MANUAL_LIMITS l) ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 Field.
+L000071 |         { ⟦EOL⟧
+// 해설 L72: 지역 변수를 선언합니다: var x = (p.Column - (n - 1) / 2.0) * spacing + f.XUm / 1000; / 변수의 초기값을 지정합니다: x = (p.Column - (n - 1) / 2.0) * spacing + f.XUm / 1000
+L000072 |             var x = (p.Column - (n - 1) / 2.0) * spacing + f.XUm / 1000; ⟦EOL⟧
+// 해설 L73: 지역 변수를 선언합니다: var y = (p.Row - (n - 1) / 2.0) * spacing + f.YUm / 1000; / 변수의 초기값을 지정합니다: y = (p.Row - (n - 1) / 2.0) * spacing + f.YUm / 1000
+L000073 |             var y = (p.Row - (n - 1) / 2.0) * spacing + f.YUm / 1000; ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(Math.Abs(x) <= l.FieldWidthMm / 2 && Math.Abs(y) <= l.FieldWidthMm / 2, "SIM Field 범위 확인") { ScannerXMm = x, ScannerYMm = y } / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y) / 호출자에게 값 또는 제어를 반환합니다: return new(Math.Abs(x) <= l.FieldWidthMm / 2 && Math.Abs(y) <= l.FieldWidthMm / 2, "SIM Field 범위 확인") { ScannerXMm = x, ScannerYMm = y };
+L000074 |             return new(Math.Abs(x) <= l.FieldWidthMm / 2 && Math.Abs(y) <= l.FieldWidthMm / 2, "SIM Field 범위 확인") ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: ScannerXMm = x / 값을 대상에 대입합니다: ScannerYMm = y
+L000075 |             { ScannerXMm = x, ScannerYMm = y }; ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 Field.
+L000076 |         } ⟦EOL⟧
+// 해설 L77: 값을 대상에 대입합니다: _source = new(context, points, new Dictionary<string, ST_MANUAL_OFFSET>(_values), limits, Field, 5, 5, "", $"SIM · {_scenario} · {points.Count:N0}점 · 설비와 활성 보정 미연결") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(context, points, new Dictionary<string, ST_MANUAL_OFFSET>(_values), limits, Field, 5, 5, "", $"SIM · {_scenario} · {points.Count:N0}점 · 설비와 활성 보정 미연결") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_MANUAL_OFFSET>(_values)
+L000077 |         _source = new(context, points, new Dictionary<string, ST_MANUAL_OFFSET>(_values), limits, Field, 5, 5, "", $"SIM · {_scenario} · {points.Count:N0}점 · 설비와 활성 보정 미연결"); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(_source) / 호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(_source);
+L000078 |         return Task.FromResult(_source); ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 LoadAsync.
+L000079 |     } ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.GuardOperation()
+L000080 |     public void GuardOperation() { } ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.EnsureCurrentAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.CancellationToken)
+L000081 |     public Task EnsureCurrentAsync(CManualInspectionSource source, CancellationToken token) ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SIM Run이 다릅니다.") / 조건에 따라 분기합니다: if (_source?.Context.RunId != source.Context.RunId) / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 예외를 발생/전달합니다: throw new InvalidOperationException("SIM Run이 다릅니다.");
+L000082 |     { token.ThrowIfCancellationRequested(); if (_source?.Context.RunId != source.Context.RunId) throw new InvalidOperationException("SIM Run이 다릅니다."); return Task.CompletedTask; } ⟦EOL⟧
+// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionPosition> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ReadCurrentPositionAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, Syste
+L000083 |     public async Task<CManualInspectionPosition> ReadCurrentPositionAsync(CManualInspectionSource source,CancellationToken token) ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 ReadCurrentPositionAsync.
+L000084 |     { ⟦EOL⟧
+// 해설 L85: 비동기 완료를 기다립니다: await EnsureCurrentAsync(source,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: EnsureCurrentAsync(source,token)
+L000085 |         await EnsureCurrentAsync(source,token); ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.FirstOrDefault(point=>point.Key==_positionKey) / 지역 변수를 선언합니다: var point=source.Points.FirstOrDefault(point=>point.Key==_positionKey); / 변수의 초기값을 지정합니다: point=source.Points.FirstOrDefault(point=>point.Key==_positionKey)
+L000086 |         var point=source.Points.FirstOrDefault(point=>point.Key==_positionKey); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null,double.NaN,double.NaN) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.Key,point.XMm,point.YMm) / 조건에 따라 결과식을 선택합니다: point is null?new(null,double.NaN,double.NaN):new(point.Key,point.XMm,point.YMm) / 호출자에게 값 또는 제어를 반환합니다: return point is null?new(null,double.NaN,double.NaN):new(point.Key,point.XMm,point.YMm);
+L000087 |         return point is null?new(null,double.NaN,double.NaN):new(point.Key,point.XMm,point.YMm); ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 ReadCurrentPositionAsync.
+L000088 |     } ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, D
+L000089 |     public async Task<CManualInspectionMeasurement> ExecutePointAsync(CManualInspectionSource source, string key, ⟦EOL⟧
+// 해설 L90: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, D
+L000090 |         EN_MANUAL_OPERATION_KIND kind, Action<string> progress, CancellationToken token) ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 ExecutePointAsync.
+L000091 |     { ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: new OperationCanceledException("SIM STOP", token) / 조건에 따라 분기합니다: if (_stop) / 예외를 발생/전달합니다: throw new OperationCanceledException("SIM STOP", token);
+L000092 |         if (_stop) throw new OperationCanceledException("SIM STOP", token); ⟦EOL⟧
+// 해설 L93: 조건에 따라 분기합니다: if (kind == EN_MANUAL_OPERATION_KIND.Measure && _positionKey != key)
+L000093 |         if (kind == EN_MANUAL_OPERATION_KIND.Measure && _positionKey != key) ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("SIM 현재 위치와 선택점이 다릅니다. 먼저 해당 위치로 이동하세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("SIM 현재 위치와 선택점이 다릅니다. 먼저 해당 위치로 이동하세요.");
+L000094 |             throw new InvalidOperationException("SIM 현재 위치와 선택점이 다릅니다. 먼저 해당 위치로 이동하세요."); ⟦EOL⟧
+// 해설 L95: 비동기 완료를 기다립니다: await Task.Delay(Math.Max(1, (int)(40 / _request.Speed)), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(Math.Max(1, (int)(40 / _request.Speed)), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, (int)(40 / _request.Speed))
+L000095 |         await Task.Delay(Math.Max(1, (int)(40 / _request.Speed)), token); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: progress("SIM 이동/측정 · 설비 명령 없음")
+L000096 |         progress("SIM 이동/측정 · 설비 명령 없음"); ⟦EOL⟧
+// 해설 L97: 조건에 따라 분기합니다: if (_request.Fault != "NONE" && _attempt++ == _faultAt)
+L000097 |         if (_request.Fault != "NONE" && _attempt++ == _faultAt) ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("SIM 결과 식별 정보 불일치") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("SIM " + _request.Fault) / 조건에 따라 결과식을 선택합니다: _request.Fault == "UID_MISMATCH" ? new InvalidDataException("SIM 결과 식별 정보 불일치") : new TimeoutException("SIM " + _request.Fault) / 예외를 발생/전달합니다: throw _request.Fault == "UID_MISMATCH" ? new InvalidDataException("SIM 결과 식별 정보 불일치") : new TimeoutException("SIM " + _request.Fault);
+L000098 |             throw _request.Fault == "UID_MISMATCH" ? new InvalidDataException("SIM 결과 식별 정보 불일치") : new TimeoutException("SIM " + _request.Fault); ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(p => p.Key == key) / 지역 변수를 선언합니다: var point = source.Points.First(p => p.Key == key); / 변수의 초기값을 지정합니다: point = source.Points.First(p => p.Key == key)
+L000099 |         var point = source.Points.First(p => p.Key == key); ⟦EOL⟧
+// 해설 L100: 지역 변수를 선언합니다: var truth = _truth[key]; / 변수의 초기값을 지정합니다: truth = _truth[key]
+L000100 |         var truth = _truth[key]; ⟦EOL⟧
+// 해설 L101: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000101 |         // Applying software offsets does not remake holes in the same glass/run. The fixture must ⟦EOL⟧
+// 해설 L102: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000102 |         // not show improved measurements until an explicitly new simulated machining Run is opened. ⟦EOL⟧
+// 해설 L103: 조건에 따라 결과식을 선택합니다: _request.Scenario == "same" && point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ? new ST_MANUAL_OFFSET(x, y) : truth / 지역 변수를 선언합니다: var error = _request.Scenario == "same" && point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ? new ST_MANUAL_OFFSET(x, y) : truth; / 변수의 초기값을 지정합니다: error = _request.Scenario == "same" && point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ? new ST_MANUAL_OFFSET(x, y) : truth
+L000103 |         var error = _request.Scenario == "same" && point.OriginalMeasurement is { ErrorXUm: double x, ErrorYUm: double y } ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(x, y)
+L000104 |             ? new ST_MANUAL_OFFSET(x, y) : truth; ⟦EOL⟧
+// 해설 L105: 값을 대상에 대입합니다: _positionKey = key / 조건에 따라 분기합니다: if (kind != EN_MANUAL_OPERATION_KIND.Measure)
+L000105 |         if (kind != EN_MANUAL_OPERATION_KIND.Measure) _positionKey = key; ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(key, Measure(source.Context, key, error), point.XMm, point.YMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measure(source.Context, key, error) / 호출자에게 값 또는 제어를 반환합니다: return new(key, Measure(source.Context, key, error), point.XMm, point.YMm);
+L000106 |         return new(key, Measure(source.Context, key, error), point.XMm, point.YMm); ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 ExecutePointAsync.
+L000107 |     } ⟦EOL⟧
+// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000108 |     public Task ExecuteFlyingAsync(CManualInspectionSource source, IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000109 |         Action<CManualInspectionMeasurement> measured, Action<string> progress, CancellationToken token) ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFlyingAsync(source,keys,measured,progress,_=>{},token)
+L000110 |         => ExecuteFlyingAsync(source,keys,measured,progress,_=>{},token); ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000111 |     public async Task ExecuteFlyingAsync(CManualInspectionSource source, IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000112 |         Action<CManualInspectionMeasurement> measured, Action<string> progress, ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000113 |         Action<IReadOnlyList<string>> activeTargets, CancellationToken token) ⟦EOL⟧
+// 해설 L114: 비동기 완료를 기다립니다: await ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,_=>Task.CompletedTask,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,_=>Task.CompletedTask,token)
+L000114 |         =>await ExecuteFlyingAsync(source,keys,measured,progress,activeTargets,_=>Task.CompletedTask,token); ⟦EOL⟧
+// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000115 |     public async Task ExecuteFlyingAsync(CManualInspectionSource source,IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000116 |         Action<CManualInspectionMeasurement> measured,Action<string> progress, ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Acti
+L000117 |         Action<IReadOnlyList<string>> activeTargets,Func<CancellationToken,Task> afterLine,CancellationToken token) ⟦EOL⟧
+// 해설 L118: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000118 |     { ⟦EOL⟧
+// 해설 L119: 예외 처리 범위입니다: try
+L000119 |         try ⟦EOL⟧
+// 해설 L120: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000120 |         { ⟦EOL⟧
+// 해설 L121: 컬렉션 요소를 순회합니다: foreach (var key in keys)
+L000121 |             foreach (var key in keys) ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000122 |             { ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000123 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L124: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000124 |                 // Replay executes one synthetic point at a time. Do not mark later cells/rows ⟦EOL⟧
+// 해설 L125: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000125 |                 // as active merely because they belong to the requested Flying batch. ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: activeTargets([key])
+L000126 |                 activeTargets([key]); ⟦EOL⟧
+// 해설 L127: 비동기 완료를 기다립니다: await ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measured(await ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token)
+L000127 |                 measured(await ExecutePointAsync(source,key,EN_MANUAL_OPERATION_KIND.Flying,progress,token)); ⟦EOL⟧
+// 해설 L128: 비동기 완료를 기다립니다: await afterLine(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: afterLine(token)
+L000128 |                 await afterLine(token); ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000129 |             } ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000130 |         } ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: activeTargets([]) / 종료 정리 구간입니다: finally
+L000131 |         finally { activeTargets([]); } ⟦EOL⟧
+// 해설 L132: 구문 블록 경계입니다 · 소속 ExecuteFlyingAsync.
+L000132 |     } ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drillin
+L000133 |     public Task<string> SaveAsync(CManualInspectionSource source, IReadOnlyDictionary<string, ST_MANUAL_OFFSET> values, ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drillin
+L000134 |         string sourceIdentity, IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> measuredRows, CancellationToken token, ⟦EOL⟧
+// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drillin
+L000135 |         IReadOnlyDictionary<string, string>? consumedMeasurements = null) ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다 · 소속 SaveAsync.
+L000136 |     { ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var id = "SIM-REV-" + Guid.NewGuid().ToString("N"); / 변수의 초기값을 지정합니다: id = "SIM-REV-" + Guid.NewGuid().ToString("N")
+L000137 |         token.ThrowIfCancellationRequested(); var id = "SIM-REV-" + Guid.NewGuid().ToString("N"); ⟦EOL⟧
+// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionBackend.AtomicText(Path.Combine(StateDirectory, "Revisions", id + ".json"), JsonSerializer.Serialize(values)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(StateDirectory, "Revisions", id + ".json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(values)
+L000138 |         CManualInspectionBackend.AtomicText(Path.Combine(StateDirectory, "Revisions", id + ".json"), JsonSerializer.Serialize(values)); ⟦EOL⟧
+// 해설 L139: 값을 대상에 대입합니다: _values = new(values) / 값을 대상에 대입합니다: _source = _source! with { Context = _source.Context with { RevisionId = id }, Values = new Dictionary<string, ST_MANUAL_OFFSET>(_values) } / 값을 대상에 대입합니다: Context = _source.Context with { RevisionId = id } / 값을 대상에 대입합니다: RevisionId = id / 값을 대상에 대입합니다: Values = new Dictionary<string, ST_MANUAL_OFFSET>(_values) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(values) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_MANUAL_OFFSET>(_values)
+L000139 |         _values = new(values); _source = _source! with { Context = _source.Context with { RevisionId = id }, Values = new Dictionary<string, ST_MANUAL_OFFSET>(_values) }; ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.FromResult(id) / 호출자에게 값 또는 제어를 반환합니다: return Task.FromResult(id);
+L000140 |         return Task.FromResult(id); ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 SaveAsync.
+L000141 |     } ⟦EOL⟧
+// 해설 L142: 값을 대상에 대입합니다: _stop = true
+L000142 |     public void Stop() => _stop = true; ⟦EOL⟧
+// 해설 L143: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Measure(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, string, Drilling.Common.Rev
+L000143 |     private static ST_MANUAL_MEASUREMENT Measure(ST_MANUAL_CONTEXT c, string key, ST_MANUAL_OFFSET error) ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 Measure.
+L000144 |     { ⟦EOL⟧
+// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}") / 지역 변수를 선언합니다: var raw = FormattableString.Invariant($"SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}"); / 변수의 초기값을 지정합니다: raw = FormattableString.Invariant($"SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}")
+L000145 |         var raw = FormattableString.Invariant($"SIM-DESIGN-UM:{error.XUm:R},{error.YUm:R}"); ⟦EOL⟧
+// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(Math.Abs(error.XUm) <= 5 && Math.Abs(error.YUm) <= 5 ? "OK" : "NG", error.XUm, error.YUm, CManualInspectionBackend.Digest(c.RunId + key + raw), c.RecipeId, c.RunId, c.CoordinateSignature) { RawData = raw } / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(error.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(error.YUm) / 조건에 따라 결과식을 선택합니다: Math.Abs(error.XUm) <= 5 && Math.Abs(error.YUm) <= 5 ? "OK" : "NG" / 호출자에게 값 또는 제어를 반환합니다: return new(Math.Abs(error.XUm) <= 5 && Math.Abs(error.YUm) <= 5 ? "OK" : "NG", error.XUm, err
+L000146 |         return new(Math.Abs(error.XUm) <= 5 && Math.Abs(error.YUm) <= 5 ? "OK" : "NG", error.XUm, error.YUm, ⟦EOL⟧
+// 해설 L147: 값을 대상에 대입합니다: RawData = raw / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionBackend.Digest(c.RunId + key + raw)
+L000147 |             CManualInspectionBackend.Digest(c.RunId + key + raw), c.RecipeId, c.RunId, c.CoordinateSignature) { RawData = raw }; ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 Measure.
+L000148 |     } ⟦EOL⟧
+// 해설 L149: 구문 블록 경계입니다.
+L000149 | } ⟦EOL⟧

@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "a3-report-content-independent/1",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "comparisonCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "passed": true,
+  "scope": "Independent content/call-path review of7reportMarkdown + integratedSVG; no source/equipment execution. Future finalization placeholders explicitly deferred.",
+  "filesReviewed": {
+    "report/00_Commit_변경요약.md": {
+      "sha256": "522bdc8151c82d09478f0e7ff1d95e3b5f13cf27222e7a914fe52aadbad3e1f4",
+      "bytes": 2797,
+      "lines": 23
+    },
+    "report/01_데이터구조와흐름.md": {
+      "sha256": "f2293185a18d0a26253682c9d26bdbb29c8c0b28fd2c6049c1ece69fbe4769ef",
+      "bytes": 4210,
+      "lines": 27
+    },
+    "report/02_가공_Review_영향.md": {
+      "sha256": "05129b66e7c756603819ffb2e9d1406f0eb04bc0c108d495f75f9747afcedc24",
+      "bytes": 5082,
+      "lines": 37
+    },
+    "report/03_통합흐름도.md": {
+      "sha256": "50dee106140c9c0068a17f5ea47e04ddc1e68ad906bf6ec1f03ecddfcb0c834b",
+      "bytes": 1042,
+      "lines": 24
+    },
+    "report/04_위험도별발견사항.md": {
+      "sha256": "ce0c1c93e6494dadb9e33e492e12a05778790f53a180567f680481e93553c06a",
+      "bytes": 5331,
+      "lines": 23
+    },
+    "report/05_근거와검증.md": {
+      "sha256": "f62256877ca9612f7ebcbb697e042b1d2a845091751ebdd9bcc76d4ec9845af5",
+      "bytes": 2719,
+      "lines": 21
+    },
+    "report/README.md": {
+      "sha256": "e1e20c9358fd683964b3cd813fe2c51b654149738fccaeb1894d282ab68c1062",
+      "bytes": 2136,
+      "lines": 24
+    },
+    "report/diagrams/integrated.svg": {
+      "sha256": "5cd881bbb4712adc022db1689628b4f5e6a53fbaab3bf5fb2be41c4d79e20ce6",
+      "bytes": 7318,
+      "lines": 54
+    }
+  },
+  "sourceEvidenceSHA256": {
+    "Drilling.UI/Views/CCorrectionView.xaml": "54c490a602711dce21828e7e19d67701dbcc6b8c30091eceefe40273f5e67466",
+    "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs": "7c532f1b1a79708421a7531da45d1551a238b9f8e3cbce8f98dd98e480703850",
+    "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs": "9be342a4cabded390f606296f3d04efbd0c733e9e8e951af115c9ff43f647e33",
+    "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs": "a1ec3bd1ad5ec3a0cfe25e54c0e5b7f81497450d50594487ed06b22988cb99c6",
+    "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs": "40ff0fb85e2fb81d27a98b4980bf7ff243100c1a3430dc7e3f675d3aaa688623",
+    "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs": "a782dc8bf8302a9b44f3b7bfeda2878dc3e9f3972945864ca3e774f4790e7861",
+    "Drilling.UI/Menu/Menus/CMenuCorrection.cs": "7a2580395bbd4d023954f6ed25de48103de00c028d616589568899bc13ac299e",
+    "Drilling.UI/CRootView.cs": "b66807296ef14991ea459e1278d68b9d0d1b3a5237e8527d52a872022d64efec",
+    "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs": "4d1753b71ff3fb62b022b362e94f95c9832452841d3c81f21b38ee3b1c21640c",
+    "Drilling.Common/Review/CReviewMeasurementOffset.cs": "24233f0c7c233a1bbc70ff0306056e5582d509abe10756786fbd7c03bd29de61",
+    "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs": "94f40eb616176d45736459d2cd00970e06db13b4757ba29a4b377b64e9175f2b",
+    "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs": "90d71f0330d9b6f5e82369b742df3cc3082440b576ce9f72767afea2b94dc1c1",
+    "Drilling.Common/Review/CAutoFineReviewCoordinator.cs": "de93f27b8070bd8bebd6d4c67ee3147299448bc7eb940da7b83ab9bd2b2dbd7e",
+    "Drilling.File/ReviewOffset/CReviewOffsetFile.cs": "56ebca90c0cd29ded87d6a41f9e6bacf7077baabbfd9371fbcad1f112aa7c1db",
+    "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs": "142fd432b5de1af2fc70c6e1ecccd3b4d42b85253ecda3e3c0342ae6fec6fa5a",
+    "Drilling.Common/Station/CStationManager.cs": "0d239bcb1b55c4a0653a684b3e2f7e8235917dbee1a61d0cace96489442db63b",
+    "Drilling.Common/Station/CStationProcess.cs": "7e5b1fd549370e222890c0882624bd116e1375ae160cb55e0d94cf3513f8b917",
+    "Drilling.Common/Recipe/CCellPatternCalculator.cs": "2d09557b69d8cf7e03b380e9adf01f5938a8d0b9f7bdf79dff397778013431fd",
+    "Drilling.Common/Review/CReviewRulePlanBuilder.cs": "fec50e7ea6890b4831eeed538aee7eff6c6570e4f1d7ea3f009368fa2bafb84b",
+    "Drilling.Common/Review/CReviewManager.cs": "50d885590d08873d8ab8f15d2674c1b3857700cfcbf16ac678f6bcc51cb5b3aa"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "claim": "Current top INSPECTION is SampleView; modes are ReplaceΔ and AccumulateB+Δ; no mode selected immediately after calculation.",
+      "passed": true,
+      "reports": [
+        "README.md",
+        "02_가공_Review_영향.md",
+        "diagrams/integrated.svg"
+      ],
+      "evidence": [
+        "Drilling.UI/Views/CCorrectionView.xaml:254-264",
+        "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:43-50",
+        "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:67-71",
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:34-66"
+      ]
+    },
+    {
+      "id": "C02",
+      "claim": "Sample representative result copy changes chosen X/Y axes, retains target judge; OK/NG edit separate.",
+      "passed": true,
+      "reports": [
+        "02_가공_Review_영향.md"
+      ],
+      "evidence": [
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:108-158"
+      ]
+    },
+    {
+      "id": "C03",
+      "claim": "Controller B+Δ CellBulk/10Undo/raw ledger exist but are distinguished from active Sample write path. Sample still consumes Controller snapshots for geometry/final display.",
+      "passed": true,
+      "reports": [
+        "00_Commit_변경요약.md",
+        "02_가공_Review_영향.md",
+        "04_위험도별발견사항.md"
+      ],
+      "evidence": [
+        "Drilling.UI/Views/CCorrectionView.xaml:260-263",
+        "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:200-241",
+        "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1146-1215",
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:490-506",
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1230-1310"
+      ]
+    },
+    {
+      "id": "C04",
+      "claim": "Current Init is whole-model0+INITIALIZED and preserves previous files/protected other correction sources. No assertion active10Undo.",
+      "passed": true,
+      "reports": [
+        "01_데이터구조와흐름.md",
+        "02_가공_Review_영향.md"
+      ],
+      "evidence": [
+        "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:17-43",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:357-416",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1193-1225"
+      ]
+    },
+    {
+      "id": "C05",
+      "claim": "Shared active apply uses path-based source duplicate dialog and may explicitly reapply; not equivalent to all raw permanent deduplication.",
+      "passed": true,
+      "reports": [
+        "00_Commit_변경요약.md",
+        "02_가공_Review_영향.md",
+        "03_통합흐름도.md",
+        "diagrams/integrated.svg"
+      ],
+      "evidence": [
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:70-83",
+        "Drilling.UI/Menu/Menus/CMenuCorrection.cs:2474-2527",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:184-211"
+      ]
+    },
+    {
+      "id": "C06",
+      "claim": "30/200um and Field validation are absent in active Sample route and separateCore field precision risk is correctly scoped.",
+      "passed": true,
+      "reports": [
+        "04_위험도별발견사항.md"
+      ],
+      "evidence": [
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:34-82",
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:20-83",
+        "Drilling.UI/Menu/Menus/CMenuCorrection.cs:2474-2527",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1164-1183",
+        "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:65-83",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:275-281"
+      ]
+    },
+    {
+      "id": "C07",
+      "claim": "Init has initial root blockers but commits CSV before finalStation invalidation; conditional partial-success race distinguished from hot mutation of running process.",
+      "passed": true,
+      "reports": [
+        "04_위험도별발견사항.md"
+      ],
+      "evidence": [
+        "Drilling.UI/CRootView.cs:1339-1388",
+        "Drilling.UI/CRootView.cs:2690-2695",
+        "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:32-43",
+        "Drilling.Common/Station/CStationManager.cs:117-121",
+        "Drilling.Common/Station/CStationProcess.cs:1567-1600"
+      ]
+    },
+    {
+      "id": "C08",
+      "claim": "Station re-reads final on DoReady and checks path/SavedAt before start/process scripts; writer SHA is a different boundary. Already prepared scripts are not live-patched.",
+      "passed": true,
+      "reports": [
+        "README.md",
+        "02_가공_Review_영향.md",
+        "04_위험도별발견사항.md",
+        "diagrams/integrated.svg"
+      ],
+      "evidence": [
+        "Drilling.Common/Station/CStationProcess.cs:1549-1600",
+        "Drilling.Common/Station/CStationProcess.cs:272-308",
+        "Drilling.Common/Station/CStationProcess.cs:564-570",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:330-354"
+      ]
+    },
+    {
+      "id": "C09",
+      "claim": "Fine is Cell/globalDesignX-column Y Lagrange, not generally3-line linear; rotated local/global column assumptions are inherited and conditional.",
+      "passed": true,
+      "reports": [
+        "02_가공_Review_영향.md",
+        "04_위험도별발견사항.md"
+      ],
+      "evidence": [
+        "Drilling.Common/Recipe/CCellPatternCalculator.cs:179-205",
+        "Drilling.Common/Review/CAutoFineReviewCoordinator.cs:232-282",
+        "Drilling.Common/Review/CReviewRulePlanBuilder.cs:289-292",
+        "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:28-84"
+      ]
+    },
+    {
+      "id": "C10",
+      "claim": "Individual atomic writes and managed rollback do not make CSV+history one power-loss transaction. Core300PASS and controller-stubCS0246 do not claim equipment build.",
+      "passed": true,
+      "reports": [
+        "04_위험도별발견사항.md",
+        "05_근거와검증.md"
+      ],
+      "evidence": [
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:207-248",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:357-416",
+        "verification-results/core.json",
+        "verification-results/controller-summary.json"
+      ]
+    },
+    {
+      "id": "C11",
+      "claim": "Initial final display has actual path through InitializeProcessModel->Controller EnsureLoaded->Sample DataContext snapshot, despite separate provider write actions.",
+      "passed": true,
+      "reports": [
+        "00_Commit_변경요약.md",
+        "diagrams/integrated.svg"
+      ],
+      "evidence": [
+        "Drilling.UI/CRootView.cs:1624-1641",
+        "Drilling.UI/Views/CCorrectionView.xaml:260-263",
+        "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:200-241",
+        "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1146-1215"
+      ]
+    },
+    {
+      "id": "C12",
+      "claim": "Vision raw/pixel vs pre-Flip millimeter error must be distinguished.",
+      "passed": true,
+      "reports": [
+        "01_데이터구조와흐름.md"
+      ],
+      "evidence": [
+        "Drilling.Common/Review/CReviewManager.cs:2370-2398"
+      ],
+      "status": "root_corrected_and_independently_rechecked",
+      "correction": "Original camera Target/Hole pixel and pre-Flip converted mm error are separate table rows; result raw-error fields distinguished from raw pixel payload."
+    },
+    {
+      "id": "C13",
+      "claim": "Final static PASS is composite initial full-baseline plus targeted Markdown/RAG repair, not full validator rerun. Python17/browser66 are distinct current QA scopes.",
+      "passed": true,
+      "reports": [
+        "05_근거와검증.md"
+      ],
+      "evidence": [
+        "validation/static-validation.json",
+        "validation/markdown-fence-targeted-validation.json",
+        "validation/reference-validation.initial.json",
+        "validation/generator-regression-12.02.0.json",
+        "validation/browser-validation.json",
+        "validation/tool-validation-summary.json"
+      ]
+    }
+  ],
+  "sourceLinksChecked": 29,
+  "errors": [],
+  "deferred": [
+    {
+      "item": "report validation.json and final CodeRef validation/README links",
+      "reason": "Root-owned finalization targets not required to exist in current staging layout; content review does not claim final publication link validation."
+    }
+  ],
+  "notes": [
+    "No misleading active Sample vs separate Controller claims found in current report text.",
+    "Source/Shared/report files were not changed by this review. Only this validation JSON is written.",
+    "Independent review verified startup final display remains bound to Controller snapshot although active write commands use Sample provider.",
+    "Root corrected C12 wording; latest7Markdown+SVG bytes and source link ranges reread/rehashed. Later coverage-number-only finalization is deferred; reviewed hashes state exact reviewed version.",
+    "Final coverage values independently matched manifest.coverage. Only05 report bytes changed; all other reviewed report hashes unchanged. Pending publication links remain root stage-audit responsibility.",
+    "Final05 validation-layer description independently reconciled with JSON artifacts: 19,872,416 initial evaluations with59navigation failures; one-shard/primary correction13062targetedPASS. No claim of fresh full validator execution. All other report bytes unchanged."
+  ],
+  "verificationArtifactSHA256": {
+    "verification-results/core.json": "f21142ad16988f3b237430019aa0d17069f7c849eefd63d6afe301b3dd93a240",
+    "verification-results/controller-summary.json": "28909a8db3e111cef27208b7e043a42cc42e3af1a9052c7e5687a51b46719562"
+  },
+  "resolvedFindings": [
+    {
+      "id": "C12",
+      "status": "resolved_by_root_report_edit",
+      "source": "Drilling.Common/Review/CReviewManager.cs:2370-2398",
+      "resolution": "Two-row units distinction verified in latest report01 bytes."
+    }
+  ],
+  "coverageFinalizationCheck": {
+    "passed": true,
+    "onlyChangedReport": "report/05_근거와검증.md",
+    "manifest": "staging/A3Ref/manifest.json",
+    "manifestSHA256": "3ba2e30cba559a64d11e202c1108a639f2d0c206e69d13620c9c2a3bde581676",
+    "coverage": {
+      "trackedFiles": 3638,
+      "filePages": 3638,
+      "byKind": {
+        "build_or_reference": 170,
+        "data_schema": 1627,
+        "code": 1769,
+        "binary_reference": 72
+      },
+      "csharpFiles": 273,
+      "typeCount": 1215,
+      "memberCount": 20222,
+      "callSites": 72714,
+      "sourceLines": 40267543,
+      "annotatedFiles": 1939,
+      "ragRecords": 384090
+    },
+    "equality": "report JSON exactly matches generated manifest.coverage",
+    "unitCorrectionPreserved": true,
+    "behaviorTextChanged": false
+  },
+  "resolvedDeferred": [
+    {
+      "item": "coverage={} placeholder",
+      "status": "resolved",
+      "actualCoverage": {
+        "trackedFiles": 3638,
+        "filePages": 3638,
+        "byKind": {
+          "build_or_reference": 170,
+          "data_schema": 1627,
+          "code": 1769,
+          "binary_reference": 72
+        },
+        "csharpFiles": 273,
+        "typeCount": 1215,
+        "memberCount": 20222,
+        "callSites": 72714,
+        "sourceLines": 40267543,
+        "annotatedFiles": 1939,
+        "ragRecords": 384090
+      }
+    }
+  ],
+  "validationLayerFinalizationCheck": {
+    "passed": true,
+    "changedFiles": [
+      "report/05_근거와검증.md"
+    ],
+    "mode": "composite-full-baseline-plus-targeted-markdown-repair",
+    "fullValidationRerun": false,
+    "initialFull": {
+      "evaluations": 19872416,
+      "passed": false,
+      "navigationErrors": 59,
+      "artifact": "validation/reference-validation.initial.json"
+    },
+    "targetedRepair": {
+      "passed": true,
+      "assertions": 13062,
+      "markdownFiles": 22,
+      "recordsChanged": 35,
+      "jsonlShardsChanged": 1,
+      "changedShardRecordCount": 3074,
+      "changedShardSourceRows": 74458,
+      "metadataAndRawRowsDigestUnchanged": true,
+      "artifact": "validation/markdown-fence-targeted-validation.json"
+    },
+    "pythonRegression": {
+      "passed": true,
+      "testsRun": 17,
+      "scope": "Synthetic temporary Git repository only; equipment and vendor binaries not invoked."
+    },
+    "browser": {
+      "passed": true,
+      "checks": 66,
+      "javascriptErrors": 0,
+      "externalRequests": 0,
+      "scope": "Static generated documentation in headless Chromium; no equipment source or device script execution."
+    },
+    "verificationPerformedHere": "Compared final report wording, artifact metadata, before/after record digests and artifact SHA references; did not rerun the full or targeted validator, Python tests or browser tests."
+  },
+  "finalValidationArtifactSHA256": {
+    "validation/static-validation.json": "f16880a1aea9227718650183d749670ff6f812a1cdaf751e8fe3d88257b25dc6",
+    "validation/markdown-fence-targeted-validation.json": "acbda4911a8d41371509bba81d69319b149fe272eb20e2d123f1a13f529cb7fa",
+    "validation/reference-validation.initial.json": "80a54e85932eebfe76f45aacd36777d4d31982ed353f29a3dca3765c5bb08c71",
+    "validation/generator-regression-12.02.0.json": "61c93b23ac927dff40f9a3ebe517e1b82aaa7ffe72a3f10d9aed7c66b83b3289",
+    "validation/browser-validation.json": "d694acd47f9b66265527584f62bdc1560472985520f58319edcf4e6c2d50434d",
+    "validation/tool-validation-summary.json": "0296221bc91ee91bb30897aadc767efc44f874b94ae43a86217e4d36f5ac8098"
+  }
+}

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 6e793d154d708b514ef2940d287181a6e6a49473e2501e3f8981c0ed9095c46e |
 | 파일 분류 | code |
 | 원본 크기/행 | 6,165 bytes / 155 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -81,14 +81,14 @@
 
 ### FieldDeclaration `CommTypes` · L12–12
 
-[Drilling.Common/Interface/CComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L12-L12)
+[Drilling.Common/Interface/CComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CComm.CCommRegistration> Drilling.Common.Interface.CComm.CommTypes |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CComm.CCommRegistration> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -109,14 +109,14 @@
 
 ### MethodDeclaration `Create` · L13–34
 
-[Drilling.Common/Interface/CComm.cs:13–34](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L13-L34)
+[Drilling.Common/Interface/CComm.cs:13–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L13-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CCommBase Drilling.Common.Interface.CComm.Create(Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.ST_INTERFACE_CONNECT_OPTION) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.CCommBase |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 입력 계약:
 
@@ -129,7 +129,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2992–2992](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L2992-L2992) | CComm.Create | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2992–2992](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L2992-L2992) | CComm.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -184,14 +184,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L17–20
 
-[Drilling.Common/Interface/CComm.cs:17–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L17-L20)
+[Drilling.Common/Interface/CComm.cs:17–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L17-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.Common.Interface.CComm.CCommRegistration) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 입력 계약:
 
@@ -218,14 +218,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectSortKey` · L22–25
 
-[Drilling.Common/Interface/CComm.cs:22–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L22-L25)
+[Drilling.Common/Interface/CComm.cs:22–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L22-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int SelectSortKey(Drilling.Common.Interface.CComm.CCommRegistration) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 입력 계약:
 
@@ -245,20 +245,20 @@ flowchart TD
 
 ### MethodDeclaration `LoadCommTypes` · L36–54
 
-[Drilling.Common/Interface/CComm.cs:36–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L36-L54)
+[Drilling.Common/Interface/CComm.cs:36–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L36-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CComm.CCommRegistration> Drilling.Common.Interface.CComm.LoadCommTypes() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CComm.CCommRegistration> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L12-L12) | LoadCommTypes | False |
+| [Drilling.Common/Interface/CComm.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L12-L12) | LoadCommTypes | False |
 
 호출하는 대상과 해석 범위:
 
@@ -283,14 +283,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L38–41
 
-[Drilling.Common/Interface/CComm.cs:38–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L38-L41)
+[Drilling.Common/Interface/CComm.cs:38–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L38-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(System.Type) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 입력 계약:
 
@@ -317,14 +317,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildCCommRegistration` · L43–51
 
-[Drilling.Common/Interface/CComm.cs:43–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L43-L51)
+[Drilling.Common/Interface/CComm.cs:43–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L43-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CComm.CCommRegistration> BuildCCommRegistration(System.Type) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Collections.Generic.IEnumerable<Drilling.Common.Interface.CComm.CCommRegistration> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 입력 계약:
 
@@ -353,14 +353,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildCCommRegistration` · L45–48
 
-[Drilling.Common/Interface/CComm.cs:45–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L45-L48)
+[Drilling.Common/Interface/CComm.cs:45–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L45-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CComm.CCommRegistration BuildCCommRegistration(Drilling.Common.Interface.CCommTypeAttribute) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.Interface.CComm.CCommRegistration |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:260:ClassDeclaration |
 
 입력 계약:
 
@@ -387,14 +387,14 @@ flowchart TD
 
 ### MethodDeclaration `IsMatch` · L58–61
 
-[Drilling.Common/Interface/CComm.cs:58–61](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L58-L61)
+[Drilling.Common/Interface/CComm.cs:58–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L58-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CComm.CCommRegistration.IsMatch(string, string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CComm.CCommRegistration |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:2395:RecordDeclaration |
 
 입력 계약:
 
@@ -407,7 +407,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L19-L19) | item.IsMatch | False |
+| [Drilling.Common/Interface/CComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L19-L19) | item.IsMatch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -428,14 +428,14 @@ flowchart TD
 
 ### PropertyDeclaration `InterfaceType` · L68–68
 
-[Drilling.Common/Interface/CComm.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L68-L68)
+[Drilling.Common/Interface/CComm.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommTypeAttribute.InterfaceType |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommTypeAttribute |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:2810:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -455,14 +455,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InterfaceType` · L68–68
 
-[Drilling.Common/Interface/CComm.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L68-L68)
+[Drilling.Common/Interface/CComm.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommTypeAttribute.InterfaceType.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommTypeAttribute |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:2810:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -470,14 +470,14 @@ flowchart TD
 
 ### PropertyDeclaration `DeviceNames` · L69–69
 
-[Drilling.Common/Interface/CComm.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L69-L69)
+[Drilling.Common/Interface/CComm.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CCommTypeAttribute.DeviceNames |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommTypeAttribute |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:2810:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -505,14 +505,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DeviceNames` · L69–69
 
-[Drilling.Common/Interface/CComm.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L69-L69)
+[Drilling.Common/Interface/CComm.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CCommTypeAttribute.DeviceNames.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommTypeAttribute |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:2810:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -520,14 +520,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeName` · L71–74
 
-[Drilling.Common/Interface/CComm.cs:71–74](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L71-L74)
+[Drilling.Common/Interface/CComm.cs:71–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L71-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommTypeAttribute.NormalizeName(string) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommTypeAttribute |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:2810:ClassDeclaration |
 
 입력 계약:
 
@@ -539,9 +539,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L15-L15) | CCommTypeAttribute.NormalizeName | False |
-| [Drilling.Common/Interface/CComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L16-L16) | CCommTypeAttribute.NormalizeName | False |
-| [Drilling.Common/Interface/CComm.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L68-L68) | NormalizeName | False |
+| [Drilling.Common/Interface/CComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L15-L15) | CCommTypeAttribute.NormalizeName | False |
+| [Drilling.Common/Interface/CComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L16-L16) | CCommTypeAttribute.NormalizeName | False |
+| [Drilling.Common/Interface/CComm.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L68-L68) | NormalizeName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -568,14 +568,14 @@ flowchart TD
 
 ### FieldDeclaration `Data` · L80–80
 
-[Drilling.Common/Interface/CComm.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L80-L80)
+[Drilling.Common/Interface/CComm.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_INTERFACE_DATA Drilling.Common.Interface.CCommBase.Data |
 | 접근/수식자 | Protected / protected, readonly |
 | 반환/값 타입 | Drilling.Common.Interface.ST_INTERFACE_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -589,14 +589,14 @@ flowchart TD
 
 ### FieldDeclaration `Option` · L81–81
 
-[Drilling.Common/Interface/CComm.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L81-L81)
+[Drilling.Common/Interface/CComm.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_INTERFACE_CONNECT_OPTION Drilling.Common.Interface.CCommBase.Option |
 | 접근/수식자 | Protected / protected, readonly |
 | 반환/값 타입 | Drilling.Common.Interface.ST_INTERFACE_CONNECT_OPTION |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -610,14 +610,14 @@ flowchart TD
 
 ### PropertyDeclaration `ConnectionState` · L82–82
 
-[Drilling.Common/Interface/CComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L82-L82)
+[Drilling.Common/Interface/CComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_COMM_STATE Drilling.Common.Interface.CCommBase.ConnectionState |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.EN_COMM_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -625,14 +625,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConnectionState` · L82–82
 
-[Drilling.Common/Interface/CComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L82-L82)
+[Drilling.Common/Interface/CComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_COMM_STATE Drilling.Common.Interface.CCommBase.ConnectionState.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.EN_COMM_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -640,14 +640,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ConnectionState` · L82–82
 
-[Drilling.Common/Interface/CComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L82-L82)
+[Drilling.Common/Interface/CComm.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.ConnectionState.set |
 | 접근/수식자 | Protected / protected, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -661,14 +661,14 @@ flowchart TD
 
 ### PropertyDeclaration `Endpoint` · L84–90
 
-[Drilling.Common/Interface/CComm.cs:84–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L84-L90)
+[Drilling.Common/Interface/CComm.cs:84–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L84-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.Endpoint |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -676,14 +676,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Endpoint` · L86–89
 
-[Drilling.Common/Interface/CComm.cs:86–89](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L86-L89)
+[Drilling.Common/Interface/CComm.cs:86–89](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L86-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.Endpoint.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -697,14 +697,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastSent` · L92–92
 
-[Drilling.Common/Interface/CComm.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L92-L92)
+[Drilling.Common/Interface/CComm.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.LastSent |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -712,14 +712,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastSent` · L92–92
 
-[Drilling.Common/Interface/CComm.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L92-L92)
+[Drilling.Common/Interface/CComm.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.LastSent.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -727,14 +727,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastSent` · L92–92
 
-[Drilling.Common/Interface/CComm.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L92-L92)
+[Drilling.Common/Interface/CComm.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.LastSent.set |
 | 접근/수식자 | Protected / protected, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -748,14 +748,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastReceived` · L93–93
 
-[Drilling.Common/Interface/CComm.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L93-L93)
+[Drilling.Common/Interface/CComm.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.LastReceived |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -763,14 +763,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastReceived` · L93–93
 
-[Drilling.Common/Interface/CComm.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L93-L93)
+[Drilling.Common/Interface/CComm.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.LastReceived.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -778,14 +778,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastReceived` · L93–93
 
-[Drilling.Common/Interface/CComm.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L93-L93)
+[Drilling.Common/Interface/CComm.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L93-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.LastReceived.set |
 | 접근/수식자 | Protected / protected, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -799,14 +799,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastError` · L94–94
 
-[Drilling.Common/Interface/CComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L94-L94)
+[Drilling.Common/Interface/CComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.LastError |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -814,14 +814,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastError` · L94–94
 
-[Drilling.Common/Interface/CComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L94-L94)
+[Drilling.Common/Interface/CComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CCommBase.LastError.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -829,14 +829,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastError` · L94–94
 
-[Drilling.Common/Interface/CComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L94-L94)
+[Drilling.Common/Interface/CComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.LastError.set |
 | 접근/수식자 | Protected / protected, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -850,14 +850,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastChangedAt` · L95–95
 
-[Drilling.Common/Interface/CComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L95-L95)
+[Drilling.Common/Interface/CComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CCommBase.LastChangedAt |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -865,14 +865,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastChangedAt` · L95–95
 
-[Drilling.Common/Interface/CComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L95-L95)
+[Drilling.Common/Interface/CComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CCommBase.LastChangedAt.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -880,14 +880,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastChangedAt` · L95–95
 
-[Drilling.Common/Interface/CComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L95-L95)
+[Drilling.Common/Interface/CComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.LastChangedAt.set |
 | 접근/수식자 | Protected / protected, set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -901,14 +901,14 @@ flowchart TD
 
 ### MethodDeclaration `Connect` · L97–97
 
-[Drilling.Common/Interface/CComm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L97-L97)
+[Drilling.Common/Interface/CComm.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CCommBase.Connect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -920,58 +920,58 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3114–3114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L3114-L3114) | _comm.Connect | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3114–3114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L3114-L3114) | _comm.Connect | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `ResetAutoReconnectPolicy` · L98–100
 
-[Drilling.Common/Interface/CComm.cs:98–100](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L98-L100)
+[Drilling.Common/Interface/CComm.cs:98–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L98-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.ResetAutoReconnectPolicy() |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3119–3119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L3119-L3119) | _comm.ResetAutoReconnectPolicy | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3119–3119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L3119-L3119) | _comm.ResetAutoReconnectPolicy | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `SuppressAutoReconnect` · L102–104
 
-[Drilling.Common/Interface/CComm.cs:102–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L102-L104)
+[Drilling.Common/Interface/CComm.cs:102–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L102-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.SuppressAutoReconnect() |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3124–3124](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L3124-L3124) | _comm.SuppressAutoReconnect | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3124–3124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L3124-L3124) | _comm.SuppressAutoReconnect | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `Disconnect` · L106–111
 
-[Drilling.Common/Interface/CComm.cs:106–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L106-L111)
+[Drilling.Common/Interface/CComm.cs:106–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L106-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CCommBase.Disconnect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -983,8 +983,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3091–3091](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L3091-L3091) | _comm.Disconnect | True |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3144–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L3144-L3144) | _comm.Disconnect | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3091–3091](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L3091-L3091) | _comm.Disconnect | True |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3144–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L3144-L3144) | _comm.Disconnect | True |
 
 호출하는 대상과 해석 범위:
 
@@ -1005,14 +1005,14 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L113–113
 
-[Drilling.Common/Interface/CComm.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L113-L113)
+[Drilling.Common/Interface/CComm.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CCommBase.Execute(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | System.Threading.Tasks.Task<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -1025,20 +1025,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L3164-L3164) | _comm.Execute | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L3164-L3164) | _comm.Execute | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `SetState` · L114–118
 
-[Drilling.Common/Interface/CComm.cs:114–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L114-L118)
+[Drilling.Common/Interface/CComm.cs:114–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L114-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.SetState(Drilling.Common.Interface.EN_COMM_STATE) |
 | 접근/수식자 | Protected / protected |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -1050,50 +1050,50 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L66-L66) | SetState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L120-L120) | SetState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L134-L134) | SetState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L326-L326) | SetState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L339-L339) | SetState | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L611-L611) | SetState | False |
-| [Drilling.Common/Interface/CComm.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L109-L109) | SetState | False |
-| [Drilling.Common/Interface/CComm.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L123-L123) | SetState | False |
-| [Drilling.Common/Interface/CComm.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L129-L129) | SetState | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62) | SetState | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CPowerMeter.cs#L82-L82) | SetState | False |
-| [Drilling.Common/Interface/Serial/CPowerMeter.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CPowerMeter.cs#L104-L104) | SetState | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L77-L77) | SetState | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L187-L187) | SetState | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L196-L196) | SetState | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L203-L203) | SetState | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L214-L214) | SetState | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L295-L295) | SetState | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CTalonLaser.cs#L60-L60) | SetState | False |
-| [Drilling.Common/Interface/Serial/CTalonLaser.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CTalonLaser.cs#L74-L74) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L50-L50) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L64-L64) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L95-L95) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L27-L27) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L52-L52) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L72-L72) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L98-L98) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L108-L108) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L145-L145) | SetState | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L240-L240) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L40-L40) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L64-L64) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L85-L85) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L122-L122) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L185-L185) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L202-L202) | SetState | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L246-L246) | SetState | False |
-| [Drilling.Common/Motion/ACS/CACSComm.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/ACS/CACSComm.cs#L40-L40) | SetState | False |
-| [Drilling.Common/Motion/ACS/CACSComm.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/ACS/CACSComm.cs#L67-L67) | SetState | False |
-| [Drilling.Common/Motion/ACS/CACSComm.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/ACS/CACSComm.cs#L102-L102) | SetState | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsComm.cs#L411-L411) | SetState | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsComm.cs#L427-L427) | SetState | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsComm.cs#L487-L487) | SetState | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsComm.cs#L495-L495) | SetState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L66-L66) | SetState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L120-L120) | SetState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L134-L134) | SetState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L326-L326) | SetState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:339–339](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L339-L339) | SetState | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L611-L611) | SetState | False |
+| [Drilling.Common/Interface/CComm.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L109-L109) | SetState | False |
+| [Drilling.Common/Interface/CComm.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L123-L123) | SetState | False |
+| [Drilling.Common/Interface/CComm.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L129-L129) | SetState | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CPowerMeter.cs#L62-L62) | SetState | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CPowerMeter.cs#L82-L82) | SetState | False |
+| [Drilling.Common/Interface/Serial/CPowerMeter.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CPowerMeter.cs#L104-L104) | SetState | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L77-L77) | SetState | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L187-L187) | SetState | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L196-L196) | SetState | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L203-L203) | SetState | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L214-L214) | SetState | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L295-L295) | SetState | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CTalonLaser.cs#L60-L60) | SetState | False |
+| [Drilling.Common/Interface/Serial/CTalonLaser.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CTalonLaser.cs#L74-L74) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L50-L50) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L64-L64) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L95-L95) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L27-L27) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L52-L52) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L72-L72) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L98-L98) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L108-L108) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L145-L145) | SetState | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L240-L240) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L40-L40) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L64-L64) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L85-L85) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:122–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L122-L122) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L185-L185) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L202-L202) | SetState | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L246-L246) | SetState | False |
+| [Drilling.Common/Motion/ACS/CACSComm.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/ACS/CACSComm.cs#L40-L40) | SetState | False |
+| [Drilling.Common/Motion/ACS/CACSComm.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/ACS/CACSComm.cs#L67-L67) | SetState | False |
+| [Drilling.Common/Motion/ACS/CACSComm.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/ACS/CACSComm.cs#L102-L102) | SetState | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:411–411](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsComm.cs#L411-L411) | SetState | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:427–427](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsComm.cs#L427-L427) | SetState | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:487–487](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsComm.cs#L487-L487) | SetState | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:495–495](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsComm.cs#L495-L495) | SetState | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1106,14 +1106,14 @@ flowchart TD
 
 ### MethodDeclaration `SetError` · L120–124
 
-[Drilling.Common/Interface/CComm.cs:120–124](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L120-L124)
+[Drilling.Common/Interface/CComm.cs:120–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L120-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.SetError(System.Exception) |
 | 접근/수식자 | Protected / protected |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -1125,17 +1125,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L46-L46) | SetError | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L142-L142) | SetError | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L347-L347) | SetError | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L194-L194) | base.SetError | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L55-L55) | SetError | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L101-L101) | SetError | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L57-L57) | SetError | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L70-L70) | SetError | False |
-| [Drilling.Common/Motion/ACS/CACSComm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/ACS/CACSComm.cs#L26-L26) | SetError | False |
-| [Drilling.Common/Motion/ACS/CACSComm.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/ACS/CACSComm.cs#L73-L73) | SetError | False |
-| [Drilling.Common/Motion/XPS/CXpsComm.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/XPS/CXpsComm.cs#L503-L503) | SetError | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L46-L46) | SetError | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:142–142](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L142-L142) | SetError | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L347-L347) | SetError | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L194-L194) | base.SetError | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L55-L55) | SetError | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L101-L101) | SetError | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L57-L57) | SetError | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L70-L70) | SetError | False |
+| [Drilling.Common/Motion/ACS/CACSComm.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/ACS/CACSComm.cs#L26-L26) | SetError | False |
+| [Drilling.Common/Motion/ACS/CACSComm.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/ACS/CACSComm.cs#L73-L73) | SetError | False |
+| [Drilling.Common/Motion/XPS/CXpsComm.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/XPS/CXpsComm.cs#L503-L503) | SetError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1154,14 +1154,14 @@ flowchart TD
 
 ### MethodDeclaration `SetError` · L126–130
 
-[Drilling.Common/Interface/CComm.cs:126–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L126-L130)
+[Drilling.Common/Interface/CComm.cs:126–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L126-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.SetError(string) |
 | 접근/수식자 | Protected / protected |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -1173,14 +1173,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CComm.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L143-L143) | SetError | False |
-| [Drilling.Common/Interface/CComm.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L152-L152) | SetError | False |
-| [Drilling.Common/Interface/Serial/CSerialComm.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Serial/CSerialComm.cs#L201-L201) | base.SetError | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L22-L22) | SetError | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L91-L91) | SetError | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L34-L34) | SetError | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L47-L47) | SetError | False |
-| [Drilling.Common/Motion/ACS/CACSComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Motion/ACS/CACSComm.cs#L94-L94) | SetError | False |
+| [Drilling.Common/Interface/CComm.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L143-L143) | SetError | False |
+| [Drilling.Common/Interface/CComm.cs:152–152](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L152-L152) | SetError | False |
+| [Drilling.Common/Interface/Serial/CSerialComm.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Serial/CSerialComm.cs#L201-L201) | base.SetError | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L22-L22) | SetError | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L91-L91) | SetError | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L34-L34) | SetError | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L47-L47) | SetError | False |
+| [Drilling.Common/Motion/ACS/CACSComm.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Motion/ACS/CACSComm.cs#L94-L94) | SetError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1199,14 +1199,14 @@ flowchart TD
 
 ### MethodDeclaration `SetCommandError` · L132–135
 
-[Drilling.Common/Interface/CComm.cs:132–135](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L132-L135)
+[Drilling.Common/Interface/CComm.cs:132–135](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L132-L135)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CCommBase.SetCommandError(string) |
 | 접근/수식자 | Protected / protected |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CCommBase |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:3667:ClassDeclaration |
 
 입력 계약:
 
@@ -1218,11 +1218,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L133-L133) | SetCommandError | False |
-| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L338-L338) | SetCommandError | False |
-| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L114-L114) | SetCommandError | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L129-L129) | SetCommandError | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L139-L139) | SetCommandError | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L133-L133) | SetCommandError | False |
+| [Drilling.Common/Interface/Automation1/CAutomation1Comm.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Automation1/CAutomation1Comm.cs#L338-L338) | SetCommandError | False |
+| [Drilling.Common/Interface/Socket/CSocketServerComm.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketServerComm.cs#L114-L114) | SetCommandError | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L129-L129) | SetCommandError | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L139-L139) | SetCommandError | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -1234,14 +1234,14 @@ flowchart TD
 
 ### MethodDeclaration `Connect` · L140–145
 
-[Drilling.Common/Interface/CComm.cs:140–145](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L140-L145)
+[Drilling.Common/Interface/CComm.cs:140–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L140-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CReadyOnlyComm.Connect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CReadyOnlyComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:5416:ClassDeclaration |
 
 입력 계약:
 
@@ -1270,14 +1270,14 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L147–154
 
-[Drilling.Common/Interface/CComm.cs:147–154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CComm.cs#L147-L154)
+[Drilling.Common/Interface/CComm.cs:147–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CComm.cs#L147-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CReadyOnlyComm.Execute(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CReadyOnlyComm |
+| 소속 타입 | source:Drilling.Common/Interface/CComm.cs:5416:ClassDeclaration |
 
 입력 계약:
 

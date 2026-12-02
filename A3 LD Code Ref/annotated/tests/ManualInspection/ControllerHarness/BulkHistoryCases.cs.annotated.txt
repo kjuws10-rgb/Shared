@@ -1,0 +1,230 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/BulkHistoryCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000001 | using System.Text.Json; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000003 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000004 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000005 | using Drilling.UI.Views; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000007 | internal static partial class Program ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000009 |     private static async Task RunBulkHistoryChecks() ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000010 |     { ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task SaveFresh(Program.FakeBackend, Drilling.UI.Menu.Menus.CManualInspectionController, int)
+L000011 |         static async Task SaveFresh(FakeBackend f,CManualInspectionController c,int n) ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: f.NewX=n / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000012 |         { f.NewX=n;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); } ⟦EOL⟧
+// 해설 L13: 비동기 완료를 기다립니다: await Check("bulk_apply_uses_entire_model_not_selected_or_filtered_subset",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,["P1"]); True(f.Saves==1&&f.Executed.Count==0&&c.Snapshot.Points.Al / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_apply_uses_entire_model_not_selected_or_filtered_subset",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,["P1"]); True(f.Saves==1&&f.Executed.Count==0&&c.Snapshot.Point…
+L000013 |         await Check("bulk_apply_uses_entire_model_not_selected_or_filtered_subset",async()=> ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000014 |         { ⟦EOL⟧
+// 해설 L15: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,["P1"])
+L000015 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,["P1"]); ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&f.Executed.Count==0&&c.Snapshot.Points.All(p=>p.BaseXUm!=0)&&c.Snapshot.UndoOffsetCount==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p=>p.BaseXUm!=0)
+L000016 |             True(f.Saves==1&&f.Executed.Count==0&&c.Snapshot.Points.All(p=>p.BaseXUm!=0)&&c.Snapshot.UndoOffsetCount==1); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points.Single(p=>p.Key=="P3").BaseXUm,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P3")
+L000017 |             Near(c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm,3);Near(c.Snapshot.Points.Single(p=>p.Key=="P3").BaseXUm,1); ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000018 |         }); ⟦EOL⟧
+// 해설 L19: 비동기 완료를 기다립니다: await Check("bulk_apply_skips_ng_and_unmeasured_without_saving_them_as_zero_results",async()=> { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{Judge="NG"}:p.Key=="P3"?p with{Judge="U / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_apply_skips_ng_and_unmeasured_without_saving_them_as_zero_results",async()=> { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{Judge="NG"}:p.Key=="P3"?p with{Judg…
+L000019 |         await Check("bulk_apply_skips_ng_and_unmeasured_without_saving_them_as_zero_results",async()=> ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000020 |         { ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{Judge="NG"}:p.Key=="P3"?p with{Judge="UNMEASURED",ErrorXUm=null,ErrorYUm=null,Source="KEPT",OriginalMeasurement=null}:p).ToArray()} / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{Judge="NG"}:p.Key=="P3"?p with{Judge="UNMEASURED",ErrorXUm=null,ErrorYUm=null,Source="KEPT",OriginalMeasurement=null}:p).ToArray() / 값을 대상에 대입합니다: Judge="NG" / 값을 대상에 대입합니다: Judge="UNMEASURED" / 값을 대상에 대입합니다: ErrorXU
+L000021 |             var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{Judge="NG"}:p.Key=="P3"?p with{Judge="UNMEASURED",ErrorXUm=null,ErrorYUm=null,Source="KEPT",OriginalMeasurement=null}:p).ToArray()}; ⟦EOL⟧
+// 해설 L22: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.BulkEligibleCount==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000022 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);True(c.Snapshot.BulkEligibleCount==1);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points.Single(p=>p.Key=="P2").BaseXUm,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&!c.Snapshot.CanBulkApply)
+L000023 |             Near(c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm,3);Near(c.Snapshot.Points.Single(p=>p.Key=="P2").BaseXUm,0);True(f.Saves==1&&!c.Snapshot.CanBulkApply); ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000024 |         }); ⟦EOL⟧
+// 해설 L25: 비동기 완료를 기다립니다: await Check("bulk_failed_save_keeps_original_baseline_and_history_then_allows_retry",async()=> { var(f,c)=await Loaded();f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)); True(f.Saves==0&&c.Snapshot / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_failed_save_keeps_original_baseline_and_history_then_allows_retry",async()=> { var(f,c)=await Loaded();f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)); True(f.Saves==0&&c.Snap…
+L000025 |         await Check("bulk_failed_save_keeps_original_baseline_and_history_then_allows_retry",async()=> ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000026 |         { ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FailSave=true / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000027 |             var(f,c)=await Loaded();f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0&&c.Snapshot.UndoOffsetCount==0&&c.Snapshot.RedoOffsetCount==0&&c.Snapshot.Points.All(p=>p.BaseXUm==0)&&!c.IsBusy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p=>p.BaseXUm==0)
+L000028 |             True(f.Saves==0&&c.Snapshot.UndoOffsetCount==0&&c.Snapshot.RedoOffsetCount==0&&c.Snapshot.Points.All(p=>p.BaseXUm==0)&&!c.IsBusy); ⟦EOL⟧
+// 해설 L29: 값을 대상에 대입합니다: f.FailSave=false / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.UndoOffsetCount==1)
+L000029 |             f.FailSave=false;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(f.Saves==1&&c.Snapshot.UndoOffsetCount==1); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000030 |         }); ⟦EOL⟧
+// 해설 L31: 비동기 완료를 기다립니다: await Check("bulk_already_consumed_measurements_do_not_create_another_revision",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);var revision=c.Snapshot.ActiveRevisionId; True(!c.Snapshot.Ca / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_already_consumed_measurements_do_not_create_another_revision",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);var revision=c.Snapshot.ActiveRevisionId; True(!c.Snapsho…
+L000031 |         await Check("bulk_already_consumed_measurements_do_not_create_another_revision",async()=> ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 지역 변수를 선언합니다: var revision=c.Snapshot.ActiveRevisionId; / 변수의 초기값을 지정합니다: revision=c.Snapshot.ActiveRevisionId
+L000033 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);var revision=c.Snapshot.ActiveRevisionId; ⟦EOL⟧
+// 해설 L34: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.CanBulkApply&&c.Snapshot.BulkEligibleCount==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000034 |             True(!c.Snapshot.CanBulkApply&&c.Snapshot.BulkEligibleCount==0);await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.ActiveRevisionId==revision&&c.Snapshot.UndoOffsetCount==1)
+L000035 |             True(f.Saves==1&&c.Snapshot.ActiveRevisionId==revision&&c.Snapshot.UndoOffsetCount==1); ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000036 |         }); ⟦EOL⟧
+// 해설 L37: 비동기 완료를 기다립니다: await Check("bulk_numeric_exclusion_keeps_invalid_rows_and_saves_valid_points",async()=> { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{ErrorXUm=999,OriginalMeasurement=p.OriginalMe / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_numeric_exclusion_keeps_invalid_rows_and_saves_valid_points",async()=> { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{ErrorXUm=999,OriginalMeasurement=p.Origin…
+L000037 |         await Check("bulk_numeric_exclusion_keeps_invalid_rows_and_saves_valid_points",async()=> ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000038 |         { ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{ErrorXUm=999,OriginalMeasurement=p.OriginalMeasurement! with{ErrorXUm=999}}:p).ToArray()} / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{ErrorXUm=999,OriginalMeasurement=p.OriginalMeasurement! with{ErrorXUm=999}}:p).ToArray() / 값을 대상에 대입합니다: ErrorXUm=999 / 값을 대상에 대입합니다: OriginalMeasurement=p.OriginalMeasurement! with{ErrorXUm=999} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호
+L000039 |             var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P2"?p with{ErrorXUm=999,OriginalMeasurement=p.OriginalMeasurement! with{ErrorXUm=999}}:p).ToArray()}; ⟦EOL⟧
+// 해설 L40: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000040 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.Points.Single(p=>p.Key=="P2").BaseXUm==0&&c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm==3&&c.Snapshot.UndoOffsetCount==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1")
+L000041 |             True(f.Saves==1&&c.Snapshot.Points.Single(p=>p.Key=="P2").BaseXUm==0&&c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm==3&&c.Snapshot.UndoOffsetCount==1); ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000042 |         }); ⟦EOL⟧
+// 해설 L43: 비동기 완료를 기다립니다: await Check("undo_and_redo_restore_actual_written_values_without_motion",async()=> { var(f,c)=await Loaded();for(var n=1;n<=3;n++)await SaveFresh(f,c,n);var moves=f.Executed.Count; await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOff / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("undo_and_redo_restore_actual_written_values_without_motion",async()=> { var(f,c)=await Loaded();for(var n=1;n<=3;n++)await SaveFresh(f,c,n);var moves=f.Executed.Count; await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Und…
+L000043 |         await Check("undo_and_redo_restore_actual_written_values_without_motion",async()=> ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000044 |         { ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,n) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,n) / 초기화·조건·증감이 있는 반복입니다: for (var n=1; n<=3; n++) / 지역 변수를 선언합니다: var moves=f.Executed.Count; / 변수의 초기값을 지정합니다: n=1 / 변수의 초기값을 지정합니다: moves=f.Executed.Count
+L000045 |             var(f,c)=await Loaded();for(var n=1;n<=3;n++)await SaveFresh(f,c,n);var moves=f.Executed.Count; ⟦EOL⟧
+// 해설 L46: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,1)
+L000046 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);Near(c.Snapshot.Points[0].BaseXUm,3);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);Near(c.Snapshot.Points[0].BaseXUm,1); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==1&&c.Snapshot.RedoOffsetCount==2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,3)
+L000047 |             True(c.Snapshot.UndoOffsetCount==1&&c.Snapshot.RedoOffsetCount==2);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets);Near(c.Snapshot.Points[0].BaseXUm,3); ⟦EOL⟧
+// 해설 L48: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,6) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.Count==moves&&f.Saves==7&&!c.Snapshot.CanRedoOffsets)
+L000048 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets);Near(c.Snapshot.Points[0].BaseXUm,6);True(f.Executed.Count==moves&&f.Saves==7&&!c.Snapshot.CanRedoOffsets); ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000049 |         }); ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await Check("undo_redo_are_bounded_at_ten_and_never_pass_either_end",async()=> { var(f,c)=await Loaded();for(var n=1;n<=14;n++)await SaveFresh(f,c,n);True(c.Snapshot.UndoOffsetCount==10); for(var n=0;n<10;n++)await Do(c,EN_MANUAL_ / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("undo_redo_are_bounded_at_ten_and_never_pass_either_end",async()=> { var(f,c)=await Loaded();for(var n=1;n<=14;n++)await SaveFresh(f,c,n);True(c.Snapshot.UndoOffsetCount==10); for(var n=0;n<10;n++)await Do(c,EN_MAN…
+L000050 |         await Check("undo_redo_are_bounded_at_ten_and_never_pass_either_end",async()=> ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,n) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,n) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==10) / 초기화·조건·증감이 있는 반복입니다: for (var n=1; n<=14; n++) / 변수의 초기값을 지정합니다: n=1
+L000052 |             var(f,c)=await Loaded();for(var n=1;n<=14;n++)await SaveFresh(f,c,n);True(c.Snapshot.UndoOffsetCount==10); ⟦EOL⟧
+// 해설 L53: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,10) / 초기화·조건·증감이 있는 반복입니다: for (var n=0; n<10; n++) / 변수의 초기값을 지정합니다: n=0
+L000053 |             for(var n=0;n<10;n++)await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);Near(c.Snapshot.Points[0].BaseXUm,10); ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.CanUndoOffsets&&c.Snapshot.RedoOffsetCount==10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==saves) / 지역 변수를 선언합니다: var saves=f.Saves; / 변수의 초기값을 지정합니다: saves=f.Saves
+L000054 |             True(!c.Snapshot.CanUndoOffsets&&c.Snapshot.RedoOffsetCount==10);var saves=f.Saves;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets));True(f.Saves==saves); ⟦EOL⟧
+// 해설 L55: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,105) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.CanRedoOffsets) / 초기화·조건·증감이 있는 반복입니다: for (var n=0; n<10; n++) / 변수의 초기값을 지정합니다: n=0
+L000055 |             for(var n=0;n<10;n++)await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets);Near(c.Snapshot.Points[0].BaseXUm,105);True(!c.Snapshot.CanRedoOffsets); ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000056 |         }); ⟦EOL⟧
+// 해설 L57: 비동기 완료를 기다립니다: await Check("failed_undo_or_redo_save_preserves_cursor_and_active_value",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOf / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("failed_undo_or_redo_save_preserves_cursor_and_active_value",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Un…
+L000057 |         await Check("failed_undo_or_redo_save_preserves_cursor_and_active_value",async()=> ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000058 |         { ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FailSave=true / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,1) / 비동기 완료를 기다립니다: await SaveFresh(f,c,2) / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION
+L000059 |             var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)); ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: f.FailSave=false / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==2&&c.Snapshot.RedoOffsetCount==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)
+L000060 |             Near(c.Snapshot.Points[0].BaseXUm,3);True(c.Snapshot.UndoOffsetCount==2&&c.Snapshot.RedoOffsetCount==0);f.FailSave=false;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets); ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: f.FailSave=true / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==1&&c.Snapshot.RedoOffsetCount==1&&!c.IsBusy)
+L000061 |             f.FailSave=true;await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets));Near(c.Snapshot.Points[0].BaseXUm,1);True(c.Snapshot.UndoOffsetCount==1&&c.Snapshot.RedoOffsetCount==1&&!c.IsBusy); ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000062 |         }); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await Check("new_bulk_apply_after_undo_truncates_redo_and_uses_restored_base",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);await SaveFresh(f,c,3);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoO / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("new_bulk_apply_after_undo_truncates_redo_and_uses_restored_base",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);await SaveFresh(f,c,3);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.U…
+L000063 |         await Check("new_bulk_apply_after_undo_truncates_redo_and_uses_restored_base",async()=> ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,1) / 비동기 완료를 기다립니다: await SaveFresh(f,c,2) / 비동기 완료를 기다립니다: await SaveFresh(f,c,3) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)
+L000065 |             var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);await SaveFresh(f,c,3);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets); ⟦EOL⟧
+// 해설 L66: 비동기 완료를 기다립니다: await SaveFresh(f,c,7) / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==2&&!c.Snapshot.CanRedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets)
+L000066 |             await SaveFresh(f,c,7);Near(c.Snapshot.Points[0].BaseXUm,8);True(c.Snapshot.UndoOffsetCount==2&&!c.Snapshot.CanRedoOffsets);await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets)); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 비동기 완료를 기다립니다: await Check("undo_persists_consumption_of_unsaved_results_from_the_old_coordinate_basis",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);f.NewX=4;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await Do(c, / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("undo_persists_consumption_of_unsaved_results_from_the_old_coordinate_basis",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);f.NewX=4;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await D…
+L000068 |         await Check("undo_persists_consumption_of_unsaved_results_from_the_old_coordinate_basis",async()=> ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000069 |         { ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.NewX=4 / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,1) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)
+L000070 |             var(f,c)=await Loaded();await SaveFresh(f,c,1);f.NewX=4;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.SavedConsumption.Any(x=>x.Key=="P1")&&!c.Snapshot.Points[0].HasWorkingMeasurement&&!c.Snapshot.CanBulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SavedConsumption.Any(x=>x.Key=="P1")
+L000071 |             True(f.SavedConsumption.Any(x=>x.Key=="P1")&&!c.Snapshot.Points[0].HasWorkingMeasurement&&!c.Snapshot.CanBulkApply); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Deserialize<JsonElement>(f.SourceIds.Last()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SourceIds.Last() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(identity.GetProperty("Kind").GetString()=="UNDO") / 함수·델리게이트 또는 객체 생성자를 호출합니다: identity.GetProperty("Kind").GetString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: identity.GetProperty("Kind") / 지역 변수를 선언합니다: var identity=JsonSerializer.Deserialize<JsonElement>(f.SourceIds.Last()); / 변수의 초기값을 지정합니다: identity=JsonSerializer.Deserialize<JsonElement>(f.SourceIds.Last())
+L000072 |             var identity=JsonSerializer.Deserialize<JsonElement>(f.SourceIds.Last());True(identity.GetProperty("Kind").GetString()=="UNDO"); ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000073 |         }); ⟦EOL⟧
+// 해설 L74: 비동기 완료를 기다립니다: await Check("pending_offset_init_uses_current_cell_bulk_but_blocks_undo_and_redo_until_save",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);await StageLegacyInitDraft(c);var saves=f.Saves; / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("pending_offset_init_uses_current_cell_bulk_but_blocks_undo_and_redo_until_save",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);await StageLegacyInitDraft(c);var saves=f.Sa…
+L000074 |         await Check("pending_offset_init_uses_current_cell_bulk_but_blocks_undo_and_redo_until_save",async()=> ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000075 |         { ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c) / 지역 변수를 선언합니다: var saves=f.Saves; / 변수의 초기값을 지정합니다: saves=f.Saves
+L000076 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);await StageLegacyInitDraft(c);var saves=f.Saves; ⟦EOL⟧
+// 해설 L77: 비동기 완료를 기다립니다: await Throws(()=>Do(c,action)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,action)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,action) / 컬렉션 요소를 순회합니다: foreach (var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets})
+L000077 |             foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets})await Throws(()=>Do(c,action)); ⟦EOL⟧
+// 해설 L78: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==saves&&c.Snapshot.IsOffsetEditPending) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.CanUndoOffsets&&!c.Snapshot.IsOffsetEditPending&&f.Saves==saves+1)
+L000078 |             True(f.Saves==saves&&c.Snapshot.IsOffsetEditPending);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(c.Snapshot.CanUndoOffsets&&!c.Snapshot.IsOffsetEditPending&&f.Saves==saves+1); ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000079 |         }); ⟦EOL⟧
+// 해설 L80: 비동기 완료를 기다립니다: await Check("bulk_history_roundtrip_restores_undo_cursor_and_redo_without_automatic_write",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets); v / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_history_roundtrip_restores_undo_cursor_and_redo_without_automatic_write",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets…
+L000080 |         await Check("bulk_history_roundtrip_restores_undo_cursor_and_redo_without_automatic_write",async()=> ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000081 |         { ⟦EOL⟧
+// 해설 L82: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,1) / 비동기 완료를 기다립니다: await SaveFresh(f,c,2) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets)
+L000082 |             var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets); ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: c.ChooseFile=(_,_)=>path / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ExportSession) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,"bulk-history.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ExportSession) / 지역 변수를 선언합니다: var path=Path.Combine(f.StateDirectory,"bulk-history.json"); / 변수의 초기값을 지정합니다: path=Path.Combine(f.StateDirectory,"bulk-history.json")
+L000083 |             var path=Path.Combine(f.StateDirectory,"bulk-history.json");c.ChooseFile=(_,_)=>path;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ExportSession); ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: var(fresh,g)=Fixture() / 값을 대상에 대입합니다: fresh.Source=f.Source / 값을 대상에 대입합니다: g.ChooseFile=(_,_)=>path / 비동기 완료를 기다립니다: await Do(g,EN_MANUAL_INSPECTION_UI_ACTION.ImportSession) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(g,EN_MANUAL_INSPECTION_UI_ACTION.ImportSession)
+L000084 |             var(fresh,g)=Fixture();fresh.Source=f.Source;g.ChooseFile=(_,_)=>path;await Do(g,EN_MANUAL_INSPECTION_UI_ACTION.ImportSession); ⟦EOL⟧
+// 해설 L85: 비동기 완료를 기다립니다: await Do(g,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(g.Snapshot.UndoOffsetCount==1&&g.Snapshot.RedoOffsetCount==1&&fresh.Saves==0&&fresh.Executed.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(g,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(g.Snapshot.Points[0].BaseXUm,3)
+L000085 |             True(g.Snapshot.UndoOffsetCount==1&&g.Snapshot.RedoOffsetCount==1&&fresh.Saves==0&&fresh.Executed.Count==0);await Do(g,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets);Near(g.Snapshot.Points[0].BaseXUm,3); ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000086 |         }); ⟦EOL⟧
+// 해설 L87: 비동기 완료를 기다립니다: await Check("fresh_model_first_bulk_then_undo_restores_absent_measurement_state",async()=> { var(f,c)=Fixture();var keys=f.Source.Points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal); f.Source=f.Source with{StoredInitia / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("fresh_model_first_bulk_then_undo_restores_absent_measurement_state",async()=> { var(f,c)=Fixture();var keys=f.Source.Points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal); f.Source=f.Source with{StoredIn…
+L000087 |         await Check("fresh_model_first_bulk_then_undo_restores_absent_measurement_state",async()=> ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000088 |         { ⟦EOL⟧
+// 해설 L89: 값을 대상에 대입합니다: var(f,c)=Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.OffsetKey) / 지역 변수를 선언합니다: var keys=f.Source.Points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: keys=f.Source.Points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal)
+L000089 |             var(f,c)=Fixture();var keys=f.Source.Points.Select(p=>p.OffsetKey).ToHashSet(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L90: 값을 대상에 대입합니다: f.Source=f.Source with{StoredInitializedOffsetKeys=keys,Points=f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null,IsMeasurementOffsetInitialized=true}).ToArray()} / 값을 대상에 대입합니다: StoredInitializedOffsetKeys=keys / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null,IsMeasurementOffsetInitialized=true}).ToArray() / 값을 대상에 대입합니다: Judge="UNMEASURED" / 값을 대상에 대입합니다: Sourc
+L000090 |             f.Source=f.Source with{StoredInitializedOffsetKeys=keys,Points=f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null,IsMeasurementOffsetInitialized=true}).ToArray()}; ⟦EOL⟧
+// 해설 L91: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.All(p=>!p.HasMeasurementHistory)&&!c.Snapshot.CanBulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p=>!p.HasMeasurementHistory)
+L000091 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);True(c.Snapshot.Points.All(p=>!p.HasMeasurementHistory)&&!c.Snapshot.CanBulkApply); ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: f.NewX=0 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[0].HasMeasurementHistory)
+L000092 |             f.NewX=0;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(c.Snapshot.Points[0].HasMeasurementHistory); ⟦EOL⟧
+// 해설 L93: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[0].IsMeasurementOffsetInitialized&&!c.Snapshot.Points[0].HasMeasurementHistory&&!c.Snapshot.Points[0].HasWorkingMeasurement)
+L000093 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);True(c.Snapshot.Points[0].IsMeasurementOffsetInitialized&&!c.Snapshot.Points[0].HasMeasurementHistory&&!c.Snapshot.Points[0].HasWorkingMeasurement); ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000094 |         }); ⟦EOL⟧
+// 해설 L95: 비동기 완료를 기다립니다: await Check("return_from_file_after_first_bulk_reconnects_new_nonzero_base_instead_of_stale_init_flag",async()=> { var(f,c)=Fixture();var empty=f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorY / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("return_from_file_after_first_bulk_reconnects_new_nonzero_base_instead_of_stale_init_flag",async()=> { var(f,c)=Fixture();var empty=f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,Er…
+L000095 |         await Check("return_from_file_after_first_bulk_reconnects_new_nonzero_base_instead_of_stale_init_flag",async()=> ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000096 |         { ⟦EOL⟧
+// 해설 L97: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: Judge="UNMEASURED" / 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: ErrorXUm=null / 값을 대상에 대입합니다: ErrorYUm=null / 값을 대상에 대입합니다: OriginalMeasurement=null / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null,IsMeasurementOffsetInitialized=true}).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=
+L000097 |             var(f,c)=Fixture();var empty=f.Source.Points.Select(p=>p with{Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null,IsMeasurementOffsetInitialized=true}).ToArray(); ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: f.Source=f.Source with{Points=empty,StoredInitializedOffsetKeys=empty.Select(p=>p.OffsetKey).ToHashSet()} / 값을 대상에 대입합니다: Points=empty / 값을 대상에 대입합니다: StoredInitializedOffsetKeys=empty.Select(p=>p.OffsetKey).ToHashSet() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: empty.Select(p=>p.OffsetKey).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: empty.Select(p=>p.OffsetKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000098 |             f.Source=f.Source with{Points=empty,StoredInitializedOffsetKeys=empty.Select(p=>p.OffsetKey).ToHashSet()};await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L99: 값을 대상에 대입합니다: f.FileSources[file.SourcePath]=file / 비동기 완료를 기다립니다: await OpenFile(c,file.SourcePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Archive(f,"first-bulk-return",3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenFile(c,file.SourcePath) / 지역 변수를 선언합니다: var file=Archive(f,"first-bulk-return",3); / 변수의 초기값을 지정합니다: file=Archive(f,"first-bulk-return",3)
+L000099 |             var file=Archive(f,"first-bulk-return",3);f.FileSources[file.SourcePath]=file;await OpenFile(c,file.SourcePath); ⟦EOL⟧
+// 해설 L100: 값을 대상에 대입합니다: f.NewX=2 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000100 |             f.NewX=2;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); ⟦EOL⟧
+// 해설 L101: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.CanReturnToPreviousWorkspace&&!c.Snapshot.IsReadOnly)
+L000101 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace);True(!c.Snapshot.CanReturnToPreviousWorkspace&&!c.Snapshot.IsReadOnly); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(point.BaseXUm,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!point.IsMeasurementOffsetInitialized) / 지역 변수를 선언합니다: var point=c.Snapshot.Points.Single(p=>p.Key=="P1"); / 변수의 초기값을 지정합니다: point=c.Snapshot.Points.Single(p=>p.Key=="P1")
+L000102 |             var point=c.Snapshot.Points.Single(p=>p.Key=="P1");Near(point.BaseXUm,2);True(!point.IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000103 |         }); ⟦EOL⟧
+// 해설 L104: 비동기 완료를 기다립니다: await Check("file_open_bulk_and_return_keep_native_and_file_correction_history_in_one_timeline",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);var file=Archive(f,"shared-correction-history",4);f. / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("file_open_bulk_and_return_keep_native_and_file_correction_history_in_one_timeline",async()=> { var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);var file=Archive(f,"shared-correction-history",4…
+L000104 |         await Check("file_open_bulk_and_return_keep_native_and_file_correction_history_in_one_timeline",async()=> ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000105 |         { ⟦EOL⟧
+// 해설 L106: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FileSources[file.SourcePath]=file / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await SaveFresh(f,c,1) / 비동기 완료를 기다립니다: await SaveFresh(f,c,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SaveFresh(f,c,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Archive(f,"shared-correction-history",4) / 지역 변수를 선언합니다: var file=Archive(f,"shared-correction-history",4); / 변수의 초기값을 지정합니다: file=Archive(f,"shared-correction-history",4)
+L000106 |             var(f,c)=await Loaded();await SaveFresh(f,c,1);await SaveFresh(f,c,2);var file=Archive(f,"shared-correction-history",4);f.FileSources[file.SourcePath]=file; ⟦EOL⟧
+// 해설 L107: 비동기 완료를 기다립니다: await OpenFile(c,file.SourcePath) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenFile(c,file.SourcePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,7)
+L000107 |             await OpenFile(c,file.SourcePath);True(c.Snapshot.UndoOffsetCount==2);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);Near(c.Snapshot.Points[0].BaseXUm,7); ⟦EOL⟧
+// 해설 L108: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==3&&!c.Snapshot.CanReturnToPreviousWorkspace)
+L000108 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ReturnToPreviousWorkspace);True(c.Snapshot.UndoOffsetCount==3&&!c.Snapshot.CanReturnToPreviousWorkspace); ⟦EOL⟧
+// 해설 L109: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,value) / 컬렉션 요소를 순회합니다: foreach (var value in new[]{3d,1d,0d})
+L000109 |             foreach(var value in new[]{3d,1d,0d}){await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);Near(c.Snapshot.Points[0].BaseXUm,value);} ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.UndoOffsetCount==0&&c.Snapshot.RedoOffsetCount==3)
+L000110 |             True(c.Snapshot.UndoOffsetCount==0&&c.Snapshot.RedoOffsetCount==3); ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkHistoryChecks()
+L000111 |         }); ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 RunBulkHistoryChecks.
+L000112 |     } ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다.
+L000113 | } ⟦EOL⟧

@@ -1,0 +1,123 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: docs/ManualInspection/validation/11.24.5/qa-round-1.json
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 구문 블록 경계입니다.
+L000001 | { ⟦EOL⟧
+// 해설 L2: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000002 |   "schemaVersion": 1, ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 |   "programVersion": "11.24.5", ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 |   "round": 1, ⟦EOL⟧
+// 해설 L5: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000005 |   "status": "passed", ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 |   "passed": true, ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 |   "checkedAt": "2026-11-24T05:30:34.664988+00:00", ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 |   "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |   "analysisOnly": true, ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 |   "sourceEvidence": [ ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |       "path": "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs", ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 |       "gitBlobSha256": "8b0b8749048b88188babd821dcc2b07ae311878d0b8bf534a66c884e081a5bfb" ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |     }, ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다.
+L000016 |     { ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 |       "path": "Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs", ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 |       "gitBlobSha256": "7c3690af616470734f94df3e0b57d8c8ab0ee44caa4b6b9eee421ec5cc548612" ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |     }, ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다.
+L000021 |     { ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 |       "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs", ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |       "gitBlobSha256": "8debd2efc5c95c958c4e82ae80a029f1475b64c13e825e8c3437d88b0536bd9f" ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |     }, ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다.
+L000026 |     { ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |       "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs", ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L29: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000029 |       "gitBlobSha256": "d591ad53b5dc2ff08b877b3c2e31f1eed016c2bb6811d81bcdaa1ad658967348" ⟦EOL⟧
+// 해설 L30: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000030 |     }, ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다.
+L000031 |     { ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |       "path": "Drilling.UI/Views/CManualInspectionView.xaml.cs", ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 |       "gitBlobSha256": "01c8b28ed83357eb71fb5d56368ce3931ab03b72fb84bf2949e974f28075e295" ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |     }, ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다.
+L000036 |     { ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 |       "path": "Drilling.UI/Views/CManualInspectionMapControl.cs", ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |       "gitBlobSha256": "5b6cc72cedd966186fae81dd825986e498018a06dd4b373192f762cbe274fbb3" ⟦EOL⟧
+// 해설 L40: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000040 |     }, ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다.
+L000041 |     { ⟦EOL⟧
+// 해설 L42: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000042 |       "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs", ⟦EOL⟧
+// 해설 L43: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000043 |       "sourceCommit": "c0a169548edef5975ea454389071dd7c22c625bd", ⟦EOL⟧
+// 해설 L44: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000044 |       "gitBlobSha256": "ebe700858998ebed752a4f59cc605d3fd6204a87241c338365e49154670234b8" ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다.
+L000045 |     } ⟦EOL⟧
+// 해설 L46: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000046 |   ], ⟦EOL⟧
+// 해설 L47: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000047 |   "rootCause": "Baseline CopyReference only changes working/proxy/candidate; default final map reads committed snapshot. Existing B-only references can be copyable while old apply prefilter rejects missing residual/judge.", ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |   "duplicateAccumulationContract": "APPLIED_OFFSET is absolute F=B; copied target uses Delta=F-targetB, never targetB+F. Consumed raw resolves to active B.", ⟦EOL⟧
+// 해설 L49: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000049 |   "policyClarification": "Authoritative absolute F without residual is a valid operator acceptance or correction-based reference under explicit Root policy. ErrorX/Y stay null; no invented zero or camera OK. Missing/Init without either finite residual or valid F requires explicit XY.", ⟦EOL⟧
+// 해설 L50: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000050 |   "pendingImplementationVerification": [ ⟦EOL⟧
+// 해설 L51: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000051 |     "Copy confirmation and one-write final refresh", ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |     "NG/empty state only and numeric exclusion counts", ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |     "operator raw/provenance/consumption preservation", ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |     "actual zero versus missing/Init zero", ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |     "double-click point keypad versus blank fit", ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |     "cancel/reentrancy/stale/source/Field/shared-Shot/CAS boundaries" ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |   ], ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |   "noMutationOrEquipmentExecution": true ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다.
+L000059 | } ⟦EOL⟧

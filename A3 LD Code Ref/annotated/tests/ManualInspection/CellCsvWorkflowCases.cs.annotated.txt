@@ -1,0 +1,116 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/CellCsvWorkflowCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000003 | internal static partial class Program ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000005 |     private static void RunCellCsvWorkflowChecks() ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000006 |     { ⟦EOL⟧
+// 해설 L7: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_bulk_builds_all_eligible_cell_points_without_other_cell_raw_or_base_changes",()=> { var a=Point(1);var b=Point(2,head:2);var other=Point(1,cell:2);var w=Workspace([a,b,other]); var c=w.BuildBulkCandidate(w.…
+L000007 |         Check("scoped_bulk_builds_all_eligible_cell_points_without_other_cell_raw_or_base_changes",()=> ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000008 |         { ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,head:2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,cell:2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,other]) / 지역 변수를 선언합니다: var a=Point(1); / 지역 변수를 선언합니다: var b=Point(2,head:2); / 지역 변수를 선언합니다: var other=Point(1,cell:2); / 지역 변수를 선언합니다: var w=Workspace([a,b,other]); / 변수의 초기값을 지정합니다: a=Point(1) / 변수의 초기값을 지정합니다: b=Point(2,head:2) / 변수의 초기값을 지정합니다: other=Point(1,cell:2) / 변수의 초기값을 지정합니다: w=Workspace([a,b,other])
+L000009 |             var a=Point(1);var b=Point(2,head:2);var other=Point(1,cell:2);var w=Workspace([a,b,other]); ⟦EOL⟧
+// 해설 L10: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate(w.Points.Where(p=>p.CellNo==1).Select(p=>p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Where(p=>p.CellNo==1).Select(p=>p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Where(p=>p.CellNo==1) / 지역 변수를 선언합니다: var c=w.BuildBulkCandidate(w.Points.Where(p=>p.CellNo==1).Select(p=>p.Key)); / 변수의 초기값을 지정합니다: c=w.BuildBulkCandidate(w.Points.Where(p=>p.CellNo==1).Select(p=>p.Key))
+L000010 |             var c=w.BuildBulkCandidate(w.Points.Where(p=>p.CellNo==1).Select(p=>p.Key)); ⟦EOL⟧
+// 해설 L11: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Rows.Select(r=>r.Key).ToHashSet().SetEquals([a.Key,b.Key])&&w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Rows.Select(r=>r.Key).ToHashSet().SetEquals([a.Key,b.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Rows.Select(r=>r.Key).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Rows.Select(r=>r.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000011 |             True(c.Rows.Select(r=>r.Key).ToHashSet().SetEquals([a.Key,b.Key])&&w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"CELL1-SAVED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[other.Key],0,0)
+L000012 |             Apply(w,"CELL1-SAVED");Offset(w.ActiveOffsets[other.Key],0,0); ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.PreviewBulkCorrection([other.Key]).Keys.SequenceEqual([other.Key])&&w.GetPoint(other.Key).OriginalMeasurement==other.OriginalMeasurement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection([other.Key]).Keys.SequenceEqual([other.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection([other.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(other.Key)
+L000013 |             True(w.PreviewBulkCorrection([other.Key]).Keys.SequenceEqual([other.Key])&&w.GetPoint(other.Key).OriginalMeasurement==other.OriginalMeasurement); ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000014 |         }); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_bulk_empty_or_unknown_scope_cannot_expand_to_model",()=> { var w=Workspace();Throws(()=>w.BuildBulkCandidate(Array.Empty<string>())); Throws(()=>w.BuildBulkCandidate(["UNKNOWN"]));True(w.Candidate is null&&…
+L000015 |         Check("scoped_bulk_empty_or_unknown_scope_cannot_expand_to_model",()=> ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000016 |         { ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BuildBulkCandidate(Array.Empty<string>())) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate(Array.Empty<string>()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<string>() / 지역 변수를 선언합니다: var w=Workspace(); / 변수의 초기값을 지정합니다: w=Workspace()
+L000017 |             var w=Workspace();Throws(()=>w.BuildBulkCandidate(Array.Empty<string>())); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BuildBulkCandidate(["UNKNOWN"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate(["UNKNOWN"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.Candidate is null&&w.UndoCount==0)
+L000018 |             Throws(()=>w.BuildBulkCandidate(["UNKNOWN"]));True(w.Candidate is null&&w.UndoCount==0); ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000019 |         }); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measured_representative_review_final_replaces_nonzero_target_instead_of_adding",()=> { var a=Point(1,3,1);var b=Point(2);var w=Workspace([a,b],new(){[a.Key]=new(10,-2),[b.Key]=new(20,5)}); var preview=w.PreviewRef…
+L000020 |         Check("measured_representative_review_final_replaces_nonzero_target_instead_of_adding",()=> ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000021 |         { ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: [a.Key]=new(10,-2) / 값을 대상에 대입합니다: [b.Key]=new(20,5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b],new(){[a.Key]=new(10,-2),[b.Key]=new(20,5)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[a.Key]=new(10,-2),[b.Key]=new(20,5)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(10,-2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,5) / 지역 변수를 선언합니다: var a=Point(1,3,1); / 지역 변수를 선언합니다: var b=Point(2); / 지역 변수를 선언합니다: var w=Workspace([a,b],new(){[a.Key]=new(10,-2),[b.Key]=new(20,5)});
+L000022 |             var a=Point(1,3,1);var b=Point(2);var w=Workspace([a,b],new(){[a.Key]=new(10,-2),[b.Key]=new(20,5)}); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(a.Key,[b.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(preview.Final,13,-1) / 지역 변수를 선언합니다: var preview=w.PreviewReferenceCopy(a.Key,[b.Key]); / 변수의 초기값을 지정합니다: preview=w.PreviewReferenceCopy(a.Key,[b.Key])
+L000023 |             var preview=w.PreviewReferenceCopy(a.Key,[b.Key]);Offset(preview.Final,13,-1); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(preview,[b.Key],"absolute Review F") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Rows.Single() / 지역 변수를 선언합니다: var c=w.ConfirmReferenceCopy(preview,[b.Key],"absolute Review F"); / 지역 변수를 선언합니다: var row=c.Rows.Single(); / 변수의 초기값을 지정합니다: c=w.ConfirmReferenceCopy(preview,[b.Key],"absolute Review F") / 변수의 초기값을 지정합니다: row=c.Rows.Single()
+L000024 |             var c=w.ConfirmReferenceCopy(preview,[b.Key],"absolute Review F");var row=c.Rows.Single(); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(row.Base,20,5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(row.Delta,-7,-6) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(row.Final,13,-1)
+L000025 |             Offset(row.Base,20,5);Offset(row.Delta,-7,-6);Offset(row.Final,13,-1); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(write,"ABSOLUTE-SAVED","synthetic writer") / 지역 변수를 선언합니다: var write=w.CreateApplySnapshot(true); / 변수의 초기값을 지정합니다: write=w.CreateApplySnapshot(true)
+L000026 |             True(w.ValidateCandidate(true).Ok);var write=w.CreateApplySnapshot(true);w.CommitApplied(write,"ABSOLUTE-SAVED","synthetic writer"); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],13,-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.PreviewBulkCorrection([b.Key]).Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection([b.Key])
+L000027 |             Offset(w.ActiveOffsets[b.Key],13,-1);True(w.PreviewBulkCorrection([b.Key]).Keys.Count==0); ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000028 |         }); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("saved_representative_review_final_is_not_a_residual_or_invented_measurement",()=> { var a=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true};var b=Point(2); var w=Workspace([a…
+L000029 |         Check("saved_representative_review_final_is_not_a_residual_or_invented_measurement",()=> ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: OriginalMeasurement=null / 값을 대상에 대입합니다: HasAppliedOffsetEvidence=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 지역 변수를 선언합니다: var a=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true}; / 지역 변수를 선언합니다: var b=Point(2); / 변수의 초기값을 지정합니다: a=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true} / 변수의 초기값을 지정합니다: b=Point(2)
+L000031 |             var a=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true};var b=Point(2); ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: [a.Key]=new(12,-3) / 값을 대상에 대입합니다: [b.Key]=new(20,5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b],new(){[a.Key]=new(12,-3),[b.Key]=new(20,5)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[a.Key]=new(12,-3),[b.Key]=new(20,5)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(12,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ResolveReferenceValue(a.Key) / 지역 변수를 선언합니다: var w=Workspace([a,b],new(){[a.Key]=new(12,-3),[b.Key]=new(20,5)}); / 지역 변수를 선언합니다: var value=w.ResolveReferenceValue(a.Key); / 변수의 초기값을 지정합니다: w=Workspace
+L000032 |             var w=Workspace([a,b],new(){[a.Key]=new(12,-3),[b.Key]=new(20,5)});var value=w.ResolveReferenceValue(a.Key); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(value.Final,12,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(value.Kind=="APPLIED_OFFSET"&&value.Judge=="OK"&&value.ErrorXUm is null&&w.GetPoint(a.Key).Judge=="UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(a.Key)
+L000033 |             Offset(value.Final,12,-3);True(value.Kind=="APPLIED_OFFSET"&&value.Judge=="OK"&&value.ErrorXUm is null&&w.GetPoint(a.Key).Judge=="UNMEASURED"); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(a.Key,[b.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(copy,[b.Key],"known saved Review F") / 지역 변수를 선언합니다: var copy=w.PreviewReferenceCopy(a.Key,[b.Key]); / 변수의 초기값을 지정합니다: copy=w.PreviewReferenceCopy(a.Key,[b.Key])
+L000034 |             var copy=w.PreviewReferenceCopy(a.Key,[b.Key]);w.ConfirmReferenceCopy(copy,[b.Key],"known saved Review F"); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.Candidate!.Rows.Single().Final,12,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Candidate!.Rows.Single()
+L000035 |             True(w.ValidateCandidate(true).Ok);Offset(w.Candidate!.Rows.Single().Final,12,-3); ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000036 |         }); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_bulk_preserves_other_cell_guard_exclusions_and_frozen_proxy_final",()=> { var a=Point(1,2,1);var b=Point(2);var other=Point(1,cell:2,judge:"NG");var w=Workspace([a,b,other]); var copy=w.PreviewReferenceCopy…
+L000037 |         Check("scoped_bulk_preserves_other_cell_guard_exclusions_and_frozen_proxy_final",()=> ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000038 |         { ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,2,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,cell:2,judge:"NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,other]) / 지역 변수를 선언합니다: var a=Point(1,2,1); / 지역 변수를 선언합니다: var b=Point(2); / 지역 변수를 선언합니다: var other=Point(1,cell:2,judge:"NG"); / 지역 변수를 선언합니다: var w=Workspace([a,b,other]); / 변수의 초기값을 지정합니다: a=Point(1,2,1) / 변수의 초기값을 지정합니다: b=Point(2) / 변수의 초기값을 지정합니다: other=Point(1,cell:2,judge:"NG") / 변수의 초기값을 지정합니다: w=Workspace([a,b,other])
+L000039 |             var a=Point(1,2,1);var b=Point(2);var other=Point(1,cell:2,judge:"NG");var w=Workspace([a,b,other]); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(a.Key,[b.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(copy,[b.Key],"frozen F") / 지역 변수를 선언합니다: var copy=w.PreviewReferenceCopy(a.Key,[b.Key]); / 변수의 초기값을 지정합니다: copy=w.PreviewReferenceCopy(a.Key,[b.Key])
+L000040 |             var copy=w.PreviewReferenceCopy(a.Key,[b.Key]);w.ConfirmReferenceCopy(copy,[b.Key],"frozen F"); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(a.Key,Measurement(9,9,raw:"NEWER-SOURCE")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(9,9,raw:"NEWER-SOURCE")
+L000041 |             w.RecordMeasurement(a.Key,Measurement(9,9,raw:"NEWER-SOURCE")); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate([b.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.Candidate!.Rows.Single().Final,2,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Candidate!.Rows.Single()
+L000042 |             w.BuildBulkCandidate([b.Key]);True(w.ValidateCandidate(true).Ok);Offset(w.Candidate!.Rows.Single().Final,2,1); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(other.Key).Judge=="NG"&&w.GetPoint(other.Key).OriginalMeasurement==other.OriginalMeasurement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(other.Key)
+L000043 |             True(w.GetPoint(other.Key).Judge=="NG"&&w.GetPoint(other.Key).OriginalMeasurement==other.OriginalMeasurement); ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000044 |         }); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("cell_bulk_one_pass_summaries_equal_whole_preview_and_each_explicit_cell",()=> { var points=new[]{Point(1),Point(2,judge:"NG"),Point(3,cell:2),Point(4,cell:2) with{Masked=true},Point(5,cell:3,judge:"UNMEASURED")}; …
+L000045 |         Check("cell_bulk_one_pass_summaries_equal_whole_preview_and_each_explicit_cell",()=> ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: Masked=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,judge:"NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3,cell:2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(4,cell:2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(5,cell:3,judge:"UNMEASURED") / 지역 변수를 선언합니다: var points=new[]{Point(1),Point(2,judge:"NG"),Point(3,cell:2),Point(4,cell:2) with{Masked=true},Point(5,cell:3,judge:"UNMEASURED")}; / 변수의 초기값을 지정합니다: points=new[]{Point(1),Point(2,judge:"NG"),Point(3,cell:2),Point(4,cell:2) with{Masked=true},Point(5,cell:3
+L000047 |             var points=new[]{Point(1),Point(2,judge:"NG"),Point(3,cell:2),Point(4,cell:2) with{Masked=true},Point(5,cell:3,judge:"UNMEASURED")}; ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace(points) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrectionByCell() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection() / 지역 변수를 선언합니다: var w=Workspace(points); / 지역 변수를 선언합니다: var cells=w.PreviewBulkCorrectionByCell(); / 지역 변수를 선언합니다: var all=w.PreviewBulkCorrection(); / 변수의 초기값을 지정합니다: w=Workspace(points) / 변수의 초기값을 지정합니다: cells=w.PreviewBulkCorrectionByCell() / 변수의 초기값을 지정합니다: all=w.PreviewBulkCorrection()
+L000048 |             var w=Workspace(points);var cells=w.PreviewBulkCorrectionByCell();var all=w.PreviewBulkCorrection(); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cells.Count==3&&all.Keys.ToHashSet().SetEquals(cells.Values.SelectMany(p=>p.Keys))&&all.Total==cells.Values.Sum(p=>p.Total) &&all.ExcludedNg==cells.Values.Sum(p=>p.ExcludedNg)&&all.ExcludedMasked==cells.Values.Sum(p… / 함수·델리게이트 또는 객체 생성자를 호출합니다: all.Keys.ToHashSet().SetEquals(cells.Values.SelectMany(p=>p.Keys)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: all.Keys.ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: cells.Values.SelectMany(p=>p.Keys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cells.Values.Sum(p=>p.Total)
+L000049 |             True(cells.Count==3&&all.Keys.ToHashSet().SetEquals(cells.Values.SelectMany(p=>p.Keys))&&all.Total==cells.Values.Sum(p=>p.Total) ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: cells.Values.Sum(p=>p.ExcludedNg) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cells.Values.Sum(p=>p.ExcludedMasked)
+L000050 |                 &&all.ExcludedNg==cells.Values.Sum(p=>p.ExcludedNg)&&all.ExcludedMasked==cells.Values.Sum(p=>p.ExcludedMasked) ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: cells.Values.Sum(p=>p.ExcludedUnmeasured)
+L000051 |                 &&all.ExcludedUnmeasured==cells.Values.Sum(p=>p.ExcludedUnmeasured)); ⟦EOL⟧
+// 해설 L52: 컬렉션 요소를 순회합니다: foreach(var (cellNo,cell) in cells) {var exact=w.PreviewBulkCorrection(points.Where(p=>p.CellNo==cellNo).Select(p=>p.Key));True(exact.Keys.SequenceEqual(cell.Keys)&&exact.Total==cell.Total);}
+L000052 |             foreach(var (cellNo,cell) in cells) ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection(points.Where(p=>p.CellNo==cellNo).Select(p=>p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(p=>p.CellNo==cellNo).Select(p=>p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Where(p=>p.CellNo==cellNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(exact.Keys.SequenceEqual(cell.Keys)&&exact.Total==cell.Total) / 함수·델리게이트 또는 객체 생성자를 호출합니다: exact.Keys.SequenceEqual(cell.Keys) / 지역 변수를 선언합니다: var exact=w.PreviewBulkCorrection(points.Where(p=>p.CellNo==cellNo).Select(p=>p.Key)); / 변수의 초기값을 지정합니다: exact=w.Prev
+L000053 |             {var exact=w.PreviewBulkCorrection(points.Where(p=>p.CellNo==cellNo).Select(p=>p.Key));True(exact.Keys.SequenceEqual(cell.Keys)&&exact.Total==cell.Total);} ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · void Program.RunCellCsvWorkflowChecks()
+L000054 |         }); ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 RunCellCsvWorkflowChecks.
+L000055 |     } ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다.
+L000056 | } ⟦EOL⟧

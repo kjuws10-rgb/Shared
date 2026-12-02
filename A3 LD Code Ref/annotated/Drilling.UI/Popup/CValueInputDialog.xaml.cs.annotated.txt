@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CValueInputDialog.xaml.cs
-Commit: 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
@@ -26,403 +26,472 @@ L000010 |     private readonly EN_RECIPE_DATA_TYPE _dataType; ⟦EOL⟧
 L000011 |     private readonly double _min; ⟦EOL⟧
 // 해설 L12: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Popup.CValueInputDialog._max
 L000012 |     private readonly double _max; ⟦EOL⟧
-// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double)
-L000013 |     public CValueInputDialog(string parameter, string value, EN_RECIPE_DATA_TYPE dataType, double min, double max) ⟦EOL⟧
-// 해설 L14: 구문 블록 경계입니다 · 소속 .ctor.
-L000014 |     { ⟦EOL⟧
-// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
-L000015 |         InitializeComponent(); ⟦EOL⟧
-// 해설 L16: 값을 대상에 대입합니다: _dataType = dataType
-L000016 |         _dataType = dataType; ⟦EOL⟧
-// 해설 L17: 값을 대상에 대입합니다: _min = min
-L000017 |         _min = min; ⟦EOL⟧
-// 해설 L18: 값을 대상에 대입합니다: _max = max
-L000018 |         _max = max; ⟦EOL⟧
-// 해설 L19: 값을 대상에 대입합니다: PromptText.Text = parameter
-L000019 |         PromptText.Text = parameter; ⟦EOL⟧
-// 해설 L20: 값을 대상에 대입합니다: ValueTextBox.Text = value
-L000020 |         ValueTextBox.Text = value; ⟦EOL⟧
-// 해설 L21: 값을 대상에 대입합니다: RangeText.Text = dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCulture)} ~ {max.ToString(CultureInfo.InvariantCulture)}" : dataType == EN_RECIPE_DATA_T / 함수·델리게이트 또는 객체 생성자를 호출합니다: min.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: max.ToString(CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCultu
-L000021 |         RangeText.Text = dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCulture)} ~ {max.ToString(CultureInfo.InvariantCulture)}" : dataType == EN_RECIPE_DATA_TYPE.String ? "String input" : "Numeric input"; ⟦EOL⟧
-// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ValueTextBox, ValueTextBoxPasting)
-L000022 |         DataObject.AddPastingHandler(ValueTextBox, ValueTextBoxPasting); ⟦EOL⟧
-// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildKeys()
-L000023 |         BuildKeys(); ⟦EOL⟧
-// 해설 L24: 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) => { ValueTextBox.Focus(); ValueTextBox.CaretIndex = ValueTextBox.Text.Length; }
-L000024 |         Loaded += (_, _) => ⟦EOL⟧
-// 해설 L25: 구문 블록 경계입니다 · 소속 .ctor.
-L000025 |         { ⟦EOL⟧
-// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Focus()
-L000026 |             ValueTextBox.Focus(); ⟦EOL⟧
-// 해설 L27: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = ValueTextBox.Text.Length
-L000027 |             ValueTextBox.CaretIndex = ValueTextBox.Text.Length; ⟦EOL⟧
-// 해설 L28: 구문 블록 경계입니다 · 소속 .ctor.
-L000028 |         }; ⟦EOL⟧
-// 해설 L29: 구문 블록 경계입니다 · 소속 .ctor.
-L000029 |     } ⟦EOL⟧
-L000030 |  ⟦EOL⟧
-// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CValueInputDialog.ResultValue
-L000031 |     public string ResultValue ⟦EOL⟧
-// 해설 L32: 구문 블록 경계입니다 · 소속 ResultValue.
-L000032 |     { ⟦EOL⟧
-// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CValueInputDialog.ResultValue.get
-L000033 |         get ⟦EOL⟧
-// 해설 L34: 구문 블록 경계입니다 · 소속 get_ResultValue.
-L000034 |         { ⟦EOL⟧
-// 해설 L35: 호출자에게 값 또는 제어를 반환합니다: return ValueTextBox.Text;
-L000035 |             return ValueTextBox.Text; ⟦EOL⟧
-// 해설 L36: 구문 블록 경계입니다 · 소속 get_ResultValue.
-L000036 |         } ⟦EOL⟧
-// 해설 L37: 구문 블록 경계입니다 · 소속 ResultValue.
-L000037 |     } ⟦EOL⟧
-L000038 |  ⟦EOL⟧
-// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BuildKeys()
-L000039 |     private void BuildKeys() ⟦EOL⟧
-// 해설 L40: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000040 |     { ⟦EOL⟧
-// 해설 L41: 지역 변수를 선언합니다: var keys = _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUI / 값별 결과식을 선택합니다: _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUIOPASDFGHJKL / 변수의 초기값을 지정합니다: keys = _dataType switch { EN_
-L000041 |         var keys = _dataType switch ⟦EOL⟧
-// 해설 L42: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000042 |         { ⟦EOL⟧
-// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BuildKeys()
-L000043 |             EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], ⟦EOL⟧
-// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BuildKeys()
-L000044 |             EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], ⟦EOL⟧
-// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString()
-L000045 |             _ => "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray()}; ⟦EOL⟧
-// 해설 L46: 값을 대상에 대입합니다: KeyGrid.Columns = _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3 / 조건에 따라 결과식을 선택합니다: _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3
-L000046 |         KeyGrid.Columns = _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3; ⟦EOL⟧
-// 해설 L47: 컬렉션 요소를 순회합니다: foreach (var key in keys)
-L000047 |         foreach (var key in keys) ⟦EOL⟧
-// 해설 L48: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000048 |         { ⟦EOL⟧
-// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") } / 지역 변수를 선언합니다: var button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") }; / 변수의 초기값을 지정합니다: button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") }
-L000049 |             var button = new Button ⟦EOL⟧
-// 해설 L50: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000050 |             { ⟦EOL⟧
-// 해설 L51: 값을 대상에 대입합니다: Content = key
-L000051 |                 Content = key, ⟦EOL⟧
-// 해설 L52: 값을 대상에 대입합니다: Tag = key
-L000052 |                 Tag = key, ⟦EOL⟧
-// 해설 L53: 값을 대상에 대입합니다: Style = (Style)FindResource("KeyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("KeyButton")
-L000053 |                 Style = (Style)FindResource("KeyButton") ⟦EOL⟧
-// 해설 L54: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000054 |             }; ⟦EOL⟧
-// 해설 L55: 복합 대입 또는 이벤트 구독/해지 표현입니다: button.Click += KeyClick
-L000055 |             button.Click += KeyClick; ⟦EOL⟧
-// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: KeyGrid.Children.Add(button)
-L000056 |             KeyGrid.Children.Add(button); ⟦EOL⟧
-// 해설 L57: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000057 |         } ⟦EOL⟧
-// 해설 L58: 구문 블록 경계입니다 · 소속 BuildKeys.
-L000058 |     } ⟦EOL⟧
-L000059 |  ⟦EOL⟧
-// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.KeyClick(object, RoutedEventArgs)
-L000060 |     private void KeyClick(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L61: 구문 블록 경계입니다 · 소속 KeyClick.
-L000061 |     { ⟦EOL⟧
-// 해설 L62: 조건에 따라 분기합니다: if (sender is not Button { Tag: string key })
-L000062 |         if (sender is not Button { Tag: string key }) ⟦EOL⟧
-// 해설 L63: 호출자에게 값 또는 제어를 반환합니다: return;
-L000063 |             return; ⟦EOL⟧
-// 해설 L64: 조건에 따라 분기합니다: if (key == "-")
-L000064 |         if (key == "-") ⟦EOL⟧
-// 해설 L65: 구문 블록 경계입니다 · 소속 KeyClick.
-L000065 |         { ⟦EOL⟧
-// 해설 L66: 값을 대상에 대입합니다: ValueTextBox.Text = ValueTextBox.Text.StartsWith('-') ? ValueTextBox.Text[1..] : $"-{ValueTextBox.Text}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Text.StartsWith('-') / 조건에 따라 결과식을 선택합니다: ValueTextBox.Text.StartsWith('-') ? ValueTextBox.Text[1..] : $"-{ValueTextBox.Text}"
-L000066 |             ValueTextBox.Text = ValueTextBox.Text.StartsWith('-') ? ValueTextBox.Text[1..] : $"-{ValueTextBox.Text}"; ⟦EOL⟧
-// 해설 L67: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = ValueTextBox.Text.Length
-L000067 |             ValueTextBox.CaretIndex = ValueTextBox.Text.Length; ⟦EOL⟧
-// 해설 L68: 호출자에게 값 또는 제어를 반환합니다: return;
-L000068 |             return; ⟦EOL⟧
-// 해설 L69: 구문 블록 경계입니다 · 소속 KeyClick.
-L000069 |         } ⟦EOL⟧
-L000070 |  ⟦EOL⟧
-// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Text.Contains('.') / 조건에 따라 분기합니다: if (key == "." && ValueTextBox.Text.Contains('.'))
-L000071 |         if (key == "." && ValueTextBox.Text.Contains('.')) ⟦EOL⟧
-// 해설 L72: 호출자에게 값 또는 제어를 반환합니다: return;
-L000072 |             return; ⟦EOL⟧
-// 해설 L73: 지역 변수를 선언합니다: var insertionStart = ValueTextBox.SelectionStart; / 변수의 초기값을 지정합니다: insertionStart = ValueTextBox.SelectionStart
-L000073 |         var insertionStart = ValueTextBox.SelectionStart; ⟦EOL⟧
-// 해설 L74: 값을 대상에 대입합니다: ValueTextBox.SelectedText = key
-L000074 |         ValueTextBox.SelectedText = key; ⟦EOL⟧
-// 해설 L75: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = insertionStart + key.Length
-L000075 |         ValueTextBox.CaretIndex = insertionStart + key.Length; ⟦EOL⟧
-// 해설 L76: 값을 대상에 대입합니다: ValueTextBox.SelectionLength = 0
-L000076 |         ValueTextBox.SelectionLength = 0; ⟦EOL⟧
-// 해설 L77: 구문 블록 경계입니다 · 소속 KeyClick.
-L000077 |     } ⟦EOL⟧
-L000078 |  ⟦EOL⟧
-// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.SpaceClick(object, RoutedEventArgs)
-L000079 |     private void SpaceClick(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L80: 구문 블록 경계입니다 · 소속 SpaceClick.
-L000080 |     { ⟦EOL⟧
-// 해설 L81: 조건에 따라 분기합니다: if (_dataType != EN_RECIPE_DATA_TYPE.String)
-L000081 |         if (_dataType != EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
-// 해설 L82: 호출자에게 값 또는 제어를 반환합니다: return;
-L000082 |             return; ⟦EOL⟧
-// 해설 L83: 지역 변수를 선언합니다: var insertionStart = ValueTextBox.SelectionStart; / 변수의 초기값을 지정합니다: insertionStart = ValueTextBox.SelectionStart
-L000083 |         var insertionStart = ValueTextBox.SelectionStart; ⟦EOL⟧
-// 해설 L84: 값을 대상에 대입합니다: ValueTextBox.SelectedText = " "
-L000084 |         ValueTextBox.SelectedText = " "; ⟦EOL⟧
-// 해설 L85: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = insertionStart + 1
-L000085 |         ValueTextBox.CaretIndex = insertionStart + 1; ⟦EOL⟧
-// 해설 L86: 값을 대상에 대입합니다: ValueTextBox.SelectionLength = 0
-L000086 |         ValueTextBox.SelectionLength = 0; ⟦EOL⟧
-// 해설 L87: 구문 블록 경계입니다 · 소속 SpaceClick.
-L000087 |     } ⟦EOL⟧
-L000088 |  ⟦EOL⟧
-// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BackClick(object, RoutedEventArgs)
-L000089 |     private void BackClick(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L90: 구문 블록 경계입니다 · 소속 BackClick.
-L000090 |     { ⟦EOL⟧
-// 해설 L91: 조건에 따라 분기합니다: if (ValueTextBox.SelectionLength > 0)
-L000091 |         if (ValueTextBox.SelectionLength > 0) ⟦EOL⟧
-// 해설 L92: 구문 블록 경계입니다 · 소속 BackClick.
-L000092 |         { ⟦EOL⟧
-// 해설 L93: 값을 대상에 대입합니다: ValueTextBox.SelectedText = ""
-L000093 |             ValueTextBox.SelectedText = ""; ⟦EOL⟧
-// 해설 L94: 구문 블록 경계입니다 · 소속 BackClick.
-L000094 |         } ⟦EOL⟧
-// 해설 L95: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (ValueTextBox.CaretIndex > 0)
-L000095 |         else if (ValueTextBox.CaretIndex > 0) ⟦EOL⟧
-// 해설 L96: 구문 블록 경계입니다 · 소속 BackClick.
-L000096 |         { ⟦EOL⟧
-// 해설 L97: 지역 변수를 선언합니다: var caretIndex = ValueTextBox.CaretIndex; / 변수의 초기값을 지정합니다: caretIndex = ValueTextBox.CaretIndex
-L000097 |             var caretIndex = ValueTextBox.CaretIndex; ⟦EOL⟧
-// 해설 L98: 값을 대상에 대입합니다: ValueTextBox.Text = ValueTextBox.Text.Remove(caretIndex - 1, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Text.Remove(caretIndex - 1, 1)
-L000098 |             ValueTextBox.Text = ValueTextBox.Text.Remove(caretIndex - 1, 1); ⟦EOL⟧
-// 해설 L99: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = caretIndex - 1
-L000099 |             ValueTextBox.CaretIndex = caretIndex - 1; ⟦EOL⟧
-// 해설 L100: 구문 블록 경계입니다 · 소속 BackClick.
-L000100 |         } ⟦EOL⟧
-// 해설 L101: 구문 블록 경계입니다 · 소속 BackClick.
-L000101 |     } ⟦EOL⟧
-L000102 |  ⟦EOL⟧
-// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.ClearClick(object, RoutedEventArgs)
-L000103 |     private void ClearClick(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L104: 구문 블록 경계입니다 · 소속 ClearClick.
-L000104 |     { ⟦EOL⟧
-// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Clear()
-L000105 |         ValueTextBox.Clear(); ⟦EOL⟧
-// 해설 L106: 구문 블록 경계입니다 · 소속 ClearClick.
-L000106 |     } ⟦EOL⟧
-L000107 |  ⟦EOL⟧
-// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPreviewTextInput(object, TextCompositionEventArgs)
-L000108 |     private void ValueTextBoxPreviewTextInput(object sender, TextCompositionEventArgs e) ⟦EOL⟧
-// 해설 L109: 구문 블록 경계입니다 · 소속 ValueTextBoxPreviewTextInput.
-L000109 |     { ⟦EOL⟧
-// 해설 L110: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String)
-L000110 |         if (_dataType == EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
-// 해설 L111: 호출자에게 값 또는 제어를 반환합니다: return;
-L000111 |             return; ⟦EOL⟧
-// 해설 L112: 값을 대상에 대입합니다: e.Handled = !IsValidNumericInput(CreateProspectiveValue(e.Text)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue(e.Text)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue(e.Text)
-L000112 |         e.Handled = !IsValidNumericInput(CreateProspectiveValue(e.Text)); ⟦EOL⟧
-// 해설 L113: 구문 블록 경계입니다 · 소속 ValueTextBoxPreviewTextInput.
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog._pairedCoordinates
+L000013 |     private readonly bool _pairedCoordinates; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · TextBox? Drilling.UI.Popup.CValueInputDialog._keypadInput
+L000014 |     private TextBox? _keypadInput; ⟦EOL⟧
+L000015 |  ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · TextBox Drilling.UI.Popup.CValueInputDialog.KeypadInput
+L000016 |     private TextBox KeypadInput => _keypadInput ?? ValueTextBox; ⟦EOL⟧
+L000017 |  ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, double, double)
+L000018 |     public CValueInputDialog(string parameter, string value, EN_RECIPE_DATA_TYPE dataType, double min, double max) ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 .ctor.
+L000019 |     { ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000020 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: _dataType = dataType
+L000021 |         _dataType = dataType; ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: _min = min
+L000022 |         _min = min; ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: _max = max
+L000023 |         _max = max; ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: PromptText.Text = parameter
+L000024 |         PromptText.Text = parameter; ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: ValueTextBox.Text = value
+L000025 |         ValueTextBox.Text = value; ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: RangeText.Text = dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCulture)} ~ {max.ToString(CultureInfo.InvariantCulture)}" : dataType == EN_RECIPE_DATA_T / 함수·델리게이트 또는 객체 생성자를 호출합니다: min.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: max.ToString(CultureInfo.InvariantCulture) / 조건에 따라 결과식을 선택합니다: dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCultu
+L000026 |         RangeText.Text = dataType is EN_RECIPE_DATA_TYPE.Int or EN_RECIPE_DATA_TYPE.Double && max > min ? $"Range: {min.ToString(CultureInfo.InvariantCulture)} ~ {max.ToString(CultureInfo.InvariantCulture)}" : dataType == EN_RECIPE_DATA_TYPE.String ? "String input" : "Numeric input"; ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(ValueTextBox, ValueTextBoxPasting)
+L000027 |         DataObject.AddPastingHandler(ValueTextBox, ValueTextBoxPasting); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildKeys()
+L000028 |         BuildKeys(); ⟦EOL⟧
+// 해설 L29: 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) => { ValueTextBox.Focus(); ValueTextBox.CaretIndex = ValueTextBox.Text.Length; }
+L000029 |         Loaded += (_, _) => ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 .ctor.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Focus()
+L000031 |             ValueTextBox.Focus(); ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = ValueTextBox.Text.Length
+L000032 |             ValueTextBox.CaretIndex = ValueTextBox.Text.Length; ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 .ctor.
+L000033 |         }; ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 .ctor.
+L000034 |     } ⟦EOL⟧
+L000035 |  ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, string)
+L000036 |     internal CValueInputDialog(string prompt, string x, string y) ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CValueInputDialog.CValueInputDialog(string, string, string)
+L000037 |         : this(prompt, x, EN_RECIPE_DATA_TYPE.Double, 0, 0) ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 .ctor.
+L000038 |     { ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: _pairedCoordinates = true
+L000039 |         _pairedCoordinates = true; ⟦EOL⟧
+// 해설 L40: 값을 대상에 대입합니다: Title = "결과값 수기 입력"
+L000040 |         Title = "결과값 수기 입력"; ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: XLabel.Visibility = Visibility.Visible
+L000041 |         XLabel.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: ValueTextBox.Margin = new Thickness(0, 4, 0, 8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 4, 0, 8)
+L000042 |         ValueTextBox.Margin = new Thickness(0, 4, 0, 8); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: FirstInputPanel.Margin = new Thickness(0, 0, 6, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thickness(0, 0, 6, 0)
+L000043 |         FirstInputPanel.Margin = new Thickness(0, 0, 6, 0); ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: SecondInputColumn.Width = new GridLength(1, GridUnitType.Star) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new GridLength(1, GridUnitType.Star)
+L000044 |         SecondInputColumn.Width = new GridLength(1, GridUnitType.Star); ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: SecondInputPanel.Visibility = Visibility.Visible
+L000045 |         SecondInputPanel.Visibility = Visibility.Visible; ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: YValueTextBox.Text = y
+L000046 |         YValueTextBox.Text = y; ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: RangeText.Visibility = Visibility.Collapsed
+L000047 |         RangeText.Visibility = Visibility.Collapsed; ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: DataObject.AddPastingHandler(YValueTextBox, ValueTextBoxPasting)
+L000048 |         DataObject.AddPastingHandler(YValueTextBox, ValueTextBoxPasting); ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: _keypadInput = ValueTextBox / 복합 대입 또는 이벤트 구독/해지 표현입니다: ValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = ValueTextBox
+L000049 |         ValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = ValueTextBox; ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: _keypadInput = YValueTextBox / 복합 대입 또는 이벤트 구독/해지 표현입니다: YValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = YValueTextBox
+L000050 |         YValueTextBox.GotKeyboardFocus += (_, _) => _keypadInput = YValueTextBox; ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 .ctor.
+L000051 |     } ⟦EOL⟧
+L000052 |  ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(ValueTextBox.Text, CultureInfo.InvariantCulture)
+L000053 |     internal double XResultMm => double.Parse(ValueTextBox.Text, CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(YValueTextBox.Text, CultureInfo.InvariantCulture)
+L000054 |     internal double YResultMm => double.Parse(YValueTextBox.Text, CultureInfo.InvariantCulture); ⟦EOL⟧
+L000055 |  ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CValueInputDialog.ResultValue
+L000056 |     public string ResultValue ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 ResultValue.
+L000057 |     { ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CValueInputDialog.ResultValue.get
+L000058 |         get ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 get_ResultValue.
+L000059 |         { ⟦EOL⟧
+// 해설 L60: 호출자에게 값 또는 제어를 반환합니다: return ValueTextBox.Text;
+L000060 |             return ValueTextBox.Text; ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 get_ResultValue.
+L000061 |         } ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 ResultValue.
+L000062 |     } ⟦EOL⟧
+L000063 |  ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BuildKeys()
+L000064 |     private void BuildKeys() ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000065 |     { ⟦EOL⟧
+// 해설 L66: 지역 변수를 선언합니다: var keys = _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUI / 값별 결과식을 선택합니다: _dataType switch { EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], _ => "1234567890QWERTYUIOPASDFGHJKL / 변수의 초기값을 지정합니다: keys = _dataType switch { EN_
+L000066 |         var keys = _dataType switch ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000067 |         { ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BuildKeys()
+L000068 |             EN_RECIPE_DATA_TYPE.Int => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", "-"], ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BuildKeys()
+L000069 |             EN_RECIPE_DATA_TYPE.Double => ["7", "8", "9", "4", "5", "6", "1", "2", "3", "0", ".", "-"], ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.ToString()
+L000070 |             _ => "1234567890QWERTYUIOPASDFGHJKLZXCVBNM_-./:".Select(value => value.ToString()).ToArray()}; ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: KeyGrid.Columns = _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3 / 조건에 따라 결과식을 선택합니다: _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3
+L000071 |         KeyGrid.Columns = _dataType == EN_RECIPE_DATA_TYPE.String ? 10 : 3; ⟦EOL⟧
+// 해설 L72: 컬렉션 요소를 순회합니다: foreach (var key in keys)
+L000072 |         foreach (var key in keys) ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000073 |         { ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") } / 지역 변수를 선언합니다: var button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") }; / 변수의 초기값을 지정합니다: button = new Button { Content = key, Tag = key, Style = (Style)FindResource("KeyButton") }
+L000074 |             var button = new Button ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000075 |             { ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: Content = key
+L000076 |                 Content = key, ⟦EOL⟧
+// 해설 L77: 값을 대상에 대입합니다: Tag = key
+L000077 |                 Tag = key, ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: Style = (Style)FindResource("KeyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: FindResource("KeyButton")
+L000078 |                 Style = (Style)FindResource("KeyButton") ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000079 |             }; ⟦EOL⟧
+// 해설 L80: 복합 대입 또는 이벤트 구독/해지 표현입니다: button.Click += KeyClick
+L000080 |             button.Click += KeyClick; ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: KeyGrid.Children.Add(button)
+L000081 |             KeyGrid.Children.Add(button); ⟦EOL⟧
+// 해설 L82: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000082 |         } ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 BuildKeys.
+L000083 |     } ⟦EOL⟧
+L000084 |  ⟦EOL⟧
+// 해설 L85: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.KeyClick(object, RoutedEventArgs)
+L000085 |     private void KeyClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 KeyClick.
+L000086 |     { ⟦EOL⟧
+// 해설 L87: 조건에 따라 분기합니다: if (sender is not Button { Tag: string key })
+L000087 |         if (sender is not Button { Tag: string key }) ⟦EOL⟧
+// 해설 L88: 호출자에게 값 또는 제어를 반환합니다: return;
+L000088 |             return; ⟦EOL⟧
+// 해설 L89: 지역 변수를 선언합니다: var input = KeypadInput; / 변수의 초기값을 지정합니다: input = KeypadInput
+L000089 |         var input = KeypadInput; ⟦EOL⟧
+// 해설 L90: 조건에 따라 분기합니다: if (key == "-")
+L000090 |         if (key == "-") ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 KeyClick.
+L000091 |         { ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: input.Text = input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}" / 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.StartsWith('-') / 조건에 따라 결과식을 선택합니다: input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}"
+L000092 |             input.Text = input.Text.StartsWith('-') ? input.Text[1..] : $"-{input.Text}"; ⟦EOL⟧
+// 해설 L93: 값을 대상에 대입합니다: input.CaretIndex = input.Text.Length
+L000093 |             input.CaretIndex = input.Text.Length; ⟦EOL⟧
+// 해설 L94: 호출자에게 값 또는 제어를 반환합니다: return;
+L000094 |             return; ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 KeyClick.
+L000095 |         } ⟦EOL⟧
+L000096 |  ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.Contains('.') / 조건에 따라 분기합니다: if (key == "." && input.Text.Contains('.'))
+L000097 |         if (key == "." && input.Text.Contains('.')) ⟦EOL⟧
+// 해설 L98: 호출자에게 값 또는 제어를 반환합니다: return;
+L000098 |             return; ⟦EOL⟧
+// 해설 L99: 지역 변수를 선언합니다: var insertionStart = input.SelectionStart; / 변수의 초기값을 지정합니다: insertionStart = input.SelectionStart
+L000099 |         var insertionStart = input.SelectionStart; ⟦EOL⟧
+// 해설 L100: 값을 대상에 대입합니다: input.SelectedText = key
+L000100 |         input.SelectedText = key; ⟦EOL⟧
+// 해설 L101: 값을 대상에 대입합니다: input.CaretIndex = insertionStart + key.Length
+L000101 |         input.CaretIndex = insertionStart + key.Length; ⟦EOL⟧
+// 해설 L102: 값을 대상에 대입합니다: input.SelectionLength = 0
+L000102 |         input.SelectionLength = 0; ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다 · 소속 KeyClick.
+L000103 |     } ⟦EOL⟧
+L000104 |  ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.SpaceClick(object, RoutedEventArgs)
+L000105 |     private void SpaceClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 SpaceClick.
+L000106 |     { ⟦EOL⟧
+// 해설 L107: 조건에 따라 분기합니다: if (_dataType != EN_RECIPE_DATA_TYPE.String)
+L000107 |         if (_dataType != EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
+// 해설 L108: 호출자에게 값 또는 제어를 반환합니다: return;
+L000108 |             return; ⟦EOL⟧
+// 해설 L109: 지역 변수를 선언합니다: var insertionStart = ValueTextBox.SelectionStart; / 변수의 초기값을 지정합니다: insertionStart = ValueTextBox.SelectionStart
+L000109 |         var insertionStart = ValueTextBox.SelectionStart; ⟦EOL⟧
+// 해설 L110: 값을 대상에 대입합니다: ValueTextBox.SelectedText = " "
+L000110 |         ValueTextBox.SelectedText = " "; ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: ValueTextBox.CaretIndex = insertionStart + 1
+L000111 |         ValueTextBox.CaretIndex = insertionStart + 1; ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: ValueTextBox.SelectionLength = 0
+L000112 |         ValueTextBox.SelectionLength = 0; ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다 · 소속 SpaceClick.
 L000113 |     } ⟦EOL⟧
 L000114 |  ⟦EOL⟧
-// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPasting(object, DataObjectPastingEventArgs)
-L000115 |     private void ValueTextBoxPasting(object sender, DataObjectPastingEventArgs e) ⟦EOL⟧
-// 해설 L116: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
+// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.BackClick(object, RoutedEventArgs)
+L000115 |     private void BackClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 BackClick.
 L000116 |     { ⟦EOL⟧
-// 해설 L117: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String)
-L000117 |         if (_dataType == EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
-// 해설 L118: 호출자에게 값 또는 제어를 반환합니다: return;
-L000118 |             return; ⟦EOL⟧
-// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetDataPresent(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetData(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue(pastedText)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue(pastedText) / 조건에 따라 분기합니다: if (!e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText || !IsValidNumericInput(CreateProspectiveValue(pastedText)))
-L000119 |         if (!e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText || !IsValidNumericInput(CreateProspectiveValue(pastedText))) ⟦EOL⟧
-// 해설 L120: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
-L000120 |         { ⟦EOL⟧
-// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.CancelCommand()
-L000121 |             e.CancelCommand(); ⟦EOL⟧
-// 해설 L122: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
-L000122 |         } ⟦EOL⟧
-// 해설 L123: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
-L000123 |     } ⟦EOL⟧
-L000124 |  ⟦EOL⟧
-// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CValueInputDialog.CreateProspectiveValue(string)
-L000125 |     private string CreateProspectiveValue(string input) ⟦EOL⟧
-// 해설 L126: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
-L000126 |     { ⟦EOL⟧
-// 해설 L127: 지역 변수를 선언합니다: var text = ValueTextBox.Text ?? ""; / 변수의 초기값을 지정합니다: text = ValueTextBox.Text ?? ""
-L000127 |         var text = ValueTextBox.Text ?? ""; ⟦EOL⟧
-// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(ValueTextBox.SelectionStart, 0, text.Length) / 지역 변수를 선언합니다: var start = Math.Clamp(ValueTextBox.SelectionStart, 0, text.Length); / 변수의 초기값을 지정합니다: start = Math.Clamp(ValueTextBox.SelectionStart, 0, text.Length)
-L000128 |         var start = Math.Clamp(ValueTextBox.SelectionStart, 0, text.Length); ⟦EOL⟧
-// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(ValueTextBox.SelectionLength, 0, text.Length - start) / 지역 변수를 선언합니다: var length = Math.Clamp(ValueTextBox.SelectionLength, 0, text.Length - start); / 변수의 초기값을 지정합니다: length = Math.Clamp(ValueTextBox.SelectionLength, 0, text.Length - start)
-L000129 |         var length = Math.Clamp(ValueTextBox.SelectionLength, 0, text.Length - start); ⟦EOL⟧
-// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length).Insert(start, input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length) / 호출자에게 값 또는 제어를 반환합니다: return text.Remove(start, length).Insert(start, input);
-L000130 |         return text.Remove(start, length).Insert(start, input); ⟦EOL⟧
-// 해설 L131: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
-L000131 |     } ⟦EOL⟧
-L000132 |  ⟦EOL⟧
-// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string)
-L000133 |     private bool IsValidNumericInput(string value) ⟦EOL⟧
-// 해설 L134: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000134 |     { ⟦EOL⟧
-// 해설 L135: 조건에 따라 분기합니다: if (value.Length == 0 || value == "-")
-L000135 |         if (value.Length == 0 || value == "-") ⟦EOL⟧
-// 해설 L136: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000136 |             return true; ⟦EOL⟧
-// 해설 L137: 조건에 따라 결과식을 선택합니다: value[0] == '-' ? value[1..] : value / 지역 변수를 선언합니다: var unsigned = value[0] == '-' ? value[1..] : value; / 변수의 초기값을 지정합니다: unsigned = value[0] == '-' ? value[1..] : value
-L000137 |         var unsigned = value[0] == '-' ? value[1..] : value; ⟦EOL⟧
-// 해설 L138: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int)
-L000138 |         if (_dataType == EN_RECIPE_DATA_TYPE.Int) ⟦EOL⟧
-// 해설 L139: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000139 |         { ⟦EOL⟧
-// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: unsigned.All(char.IsDigit) / 호출자에게 값 또는 제어를 반환합니다: return unsigned.Length > 0 && unsigned.All(char.IsDigit);
-L000140 |             return unsigned.Length > 0 && unsigned.All(char.IsDigit); ⟦EOL⟧
-// 해설 L141: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000141 |         } ⟦EOL⟧
-L000142 |  ⟦EOL⟧
-// 해설 L143: 지역 변수를 선언합니다: var decimalPointCount = 0; / 변수의 초기값을 지정합니다: decimalPointCount = 0
-L000143 |         var decimalPointCount = 0; ⟦EOL⟧
-// 해설 L144: 컬렉션 요소를 순회합니다: foreach (var character in unsigned)
-L000144 |         foreach (var character in unsigned) ⟦EOL⟧
-// 해설 L145: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000145 |         { ⟦EOL⟧
-// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) / 조건에 따라 분기합니다: if (char.IsDigit(character))
-L000146 |             if (char.IsDigit(character)) ⟦EOL⟧
-// 해설 L147: 다음 반복으로 진행합니다: continue;
-L000147 |                 continue; ⟦EOL⟧
-// 해설 L148: 조건에 따라 분기합니다: if (character == '.' && ++decimalPointCount == 1)
-L000148 |             if (character == '.' && ++decimalPointCount == 1) ⟦EOL⟧
-// 해설 L149: 다음 반복으로 진행합니다: continue;
-L000149 |                 continue; ⟦EOL⟧
-// 해설 L150: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000150 |             return false; ⟦EOL⟧
-// 해설 L151: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000151 |         } ⟦EOL⟧
+// 해설 L117: 지역 변수를 선언합니다: var input = KeypadInput; / 변수의 초기값을 지정합니다: input = KeypadInput
+L000117 |         var input = KeypadInput; ⟦EOL⟧
+// 해설 L118: 조건에 따라 분기합니다: if (input.SelectionLength > 0)
+L000118 |         if (input.SelectionLength > 0) ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 BackClick.
+L000119 |         { ⟦EOL⟧
+// 해설 L120: 값을 대상에 대입합니다: input.SelectedText = ""
+L000120 |             input.SelectedText = ""; ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 BackClick.
+L000121 |         } ⟦EOL⟧
+// 해설 L122: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (input.CaretIndex > 0)
+L000122 |         else if (input.CaretIndex > 0) ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 BackClick.
+L000123 |         { ⟦EOL⟧
+// 해설 L124: 지역 변수를 선언합니다: var caretIndex = input.CaretIndex; / 변수의 초기값을 지정합니다: caretIndex = input.CaretIndex
+L000124 |             var caretIndex = input.CaretIndex; ⟦EOL⟧
+// 해설 L125: 값을 대상에 대입합니다: input.Text = input.Text.Remove(caretIndex - 1, 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: input.Text.Remove(caretIndex - 1, 1)
+L000125 |             input.Text = input.Text.Remove(caretIndex - 1, 1); ⟦EOL⟧
+// 해설 L126: 값을 대상에 대입합니다: input.CaretIndex = caretIndex - 1
+L000126 |             input.CaretIndex = caretIndex - 1; ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다 · 소속 BackClick.
+L000127 |         } ⟦EOL⟧
+// 해설 L128: 구문 블록 경계입니다 · 소속 BackClick.
+L000128 |     } ⟦EOL⟧
+L000129 |  ⟦EOL⟧
+// 해설 L130: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.ClearClick(object, RoutedEventArgs)
+L000130 |     private void ClearClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 ClearClick.
+L000131 |     { ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: KeypadInput.Clear()
+L000132 |         KeypadInput.Clear(); ⟦EOL⟧
+// 해설 L133: 구문 블록 경계입니다 · 소속 ClearClick.
+L000133 |     } ⟦EOL⟧
+L000134 |  ⟦EOL⟧
+// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPreviewTextInput(object, TextCompositionEventArgs)
+L000135 |     private void ValueTextBoxPreviewTextInput(object sender, TextCompositionEventArgs e) ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다 · 소속 ValueTextBoxPreviewTextInput.
+L000136 |     { ⟦EOL⟧
+// 해설 L137: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String)
+L000137 |         if (_dataType == EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
+// 해설 L138: 호출자에게 값 또는 제어를 반환합니다: return;
+L000138 |             return; ⟦EOL⟧
+// 해설 L139: 값을 대상에 대입합니다: e.Handled = !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue((TextBox)sender, e.Text)
+L000139 |         e.Handled = !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, e.Text)); ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 ValueTextBoxPreviewTextInput.
+L000140 |     } ⟦EOL⟧
+L000141 |  ⟦EOL⟧
+// 해설 L142: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.ValueTextBoxPasting(object, DataObjectPastingEventArgs)
+L000142 |     private void ValueTextBoxPasting(object sender, DataObjectPastingEventArgs e) ⟦EOL⟧
+// 해설 L143: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
+L000143 |     { ⟦EOL⟧
+// 해설 L144: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String)
+L000144 |         if (_dataType == EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
+// 해설 L145: 호출자에게 값 또는 제어를 반환합니다: return;
+L000145 |             return; ⟦EOL⟧
+// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetDataPresent(DataFormats.UnicodeText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: e.DataObject.GetData(DataFormats.UnicodeText) / 조건에 따라 분기합니다: if (!e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText || !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText)))
+L000146 |         if (!e.DataObject.GetDataPresent(DataFormats.UnicodeText) || e.DataObject.GetData(DataFormats.UnicodeText)is not string pastedText ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateProspectiveValue((TextBox)sender, pastedText)
+L000147 |             || !IsValidNumericInput(CreateProspectiveValue((TextBox)sender, pastedText))) ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
+L000148 |         { ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: e.CancelCommand()
+L000149 |             e.CancelCommand(); ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
+L000150 |         } ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 ValueTextBoxPasting.
+L000151 |     } ⟦EOL⟧
 L000152 |  ⟦EOL⟧
-// 해설 L153: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000153 |         return true; ⟦EOL⟧
-// 해설 L154: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
-L000154 |     } ⟦EOL⟧
-L000155 |  ⟦EOL⟧
-// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.CancelClick(object, RoutedEventArgs)
-L000156 |     private void CancelClick(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L157: 구문 블록 경계입니다 · 소속 CancelClick.
-L000157 |     { ⟦EOL⟧
-// 해설 L158: 값을 대상에 대입합니다: DialogResult = false
-L000158 |         DialogResult = false; ⟦EOL⟧
-// 해설 L159: 구문 블록 경계입니다 · 소속 CancelClick.
+// 해설 L153: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Popup.CValueInputDialog.CreateProspectiveValue(TextBox, string)
+L000153 |     private static string CreateProspectiveValue(TextBox field, string input) ⟦EOL⟧
+// 해설 L154: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
+L000154 |     { ⟦EOL⟧
+// 해설 L155: 지역 변수를 선언합니다: var text = field.Text ?? ""; / 변수의 초기값을 지정합니다: text = field.Text ?? ""
+L000155 |         var text = field.Text ?? ""; ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(field.SelectionStart, 0, text.Length) / 지역 변수를 선언합니다: var start = Math.Clamp(field.SelectionStart, 0, text.Length); / 변수의 초기값을 지정합니다: start = Math.Clamp(field.SelectionStart, 0, text.Length)
+L000156 |         var start = Math.Clamp(field.SelectionStart, 0, text.Length); ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(field.SelectionLength, 0, text.Length - start) / 지역 변수를 선언합니다: var length = Math.Clamp(field.SelectionLength, 0, text.Length - start); / 변수의 초기값을 지정합니다: length = Math.Clamp(field.SelectionLength, 0, text.Length - start)
+L000157 |         var length = Math.Clamp(field.SelectionLength, 0, text.Length - start); ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length).Insert(start, input) / 함수·델리게이트 또는 객체 생성자를 호출합니다: text.Remove(start, length) / 호출자에게 값 또는 제어를 반환합니다: return text.Remove(start, length).Insert(start, input);
+L000158 |         return text.Remove(start, length).Insert(start, input); ⟦EOL⟧
+// 해설 L159: 구문 블록 경계입니다 · 소속 CreateProspectiveValue.
 L000159 |     } ⟦EOL⟧
 L000160 |  ⟦EOL⟧
-// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.WindowKeyDown(object, KeyEventArgs)
-L000161 |     private void WindowKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
-// 해설 L162: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.IsValidNumericInput(string)
+L000161 |     private bool IsValidNumericInput(string value) ⟦EOL⟧
+// 해설 L162: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
 L000162 |     { ⟦EOL⟧
-// 해설 L163: 조건에 따라 분기합니다: if (e.Key == Key.Enter)
-L000163 |         if (e.Key == Key.Enter) ⟦EOL⟧
-// 해설 L164: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000164 |         { ⟦EOL⟧
-// 해설 L165: 값을 대상에 대입합니다: e.Handled = true
-L000165 |             e.Handled = true; ⟦EOL⟧
-// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: OkClick(sender, e)
-L000166 |             OkClick(sender, e); ⟦EOL⟧
-// 해설 L167: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000167 |         } ⟦EOL⟧
-// 해설 L168: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (e.Key == Key.Escape)
-L000168 |         else if (e.Key == Key.Escape) ⟦EOL⟧
-// 해설 L169: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000169 |         { ⟦EOL⟧
-// 해설 L170: 값을 대상에 대입합니다: e.Handled = true
-L000170 |             e.Handled = true; ⟦EOL⟧
-// 해설 L171: 값을 대상에 대입합니다: DialogResult = false
-L000171 |             DialogResult = false; ⟦EOL⟧
-// 해설 L172: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000172 |         } ⟦EOL⟧
-// 해설 L173: 구문 블록 경계입니다 · 소속 WindowKeyDown.
-L000173 |     } ⟦EOL⟧
-L000174 |  ⟦EOL⟧
-// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.OkClick(object, RoutedEventArgs)
-L000175 |     private void OkClick(object sender, RoutedEventArgs e) ⟦EOL⟧
-// 해설 L176: 구문 블록 경계입니다 · 소속 OkClick.
-L000176 |     { ⟦EOL⟧
-// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValueTextBox.Text.Trim() / 지역 변수를 선언합니다: var value = ValueTextBox.Text.Trim(); / 변수의 초기값을 지정합니다: value = ValueTextBox.Text.Trim()
-L000177 |         var value = ValueTextBox.Text.Trim(); ⟦EOL⟧
-// 해설 L178: 함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value, out var error) / 조건에 따라 분기합니다: if (!Validate(value, out var error))
-L000178 |         if (!Validate(value, out var error)) ⟦EOL⟧
-// 해설 L179: 구문 블록 경계입니다 · 소속 OkClick.
-L000179 |         { ⟦EOL⟧
-// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, error, "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning)
-L000180 |             MessageBox.Show(this, error, "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
-// 해설 L181: 호출자에게 값 또는 제어를 반환합니다: return;
-L000181 |             return; ⟦EOL⟧
-// 해설 L182: 구문 블록 경계입니다 · 소속 OkClick.
-L000182 |         } ⟦EOL⟧
+// 해설 L163: 조건에 따라 분기합니다: if (value.Length == 0 || value == "-")
+L000163 |         if (value.Length == 0 || value == "-") ⟦EOL⟧
+// 해설 L164: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000164 |             return true; ⟦EOL⟧
+// 해설 L165: 조건에 따라 결과식을 선택합니다: value[0] == '-' ? value[1..] : value / 지역 변수를 선언합니다: var unsigned = value[0] == '-' ? value[1..] : value; / 변수의 초기값을 지정합니다: unsigned = value[0] == '-' ? value[1..] : value
+L000165 |         var unsigned = value[0] == '-' ? value[1..] : value; ⟦EOL⟧
+// 해설 L166: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int)
+L000166 |         if (_dataType == EN_RECIPE_DATA_TYPE.Int) ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000167 |         { ⟦EOL⟧
+// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: unsigned.All(char.IsDigit) / 호출자에게 값 또는 제어를 반환합니다: return unsigned.Length > 0 && unsigned.All(char.IsDigit);
+L000168 |             return unsigned.Length > 0 && unsigned.All(char.IsDigit); ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000169 |         } ⟦EOL⟧
+L000170 |  ⟦EOL⟧
+// 해설 L171: 지역 변수를 선언합니다: var decimalPointCount = 0; / 변수의 초기값을 지정합니다: decimalPointCount = 0
+L000171 |         var decimalPointCount = 0; ⟦EOL⟧
+// 해설 L172: 컬렉션 요소를 순회합니다: foreach (var character in unsigned)
+L000172 |         foreach (var character in unsigned) ⟦EOL⟧
+// 해설 L173: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000173 |         { ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsDigit(character) / 조건에 따라 분기합니다: if (char.IsDigit(character))
+L000174 |             if (char.IsDigit(character)) ⟦EOL⟧
+// 해설 L175: 다음 반복으로 진행합니다: continue;
+L000175 |                 continue; ⟦EOL⟧
+// 해설 L176: 조건에 따라 분기합니다: if (character == '.' && ++decimalPointCount == 1)
+L000176 |             if (character == '.' && ++decimalPointCount == 1) ⟦EOL⟧
+// 해설 L177: 다음 반복으로 진행합니다: continue;
+L000177 |                 continue; ⟦EOL⟧
+// 해설 L178: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000178 |             return false; ⟦EOL⟧
+// 해설 L179: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000179 |         } ⟦EOL⟧
+L000180 |  ⟦EOL⟧
+// 해설 L181: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000181 |         return true; ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 IsValidNumericInput.
+L000182 |     } ⟦EOL⟧
 L000183 |  ⟦EOL⟧
-// 해설 L184: 값을 대상에 대입합니다: ValueTextBox.Text = value
-L000184 |         ValueTextBox.Text = value; ⟦EOL⟧
-// 해설 L185: 값을 대상에 대입합니다: DialogResult = true
-L000185 |         DialogResult = true; ⟦EOL⟧
-// 해설 L186: 구문 블록 경계입니다 · 소속 OkClick.
-L000186 |     } ⟦EOL⟧
-L000187 |  ⟦EOL⟧
-// 해설 L188: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.Validate(string, out string)
-L000188 |     private bool Validate(string value, out string error) ⟦EOL⟧
-// 해설 L189: 구문 블록 경계입니다 · 소속 Validate.
-L000189 |     { ⟦EOL⟧
-// 해설 L190: 값을 대상에 대입합니다: error = ""
-L000190 |         error = ""; ⟦EOL⟧
-// 해설 L191: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String)
-L000191 |         if (_dataType == EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
-// 해설 L192: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000192 |             return true; ⟦EOL⟧
-// 해설 L193: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int)
-L000193 |         if (_dataType == EN_RECIPE_DATA_TYPE.Int) ⟦EOL⟧
-// 해설 L194: 구문 블록 경계입니다 · 소속 Validate.
-L000194 |         { ⟦EOL⟧
-// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed) / 조건에 따라 분기합니다: if (!long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed))
-L000195 |             if (!long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed)) ⟦EOL⟧
-// 해설 L196: 구문 블록 경계입니다 · 소속 Validate.
-L000196 |             { ⟦EOL⟧
-// 해설 L197: 값을 대상에 대입합니다: error = "Enter a valid integer."
-L000197 |                 error = "Enter a valid integer."; ⟦EOL⟧
-// 해설 L198: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000198 |                 return false; ⟦EOL⟧
-// 해설 L199: 구문 블록 경계입니다 · 소속 Validate.
-L000199 |             } ⟦EOL⟧
-L000200 |  ⟦EOL⟧
-// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(parsed, out error) / 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(parsed, out error);
-L000201 |             return ValidateRange(parsed, out error); ⟦EOL⟧
-// 해설 L202: 구문 블록 경계입니다 · 소속 Validate.
-L000202 |         } ⟦EOL⟧
-L000203 |  ⟦EOL⟧
-// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(number) / 조건에 따라 분기합니다: if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) || !double.IsFinite(number))
-L000204 |         if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) || !double.IsFinite(number)) ⟦EOL⟧
-// 해설 L205: 구문 블록 경계입니다 · 소속 Validate.
-L000205 |         { ⟦EOL⟧
-// 해설 L206: 값을 대상에 대입합니다: error = "Enter a valid number."
-L000206 |             error = "Enter a valid number."; ⟦EOL⟧
-// 해설 L207: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000207 |             return false; ⟦EOL⟧
-// 해설 L208: 구문 블록 경계입니다 · 소속 Validate.
-L000208 |         } ⟦EOL⟧
+// 해설 L184: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.CancelClick(object, RoutedEventArgs)
+L000184 |     private void CancelClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다 · 소속 CancelClick.
+L000185 |     { ⟦EOL⟧
+// 해설 L186: 값을 대상에 대입합니다: DialogResult = false
+L000186 |         DialogResult = false; ⟦EOL⟧
+// 해설 L187: 구문 블록 경계입니다 · 소속 CancelClick.
+L000187 |     } ⟦EOL⟧
+L000188 |  ⟦EOL⟧
+// 해설 L189: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.WindowKeyDown(object, KeyEventArgs)
+L000189 |     private void WindowKeyDown(object sender, KeyEventArgs e) ⟦EOL⟧
+// 해설 L190: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000190 |     { ⟦EOL⟧
+// 해설 L191: 조건에 따라 분기합니다: if (e.Key == Key.Enter)
+L000191 |         if (e.Key == Key.Enter) ⟦EOL⟧
+// 해설 L192: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000192 |         { ⟦EOL⟧
+// 해설 L193: 값을 대상에 대입합니다: e.Handled = true
+L000193 |             e.Handled = true; ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: OkClick(sender, e)
+L000194 |             OkClick(sender, e); ⟦EOL⟧
+// 해설 L195: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000195 |         } ⟦EOL⟧
+// 해설 L196: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (e.Key == Key.Escape)
+L000196 |         else if (e.Key == Key.Escape) ⟦EOL⟧
+// 해설 L197: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000197 |         { ⟦EOL⟧
+// 해설 L198: 값을 대상에 대입합니다: e.Handled = true
+L000198 |             e.Handled = true; ⟦EOL⟧
+// 해설 L199: 값을 대상에 대입합니다: DialogResult = false
+L000199 |             DialogResult = false; ⟦EOL⟧
+// 해설 L200: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000200 |         } ⟦EOL⟧
+// 해설 L201: 구문 블록 경계입니다 · 소속 WindowKeyDown.
+L000201 |     } ⟦EOL⟧
+L000202 |  ⟦EOL⟧
+// 해설 L203: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CValueInputDialog.OkClick(object, RoutedEventArgs)
+L000203 |     private void OkClick(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L204: 구문 블록 경계입니다 · 소속 OkClick.
+L000204 |     { ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) / 조건에 따라 결과식을 선택합니다: _pairedCoordinates ? "X" : null / 조건에 따라 분기합니다: if (!ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) || (_pairedCoordinates && !ValidateField(YValueTextBox, "Y")))
+L000205 |         if (!ValidateField(ValueTextBox, _pairedCoordinates ? "X" : null) ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateField(YValueTextBox, "Y") / 호출자에게 값 또는 제어를 반환합니다: return;
+L000206 |             || (_pairedCoordinates && !ValidateField(YValueTextBox, "Y"))) return; ⟦EOL⟧
+// 해설 L207: 값을 대상에 대입합니다: DialogResult = true
+L000207 |         DialogResult = true; ⟦EOL⟧
+// 해설 L208: 구문 블록 경계입니다 · 소속 OkClick.
+L000208 |     } ⟦EOL⟧
 L000209 |  ⟦EOL⟧
-// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(number, out error) / 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(number, out error);
-L000210 |         return ValidateRange(number, out error); ⟦EOL⟧
-// 해설 L211: 구문 블록 경계입니다 · 소속 Validate.
-L000211 |     } ⟦EOL⟧
-L000212 |  ⟦EOL⟧
-// 해설 L213: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string)
-L000213 |     private bool ValidateRange(double value, out string error) ⟦EOL⟧
-// 해설 L214: 구문 블록 경계입니다 · 소속 ValidateRange.
-L000214 |     { ⟦EOL⟧
-// 해설 L215: 값을 대상에 대입합니다: error = ""
-L000215 |         error = ""; ⟦EOL⟧
-// 해설 L216: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000216 |         // MIN/MAX here are input metadata: equal bounds (including 0/0) mean no input range. ⟦EOL⟧
-// 해설 L217: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000217 |         // ATT motion limits are separate Setting values, where 0/0 permits only a 0-degree target. ⟦EOL⟧
-// 해설 L218: 조건에 따라 분기합니다: if (_max <= _min || value >= _min && value <= _max)
-L000218 |         if (_max <= _min || value >= _min && value <= _max) ⟦EOL⟧
-// 해설 L219: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000219 |             return true; ⟦EOL⟧
-// 해설 L220: 값을 대상에 대입합니다: error = $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}." / 함수·델리게이트 또는 객체 생성자를 호출합니다: _min.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _max.ToString(CultureInfo.InvariantCulture)
-L000220 |         error = $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}."; ⟦EOL⟧
-// 해설 L221: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000221 |         return false; ⟦EOL⟧
-// 해설 L222: 구문 블록 경계입니다 · 소속 ValidateRange.
-L000222 |     } ⟦EOL⟧
-// 해설 L223: 구문 블록 경계입니다.
-L000223 | } ⟦EOL⟧
+// 해설 L210: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.ValidateField(TextBox, string?)
+L000210 |     private bool ValidateField(TextBox field, string? axis) ⟦EOL⟧
+// 해설 L211: 구문 블록 경계입니다 · 소속 ValidateField.
+L000211 |     { ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Text.Trim() / 지역 변수를 선언합니다: var value = field.Text.Trim(); / 변수의 초기값을 지정합니다: value = field.Text.Trim()
+L000212 |         var value = field.Text.Trim(); ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value, out var error) / 조건에 따라 분기합니다: if (!Validate(value, out var error))
+L000213 |         if (!Validate(value, out var error)) ⟦EOL⟧
+// 해설 L214: 구문 블록 경계입니다 · 소속 ValidateField.
+L000214 |         { ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: MessageBox.Show(this, axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요.", "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning) / 조건에 따라 결과식을 선택합니다: axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요."
+L000215 |             MessageBox.Show(this, axis is null ? error : $"{axis} (mm)에 유효한 숫자를 입력해 주세요.", ⟦EOL⟧
+// 해설 L216: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.ValidateField(TextBox, string?)
+L000216 |                 "입력값 오류", MessageBoxButton.OK, MessageBoxImage.Warning); ⟦EOL⟧
+// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Focus() / 조건에 따라 분기합니다: if (axis is not null)
+L000217 |             if (axis is not null) field.Focus(); ⟦EOL⟧
+// 해설 L218: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000218 |             return false; ⟦EOL⟧
+// 해설 L219: 구문 블록 경계입니다 · 소속 ValidateField.
+L000219 |         } ⟦EOL⟧
+L000220 |  ⟦EOL⟧
+// 해설 L221: 값을 대상에 대입합니다: field.Text = value
+L000221 |         field.Text = value; ⟦EOL⟧
+// 해설 L222: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000222 |         return true; ⟦EOL⟧
+// 해설 L223: 구문 블록 경계입니다 · 소속 ValidateField.
+L000223 |     } ⟦EOL⟧
+L000224 |  ⟦EOL⟧
+// 해설 L225: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.Validate(string, out string)
+L000225 |     private bool Validate(string value, out string error) ⟦EOL⟧
+// 해설 L226: 구문 블록 경계입니다 · 소속 Validate.
+L000226 |     { ⟦EOL⟧
+// 해설 L227: 값을 대상에 대입합니다: error = ""
+L000227 |         error = ""; ⟦EOL⟧
+// 해설 L228: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.String)
+L000228 |         if (_dataType == EN_RECIPE_DATA_TYPE.String) ⟦EOL⟧
+// 해설 L229: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000229 |             return true; ⟦EOL⟧
+// 해설 L230: 조건에 따라 분기합니다: if (_dataType == EN_RECIPE_DATA_TYPE.Int)
+L000230 |         if (_dataType == EN_RECIPE_DATA_TYPE.Int) ⟦EOL⟧
+// 해설 L231: 구문 블록 경계입니다 · 소속 Validate.
+L000231 |         { ⟦EOL⟧
+// 해설 L232: 함수·델리게이트 또는 객체 생성자를 호출합니다: long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed) / 조건에 따라 분기합니다: if (!long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed))
+L000232 |             if (!long.TryParse(value, NumberStyles.Integer, CultureInfo.InvariantCulture, out var parsed)) ⟦EOL⟧
+// 해설 L233: 구문 블록 경계입니다 · 소속 Validate.
+L000233 |             { ⟦EOL⟧
+// 해설 L234: 값을 대상에 대입합니다: error = "Enter a valid integer."
+L000234 |                 error = "Enter a valid integer."; ⟦EOL⟧
+// 해설 L235: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000235 |                 return false; ⟦EOL⟧
+// 해설 L236: 구문 블록 경계입니다 · 소속 Validate.
+L000236 |             } ⟦EOL⟧
+L000237 |  ⟦EOL⟧
+// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(parsed, out error) / 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(parsed, out error);
+L000238 |             return ValidateRange(parsed, out error); ⟦EOL⟧
+// 해설 L239: 구문 블록 경계입니다 · 소속 Validate.
+L000239 |         } ⟦EOL⟧
+L000240 |  ⟦EOL⟧
+// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(number) / 조건에 따라 분기합니다: if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) || !double.IsFinite(number))
+L000241 |         if (!double.TryParse(value, NumberStyles.Float, CultureInfo.InvariantCulture, out var number) || !double.IsFinite(number)) ⟦EOL⟧
+// 해설 L242: 구문 블록 경계입니다 · 소속 Validate.
+L000242 |         { ⟦EOL⟧
+// 해설 L243: 값을 대상에 대입합니다: error = "Enter a valid number."
+L000243 |             error = "Enter a valid number."; ⟦EOL⟧
+// 해설 L244: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000244 |             return false; ⟦EOL⟧
+// 해설 L245: 구문 블록 경계입니다 · 소속 Validate.
+L000245 |         } ⟦EOL⟧
+L000246 |  ⟦EOL⟧
+// 해설 L247: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRange(number, out error) / 호출자에게 값 또는 제어를 반환합니다: return ValidateRange(number, out error);
+L000247 |         return ValidateRange(number, out error); ⟦EOL⟧
+// 해설 L248: 구문 블록 경계입니다 · 소속 Validate.
+L000248 |     } ⟦EOL⟧
+L000249 |  ⟦EOL⟧
+// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CValueInputDialog.ValidateRange(double, out string)
+L000250 |     private bool ValidateRange(double value, out string error) ⟦EOL⟧
+// 해설 L251: 구문 블록 경계입니다 · 소속 ValidateRange.
+L000251 |     { ⟦EOL⟧
+// 해설 L252: 값을 대상에 대입합니다: error = ""
+L000252 |         error = ""; ⟦EOL⟧
+// 해설 L253: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000253 |         // MIN/MAX here are input metadata: equal bounds (including 0/0) mean no input range. ⟦EOL⟧
+// 해설 L254: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000254 |         // ATT motion limits are separate Setting values, where 0/0 permits only a 0-degree target. ⟦EOL⟧
+// 해설 L255: 조건에 따라 분기합니다: if (_max <= _min || value >= _min && value <= _max)
+L000255 |         if (_max <= _min || value >= _min && value <= _max) ⟦EOL⟧
+// 해설 L256: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000256 |             return true; ⟦EOL⟧
+// 해설 L257: 값을 대상에 대입합니다: error = $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}." / 함수·델리게이트 또는 객체 생성자를 호출합니다: _min.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _max.ToString(CultureInfo.InvariantCulture)
+L000257 |         error = $"Value must be between {_min.ToString(CultureInfo.InvariantCulture)} and {_max.ToString(CultureInfo.InvariantCulture)}."; ⟦EOL⟧
+// 해설 L258: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000258 |         return false; ⟦EOL⟧
+// 해설 L259: 구문 블록 경계입니다 · 소속 ValidateRange.
+L000259 |     } ⟦EOL⟧
+// 해설 L260: 구문 블록 경계입니다.
+L000260 | } ⟦EOL⟧

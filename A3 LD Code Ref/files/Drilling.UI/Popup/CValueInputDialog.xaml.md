@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | 304abe666aab54bd6d5618650ab78176bb7e67f32cde9cba4b36bb1116df67a5 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | 2d558d89f86782889c9a70eca535ec28695430225ae77fa4d2e68e9fe716d8de |
 | 파일 분류 | code |
-| 원본 크기/행 | 5,440 bytes / 108 physical lines |
+| 원본 크기/행 | 6,365 bytes / 118 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CValueInputDialog.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CValueInputDialog.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,31 +22,39 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/Popup/CValueInputDialog.xaml.cs |
-| 이름 있는 요소 | PromptText, ValueTextBox, RangeText, KeyGrid |
-| 이벤트 개수 | 7 |
-| Binding 표현 개수 | 0 |
+| 이름 있는 요소 | PromptText, SecondInputColumn, FirstInputPanel, XLabel, ValueTextBox, SecondInputPanel, YValueTextBox, RangeText, KeyGrid |
+| 이벤트 개수 | 8 |
+| Binding 표현 개수 | 2 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
 | PromptText | L63–63 |
-| ValueTextBox | L67–67 |
-| RangeText | L77–77 |
-| KeyGrid | L82–82 |
+| SecondInputColumn | L70–70 |
+| FirstInputPanel | L72–72 |
+| XLabel | L73–73 |
+| ValueTextBox | L75–75 |
+| SecondInputPanel | L79–79 |
+| YValueTextBox | L81–81 |
+| RangeText | L87–87 |
+| KeyGrid | L92–92 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | KeyDown | WindowKeyDown | L9–9 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewTextInput | ValueTextBoxPreviewTextInput | L74–74 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | SpaceClick | L94–94 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | BackClick | L95–95 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | ClearClick | L96–96 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | CancelClick | L97–97 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OkClick | L100–100 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewTextInput | ValueTextBoxPreviewTextInput | L77–77 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewTextInput | ValueTextBoxPreviewTextInput | L83–83 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | SpaceClick | L104–104 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | BackClick | L105–105 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | ClearClick | L106–106 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | CancelClick | L107–107 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OkClick | L110–110 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
+| {Binding ElementName=ValueTextBox} | L73–73 |
+| {Binding ElementName=YValueTextBox} | L80–80 |
 
 ## 원문 전체 주석 해설본
 

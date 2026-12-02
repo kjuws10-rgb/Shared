@@ -1,0 +1,227 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000002 | using System.Reflection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000003 | using Drilling.Common.Managers; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000004 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000005 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000006 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000007 | using Drilling.UI.Views; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000009 | internal static partial class Program ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | { ⟦EOL⟧
+// 해설 L11: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000011 |     // Controller + actual native read/conversion/field + actual CAS CSV writer. The sealed ⟦EOL⟧
+// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000012 |     // SaveCoreAsync cannot run without its hardware Manager, so only that equipment-owned ⟦EOL⟧
+// 해설 L13: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000013 |     // transaction is replaced by a synthetic no-device writer seam. Never claim its guard ran. ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeApplyCsvChecks()
+L000014 |     private static async Task RunRepresentativeApplyCsvChecks() ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyCsvChecks.
+L000015 |     { ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Dispatch(Drilling.UI.Menu.Menus.CManualInspectionController, Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, System.Collections.Generic.IReadOnlyList<string>, System.Func<Drilling.
+L000016 |         static Task Dispatch(CManualInspectionController controller,EN_MANUAL_INSPECTION_UI_ACTION action,IReadOnlyList<string> keys, ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Dispatch(Drilling.UI.Menu.Menus.CManualInspectionController, Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, System.Collections.Generic.IReadOnlyList<string>, System.Func<Drilling.
+L000017 |             Func<CManualInspectionUiRequest,CManualInspectionUiRequest>? change=null) ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 Dispatch.
+L000018 |         { ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: ExpectedVersion=controller.Snapshot.Version / 값을 대상에 대입합니다: Keys=keys / 값을 대상에 대입합니다: CurrentCellNo=1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionUiRequest{ExpectedVersion=controller.Snapshot.Version,Keys=keys,CurrentCellNo=1} / 지역 변수를 선언합니다: var request=new CManualInspectionUiRequest{ExpectedVersion=controller.Snapshot.Version,Keys=keys,CurrentCellNo=1}; / 변수의 초기값을 지정합니다: request=new CManualInspectionUiRequest{ExpectedVersion=controller.Snapshot.Version,Keys=keys,CurrentCellNo=1}
+L000019 |             var request=new CManualInspectionUiRequest{ExpectedVersion=controller.Snapshot.Version,Keys=keys,CurrentCellNo=1}; ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: controller.ExecuteAsync(action,change?.Invoke(request)??request) / 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(request) / 호출자에게 값 또는 제어를 반환합니다: return controller.ExecuteAsync(action,change?.Invoke(request)??request);
+L000020 |             return controller.ExecuteAsync(action,change?.Invoke(request)??request); ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 Dispatch.
+L000021 |         } ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · string Matrix(Program.Fixture, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT)
+L000022 |         static string Matrix(Fixture fixture,ST_MANUAL_POINT point) ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Review.CreateAllPlan(fixture.Recipe,point.BeamNo).Points.Single(p=>p.CellNo==point.CellNo&&p.ShotNo==point.ShotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Review.CreateAllPlan(fixture.Recipe,point.BeamNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(point.ShotNo,p.PixelCountX) / 지역 변수를 선언합니다: var p=fixture.Review.CreateAllPlan(fixture.Recipe,point.BeamNo).Points.Single(p=>p.CellNo==point.CellNo&&p.ShotNo==point.ShotNo); / 호출자에게 값 또는 제어를 반환합니다: return CReviewShotNameFormatter.ToMatr
+L000023 |         {var p=fixture.Review.CreateAllPlan(fixture.Recipe,point.BeamNo).Points.Single(p=>p.CellNo==point.CellNo&&p.ShotNo==point.ShotNo);return CReviewShotNameFormatter.ToMatrixName(point.ShotNo,p.PixelCountX);} ⟦EOL⟧
+// 해설 L24: 비동기 완료를 기다립니다: await Check("csv_seam_controller_saved_B_without_deviation_copies_only_empty_state_and_never_writes_fake_measurement",async()=> { var f=new Fixture();var initial=await f.Backend.LoadAsync(null,default);var reference=initial.Points / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("csv_seam_controller_saved_B_without_deviation_copies_only_empty_state_and_never_writes_fake_measurement",async()=> { var f=new Fixture();var initial=await f.Backend.LoadAsync(null,default);var reference=initial.Po…
+L000024 |         await Check("csv_seam_controller_saved_B_without_deviation_copies_only_empty_state_and_never_writes_fake_measurement",async()=> ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyCsvChecks.
+L000025 |         { ⟦EOL⟧
+// 해설 L26: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: initial.Points.First(p=>!p.Masked) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var initial=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var reference=initial.Points.First(p=>!p.Masked); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: initial=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: reference=initial.Points.
+L000026 |             var f=new Fixture();var initial=await f.Backend.LoadAsync(null,default);var reference=initial.Points.First(p=>!p.Masked); ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.007,-.003){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.007,-.003){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(reference.CellNo,Matrix(f,reference),.007,-.003){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(f,reference) / 지역 변수를 선언합니다: var old=await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,re
+L000027 |             var old=await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.007,-.003){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await System.IO.File.ReadAllBytesAsync(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytesAsync(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(directory,"*.csv") / 지역 변수를 선언합니다: var oldBytes=await System.IO.File.ReadAllBytesAsync(old.FilePath); / 지역 변수를 선언합니다: var directory=Path.GetDirectoryName(old.FilePath)!; / 지역 변수를 선언합니다: var count=Directory.GetFiles(directory,"*.csv").Length; / 변수의 초기값을 지정합니다: oldBytes=await System.I
+L000028 |             var oldBytes=await System.IO.File.ReadAllBytesAsync(old.FilePath);var directory=Path.GetDirectoryName(old.FilePath)!;var count=Directory.GetFiles(directory,"*.csv").Length; ⟦EOL⟧
+// 해설 L29: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CsvWriterSeam(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(backend) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 지역 변수를 선언합니다: var backend=new CsvWriterSeam(f); / 지역 변수를 선언합니다: var c=new CManualInspectionController(backend); / 변수의 초기값을 지정합니다: backend=new CsvWriterSeam(f) / 변수의 초기값을 지정합니다: c=new CManualInspectionController(backend)
+L000029 |             var backend=new CsvWriterSeam(f);var c=new CManualInspectionController(backend);await c.EnsureLoaded(); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo).Take(2).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo).Take(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(targets.Length==2) / 지역 변수를 선언합니다: var targets=c.Snapshot.Points.Where(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo).Take(2).ToArray(); / 변수의 초기값을 지정합니다: targets=c.Snapshot.Points.Where(p=>!p.I
+L000030 |             var targets=c.Snapshot.Points.Where(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo).Take(2).ToArray();True(targets.Length==2); ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: ReferenceKey=reference.Key / 값을 대상에 대입합니다: Reason="saved B is not a residual" / 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,targets.Select(p=>p.Key).ToArray(),r=>r with{ReferenceKey=reference.Key,Reason="saved B is not a residual"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,targets.Select(p=>p.Key).ToArray(),r=>r with{ReferenceKey=reference.Key,Reason="saved B is not a residual"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(p=>p.Key).ToArray() /
+L000031 |             await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,targets.Select(p=>p.Key).ToArray(),r=>r with{ReferenceKey=reference.Key,Reason="saved B is not a residual"}); ⟦EOL⟧
+// 해설 L32: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==0&&backend.DeviceCalls==0&&saved.FilePath==old.FilePath&&Directory.GetFiles(directory,"*.csv").Length==count) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(directory,"*.csv") / 지역 변수를 선언합니다: var saved=await f.Offsets.LoadLatest("QA"); / 변수의 초기값을 지정합니다: saved=await f.Offsets.LoadLatest("QA")
+L000032 |             var saved=await f.Offsets.LoadLatest("QA");True(backend.SuccessfulSaves==0&&backend.DeviceCalls==0&&saved.FilePath==old.FilePath&&Directory.GetFiles(directory,"*.csv").Length==count); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes)&&saved.Rows.Count==1&&saved.Rows.Single().IsDesignCoordinate&&saved.Rows.Single().ReviewOffsetX==.007&&saved.Rows.Single().ReviewOffsetY==-.003) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.Rows.Single()
+L000033 |             True(System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes)&&saved.Rows.Count==1&&saved.Rows.Single().IsDesignCoordinate&&saved.Rows.Single().ReviewOffsetX==.007&&saved.Rows.Single().ReviewOffsetY==-.003); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetFileName==saved.FileName&&c.Snapshot.FinalOffsetRevisionId==backend.LastSource!.Context.RevisionId)
+L000034 |             True(c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetFileName==saved.FileName&&c.Snapshot.FinalOffsetRevisionId==backend.LastSource!.Context.RevisionId); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Single(x=>x.Key==p.Key).MeasurementXUm is null&&c.Snapshot.Points.Single(x=>x.Key==p.Key).WorkingJudge=="UNMEASURED"&&c.Snapshot.Points.Single(x=>x.Key==p.Key).BaseXUm==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(x=>x.Key==p.Key) / 컬렉션 요소를 순회합니다: foreach (var p in targets)
+L000035 |             foreach(var p in targets)True(c.Snapshot.Points.Single(x=>x.Key==p.Key).MeasurementXUm is null&&c.Snapshot.Points.Single(x=>x.Key==p.Key).WorkingJudge=="UNMEASURED"&&c.Snapshot.Points.Single(x=>x.Key==p.Key).BaseXUm==0); ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])
+L000036 |             await Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])); ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: ReferenceKey=reference.Key / 값을 대상에 대입합니다: Reason="repeat empty measurement state" / 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,targets.Select(p=>p.Key).ToArray(),r=>r with{ReferenceKey=reference.Key,Reason="repeat empty measurement state"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,targets.Select(p=>p.Key).ToArray(),r=>r with{ReferenceKey=reference.Key,Reason="repeat empty measurement state"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(p=>p.Ke
+L000037 |             await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,targets.Select(p=>p.Key).ToArray(),r=>r with{ReferenceKey=reference.Key,Reason="repeat empty measurement state"}); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==0&&backend.DeviceCalls==0&&Directory.GetFiles(directory,"*.csv").Length==count&&System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(directory,"*.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)
+L000038 |             True(backend.SuccessfulSaves==0&&backend.DeviceCalls==0&&Directory.GetFiles(directory,"*.csv").Length==count&&System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes)); ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeApplyCsvChecks()
+L000039 |         }); ⟦EOL⟧
+// 해설 L40: 비동기 완료를 기다립니다: await Check("csv_seam_controller_keypad_manual_result_roundtrips_design_values_and_preserves_old_csv",async()=> { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var first=source.Points.First(p=>!p.Masked);  / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("csv_seam_controller_keypad_manual_result_roundtrips_design_values_and_preserves_old_csv",async()=> { var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var first=source.Points.First(p=>!p.Maske…
+L000040 |         await Check("csv_seam_controller_keypad_manual_result_roundtrips_design_values_and_preserves_old_csv",async()=> ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyCsvChecks.
+L000041 |         { ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.First(p=>!p.Masked) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var source=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var first=source.Points.First(p=>!p.Masked); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: source=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: first=source.Points.First(p=>!p.M
+L000042 |             var f=new Fixture();var source=await f.Backend.LoadAsync(null,default);var first=source.Points.First(p=>!p.Masked); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(first.CellNo,Matrix(f,first),.003,.001){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllBytesAsync(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(first.CellNo,Matrix(f,first),.003,.001){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(first.CellNo,Matrix(f,first),.003,.001){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(f,first) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.Rea
+L000043 |             var old=await f.Offsets.SaveNew("QA",[new(first.CellNo,Matrix(f,first),.003,.001){IsDesignCoordinate=true}]);var bytes=await System.IO.File.ReadAllBytesAsync(old.FilePath); ⟦EOL⟧
+// 해설 L44: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CsvWriterSeam(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(backend) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.First(p=>!p.IsMasked&&p.ShotNo!=first.ShotNo) / 지역 변수를 선언합니다: var backend=new CsvWriterSeam(f); / 지역 변수를 선언합니다: var c=new CManualInspectionController(backend); / 지역 변수를 선언합니다: var target=c.Snapshot.Points.First(p=>!p.IsMasked&&p.ShotNo!=first.ShotNo); / 변수의 초기값을 지정합니다: backend=new CsvWrit
+L000044 |             var backend=new CsvWriterSeam(f);var c=new CManualInspectionController(backend);await c.EnsureLoaded();var target=c.Snapshot.Points.First(p=>!p.IsMasked&&p.ShotNo!=first.ShotNo); ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: ForcedXUm=2.5 / 값을 대상에 대입합니다: ForcedYUm=-1.25 / 값을 대상에 대입합니다: Reason="synthetic keypad values" / 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[target.Key],r=>r with{ForcedXUm=2.5,ForcedYUm=-1.25,Reason="synthetic keypad values"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[target.Key],r=>r with{ForcedXUm=2.5,ForcedYUm=-1.25,Reason="synthetic keypad values"}) / 지역 변수를 선언합니다: var original=target.OriginalXUm; / 변수의 초기값을 지정합니다: original=target.Or
+L000045 |             var original=target.OriginalXUm;await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[target.Key],r=>r with{ForcedXUm=2.5,ForcedYUm=-1.25,Reason="synthetic keypad values"}); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==0&&c.Snapshot.Points.Single(p=>p.Key==target.Key).IsOperatorResult) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key==target.Key)
+L000046 |             True(backend.SuccessfulSaves==0&&c.Snapshot.Points.Single(p=>p.Key==target.Key).IsOperatorResult); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key]) / 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 지역 변수를 선언합니다: var saved=await f.Offsets.LoadLatest("QA"); / 변수의 초기값을 지정합니다: saved=await f.Offsets.LoadLatest("QA")
+L000047 |             await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key]);var saved=await f.Offsets.LoadLatest("QA"); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: backend.LastSource!.Points.Single(p=>p.Key==target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.Rows.Single(r=>r.CellId==actualTarget.CellNo&&r.ShotId==Matrix(f,actualTarget)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(f,actualTarget) / 지역 변수를 선언합니다: var actualTarget=backend.LastSource!.Points.Single(p=>p.Key==target.Key); / 지역 변수를 선언합니다: var row=saved.Rows.Single(r=>r.CellId==actualTarget.CellNo&&r.ShotId==Matrix(f,actualTarget)); / 변수의 초기값을 지정합니다: actualTarget=backend.LastSource!.Points.Single(p=>p.Key==target.Key) /
+L000048 |             var actualTarget=backend.LastSource!.Points.Single(p=>p.Key==target.Key);var row=saved.Rows.Single(r=>r.CellId==actualTarget.CellNo&&r.ShotId==Matrix(f,actualTarget)); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==1&&backend.DeviceCalls==0&&row.IsDesignCoordinate&&!row.IsMeasurementOffsetInitialized&&row.ReviewOffsetX==.0025&&row.ReviewOffsetY==-.00125)
+L000049 |             True(backend.SuccessfulSaves==1&&backend.DeviceCalls==0&&row.IsDesignCoordinate&&!row.IsMeasurementOffsetInitialized&&row.ReviewOffsetX==.0025&&row.ReviewOffsetY==-.00125); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(saved.Rows.Single(r=>r.ShotId==Matrix(f,first)).ReviewOffsetX==.003&&System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.Rows.Single(r=>r.ShotId==Matrix(f,first)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(f,first) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)
+L000050 |             True(saved.Rows.Single(r=>r.ShotId==Matrix(f,first)).ReviewOffsetX==.003&&System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetFileName==saved.FileName&&c.Snapshot.FinalOffsetPoints[target.Key]==new CManualInspectionUiOffset(2.5,-1.25)&&c.Snapshot.Points.Single(p=>p.Key==target.Key).OriginalXUm==original) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionUiOffset(2.5,-1.25) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key==target.Key)
+L000051 |             True(c.Snapshot.FinalOffsetFileName==saved.FileName&&c.Snapshot.FinalOffsetPoints[target.Key]==new CManualInspectionUiOffset(2.5,-1.25)&&c.Snapshot.Points.Single(p=>p.Key==target.Key).OriginalXUm==original); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Single(p=>p.Key==target.Key).IsOperatorResult) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key==target.Key)
+L000052 |             await c.EnsureLoaded();True(c.Snapshot.Points.Single(p=>p.Key==target.Key).IsOperatorResult); ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: ForcedXUm=2.5 / 값을 대상에 대입합니다: ForcedYUm=-1.25 / 값을 대상에 대입합니다: Reason="repeat keypad values" / 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[target.Key],r=>r with{ForcedXUm=2.5,ForcedYUm=-1.25,Reason="repeat keypad values"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[target.Key],r=>r with{ForcedXUm=2.5,ForcedYUm=-1.25,Reason="repeat keypad values"})
+L000053 |             await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[target.Key],r=>r with{ForcedXUm=2.5,ForcedYUm=-1.25,Reason="repeat keypad values"}); ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==1&&backend.DeviceCalls==0)
+L000054 |             await Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[target.Key]));True(backend.SuccessfulSaves==1&&backend.DeviceCalls==0); ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeApplyCsvChecks()
+L000055 |         }); ⟦EOL⟧
+// 해설 L56: 비동기 완료를 기다립니다: await Check("csv_seam_actual_cas_refuses_concurrent_file_change_without_overwriting_or_claiming_device_guard",async()=> { var f=new Fixture();var initial=await f.Backend.LoadAsync(null,default);var reference=initial.Points.First(p / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("csv_seam_actual_cas_refuses_concurrent_file_change_without_overwriting_or_claiming_device_guard",async()=> { var f=new Fixture();var initial=await f.Backend.LoadAsync(null,default);var reference=initial.Points.Fir…
+L000056 |         await Check("csv_seam_actual_cas_refuses_concurrent_file_change_without_overwriting_or_claiming_device_guard",async()=> ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyCsvChecks.
+L000057 |         { ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: initial.Points.First(p=>!p.Masked) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var initial=await f.Backend.LoadAsync(null,default); / 지역 변수를 선언합니다: var reference=initial.Points.First(p=>!p.Masked); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: initial=await f.Backend.LoadAsync(null,default) / 변수의 초기값을 지정합니다: reference=initial.Points.
+L000058 |             var f=new Fixture();var initial=await f.Backend.LoadAsync(null,default);var reference=initial.Points.First(p=>!p.Masked); ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.004,.002){IsDesignCoordinate=true}]) / 비동기 완료를 기다립니다: await System.IO.File.ReadAllBytesAsync(old.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.004,.002){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(reference.CellNo,Matrix(f,reference),.004,.002){IsDesignCoordinate=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(f,reference) / 함수·델리게이트 또는 객체 생성
+L000059 |             var old=await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.004,.002){IsDesignCoordinate=true}]);var bytes=await System.IO.File.ReadAllBytesAsync(old.FilePath); ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CsvWriterSeam(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(backend) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.First(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo) / 지역 변수를 선언합니다: var backend=new CsvWriterSeam(f); / 지역 변수를 선언합니다: var c=new CManualInspectionController(backend); / 지역 변수를 선언합니다: var target=c.Snapshot.Points.First(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo); / 변수의 초기값을 지정합니다: backend=new
+L000060 |             var backend=new CsvWriterSeam(f);var c=new CManualInspectionController(backend);await c.EnsureLoaded();var target=c.Snapshot.Points.First(p=>!p.IsMasked&&p.ShotNo!=reference.ShotNo); ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: backend.BeforeWrite=async()=>{var external=await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.011,.009){IsDesignCoordinate=true}]);externalPath=external.FilePath;} / 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: externalPath=external.FilePath / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.011,.009){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.011,.009){IsDesignCoordinate=true
+L000061 |             string? externalPath=null;backend.BeforeWrite=async()=>{var external=await f.Offsets.SaveNew("QA",[new(reference.CellNo,Matrix(f,reference),.011,.009){IsDesignCoordinate=true}]);externalPath=external.FilePath;}; ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: ForcedXUm=3 / 값을 대상에 대입합니다: ForcedYUm=1 / 값을 대상에 대입합니다: Reason="synthetic numeric source for CAS race" / 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[reference.Key],r=>r with{ForcedXUm=3,ForcedYUm=1,Reason="synthetic numeric source for CAS race"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[reference.Key],r=>r with{ForcedXUm=3,ForcedYUm=1,Reason="synthetic numeric source for CAS race"})
+L000062 |             await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,[reference.Key],r=>r with{ForcedXUm=3,ForcedYUm=1,Reason="synthetic numeric source for CAS race"}); ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: ReferenceKey=reference.Key / 값을 대상에 대입합니다: Reason="synthetic CAS stage" / 비동기 완료를 기다립니다: await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,[target.Key],r=>r with{ReferenceKey=reference.Key,Reason="synthetic CAS stage"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,[target.Key],r=>r with{ReferenceKey=reference.Key,Reason="synthetic CAS stage"})
+L000063 |             await Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,[target.Key],r=>r with{ReferenceKey=reference.Key,Reason="synthetic CAS stage"}); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==0&&externalPath is null)
+L000064 |             True(backend.SuccessfulSaves==0&&externalPath is null); ⟦EOL⟧
+// 해설 L65: 비동기 완료를 기다립니다: await Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])
+L000065 |             await Reject(()=>Dispatch(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,[])); ⟦EOL⟧
+// 해설 L66: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(backend.SuccessfulSaves==0&&backend.DeviceCalls==0&&latest.FilePath==externalPath&&latest.Rows.Single().ReviewOffsetX==.011&&System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: latest.Rows.Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)
+L000066 |             var latest=await f.Offsets.LoadLatest("QA");True(backend.SuccessfulSaves==0&&backend.DeviceCalls==0&&latest.FilePath==externalPath&&latest.Rows.Single().ReviewOffsetX==.011&&System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(bytes)); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeApplyCsvChecks()
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyCsvChecks.
+L000068 |     } ⟦EOL⟧
+L000069 |  ⟦EOL⟧
+// 해설 L70: 타입의 구조/상속 선언입니다: private sealed class CsvWriterSeam(Fixture fixture):IManualInspectionBackend
+L000070 |     private sealed class CsvWriterSeam(Fixture fixture):IManualInspectionBackend ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다.
+L000071 |     { ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · bool Program.CsvWriterSeam.IsSimulation
+L000072 |         public bool IsSimulation=>false; ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · string Program.CsvWriterSeam.StateDirectory
+L000073 |         public string StateDirectory=>fixture.Backend.StateDirectory; ⟦EOL⟧
+// 해설 L74: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Program.CsvWriterSeam.WatchRoots
+L000074 |         public IReadOnlyList<string> WatchRoots=>[]; ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,ST_MANUAL_OFFSET>()
+L000075 |         public IReadOnlyDictionary<string,ST_MANUAL_OFFSET> LastSavedValues {get;private set;}=new Dictionary<string,ST_MANUAL_OFFSET>(); ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string, string>> Program.CsvWriterSeam.ConsumedMeasurements
+L000076 |         public IReadOnlyList<KeyValuePair<string,string>> ConsumedMeasurements=>fixture.Backend.ConsumedMeasurements; ⟦EOL⟧
+// 해설 L77: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSource? Program.CsvWriterSeam.LastSource
+L000077 |         public CManualInspectionSource? LastSource {get;private set;} ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · int Program.CsvWriterSeam.SuccessfulSaves
+L000078 |         public int SuccessfulSaves,DeviceCalls,SyntheticGuards; ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · string Program.CsvWriterSeam.LastReceiptPath
+L000079 |         public string LastReceiptPath { get; private set; } = ""; ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE_ROW> Program.CsvWriterSeam.LastDrivingRows
+L000080 |         public IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> LastDrivingRows { get; private set; } = []; ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,string>()
+L000081 |         public IReadOnlyDictionary<string,string> LastCompanionTokens { get; private set; } = new Dictionary<string,string>(); ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · System.Func<System.Threading.Tasks.Task>? Program.CsvWriterSeam.BeforeWrite
+L000082 |         public Func<Task>? BeforeWrite; ⟦EOL⟧
+// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSource> Program.CsvWriterSeam.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyList<string>?)
+L000083 |         public async Task<CManualInspectionSource> LoadAsync(string? path,CancellationToken token,IReadOnlyList<string>? displayKeys=null) ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: LastSource=await fixture.Backend.LoadAsync(path,token,displayKeys) / 비동기 완료를 기다립니다: await fixture.Backend.LoadAsync(path,token,displayKeys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Backend.LoadAsync(path,token,displayKeys)
+L000084 |             =>LastSource=await fixture.Backend.LoadAsync(path,token,displayKeys); ⟦EOL⟧
+// 해설 L85: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot?> Program.CsvWriterSeam.ReadSavedOffsetSnapshotAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.Canc
+L000085 |         public Task<CManualInspectionSavedOffsetSnapshot?> ReadSavedOffsetSnapshotAsync(CManualInspectionSource source,CancellationToken token) ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Backend.ReadSavedOffsetSnapshotAsync(source,token)
+L000086 |             =>fixture.Backend.ReadSavedOffsetSnapshotAsync(source,token); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Backend.EnsureCurrentAsync(source,token)
+L000087 |         public Task EnsureCurrentAsync(CManualInspectionSource source,CancellationToken token)=>fixture.Backend.EnsureCurrentAsync(source,token); ⟦EOL⟧
+// 해설 L88: 선언·서명/매개변수·접근 조건입니다 · void Program.CsvWriterSeam.GuardOperation()
+L000088 |         public void GuardOperation()=>SyntheticGuards++; ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Program.CsvWriterSeam.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drilling.Common.Review.ManualInsp
+L000089 |         public Task<CManualInspectionMeasurement> ExecutePointAsync(CManualInspectionSource source,string key,EN_MANUAL_OPERATION_KIND kind,Action<string> progress,CancellationToken token) ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("No-device CSV seam does not execute equipment.") / 예외를 발생/전달합니다: throw new InvalidOperationException("No-device CSV seam does not execute equipment.");
+L000090 |         {DeviceCalls++;throw new InvalidOperationException("No-device CSV seam does not execute equipment.");} ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.CsvWriterSeam.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Drilling.UI.Menu.Menus.CManua
+L000091 |         public Task ExecuteFlyingAsync(CManualInspectionSource source,IReadOnlyList<string> keys,Action<CManualInspectionMeasurement> measured,Action<string> progress,CancellationToken token) ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("No-device CSV seam does not execute equipment.") / 예외를 발생/전달합니다: throw new InvalidOperationException("No-device CSV seam does not execute equipment.");
+L000092 |         {DeviceCalls++;throw new InvalidOperationException("No-device CSV seam does not execute equipment.");} ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("No-device CSV seam does not stop equipment.") / 예외를 발생/전달합니다: throw new InvalidOperationException("No-device CSV seam does not stop equipment.");
+L000093 |         public void Stop(){DeviceCalls++;throw new InvalidOperationException("No-device CSV seam does not stop equipment.");} ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Program.CsvWriterSeam.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualInspection
+L000094 |         public async Task<string> SaveAsync(CManualInspectionSource source,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values,string identity,IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> rows,CancellationToken token,IReadOnlyDictionary<string,string>? consumedMeasurements=null) ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 SaveAsync.
+L000095 |         { ⟦EOL⟧
+// 해설 L96: 비동기 완료를 기다립니다: await fixture.Backend.EnsureCurrentAsync(source,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Backend.EnsureCurrentAsync(source,token)
+L000096 |             await fixture.Backend.EnsureCurrentAsync(source,token); ⟦EOL⟧
+// 해설 L97: 지역 변수를 선언합니다: var type=typeof(CManualInspectionBackend); / 지역 변수를 선언합니다: var flags=BindingFlags.NonPublic|BindingFlags.Instance; / 변수의 초기값을 지정합니다: type=typeof(CManualInspectionBackend) / 변수의 초기값을 지정합니다: flags=BindingFlags.NonPublic|BindingFlags.Instance
+L000097 |             var type=typeof(CManualInspectionBackend);var flags=BindingFlags.NonPublic|BindingFlags.Instance; ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("ValidateWorkingValues",flags)!.Invoke(fixture.Backend,[source,values]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("ValidateWorkingValues",flags)
+L000098 |             type.GetMethod("ValidateWorkingValues",flags)!.Invoke(fixture.Backend,[source,values]); ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("SourceWithSaveState",BindingFlags.NonPublic|BindingFlags.Static)!.Invoke(null,[source,identity]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("SourceWithSaveState",BindingFlags.NonPublic|BindingFlags.Static) / 지역 변수를 선언합니다: var state=(CManualInspectionSource)type.GetMethod("SourceWithSaveState",BindingFlags.NonPublic|BindingFlags.Static)!.Invoke(null,[source,identity])!; / 변수의 초기값을 지정합니다: state=(CManualInspectionSource)type.GetMethod("SourceWithSaveState",BindingFlags.NonPublic|BindingFlags.St
+L000099 |             var state=(CManualInspectionSource)type.GetMethod("SourceWithSaveState",BindingFlags.NonPublic|BindingFlags.Static)!.Invoke(null,[source,identity])!; ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("BuildWorkingRows",flags)!.Invoke(fixture.Backend,[state,values,false]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("BuildWorkingRows",flags) / 지역 변수를 선언합니다: var converted=(Dictionary<string,ST_REVIEW_OFFSET_ROW>)type.GetMethod("BuildWorkingRows",flags)!.Invoke(fixture.Backend,[state,values,false])!; / 변수의 초기값을 지정합니다: converted=(Dictionary<string,ST_REVIEW_OFFSET_ROW>)type.GetMethod("BuildWorkingRows",flags)!.Invoke(fixture.Backend,[state,values,false])!
+L000100 |             var converted=(Dictionary<string,ST_REVIEW_OFFSET_ROW>)type.GetMethod("BuildWorkingRows",flags)!.Invoke(fixture.Backend,[state,values,false])!; ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: type.GetMethod("WrittenRow",BindingFlags.NonPublic|BindingFlags.Static) / 지역 변수를 선언합니다: var written=type.GetMethod("WrittenRow",BindingFlags.NonPublic|BindingFlags.Static)!; / 변수의 초기값을 지정합니다: written=type.GetMethod("WrittenRow",BindingFlags.NonPublic|BindingFlags.Static)!
+L000101 |             var written=type.GetMethod("WrittenRow",BindingFlags.NonPublic|BindingFlags.Static)!; ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: converted.Values.Select(row=>(ST_REVIEW_OFFSET_ROW)written.Invoke(null,[row])!).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: converted.Values.Select(row=>(ST_REVIEW_OFFSET_ROW)written.Invoke(null,[row])!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: written.Invoke(null,[row]) / 지역 변수를 선언합니다: var finalRows=converted.Values.Select(row=>(ST_REVIEW_OFFSET_ROW)written.Invoke(null,[row])!).ToArray(); / 변수의 초기값을 지정합니다: finalRows=converted.Values.Select(row=>(ST_REVIEW_OFFSET_ROW)written.Invoke(null,[row])!).ToArray()
+L000102 |             var finalRows=converted.Values.Select(row=>(ST_REVIEW_OFFSET_ROW)written.Invoke(null,[row])!).ToArray(); ⟦EOL⟧
+// 해설 L103: 비동기 완료를 기다립니다: await fixture.Offsets.LoadLatest(source.Context.RecipeId,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Offsets.LoadLatest(source.Context.RecipeId,token) / 지역 변수를 선언합니다: var previous=await fixture.Offsets.LoadLatest(source.Context.RecipeId,token); / 변수의 초기값을 지정합니다: previous=await fixture.Offsets.LoadLatest(source.Context.RecipeId,token)
+L000103 |             var previous=await fixture.Offsets.LoadLatest(source.Context.RecipeId,token); ⟦EOL⟧
+// 해설 L104: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(receipt,identity,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(StateDirectory,"SyntheticCsvSeam",Guid.NewGuid().ToString("N")+".json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(receipt)!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(receipt) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(receipt,identity,token) / 지역 변수를 선언합
+L000104 |             var receipt=Path.Combine(StateDirectory,"SyntheticCsvSeam",Guid.NewGuid().ToString("N")+".json");Directory.CreateDirectory(Path.GetDirectoryName(receipt)!);await System.IO.File.WriteAllTextAsync(receipt,identity,token); ⟦EOL⟧
+// 해설 L105: 값을 대상에 대입합니다: BeforeWrite=null / 비동기 완료를 기다립니다: await before() / 함수·델리게이트 또는 객체 생성자를 호출합니다: before() / 조건에 따라 분기합니다: if (BeforeWrite is { } before)
+L000105 |             if(BeforeWrite is { } before){BeforeWrite=null;await before();} ⟦EOL⟧
+// 해설 L106: 비동기 완료를 기다립니다: await fixture.Offsets.SaveNewIfUnchanged(source.Context.RecipeId,previous.FilePath,finalRows,receipt,token,expectedLatestContentSha256:previous.ContentSha256) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Offsets.SaveNewIfUnchanged(source.Context.RecipeId,previous.FilePath,finalRows,receipt,token,expectedLatestContentSha256:previous.ContentSha256) / 지역 변수를 선언합니다: var saved=await fixture.Offsets.SaveNewIfUnchanged(source.Context.RecipeId,previous.FilePath,finalRows,receipt,token,expectedLatestContentSha256:previous.ContentSha256)
+L000106 |             var saved=await fixture.Offsets.SaveNewIfUnchanged(source.Context.RecipeId,previous.FilePath,finalRows,receipt,token,expectedLatestContentSha256:previous.ContentSha256); ⟦EOL⟧
+// 해설 L107: 값을 대상에 대입합니다: LastReceiptPath=receipt / 값을 대상에 대입합니다: LastDrivingRows=rows.ToArray() / 값을 대상에 대입합니다: LastCompanionTokens=new Dictionary<string,string>(consumedMeasurements??new Dictionary<string,string>()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,string>(consumedMeasurements??new Dictionary<string,string>()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,string>()
+L000107 |             LastReceiptPath=receipt;LastDrivingRows=rows.ToArray();LastCompanionTokens=new Dictionary<string,string>(consumedMeasurements??new Dictionary<string,string>()); ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: LastSource=await fixture.Backend.LoadAsync(null,token) / 값을 대상에 대입합니다: LastSavedValues=LastSource.Values / 비동기 완료를 기다립니다: await fixture.Backend.LoadAsync(null,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fixture.Backend.LoadAsync(null,token)
+L000108 |             LastSource=await fixture.Backend.LoadAsync(null,token);LastSavedValues=LastSource.Values;SuccessfulSaves++; ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(saved.FilePath==LastSource.SavedOffsets!.FilePath) / 호출자에게 값 또는 제어를 반환합니다: return LastSource.Context.RevisionId;
+L000109 |             True(saved.FilePath==LastSource.SavedOffsets!.FilePath);return LastSource.Context.RevisionId; ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 SaveAsync.
+L000110 |         } ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다.
+L000111 |     } ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다.
+L000112 | } ⟦EOL⟧

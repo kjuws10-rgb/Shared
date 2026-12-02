@@ -1,0 +1,156 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/RepresentativeCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000002 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000003 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000004 | using Drilling.UI.Views; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000006 | internal static partial class Program ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000008 |     private static async Task RunRepresentativeChecks() ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 비동기 완료를 기다립니다: await Check("reference_error_without_numeric_error_projects_no_value_without_exception_control_flow",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Judge="ERROR",Error / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_error_without_numeric_error_projects_no_value_without_exception_control_flow",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Judge="ERROR",E…
+L000010 |         await Check("reference_error_without_numeric_error_projects_no_value_without_exception_control_flow",async()=> ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000011 |         { ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Judge="ERROR",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=p.OriginalMeasurement! with { Judge="ERROR",ErrorXUm=null,ErrorYUm=null } }:p).ToArray()  / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Judge="ERROR",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=p.OriginalMeasurement! with { Judge="ERROR",ErrorXUm=null,ErrorYUm=null } }:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()
+L000012 |             var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with ⟦EOL⟧
+// 해설 L13: 값을 대상에 대입합니다: Judge="ERROR" / 값을 대상에 대입합니다: ErrorXUm=null / 값을 대상에 대입합니다: ErrorYUm=null / 값을 대상에 대입합니다: OriginalMeasurement=p.OriginalMeasurement! with { Judge="ERROR",ErrorXUm=null,ErrorYUm=null }
+L000013 |                 { Judge="ERROR",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=p.OriginalMeasurement! with { Judge="ERROR",ErrorXUm=null,ErrorYUm=null } }:p).ToArray() }; ⟦EOL⟧
+// 해설 L14: 지역 변수를 선언합니다: var exceptions=0; / 지역 변수를 선언합니다: EventHandler<System.Runtime.ExceptionServices.FirstChanceExceptionEventArgs> observer=(_,e)=> { if(e.Exception is InvalidOperationException)exceptions++; }; / 변수의 초기값을 지정합니다: exceptions=0 / 변수의 초기값을 지정합니다: observer=(_,e)=> { if(e.Exception is InvalidOperationException)exceptions++; }
+L000014 |             var exceptions=0;EventHandler<System.Runtime.ExceptionServices.FirstChanceExceptionEventArgs> observer=(_,e)=> ⟦EOL⟧
+// 해설 L15: 조건에 따라 분기합니다: if (e.Exception is InvalidOperationException)
+L000015 |                 { if(e.Exception is InvalidOperationException)exceptions++; }; ⟦EOL⟧
+// 해설 L16: 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.FirstChanceException+=observer
+L000016 |             AppDomain.CurrentDomain.FirstChanceException+=observer; ⟦EOL⟧
+// 해설 L17: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 예외 처리 범위입니다: try
+L000017 |             try { await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); } ⟦EOL⟧
+// 해설 L18: 복합 대입 또는 이벤트 구독/해지 표현입니다: AppDomain.CurrentDomain.FirstChanceException-=observer / 종료 정리 구간입니다: finally
+L000018 |             finally { AppDomain.CurrentDomain.FirstChanceException-=observer; } ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(exceptions==0&&c.Snapshot.Points[0].CanBeReference&&!c.Snapshot.Points[0].CanCopyAsReference &&c.Snapshot.Points[0].ReferenceFinalXUm is null)
+L000019 |             True(exceptions==0&&c.Snapshot.Points[0].CanBeReference&&!c.Snapshot.Points[0].CanCopyAsReference ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000020 |                 &&c.Snapshot.Points[0].ReferenceFinalXUm is null); ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000021 |         }); ⟦EOL⟧
+// 해설 L22: 비동기 완료를 기다립니다: await Check("reference_projection_marks_missing_imported_and_masked_points_without_faking_copy_values",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key switch { "P1"=>p with { Judge="U / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_projection_marks_missing_imported_and_masked_points_without_faking_copy_values",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key switch { "P1"=>p with { Judg…
+L000022 |         await Check("reference_projection_marks_missing_imported_and_masked_points_without_faking_copy_values",async()=> ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000023 |         { ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key switch { "P1"=>p with { Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null }, "P2"=>p with { Source="IMPORTED",AdoptedFileMeasureme / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key switch { "P1"=>p with { Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null }, "P2"=>p with { Source="IMPORTED",AdoptedFileMeasurement=null },_=>p with { Mas / 함수·델리게이트 또는
+L000024 |             var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key switch ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: Judge="UNMEASURED" / 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: ErrorXUm=null / 값을 대상에 대입합니다: ErrorYUm=null / 값을 대상에 대입합니다: OriginalMeasurement=null
+L000025 |                 { "P1"=>p with { Judge="UNMEASURED",Source="KEPT",ErrorXUm=null,ErrorYUm=null,OriginalMeasurement=null }, ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: Source="IMPORTED" / 값을 대상에 대입합니다: AdoptedFileMeasurement=null / 값을 대상에 대입합니다: Masked=true
+L000026 |                   "P2"=>p with { Source="IMPORTED",AdoptedFileMeasurement=null },_=>p with { Masked=true } }).ToArray() }; ⟦EOL⟧
+// 해설 L27: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000027 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.All(p=>p.CanBeReference)&&!c.Snapshot.Points[0].CanCopyAsReference &&!c.Snapshot.Points[1].CanCopyAsReference&&c.Snapshot.Points[2].CanCopyAsReference) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p=>p.CanBeReference)
+L000028 |             True(c.Snapshot.Points.All(p=>p.CanBeReference)&&!c.Snapshot.Points[0].CanCopyAsReference ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000029 |                 &&!c.Snapshot.Points[1].CanCopyAsReference&&c.Snapshot.Points[2].CanCopyAsReference); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[0].ReferenceFinalXUm is null&&c.Snapshot.Points[1].ReferenceFinalXUm is null)
+L000030 |             True(c.Snapshot.Points[0].ReferenceFinalXUm is null&&c.Snapshot.Points[1].ReferenceFinalXUm is null); ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: ReferenceKey="P2" / 값을 대상에 대입합니다: Reason="unadopted" / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="unadopted" })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="unadopted" })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="unadopted" })
+L000031 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="unadopted" })); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0&&f.Executed.Count==0)
+L000032 |             True(f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000033 |         }); ⟦EOL⟧
+// 해설 L34: 비동기 완료를 기다립니다: await Check("reference_projection_stored_base_is_known_correction_without_fabricating_camera_raw",async()=> { var(f,c)=CorrectionFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var source=c.Snapshot.Points[ / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_projection_stored_base_is_known_correction_without_fabricating_camera_raw",async()=> { var(f,c)=CorrectionFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var source=c.Snapshot.Poi…
+L000034 |         await Check("reference_projection_stored_base_is_known_correction_without_fabricating_camera_raw",async()=> ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000035 |         { ⟦EOL⟧
+// 해설 L36: 값을 대상에 대입합니다: var(f,c)=CorrectionFixture() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000036 |             var(f,c)=CorrectionFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(source.CanBeReference&&!source.CanCopyAsReference&&source.CanCopyReferenceState&&source.ReferenceFinalXUm is null) / 지역 변수를 선언합니다: var source=c.Snapshot.Points[0]; / 변수의 초기값을 지정합니다: source=c.Snapshot.Points[0]
+L000037 |             var source=c.Snapshot.Points[0];True(source.CanBeReference&&!source.CanCopyAsReference&&source.CanCopyReferenceState&&source.ReferenceFinalXUm is null); ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: ReferenceKey="P1" / 값을 대상에 대입합니다: Reason="stored base" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="stored base" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="stored base" })
+L000038 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="stored base" }); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(target.WorkingJudge=="UNMEASURED"&&target.WorkingXUm is null&&target.OriginalXUm is null&&target.IsMeasurementStateCleared) / 지역 변수를 선언합니다: var target=c.Snapshot.Points[1]; / 변수의 초기값을 지정합니다: target=c.Snapshot.Points[1]
+L000039 |             var target=c.Snapshot.Points[1];True(target.WorkingJudge=="UNMEASURED"&&target.WorkingXUm is null&&target.OriginalXUm is null&&target.IsMeasurementStateCleared); ⟦EOL⟧
+// 해설 L40: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(target.BaseXUm,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0)
+L000040 |             Near(target.BaseXUm,0);await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"]));True(f.Saves==0); ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000041 |         }); ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await Check("reference_proxy_can_supply_another_copy_after_root_changes_and_only_selected_final_is_saved",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey= / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_proxy_can_supply_another_copy_after_root_changes_and_only_selected_final_is_saved",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { Reference…
+L000042 |         await Check("reference_proxy_can_supply_another_copy_after_root_changes_and_only_selected_final_is_saved",async()=> ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000043 |         { ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: ReferenceKey="P1" / 값을 대상에 대입합니다: Reason="first" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="first" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="first" })
+L000044 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="first" }); ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: f.NewX=9 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 지역 변수를 선언합니다: var token=c.Snapshot.Points[1].ReferenceFinalXUm; / 변수의 초기값을 지정합니다: token=c.Snapshot.Points[1].ReferenceFinalXUm
+L000045 |             var token=c.Snapshot.Points[1].ReferenceFinalXUm;f.NewX=9;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[1].CanCopyAsReference&&c.Snapshot.Points[1].ReferenceFinalXUm==token)
+L000046 |             True(c.Snapshot.Points[1].CanCopyAsReference&&c.Snapshot.Points[1].ReferenceFinalXUm==token); ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: ReferenceKey="P2" / 값을 대상에 대입합니다: Reason="frozen proxy" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="frozen proxy" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="frozen proxy" })
+L000047 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="frozen proxy" }); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(target.ReferenceFinalXUm!.Value,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(target.ReferenceKey=="P1"&&target.OriginalXUm==1&&f.Saves==0) / 지역 변수를 선언합니다: var target=c.Snapshot.Points[2]; / 변수의 초기값을 지정합니다: target=c.Snapshot.Points[2]
+L000048 |             var target=c.Snapshot.Points[2];Near(target.ReferenceFinalXUm!.Value,3);True(target.ReferenceKey=="P1"&&target.OriginalXUm==1&&f.Saves==0); ⟦EOL⟧
+// 해설 L49: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[2].BaseXUm,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[1].BaseXUm,3)
+L000049 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P3"]);Near(c.Snapshot.Points[2].BaseXUm,3);Near(c.Snapshot.Points[1].BaseXUm,3); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&f.Executed.SequenceEqual(["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1"])
+L000050 |             True(f.Saves==1&&f.Executed.SequenceEqual(["P1"])); ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000051 |         }); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await Check("reference_ng_proxy_reverse_copy_keeps_ng_and_remains_unsavable",async()=> { var(f,c)=await Loaded(ngReference:true);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason=" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_ng_proxy_reverse_copy_keeps_ng_and_remains_unsavable",async()=> { var(f,c)=await Loaded(ngReference:true);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reas…
+L000052 |         await Check("reference_ng_proxy_reverse_copy_keeps_ng_and_remains_unsavable",async()=> ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000053 |         { ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: var(f,c)=await Loaded(ngReference:true) / 값을 대상에 대입합니다: ReferenceKey="P1" / 값을 대상에 대입합니다: Reason="A B NG" / 비동기 완료를 기다립니다: await Loaded(ngReference:true) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="A B NG" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded(ngReference:true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="A B NG" })
+L000054 |             var(f,c)=await Loaded(ngReference:true);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="A B NG" }); ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: ReferenceKey="P2" / 값을 대상에 대입합니다: Reason="B C NG" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="B C NG" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="B C NG" })
+L000055 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P3"],r=>r with { ReferenceKey="P2",Reason="B C NG" }); ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: ReferenceKey="P3" / 값을 대상에 대입합니다: Reason="C B frozen NG" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P3",Reason="C B frozen NG" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P3",Reason="C B frozen NG" })
+L000056 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P3",Reason="C B frozen NG" }); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[1].WorkingJudge=="NG"&&c.Snapshot.Points[1].CanBeReference&&c.Snapshot.Points[1].CanCopyAsReference)
+L000057 |             True(c.Snapshot.Points[1].WorkingJudge=="NG"&&c.Snapshot.Points[1].CanBeReference&&c.Snapshot.Points[1].CanCopyAsReference); ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0)
+L000058 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"]));True(f.Saves==0); ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000059 |         }); ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await Check("reference_masked_source_never_enters_masked_motion_or_masked_correction_target",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p).ToArray()  / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_masked_source_never_enters_masked_motion_or_masked_correction_target",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p).ToArra…
+L000060 |         await Check("reference_masked_source_never_enters_masked_motion_or_masked_correction_target",async()=> ⟦EOL⟧
+// 해설 L61: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000061 |         { ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p).ToArray() } / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p).ToArray() / 값을 대상에 대입합니다: Masked=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p) / 조건에 따라 결과식을 선택합니다: p.
+L000062 |             var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { Masked=true }:p).ToArray() }; ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000063 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: ReferenceKey="P1" / 값을 대상에 대입합니다: Reason="value only, not motion" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="value only, not motion" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="value only, not motion" })
+L000064 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="value only, not motion" }); ⟦EOL⟧
+// 해설 L65: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"])
+L000065 |             True(f.Saves==0);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P2"]); ⟦EOL⟧
+// 해설 L66: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])
+L000066 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])); ⟦EOL⟧
+// 해설 L67: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&f.Executed.Count==0)
+L000067 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"]));True(f.Saves==1&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000068 |         }); ⟦EOL⟧
+// 해설 L69: 비동기 완료를 기다립니다: await Check("reference_unassigned_head_cannot_turn_unproven_camera_values_into_manual_offset",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { HeadNo=0,Masked=true }:p). / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("reference_unassigned_head_cannot_turn_unproven_camera_values_into_manual_offset",async()=> { var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { HeadNo=0,Masked=true }…
+L000069 |         await Check("reference_unassigned_head_cannot_turn_unproven_camera_values_into_manual_offset",async()=> ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000070 |         { ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { HeadNo=0,Masked=true }:p).ToArray() } / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { HeadNo=0,Masked=true }:p).ToArray() / 값을 대상에 대입합니다: HeadNo=0 / 값을 대상에 대입합니다: Masked=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.Key=="P1"?p with { HeadNo=0,Masked=true }:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.Key=="P
+L000071 |             var(f,c)=Fixture();f.Source=f.Source with { Points=f.Source.Points.Select(p=>p.Key=="P1"?p with { HeadNo=0,Masked=true }:p).ToArray() }; ⟦EOL⟧
+// 해설 L72: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[0].CanBeReference&&!c.Snapshot.Points[0].CanCopyAsReference)
+L000072 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);True(c.Snapshot.Points[0].CanBeReference&&!c.Snapshot.Points[0].CanCopyAsReference); ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: ReferenceKey="P1" / 값을 대상에 대입합니다: Reason="unknown channel" / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="unknown channel" })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="unknown channel" })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="unknown channel" }) / 함수·델리게이트 또는 객체
+L000073 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with { ReferenceKey="P1",Reason="unknown channel" }));True(f.Saves==0); ⟦EOL⟧
+// 해설 L74: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRepresentativeChecks()
+L000074 |         }); ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 RunRepresentativeChecks.
+L000075 |     } ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다.
+L000076 | } ⟦EOL⟧

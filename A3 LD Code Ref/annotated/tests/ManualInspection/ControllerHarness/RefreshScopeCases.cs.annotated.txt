@@ -1,0 +1,248 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000002 | using System.Reflection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000003 | using System.Windows; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000004 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000005 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionController).GetField("_fileChangeVersion",BindingFlags.Instance|BindingFlags.NonPublic)!.GetValue(controller) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionController).GetField("_fileChangeVersion",BindingFlags.Instance|BindingFlags.NonPublic)
+L000010 |     private static long FileEpoch(CManualInspectionController controller)=>(long)typeof(CManualInspectionController).GetField("_fileChangeVersion",BindingFlags.Instance|BindingFlags.NonPublic)!.GetValue(controller)!; ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Program.FakeBackend Fake, Program.FinalBackend Backend, Drilling.UI.Menu.Menus.CManualInspectionController Controller)> Program.RefreshFixture()
+L000011 |     private static async Task<(FakeBackend Fake,FinalBackend Backend,CManualInspectionController Controller)> RefreshFixture() ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 RefreshFixture.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역 변수를 선언합니다: var c=new CManualInspectionController(b); / 호출자에게 값 또는 제어를 반환합니다: return(f,b,c); / 변수의 초기값을 지정합니다: b=new FinalBackend(f){UseCurrent=true} / 변수의
+L000013 |         var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();return(f,b,c); ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 RefreshFixture.
+L000014 |     } ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000015 |     private static async Task RunRefreshScopeChecks() ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000016 |     { ⟦EOL⟧
+// 해설 L17: 비동기 완료를 기다립니다: await Check("refresh_scope_clean_tab_entry_checks_current_authority_without_catalog_or_final_reload",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;var checks=f.Ensures;var raw=c.Snapshot.Points. / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_clean_tab_entry_checks_current_authority_without_catalog_or_final_reload",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;var checks=f.Ensures;var raw=c.Snapshot.Poi…
+L000017 |         await Check("refresh_scope_clean_tab_entry_checks_current_authority_without_catalog_or_final_reload",async()=> ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000018 |         { ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.ToArray() / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 지역 변수를 선언합니다: var checks=f.Ensures; / 지역 변수를 선언합니다: var raw=c.Snapshot.Points.ToArray(); / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads / 변수의 초기값을 지정합니다: checks=f.Ensures / 변수의 초기값을 지정합니다: raw=c.Snapshot.Points.ToArray()
+L000019 |             var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;var checks=f.Ensures;var raw=c.Snapshot.Points.ToArray(); ⟦EOL⟧
+// 해설 L20: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 초기화·조건·증감이 있는 반복입니다: for (var i=0; i<3; i++) / 변수의 초기값을 지정합니다: i=0
+L000020 |             for(var i=0;i<3;i++)await c.EnsureLoaded(); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads==reads&&f.Ensures==checks+3&&c.Snapshot.Points.SequenceEqual(raw)&&f.Executed.Count==0&&f.Saves==0&&!c.IsBusy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.SequenceEqual(raw)
+L000021 |             True(f.Loads==loads&&b.Reads==reads&&f.Ensures==checks+3&&c.Snapshot.Points.SequenceEqual(raw)&&f.Executed.Count==0&&f.Saves==0&&!c.IsBusy); ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000022 |         }); ⟦EOL⟧
+// 해설 L23: 비동기 완료를 기다립니다: await Check("refresh_scope_clean_ensureloaded_from_worker_keeps_selection_checks_and_changed_observers_on_owner",async()=> { var(f,b,c)=await RefreshFixture();var wrong=false;var calls=0;var loads=f.Loads;var reads=b.Reads; f.Ensu / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_clean_ensureloaded_from_worker_keeps_selection_checks_and_changed_observers_on_owner",async()=> { var(f,b,c)=await RefreshFixture();var wrong=false;var calls=0;var loads=f.Loads;var reads=b.Reads; f.…
+L000023 |         await Check("refresh_scope_clean_ensureloaded_from_worker_keeps_selection_checks_and_changed_observers_on_owner",async()=> ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 지역 변수를 선언합니다: var wrong=false; / 지역 변수를 선언합니다: var calls=0; / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: wrong=false / 변수의 초기값을 지정합니다: calls=0 / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads
+L000025 |             var(f,b,c)=await RefreshFixture();var wrong=false;var calls=0;var loads=f.Loads;var reads=b.Reads; ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: f.EnsureHook=()=>{calls++;wrong|=!Application.Current.Dispatcher.CheckAccess();} / 값을 대상에 대입합니다: wrong|=!Application.Current.Dispatcher.CheckAccess() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Dispatcher.CheckAccess()
+L000026 |             f.EnsureHook=()=>{calls++;wrong|=!Application.Current.Dispatcher.CheckAccess();}; ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: wrong|=!Application.Current.Dispatcher.CheckAccess() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Application.Current.Dispatcher.CheckAccess() / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>wrong|=!Application.Current.Dispatcher.CheckAccess()
+L000027 |             c.Changed+=(_,_)=>wrong|=!Application.Current.Dispatcher.CheckAccess(); ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await Task.Run(()=>c.EnsureLoaded()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(()=>c.EnsureLoaded()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded()
+L000028 |             await Task.Run(()=>c.EnsureLoaded()); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!wrong&&calls==1&&f.Loads==loads&&b.Reads==reads&&!c.IsBusy&&f.Executed.Count==0&&f.Saves==0)
+L000029 |             True(!wrong&&calls==1&&f.Loads==loads&&b.Reads==reads&&!c.IsBusy&&f.Executed.Count==0&&f.Saves==0); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000030 |         }); ⟦EOL⟧
+// 해설 L31: 비동기 완료를 기다립니다: await Check("refresh_scope_actual_idle_csv_watcher_marks_dirty_without_reads_then_tab_entry_merges_once",async()=> { var(f,b,c)=await RefreshFixture();var directory=Path.Combine(f.StateDirectory,"Watch");Directory.CreateDirectory( / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_actual_idle_csv_watcher_marks_dirty_without_reads_then_tab_entry_merges_once",async()=> { var(f,b,c)=await RefreshFixture();var directory=Path.Combine(f.StateDirectory,"Watch");Directory.CreateDirect…
+L000031 |         await Check("refresh_scope_actual_idle_csv_watcher_marks_dirty_without_reads_then_tab_entry_merges_once",async()=> ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 값을 대상에 대입합니다: f.WatchRoots=[directory] / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,"Watch") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(directory) / 지역 변수를 선언합니다: var directory=Path.Combine(f.StateDirectory,"Watch"); / 변수의 초기값을 지정합니다: directory=Path.Combine(f.StateDirectory,"Watch")
+L000033 |             var(f,b,c)=await RefreshFixture();var directory=Path.Combine(f.StateDirectory,"Watch");Directory.CreateDirectory(directory);f.WatchRoots=[directory]; ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: FileEpoch(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnableAutomaticUpdates() / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 지역 변수를 선언합니다: var epoch=FileEpoch(c); / 지역 변수를 선언합니다: var raw=c.Snapshot.Points[0].OriginalXUm; / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads / 변수의 초기값을 지정합니다: epoch=FileEpoch(c) / 변수의 초기값을 지정합니다: raw=c.Snapshot.Points[0].OriginalXUm
+L000034 |             var loads=f.Loads;var reads=b.Reads;var epoch=FileEpoch(c);var raw=c.Snapshot.Points[0].OriginalXUm;c.EnableAutomaticUpdates(); ⟦EOL⟧
+// 해설 L35: 예외 처리 범위입니다: try
+L000035 |             try ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000036 |             { ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetIncoming(f,"watched-external",7,DateTimeOffset.UtcNow.AddMinutes(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMinutes(2)
+L000037 |                 SetIncoming(f,"watched-external",7,DateTimeOffset.UtcNow.AddMinutes(2)); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await File.WriteAllTextAsync(path,"synthetic notification "+n) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory,"external.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllTextAsync(path,"synthetic notification "+n) / 초기화·조건·증감이 있는 반복입니다: for (var n=0; n<10; n++) / 지역 변수를 선언합니다: var path=Path.Combine(directory,"external.csv"); / 변수의 초기값을 지정합니다: path=Path.Combine(directory,"external.csv") / 변수의 초기값을 지정합니다: n=0
+L000038 |                 var path=Path.Combine(directory,"external.csv");for(var n=0;n<10;n++)await File.WriteAllTextAsync(path,"synthetic notification "+n); ⟦EOL⟧
+// 해설 L39: 비동기 완료를 기다립니다: await Until(()=>FileEpoch(c)>epoch) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Until(()=>FileEpoch(c)>epoch) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FileEpoch(c)
+L000039 |                 await Until(()=>FileEpoch(c)>epoch); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads==reads&&c.Snapshot.Points[0].OriginalXUm==raw&&!c.IsBusy&&File.Exists(path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(path)
+L000040 |                 True(f.Loads==loads&&b.Reads==reads&&c.Snapshot.Points[0].OriginalXUm==raw&&!c.IsBusy&&File.Exists(path)); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads+1&&b.Reads>reads&&c.Snapshot.Points[0].WorkingXUm==7&&c.Snapshot.Points[0].Source=="IMPORTED")
+L000041 |                 await c.EnsureLoaded();True(f.Loads==loads+1&&b.Reads>reads&&c.Snapshot.Points[0].WorkingXUm==7&&c.Snapshot.Points[0].Source=="IMPORTED"); ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: loads=f.Loads / 값을 대상에 대입합니다: reads=b.Reads / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads==reads&&f.Saves==0&&f.Executed.Count==0)
+L000042 |                 loads=f.Loads;reads=b.Reads;await c.EnsureLoaded();True(f.Loads==loads&&b.Reads==reads&&f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000043 |             } ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.DisableAutomaticUpdates() / 종료 정리 구간입니다: finally
+L000044 |             finally {c.DisableAutomaticUpdates();} ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000045 |         }); ⟦EOL⟧
+// 해설 L46: 비동기 완료를 기다립니다: await Check("refresh_scope_actual_busy_csv_watcher_does_not_delay_successful_measurement_with_catalog_or_final_read",async()=> { var(f,b,c)=await RefreshFixture();var directory=Path.Combine(f.StateDirectory,"Watch");Directory.Crea / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_actual_busy_csv_watcher_does_not_delay_successful_measurement_with_catalog_or_final_read",async()=> { var(f,b,c)=await RefreshFixture();var directory=Path.Combine(f.StateDirectory,"Watch");Directory.…
+L000046 |         await Check("refresh_scope_actual_busy_csv_watcher_does_not_delay_successful_measurement_with_catalog_or_final_read",async()=> ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000047 |         { ⟦EOL⟧
+// 해설 L48: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 값을 대상에 대입합니다: f.WatchRoots=[directory] / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,"Watch") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(directory) / 지역 변수를 선언합니다: var directory=Path.Combine(f.StateDirectory,"Watch"); / 변수의 초기값을 지정합니다: directory=Path.Combine(f.StateDirectory,"Watch")
+L000048 |             var(f,b,c)=await RefreshFixture();var directory=Path.Combine(f.StateDirectory,"Watch");Directory.CreateDirectory(directory);f.WatchRoots=[directory]; ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: f.BeforePointResult=(_,token)=>release.Task.WaitAsync(token) / 값을 대상에 대입합니다: f.NewX=2.5 / 값을 대상에 대입합니다: f.NewY=-1.25 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Task.WaitAsync(token) / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000049 |             var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);f.BeforePointResult=(_,token)=>release.Task.WaitAsync(token);f.NewX=2.5;f.NewY=-1.25; ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: FileEpoch(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: phases.Add(c.Snapshot.ProgressStage) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnableAutomaticUpdates() / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>phases.Add(c.Snapshot.ProgressStage) / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 지역 변수를 선언합니다: var epoch=FileEpoch(c); / 지역 변수를 선언합니다: var phases=new List<string>(); / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads / 변수의 초기값을 지정합니다: epoch=Fi
+L000050 |             var loads=f.Loads;var reads=b.Reads;var epoch=FileEpoch(c);var phases=new List<string>();c.Changed+=(_,_)=>phases.Add(c.Snapshot.ProgressStage);c.EnableAutomaticUpdates(); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 지역 변수를 선언합니다: var measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); / 변수의 초기값을 지정합니다: measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])
+L000051 |             var measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); ⟦EOL⟧
+// 해설 L52: 예외 처리 범위입니다: try
+L000052 |             try ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000053 |             { ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetIncoming(f,"watched-while-measuring",9,DateTimeOffset.UtcNow.AddMinutes(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMinutes(2)
+L000054 |                 await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5));SetIncoming(f,"watched-while-measuring",9,DateTimeOffset.UtcNow.AddMinutes(2)); ⟦EOL⟧
+// 해설 L55: 비동기 완료를 기다립니다: await File.WriteAllTextAsync(Path.Combine(directory,"measurement.csv"),"synthetic source notification") / 비동기 완료를 기다립니다: await Until(()=>FileEpoch(c)>epoch) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllTextAsync(Path.Combine(directory,"measurement.csv"),"synthetic source notification") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(directory,"measurement.csv") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Until(()=>FileEpoch(c)>epoch) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FileEpoch(c)
+L000055 |                 await File.WriteAllTextAsync(Path.Combine(directory,"measurement.csv"),"synthetic source notification");await Until(()=>FileEpoch(c)>epoch); ⟦EOL⟧
+// 해설 L56: 비동기 완료를 기다립니다: await measuring / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&f.Loads==loads&&b.Reads==reads) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult()
+L000056 |                 True(c.IsBusy&&f.Loads==loads&&b.Reads==reads);release.TrySetResult();await measuring; ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&f.Loads==loads&&b.Reads==reads&&c.Snapshot.Points[0].WorkingXUm==2.5&&c.Snapshot.Points[0].OriginalXUm==2.5&&!phases.Contains("REFRESHING")&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: phases.Contains("REFRESHING")
+L000057 |                 True(!c.IsBusy&&f.Loads==loads&&b.Reads==reads&&c.Snapshot.Points[0].WorkingXUm==2.5&&c.Snapshot.Points[0].OriginalXUm==2.5&&!phases.Contains("REFRESHING")&&f.Saves==0); ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads+1&&c.Snapshot.Points[0].WorkingXUm==9)
+L000058 |                 await c.EnsureLoaded();True(f.Loads==loads+1&&c.Snapshot.Points[0].WorkingXUm==9); ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000059 |             } ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await measuring / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.DisableAutomaticUpdates() / 종료 정리 구간입니다: finally
+L000060 |             finally {release.TrySetResult();c.DisableAutomaticUpdates();await measuring;} ⟦EOL⟧
+// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000061 |         }); ⟦EOL⟧
+// 해설 L62: 비동기 완료를 기다립니다: await Check("refresh_scope_dirty_file_notifications_do_not_attach_full_sync_to_measure_move_force_copy_or_level_changes",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;var ensures=f.Ensures;var p / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_dirty_file_notifications_do_not_attach_full_sync_to_measure_move_force_copy_or_level_changes",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;var ensures=f.Ensures;v…
+L000062 |         await Check("refresh_scope_dirty_file_notifications_do_not_attach_full_sync_to_measure_move_force_copy_or_level_changes",async()=> ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000063 |         { ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: phases.Add(c.Snapshot.ProgressStage) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>phases.Add(c.Snapshot.ProgressStage) / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 지역 변수를 선언합니다: var ensures=f.Ensures; / 지역 변수를 선언합니다: var phases=new List<string>(); / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: rea
+L000064 |             var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;var ensures=f.Ensures;var phases=new List<string>();c.Changed+=(_,_)=>phases.Add(c.Snapshot.ProgressStage); ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: f.PointHook=_=>c.NotifyFilesChanged() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])
+L000065 |             f.PointHook=_=>c.NotifyFilesChanged();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); ⟦EOL⟧
+// 해설 L66: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P3"])
+L000066 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P3"]); ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: ForcedXUm=4 / 값을 대상에 대입합니다: ForcedYUm=-1 / 값을 대상에 대입합니다: Reason="explicit residual input" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=4,ForcedYUm=-1,Reason="explicit residual input"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=4,ForcedYUm=-1,Reason="explicit residual input"})
+L000067 |             c.NotifyFilesChanged();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=4,ForcedYUm=-1,Reason="explicit residual input"}); ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: ReferenceKey="P1" / 값을 대상에 대입합니다: Reason="working copy only" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with{ReferenceKey="P1",Reason="working copy only"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with{ReferenceKey="P1",Reason="working copy only"})
+L000068 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.CopyReference,["P2"],r=>r with{ReferenceKey="P1",Reason="working copy only"}); ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: LevelMetric="MAX_AXIS" / 값을 대상에 대입합니다: LevelBoundsUm=[3,6,12] / 값을 대상에 대입합니다: LevelNames=["A","B","C","D"] / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UpdateLevels,[],r=>r with{LevelMetric="MAX_AXIS",LevelBoundsUm=[3,6,12],LevelNames=["A","B","C","D"]}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UpdateLevels,[],r=>r with{LevelMetric="MAX_AXIS",LevelBoundsUm=[3,6,12],LevelNames=["A","B","C","D"]})
+L000069 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UpdateLevels,[],r=>r with{LevelMetric="MAX_AXIS",LevelBoundsUm=[3,6,12],LevelNames=["A","B","C","D"]}); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads==reads&&f.Ensures>=ensures+4&&f.Saves==0&&f.Executed.SequenceEqual(["P1","P3"])&&!phases.Contains("REFRESHING")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: phases.Contains("REFRESHING")
+L000070 |             True(f.Loads==loads&&b.Reads==reads&&f.Ensures>=ensures+4&&f.Saves==0&&f.Executed.SequenceEqual(["P1","P3"])&&!phases.Contains("REFRESHING")); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Single(p=>p.Key=="P2").WorkingXUm==4&&c.Snapshot.Points.Single(p=>p.Key=="P2").OriginalXUm==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P2")
+L000071 |             True(c.Snapshot.Points.Single(p=>p.Key=="P2").WorkingXUm==4&&c.Snapshot.Points.Single(p=>p.Key=="P2").OriginalXUm==1); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 비동기 완료를 기다립니다: await Check("refresh_scope_busy_explicit_review_notification_defers_both_reads_until_later_explicit_sync",async()=> { var(f,b,c)=await RefreshFixture();var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsync / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_busy_explicit_review_notification_defers_both_reads_until_later_explicit_sync",async()=> { var(f,b,c)=await RefreshFixture();var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsA…
+L000073 |         await Check("refresh_scope_busy_explicit_review_notification_defers_both_reads_until_later_explicit_sync",async()=> ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 값을 대상에 대입합니다: f.BeforePointResult=(_,token)=>release.Task.WaitAsync(token) / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Task.WaitAsync(token) / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: release=new TaskCompletionSource(TaskCre
+L000075 |             var(f,b,c)=await RefreshFixture();var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);f.BeforePointResult=(_,token)=>release.Task.WaitAsync(token); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 지역 변수를 선언합니다: var measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads / 변수의 초기값을 지정합니다: measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])
+L000076 |             var loads=f.Loads;var reads=b.Reads;var measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); ⟦EOL⟧
+// 해설 L77: 예외 처리 범위입니다: try
+L000077 |             try ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000078 |             { ⟦EOL⟧
+// 해설 L79: 비동기 완료를 기다립니다: await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetIncoming(f,"real-other-review",8,DateTimeOffset.UtcNow.AddMinutes(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMinutes(2)
+L000079 |                 await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5));SetIncoming(f,"real-other-review",8,DateTimeOffset.UtcNow.AddMinutes(2)); ⟦EOL⟧
+// 해설 L80: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 초기화·조건·증감이 있는 반복입니다: for (var n=0; n<4; n++) / 변수의 초기값을 지정합니다: n=0
+L000080 |                 for(var n=0;n<4;n++)await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L81: 비동기 완료를 기다립니다: await measuring / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&c.Snapshot.SyncPending&&f.Loads==loads&&b.Reads==reads) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult()
+L000081 |                 True(c.IsBusy&&c.Snapshot.SyncPending&&f.Loads==loads&&b.Reads==reads);release.TrySetResult();await measuring; ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&c.Snapshot.SyncPending&&f.Loads==loads&&b.Reads==reads&&c.Snapshot.Points[0].OriginalXUm==f.NewX)
+L000082 |                 True(!c.IsBusy&&c.Snapshot.SyncPending&&f.Loads==loads&&b.Reads==reads&&c.Snapshot.Points[0].OriginalXUm==f.NewX); ⟦EOL⟧
+// 해설 L83: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads+1&&b.Reads>reads&&!c.Snapshot.SyncPending&&c.Snapshot.Points[0].WorkingXUm==8&&f.Saves==0)
+L000083 |                 await c.NotifyExternalReviewChangedAsync();True(f.Loads==loads+1&&b.Reads>reads&&!c.Snapshot.SyncPending&&c.Snapshot.Points[0].WorkingXUm==8&&f.Saves==0); ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000084 |             } ⟦EOL⟧
+// 해설 L85: 비동기 완료를 기다립니다: await measuring / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult() / 종료 정리 구간입니다: finally
+L000085 |             finally {release.TrySetResult();await measuring;} ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000086 |         }); ⟦EOL⟧
+// 해설 L87: 비동기 완료를 기다립니다: await Check("refresh_scope_saved_bulk_init_undo_redo_still_read_final_snapshot_without_catalog_reload",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;f.SaveHook=_=>{c.NotifyFilesChanged();return  / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_saved_bulk_init_undo_redo_still_read_final_snapshot_without_catalog_reload",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;f.SaveHook=_=>{c.NotifyFilesChanged();ret…
+L000087 |         await Check("refresh_scope_saved_bulk_init_undo_redo_still_read_final_snapshot_without_catalog_reload",async()=> ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000088 |         { ⟦EOL⟧
+// 해설 L89: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 값을 대상에 대입합니다: f.SaveHook=_=>{c.NotifyFilesChanged();return Task.CompletedTask;} / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads
+L000089 |             var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;f.SaveHook=_=>{c.NotifyFilesChanged();return Task.CompletedTask;}; ⟦EOL⟧
+// 해설 L90: 컬렉션 요소를 순회합니다: foreach (var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets})
+L000090 |             foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets}) ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000091 |             { ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: reads=b.Reads / 비동기 완료를 기다립니다: await Do(c,action) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,action) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads>reads&&c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.FinalOffsetRevisionId==c.Snapshot.ActiveRevisionId)
+L000092 |                 await Do(c,action);True(f.Loads==loads&&b.Reads>reads&&c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.FinalOffsetRevisionId==c.Snapshot.ActiveRevisionId);reads=b.Reads; ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000093 |             } ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==4&&f.Executed.Count==0&&c.Snapshot.Points.All(p=>p.BaseXUm==0&&p.IsMeasurementOffsetInitialized)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p=>p.BaseXUm==0&&p.IsMeasurementOffsetInitialized)
+L000094 |             True(f.Saves==4&&f.Executed.Count==0&&c.Snapshot.Points.All(p=>p.BaseXUm==0&&p.IsMeasurementOffsetInitialized)); ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000095 |         }); ⟦EOL⟧
+// 해설 L96: 비동기 완료를 기다립니다: await Check("refresh_scope_failed_measurement_and_failed_write_do_not_start_queued_catalog_reload",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;c.NotifyFilesChanged();f.FailKey="P1"; await Thro / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_failed_measurement_and_failed_write_do_not_start_queued_catalog_reload",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;c.NotifyFilesChanged();f.FailKey="P1"; await …
+L000096 |         await Check("refresh_scope_failed_measurement_and_failed_write_do_not_start_queued_catalog_reload",async()=> ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000097 |         { ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 값을 대상에 대입합니다: f.FailKey="P1" / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads
+L000098 |             var(f,b,c)=await RefreshFixture();var loads=f.Loads;var reads=b.Reads;c.NotifyFilesChanged();f.FailKey="P1"; ⟦EOL⟧
+// 해설 L99: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads==reads&&c.Snapshot.HasIncomplete&&!c.IsBusy&&f.Saves==0)
+L000099 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]));True(f.Loads==loads&&b.Reads==reads&&c.Snapshot.HasIncomplete&&!c.IsBusy&&f.Saves==0); ⟦EOL⟧
+// 해설 L100: 값을 대상에 대입합니다: var(g,b2,c2)=await RefreshFixture() / 값을 대상에 대입합니다: loads=g.Loads / 값을 대상에 대입합니다: reads=b2.Reads / 값을 대상에 대입합니다: g.FailSave=true / 값을 대상에 대입합니다: g.SaveHook=_=>{c2.NotifyFilesChanged();return Task.CompletedTask;} / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c2.NotifyFilesChanged() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c2.Snapshot.Points.Select(p=>p.OriginalXUm).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c2.Snapshot.Points.Select(p=>p.OriginalXUm) / 지역 변수를 선언합니다: var
+L000100 |             var(g,b2,c2)=await RefreshFixture();loads=g.Loads;reads=b2.Reads;g.FailSave=true;g.SaveHook=_=>{c2.NotifyFilesChanged();return Task.CompletedTask;};var raw=c2.Snapshot.Points.Select(p=>p.OriginalXUm).ToArray(); ⟦EOL⟧
+// 해설 L101: 비동기 완료를 기다립니다: await Throws(()=>Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000101 |             await Throws(()=>Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(g.Loads==loads&&b2.Reads==reads&&g.Saves==0&&c2.Snapshot.Points.All(p=>p.BaseXUm==0)&&raw.SequenceEqual(c2.Snapshot.Points.Select(p=>p.OriginalXUm))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c2.Snapshot.Points.All(p=>p.BaseXUm==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: raw.SequenceEqual(c2.Snapshot.Points.Select(p=>p.OriginalXUm)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c2.Snapshot.Points.Select(p=>p.OriginalXUm)
+L000102 |             True(g.Loads==loads&&b2.Reads==reads&&g.Saves==0&&c2.Snapshot.Points.All(p=>p.BaseXUm==0)&&raw.SequenceEqual(c2.Snapshot.Points.Select(p=>p.OriginalXUm))); ⟦EOL⟧
+// 해설 L103: 값을 대상에 대입합니다: g.FailSave=false / 비동기 완료를 기다립니다: await Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(g.Saves==1&&g.Loads==loads&&b2.Reads>reads)
+L000103 |             g.FailSave=false;await Do(c2,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(g.Saves==1&&g.Loads==loads&&b2.Reads>reads); ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000104 |         }); ⟦EOL⟧
+// 해설 L105: 비동기 완료를 기다립니다: await Check("refresh_scope_file_epoch_arriving_during_load_is_retained_for_next_tab_entry_not_lost_or_drained",async()=> { var(f,b,c)=await RefreshFixture();SetIncoming(f,"first-observed",7,DateTimeOffset.UtcNow.AddMinutes(2));c.N / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_file_epoch_arriving_during_load_is_retained_for_next_tab_entry_not_lost_or_drained",async()=> { var(f,b,c)=await RefreshFixture();SetIncoming(f,"first-observed",7,DateTimeOffset.UtcNow.AddMinutes(2))…
+L000105 |         await Check("refresh_scope_file_epoch_arriving_during_load_is_retained_for_next_tab_entry_not_lost_or_drained",async()=> ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000106 |         { ⟦EOL⟧
+// 해설 L107: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetIncoming(f,"first-observed",7,DateTimeOffset.UtcNow.AddMinutes(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMinutes(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 지역 변수를 선언합니다: var loads=f.Loads; / 변수의 초기값을 지정합니다: loads=f.Loads
+L000107 |             var(f,b,c)=await RefreshFixture();SetIncoming(f,"first-observed",7,DateTimeOffset.UtcNow.AddMinutes(2));c.NotifyFilesChanged();var loads=f.Loads; ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: f.LoadHook=(_,_)=>{f.LoadHook=null;SetIncoming(f,"during-load-newer",9,DateTimeOffset.UtcNow.AddMinutes(3));c.NotifyFilesChanged();return Task.CompletedTask;} / 값을 대상에 대입합니다: f.LoadHook=null / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetIncoming(f,"during-load-newer",9,DateTimeOffset.UtcNow.AddMinutes(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddMinutes(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
+L000108 |             f.LoadHook=(_,_)=>{f.LoadHook=null;SetIncoming(f,"during-load-newer",9,DateTimeOffset.UtcNow.AddMinutes(3));c.NotifyFilesChanged();return Task.CompletedTask;}; ⟦EOL⟧
+// 해설 L109: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads+1&&c.Snapshot.Points[0].WorkingXUm==7)
+L000109 |             await c.EnsureLoaded();True(f.Loads==loads+1&&c.Snapshot.Points[0].WorkingXUm==7); ⟦EOL⟧
+// 해설 L110: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads+2&&c.Snapshot.Points[0].WorkingXUm==9)
+L000110 |             await c.EnsureLoaded();True(f.Loads==loads+2&&c.Snapshot.Points[0].WorkingXUm==9); ⟦EOL⟧
+// 해설 L111: 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads+2&&b.Reads==reads&&f.Saves==0&&f.Executed.Count==0) / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: reads=b.Reads
+L000111 |             var reads=b.Reads;await c.EnsureLoaded();True(f.Loads==loads+2&&b.Reads==reads&&f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000112 |         }); ⟦EOL⟧
+// 해설 L113: 비동기 완료를 기다립니다: await Check("refresh_scope_dirty_notification_does_not_bypass_required_current_authority_or_stale_action_guard",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var ensures=f.Ensures;c.NotifyFilesChanged();f.Stale=t / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_scope_dirty_notification_does_not_bypass_required_current_authority_or_stale_action_guard",async()=> { var(f,b,c)=await RefreshFixture();var loads=f.Loads;var ensures=f.Ensures;c.NotifyFilesChanged();f.Sta…
+L000113 |         await Check("refresh_scope_dirty_notification_does_not_bypass_required_current_authority_or_stale_action_guard",async()=> ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000114 |         { ⟦EOL⟧
+// 해설 L115: 값을 대상에 대입합니다: var(f,b,c)=await RefreshFixture() / 값을 대상에 대입합니다: f.Stale=true / 비동기 완료를 기다립니다: await RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyFilesChanged() / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var ensures=f.Ensures; / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: ensures=f.Ensures
+L000115 |             var(f,b,c)=await RefreshFixture();var loads=f.Loads;var ensures=f.Ensures;c.NotifyFilesChanged();f.Stale=true; ⟦EOL⟧
+// 해설 L116: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"])
+L000116 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"])); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Ensures>ensures&&f.Executed.Count==0&&f.Saves==0)
+L000117 |             True(f.Ensures>ensures&&f.Executed.Count==0&&f.Saves==0); ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: f.Stale=false / 값을 대상에 대입합니다: loads=f.Loads / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Ensures>ensures&&!c.IsBusy) / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: reads=b.Reads
+L000118 |             f.Stale=false;loads=f.Loads;var reads=b.Reads;await c.EnsureLoaded();True(f.Ensures>ensures&&!c.IsBusy); ⟦EOL⟧
+// 해설 L119: 값을 대상에 대입합니다: ensures=f.Ensures / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Ensures==ensures+1&&f.Loads>=loads&&f.Executed.Count==0&&f.Saves==0)
+L000119 |             ensures=f.Ensures;await c.EnsureLoaded();True(f.Ensures==ensures+1&&f.Loads>=loads&&f.Executed.Count==0&&f.Saves==0); ⟦EOL⟧
+// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRefreshScopeChecks()
+L000120 |         }); ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 RunRefreshScopeChecks.
+L000121 |     } ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다.
+L000122 | } ⟦EOL⟧

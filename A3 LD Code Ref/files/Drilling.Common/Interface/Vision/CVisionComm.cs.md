@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 5534448198c3a9db2dd6342cd0e3f2fdc2c30e0cb86326d4ade8d5ed8e09123f |
 | 파일 분류 | code |
 | 원본 크기/행 | 50,229 bytes / 999 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -143,14 +143,14 @@
 
 ### FieldDeclaration `_pending` · L13–13
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L13-L13)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.TaskCompletionSource<Drilling.Common.Interface.Vision.ST_VISION_PACKET>> Drilling.Common.Interface.Vision.CVisionComm._pending |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Concurrent.ConcurrentDictionary<int, System.Threading.Tasks.TaskCompletionSource<Drilling.Common.Interface.Vision.ST_VISION_PACKET>> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -171,14 +171,14 @@
 
 ### FieldDeclaration `_lifecycleLock` · L14–14
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L14-L14)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.SemaphoreSlim Drilling.Common.Interface.Vision.CVisionComm._lifecycleLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Threading.SemaphoreSlim |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -199,14 +199,14 @@
 
 ### FieldDeclaration `_writeLock` · L15–15
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L15-L15)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.SemaphoreSlim Drilling.Common.Interface.Vision.CVisionComm._writeLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Threading.SemaphoreSlim |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -227,14 +227,14 @@
 
 ### FieldDeclaration `_clientReady` · L16–16
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L16-L16)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.SemaphoreSlim Drilling.Common.Interface.Vision.CVisionComm._clientReady |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Threading.SemaphoreSlim |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -255,14 +255,14 @@
 
 ### FieldDeclaration `_listener` · L17–17
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L17-L17)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Net.Sockets.TcpListener? Drilling.Common.Interface.Vision.CVisionComm._listener |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Net.Sockets.TcpListener? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -270,14 +270,14 @@
 
 ### FieldDeclaration `_client` · L18–18
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L18-L18)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Net.Sockets.TcpClient? Drilling.Common.Interface.Vision.CVisionComm._client |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Net.Sockets.TcpClient? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -285,14 +285,14 @@
 
 ### FieldDeclaration `_stream` · L19–19
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L19-L19)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Net.Sockets.NetworkStream? Drilling.Common.Interface.Vision.CVisionComm._stream |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Net.Sockets.NetworkStream? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -300,14 +300,14 @@
 
 ### FieldDeclaration `_serverCancellation` · L20–20
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L20-L20)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.CancellationTokenSource? Drilling.Common.Interface.Vision.CVisionComm._serverCancellation |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Threading.CancellationTokenSource? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -315,14 +315,14 @@
 
 ### FieldDeclaration `_acceptTask` · L21–21
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L21-L21)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task? Drilling.Common.Interface.Vision.CVisionComm._acceptTask |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Threading.Tasks.Task? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -330,14 +330,14 @@
 
 ### FieldDeclaration `_receiveTask` · L22–22
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L22-L22)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task? Drilling.Common.Interface.Vision.CVisionComm._receiveTask |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Threading.Tasks.Task? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -345,14 +345,14 @@
 
 ### FieldDeclaration `_uniqueId` · L23–23
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L23-L23)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionComm._uniqueId |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -360,14 +360,14 @@
 
 ### FieldDeclaration `_flyingLineCapacity` · L24–24
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L24-L24)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionComm._flyingLineCapacity |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -375,14 +375,14 @@
 
 ### PropertyDeclaration `HasConnectedClient` · L27–27
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L27-L27)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.Vision.CVisionComm.HasConnectedClient |
 | 접근/수식자 | Internal / internal |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -402,14 +402,14 @@
 
 ### PropertyDeclaration `LineCapacityProvider` · L28–28
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L28-L28)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<int>? Drilling.Common.Interface.Vision.CVisionComm.LineCapacityProvider |
 | 접근/수식자 | Internal / internal |
 | 반환/값 타입 | System.Func<int>? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -417,14 +417,14 @@
 
 ### GetAccessorDeclaration `get_LineCapacityProvider` · L28–28
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L28-L28)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<int>? Drilling.Common.Interface.Vision.CVisionComm.LineCapacityProvider.get |
 | 접근/수식자 | Internal / get |
 | 반환/값 타입 | System.Func<int>? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -432,14 +432,14 @@
 
 ### SetAccessorDeclaration `set_LineCapacityProvider` · L28–28
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L28-L28)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionComm.LineCapacityProvider.set |
 | 접근/수식자 | Internal / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -453,14 +453,14 @@
 
 ### PropertyDeclaration `ConfiguredLineCapacity` · L29–29
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L29-L29)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionComm.ConfiguredLineCapacity |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -482,14 +482,14 @@
 
 ### PropertyDeclaration `ResponseLineCapacity` · L30–30
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L30-L30)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionComm.ResponseLineCapacity |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -510,14 +510,14 @@
 
 ### EventFieldDeclaration `ProtocolTrace` · L31–31
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L31-L31)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Action<Drilling.Common.Interface.ST_COMM_PROTOCOL_TRACE>? Drilling.Common.Interface.Vision.CVisionComm.ProtocolTrace |
 | 접근/수식자 | Internal / internal, event |
 | 반환/값 타입 | System.Action<Drilling.Common.Interface.ST_COMM_PROTOCOL_TRACE>? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -525,14 +525,14 @@
 
 ### MethodDeclaration `Connect` · L32–76
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:32–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L32-L76)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:32–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L32-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.Connect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -544,7 +544,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L108-L108) | Connect | True |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L108-L108) | Connect | True |
 
 호출하는 대상과 해석 범위:
 
@@ -624,14 +624,14 @@ flowchart TD
 
 ### LocalFunctionStatement `AcceptLoopCallback` · L55–58
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:55–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L55-L58)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:55–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L55-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task AcceptLoopCallback() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -652,14 +652,14 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L78–91
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:78–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L78-L91)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:78–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L78-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.Disconnect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -708,14 +708,14 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L93–142
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:93–142](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L93-L142)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:93–142](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L93-L142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.Vision.CVisionComm.Execute(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -828,14 +828,14 @@ flowchart TD
 
 ### MethodDeclaration `AcceptLoop` · L144–165
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:144–165](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L144-L165)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:144–165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L144-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.AcceptLoop(System.Net.Sockets.TcpListener, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -848,7 +848,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L57-L57) | AcceptLoop | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L57-L57) | AcceptLoop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -896,14 +896,14 @@ flowchart TD
 
 ### MethodDeclaration `ReplaceClient` · L167–187
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:167–187](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L167-L187)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:167–187](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L167-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionComm.ReplaceClient(System.Net.Sockets.TcpClient, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -916,7 +916,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L153-L153) | ReplaceClient | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:153–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L153-L153) | ReplaceClient | False |
 
 호출하는 대상과 해석 범위:
 
@@ -960,14 +960,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ReceiveLoopCallback` · L173–176
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:173–176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L173-L176)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:173–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L173-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task ReceiveLoopCallback() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -988,14 +988,14 @@ flowchart TD
 
 ### MethodDeclaration `ReceiveLoop` · L189–252
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:189–252](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L189-L252)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:189–252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L189-L252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.ReceiveLoop(System.Net.Sockets.TcpClient, System.Net.Sockets.NetworkStream, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1009,7 +1009,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L175-L175) | ReceiveLoop | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L175-L175) | ReceiveLoop | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1119,14 +1119,14 @@ flowchart TD
 
 ### MethodDeclaration `WaitForClient` · L254–273
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:254–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L254-L273)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:254–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L254-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<System.Net.Sockets.NetworkStream> Drilling.Common.Interface.Vision.CVisionComm.WaitForClient(System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<System.Net.Sockets.NetworkStream> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1138,7 +1138,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L111-L111) | WaitForClient | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L111-L111) | WaitForClient | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1189,14 +1189,14 @@ flowchart TD
 
 ### MethodDeclaration `SendRequest` · L275–313
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:275–313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L275-L313)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:275–313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L275-L313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.Vision.ST_VISION_PACKET> Drilling.Common.Interface.Vision.CVisionComm.SendRequest(System.Net.Sockets.NetworkStream, Drilling.Common.Interface.Vision.ST_VISION_PACKET, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.Vision.ST_VISION_PACKET> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1210,7 +1210,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L117-L117) | SendRequest | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L117-L117) | SendRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1291,14 +1291,14 @@ flowchart TD
 
 ### MethodDeclaration `SendPacket` · L315–331
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:315–331](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L315-L331)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:315–331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L315-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.SendPacket(System.Net.Sockets.NetworkStream, Drilling.Common.Interface.Vision.ST_VISION_PACKET, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1312,9 +1312,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L208-L208) | SendPacket | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L214-L214) | SendPacket | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L286-L286) | SendPacket | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L208-L208) | SendPacket | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L214-L214) | SendPacket | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:286–286](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L286-L286) | SendPacket | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1366,14 +1366,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadPacket` · L333–346
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:333–346](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L333-L346)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:333–346](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L333-L346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.Vision.ST_VISION_PACKET> Drilling.Common.Interface.Vision.CVisionComm.ReadPacket(System.Net.Sockets.NetworkStream, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, static, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.Vision.ST_VISION_PACKET> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1386,7 +1386,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L196-L196) | ReadPacket | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L196-L196) | ReadPacket | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1429,14 +1429,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseRequest` · L348–362
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:348–362](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L348-L362)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:348–362](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L348-L362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionComm.ParseRequest(string, int, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1450,7 +1450,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L114-L114) | ParseRequest | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L114-L114) | ParseRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1505,14 +1505,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseFlyingReady` · L364–383
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:364–383](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L364-L383)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:364–383](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L364-L383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionComm.ParseFlyingReady(int, string, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1526,7 +1526,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L356-L356) | ParseFlyingReady | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L356-L356) | ParseFlyingReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1584,14 +1584,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseMarkSearch` · L385–394
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:385–394](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L385-L394)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:385–394](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L385-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH Drilling.Common.Interface.Vision.CVisionComm.ParseMarkSearch(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1603,8 +1603,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L355-L355) | ParseMarkSearch | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L378-L378) | ParseMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L355-L355) | ParseMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:378–378](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L378-L378) | ParseMarkSearch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1652,14 +1652,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeCommand` · L396–408
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:396–408](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L396-L408)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:396–408](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L396-L408)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND Drilling.Common.Interface.Vision.CVisionComm.NormalizeCommand(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1671,8 +1671,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L112-L112) | NormalizeCommand | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L351-L351) | NormalizeCommand | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L112-L112) | NormalizeCommand | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:351–351](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L351-L351) | NormalizeCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1710,14 +1710,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseInt` · L410–410
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L410-L410)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:410–410](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L410-L410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionComm.ParseInt(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1730,12 +1730,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L393-L393) | ParseInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1757,14 +1757,14 @@ flowchart TD
 
 ### MethodDeclaration `DescribeResponse` · L411–446
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:411–446](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L411-L446)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:411–446](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L411-L446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionComm.DescribeResponse(Drilling.Common.Interface.Vision.ST_VISION_PACKET, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1777,7 +1777,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L118-L118) | DescribeResponse | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L118-L118) | DescribeResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1889,14 +1889,14 @@ flowchart TD
 
 ### MethodDeclaration `DescribePacket` · L448–448
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L448-L448)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:448–448](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L448-L448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionComm.DescribePacket(Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1908,27 +1908,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L197-L197) | DescribePacket | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L323-L323) | DescribePacket | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L197-L197) | DescribePacket | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L323-L323) | DescribePacket | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `NextUniqueId` · L449–459
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:449–459](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L449-L459)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:449–459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L449-L459)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionComm.NextUniqueId() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L114-L114) | NextUniqueId | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L114-L114) | NextUniqueId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1962,14 +1962,14 @@ flowchart TD
 
 ### MethodDeclaration `RaiseProtocolTrace` · L461–464
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L461-L464)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:461–464](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L461-L464)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionComm.RaiseProtocolTrace(string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -1982,11 +1982,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L65-L65) | RaiseProtocolTrace | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L186-L186) | RaiseProtocolTrace | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L205-L205) | RaiseProtocolTrace | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L247-L247) | RaiseProtocolTrace | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L325-L325) | RaiseProtocolTrace | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L65-L65) | RaiseProtocolTrace | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L186-L186) | RaiseProtocolTrace | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L205-L205) | RaiseProtocolTrace | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L247-L247) | RaiseProtocolTrace | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L325-L325) | RaiseProtocolTrace | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2006,20 +2006,20 @@ flowchart TD
 
 ### MethodDeclaration `IsServerListening` · L466–469
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:466–469](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L466-L469)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:466–469](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L466-L469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.Vision.CVisionComm.IsServerListening() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L246-L246) | IsServerListening | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L246-L246) | IsServerListening | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2031,22 +2031,22 @@ flowchart TD
 
 ### MethodDeclaration `StopServer` · L471–500
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:471–500](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L471-L500)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:471–500](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L471-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.StopServer() |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L44-L44) | StopServer | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L69-L69) | StopServer | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L84-L84) | StopServer | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L44-L44) | StopServer | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L69-L69) | StopServer | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L84-L84) | StopServer | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2106,14 +2106,14 @@ flowchart TD
 
 ### MethodDeclaration `FailPending` · L502–511
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:502–511](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L502-L511)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:502–511](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L502-L511)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionComm.FailPending(System.Exception) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -2125,8 +2125,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L244-L244) | FailPending | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L499-L499) | FailPending | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L244-L244) | FailPending | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L499-L499) | FailPending | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2161,14 +2161,14 @@ flowchart TD
 
 ### MethodDeclaration `IgnoreCancellation` · L513–522
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:513–522](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L513-L522)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:513–522](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L513-L522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.Vision.CVisionComm.IgnoreCancellation(System.Threading.Tasks.Task) |
 | 접근/수식자 | Private / private, static, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -2180,8 +2180,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L479-L479) | IgnoreCancellation | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L484-L484) | IgnoreCancellation | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:479–479](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L479-L479) | IgnoreCancellation | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:484–484](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L484-L484) | IgnoreCancellation | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -2206,14 +2206,14 @@ flowchart TD
 
 ### MethodDeclaration `ResolveBindAddress` · L524–532
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:524–532](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L524-L532)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:524–532](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L524-L532)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Net.IPAddress Drilling.Common.Interface.Vision.CVisionComm.ResolveBindAddress(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Net.IPAddress |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionComm |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:240:ClassDeclaration |
 
 입력 계약:
 
@@ -2225,7 +2225,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L51-L51) | ResolveBindAddress | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L51-L51) | ResolveBindAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2261,14 +2261,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `MarkFindSingle` · L537–537
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L537-L537)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:537–537](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L537-L537)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.MarkFindSingle |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2276,14 +2276,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `FlyingReady` · L538–538
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L538-L538)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:538–538](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L538-L538)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.FlyingReady |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2291,14 +2291,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `FlyingMoveDone` · L539–539
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:539–539](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L539-L539)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:539–539](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L539-L539)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.FlyingMoveDone |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2306,14 +2306,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `MarkFindLine` · L540–540
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L540-L540)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:540–540](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L540-L540)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.MarkFindLine |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2321,14 +2321,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `MarkFindSettingSingle` · L541–541
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L541-L541)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:541–541](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L541-L541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.MarkFindSettingSingle |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2336,14 +2336,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `MarkFindManual` · L542–542
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L542-L542)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:542–542](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L542-L542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.MarkFindManual |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2351,14 +2351,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `KeepAliveRequest` · L543–543
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L543-L543)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:543–543](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L543-L543)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.KeepAliveRequest |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2366,14 +2366,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `KeepAlive` · L544–544
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L544-L544)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:544–544](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L544-L544)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND.KeepAlive |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.EN_VISION_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:24892:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2381,14 +2381,14 @@ flowchart TD
 
 ### PropertyDeclaration `ActualCount` · L556–556
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L556-L556)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L556-L556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionLineCountExceededException.ActualCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionLineCountExceededException |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:25997:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2396,14 +2396,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ActualCount` · L556–556
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L556-L556)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:556–556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L556-L556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionLineCountExceededException.ActualCount.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionLineCountExceededException |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:25997:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2411,14 +2411,14 @@ flowchart TD
 
 ### PropertyDeclaration `MaximumCount` · L557–557
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:557–557](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L557-L557)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:557–557](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L557-L557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionLineCountExceededException.MaximumCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionLineCountExceededException |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:25997:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2426,14 +2426,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MaximumCount` · L557–557
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:557–557](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L557-L557)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:557–557](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L557-L557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionLineCountExceededException.MaximumCount.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionLineCountExceededException |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:25997:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2441,14 +2441,14 @@ flowchart TD
 
 ### FieldDeclaration `PacketLogSeparator` · L561–561
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L561-L561)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:561–561](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L561-L561)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionProtocol.PacketLogSeparator |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2462,14 +2462,14 @@ flowchart TD
 
 ### FieldDeclaration `PacketLogBodyIndent` · L562–562
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L562-L562)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L562-L562)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionProtocol.PacketLogBodyIndent |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2483,14 +2483,14 @@ flowchart TD
 
 ### FieldDeclaration `HeaderSize` · L563–563
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:563–563](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L563-L563)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:563–563](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L563-L563)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.HeaderSize |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2504,14 +2504,14 @@ flowchart TD
 
 ### FieldDeclaration `MarkSearchSize` · L564–564
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:564–564](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L564-L564)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:564–564](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L564-L564)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.MarkSearchSize |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2525,14 +2525,14 @@ flowchart TD
 
 ### FieldDeclaration `MarkFindPackedSize` · L565–565
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L565-L565)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:565–565](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L565-L565)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.MarkFindPackedSize |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2546,14 +2546,14 @@ flowchart TD
 
 ### FieldDeclaration `SingleResultBodySize` · L566–566
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L566-L566)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:566–566](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L566-L566)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.SingleResultBodySize |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2567,14 +2567,14 @@ flowchart TD
 
 ### FieldDeclaration `MaximumBodySize` · L567–567
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:567–567](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L567-L567)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:567–567](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L567-L567)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.MaximumBodySize |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2588,14 +2588,14 @@ flowchart TD
 
 ### FieldDeclaration `MaximumMarkCount` · L570–570
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:570–570](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L570-L570)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:570–570](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L570-L570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.MaximumMarkCount |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2609,14 +2609,14 @@ flowchart TD
 
 ### FieldDeclaration `DefaultMaxHoleCountPerLine` · L571–571
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L571-L571)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:571–571](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L571-L571)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.DefaultMaxHoleCountPerLine |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2630,14 +2630,14 @@ flowchart TD
 
 ### FieldDeclaration `MaxHoleCountPerLineSettingKey` · L572–572
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:572–572](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L572-L572)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:572–572](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L572-L572)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionProtocol.MaxHoleCountPerLineSettingKey |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2651,14 +2651,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateLineCapacity` · L573–578
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:573–578](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L573-L578)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:573–578](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L573-L578)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.ValidateLineCapacity(int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -2670,13 +2670,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L90-L90) | CVisionProtocol.ValidateLineCapacity | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L29-L29) | CVisionProtocol.ValidateLineCapacity | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L584-L584) | ValidateLineCapacity | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:618–618](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L618-L618) | ValidateLineCapacity | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L716-L716) | ValidateLineCapacity | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L783-L783) | ValidateLineCapacity | False |
-| [Drilling.Common/Managers/CSettingManager.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Managers/CSettingManager.cs#L111-L111) | CVisionProtocol.ValidateLineCapacity | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L90-L90) | CVisionProtocol.ValidateLineCapacity | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L29-L29) | CVisionProtocol.ValidateLineCapacity | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L584-L584) | ValidateLineCapacity | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:618–618](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L618-L618) | ValidateLineCapacity | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:716–716](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L716-L716) | ValidateLineCapacity | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:783–783](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L783-L783) | ValidateLineCapacity | False |
+| [Drilling.Common/Managers/CSettingManager.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Managers/CSettingManager.cs#L111-L111) | CVisionProtocol.ValidateLineCapacity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2708,14 +2708,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateEmpty` · L579–579
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L579-L579)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L579-L579)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.CreateEmpty(Drilling.Common.Interface.Vision.EN_VISION_COMMAND, int, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -2729,12 +2729,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L208-L208) | CVisionProtocol.CreateEmpty | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L214-L214) | CVisionProtocol.CreateEmpty | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L357-L357) | CVisionProtocol.CreateEmpty | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L358-L358) | CVisionProtocol.CreateEmpty | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L359-L359) | CVisionProtocol.CreateEmpty | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L360-L360) | CVisionProtocol.CreateEmpty | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L208-L208) | CVisionProtocol.CreateEmpty | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L214-L214) | CVisionProtocol.CreateEmpty | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:357–357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L357-L357) | CVisionProtocol.CreateEmpty | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:358–358](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L358-L358) | CVisionProtocol.CreateEmpty | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L359-L359) | CVisionProtocol.CreateEmpty | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L360-L360) | CVisionProtocol.CreateEmpty | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2752,14 +2752,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateMarkFindSingle` · L580–580
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L580-L580)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L580-L580)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.CreateMarkFindSingle(int, Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -2772,7 +2772,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L355-L355) | CVisionProtocol.CreateMarkFindSingle | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:355–355](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L355-L355) | CVisionProtocol.CreateMarkFindSingle | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2792,14 +2792,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateFlyingReady` · L581–600
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:581–600](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L581-L600)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:581–600](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L581-L600)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.CreateFlyingReady(int, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH>, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -2814,7 +2814,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L382-L382) | CVisionProtocol.CreateFlyingReady | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:382–382](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L382-L382) | CVisionProtocol.CreateFlyingReady | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2866,14 +2866,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateSingleResult` · L602–613
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:602–613](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L602-L613)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:602–613](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L602-L613)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.CreateSingleResult(Drilling.Common.Interface.Vision.EN_VISION_COMMAND, int, int, Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -2925,14 +2925,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateLineResult` · L615–635
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:615–635](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L615-L635)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:615–635](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L615-L635)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.CreateLineResult(int, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND>, int, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3002,14 +3002,14 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L637–642
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:637–642](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L637-L642)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:637–642](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L637-L642)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.Create(Drilling.Common.Interface.Vision.EN_VISION_COMMAND, int, byte[], int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3024,11 +3024,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L579-L579) | Create | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L580-L580) | Create | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L599-L599) | Create | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L612-L612) | Create | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:634–634](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L634-L634) | Create | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L579-L579) | Create | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L580-L580) | Create | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:599–599](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L599-L599) | Create | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:612–612](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L612-L612) | Create | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:634–634](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L634-L634) | Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3053,14 +3053,14 @@ flowchart TD
 
 ### MethodDeclaration `Encode` · L644–661
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:644–661](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L644-L661)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:644–661](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L644-L661)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | byte[] Drilling.Common.Interface.Vision.CVisionProtocol.Encode(Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | byte[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3072,7 +3072,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L317-L317) | CVisionProtocol.Encode | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L317-L317) | CVisionProtocol.Encode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3120,14 +3120,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodeHeader` · L663–673
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:663–673](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L663-L673)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:663–673](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L663-L673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET_HEADER Drilling.Common.Interface.Vision.CVisionProtocol.DecodeHeader(System.ReadOnlySpan<byte>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET_HEADER |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3139,8 +3139,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L338-L338) | CVisionProtocol.DecodeHeader | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:677–677](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L677-L677) | DecodeHeader | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L338-L338) | CVisionProtocol.DecodeHeader | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:677–677](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L677-L677) | DecodeHeader | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3184,14 +3184,14 @@ flowchart TD
 
 ### MethodDeclaration `Decode` · L675–685
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:675–685](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L675-L685)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:675–685](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L675-L685)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_PACKET Drilling.Common.Interface.Vision.CVisionProtocol.Decode(System.ReadOnlySpan<byte>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_PACKET |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3241,14 +3241,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodeMarkSearchRequest` · L687–701
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:687–701](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L687-L701)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:687–701](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L687-L701)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH Drilling.Common.Interface.Vision.CVisionProtocol.DecodeMarkSearchRequest(Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3260,7 +3260,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L895-L895) | DecodeMarkSearchRequest | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:895–895](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L895-L895) | DecodeMarkSearchRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3300,14 +3300,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodeFlyingReadyRequest` · L703–737
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:703–737](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L703-L737)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:703–737](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L703-L737)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_FLYING_READY Drilling.Common.Interface.Vision.CVisionProtocol.DecodeFlyingReadyRequest(Drilling.Common.Interface.Vision.ST_VISION_PACKET, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_FLYING_READY |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3320,7 +3320,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:910–910](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L910-L910) | DecodeFlyingReadyRequest | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:910–910](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L910-L910) | DecodeFlyingReadyRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3393,14 +3393,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodeFlyingMoveDoneResponse` · L740–751
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:740–751](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L740-L751)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:740–751](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L740-L751)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.DecodeFlyingMoveDoneResponse(Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 원본 XML 주석:
 
@@ -3418,8 +3418,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:417–417](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L417-L417) | CVisionProtocol.DecodeFlyingMoveDoneResponse | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L869-L869) | DecodeFlyingMoveDoneResponse | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:417–417](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L417-L417) | CVisionProtocol.DecodeFlyingMoveDoneResponse | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:869–869](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L869-L869) | DecodeFlyingMoveDoneResponse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3467,14 +3467,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodeSingleResult` · L753–767
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:753–767](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L753-L767)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:753–767](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L753-L767)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_SINGLE_RESULT Drilling.Common.Interface.Vision.CVisionProtocol.DecodeSingleResult(Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_SINGLE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3486,8 +3486,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:422–422](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L422-L422) | CVisionProtocol.DecodeSingleResult | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L923-L923) | DecodeSingleResult | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:422–422](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L422-L422) | CVisionProtocol.DecodeSingleResult | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:923–923](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L923-L923) | DecodeSingleResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3531,14 +3531,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodeLineResult` · L769–808
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:769–808](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L769-L808)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:769–808](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L769-L808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_LINE_RESULT Drilling.Common.Interface.Vision.CVisionProtocol.DecodeLineResult(Drilling.Common.Interface.Vision.ST_VISION_PACKET, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_LINE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3551,8 +3551,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L428-L428) | CVisionProtocol.DecodeLineResult | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L930-L930) | DecodeLineResult | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:428–428](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L428-L428) | CVisionProtocol.DecodeLineResult | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:930–930](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L930-L930) | DecodeLineResult | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3631,14 +3631,14 @@ flowchart TD
 
 ### MethodDeclaration `EncodeMarkSearch` · L810–815
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:810–815](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L810-L815)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:810–815](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L810-L815)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | byte[] Drilling.Common.Interface.Vision.CVisionProtocol.EncodeMarkSearch(Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | byte[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3650,7 +3650,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L580-L580) | EncodeMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:580–580](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L580-L580) | EncodeMarkSearch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3671,14 +3671,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatPacketLog` · L817–832
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:817–832](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L817-L832)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:817–832](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L817-L832)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionProtocol.FormatPacketLog(string, Drilling.Common.Interface.Vision.ST_VISION_PACKET, string, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3693,8 +3693,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L205-L205) | CVisionProtocol.FormatPacketLog | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L325-L325) | CVisionProtocol.FormatPacketLog | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L205-L205) | CVisionProtocol.FormatPacketLog | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L325-L325) | CVisionProtocol.FormatPacketLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3771,14 +3771,14 @@ flowchart TD
 
 ### MethodDeclaration `GetCommandName` · L834–847
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:834–847](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L834-L847)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:834–847](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L834-L847)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionProtocol.GetCommandName(int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3790,7 +3790,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L828-L828) | GetCommandName | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:828–828](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L828-L828) | GetCommandName | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -3812,14 +3812,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendPacketLogBody` · L849–889
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:849–889](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L849-L889)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:849–889](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L849-L889)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.AppendPacketLogBody(System.Text.StringBuilder, Drilling.Common.Interface.Vision.ST_VISION_PACKET, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3833,7 +3833,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:830–830](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L830-L830) | AppendPacketLogBody | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:830–830](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L830-L830) | AppendPacketLogBody | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3913,14 +3913,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendMarkFindSingleLogBody` · L891–906
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:891–906](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L891-L906)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:891–906](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L891-L906)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.AppendMarkFindSingleLogBody(System.Text.StringBuilder, Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -3933,7 +3933,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L863-L863) | AppendMarkFindSingleLogBody | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L863-L863) | AppendMarkFindSingleLogBody | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4010,14 +4010,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendFlyingReadyLogBody` · L908–919
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:908–919](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L908-L919)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:908–919](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L908-L919)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.AppendFlyingReadyLogBody(System.Text.StringBuilder, Drilling.Common.Interface.Vision.ST_VISION_PACKET, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4031,7 +4031,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:866–866](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L866-L866) | AppendFlyingReadyLogBody | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:866–866](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L866-L866) | AppendFlyingReadyLogBody | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4108,14 +4108,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendSingleResultLogBody` · L921–926
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:921–926](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L921-L926)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:921–926](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L921-L926)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.AppendSingleResultLogBody(System.Text.StringBuilder, Drilling.Common.Interface.Vision.ST_VISION_PACKET) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4128,8 +4128,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:878–878](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L878-L878) | AppendSingleResultLogBody | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L905-L905) | AppendSingleResultLogBody | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:878–878](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L878-L878) | AppendSingleResultLogBody | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:905–905](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L905-L905) | AppendSingleResultLogBody | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4157,14 +4157,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendLineResultLogBody` · L928–938
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:928–938](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L928-L938)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:928–938](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L928-L938)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.AppendLineResultLogBody(System.Text.StringBuilder, Drilling.Common.Interface.Vision.ST_VISION_PACKET, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4178,7 +4178,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L874-L874) | AppendLineResultLogBody | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L874-L874) | AppendLineResultLogBody | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4225,14 +4225,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendMarkResultLog` · L940–953
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:940–953](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L940-L953)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:940–953](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L940-L953)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.AppendMarkResultLog(System.Text.StringBuilder, Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND, int?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4246,8 +4246,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:925–925](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L925-L925) | AppendMarkResultLog | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L936-L936) | AppendMarkResultLog | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:925–925](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L925-L925) | AppendMarkResultLog | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L936-L936) | AppendMarkResultLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4314,14 +4314,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatLogNumber` · L955–958
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:955–958](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L955-L958)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:955–958](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L955-L958)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.Vision.CVisionProtocol.FormatLogNumber(double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4333,10 +4333,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:952–952](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L952-L952) | FormatLogNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4355,14 +4355,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteMarkSearch` · L960–968
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:960–968](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L960-L968)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:960–968](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L960-L968)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.WriteMarkSearch(System.Span<byte>, int, Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4376,8 +4376,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L596-L596) | WriteMarkSearch | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L813-L813) | WriteMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:596–596](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L596-L596) | WriteMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L813-L813) | WriteMarkSearch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4405,14 +4405,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteMarkFind` · L970–977
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:970–977](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L970-L977)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:970–977](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L970-L977)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.WriteMarkFind(System.Span<byte>, int, Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4426,9 +4426,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L611-L611) | WriteMarkFind | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L629-L629) | WriteMarkFind | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:632–632](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L632-L632) | WriteMarkFind | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L611-L611) | WriteMarkFind | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L629-L629) | WriteMarkFind | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:632–632](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L632-L632) | WriteMarkFind | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4454,14 +4454,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadPackedMarkFind` · L979–979
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND Drilling.Common.Interface.Vision.CVisionProtocol.ReadPackedMarkFind(System.ReadOnlySpan<byte>, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4474,8 +4474,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L766-L766) | ReadPackedMarkFind | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:804–804](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L804-L804) | ReadPackedMarkFind | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L766-L766) | ReadPackedMarkFind | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:804–804](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L804-L804) | ReadPackedMarkFind | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4503,14 +4503,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadMarkSearch` · L980–980
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH Drilling.Common.Interface.Vision.CVisionProtocol.ReadMarkSearch(System.ReadOnlySpan<byte>, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.Vision.ST_VISION_MARK_SEARCH |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4523,8 +4523,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L700-L700) | ReadMarkSearch | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L733-L733) | ReadMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L700-L700) | ReadMarkSearch | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:733–733](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L733-L733) | ReadMarkSearch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4554,14 +4554,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateBodyLength` · L981–987
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:981–987](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L981-L987)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:981–987](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L981-L987)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.ValidateBodyLength(int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4573,9 +4573,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L640-L640) | ValidateBodyLength | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L653-L653) | ValidateBodyLength | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:671–671](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L671-L671) | ValidateBodyLength | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:640–640](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L640-L640) | ValidateBodyLength | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:653–653](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L653-L653) | ValidateBodyLength | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:671–671](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L671-L671) | ValidateBodyLength | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4604,14 +4604,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt32` · L989–989
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L989-L989)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:989–989](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L989-L989)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.Vision.CVisionProtocol.ReadInt32(System.ReadOnlySpan<byte>, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4624,23 +4624,23 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L717-L717) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L718-L718) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L747-L747) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L766-L766) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:784–784](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L784-L784) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:785–785](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L785-L785) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:670–670](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L670-L670) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:717–717](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L717-L717) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:718–718](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L718-L718) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L747-L747) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L766-L766) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:784–784](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L784-L784) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:785–785](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L785-L785) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:980–980](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L980-L980) | ReadInt32 | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4660,14 +4660,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L990–994
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:990–994](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L990-L994)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:990–994](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L990-L994)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.Vision.CVisionProtocol.ReadDouble(System.ReadOnlySpan<byte>, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4680,10 +4680,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:979–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L979-L979) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4708,14 +4708,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteInt32` · L996–996
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:996–996](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L996-L996)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:996–996](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L996-L996)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.WriteInt32(System.Span<byte>, int, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4729,22 +4729,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L592-L592) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:593–593](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L593-L593) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:610–610](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L610-L610) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:625–625](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L625-L625) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L626-L626) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:655–655](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L655-L655) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:656–656](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L656-L656) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:657–657](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L657-L657) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:658–658](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L658-L658) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L962-L962) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L963-L963) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L964-L964) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L965-L965) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L966-L966) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L967-L967) | WriteInt32 | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L972-L972) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:592–592](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L592-L592) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:593–593](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L593-L593) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:610–610](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L610-L610) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:625–625](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L625-L625) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:626–626](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L626-L626) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:655–655](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L655-L655) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:656–656](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L656-L656) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:657–657](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L657-L657) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:658–658](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L658-L658) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:962–962](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L962-L962) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:963–963](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L963-L963) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:964–964](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L964-L964) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:965–965](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L965-L965) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:966–966](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L966-L966) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:967–967](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L967-L967) | WriteInt32 | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:972–972](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L972-L972) | WriteInt32 | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4764,14 +4764,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteDouble` · L997–997
 
-[Drilling.Common/Interface/Vision/CVisionComm.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L997-L997)
+[Drilling.Common/Interface/Vision/CVisionComm.cs:997–997](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L997-L997)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.Vision.CVisionProtocol.WriteDouble(System.Span<byte>, int, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.Vision.CVisionProtocol |
+| 소속 타입 | source:Drilling.Common/Interface/Vision/CVisionComm.cs:26333:ClassDeclaration |
 
 입력 계약:
 
@@ -4785,10 +4785,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:973–973](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L973-L973) | WriteDouble | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:974–974](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L974-L974) | WriteDouble | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L975-L975) | WriteDouble | False |
-| [Drilling.Common/Interface/Vision/CVisionComm.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Vision/CVisionComm.cs#L976-L976) | WriteDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:973–973](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L973-L973) | WriteDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:974–974](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L974-L974) | WriteDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:975–975](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L975-L975) | WriteDouble | False |
+| [Drilling.Common/Interface/Vision/CVisionComm.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Vision/CVisionComm.cs#L976-L976) | WriteDouble | False |
 
 호출하는 대상과 해석 범위:
 

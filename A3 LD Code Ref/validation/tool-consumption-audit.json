@@ -1,0 +1,2474 @@
+{
+  "schemaVersion": "a3-tool-consumption-audit/1",
+  "releaseVersion": "12.02.0",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "passed": true,
+  "counts": {
+    "assertions": 612,
+    "manualFiles": 41,
+    "manualByExtension": {
+      ".md": 20,
+      ".json": 2,
+      ".svg": 19
+    },
+    "trackedFiles": 3638,
+    "pyHtmlFiles": 13,
+    "outsideDataJsonFiles": 373
+  },
+  "checks": [
+    {
+      "name": "manual snapshot pinned HEAD",
+      "passed": true
+    },
+    {
+      "name": "manual consumed path set",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/01-startup.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/01-startup.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/02-recipe.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/02-recipe.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/03-coordinate.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/03-coordinate.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/04-product.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/04-product.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/05-device.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/05-device.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/06-thread.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/06-thread.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/07-change.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/07-change.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/08-alarm.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/08-alarm.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/09-log.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/09-log.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/10-stage-glass.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/10-stage-glass.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/diagrams/11-manual-inspection.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/diagrams/11-manual-inspection.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagram-spec.json",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-01.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-01.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-02.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-02.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-03.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-03.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-04.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-04.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-05.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-05.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-06.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-06.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-07.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-07.svg",
+      "passed": true
+    },
+    {
+      "name": "manual frozen SHA: review/diagrams/review-08.svg",
+      "passed": true
+    },
+    {
+      "name": "staging manual normalized content: review/diagrams/review-08.svg",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/01-startup-and-composition.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/02-recipe-settings-and-csv.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/03-coordinate-script-and-mof.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/04-product-and-station-lifecycle.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/05-device-interfaces-and-drivers.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/06-threading-snapshots-and-logs.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/07-change-impact-and-offline-reference.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/08-alarm-cause-analysis.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/09_Log_PM_큐와_이력추적.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/10-stage-glass-data-and-product-fields.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/01_Review_계획과_좌표계.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/02_Masking_Sampling_IOF.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/03_Vision_패킷과_단위.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/04_ReviewOffset_적용과_롤백.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/05_결과_Revision_Product_연결.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/07_Align_Distortion_윈도우_복구.md",
+      "passed": true
+    },
+    {
+      "name": "default Markdown retains full manual: review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "manual HTML present: review/08_ManualInspection_최종보정_연결.md",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: build_reference.py",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: build_reference.py",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: README.md",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: README.md",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: SymbolExtractor/NuGet.config",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: SymbolExtractor/NuGet.config",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: SymbolExtractor/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: SymbolExtractor/Program.cs",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: SymbolExtractor/README.md",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: SymbolExtractor/README.md",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: SymbolExtractor/SymbolExtractor.csproj",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: SymbolExtractor/SymbolExtractor.csproj",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: test_reference.py",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: test_reference.py",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: UPDATE_POLICY.md",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: UPDATE_POLICY.md",
+      "passed": true
+    },
+    {
+      "name": "tool root frozen SHA: validate_reference.py",
+      "passed": true
+    },
+    {
+      "name": "staging tool exact SHA: validate_reference.py",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/BULK_FINAL_CONSISTENCY_11.24.6.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/BULK_HISTORY_11.23.0.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/CELL_CLICK_OFFSET_SYNC_11.23.1.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/CELL_CSV_WORKFLOW_11.24.7.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/EXISTING_FINAL_CSV_11.24.4.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/FINAL_REVIEW_OFFSET_11.24.3.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/FIRST_LOAD_PANELS_11.24.1.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/INCREMENTAL_OVERWRITE_FIX_11.24.10.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/MASTER_INTEGRATION_11.24.2.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/MEASUREMENT_WORKFLOW_11.21.2.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/OFFSET_WORKFLOW_11.21.1.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/PERFORMANCE_11.25.0.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/README.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/REFRESH_LOCATE_CELLS_11.25.1.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/REPLACEMENT_WORKFLOW_11.24.8.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/REPRESENTATIVE_APPLY_11.24.5.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/RETRY_VISIBILITY_11.24.0.md",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: docs/ManualInspection/Reference/A3_Review_Workspace.html",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/Reference/A3_Review_Workspace.html",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/STANDARD_SELECTION_REFERENCE_11.23.2.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-301ff17.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-367a727.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-3a2526d.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-50f02b0.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-61578db.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-7de760c.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-89e92a0.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-b9659de.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-c0a1695.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-d9c2779.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/history/validation-fb869de.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/bulk-11.23.0-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/bulk-11.23.0-empty-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/bulk-11.23.0-history-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/bulk-11.23.0-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/cell-overview-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/cell-overview-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/cell-scatter-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/compact.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.23.1-overview-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.23.1-selected-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.23.2-48cells-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.23.2-overview-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.23.2-reference-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.0-48cells-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.0-blink-off-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.0-blink-on-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.1-level-settings-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.1-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.1-scatter-correction-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.2-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.2-wide-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.3-final-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.3-final-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.4-existing-csv-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.4-existing-csv-wide-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.5-manual-final-only-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.5-manual-keypad-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.5-representative-confirm-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.6-bulk-final-notebook-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.6-bulk-final-wide-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.7-file-menu-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.7-file-menu-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.8-replacement-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/manual-11.24.8-replacement-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/map-first-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/map-first-inspector.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/map-first-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/map-first-work-info.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/measurement-11.21.2-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/measurement-11.21.2-expanded-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/measurement-11.21.2-init-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/measurement-11.21.2-init-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/measurement-11.21.2-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/offset-11.21.1-init-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/offset-11.21.1-init-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/offset-11.21.1-scatter-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/offset-11.21.1-scatter-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/scatter-auto-small.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/visual-compact-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/visual-context-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/visual-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/images/visual-light-scatter.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/independent-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.1/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/peer-reference-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.23.2/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/map-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/retry-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.0/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/side-panel-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/state-copy-rounds.md",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.1/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/backend-controller-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/core-peer-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/incremental-loop.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/ui-preservation-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.10/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/backend-read-before-master-smoke.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-integration-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.2/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/parity-baseline-diagnostic.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/parity-fixed-diagnostic.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.3/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/existing-csv-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.4/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.5/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/bulk-csv-trace.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/external-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/qa-monitor-analysis.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/round1-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/round3-independent-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.6/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/cell-csv-trace.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/core-controller-round2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/core-controller-round3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/csv-transfer-design.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-backend-independent-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.7/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/bridge-writer.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/core-controller-round2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/core-controller-round3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/qa-round-1.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/qa-round-2.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/qa-round-3.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.24.8/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/.gitattributes",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/baseline-compile-documents.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/baseline-source-manifest-root.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/benchmark-baseline-byte-policy.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-after.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/controller-checkpoint-due-before.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/controller-performance-after.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/controller-performance-before.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/controller-performance-comparison.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/core-controller-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/final-benchmark-inputs.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/incremental-loop.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/progress-wait-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/progress-wait-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/qa-performance-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-performance-progress-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-presentation-baseline.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-presentation-candidate.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-presentation-comparison.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.0/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/.gitattributes",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/backend-read.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/controller-production.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/core-multicell-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/core-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/dual-readout-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/dual-readout-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/incremental-loop.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/legacy-serialization.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/locate-dark.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/locate-light.png",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/root-integration-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/scope-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-bulk-final-consistency-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-bulk-history-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-cell-csv-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-cell-overview-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-coverage-compact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-cross-review.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-existing-final-csv-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-final-offsets-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-hardening-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-integration-impact-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-locate-cell-bulk-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-map-first-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-measurement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-offset-init-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-performance-progress-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-replacement-workflow-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-representative-apply-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-representative-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-side-panels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-summary.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-sync-levels-results.json",
+      "passed": true
+    },
+    {
+      "name": "historical docs optional: docs/ManualInspection/validation/11.25.1/ui-visual-usability-results.json",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/LegacySerializationHarness/generate_and_check.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_bulk_final_consistency.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_cell_csv_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_existing_final_csv.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_final_review_offset.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_incremental_overwrite_scope.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_master_integration.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_performance_scope.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_refresh_locate_scope.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_replacement_workflow.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_representative_apply.py",
+      "passed": true
+    },
+    {
+      "name": "new text annotation: tests/ManualInspection/verify_scope.py",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "strictByteAudit": "tool-consumption-audit.strict-byte.initial.json",
+  "normalizationAudit": "manual-formatting-audit.json",
+  "normalizationPolicy": "UTF8/LF and trailing whitespace normalization is allowed; every manual file must otherwise match exactly.",
+  "equipmentExecution": false,
+  "scope": "Read-only manual/tool exact-copy and current routing checks; broad raw-source/RAG/link validation is recorded separately."
+}

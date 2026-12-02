@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 6eb5679e2bedbc38cfd134f78abbba4eaca1cf263a4d13751f7a0561d9e5c149 |
 | 파일 분류 | code |
 | 원본 크기/행 | 17,250 bytes / 278 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -76,14 +76,14 @@
 
 ### FieldDeclaration `Rules` · L15–27
 
-[Drilling.Common/InterLock/CInterLockManager.cs:15–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L15-L27)
+[Drilling.Common/InterLock/CInterLockManager.cs:15–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L15-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_RULE> Drilling.Common.InterLock.CInterLockManager.Rules |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_RULE> |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -124,14 +124,14 @@
 
 ### MethodDeclaration `Evaluate` · L28–69
 
-[Drilling.Common/InterLock/CInterLockManager.cs:28–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L28-L69)
+[Drilling.Common/InterLock/CInterLockManager.cs:28–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L28-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.ST_INTERLOCK_SUMMARY Drilling.Common.InterLock.CInterLockManager.Evaluate(Drilling.Common.Managers.ST_DEVICE_STATUS) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.InterLock.ST_INTERLOCK_SUMMARY |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -143,9 +143,9 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Alarm/CAlarmManager.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Alarm/CAlarmManager.cs#L425-L425) | interLocks.Evaluate | False |
-| [Drilling.Common/Station/CStationProcess.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L1374-L1374) | _interLockManager.Evaluate | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5096–5096](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5096-L5096) | _interLockManager.Evaluate | False |
+| [Drilling.Common/Alarm/CAlarmManager.cs:425–425](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Alarm/CAlarmManager.cs#L425-L425) | interLocks.Evaluate | False |
+| [Drilling.Common/Station/CStationProcess.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L1374-L1374) | _interLockManager.Evaluate | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:5227–5227](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L5227-L5227) | _interLockManager.Evaluate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -231,14 +231,14 @@ flowchart TD
 
 ### LocalFunctionStatement `EvaluateInterlockRule` · L30–33
 
-[Drilling.Common/InterLock/CInterLockManager.cs:30–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L30-L33)
+[Drilling.Common/InterLock/CInterLockManager.cs:30–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L30-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK EvaluateInterlockRule(Drilling.Common.InterLock.ST_INTERLOCK_RULE) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -265,14 +265,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectInterlockItem` · L36–42
 
-[Drilling.Common/InterLock/CInterLockManager.cs:36–42](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L36-L42)
+[Drilling.Common/InterLock/CInterLockManager.cs:36–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L36-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.ST_INTERLOCK_ITEM SelectInterlockItem(Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -300,14 +300,14 @@ flowchart TD
 
 ### LocalFunctionStatement `IsAlarmOn` · L45–48
 
-[Drilling.Common/InterLock/CInterLockManager.cs:45–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L45-L48)
+[Drilling.Common/InterLock/CInterLockManager.cs:45–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L45-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool IsAlarmOn(Drilling.Common.Motion.ST_MOTOR_AXIS_STATUS) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -327,14 +327,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L59–62
 
-[Drilling.Common/InterLock/CInterLockManager.cs:59–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L59-L62)
+[Drilling.Common/InterLock/CInterLockManager.cs:59–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L59-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesItem(Drilling.Common.InterLock.ST_INTERLOCK_ITEM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -354,14 +354,14 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateRule` · L71–86
 
-[Drilling.Common/InterLock/CInterLockManager.cs:71–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L71-L86)
+[Drilling.Common/InterLock/CInterLockManager.cs:71–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L71-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK Drilling.Common.InterLock.CInterLockManager.EvaluateRule(Drilling.Common.InterLock.ST_INTERLOCK_RULE, Drilling.Common.Managers.ST_DEVICE_STATUS) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -374,7 +374,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L32-L32) | EvaluateRule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L32-L32) | EvaluateRule | False |
 
 호출하는 대상과 해석 범위:
 
@@ -420,14 +420,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L73–76
 
-[Drilling.Common/InterLock/CInterLockManager.cs:73–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L73-L76)
+[Drilling.Common/InterLock/CInterLockManager.cs:73–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L73-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesItem(Drilling.Common.Motion.ST_IO_STATUS) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -456,14 +456,14 @@ flowchart TD
 
 ### MethodDeclaration `IsTargetOk` · L88–101
 
-[Drilling.Common/InterLock/CInterLockManager.cs:88–101](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L88-L101)
+[Drilling.Common/InterLock/CInterLockManager.cs:88–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L88-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.InterLock.CInterLockManager.IsTargetOk(System.Collections.Generic.IEnumerable<Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK>, Drilling.Common.InterLock.EN_INTERLOCK_TARGET) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -476,9 +476,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L65-L65) | IsTargetOk | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L66-L66) | IsTargetOk | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L67-L67) | IsTargetOk | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L65-L65) | IsTargetOk | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L66-L66) | IsTargetOk | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L67-L67) | IsTargetOk | False |
 
 호출하는 대상과 해석 범위:
 
@@ -499,14 +499,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L90–93
 
-[Drilling.Common/InterLock/CInterLockManager.cs:90–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L90-L93)
+[Drilling.Common/InterLock/CInterLockManager.cs:90–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L90-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -533,14 +533,14 @@ flowchart TD
 
 ### LocalFunctionStatement `IsIsOk` · L95–98
 
-[Drilling.Common/InterLock/CInterLockManager.cs:95–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L95-L98)
+[Drilling.Common/InterLock/CInterLockManager.cs:95–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L95-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool IsIsOk(Drilling.Common.InterLock.CInterLockManager.ST_INTERLOCK_CHECK) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -560,14 +560,14 @@ flowchart TD
 
 ### MethodDeclaration `Rule` · L103–106
 
-[Drilling.Common/InterLock/CInterLockManager.cs:103–106](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L103-L106)
+[Drilling.Common/InterLock/CInterLockManager.cs:103–106](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L103-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.ST_INTERLOCK_RULE Drilling.Common.InterLock.CInterLockManager.Rule(string, string, bool, string, string, Drilling.Common.InterLock.EN_INTERLOCK_LEVEL, Drilling.Common.InterLock.EN_INTERLOCK_TARGET) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.InterLock.ST_INTERLOCK_RULE |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -585,17 +585,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L16-L16) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L17-L17) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L18-L18) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L19-L19) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L20-L20) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L21-L21) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L22-L22) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L23-L23) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L24-L24) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L25-L25) | Rule | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L26-L26) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L16-L16) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L17-L17) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L18-L18) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L19-L19) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L20-L20) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L21-L21) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L22-L22) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L23-L23) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L24-L24) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L25-L25) | Rule | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L26-L26) | Rule | False |
 
 호출하는 대상과 해석 범위:
 
@@ -614,14 +614,14 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateHeadUse` · L110–121
 
-[Drilling.Common/InterLock/CInterLockManager.cs:110–121](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L110-L121)
+[Drilling.Common/InterLock/CInterLockManager.cs:110–121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L110-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateHeadUse(System.Collections.Generic.IReadOnlyDictionary<string, string>?) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -633,8 +633,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L272-L272) | CInterLockManager.EvaluateHeadUse | False |
-| [Drilling.Common/Station/CStationProcess.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L1388-L1388) | CInterLockManager.EvaluateHeadUse | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L272-L272) | CInterLockManager.EvaluateHeadUse | False |
+| [Drilling.Common/Station/CStationProcess.cs:1388–1388](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L1388-L1388) | CInterLockManager.EvaluateHeadUse | False |
 
 호출하는 대상과 해석 범위:
 
@@ -683,14 +683,14 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateDoeZ` · L124–166
 
-[Drilling.Common/InterLock/CInterLockManager.cs:124–166](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L124-L166)
+[Drilling.Common/InterLock/CInterLockManager.cs:124–166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L124-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateDoeZ(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Func<Drilling.Common.Automation.ST_SCANNER_AXIS_SETTING, Drilling.Common.Automation.ST_AUTOMATION_STATUS_SNAPSHOT<Drilling.Common.Automation.ST_AUTOMATION_AXIS_STATUS>>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -703,7 +703,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L1377-L1377) | CInterLockManager.EvaluateDoeZ | False |
+| [Drilling.Common/Station/CStationProcess.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L1377-L1377) | CInterLockManager.EvaluateDoeZ | False |
 
 호출하는 대상과 해석 범위:
 
@@ -802,14 +802,14 @@ flowchart TD
 
 ### LocalFunctionStatement `Add` · L132–132
 
-[Drilling.Common/InterLock/CInterLockManager.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L132-L132)
+[Drilling.Common/InterLock/CInterLockManager.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L132-L132)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Add(bool, string, string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -823,11 +823,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L135-L135) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L141-L141) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L147-L147) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L156-L156) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L162-L162) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L135-L135) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L141-L141) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L147-L147) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L156-L156) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L162-L162) | Add | False |
 
 호출하는 대상과 해석 범위:
 
@@ -851,14 +851,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoeZNumber` · L168–172
 
-[Drilling.Common/InterLock/CInterLockManager.cs:168–172](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L168-L172)
+[Drilling.Common/InterLock/CInterLockManager.cs:168–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L168-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.InterLock.CInterLockManager.ReadDoeZNumber(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, out double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -872,8 +872,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L139-L139) | ReadDoeZNumber | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L145-L145) | ReadDoeZNumber | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L139-L139) | ReadDoeZNumber | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L145-L145) | ReadDoeZNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -897,14 +897,14 @@ flowchart TD
 
 ### FieldDeclaration `OpticPositionTolerance` · L176–176
 
-[Drilling.Common/InterLock/CInterLockManager.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L176-L176)
+[Drilling.Common/InterLock/CInterLockManager.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L176-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.InterLock.CInterLockManager.OpticPositionTolerance |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -918,14 +918,14 @@ flowchart TD
 
 ### MethodDeclaration `EvaluateOptics` · L177–241
 
-[Drilling.Common/InterLock/CInterLockManager.cs:177–241](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L177-L241)
+[Drilling.Common/InterLock/CInterLockManager.cs:177–241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L177-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> Drilling.Common.InterLock.CInterLockManager.EvaluateOptics(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_INTERFACE_DATA>, System.Func<int, Drilling.Common.Interface.ST_SHARED_DEVICE_SNAPSHOT<Drilling.Common.Interface.ST_LASER_STATUS>>, System.Func<int, Drilling.Common.Interface.ST_SHARED_DEVICE_SNAPSHOT<Drilling.Common.Interface.ST_BET_STATUS>>, System.Func<int, Drilling.Common.Interface.ST_ATTENUATOR_STATUS_SNAPSHOT>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.InterLock.ST_INTERLOCK_ITEM> |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -941,7 +941,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L1377-L1377) | CInterLockManager.EvaluateOptics | False |
+| [Drilling.Common/Station/CStationProcess.cs:1377–1377](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L1377-L1377) | CInterLockManager.EvaluateOptics | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1092,14 +1092,14 @@ flowchart TD
 
 ### LocalFunctionStatement `Add` · L191–191
 
-[Drilling.Common/InterLock/CInterLockManager.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L191-L191)
+[Drilling.Common/InterLock/CInterLockManager.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Add(string, bool, string, string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -1114,13 +1114,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L198-L198) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L199-L199) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L200-L200) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L206-L206) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:212–217](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L212-L217) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L224-L224) | Add | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:230–235](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L230-L235) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L198-L198) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L199-L199) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L200-L200) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L206-L206) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:212–217](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L212-L217) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:224–224](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L224-L224) | Add | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:230–235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L230-L235) | Add | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1144,14 +1144,14 @@ flowchart TD
 
 ### LocalFunctionStatement `Registered` · L192–192
 
-[Drilling.Common/InterLock/CInterLockManager.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L192-L192)
+[Drilling.Common/InterLock/CInterLockManager.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L192-L192)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Registered(Drilling.Common.Interface.EN_EQP_MODULE) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -1163,9 +1163,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L193-L193) | Registered | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L203-L203) | Registered | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L221-L221) | Registered | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L193-L193) | Registered | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L203-L203) | Registered | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L221-L221) | Registered | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1183,14 +1183,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadOpticNumber` · L243–247
 
-[Drilling.Common/InterLock/CInterLockManager.cs:243–247](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L243-L247)
+[Drilling.Common/InterLock/CInterLockManager.cs:243–247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L243-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.InterLock.CInterLockManager.ReadOpticNumber(System.Collections.Generic.IReadOnlyDictionary<string, string>, string, out double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -1204,9 +1204,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L205-L205) | ReadOpticNumber | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L205-L205) | ReadOpticNumber | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L223-L223) | ReadOpticNumber | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L205-L205) | ReadOpticNumber | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L205-L205) | ReadOpticNumber | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L223-L223) | ReadOpticNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1230,14 +1230,14 @@ flowchart TD
 
 ### MethodDeclaration `NearOpticPosition` · L249–249
 
-[Drilling.Common/InterLock/CInterLockManager.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L249-L249)
+[Drilling.Common/InterLock/CInterLockManager.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L249-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.InterLock.CInterLockManager.NearOpticPosition(double, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.CInterLockManager |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:367:ClassDeclaration |
 
 입력 계약:
 
@@ -1250,9 +1250,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/InterLock/CInterLockManager.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L211-L211) | NearOpticPosition | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L211-L211) | NearOpticPosition | False |
-| [Drilling.Common/InterLock/CInterLockManager.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L229-L229) | NearOpticPosition | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L211-L211) | NearOpticPosition | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L211-L211) | NearOpticPosition | False |
+| [Drilling.Common/InterLock/CInterLockManager.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L229-L229) | NearOpticPosition | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1272,14 +1272,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `None` · L256–256
 
-[Drilling.Common/InterLock/CInterLockManager.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L256-L256)
+[Drilling.Common/InterLock/CInterLockManager.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET.None |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16164:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1287,14 +1287,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `AutoRun` · L257–257
 
-[Drilling.Common/InterLock/CInterLockManager.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L257-L257)
+[Drilling.Common/InterLock/CInterLockManager.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L257-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET.AutoRun |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16164:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1302,14 +1302,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ManualMove` · L258–258
 
-[Drilling.Common/InterLock/CInterLockManager.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L258-L258)
+[Drilling.Common/InterLock/CInterLockManager.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET.ManualMove |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16164:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1317,14 +1317,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `LaserOn` · L259–259
 
-[Drilling.Common/InterLock/CInterLockManager.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L259-L259)
+[Drilling.Common/InterLock/CInterLockManager.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET.LaserOn |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_TARGET |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16164:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1332,14 +1332,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ok` · L264–264
 
-[Drilling.Common/InterLock/CInterLockManager.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L264-L264)
+[Drilling.Common/InterLock/CInterLockManager.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L264-L264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_LEVEL.Ok |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_LEVEL |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_LEVEL |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16317:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1347,14 +1347,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Warn` · L265–265
 
-[Drilling.Common/InterLock/CInterLockManager.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L265-L265)
+[Drilling.Common/InterLock/CInterLockManager.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L265-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_LEVEL.Warn |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_LEVEL |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_LEVEL |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16317:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1362,14 +1362,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Error` · L266–266
 
-[Drilling.Common/InterLock/CInterLockManager.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L266-L266)
+[Drilling.Common/InterLock/CInterLockManager.cs:266–266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L266-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.InterLock.EN_INTERLOCK_LEVEL.Error |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.InterLock.EN_INTERLOCK_LEVEL |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.EN_INTERLOCK_LEVEL |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16317:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1377,14 +1377,14 @@ flowchart TD
 
 ### PropertyDeclaration `Group` · L271–271
 
-[Drilling.Common/InterLock/CInterLockManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L271-L271)
+[Drilling.Common/InterLock/CInterLockManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L271-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.InterLock.ST_INTERLOCK_ITEM.Group |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1392,14 +1392,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Group` · L271–271
 
-[Drilling.Common/InterLock/CInterLockManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L271-L271)
+[Drilling.Common/InterLock/CInterLockManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L271-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.InterLock.ST_INTERLOCK_ITEM.Group.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1407,14 +1407,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Group` · L271–271
 
-[Drilling.Common/InterLock/CInterLockManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L271-L271)
+[Drilling.Common/InterLock/CInterLockManager.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L271-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.InterLock.ST_INTERLOCK_ITEM.Group.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 입력 계약:
 
@@ -1428,14 +1428,14 @@ flowchart TD
 
 ### PropertyDeclaration `BlocksAutoRun` · L272–272
 
-[Drilling.Common/InterLock/CInterLockManager.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L272-L272)
+[Drilling.Common/InterLock/CInterLockManager.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.InterLock.ST_INTERLOCK_ITEM.BlocksAutoRun |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1443,14 +1443,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_BlocksAutoRun` · L272–272
 
-[Drilling.Common/InterLock/CInterLockManager.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L272-L272)
+[Drilling.Common/InterLock/CInterLockManager.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.InterLock.ST_INTERLOCK_ITEM.BlocksAutoRun.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1458,14 +1458,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_BlocksAutoRun` · L272–272
 
-[Drilling.Common/InterLock/CInterLockManager.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L272-L272)
+[Drilling.Common/InterLock/CInterLockManager.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L272-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.InterLock.ST_INTERLOCK_ITEM.BlocksAutoRun.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 입력 계약:
 
@@ -1479,14 +1479,14 @@ flowchart TD
 
 ### PropertyDeclaration `HeadNo` · L273–273
 
-[Drilling.Common/InterLock/CInterLockManager.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L273-L273)
+[Drilling.Common/InterLock/CInterLockManager.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L273-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int? Drilling.Common.InterLock.ST_INTERLOCK_ITEM.HeadNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int? |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1494,14 +1494,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HeadNo` · L273–273
 
-[Drilling.Common/InterLock/CInterLockManager.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L273-L273)
+[Drilling.Common/InterLock/CInterLockManager.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L273-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int? Drilling.Common.InterLock.ST_INTERLOCK_ITEM.HeadNo.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int? |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1509,14 +1509,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_HeadNo` · L273–273
 
-[Drilling.Common/InterLock/CInterLockManager.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/InterLock/CInterLockManager.cs#L273-L273)
+[Drilling.Common/InterLock/CInterLockManager.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/InterLock/CInterLockManager.cs#L273-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.InterLock.ST_INTERLOCK_ITEM.HeadNo.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.InterLock.ST_INTERLOCK_ITEM |
+| 소속 타입 | source:Drilling.Common/InterLock/CInterLockManager.cs:16412:RecordDeclaration |
 
 입력 계약:
 

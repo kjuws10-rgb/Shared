@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CValueInputDialog.xaml
-Commit: 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CValueInputDialog"
@@ -132,84 +132,104 @@ L000064 |                        FontSize="18" ⟦EOL⟧
 // 해설 L65: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" />
 L000065 |                        FontWeight="SemiBold" /> ⟦EOL⟧
 L000066 |  ⟦EOL⟧
-// 해설 L67: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="ValueTextBox"
-L000067 |             <TextBox x:Name="ValueTextBox" ⟦EOL⟧
-// 해설 L68: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="1"
-L000068 |                      Grid.Row="1" ⟦EOL⟧
-// 해설 L69: XAML UI 구조·속성·리소스 선언입니다: Height="52"
-L000069 |                      Height="52" ⟦EOL⟧
-// 해설 L70: XAML UI 구조·속성·리소스 선언입니다: Margin="0,12,0,8"
-L000070 |                      Margin="0,12,0,8" ⟦EOL⟧
-// 해설 L71: XAML UI 구조·속성·리소스 선언입니다: Padding="12,8"
-L000071 |                      Padding="12,8" ⟦EOL⟧
-// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: FontSize="21"
-L000072 |                      FontSize="21" ⟦EOL⟧
-// 해설 L73: XAML UI 구조·속성·리소스 선언입니다: IsReadOnly="False"
-L000073 |                      IsReadOnly="False" ⟦EOL⟧
-// 해설 L74: XAML UI 구조·속성·리소스 선언입니다: PreviewTextInput="ValueTextBoxPreviewTextInput"
-L000074 |                      PreviewTextInput="ValueTextBoxPreviewTextInput" ⟦EOL⟧
-// 해설 L75: XAML UI 구조·속성·리소스 선언입니다: VerticalContentAlignment="Center" />
-L000075 |                      VerticalContentAlignment="Center" /> ⟦EOL⟧
-L000076 |  ⟦EOL⟧
-// 해설 L77: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="RangeText"
-L000077 |             <TextBlock x:Name="RangeText" ⟦EOL⟧
-// 해설 L78: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="2"
-L000078 |                        Grid.Row="2" ⟦EOL⟧
-// 해설 L79: XAML UI 구조·속성·리소스 선언입니다: Margin="2,0,0,10"
-L000079 |                        Margin="2,0,0,10" ⟦EOL⟧
-// 해설 L80: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" />
-L000080 |                        Foreground="{DynamicResource TextSecondaryBrush}" /> ⟦EOL⟧
-L000081 |  ⟦EOL⟧
-// 해설 L82: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid x:Name="KeyGrid"
-L000082 |             <UniformGrid x:Name="KeyGrid" ⟦EOL⟧
-// 해설 L83: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="3"
-L000083 |                          Grid.Row="3" ⟦EOL⟧
-// 해설 L84: XAML UI 구조·속성·리소스 선언입니다: Columns="10" />
-L000084 |                          Columns="10" /> ⟦EOL⟧
-L000085 |  ⟦EOL⟧
-// 해설 L86: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="4" Margin="0,14,0,0">
-L000086 |             <Grid Grid.Row="4" Margin="0,14,0,0"> ⟦EOL⟧
-// 해설 L87: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
-L000087 |                 <Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L88: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000088 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L89: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000089 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L90: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000090 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L91: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000091 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L92: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
-L000092 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
-// 해설 L93: XAML 요소 범위를 닫습니다.
-L000093 |                 </Grid.ColumnDefinitions> ⟦EOL⟧
-// 해설 L94: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="0" Content="SPACE" Click="SpaceClick" Style="{StaticResource KeyButton}" />
-L000094 |                 <Button Grid.Column="0" Content="SPACE" Click="SpaceClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
-// 해설 L95: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="1" Content="BACK" Click="BackClick" Style="{StaticResource KeyButton}" />
-L000095 |                 <Button Grid.Column="1" Content="BACK" Click="BackClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
-// 해설 L96: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="2" Content="CLEAR" Click="ClearClick" Style="{StaticResource KeyButton}" />
-L000096 |                 <Button Grid.Column="2" Content="CLEAR" Click="ClearClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
-// 해설 L97: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="3" Content="CANCEL" Click="CancelClick" Style="{StaticResource KeyButton}" />
-L000097 |                 <Button Grid.Column="3" Content="CANCEL" Click="CancelClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
-// 해설 L98: XAML UI 구조·속성·리소스 선언입니다: <Button Grid.Column="4"
-L000098 |                 <Button Grid.Column="4" ⟦EOL⟧
-// 해설 L99: XAML UI 구조·속성·리소스 선언입니다: Content="OK"
-L000099 |                         Content="OK" ⟦EOL⟧
-// 해설 L100: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Click="OkClick"
-L000100 |                         Click="OkClick" ⟦EOL⟧
-// 해설 L101: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource KeyButton}"
-L000101 |                         Style="{StaticResource KeyButton}" ⟦EOL⟧
-// 해설 L102: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSuccessBrush}"
-L000102 |                         Background="{DynamicResource ButtonSuccessBrush}" ⟦EOL⟧
-// 해설 L103: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}"
-L000103 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" ⟦EOL⟧
-// 해설 L104: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource StatusReadyBrush}" />
-L000104 |                         BorderBrush="{DynamicResource StatusReadyBrush}" /> ⟦EOL⟧
-// 해설 L105: XAML 요소 범위를 닫습니다.
-L000105 |             </Grid> ⟦EOL⟧
-// 해설 L106: XAML 요소 범위를 닫습니다.
-L000106 |         </Grid> ⟦EOL⟧
-// 해설 L107: XAML 요소 범위를 닫습니다.
-L000107 |     </Border> ⟦EOL⟧
-// 해설 L108: XAML 요소 범위를 닫습니다.
-L000108 | </Window> ⟦EOL⟧
+// 해설 L67: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1">
+L000067 |             <Grid Grid.Row="1"> ⟦EOL⟧
+// 해설 L68: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000068 |                 <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L69: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000069 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L70: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition x:Name="SecondInputColumn" Width="0" />
+L000070 |                     <ColumnDefinition x:Name="SecondInputColumn" Width="0" /> ⟦EOL⟧
+// 해설 L71: XAML 요소 범위를 닫습니다.
+L000071 |                 </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L72: XAML UI 구조·속성·리소스 선언입니다: <StackPanel x:Name="FirstInputPanel">
+L000072 |                 <StackPanel x:Name="FirstInputPanel"> ⟦EOL⟧
+// 해설 L73: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Label x:Name="XLabel" Content="X (mm)" Target="{Binding ElementName=ValueTextBox}"
+L000073 |                     <Label x:Name="XLabel" Content="X (mm)" Target="{Binding ElementName=ValueTextBox}" ⟦EOL⟧
+// 해설 L74: XAML UI 구조·속성·리소스 선언입니다: Margin="0,8,0,0" Padding="0" Visibility="Collapsed" />
+L000074 |                            Margin="0,8,0,0" Padding="0" Visibility="Collapsed" /> ⟦EOL⟧
+// 해설 L75: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="ValueTextBox" Height="52" Margin="0,12,0,8" Padding="12,8"
+L000075 |                     <TextBox x:Name="ValueTextBox" Height="52" Margin="0,12,0,8" Padding="12,8" ⟦EOL⟧
+// 해설 L76: XAML UI 구조·속성·리소스 선언입니다: FontSize="21" VerticalContentAlignment="Center"
+L000076 |                              FontSize="21" VerticalContentAlignment="Center" ⟦EOL⟧
+// 해설 L77: XAML UI 구조·속성·리소스 선언입니다: PreviewTextInput="ValueTextBoxPreviewTextInput" />
+L000077 |                              PreviewTextInput="ValueTextBoxPreviewTextInput" /> ⟦EOL⟧
+// 해설 L78: XAML 요소 범위를 닫습니다.
+L000078 |                 </StackPanel> ⟦EOL⟧
+// 해설 L79: XAML UI 구조·속성·리소스 선언입니다: <StackPanel x:Name="SecondInputPanel" Grid.Column="1" Margin="6,0,0,0" Visibility="Collapsed">
+L000079 |                 <StackPanel x:Name="SecondInputPanel" Grid.Column="1" Margin="6,0,0,0" Visibility="Collapsed"> ⟦EOL⟧
+// 해설 L80: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Label Content="Y (mm)" Target="{Binding ElementName=YValueTextBox}" Margin="0,8,0,0" Padding="0" />
+L000080 |                     <Label Content="Y (mm)" Target="{Binding ElementName=YValueTextBox}" Margin="0,8,0,0" Padding="0" /> ⟦EOL⟧
+// 해설 L81: XAML UI 구조·속성·리소스 선언입니다: <TextBox x:Name="YValueTextBox" Height="52" Margin="0,4,0,8" Padding="12,8"
+L000081 |                     <TextBox x:Name="YValueTextBox" Height="52" Margin="0,4,0,8" Padding="12,8" ⟦EOL⟧
+// 해설 L82: XAML UI 구조·속성·리소스 선언입니다: FontSize="21" VerticalContentAlignment="Center"
+L000082 |                              FontSize="21" VerticalContentAlignment="Center" ⟦EOL⟧
+// 해설 L83: XAML UI 구조·속성·리소스 선언입니다: PreviewTextInput="ValueTextBoxPreviewTextInput" />
+L000083 |                              PreviewTextInput="ValueTextBoxPreviewTextInput" /> ⟦EOL⟧
+// 해설 L84: XAML 요소 범위를 닫습니다.
+L000084 |                 </StackPanel> ⟦EOL⟧
+// 해설 L85: XAML 요소 범위를 닫습니다.
+L000085 |             </Grid> ⟦EOL⟧
+L000086 |  ⟦EOL⟧
+// 해설 L87: XAML UI 구조·속성·리소스 선언입니다: <TextBlock x:Name="RangeText"
+L000087 |             <TextBlock x:Name="RangeText" ⟦EOL⟧
+// 해설 L88: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="2"
+L000088 |                        Grid.Row="2" ⟦EOL⟧
+// 해설 L89: XAML UI 구조·속성·리소스 선언입니다: Margin="2,0,0,10"
+L000089 |                        Margin="2,0,0,10" ⟦EOL⟧
+// 해설 L90: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" />
+L000090 |                        Foreground="{DynamicResource TextSecondaryBrush}" /> ⟦EOL⟧
+L000091 |  ⟦EOL⟧
+// 해설 L92: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid x:Name="KeyGrid"
+L000092 |             <UniformGrid x:Name="KeyGrid" ⟦EOL⟧
+// 해설 L93: XAML UI 구조·속성·리소스 선언입니다: Grid.Row="3"
+L000093 |                          Grid.Row="3" ⟦EOL⟧
+// 해설 L94: XAML UI 구조·속성·리소스 선언입니다: Columns="10" />
+L000094 |                          Columns="10" /> ⟦EOL⟧
+L000095 |  ⟦EOL⟧
+// 해설 L96: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="4" Margin="0,14,0,0">
+L000096 |             <Grid Grid.Row="4" Margin="0,14,0,0"> ⟦EOL⟧
+// 해설 L97: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000097 |                 <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L98: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000098 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L99: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000099 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L100: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000100 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L101: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000101 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L102: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000102 |                     <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L103: XAML 요소 범위를 닫습니다.
+L000103 |                 </Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L104: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="0" Content="SPACE" Click="SpaceClick" Style="{StaticResource KeyButton}" />
+L000104 |                 <Button Grid.Column="0" Content="SPACE" Click="SpaceClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
+// 해설 L105: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="1" Content="BACK" Click="BackClick" Style="{StaticResource KeyButton}" />
+L000105 |                 <Button Grid.Column="1" Content="BACK" Click="BackClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
+// 해설 L106: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="2" Content="CLEAR" Click="ClearClick" Style="{StaticResource KeyButton}" />
+L000106 |                 <Button Grid.Column="2" Content="CLEAR" Click="ClearClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
+// 해설 L107: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: <Button Grid.Column="3" Content="CANCEL" Click="CancelClick" Style="{StaticResource KeyButton}" />
+L000107 |                 <Button Grid.Column="3" Content="CANCEL" Click="CancelClick" Style="{StaticResource KeyButton}" /> ⟦EOL⟧
+// 해설 L108: XAML UI 구조·속성·리소스 선언입니다: <Button Grid.Column="4"
+L000108 |                 <Button Grid.Column="4" ⟦EOL⟧
+// 해설 L109: XAML UI 구조·속성·리소스 선언입니다: Content="OK"
+L000109 |                         Content="OK" ⟦EOL⟧
+// 해설 L110: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Click="OkClick"
+L000110 |                         Click="OkClick" ⟦EOL⟧
+// 해설 L111: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource KeyButton}"
+L000111 |                         Style="{StaticResource KeyButton}" ⟦EOL⟧
+// 해설 L112: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSuccessBrush}"
+L000112 |                         Background="{DynamicResource ButtonSuccessBrush}" ⟦EOL⟧
+// 해설 L113: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}"
+L000113 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" ⟦EOL⟧
+// 해설 L114: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource StatusReadyBrush}" />
+L000114 |                         BorderBrush="{DynamicResource StatusReadyBrush}" /> ⟦EOL⟧
+// 해설 L115: XAML 요소 범위를 닫습니다.
+L000115 |             </Grid> ⟦EOL⟧
+// 해설 L116: XAML 요소 범위를 닫습니다.
+L000116 |         </Grid> ⟦EOL⟧
+// 해설 L117: XAML 요소 범위를 닫습니다.
+L000117 |     </Border> ⟦EOL⟧
+// 해설 L118: XAML 요소 범위를 닫습니다.
+L000118 | </Window> ⟦EOL⟧

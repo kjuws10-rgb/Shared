@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Views/CCorrectionView.xaml
-Commit: 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <UserControl x:Class="Drilling.UI.Views.CCorrectionView"
@@ -121,8 +121,8 @@ L000059 |         </DataTemplate> ⟦EOL⟧
 L000060 |  ⟦EOL⟧
 // 해설 L61: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="CorrectionTabButton" TargetType="Button">
 L000061 |         <Style x:Key="CorrectionTabButton" TargetType="Button"> ⟦EOL⟧
-// 해설 L62: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="44" />
-L000062 |             <Setter Property="Height" Value="44" /> ⟦EOL⟧
+// 해설 L62: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Height" Value="34" />
+L000062 |             <Setter Property="Height" Value="34" /> ⟦EOL⟧
 // 해설 L63: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Margin" Value="0,0,6,0" />
 L000063 |             <Setter Property="Margin" Value="0,0,6,0" /> ⟦EOL⟧
 // 해설 L64: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="12,0" />
@@ -261,10 +261,10 @@ L000131 |  ⟦EOL⟧
 L000132 |     <Grid Visibility="{Binding CurrentScreen.IsCorrectionLayout, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
 // 해설 L133: XAML UI 구조·속성·리소스 선언입니다: <Grid.RowDefinitions>
 L000133 |         <Grid.RowDefinitions> ⟦EOL⟧
-// 해설 L134: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="64" />
-L000134 |             <RowDefinition Height="64" /> ⟦EOL⟧
-// 해설 L135: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="50" />
-L000135 |             <RowDefinition Height="50" /> ⟦EOL⟧
+// 해설 L134: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="0" />
+L000134 |             <RowDefinition Height="0" /> ⟦EOL⟧
+// 해설 L135: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="40" />
+L000135 |             <RowDefinition Height="40" /> ⟦EOL⟧
 // 해설 L136: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="78" />
 L000136 |             <RowDefinition Height="78" /> ⟦EOL⟧
 // 해설 L137: XAML UI 구조·속성·리소스 선언입니다: <RowDefinition Height="*" />
@@ -274,247 +274,248 @@ L000138 |             <RowDefinition Height="0" /> ⟦EOL⟧
 // 해설 L139: XAML 요소 범위를 닫습니다.
 L000139 |         </Grid.RowDefinitions> ⟦EOL⟧
 L000140 |  ⟦EOL⟧
-// 해설 L141: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="0">
-L000141 |         <Grid Grid.Row="0"> ⟦EOL⟧
-// 해설 L142: XAML UI 구조·속성·리소스 선언입니다: <StackPanel VerticalAlignment="Top">
-L000142 |             <StackPanel VerticalAlignment="Top"> ⟦EOL⟧
-// 해설 L143: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding CurrentScreen.Correction.Title}"
-L000143 |                 <TextBlock Text="{Binding CurrentScreen.Correction.Title}" ⟦EOL⟧
-// 해설 L144: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextPrimaryBrush}"
-L000144 |                            Foreground="{DynamicResource TextPrimaryBrush}" ⟦EOL⟧
-// 해설 L145: XAML UI 구조·속성·리소스 선언입니다: FontSize="31"
-L000145 |                            FontSize="31" ⟦EOL⟧
-// 해설 L146: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold" />
-L000146 |                            FontWeight="SemiBold" /> ⟦EOL⟧
-// 해설 L147: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding CurrentScreen.Correction.Subtitle}"
-L000147 |                 <TextBlock Text="{Binding CurrentScreen.Correction.Subtitle}" ⟦EOL⟧
-// 해설 L148: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}"
-L000148 |                            Foreground="{DynamicResource TextSecondaryBrush}" ⟦EOL⟧
-// 해설 L149: XAML UI 구조·속성·리소스 선언입니다: FontSize="15" />
-L000149 |                            FontSize="15" /> ⟦EOL⟧
-// 해설 L150: XAML 요소 범위를 닫습니다.
-L000150 |             </StackPanel> ⟦EOL⟧
-L000151 |  ⟦EOL⟧
-// 해설 L152: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Orientation="Horizontal"
-L000152 |             <StackPanel Orientation="Horizontal" ⟦EOL⟧
-// 해설 L153: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Right"
-L000153 |                         HorizontalAlignment="Right" ⟦EOL⟧
-// 해설 L154: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}}"
-L000154 |                         Visibility="{Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}}" ⟦EOL⟧
-// 해설 L155: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center">
-L000155 |                         VerticalAlignment="Center"> ⟦EOL⟧
-// 해설 L156: XAML UI 구조·속성·리소스 선언입니다: <Button Content="LOAD"
-L000156 |                 <Button Content="LOAD" ⟦EOL⟧
-// 해설 L157: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
-L000157 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
-// 해설 L158: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="LOAD"
-L000158 |                         CommandParameter="LOAD" ⟦EOL⟧
-// 해설 L159: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
-L000159 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
-// 해설 L160: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSecondaryBrush}"
-L000160 |                         Background="{DynamicResource ButtonSecondaryBrush}" ⟦EOL⟧
-// 해설 L161: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}"
-L000161 |                         BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}" ⟦EOL⟧
-// 해설 L162: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" />
-L000162 |                         Foreground="{DynamicResource TextSecondaryBrush}" /> ⟦EOL⟧
-// 해설 L163: XAML UI 구조·속성·리소스 선언입니다: <Button Content="CALCULATE"
-L000163 |                 <Button Content="CALCULATE" ⟦EOL⟧
-// 해설 L164: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
-L000164 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
-// 해설 L165: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="CALCULATE"
-L000165 |                         CommandParameter="CALCULATE" ⟦EOL⟧
-// 해설 L166: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
-L000166 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
-// 해설 L167: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonPrimaryBrush}"
-L000167 |                         Background="{DynamicResource ButtonPrimaryBrush}" ⟦EOL⟧
-// 해설 L168: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonPrimaryBorderBrush}"
-L000168 |                         BorderBrush="{DynamicResource ButtonPrimaryBorderBrush}" ⟦EOL⟧
-// 해설 L169: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}" />
-L000169 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" /> ⟦EOL⟧
-// 해설 L170: XAML UI 구조·속성·리소스 선언입니다: <Button Content="APPLY"
-L000170 |                 <Button Content="APPLY" ⟦EOL⟧
-// 해설 L171: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
-L000171 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
-// 해설 L172: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="APPLY"
-L000172 |                         CommandParameter="APPLY" ⟦EOL⟧
-// 해설 L173: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
-L000173 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
-// 해설 L174: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSuccessBrush}"
-L000174 |                         Background="{DynamicResource ButtonSuccessBrush}" ⟦EOL⟧
-// 해설 L175: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonSuccessBorderBrush}"
-L000175 |                         BorderBrush="{DynamicResource ButtonSuccessBorderBrush}" ⟦EOL⟧
-// 해설 L176: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}" />
-L000176 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" /> ⟦EOL⟧
-// 해설 L177: XAML UI 구조·속성·리소스 선언입니다: <Button Content="SAVE"
-L000177 |                 <Button Content="SAVE" ⟦EOL⟧
-// 해설 L178: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
-L000178 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
-// 해설 L179: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="SAVE"
-L000179 |                         CommandParameter="SAVE" ⟦EOL⟧
-// 해설 L180: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
-L000180 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
-// 해설 L181: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonWarningBrush}"
-L000181 |                         Background="{DynamicResource ButtonWarningBrush}" ⟦EOL⟧
-// 해설 L182: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonWarningBorderBrush}"
-L000182 |                         BorderBrush="{DynamicResource ButtonWarningBorderBrush}" ⟦EOL⟧
-// 해설 L183: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}"
-L000183 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" ⟦EOL⟧
-// 해설 L184: XAML UI 구조·속성·리소스 선언입니다: Margin="0" />
-L000184 |                         Margin="0" /> ⟦EOL⟧
-// 해설 L185: XAML 요소 범위를 닫습니다.
-L000185 |             </StackPanel> ⟦EOL⟧
-// 해설 L186: XAML 요소 범위를 닫습니다.
-L000186 |         </Grid> ⟦EOL⟧
-L000187 |  ⟦EOL⟧
-// 해설 L188: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl Grid.Row="1"
-L000188 |         <ItemsControl Grid.Row="1" ⟦EOL⟧
-// 해설 L189: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Correction.Tabs}"
-L000189 |                       ItemsSource="{Binding CurrentScreen.Correction.Tabs}" ⟦EOL⟧
-// 해설 L190: XAML UI 구조·속성·리소스 선언입니다: Margin="0,2,0,4">
-L000190 |                       Margin="0,2,0,4"> ⟦EOL⟧
-// 해설 L191: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemsPanel>
-L000191 |             <ItemsControl.ItemsPanel> ⟦EOL⟧
-// 해설 L192: XAML UI 구조·속성·리소스 선언입니다: <ItemsPanelTemplate>
-L000192 |                 <ItemsPanelTemplate> ⟦EOL⟧
-// 해설 L193: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Rows="1" />
-L000193 |                     <UniformGrid Rows="1" /> ⟦EOL⟧
-// 해설 L194: XAML 요소 범위를 닫습니다.
-L000194 |                 </ItemsPanelTemplate> ⟦EOL⟧
-// 해설 L195: XAML 요소 범위를 닫습니다.
-L000195 |             </ItemsControl.ItemsPanel> ⟦EOL⟧
-// 해설 L196: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemTemplate>
-L000196 |             <ItemsControl.ItemTemplate> ⟦EOL⟧
-// 해설 L197: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
-L000197 |                 <DataTemplate> ⟦EOL⟧
-// 해설 L198: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="{Binding Name}"
-L000198 |                     <Button Content="{Binding Name}" ⟦EOL⟧
-// 해설 L199: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
-L000199 |                             menu:CButtonCommandBehavior.Command="{Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" ⟦EOL⟧
-// 해설 L200: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: CommandParameter="{Binding Name}">
-L000200 |                             CommandParameter="{Binding Name}"> ⟦EOL⟧
-// 해설 L201: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
-L000201 |                         <Button.Style> ⟦EOL⟧
-// 해설 L202: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource CorrectionTabButton}">
-L000202 |                             <Style TargetType="Button" BasedOn="{StaticResource CorrectionTabButton}"> ⟦EOL⟧
-// 해설 L203: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
-L000203 |                                 <Style.Triggers> ⟦EOL⟧
-// 해설 L204: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsSelected}" Value="True">
-L000204 |                                     <DataTrigger Binding="{Binding IsSelected}" Value="True"> ⟦EOL⟧
-// 해설 L205: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
-L000205 |                                         <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L206: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
-L000206 |                                         <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
-// 해설 L207: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
-L000207 |                                         <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L141: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="1">
+L000141 |         <Grid Grid.Row="1"> ⟦EOL⟧
+// 해설 L142: XAML UI 구조·속성·리소스 선언입니다: <Grid.ColumnDefinitions>
+L000142 |             <Grid.ColumnDefinitions> ⟦EOL⟧
+// 해설 L143: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="*" />
+L000143 |                 <ColumnDefinition Width="*" /> ⟦EOL⟧
+// 해설 L144: XAML UI 구조·속성·리소스 선언입니다: <ColumnDefinition Width="Auto" />
+L000144 |                 <ColumnDefinition Width="Auto" /> ⟦EOL⟧
+// 해설 L145: XAML 요소 범위를 닫습니다.
+L000145 |             </Grid.ColumnDefinitions> ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: XAML UI 구조·속성·리소스 선언입니다: <StackPanel Grid.Column="1"
+L000147 |             <StackPanel Grid.Column="1" ⟦EOL⟧
+// 해설 L148: XAML UI 구조·속성·리소스 선언입니다: Orientation="Horizontal"
+L000148 |                         Orientation="Horizontal" ⟦EOL⟧
+// 해설 L149: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Right"
+L000149 |                         HorizontalAlignment="Right" ⟦EOL⟧
+// 해설 L150: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}}"
+L000150 |                         Visibility="{Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}}" ⟦EOL⟧
+// 해설 L151: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center">
+L000151 |                         VerticalAlignment="Center"> ⟦EOL⟧
+// 해설 L152: XAML UI 구조·속성·리소스 선언입니다: <Button Content="LOAD"
+L000152 |                 <Button Content="LOAD" ⟦EOL⟧
+// 해설 L153: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
+L000153 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
+// 해설 L154: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="LOAD"
+L000154 |                         CommandParameter="LOAD" ⟦EOL⟧
+// 해설 L155: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
+L000155 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
+// 해설 L156: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSecondaryBrush}"
+L000156 |                         Background="{DynamicResource ButtonSecondaryBrush}" ⟦EOL⟧
+// 해설 L157: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}"
+L000157 |                         BorderBrush="{DynamicResource ButtonSecondaryBorderBrush}" ⟦EOL⟧
+// 해설 L158: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource TextSecondaryBrush}" />
+L000158 |                         Foreground="{DynamicResource TextSecondaryBrush}" /> ⟦EOL⟧
+// 해설 L159: XAML UI 구조·속성·리소스 선언입니다: <Button Content="CALCULATE"
+L000159 |                 <Button Content="CALCULATE" ⟦EOL⟧
+// 해설 L160: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
+L000160 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
+// 해설 L161: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="CALCULATE"
+L000161 |                         CommandParameter="CALCULATE" ⟦EOL⟧
+// 해설 L162: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
+L000162 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
+// 해설 L163: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonPrimaryBrush}"
+L000163 |                         Background="{DynamicResource ButtonPrimaryBrush}" ⟦EOL⟧
+// 해설 L164: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonPrimaryBorderBrush}"
+L000164 |                         BorderBrush="{DynamicResource ButtonPrimaryBorderBrush}" ⟦EOL⟧
+// 해설 L165: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}" />
+L000165 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" /> ⟦EOL⟧
+// 해설 L166: XAML UI 구조·속성·리소스 선언입니다: <Button Content="APPLY"
+L000166 |                 <Button Content="APPLY" ⟦EOL⟧
+// 해설 L167: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
+L000167 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
+// 해설 L168: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="APPLY"
+L000168 |                         CommandParameter="APPLY" ⟦EOL⟧
+// 해설 L169: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
+L000169 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
+// 해설 L170: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonSuccessBrush}"
+L000170 |                         Background="{DynamicResource ButtonSuccessBrush}" ⟦EOL⟧
+// 해설 L171: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonSuccessBorderBrush}"
+L000171 |                         BorderBrush="{DynamicResource ButtonSuccessBorderBrush}" ⟦EOL⟧
+// 해설 L172: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}" />
+L000172 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" /> ⟦EOL⟧
+// 해설 L173: XAML UI 구조·속성·리소스 선언입니다: <Button Content="SAVE"
+L000173 |                 <Button Content="SAVE" ⟦EOL⟧
+// 해설 L174: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}"
+L000174 |                         menu:CButtonCommandBehavior.Command="{Binding CurrentScreen.Correction.ExecuteCommand}" ⟦EOL⟧
+// 해설 L175: XAML UI 구조·속성·리소스 선언입니다: CommandParameter="SAVE"
+L000175 |                         CommandParameter="SAVE" ⟦EOL⟧
+// 해설 L176: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource CorrectionCommandButton}"
+L000176 |                         Style="{StaticResource CorrectionCommandButton}" ⟦EOL⟧
+// 해설 L177: XAML UI 구조·속성·리소스 선언입니다: Background="{DynamicResource ButtonWarningBrush}"
+L000177 |                         Background="{DynamicResource ButtonWarningBrush}" ⟦EOL⟧
+// 해설 L178: XAML UI 구조·속성·리소스 선언입니다: BorderBrush="{DynamicResource ButtonWarningBorderBrush}"
+L000178 |                         BorderBrush="{DynamicResource ButtonWarningBorderBrush}" ⟦EOL⟧
+// 해설 L179: XAML UI 구조·속성·리소스 선언입니다: Foreground="{DynamicResource ButtonTextOnColorBrush}"
+L000179 |                         Foreground="{DynamicResource ButtonTextOnColorBrush}" ⟦EOL⟧
+// 해설 L180: XAML UI 구조·속성·리소스 선언입니다: Margin="0" />
+L000180 |                         Margin="0" /> ⟦EOL⟧
+// 해설 L181: XAML 요소 범위를 닫습니다.
+L000181 |             </StackPanel> ⟦EOL⟧
+// 해설 L182: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl Grid.Column="0"
+L000182 |             <ItemsControl Grid.Column="0" ⟦EOL⟧
+// 해설 L183: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: ItemsSource="{Binding CurrentScreen.Correction.Tabs}"
+L000183 |                       ItemsSource="{Binding CurrentScreen.Correction.Tabs}" ⟦EOL⟧
+// 해설 L184: XAML UI 구조·속성·리소스 선언입니다: Margin="0,2,0,4">
+L000184 |                       Margin="0,2,0,4"> ⟦EOL⟧
+// 해설 L185: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemsPanel>
+L000185 |             <ItemsControl.ItemsPanel> ⟦EOL⟧
+// 해설 L186: XAML UI 구조·속성·리소스 선언입니다: <ItemsPanelTemplate>
+L000186 |                 <ItemsPanelTemplate> ⟦EOL⟧
+// 해설 L187: XAML UI 구조·속성·리소스 선언입니다: <UniformGrid Rows="1" />
+L000187 |                     <UniformGrid Rows="1" /> ⟦EOL⟧
+// 해설 L188: XAML 요소 범위를 닫습니다.
+L000188 |                 </ItemsPanelTemplate> ⟦EOL⟧
+// 해설 L189: XAML 요소 범위를 닫습니다.
+L000189 |             </ItemsControl.ItemsPanel> ⟦EOL⟧
+// 해설 L190: XAML UI 구조·속성·리소스 선언입니다: <ItemsControl.ItemTemplate>
+L000190 |             <ItemsControl.ItemTemplate> ⟦EOL⟧
+// 해설 L191: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000191 |                 <DataTemplate> ⟦EOL⟧
+// 해설 L192: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Button Content="{Binding Name}"
+L000192 |                     <Button Content="{Binding Name}" ⟦EOL⟧
+// 해설 L193: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: menu:CButtonCommandBehavior.Command="{Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}}"
+L000193 |                             menu:CButtonCommandBehavior.Command="{Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}}" ⟦EOL⟧
+// 해설 L194: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: CommandParameter="{Binding Name}">
+L000194 |                             CommandParameter="{Binding Name}"> ⟦EOL⟧
+// 해설 L195: XAML UI 구조·속성·리소스 선언입니다: <Button.Style>
+L000195 |                         <Button.Style> ⟦EOL⟧
+// 해설 L196: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="Button" BasedOn="{StaticResource CorrectionTabButton}">
+L000196 |                             <Style TargetType="Button" BasedOn="{StaticResource CorrectionTabButton}"> ⟦EOL⟧
+// 해설 L197: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers>
+L000197 |                                 <Style.Triggers> ⟦EOL⟧
+// 해설 L198: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <DataTrigger Binding="{Binding IsSelected}" Value="True">
+L000198 |                                     <DataTrigger Binding="{Binding IsSelected}" Value="True"> ⟦EOL⟧
+// 해설 L199: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000199 |                                         <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L200: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
+L000200 |                                         <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
+// 해설 L201: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000201 |                                         <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+// 해설 L202: XAML 요소 범위를 닫습니다.
+L000202 |                                     </DataTrigger> ⟦EOL⟧
+// 해설 L203: XAML 요소 범위를 닫습니다.
+L000203 |                                 </Style.Triggers> ⟦EOL⟧
+// 해설 L204: XAML 요소 범위를 닫습니다.
+L000204 |                             </Style> ⟦EOL⟧
+// 해설 L205: XAML 요소 범위를 닫습니다.
+L000205 |                         </Button.Style> ⟦EOL⟧
+// 해설 L206: XAML 요소 범위를 닫습니다.
+L000206 |                     </Button> ⟦EOL⟧
+// 해설 L207: XAML 요소 범위를 닫습니다.
+L000207 |                 </DataTemplate> ⟦EOL⟧
 // 해설 L208: XAML 요소 범위를 닫습니다.
-L000208 |                                     </DataTrigger> ⟦EOL⟧
+L000208 |             </ItemsControl.ItemTemplate> ⟦EOL⟧
 // 해설 L209: XAML 요소 범위를 닫습니다.
-L000209 |                                 </Style.Triggers> ⟦EOL⟧
+L000209 |             </ItemsControl> ⟦EOL⟧
 // 해설 L210: XAML 요소 범위를 닫습니다.
-L000210 |                             </Style> ⟦EOL⟧
-// 해설 L211: XAML 요소 범위를 닫습니다.
-L000211 |                         </Button.Style> ⟦EOL⟧
-// 해설 L212: XAML 요소 범위를 닫습니다.
-L000212 |                     </Button> ⟦EOL⟧
-// 해설 L213: XAML 요소 범위를 닫습니다.
-L000213 |                 </DataTemplate> ⟦EOL⟧
-// 해설 L214: XAML 요소 범위를 닫습니다.
-L000214 |             </ItemsControl.ItemTemplate> ⟦EOL⟧
+L000210 |         </Grid> ⟦EOL⟧
+L000211 |  ⟦EOL⟧
+// 해설 L212: XAML UI 구조·속성·리소스 선언입니다: <Grid x:Name="DefaultWorkspace" Grid.Row="2" Grid.RowSpan="3" Margin="0,8,0,0"
+L000212 |         <Grid x:Name="DefaultWorkspace" Grid.Row="2" Grid.RowSpan="3" Margin="0,8,0,0" ⟦EOL⟧
+// 해설 L213: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}}">
+L000213 |               Visibility="{Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
+// 해설 L214: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <views:CDefaultOffsetView DataContext="{Binding CurrentScreen.Correction.DefaultOffset}" />
+L000214 |             <views:CDefaultOffsetView DataContext="{Binding CurrentScreen.Correction.DefaultOffset}" /> ⟦EOL⟧
 // 해설 L215: XAML 요소 범위를 닫습니다.
-L000215 |         </ItemsControl> ⟦EOL⟧
+L000215 |         </Grid> ⟦EOL⟧
 L000216 |  ⟦EOL⟧
-// 해설 L217: XAML UI 구조·속성·리소스 선언입니다: <Grid x:Name="DefaultWorkspace" Grid.Row="2" Grid.RowSpan="3" Margin="0,8,0,0"
-L000217 |         <Grid x:Name="DefaultWorkspace" Grid.Row="2" Grid.RowSpan="3" Margin="0,8,0,0" ⟦EOL⟧
-// 해설 L218: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}}">
-L000218 |               Visibility="{Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
-// 해설 L219: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <views:CDefaultOffsetView DataContext="{Binding CurrentScreen.Correction.DefaultOffset}" />
-L000219 |             <views:CDefaultOffsetView DataContext="{Binding CurrentScreen.Correction.DefaultOffset}" /> ⟦EOL⟧
-// 해설 L220: XAML 요소 범위를 닫습니다.
-L000220 |         </Grid> ⟦EOL⟧
-L000221 |  ⟦EOL⟧
-// 해설 L222: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="2" Grid.RowSpan="3"
-L000222 |         <Grid Grid.Row="2" Grid.RowSpan="3" ⟦EOL⟧
-// 해설 L223: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}}">
-L000223 |               Visibility="{Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
-// 해설 L224: XAML UI 구조·속성·리소스 선언입니다: <views:CAlignDistortionView Margin="0,8,0,0"
-L000224 |             <views:CAlignDistortionView Margin="0,8,0,0" ⟦EOL⟧
-// 해설 L225: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: DataContext="{Binding CurrentScreen.Correction.AlignDistortion}" />
-L000225 |                                         DataContext="{Binding CurrentScreen.Correction.AlignDistortion}" /> ⟦EOL⟧
-// 해설 L226: XAML 요소 범위를 닫습니다.
-L000226 |         </Grid> ⟦EOL⟧
-L000227 |  ⟦EOL⟧
-// 해설 L228: XAML UI 구조·속성·리소스 선언입니다: <TabControl x:Name="CorrectionReviewTabControl" Grid.Row="2" Grid.RowSpan="3" Margin="0,8,0,0"
-L000228 |         <TabControl x:Name="CorrectionReviewTabControl" Grid.Row="2" Grid.RowSpan="3" Margin="0,8,0,0" ⟦EOL⟧
-// 해설 L229: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: SelectionChanged="CorrectionReviewTabControl_SelectionChanged"
-L000229 |                     SelectionChanged="CorrectionReviewTabControl_SelectionChanged" ⟦EOL⟧
-// 해설 L230: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedIndex="{Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay}"
-L000230 |                     SelectedIndex="{Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay}" ⟦EOL⟧
-// 해설 L231: XAML UI 구조·속성·리소스 선언입니다: Background="Transparent" BorderThickness="0" Padding="0"
-L000231 |                     Background="Transparent" BorderThickness="0" Padding="0" ⟦EOL⟧
-// 해설 L232: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}}">
-L000232 |                     Visibility="{Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
-// 해설 L233: XAML UI 구조·속성·리소스 선언입니다: <TabControl.Resources>
-L000233 |             <TabControl.Resources> ⟦EOL⟧
-// 해설 L234: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="TabItem">
-L000234 |                 <Style TargetType="TabItem"> ⟦EOL⟧
-// 해설 L235: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="14" />
-L000235 |                     <Setter Property="FontSize" Value="14" /> ⟦EOL⟧
-// 해설 L236: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontWeight" Value="SemiBold" />
-L000236 |                     <Setter Property="FontWeight" Value="SemiBold" /> ⟦EOL⟧
-// 해설 L237: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="MinWidth" Value="120" />
-L000237 |                     <Setter Property="MinWidth" Value="120" /> ⟦EOL⟧
-// 해설 L238: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="20,8" />
-L000238 |                     <Setter Property="Padding" Value="20,8" /> ⟦EOL⟧
-// 해설 L239: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" />
-L000239 |                     <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L240: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
-L000240 |                     <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
-// 해설 L241: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
-L000241 |                     <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L242: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template">
-L000242 |                     <Setter Property="Template"> ⟦EOL⟧
-// 해설 L243: XAML UI 구조·속성·리소스 선언입니다: <Setter.Value>
-L000243 |                         <Setter.Value> ⟦EOL⟧
-// 해설 L244: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate TargetType="TabItem">
-L000244 |                             <ControlTemplate TargetType="TabItem"> ⟦EOL⟧
-// 해설 L245: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
-L000245 |                                 <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" ⟦EOL⟧
-// 해설 L246: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: BorderThickness="1,1,1,3" Padding="{TemplateBinding Padding}" CornerRadius="5,5,0,0">
-L000246 |                                         BorderThickness="1,1,1,3" Padding="{TemplateBinding Padding}" CornerRadius="5,5,0,0"> ⟦EOL⟧
-// 해설 L247: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
-L000247 |                                     <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L248: XAML 요소 범위를 닫습니다.
-L000248 |                                 </Border> ⟦EOL⟧
-// 해설 L249: XAML 요소 범위를 닫습니다.
-L000249 |                             </ControlTemplate> ⟦EOL⟧
-// 해설 L250: XAML 요소 범위를 닫습니다.
-L000250 |                         </Setter.Value> ⟦EOL⟧
+// 해설 L217: XAML UI 구조·속성·리소스 선언입니다: <Grid Grid.Row="2" Grid.RowSpan="3"
+L000217 |         <Grid Grid.Row="2" Grid.RowSpan="3" ⟦EOL⟧
+// 해설 L218: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}}">
+L000218 |               Visibility="{Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
+// 해설 L219: XAML UI 구조·속성·리소스 선언입니다: <views:CAlignDistortionView Margin="0,8,0,0"
+L000219 |             <views:CAlignDistortionView Margin="0,8,0,0" ⟦EOL⟧
+// 해설 L220: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: DataContext="{Binding CurrentScreen.Correction.AlignDistortion}" />
+L000220 |                                         DataContext="{Binding CurrentScreen.Correction.AlignDistortion}" /> ⟦EOL⟧
+// 해설 L221: XAML 요소 범위를 닫습니다.
+L000221 |         </Grid> ⟦EOL⟧
+L000222 |  ⟦EOL⟧
+// 해설 L223: XAML UI 구조·속성·리소스 선언입니다: <TabControl x:Name="CorrectionReviewTabControl" Grid.Row="2" Grid.RowSpan="3" Margin="0,4,0,0"
+L000223 |         <TabControl x:Name="CorrectionReviewTabControl" Grid.Row="2" Grid.RowSpan="3" Margin="0,4,0,0" ⟦EOL⟧
+// 해설 L224: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: SelectionChanged="CorrectionReviewTabControl_SelectionChanged"
+L000224 |                     SelectionChanged="CorrectionReviewTabControl_SelectionChanged" ⟦EOL⟧
+// 해설 L225: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: SelectedIndex="{Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay}"
+L000225 |                     SelectedIndex="{Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay}" ⟦EOL⟧
+// 해설 L226: XAML UI 구조·속성·리소스 선언입니다: Background="Transparent" BorderThickness="0" Padding="0"
+L000226 |                     Background="Transparent" BorderThickness="0" Padding="0" ⟦EOL⟧
+// 해설 L227: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Visibility="{Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}}">
+L000227 |                     Visibility="{Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}}"> ⟦EOL⟧
+// 해설 L228: XAML UI 구조·속성·리소스 선언입니다: <TabControl.Resources>
+L000228 |             <TabControl.Resources> ⟦EOL⟧
+// 해설 L229: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="TabItem">
+L000229 |                 <Style TargetType="TabItem"> ⟦EOL⟧
+// 해설 L230: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontSize" Value="14" />
+L000230 |                     <Setter Property="FontSize" Value="14" /> ⟦EOL⟧
+// 해설 L231: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontWeight" Value="SemiBold" />
+L000231 |                     <Setter Property="FontWeight" Value="SemiBold" /> ⟦EOL⟧
+// 해설 L232: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="MinWidth" Value="120" />
+L000232 |                     <Setter Property="MinWidth" Value="120" /> ⟦EOL⟧
+// 해설 L233: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="20,4" />
+L000233 |                     <Setter Property="Padding" Value="20,4" /> ⟦EOL⟧
+// 해설 L234: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" />
+L000234 |                     <Setter Property="Background" Value="{DynamicResource PanelAltBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L235: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
+L000235 |                     <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
+// 해설 L236: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000236 |                     <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L237: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Template">
+L000237 |                     <Setter Property="Template"> ⟦EOL⟧
+// 해설 L238: XAML UI 구조·속성·리소스 선언입니다: <Setter.Value>
+L000238 |                         <Setter.Value> ⟦EOL⟧
+// 해설 L239: XAML UI 구조·속성·리소스 선언입니다: <ControlTemplate TargetType="TabItem">
+L000239 |                             <ControlTemplate TargetType="TabItem"> ⟦EOL⟧
+// 해설 L240: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+L000240 |                                 <Border Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" ⟦EOL⟧
+// 해설 L241: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: BorderThickness="1,1,1,3" Padding="{TemplateBinding Padding}" CornerRadius="5,5,0,0">
+L000241 |                                         BorderThickness="1,1,1,3" Padding="{TemplateBinding Padding}" CornerRadius="5,5,0,0"> ⟦EOL⟧
+// 해설 L242: XAML UI 구조·속성·리소스 선언입니다: <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" />
+L000242 |                                     <ContentPresenter ContentSource="Header" HorizontalAlignment="Center" VerticalAlignment="Center" /> ⟦EOL⟧
+// 해설 L243: XAML 요소 범위를 닫습니다.
+L000243 |                                 </Border> ⟦EOL⟧
+// 해설 L244: XAML 요소 범위를 닫습니다.
+L000244 |                             </ControlTemplate> ⟦EOL⟧
+// 해설 L245: XAML 요소 범위를 닫습니다.
+L000245 |                         </Setter.Value> ⟦EOL⟧
+// 해설 L246: XAML 요소 범위를 닫습니다.
+L000246 |                     </Setter> ⟦EOL⟧
+// 해설 L247: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers><Trigger Property="IsSelected" Value="True">
+L000247 |                     <Style.Triggers><Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
+// 해설 L248: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
+L000248 |                         <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L249: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
+L000249 |                         <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
+// 해설 L250: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
+L000250 |                         <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
 // 해설 L251: XAML 요소 범위를 닫습니다.
-L000251 |                     </Setter> ⟦EOL⟧
-// 해설 L252: XAML UI 구조·속성·리소스 선언입니다: <Style.Triggers><Trigger Property="IsSelected" Value="True">
-L000252 |                     <Style.Triggers><Trigger Property="IsSelected" Value="True"> ⟦EOL⟧
-// 해설 L253: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" />
-L000253 |                         <Setter Property="Background" Value="{DynamicResource MenuItemSelectedBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L254: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" />
-L000254 |                         <Setter Property="BorderBrush" Value="{DynamicResource MenuItemSelectedBorderBrush}" /> ⟦EOL⟧
-// 해설 L255: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" />
-L000255 |                         <Setter Property="Foreground" Value="{DynamicResource MenuItemSelectedTextBrush}" /> ⟦EOL⟧
+L000251 |                     </Trigger></Style.Triggers> ⟦EOL⟧
+// 해설 L252: XAML 요소 범위를 닫습니다.
+L000252 |                 </Style> ⟦EOL⟧
+// 해설 L253: XAML 요소 범위를 닫습니다.
+L000253 |             </TabControl.Resources> ⟦EOL⟧
+// 해설 L254: XAML UI 구조·속성·리소스 선언입니다: <TabItem Header="SIMPLE" IsSelected="True">
+L000254 |             <TabItem Header="SIMPLE" IsSelected="True"> ⟦EOL⟧
+// 해설 L255: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <views:CSimpleCorrectionView Margin="0,4,0,0" DataContext="{Binding CurrentScreen.Correction.Simple}" />
+L000255 |                 <views:CSimpleCorrectionView Margin="0,4,0,0" DataContext="{Binding CurrentScreen.Correction.Simple}" /> ⟦EOL⟧
 // 해설 L256: XAML 요소 범위를 닫습니다.
-L000256 |                     </Trigger></Style.Triggers> ⟦EOL⟧
-// 해설 L257: XAML 요소 범위를 닫습니다.
-L000257 |                 </Style> ⟦EOL⟧
-// 해설 L258: XAML 요소 범위를 닫습니다.
-L000258 |             </TabControl.Resources> ⟦EOL⟧
-// 해설 L259: XAML UI 구조·속성·리소스 선언입니다: <TabItem Header="SIMPLE" IsSelected="True">
-L000259 |             <TabItem Header="SIMPLE" IsSelected="True"> ⟦EOL⟧
-// 해설 L260: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <views:CSimpleCorrectionView Margin="0,8,0,0" DataContext="{Binding CurrentScreen.Correction.Simple}" />
-L000260 |                 <views:CSimpleCorrectionView Margin="0,8,0,0" DataContext="{Binding CurrentScreen.Correction.Simple}" /> ⟦EOL⟧
-// 해설 L261: XAML 요소 범위를 닫습니다.
-L000261 |             </TabItem> ⟦EOL⟧
-// 해설 L262: XAML UI 구조·속성·리소스 선언입니다: <TabItem Header="INSPECTION">
-L000262 |             <TabItem Header="INSPECTION"> ⟦EOL⟧
-// 해설 L263: XAML UI 구조·속성·리소스 선언입니다: <views:CReviewView Margin="0,8,0,0" />
-L000263 |                 <views:CReviewView Margin="0,8,0,0" /> ⟦EOL⟧
+L000256 |             </TabItem> ⟦EOL⟧
+// 해설 L257: XAML UI 구조·속성·리소스 선언입니다: <TabItem Header="BEAM INSPECTION">
+L000257 |             <TabItem Header="BEAM INSPECTION"> ⟦EOL⟧
+// 해설 L258: XAML UI 구조·속성·리소스 선언입니다: <views:CReviewView Margin="0,4,0,0" />
+L000258 |                 <views:CReviewView Margin="0,4,0,0" /> ⟦EOL⟧
+// 해설 L259: XAML 요소 범위를 닫습니다.
+L000259 |             </TabItem> ⟦EOL⟧
+// 해설 L260: XAML UI 구조·속성·리소스 선언입니다: <TabItem Header="INSPECTION">
+L000260 |             <TabItem Header="INSPECTION"> ⟦EOL⟧
+// 해설 L261: XAML UI 구조·속성·리소스 선언입니다: <views:CManualInspectionSampleView Margin="0,4,0,0"
+L000261 |                 <views:CManualInspectionSampleView Margin="0,4,0,0" ⟦EOL⟧
+// 해설 L262: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: DataContext="{Binding CurrentScreen.Correction.ManualInspection}"
+L000262 |                     DataContext="{Binding CurrentScreen.Correction.ManualInspection}" ⟦EOL⟧
+// 해설 L263: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: InspectionPreviewProvider="{Binding DataContext.CurrentScreen.Review, RelativeSource={RelativeSource AncestorType={x:Type views:CCorrectionView}}}" />
+L000263 |                     InspectionPreviewProvider="{Binding DataContext.CurrentScreen.Review, RelativeSource={RelativeSource AncestorType={x:Type views:CCorrectionView}}}" /> ⟦EOL⟧
 // 해설 L264: XAML 요소 범위를 닫습니다.
 L000264 |             </TabItem> ⟦EOL⟧
 // 해설 L265: XAML 요소 범위를 닫습니다.

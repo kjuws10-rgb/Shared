@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Station/CStageReviewSequences.cs
-Commit: 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections.Concurrent;
@@ -1271,566 +1271,589 @@ L000652 |  ⟦EOL⟧
 // 해설 L653: 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitArrival(target, token)
 L000653 |         internal Task VerifyArrival(ST_STAGE_MOVE_TARGET target, CancellationToken token) => WaitArrival(target, token); ⟦EOL⟧
 L000654 |  ⟦EOL⟧
-// 해설 L655: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.WaitArrival(Drilling.Common.Station.ST_STAGE_MOVE_TARGET, System.Threading.CancellationToken)
-L000655 |         private async Task WaitArrival(ST_STAGE_MOVE_TARGET target, CancellationToken token) ⟦EOL⟧
-// 해설 L656: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000656 |         { ⟦EOL⟧
+// 해설 L655: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000655 |         /// <summary> ⟦EOL⟧
+// 해설 L656: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000656 |         /// Read-only arrival proof for the new inspection-at-current-position action. ⟦EOL⟧
 // 해설 L657: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000657 |             // @보호 [스테이지이동] 도착판정 - Busy OFF만으로 완료하지 않고 참여 축 위치가 목표 +/- 0.0005 mm인지 함께 확인한다. ⟦EOL⟧
-// 해설 L658: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) / 정리할 자원을 선언합니다: using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); / 변수의 초기값을 지정합니다: limit = CancellationTokenSource.CreateLinkedTokenSource(token)
-L000658 |             using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); ⟦EOL⟧
-// 해설 L659: 함수·델리게이트 또는 객체 생성자를 호출합니다: limit.CancelAfter(_owner._signalTimeout)
-L000659 |             limit.CancelAfter(_owner._signalTimeout); ⟦EOL⟧
-// 해설 L660: 예외 처리 범위입니다: try
-L000660 |             try ⟦EOL⟧
-// 해설 L661: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000661 |             { ⟦EOL⟧
-// 해설 L662: 조건을 먼저 확인하며 반복합니다: while (true)
-L000662 |                 while (true) ⟦EOL⟧
-// 해설 L663: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000663 |                 { ⟦EOL⟧
-// 해설 L664: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(limit.Token)
-L000664 |                     Check(limit.Token); ⟦EOL⟧
-// 해설 L665: 비동기 완료를 기다립니다: await RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode, positions: true) / 조건에 따라 분기합니다: if (!_simulation)
-L000665 |                     if (!_simulation) await RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L666: 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode).Select(Feedback).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode).Select(Feedback) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode) / 지역 변수를 선언합니다: var busy = FeedbackIds(target.Mode).Select(Feedback).ToArray(); / 변수의 초기값을 지정합니다: busy = FeedbackIds(target.Mode).Select(Feedback).ToArray()
-L000666 |                     var busy = FeedbackIds(target.Mode).Select(Feedback).ToArray(); ⟦EOL⟧
-// 해설 L667: 함수·델리게이트 또는 객체 생성자를 호출합니다: busy.All(value => value == 0) / 조건에 따라 분기합니다: if (busy.All(value => value == 0))
-L000667 |                     if (busy.All(value => value == 0)) ⟦EOL⟧
+L000657 |         /// Keep this Session alive through the camera transaction so another UI move cannot ⟦EOL⟧
+// 해설 L658: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000658 |         /// acquire the Stage owner between the position check and the labelled measurement. ⟦EOL⟧
+// 해설 L659: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000659 |         /// </summary> ⟦EOL⟧
+// 해설 L660: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.VerifyCurrentTarget(Drilling.Common.Station.ST_STAGE_MOVE_TARGET, System.Threading.CancellationToken)
+L000660 |         public Task VerifyCurrentTarget(ST_STAGE_MOVE_TARGET target, CancellationToken token = default) ⟦EOL⟧
+// 해설 L661: 구문 블록 경계입니다 · 소속 VerifyCurrentTarget.
+L000661 |         { ⟦EOL⟧
+// 해설 L662: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(target.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(target.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.IsDefined(target.Mode) / 조건에 따라 분기합니다: if (!double.IsFinite(target.X) || !double.IsFinite(target.Y) || !Enum.IsDefined(target.Mode))
+L000662 |             if (!double.IsFinite(target.X) || !double.IsFinite(target.Y) || !Enum.IsDefined(target.Mode)) ⟦EOL⟧
+// 해설 L663: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("현재 위치 확인 목표가 유효하지 않습니다.", nameof(target)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(target) / 예외를 발생/전달합니다: throw new ArgumentException("현재 위치 확인 목표가 유효하지 않습니다.", nameof(target));
+L000663 |                 throw new ArgumentException("현재 위치 확인 목표가 유효하지 않습니다.", nameof(target)); ⟦EOL⟧
+// 해설 L664: 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitArrival(target, token) / 호출자에게 값 또는 제어를 반환합니다: return WaitArrival(target, token);
+L000664 |             return WaitArrival(target, token); ⟦EOL⟧
+// 해설 L665: 구문 블록 경계입니다 · 소속 VerifyCurrentTarget.
+L000665 |         } ⟦EOL⟧
+L000666 |  ⟦EOL⟧
+// 해설 L667: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.WaitArrival(Drilling.Common.Station.ST_STAGE_MOVE_TARGET, System.Threading.CancellationToken)
+L000667 |         private async Task WaitArrival(ST_STAGE_MOVE_TARGET target, CancellationToken token) ⟦EOL⟧
 // 해설 L668: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000668 |                     { ⟦EOL⟧
-// 해설 L669: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(CurrentY - target.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(CurrentX - target.X) / 조건에 따라 분기합니다: if ((target.Mode != EN_STAGE_MOVE_MODE.ReviewX && Math.Abs(CurrentY - target.Y) > .0005) || (target.Mode != EN_STAGE_MOVE_MODE.StageY && Math.Abs(CurrentX - target.X) > .0005))
-L000669 |                         if ((target.Mode != EN_STAGE_MOVE_MODE.ReviewX && Math.Abs(CurrentY - target.Y) > .0005) || (target.Mode != EN_STAGE_MOVE_MODE.StageY && Math.Abs(CurrentX - target.X) > .0005)) ⟦EOL⟧
-// 해설 L670: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Stage / Review가 목표 위치에 도착하기 전에 정지되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Stage / Review가 목표 위치에 도착하기 전에 정지되었습니다.");
-L000670 |                             throw new InvalidOperationException("Stage / Review가 목표 위치에 도착하기 전에 정지되었습니다."); ⟦EOL⟧
-// 해설 L671: 호출자에게 값 또는 제어를 반환합니다: return;
-L000671 |                         return; ⟦EOL⟧
-// 해설 L672: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000672 |                     } ⟦EOL⟧
-// 해설 L673: 비동기 완료를 기다립니다: await Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token)
-L000673 |                     await Task.Delay(20, limit.Token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L674: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000674 |                 } ⟦EOL⟧
+L000668 |         { ⟦EOL⟧
+// 해설 L669: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000669 |             // @보호 [스테이지이동] 도착판정 - Busy OFF만으로 완료하지 않고 참여 축 위치가 목표 +/- 0.0005 mm인지 함께 확인한다. ⟦EOL⟧
+// 해설 L670: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) / 정리할 자원을 선언합니다: using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); / 변수의 초기값을 지정합니다: limit = CancellationTokenSource.CreateLinkedTokenSource(token)
+L000670 |             using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); ⟦EOL⟧
+// 해설 L671: 함수·델리게이트 또는 객체 생성자를 호출합니다: limit.CancelAfter(_owner._signalTimeout)
+L000671 |             limit.CancelAfter(_owner._signalTimeout); ⟦EOL⟧
+// 해설 L672: 예외 처리 범위입니다: try
+L000672 |             try ⟦EOL⟧
+// 해설 L673: 구문 블록 경계입니다 · 소속 WaitArrival.
+L000673 |             { ⟦EOL⟧
+// 해설 L674: 조건을 먼저 확인하며 반복합니다: while (true)
+L000674 |                 while (true) ⟦EOL⟧
 // 해설 L675: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000675 |             } ⟦EOL⟧
-// 해설 L676: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stopRequested() / 지정 예외를 처리합니다: catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested)
-L000676 |             catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested) ⟦EOL⟧
-// 해설 L677: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Stage / Review 도착 확인 시간 초과", error) / 예외를 발생/전달합니다: throw new TimeoutException("Stage / Review 도착 확인 시간 초과", error);
-L000677 |             { throw new TimeoutException("Stage / Review 도착 확인 시간 초과", error); } ⟦EOL⟧
-// 해설 L678: 구문 블록 경계입니다 · 소속 WaitArrival.
-L000678 |         } ⟦EOL⟧
-L000679 |  ⟦EOL⟧
-// 해설 L680: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.Abort(bool)
-L000680 |         private async Task Abort(bool move) ⟦EOL⟧
-// 해설 L681: 구문 블록 경계입니다 · 소속 Abort.
-L000681 |         { ⟦EOL⟧
-// 해설 L682: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("CLEANUP_BEGIN", $"Move={move}; MoveOwned={_moveOwned}; IofOwned={_iofOwned}")
-L000682 |             Record("CLEANUP_BEGIN", $"Move={move}; MoveOwned={_moveOwned}; IofOwned={_iofOwned}"); ⟦EOL⟧
-// 해설 L683: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop()
-L000683 |             Stop(); ⟦EOL⟧
-// 해설 L684: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 정리할 자원을 선언합니다: using var cleanup = new CancellationTokenSource(TimeSpan.FromSeconds(3)); / 변수의 초기값을 지정합니다: cleanup = new CancellationTokenSource(TimeSpan.FromSeconds(3))
-L000684 |             using var cleanup = new CancellationTokenSource(TimeSpan.FromSeconds(3)); ⟦EOL⟧
-// 해설 L685: 예외 처리 범위입니다: try
-L000685 |             try ⟦EOL⟧
-// 해설 L686: 구문 블록 경계입니다 · 소속 Abort.
-L000686 |             { ⟦EOL⟧
-// 해설 L687: 조건에 따라 분기합니다: if (move && _moveOwned)
-L000687 |                 if (move && _moveOwned) ⟦EOL⟧
-// 해설 L688: 구문 블록 경계입니다 · 소속 Abort.
-L000688 |                 { ⟦EOL⟧
-// 해설 L689: 비동기 완료를 기다립니다: await Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true)
-L000689 |                     await Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L690: 비동기 완료를 기다립니다: await Write(MoveStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, cleanup.Token, cleanup: true)
-L000690 |                     await Write(MoveStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L691: 비동기 완료를 기다립니다: await Write(MoveAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, cleanup.Token, cleanup: true)
-L000691 |                     await Write(MoveAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L692: 비동기 완료를 기다립니다: await Stage(MoveComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(MoveComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(MoveComplete, 0, cleanup.Token)
-L000692 |                     await Stage(MoveComplete, 0, cleanup.Token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L693: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000693 |                     // @보호 [스테이지이동] 비정상정리 - STOP을 유지한 채 START/ACK를 내리고 Busy OFF 확인 후에만 STOP을 해제한다. ⟦EOL⟧
-// 해설 L694: 비동기 완료를 기다립니다: await WaitStopped(cleanup.Token, _moveMode, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(cleanup.Token, _moveMode, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(cleanup.Token, _moveMode, cleanup: true)
-L000694 |                     await WaitStopped(cleanup.Token, _moveMode, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L695: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("MOVE_STOP_CONFIRMED", $"Mode={_moveMode}; Busy=0; releasing STOP")
-L000695 |                     Record("MOVE_STOP_CONFIRMED", $"Mode={_moveMode}; Busy=0; releasing STOP"); ⟦EOL⟧
-// 해설 L696: 비동기 완료를 기다립니다: await Write(MoveStop, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, cleanup.Token, cleanup: true)
-L000696 |                     await Write(MoveStop, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L697: 값을 대상에 대입합니다: _moveOwned = false
-L000697 |                     _moveOwned = false; ⟦EOL⟧
+L000675 |                 { ⟦EOL⟧
+// 해설 L676: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(limit.Token)
+L000676 |                     Check(limit.Token); ⟦EOL⟧
+// 해설 L677: 비동기 완료를 기다립니다: await RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode, positions: true) / 조건에 따라 분기합니다: if (!_simulation)
+L000677 |                     if (!_simulation) await RefreshInputs(FeedbackIds(target.Mode, positions: true), limit.Token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L678: 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode).Select(Feedback).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode).Select(Feedback) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FeedbackIds(target.Mode) / 지역 변수를 선언합니다: var busy = FeedbackIds(target.Mode).Select(Feedback).ToArray(); / 변수의 초기값을 지정합니다: busy = FeedbackIds(target.Mode).Select(Feedback).ToArray()
+L000678 |                     var busy = FeedbackIds(target.Mode).Select(Feedback).ToArray(); ⟦EOL⟧
+// 해설 L679: 함수·델리게이트 또는 객체 생성자를 호출합니다: busy.All(value => value == 0) / 조건에 따라 분기합니다: if (busy.All(value => value == 0))
+L000679 |                     if (busy.All(value => value == 0)) ⟦EOL⟧
+// 해설 L680: 구문 블록 경계입니다 · 소속 WaitArrival.
+L000680 |                     { ⟦EOL⟧
+// 해설 L681: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(CurrentY - target.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(CurrentX - target.X) / 조건에 따라 분기합니다: if ((target.Mode != EN_STAGE_MOVE_MODE.ReviewX && Math.Abs(CurrentY - target.Y) > .0005) || (target.Mode != EN_STAGE_MOVE_MODE.StageY && Math.Abs(CurrentX - target.X) > .0005))
+L000681 |                         if ((target.Mode != EN_STAGE_MOVE_MODE.ReviewX && Math.Abs(CurrentY - target.Y) > .0005) || (target.Mode != EN_STAGE_MOVE_MODE.StageY && Math.Abs(CurrentX - target.X) > .0005)) ⟦EOL⟧
+// 해설 L682: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Stage / Review가 목표 위치에 도착하기 전에 정지되었습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Stage / Review가 목표 위치에 도착하기 전에 정지되었습니다.");
+L000682 |                             throw new InvalidOperationException("Stage / Review가 목표 위치에 도착하기 전에 정지되었습니다."); ⟦EOL⟧
+// 해설 L683: 호출자에게 값 또는 제어를 반환합니다: return;
+L000683 |                         return; ⟦EOL⟧
+// 해설 L684: 구문 블록 경계입니다 · 소속 WaitArrival.
+L000684 |                     } ⟦EOL⟧
+// 해설 L685: 비동기 완료를 기다립니다: await Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token)
+L000685 |                     await Task.Delay(20, limit.Token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L686: 구문 블록 경계입니다 · 소속 WaitArrival.
+L000686 |                 } ⟦EOL⟧
+// 해설 L687: 구문 블록 경계입니다 · 소속 WaitArrival.
+L000687 |             } ⟦EOL⟧
+// 해설 L688: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stopRequested() / 지정 예외를 처리합니다: catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested)
+L000688 |             catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested) ⟦EOL⟧
+// 해설 L689: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException("Stage / Review 도착 확인 시간 초과", error) / 예외를 발생/전달합니다: throw new TimeoutException("Stage / Review 도착 확인 시간 초과", error);
+L000689 |             { throw new TimeoutException("Stage / Review 도착 확인 시간 초과", error); } ⟦EOL⟧
+// 해설 L690: 구문 블록 경계입니다 · 소속 WaitArrival.
+L000690 |         } ⟦EOL⟧
+L000691 |  ⟦EOL⟧
+// 해설 L692: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.Abort(bool)
+L000692 |         private async Task Abort(bool move) ⟦EOL⟧
+// 해설 L693: 구문 블록 경계입니다 · 소속 Abort.
+L000693 |         { ⟦EOL⟧
+// 해설 L694: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("CLEANUP_BEGIN", $"Move={move}; MoveOwned={_moveOwned}; IofOwned={_iofOwned}")
+L000694 |             Record("CLEANUP_BEGIN", $"Move={move}; MoveOwned={_moveOwned}; IofOwned={_iofOwned}"); ⟦EOL⟧
+// 해설 L695: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stop()
+L000695 |             Stop(); ⟦EOL⟧
+// 해설 L696: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 정리할 자원을 선언합니다: using var cleanup = new CancellationTokenSource(TimeSpan.FromSeconds(3)); / 변수의 초기값을 지정합니다: cleanup = new CancellationTokenSource(TimeSpan.FromSeconds(3))
+L000696 |             using var cleanup = new CancellationTokenSource(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L697: 예외 처리 범위입니다: try
+L000697 |             try ⟦EOL⟧
 // 해설 L698: 구문 블록 경계입니다 · 소속 Abort.
-L000698 |                 } ⟦EOL⟧
-L000699 |  ⟦EOL⟧
-// 해설 L700: 조건에 따라 분기합니다: if (!move && _iofOwned)
-L000700 |                 if (!move && _iofOwned) ⟦EOL⟧
-// 해설 L701: 구문 블록 경계입니다 · 소속 Abort.
-L000701 |                 { ⟦EOL⟧
-// 해설 L702: 비동기 완료를 기다립니다: await Write(IofStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, cleanup.Token, cleanup: true)
-L000702 |                     await Write(IofStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L703: 비동기 완료를 기다립니다: await Write(IofAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, cleanup.Token, cleanup: true)
-L000703 |                     await Write(IofAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L704: 비동기 완료를 기다립니다: await Stage(IofComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, cleanup.Token)
-L000704 |                     await Stage(IofComplete, 0, cleanup.Token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L705: 값을 대상에 대입합니다: _iofOwned = false
-L000705 |                     _iofOwned = false; ⟦EOL⟧
-// 해설 L706: 구문 블록 경계입니다 · 소속 Abort.
-L000706 |                 } ⟦EOL⟧
-// 해설 L707: 구문 블록 경계입니다 · 소속 Abort.
-L000707 |             } ⟦EOL⟧
-// 해설 L708: 지정 예외를 처리합니다: catch (Exception error)
-L000708 |             catch (Exception error) ⟦EOL⟧
-// 해설 L709: 구문 블록 경계입니다 · 소속 Abort.
-L000709 |             { ⟦EOL⟧
-// 해설 L710: 값을 대상에 대입합니다: _owner._cleanupFailures[_device] = 0
-L000710 |                 _owner._cleanupFailures[_device] = 0; ⟦EOL⟧
-// 해설 L711: 값을 대상에 대입합니다: _owner._failedSessions[_device] = this
-L000711 |                 _owner._failedSessions[_device] = this; ⟦EOL⟧
-// 해설 L712: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.Actions.SetError(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", "Stage 정리 실패: " + error.Message) / 조건에 따라 결과식을 선택합니다: move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR"
-L000712 |                 _owner.Actions.SetError(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", "Stage 정리 실패: " + error.Message); ⟦EOL⟧
-// 해설 L713: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.ReportFailure(CSequenceFailureException.Action(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", error)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CSequenceFailureException.Action(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", error) / 조건에 따라 결과식을 선택합니다: move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR"
-L000713 |                 _owner.ReportFailure(CSequenceFailureException.Action(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", error)); ⟦EOL⟧
-// 해설 L714: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("CLEANUP_ERROR", error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString()
-L000714 |                 Record("CLEANUP_ERROR", error.ToString()); ⟦EOL⟧
-// 해설 L715: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceError(error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString()
-L000715 |                 System.Diagnostics.Trace.TraceError(error.ToString()); ⟦EOL⟧
-// 해설 L716: 구문 블록 경계입니다 · 소속 Abort.
-L000716 |             } ⟦EOL⟧
-// 해설 L717: 구문 블록 경계입니다 · 소속 Abort.
-L000717 |         } ⟦EOL⟧
-L000718 |  ⟦EOL⟧
-// 해설 L719: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.RecoverStoppedOutputs(System.Threading.CancellationToken)
-L000719 |         internal async Task RecoverStoppedOutputs(CancellationToken token) ⟦EOL⟧
-// 해설 L720: 구문 블록 경계입니다 · 소속 RecoverStoppedOutputs.
-L000720 |         { ⟦EOL⟧
-// 해설 L721: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) / 정리할 자원을 선언합니다: using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); / 변수의 초기값을 지정합니다: limit = CancellationTokenSource.CreateLinkedTokenSource(token)
-L000721 |             using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); ⟦EOL⟧
-// 해설 L722: 함수·델리게이트 또는 객체 생성자를 호출합니다: limit.CancelAfter(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)
-L000722 |             limit.CancelAfter(TimeSpan.FromSeconds(5)); ⟦EOL⟧
-// 해설 L723: 비동기 완료를 기다립니다: await Write(MoveStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, limit.Token, cleanup: true)
-L000723 |             await Write(MoveStart, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L724: 비동기 완료를 기다립니다: await Write(MoveAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, limit.Token, cleanup: true)
-L000724 |             await Write(MoveAck, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L725: 비동기 완료를 기다립니다: await Write(IofStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, limit.Token, cleanup: true)
-L000725 |             await Write(IofStart, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L726: 비동기 완료를 기다립니다: await Write(IofAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, limit.Token, cleanup: true)
-L000726 |             await Write(IofAck, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L727: 비동기 완료를 기다립니다: await WaitStopped(limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(limit.Token, cleanup: true)
-L000727 |             await WaitStopped(limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L728: 비동기 완료를 기다립니다: await Write(MoveStop, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, limit.Token, cleanup: true)
-L000728 |             await Write(MoveStop, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L729: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("MOVE_STOP_RECOVERED", "Disposed failed owner; fresh XY Busy=0; STOP/START/ACK/IOF outputs OFF confirmed")
-L000729 |             Record("MOVE_STOP_RECOVERED", "Disposed failed owner; fresh XY Busy=0; STOP/START/ACK/IOF outputs OFF confirmed"); ⟦EOL⟧
-// 해설 L730: 구문 블록 경계입니다 · 소속 RecoverStoppedOutputs.
-L000730 |         } ⟦EOL⟧
-L000731 |  ⟦EOL⟧
-// 해설 L732: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.RecoverRetainedStop(System.Threading.CancellationToken)
-L000732 |         internal async Task RecoverRetainedStop(CancellationToken token) ⟦EOL⟧
-// 해설 L733: 구문 블록 경계입니다 · 소속 RecoverRetainedStop.
-L000733 |         { ⟦EOL⟧
-// 해설 L734: 비동기 완료를 기다립니다: await InitialRead([MoveStop], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([MoveStop], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([MoveStop], token)
-L000734 |             await InitialRead([MoveStop], token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L735: 함수·델리게이트 또는 객체 생성자를 호출합니다: Value(MoveStop) / 지역 변수를 선언합니다: var stop = Value(MoveStop); / 변수의 초기값을 지정합니다: stop = Value(MoveStop)
-L000735 |             var stop = Value(MoveStop); ⟦EOL⟧
-// 해설 L736: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review STOP은 0/1이어야 합니다.") / 조건에 따라 분기합니다: if (stop is not (0 or 1)) / 예외를 발생/전달합니다: throw new InvalidDataException("Review STOP은 0/1이어야 합니다.");
-L000736 |             if (stop is not (0 or 1)) throw new InvalidDataException("Review STOP은 0/1이어야 합니다."); ⟦EOL⟧
-// 해설 L737: 비동기 완료를 기다립니다: await RecoverStoppedOutputs(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RecoverStoppedOutputs(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RecoverStoppedOutputs(token) / 조건에 따라 분기합니다: if (stop == 1)
-L000737 |             if (stop == 1) await RecoverStoppedOutputs(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L738: 구문 블록 경계입니다 · 소속 RecoverRetainedStop.
-L000738 |         } ⟦EOL⟧
-L000739 |  ⟦EOL⟧
-// 해설 L740: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_IOF_PLAN> Drilling.Common.Station.CStageReviewSequences.Session.PrepareIof(System.Collections.Generic.IReadOnlyList<Drilling.Common.Station.ST_STAGE_
-L000740 |         public async Task<ST_STAGE_IOF_PLAN> PrepareIof(IReadOnlyList<ST_STAGE_IOF_POINT> points, bool zeroLine, CancellationToken token) ⟦EOL⟧
-// 해설 L741: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000741 |         { ⟦EOL⟧
-// 해설 L742: 값을 대상에 대입합니다: _scenario = "IOF"
-L000742 |             _scenario = "IOF"; ⟦EOL⟧
-// 해설 L743: 조건에 따라 분기합니다: if (_reviewXOnly)
-L000743 |             if (_reviewXOnly) ⟦EOL⟧
-// 해설 L744: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Review X 선대기 소유자는 IOF Buffer를 갱신할 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Review X 선대기 소유자는 IOF Buffer를 갱신할 수 없습니다.");
-L000744 |                 throw new InvalidOperationException("Review X 선대기 소유자는 IOF Buffer를 갱신할 수 없습니다."); ⟦EOL⟧
-// 해설 L745: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Any(point => !double.IsFinite(point.X) || !double.IsFinite(point.Y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.Y) / 조건에 따라 분기합니다: if (points.Count == 0 || points.Any(point => !double.IsFinite(point.X) || !double.IsFinite(point.Y)))
-L000745 |             if (points.Count == 0 || points.Any(point => !double.IsFinite(point.X) || !double.IsFinite(point.Y))) ⟦EOL⟧
-// 해설 L746: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("IOF 촬영 위치를 확인해 주세요.") / 예외를 발생/전달합니다: throw new ArgumentException("IOF 촬영 위치를 확인해 주세요.");
-L000746 |                 throw new ArgumentException("IOF 촬영 위치를 확인해 주세요."); ⟦EOL⟧
-// 해설 L747: 조건에 따라 분기합니다: if (zeroLine && points.Count is not (2 or 4))
-L000747 |             if (zeroLine && points.Count is not (2 or 4)) ⟦EOL⟧
-// 해설 L748: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("0선방어 촬영 개수는 2 또는 4개여야 합니다.") / 예외를 발생/전달합니다: throw new ArgumentException("0선방어 촬영 개수는 2 또는 4개여야 합니다.");
-L000748 |                 throw new ArgumentException("0선방어 촬영 개수는 2 또는 4개여야 합니다."); ⟦EOL⟧
-// 해설 L749: 조건에 따라 분기합니다: if (points.Count > 500)
-L000749 |             if (points.Count > 500) ⟦EOL⟧
-// 해설 L750: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("IOF 한 라인의 촬영 좌표는 최대 500개입니다. (W8300~W86E7)") / 예외를 발생/전달합니다: throw new ArgumentException("IOF 한 라인의 촬영 좌표는 최대 500개입니다. (W8300~W86E7)");
-L000750 |                 throw new ArgumentException("IOF 한 라인의 촬영 좌표는 최대 500개입니다. (W8300~W86E7)"); ⟦EOL⟧
-// 해설 L751: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000751 |             // @통신 [스테이지이동] IOF순서 - 좌표 Write/Readback -> START -> Stage COMPLETE -> START OFF -> ACK -> COMPLETE OFF -> ACK OFF 순서를 유지한다. ⟦EOL⟧
-// 해설 L752: 조건에 따라 분기합니다: if (!_simulation)
-L000752 |             if (!_simulation) ⟦EOL⟧
-// 해설 L753: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.ValidateIofReadiness(_device, points.Count)
-L000753 |                 _owner.ValidateIofReadiness(_device, points.Count); ⟦EOL⟧
-// 해설 L754: 비동기 완료를 기다립니다: await _operation.WaitAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _operation.WaitAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _operation.WaitAsync(token)
-L000754 |             await _operation.WaitAsync(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L755: 예외 처리 범위입니다: try
-L000755 |             try ⟦EOL⟧
-// 해설 L756: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000756 |             { ⟦EOL⟧
-// 해설 L757: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(token)
-L000757 |                 Check(token); ⟦EOL⟧
-// 해설 L758: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.Actions.ResetToWaiting(IofActions)
-L000758 |                 _owner.Actions.ResetToWaiting(IofActions); ⟦EOL⟧
-// 해설 L759: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray())) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(points.ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToArray() / 지역 변수를 선언합니다: var plan = new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray())); / 변수의 초기값을 지정합니다: plan = new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray()))
-L000759 |                 var plan = new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray())); ⟦EOL⟧
-// 해설 L760: 값을 대상에 대입합니다: _iofPlanId = plan.Id
-L000760 |                 _iofPlanId = plan.Id; ⟦EOL⟧
-// 해설 L761: 값을 대상에 대입합니다: _iofStartConfirmed = _iofAckConfirmed = false / 값을 대상에 대입합니다: _iofAckConfirmed = false
-L000761 |                 _iofStartConfirmed = _iofAckConfirmed = false; ⟦EOL⟧
-// 해설 L762: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("IOF_PLAN_CAPTURED", $"Plan={plan.Id}; ZeroLine={zeroLine}; Count={points.Count}; Points=" + string.Join(";", points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}")))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(";", points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}")) / 함수·델리게이트 또는 객
-L000762 |                 Record("IOF_PLAN_CAPTURED", $"Plan={plan.Id}; ZeroLine={zeroLine}; Count={points.Count}; Points=" + string.Join(";", points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}")))); ⟦EOL⟧
-// 해설 L763: 비동기 완료를 기다립니다: await Step("IOF_PLAN", async () => { await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false); await WaitStopped(token).ConfigureAwait(false); if (Value(IofStart) != 0 || Value(IofAck) != 0) throw new Invali / 함수·델리게이트 또는 객체 생성자를 호출합니다: Step("IOF_PLAN", async () => { await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false); await WaitStopped(token).ConfigureAwait(false); if (Value(IofStart) != 0 || Value(IofAck) != 0) throw new In…
-L000763 |                 await Step("IOF_PLAN", async () => ⟦EOL⟧
-// 해설 L764: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000764 |                 { ⟦EOL⟧
-// 해설 L765: 비동기 완료를 기다립니다: await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([IofStart, IofAck, IofComplete], token)
-L000765 |                     await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L766: 비동기 완료를 기다립니다: await WaitStopped(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(token)
-L000766 |                     await WaitStopped(token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L767: 함수·델리게이트 또는 객체 생성자를 호출합니다: Value(IofStart) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Value(IofAck) / 조건에 따라 분기합니다: if (Value(IofStart) != 0 || Value(IofAck) != 0)
-L000767 |                     if (Value(IofStart) != 0 || Value(IofAck) != 0) ⟦EOL⟧
-// 해설 L768: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이전 IOF 요청/응답이 복귀되지 않았습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이전 IOF 요청/응답이 복귀되지 않았습니다.");
-L000768 |                         throw new InvalidOperationException("이전 IOF 요청/응답이 복귀되지 않았습니다."); ⟦EOL⟧
-// 해설 L769: 비동기 완료를 기다립니다: await Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token)
-L000769 |                     await Stage(IofComplete, 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L770: 비동기 완료를 기다립니다: await Stage(IofRead, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 0, token)
-L000770 |                     await Stage(IofRead, 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L771: 비동기 완료를 기다립니다: await Stage(IofRun, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 0, token)
-L000771 |                     await Stage(IofRun, 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L772: 비동기 완료를 기다립니다: await Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF")
-L000772 |                     await Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF").ConfigureAwait(false); ⟦EOL⟧
-// 해설 L773: 비동기 완료를 기다립니다: await Write("IOF_SETTING", zeroLine ? 1 : 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("IOF_SETTING", zeroLine ? 1 : 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("IOF_SETTING", zeroLine ? 1 : 0, token) / 조건에 따라 결과식을 선택합니다: zeroLine ? 1 : 0
-L000773 |                     await Write("IOF_SETTING", zeroLine ? 1 : 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L774: 비동기 완료를 기다립니다: await Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token) / 조건에 따라 결과식을 선택합니다: zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT"
-L000774 |                     await Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L775: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000775 |                     // @좌표 [스테이지이동] IOF배열 - 일반 IOF는 X, 0선은 Y만 순서대로 전송하며 역방향 재시도도 그 순서를 유지한다. ⟦EOL⟧
+L000698 |             { ⟦EOL⟧
+// 해설 L699: 조건에 따라 분기합니다: if (move && _moveOwned)
+L000699 |                 if (move && _moveOwned) ⟦EOL⟧
+// 해설 L700: 구문 블록 경계입니다 · 소속 Abort.
+L000700 |                 { ⟦EOL⟧
+// 해설 L701: 비동기 완료를 기다립니다: await Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true)
+L000701 |                     await Write("PROCESS_REVIEW_STOP_SIGNAL", 1, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L702: 비동기 완료를 기다립니다: await Write(MoveStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, cleanup.Token, cleanup: true)
+L000702 |                     await Write(MoveStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L703: 비동기 완료를 기다립니다: await Write(MoveAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, cleanup.Token, cleanup: true)
+L000703 |                     await Write(MoveAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L704: 비동기 완료를 기다립니다: await Stage(MoveComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(MoveComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(MoveComplete, 0, cleanup.Token)
+L000704 |                     await Stage(MoveComplete, 0, cleanup.Token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L705: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000705 |                     // @보호 [스테이지이동] 비정상정리 - STOP을 유지한 채 START/ACK를 내리고 Busy OFF 확인 후에만 STOP을 해제한다. ⟦EOL⟧
+// 해설 L706: 비동기 완료를 기다립니다: await WaitStopped(cleanup.Token, _moveMode, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(cleanup.Token, _moveMode, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(cleanup.Token, _moveMode, cleanup: true)
+L000706 |                     await WaitStopped(cleanup.Token, _moveMode, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L707: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("MOVE_STOP_CONFIRMED", $"Mode={_moveMode}; Busy=0; releasing STOP")
+L000707 |                     Record("MOVE_STOP_CONFIRMED", $"Mode={_moveMode}; Busy=0; releasing STOP"); ⟦EOL⟧
+// 해설 L708: 비동기 완료를 기다립니다: await Write(MoveStop, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, cleanup.Token, cleanup: true)
+L000708 |                     await Write(MoveStop, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L709: 값을 대상에 대입합니다: _moveOwned = false
+L000709 |                     _moveOwned = false; ⟦EOL⟧
+// 해설 L710: 구문 블록 경계입니다 · 소속 Abort.
+L000710 |                 } ⟦EOL⟧
+L000711 |  ⟦EOL⟧
+// 해설 L712: 조건에 따라 분기합니다: if (!move && _iofOwned)
+L000712 |                 if (!move && _iofOwned) ⟦EOL⟧
+// 해설 L713: 구문 블록 경계입니다 · 소속 Abort.
+L000713 |                 { ⟦EOL⟧
+// 해설 L714: 비동기 완료를 기다립니다: await Write(IofStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, cleanup.Token, cleanup: true)
+L000714 |                     await Write(IofStart, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L715: 비동기 완료를 기다립니다: await Write(IofAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, cleanup.Token, cleanup: true)
+L000715 |                     await Write(IofAck, 0, cleanup.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L716: 비동기 완료를 기다립니다: await Stage(IofComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, cleanup.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, cleanup.Token)
+L000716 |                     await Stage(IofComplete, 0, cleanup.Token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L717: 값을 대상에 대입합니다: _iofOwned = false
+L000717 |                     _iofOwned = false; ⟦EOL⟧
+// 해설 L718: 구문 블록 경계입니다 · 소속 Abort.
+L000718 |                 } ⟦EOL⟧
+// 해설 L719: 구문 블록 경계입니다 · 소속 Abort.
+L000719 |             } ⟦EOL⟧
+// 해설 L720: 지정 예외를 처리합니다: catch (Exception error)
+L000720 |             catch (Exception error) ⟦EOL⟧
+// 해설 L721: 구문 블록 경계입니다 · 소속 Abort.
+L000721 |             { ⟦EOL⟧
+// 해설 L722: 값을 대상에 대입합니다: _owner._cleanupFailures[_device] = 0
+L000722 |                 _owner._cleanupFailures[_device] = 0; ⟦EOL⟧
+// 해설 L723: 값을 대상에 대입합니다: _owner._failedSessions[_device] = this
+L000723 |                 _owner._failedSessions[_device] = this; ⟦EOL⟧
+// 해설 L724: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.Actions.SetError(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", "Stage 정리 실패: " + error.Message) / 조건에 따라 결과식을 선택합니다: move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR"
+L000724 |                 _owner.Actions.SetError(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", "Stage 정리 실패: " + error.Message); ⟦EOL⟧
+// 해설 L725: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.ReportFailure(CSequenceFailureException.Action(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", error)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CSequenceFailureException.Action(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", error) / 조건에 따라 결과식을 선택합니다: move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR"
+L000725 |                 _owner.ReportFailure(CSequenceFailureException.Action(move ? "MOVE_RELEASE" : "IOF_SIGNALS_CLEAR", error)); ⟦EOL⟧
+// 해설 L726: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("CLEANUP_ERROR", error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString()
+L000726 |                 Record("CLEANUP_ERROR", error.ToString()); ⟦EOL⟧
+// 해설 L727: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceError(error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString()
+L000727 |                 System.Diagnostics.Trace.TraceError(error.ToString()); ⟦EOL⟧
+// 해설 L728: 구문 블록 경계입니다 · 소속 Abort.
+L000728 |             } ⟦EOL⟧
+// 해설 L729: 구문 블록 경계입니다 · 소속 Abort.
+L000729 |         } ⟦EOL⟧
+L000730 |  ⟦EOL⟧
+// 해설 L731: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.RecoverStoppedOutputs(System.Threading.CancellationToken)
+L000731 |         internal async Task RecoverStoppedOutputs(CancellationToken token) ⟦EOL⟧
+// 해설 L732: 구문 블록 경계입니다 · 소속 RecoverStoppedOutputs.
+L000732 |         { ⟦EOL⟧
+// 해설 L733: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) / 정리할 자원을 선언합니다: using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); / 변수의 초기값을 지정합니다: limit = CancellationTokenSource.CreateLinkedTokenSource(token)
+L000733 |             using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); ⟦EOL⟧
+// 해설 L734: 함수·델리게이트 또는 객체 생성자를 호출합니다: limit.CancelAfter(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)
+L000734 |             limit.CancelAfter(TimeSpan.FromSeconds(5)); ⟦EOL⟧
+// 해설 L735: 비동기 완료를 기다립니다: await Write(MoveStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStart, 0, limit.Token, cleanup: true)
+L000735 |             await Write(MoveStart, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L736: 비동기 완료를 기다립니다: await Write(MoveAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveAck, 0, limit.Token, cleanup: true)
+L000736 |             await Write(MoveAck, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L737: 비동기 완료를 기다립니다: await Write(IofStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, limit.Token, cleanup: true)
+L000737 |             await Write(IofStart, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L738: 비동기 완료를 기다립니다: await Write(IofAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, limit.Token, cleanup: true)
+L000738 |             await Write(IofAck, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L739: 비동기 완료를 기다립니다: await WaitStopped(limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(limit.Token, cleanup: true)
+L000739 |             await WaitStopped(limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L740: 비동기 완료를 기다립니다: await Write(MoveStop, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, limit.Token, cleanup: true).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(MoveStop, 0, limit.Token, cleanup: true)
+L000740 |             await Write(MoveStop, 0, limit.Token, cleanup: true).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L741: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("MOVE_STOP_RECOVERED", "Disposed failed owner; fresh XY Busy=0; STOP/START/ACK/IOF outputs OFF confirmed")
+L000741 |             Record("MOVE_STOP_RECOVERED", "Disposed failed owner; fresh XY Busy=0; STOP/START/ACK/IOF outputs OFF confirmed"); ⟦EOL⟧
+// 해설 L742: 구문 블록 경계입니다 · 소속 RecoverStoppedOutputs.
+L000742 |         } ⟦EOL⟧
+L000743 |  ⟦EOL⟧
+// 해설 L744: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.RecoverRetainedStop(System.Threading.CancellationToken)
+L000744 |         internal async Task RecoverRetainedStop(CancellationToken token) ⟦EOL⟧
+// 해설 L745: 구문 블록 경계입니다 · 소속 RecoverRetainedStop.
+L000745 |         { ⟦EOL⟧
+// 해설 L746: 비동기 완료를 기다립니다: await InitialRead([MoveStop], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([MoveStop], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([MoveStop], token)
+L000746 |             await InitialRead([MoveStop], token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L747: 함수·델리게이트 또는 객체 생성자를 호출합니다: Value(MoveStop) / 지역 변수를 선언합니다: var stop = Value(MoveStop); / 변수의 초기값을 지정합니다: stop = Value(MoveStop)
+L000747 |             var stop = Value(MoveStop); ⟦EOL⟧
+// 해설 L748: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Review STOP은 0/1이어야 합니다.") / 조건에 따라 분기합니다: if (stop is not (0 or 1)) / 예외를 발생/전달합니다: throw new InvalidDataException("Review STOP은 0/1이어야 합니다.");
+L000748 |             if (stop is not (0 or 1)) throw new InvalidDataException("Review STOP은 0/1이어야 합니다."); ⟦EOL⟧
+// 해설 L749: 비동기 완료를 기다립니다: await RecoverStoppedOutputs(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RecoverStoppedOutputs(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RecoverStoppedOutputs(token) / 조건에 따라 분기합니다: if (stop == 1)
+L000749 |             if (stop == 1) await RecoverStoppedOutputs(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L750: 구문 블록 경계입니다 · 소속 RecoverRetainedStop.
+L000750 |         } ⟦EOL⟧
+L000751 |  ⟦EOL⟧
+// 해설 L752: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_IOF_PLAN> Drilling.Common.Station.CStageReviewSequences.Session.PrepareIof(System.Collections.Generic.IReadOnlyList<Drilling.Common.Station.ST_STAGE_
+L000752 |         public async Task<ST_STAGE_IOF_PLAN> PrepareIof(IReadOnlyList<ST_STAGE_IOF_POINT> points, bool zeroLine, CancellationToken token) ⟦EOL⟧
+// 해설 L753: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000753 |         { ⟦EOL⟧
+// 해설 L754: 값을 대상에 대입합니다: _scenario = "IOF"
+L000754 |             _scenario = "IOF"; ⟦EOL⟧
+// 해설 L755: 조건에 따라 분기합니다: if (_reviewXOnly)
+L000755 |             if (_reviewXOnly) ⟦EOL⟧
+// 해설 L756: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Review X 선대기 소유자는 IOF Buffer를 갱신할 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Review X 선대기 소유자는 IOF Buffer를 갱신할 수 없습니다.");
+L000756 |                 throw new InvalidOperationException("Review X 선대기 소유자는 IOF Buffer를 갱신할 수 없습니다."); ⟦EOL⟧
+// 해설 L757: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Any(point => !double.IsFinite(point.X) || !double.IsFinite(point.Y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(point.Y) / 조건에 따라 분기합니다: if (points.Count == 0 || points.Any(point => !double.IsFinite(point.X) || !double.IsFinite(point.Y)))
+L000757 |             if (points.Count == 0 || points.Any(point => !double.IsFinite(point.X) || !double.IsFinite(point.Y))) ⟦EOL⟧
+// 해설 L758: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("IOF 촬영 위치를 확인해 주세요.") / 예외를 발생/전달합니다: throw new ArgumentException("IOF 촬영 위치를 확인해 주세요.");
+L000758 |                 throw new ArgumentException("IOF 촬영 위치를 확인해 주세요."); ⟦EOL⟧
+// 해설 L759: 조건에 따라 분기합니다: if (zeroLine && points.Count is not (2 or 4))
+L000759 |             if (zeroLine && points.Count is not (2 or 4)) ⟦EOL⟧
+// 해설 L760: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("0선방어 촬영 개수는 2 또는 4개여야 합니다.") / 예외를 발생/전달합니다: throw new ArgumentException("0선방어 촬영 개수는 2 또는 4개여야 합니다.");
+L000760 |                 throw new ArgumentException("0선방어 촬영 개수는 2 또는 4개여야 합니다."); ⟦EOL⟧
+// 해설 L761: 조건에 따라 분기합니다: if (points.Count > 500)
+L000761 |             if (points.Count > 500) ⟦EOL⟧
+// 해설 L762: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("IOF 한 라인의 촬영 좌표는 최대 500개입니다. (W8300~W86E7)") / 예외를 발생/전달합니다: throw new ArgumentException("IOF 한 라인의 촬영 좌표는 최대 500개입니다. (W8300~W86E7)");
+L000762 |                 throw new ArgumentException("IOF 한 라인의 촬영 좌표는 최대 500개입니다. (W8300~W86E7)"); ⟦EOL⟧
+// 해설 L763: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000763 |             // @통신 [스테이지이동] IOF순서 - 좌표 Write/Readback -> START -> Stage COMPLETE -> START OFF -> ACK -> COMPLETE OFF -> ACK OFF 순서를 유지한다. ⟦EOL⟧
+// 해설 L764: 조건에 따라 분기합니다: if (!_simulation)
+L000764 |             if (!_simulation) ⟦EOL⟧
+// 해설 L765: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.ValidateIofReadiness(_device, points.Count)
+L000765 |                 _owner.ValidateIofReadiness(_device, points.Count); ⟦EOL⟧
+// 해설 L766: 비동기 완료를 기다립니다: await _operation.WaitAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _operation.WaitAsync(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _operation.WaitAsync(token)
+L000766 |             await _operation.WaitAsync(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L767: 예외 처리 범위입니다: try
+L000767 |             try ⟦EOL⟧
+// 해설 L768: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000768 |             { ⟦EOL⟧
+// 해설 L769: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(token)
+L000769 |                 Check(token); ⟦EOL⟧
+// 해설 L770: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.Actions.ResetToWaiting(IofActions)
+L000770 |                 _owner.Actions.ResetToWaiting(IofActions); ⟦EOL⟧
+// 해설 L771: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray())) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(points.ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToArray() / 지역 변수를 선언합니다: var plan = new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray())); / 변수의 초기값을 지정합니다: plan = new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray()))
+L000771 |                 var plan = new ST_STAGE_IOF_PLAN(Guid.NewGuid(), zeroLine, Array.AsReadOnly(points.ToArray())); ⟦EOL⟧
+// 해설 L772: 값을 대상에 대입합니다: _iofPlanId = plan.Id
+L000772 |                 _iofPlanId = plan.Id; ⟦EOL⟧
+// 해설 L773: 값을 대상에 대입합니다: _iofStartConfirmed = _iofAckConfirmed = false / 값을 대상에 대입합니다: _iofAckConfirmed = false
+L000773 |                 _iofStartConfirmed = _iofAckConfirmed = false; ⟦EOL⟧
+// 해설 L774: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("IOF_PLAN_CAPTURED", $"Plan={plan.Id}; ZeroLine={zeroLine}; Count={points.Count}; Points=" + string.Join(";", points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}")))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(";", points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}")) / 함수·델리게이트 또는 객
+L000774 |                 Record("IOF_PLAN_CAPTURED", $"Plan={plan.Id}; ZeroLine={zeroLine}; Count={points.Count}; Points=" + string.Join(";", points.Select((point, index) => FormattableString.Invariant($"{index + 1}:X={point.X},Y={point.Y}")))); ⟦EOL⟧
+// 해설 L775: 비동기 완료를 기다립니다: await Step("IOF_PLAN", async () => { await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false); await WaitStopped(token).ConfigureAwait(false); if (Value(IofStart) != 0 || Value(IofAck) != 0) throw new Invali / 함수·델리게이트 또는 객체 생성자를 호출합니다: Step("IOF_PLAN", async () => { await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false); await WaitStopped(token).ConfigureAwait(false); if (Value(IofStart) != 0 || Value(IofAck) != 0) throw new In…
+L000775 |                 await Step("IOF_PLAN", async () => ⟦EOL⟧
 // 해설 L776: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000776 |                     { ⟦EOL⟧
-// 해설 L777: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(p => zeroLine ? p.Y : p.X).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(p => zeroLine ? p.Y : p.X) / 조건에 따라 결과식을 선택합니다: zeroLine ? p.Y : p.X / 지역 변수를 선언합니다: var packed = points.Select(p => zeroLine ? p.Y : p.X).ToArray(); / 변수의 초기값을 지정합니다: packed = points.Select(p => zeroLine ? p.Y : p.X).ToArray()
-L000777 |                         var packed = points.Select(p => zeroLine ? p.Y : p.X).ToArray(); ⟦EOL⟧
-// 해설 L778: 함수·델리게이트 또는 객체 생성자를 호출합니다: Route("IOF_POS_ARRAY_1") / 지역 변수를 선언합니다: var buffer = Route("IOF_POS_ARRAY_1"); / 변수의 초기값을 지정합니다: buffer = Route("IOF_POS_ARRAY_1")
-L000778 |                         var buffer = Route("IOF_POS_ARRAY_1"); ⟦EOL⟧
-// 해설 L779: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.GetDoubleArrayCapacity(buffer.Id) / 조건에 따라 분기합니다: if (buffer.DataType != EN_MELSEC_DATA_TYPE.Double || packed.Length > _interfaces.Melsec.GetDoubleArrayCapacity(buffer.Id))
-L000779 |                         if (buffer.DataType != EN_MELSEC_DATA_TYPE.Double || packed.Length > _interfaces.Melsec.GetDoubleArrayCapacity(buffer.Id)) ⟦EOL⟧
-// 해설 L780: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("IOF 좌표 배열 맵의 자료형·저장 크기를 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("IOF 좌표 배열 맵의 자료형·저장 크기를 확인해 주세요.");
-L000780 |                             throw new InvalidOperationException("IOF 좌표 배열 맵의 자료형·저장 크기를 확인해 주세요."); ⟦EOL⟧
-// 해설 L781: 비동기 완료를 기다립니다: await Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token)
-L000781 |                         await Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L782: 비동기 완료를 기다립니다: await Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token) / 지역 변수를 선언합니다:
-L000782 |                         var readback = await Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L783: 함수·델리게이트 또는 객체 생성자를 호출합니다: readback.Zip(packed).Any(pair => Math.Abs(pair.First - pair.Second) > .000051) / 함수·델리게이트 또는 객체 생성자를 호출합니다: readback.Zip(packed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(pair.First - pair.Second) / 조건에 따라 분기합니다: if (readback.Count != packed.Length || readback.Zip(packed).Any(pair => Math.Abs(pair.First - pair.Second) > .000051))
-L000783 |                         if (readback.Count != packed.Length || readback.Zip(packed).Any(pair => Math.Abs(pair.First - pair.Second) > .000051)) ⟦EOL⟧
-// 해설 L784: 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("IOF 좌표 배열 읽기 확인 실패") / 예외를 발생/전달합니다: throw new IOException("IOF 좌표 배열 읽기 확인 실패");
-L000784 |                             throw new IOException("IOF 좌표 배열 읽기 확인 실패"); ⟦EOL⟧
-// 해설 L785: 조건에 따라 분기합니다: if (zeroLine)
-L000785 |                         if (zeroLine) ⟦EOL⟧
-// 해설 L786: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _owner._zeroSegments, 0)
-L000786 |                             Volatile.Write(ref _owner._zeroSegments, 0); ⟦EOL⟧
-// 해설 L787: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000787 |                     } ⟦EOL⟧
-L000788 |  ⟦EOL⟧
-// 해설 L789: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _owner._lastPlan, plan)
-L000789 |                     Volatile.Write(ref _owner._lastPlan, plan); ⟦EOL⟧
-// 해설 L790: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.Publish(_device, "IOF_COORDINATES_READY", points.Count)
-L000790 |                     _owner.Publish(_device, "IOF_COORDINATES_READY", points.Count); ⟦EOL⟧
-// 해설 L791: 값을 대상에 대입합니다: _iofOwned = true
-L000791 |                     _iofOwned = true; ⟦EOL⟧
-// 해설 L792: 비동기 완료를 기다립니다: await Write(IofStart, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 1, token)
-L000792 |                     await Write(IofStart, 1, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L793: 값을 대상에 대입합니다: _iofStartConfirmed = true
-L000793 |                     _iofStartConfirmed = true; ⟦EOL⟧
-// 해설 L794: 비동기 완료를 기다립니다: await Stage(IofRead, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 1, token)
-L000794 |                     await Stage(IofRead, 1, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L795: 비동기 완료를 기다립니다: await Stage(IofRun, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 1, token)
-L000795 |                     await Stage(IofRun, 1, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L796: 비동기 완료를 기다립니다: await Stage(IofComplete, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 1, token)
-L000796 |                     await Stage(IofComplete, 1, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L797: 비동기 완료를 기다립니다: await Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON")
-L000797 |                     await Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON").ConfigureAwait(false); ⟦EOL⟧
-// 해설 L798: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_IOF_PLAN> Drilling.Common.Station.CStageReviewSequences.Session.PrepareIof(System.Collections.Generic.IReadOnlyList<Drilling.Common.Station.ST_STAGE_
-L000798 |                 }).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L799: 비동기 완료를 기다립니다: await Step("IOF_SIGNALS_CLEAR", async () => { // @통신 [스테이지이동] IOF정리 - START를 먼저 내린 뒤 ACK를 올려야 Stage가 COMPLETE를 내린다. await Write(IofStart, 0, token).ConfigureAwait(false); await Write(IofAck, 1, token).ConfigureAwait(false); _iofAc / 함수·델리게이트 또는 객체 생성자를 호출합니다: Step("IOF_SIGNALS_CLEAR", async () => { // @통신 [스테이지이동] IOF정리 - START를 먼저 내린 뒤 ACK를 올려야 Stage가 COMPLETE를 내린다. await Write(IofStart, 0, token).ConfigureAwait(false); await Write(IofAck, 1, token).ConfigureAwait(false); _i…
-L000799 |                 await Step("IOF_SIGNALS_CLEAR", async () => ⟦EOL⟧
-// 해설 L800: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000800 |                 { ⟦EOL⟧
-// 해설 L801: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000801 |                     // @통신 [스테이지이동] IOF정리 - START를 먼저 내린 뒤 ACK를 올려야 Stage가 COMPLETE를 내린다. ⟦EOL⟧
-// 해설 L802: 비동기 완료를 기다립니다: await Write(IofStart, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, token)
-L000802 |                     await Write(IofStart, 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L803: 비동기 완료를 기다립니다: await Write(IofAck, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 1, token)
-L000803 |                     await Write(IofAck, 1, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L804: 값을 대상에 대입합니다: _iofAckConfirmed = true
-L000804 |                     _iofAckConfirmed = true; ⟦EOL⟧
-// 해설 L805: 비동기 완료를 기다립니다: await Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token)
-L000805 |                     await Stage(IofComplete, 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L806: 비동기 완료를 기다립니다: await Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF")
-L000806 |                     await Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF").ConfigureAwait(false); ⟦EOL⟧
-// 해설 L807: 비동기 완료를 기다립니다: await Write(IofAck, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, token)
-L000807 |                     await Write(IofAck, 0, token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L808: 값을 대상에 대입합니다: _iofOwned = false
-L000808 |                     _iofOwned = false; ⟦EOL⟧
-// 해설 L809: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_IOF_PLAN> Drilling.Common.Station.CStageReviewSequences.Session.PrepareIof(System.Collections.Generic.IReadOnlyList<Drilling.Common.Station.ST_STAGE_
-L000809 |                 }).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L810: 호출자에게 값 또는 제어를 반환합니다: return plan;
-L000810 |                 return plan; ⟦EOL⟧
-// 해설 L811: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000811 |             } ⟦EOL⟧
-// 해설 L812: 지정 예외를 처리합니다: catch (Exception error)
-L000812 |             catch (Exception error) ⟦EOL⟧
-// 해설 L813: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000813 |             { ⟦EOL⟧
-// 해설 L814: 비동기 완료를 기다립니다: await Abort(move: false).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Abort(move: false).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Abort(move: false)
-L000814 |                 await Abort(move: false).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L815: 조건에 따라 분기합니다: if (error is OperationCanceledException) / 예외를 발생/전달합니다: throw;
-L000815 |                 if (error is OperationCanceledException) throw; ⟦EOL⟧
-// 해설 L816: 함수·델리게이트 또는 객체 생성자를 호출합니다: CSequenceFailureException.Action("IOF_PLAN", error) / 지역 변수를 선언합니다: var failure = CSequenceFailureException.Action("IOF_PLAN", error); / 변수의 초기값을 지정합니다: failure = CSequenceFailureException.Action("IOF_PLAN", error)
-L000816 |                 var failure = CSequenceFailureException.Action("IOF_PLAN", error); ⟦EOL⟧
-// 해설 L817: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.ReportFailure(failure)
-L000817 |                 _owner.ReportFailure(failure); ⟦EOL⟧
-// 해설 L818: 예외를 발생/전달합니다: throw failure;
-L000818 |                 throw failure; ⟦EOL⟧
-// 해설 L819: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000819 |             } ⟦EOL⟧
-// 해설 L820: 종료 정리 구간입니다: finally
-L000820 |             finally ⟦EOL⟧
-// 해설 L821: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000821 |             { ⟦EOL⟧
-// 해설 L822: 함수·델리게이트 또는 객체 생성자를 호출합니다: _operation.Release()
-L000822 |                 _operation.Release(); ⟦EOL⟧
+L000776 |                 { ⟦EOL⟧
+// 해설 L777: 비동기 완료를 기다립니다: await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: InitialRead([IofStart, IofAck, IofComplete], token)
+L000777 |                     await InitialRead([IofStart, IofAck, IofComplete], token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L778: 비동기 완료를 기다립니다: await WaitStopped(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: WaitStopped(token)
+L000778 |                     await WaitStopped(token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L779: 함수·델리게이트 또는 객체 생성자를 호출합니다: Value(IofStart) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Value(IofAck) / 조건에 따라 분기합니다: if (Value(IofStart) != 0 || Value(IofAck) != 0)
+L000779 |                     if (Value(IofStart) != 0 || Value(IofAck) != 0) ⟦EOL⟧
+// 해설 L780: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("이전 IOF 요청/응답이 복귀되지 않았습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("이전 IOF 요청/응답이 복귀되지 않았습니다.");
+L000780 |                         throw new InvalidOperationException("이전 IOF 요청/응답이 복귀되지 않았습니다."); ⟦EOL⟧
+// 해설 L781: 비동기 완료를 기다립니다: await Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token)
+L000781 |                     await Stage(IofComplete, 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L782: 비동기 완료를 기다립니다: await Stage(IofRead, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 0, token)
+L000782 |                     await Stage(IofRead, 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L783: 비동기 완료를 기다립니다: await Stage(IofRun, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 0, token)
+L000783 |                     await Stage(IofRun, 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L784: 비동기 완료를 기다립니다: await Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF")
+L000784 |                     await Wait(IofComplete, 0, token, iofPhase: "INITIAL_COMPLETE_OFF").ConfigureAwait(false); ⟦EOL⟧
+// 해설 L785: 비동기 완료를 기다립니다: await Write("IOF_SETTING", zeroLine ? 1 : 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("IOF_SETTING", zeroLine ? 1 : 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write("IOF_SETTING", zeroLine ? 1 : 0, token) / 조건에 따라 결과식을 선택합니다: zeroLine ? 1 : 0
+L000785 |                     await Write("IOF_SETTING", zeroLine ? 1 : 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L786: 비동기 완료를 기다립니다: await Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token) / 조건에 따라 결과식을 선택합니다: zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT"
+L000786 |                     await Write(zeroLine ? "IOF_TRIGGER_ZERO_POINT_COUNT" : "IOF_TRIGGER_POINT_COUNT", points.Count, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L787: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000787 |                     // @좌표 [스테이지이동] IOF배열 - 일반 IOF는 X, 0선은 Y만 순서대로 전송하며 역방향 재시도도 그 순서를 유지한다. ⟦EOL⟧
+// 해설 L788: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000788 |                     { ⟦EOL⟧
+// 해설 L789: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(p => zeroLine ? p.Y : p.X).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Select(p => zeroLine ? p.Y : p.X) / 조건에 따라 결과식을 선택합니다: zeroLine ? p.Y : p.X / 지역 변수를 선언합니다: var packed = points.Select(p => zeroLine ? p.Y : p.X).ToArray(); / 변수의 초기값을 지정합니다: packed = points.Select(p => zeroLine ? p.Y : p.X).ToArray()
+L000789 |                         var packed = points.Select(p => zeroLine ? p.Y : p.X).ToArray(); ⟦EOL⟧
+// 해설 L790: 함수·델리게이트 또는 객체 생성자를 호출합니다: Route("IOF_POS_ARRAY_1") / 지역 변수를 선언합니다: var buffer = Route("IOF_POS_ARRAY_1"); / 변수의 초기값을 지정합니다: buffer = Route("IOF_POS_ARRAY_1")
+L000790 |                         var buffer = Route("IOF_POS_ARRAY_1"); ⟦EOL⟧
+// 해설 L791: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.GetDoubleArrayCapacity(buffer.Id) / 조건에 따라 분기합니다: if (buffer.DataType != EN_MELSEC_DATA_TYPE.Double || packed.Length > _interfaces.Melsec.GetDoubleArrayCapacity(buffer.Id))
+L000791 |                         if (buffer.DataType != EN_MELSEC_DATA_TYPE.Double || packed.Length > _interfaces.Melsec.GetDoubleArrayCapacity(buffer.Id)) ⟦EOL⟧
+// 해설 L792: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("IOF 좌표 배열 맵의 자료형·저장 크기를 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("IOF 좌표 배열 맵의 자료형·저장 크기를 확인해 주세요.");
+L000792 |                             throw new InvalidOperationException("IOF 좌표 배열 맵의 자료형·저장 크기를 확인해 주세요."); ⟦EOL⟧
+// 해설 L793: 비동기 완료를 기다립니다: await Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token)
+L000793 |                         await Task.Run(() => _interfaces.Melsec.WriteDoubleArray("IOF_POS_ARRAY_1", packed, token), token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L794: 비동기 완료를 기다립니다: await Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token) / 지역 변수를 선언합니다:
+L000794 |                         var readback = await Task.Run(() => _interfaces.Melsec.ReadDoubleArray("IOF_POS_ARRAY_1", packed.Length, token), token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L795: 함수·델리게이트 또는 객체 생성자를 호출합니다: readback.Zip(packed).Any(pair => Math.Abs(pair.First - pair.Second) > .000051) / 함수·델리게이트 또는 객체 생성자를 호출합니다: readback.Zip(packed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(pair.First - pair.Second) / 조건에 따라 분기합니다: if (readback.Count != packed.Length || readback.Zip(packed).Any(pair => Math.Abs(pair.First - pair.Second) > .000051))
+L000795 |                         if (readback.Count != packed.Length || readback.Zip(packed).Any(pair => Math.Abs(pair.First - pair.Second) > .000051)) ⟦EOL⟧
+// 해설 L796: 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("IOF 좌표 배열 읽기 확인 실패") / 예외를 발생/전달합니다: throw new IOException("IOF 좌표 배열 읽기 확인 실패");
+L000796 |                             throw new IOException("IOF 좌표 배열 읽기 확인 실패"); ⟦EOL⟧
+// 해설 L797: 조건에 따라 분기합니다: if (zeroLine)
+L000797 |                         if (zeroLine) ⟦EOL⟧
+// 해설 L798: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _owner._zeroSegments, 0)
+L000798 |                             Volatile.Write(ref _owner._zeroSegments, 0); ⟦EOL⟧
+// 해설 L799: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000799 |                     } ⟦EOL⟧
+L000800 |  ⟦EOL⟧
+// 해설 L801: 함수·델리게이트 또는 객체 생성자를 호출합니다: Volatile.Write(ref _owner._lastPlan, plan)
+L000801 |                     Volatile.Write(ref _owner._lastPlan, plan); ⟦EOL⟧
+// 해설 L802: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.Publish(_device, "IOF_COORDINATES_READY", points.Count)
+L000802 |                     _owner.Publish(_device, "IOF_COORDINATES_READY", points.Count); ⟦EOL⟧
+// 해설 L803: 값을 대상에 대입합니다: _iofOwned = true
+L000803 |                     _iofOwned = true; ⟦EOL⟧
+// 해설 L804: 비동기 완료를 기다립니다: await Write(IofStart, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 1, token)
+L000804 |                     await Write(IofStart, 1, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L805: 값을 대상에 대입합니다: _iofStartConfirmed = true
+L000805 |                     _iofStartConfirmed = true; ⟦EOL⟧
+// 해설 L806: 비동기 완료를 기다립니다: await Stage(IofRead, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRead, 1, token)
+L000806 |                     await Stage(IofRead, 1, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L807: 비동기 완료를 기다립니다: await Stage(IofRun, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofRun, 1, token)
+L000807 |                     await Stage(IofRun, 1, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L808: 비동기 완료를 기다립니다: await Stage(IofComplete, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 1, token)
+L000808 |                     await Stage(IofComplete, 1, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L809: 비동기 완료를 기다립니다: await Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON")
+L000809 |                     await Wait(IofComplete, 1, token, iofPhase: "REQUEST_COMPLETE_ON").ConfigureAwait(false); ⟦EOL⟧
+// 해설 L810: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_IOF_PLAN> Drilling.Common.Station.CStageReviewSequences.Session.PrepareIof(System.Collections.Generic.IReadOnlyList<Drilling.Common.Station.ST_STAGE_
+L000810 |                 }).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L811: 비동기 완료를 기다립니다: await Step("IOF_SIGNALS_CLEAR", async () => { // @통신 [스테이지이동] IOF정리 - START를 먼저 내린 뒤 ACK를 올려야 Stage가 COMPLETE를 내린다. await Write(IofStart, 0, token).ConfigureAwait(false); await Write(IofAck, 1, token).ConfigureAwait(false); _iofAc / 함수·델리게이트 또는 객체 생성자를 호출합니다: Step("IOF_SIGNALS_CLEAR", async () => { // @통신 [스테이지이동] IOF정리 - START를 먼저 내린 뒤 ACK를 올려야 Stage가 COMPLETE를 내린다. await Write(IofStart, 0, token).ConfigureAwait(false); await Write(IofAck, 1, token).ConfigureAwait(false); _i…
+L000811 |                 await Step("IOF_SIGNALS_CLEAR", async () => ⟦EOL⟧
+// 해설 L812: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000812 |                 { ⟦EOL⟧
+// 해설 L813: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000813 |                     // @통신 [스테이지이동] IOF정리 - START를 먼저 내린 뒤 ACK를 올려야 Stage가 COMPLETE를 내린다. ⟦EOL⟧
+// 해설 L814: 비동기 완료를 기다립니다: await Write(IofStart, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofStart, 0, token)
+L000814 |                     await Write(IofStart, 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L815: 비동기 완료를 기다립니다: await Write(IofAck, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 1, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 1, token)
+L000815 |                     await Write(IofAck, 1, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L816: 값을 대상에 대입합니다: _iofAckConfirmed = true
+L000816 |                     _iofAckConfirmed = true; ⟦EOL⟧
+// 해설 L817: 비동기 완료를 기다립니다: await Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Stage(IofComplete, 0, token)
+L000817 |                     await Stage(IofComplete, 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L818: 비동기 완료를 기다립니다: await Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF").ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF")
+L000818 |                     await Wait(IofComplete, 0, token, iofPhase: "ACK_COMPLETE_OFF").ConfigureAwait(false); ⟦EOL⟧
+// 해설 L819: 비동기 완료를 기다립니다: await Write(IofAck, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Write(IofAck, 0, token)
+L000819 |                     await Write(IofAck, 0, token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L820: 값을 대상에 대입합니다: _iofOwned = false
+L000820 |                     _iofOwned = false; ⟦EOL⟧
+// 해설 L821: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Station.ST_STAGE_IOF_PLAN> Drilling.Common.Station.CStageReviewSequences.Session.PrepareIof(System.Collections.Generic.IReadOnlyList<Drilling.Common.Station.ST_STAGE_
+L000821 |                 }).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L822: 호출자에게 값 또는 제어를 반환합니다: return plan;
+L000822 |                 return plan; ⟦EOL⟧
 // 해설 L823: 구문 블록 경계입니다 · 소속 PrepareIof.
 L000823 |             } ⟦EOL⟧
-// 해설 L824: 구문 블록 경계입니다 · 소속 PrepareIof.
-L000824 |         } ⟦EOL⟧
-L000825 |  ⟦EOL⟧
-// 해설 L826: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CStageReviewSequences.Session.InitializeZeroLineReadyY(double)
-L000826 |         public void InitializeZeroLineReadyY(double position) ⟦EOL⟧
-// 해설 L827: 구문 블록 경계입니다 · 소속 InitializeZeroLineReadyY.
-L000827 |         { ⟦EOL⟧
-// 해설 L828: 조건에 따라 분기합니다: if (!_simulation || !_stageBufferOwner)
-L000828 |             if (!_simulation || !_stageBufferOwner) ⟦EOL⟧
-// 해설 L829: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 Stage 시뮬레이션 소유권이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 Stage 시뮬레이션 소유권이 필요합니다.");
-L000829 |                 throw new InvalidOperationException("0선 Stage 시뮬레이션 소유권이 필요합니다."); ⟦EOL⟧
-// 해설 L830: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lease!.SetReportedPosition(EN_MANUAL_STAGE_AXIS.StageY, position)
-L000830 |             _lease!.SetReportedPosition(EN_MANUAL_STAGE_AXIS.StageY, position); ⟦EOL⟧
-// 해설 L831: 구문 블록 경계입니다 · 소속 InitializeZeroLineReadyY.
-L000831 |         } ⟦EOL⟧
-L000832 |  ⟦EOL⟧
-// 해설 L833: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000833 |         /// <summary> ⟦EOL⟧
-// 해설 L834: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000834 |         /// Starts the Stage-owned scan only in automatic simulation. Real Stage ⟦EOL⟧
-// 해설 L835: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000835 |         /// travel and triggers are owned by the PLC after IOF preparation; this ⟦EOL⟧
-// 해설 L836: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000836 |         /// method neither moves Review X nor compares individual capture positions. ⟦EOL⟧
-// 해설 L837: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000837 |         /// </summary> ⟦EOL⟧
-// 해설 L838: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CStageReviewSequences.Session.BeginZeroLineSimulation(Drilling.Common.Review.ST_ZERO_LINE_CYCLE_PLAN, System.Threading.CancellationToken)
-L000838 |         public void BeginZeroLineSimulation(ST_ZERO_LINE_CYCLE_PLAN plan, CancellationToken token) ⟦EOL⟧
-// 해설 L839: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
+// 해설 L824: 지정 예외를 처리합니다: catch (Exception error)
+L000824 |             catch (Exception error) ⟦EOL⟧
+// 해설 L825: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000825 |             { ⟦EOL⟧
+// 해설 L826: 비동기 완료를 기다립니다: await Abort(move: false).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Abort(move: false).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Abort(move: false)
+L000826 |                 await Abort(move: false).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L827: 조건에 따라 분기합니다: if (error is OperationCanceledException) / 예외를 발생/전달합니다: throw;
+L000827 |                 if (error is OperationCanceledException) throw; ⟦EOL⟧
+// 해설 L828: 함수·델리게이트 또는 객체 생성자를 호출합니다: CSequenceFailureException.Action("IOF_PLAN", error) / 지역 변수를 선언합니다: var failure = CSequenceFailureException.Action("IOF_PLAN", error); / 변수의 초기값을 지정합니다: failure = CSequenceFailureException.Action("IOF_PLAN", error)
+L000828 |                 var failure = CSequenceFailureException.Action("IOF_PLAN", error); ⟦EOL⟧
+// 해설 L829: 함수·델리게이트 또는 객체 생성자를 호출합니다: _owner.ReportFailure(failure)
+L000829 |                 _owner.ReportFailure(failure); ⟦EOL⟧
+// 해설 L830: 예외를 발생/전달합니다: throw failure;
+L000830 |                 throw failure; ⟦EOL⟧
+// 해설 L831: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000831 |             } ⟦EOL⟧
+// 해설 L832: 종료 정리 구간입니다: finally
+L000832 |             finally ⟦EOL⟧
+// 해설 L833: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000833 |             { ⟦EOL⟧
+// 해설 L834: 함수·델리게이트 또는 객체 생성자를 호출합니다: _operation.Release()
+L000834 |                 _operation.Release(); ⟦EOL⟧
+// 해설 L835: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000835 |             } ⟦EOL⟧
+// 해설 L836: 구문 블록 경계입니다 · 소속 PrepareIof.
+L000836 |         } ⟦EOL⟧
+L000837 |  ⟦EOL⟧
+// 해설 L838: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CStageReviewSequences.Session.InitializeZeroLineReadyY(double)
+L000838 |         public void InitializeZeroLineReadyY(double position) ⟦EOL⟧
+// 해설 L839: 구문 블록 경계입니다 · 소속 InitializeZeroLineReadyY.
 L000839 |         { ⟦EOL⟧
-// 해설 L840: 조건에 따라 분기합니다: if (!_stageBufferOwner)
-L000840 |             if (!_stageBufferOwner) ⟦EOL⟧
-// 해설 L841: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.");
-L000841 |                 throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다."); ⟦EOL⟧
-// 해설 L842: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(token)
-L000842 |             Check(token); ⟦EOL⟧
-// 해설 L843: 조건에 따라 분기합니다: if (_simulation && _automatic)
-L000843 |             if (_simulation && _automatic) ⟦EOL⟧
-// 해설 L844: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
-L000844 |             { ⟦EOL⟧
+// 해설 L840: 조건에 따라 분기합니다: if (!_simulation || !_stageBufferOwner)
+L000840 |             if (!_simulation || !_stageBufferOwner) ⟦EOL⟧
+// 해설 L841: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 Stage 시뮬레이션 소유권이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 Stage 시뮬레이션 소유권이 필요합니다.");
+L000841 |                 throw new InvalidOperationException("0선 Stage 시뮬레이션 소유권이 필요합니다."); ⟦EOL⟧
+// 해설 L842: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lease!.SetReportedPosition(EN_MANUAL_STAGE_AXIS.StageY, position)
+L000842 |             _lease!.SetReportedPosition(EN_MANUAL_STAGE_AXIS.StageY, position); ⟦EOL⟧
+// 해설 L843: 구문 블록 경계입니다 · 소속 InitializeZeroLineReadyY.
+L000843 |         } ⟦EOL⟧
+L000844 |  ⟦EOL⟧
 // 해설 L845: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000845 |                 // Stop one MELSEC coordinate unit beyond the threshold in SIM only. ⟦EOL⟧
+L000845 |         /// <summary> ⟦EOL⟧
 // 해설 L846: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000846 |                 // A strict passed-target check must not stall at an exact virtual endpoint. ⟦EOL⟧
-// 해설 L847: 지역 변수를 선언합니다: var simulatedEndY = plan.Motion.StageStartY + plan.Motion.StageDirection * (plan.Motion.StageStroke + .0001); / 변수의 초기값을 지정합니다: simulatedEndY = plan.Motion.StageStartY + plan.Motion.StageDirection * (plan.Motion.StageStroke + .0001)
-L000847 |                 var simulatedEndY = plan.Motion.StageStartY + plan.Motion.StageDirection * (plan.Motion.StageStroke + .0001); ⟦EOL⟧
-// 해설 L848: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lease!.Move(EN_MANUAL_STAGE_AXIS.StageY, simulatedEndY, plan.Motion.StageSpeed, plan.Motion.StageAcceleration)
-L000848 |                 _lease!.Move(EN_MANUAL_STAGE_AXIS.StageY, simulatedEndY, plan.Motion.StageSpeed, plan.Motion.StageAcceleration); ⟦EOL⟧
-// 해설 L849: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
-L000849 |             } ⟦EOL⟧
-// 해설 L850: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
-L000850 |         } ⟦EOL⟧
-L000851 |  ⟦EOL⟧
-// 해설 L852: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000852 |         /// <summary>After machining, wait for a stop beyond the target in the scan direction.</summary> ⟦EOL⟧
-// 해설 L853: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.WaitZeroLineEndPosition(Drilling.Common.Review.ST_ZERO_LINE_CYCLE_PLAN, System.Threading.CancellationToken)
-L000853 |         public async Task WaitZeroLineEndPosition(ST_ZERO_LINE_CYCLE_PLAN plan, CancellationToken token) ⟦EOL⟧
-// 해설 L854: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000854 |         { ⟦EOL⟧
-// 해설 L855: 조건에 따라 분기합니다: if (!_stageBufferOwner)
-L000855 |             if (!_stageBufferOwner) ⟦EOL⟧
-// 해설 L856: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.");
-L000856 |                 throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다."); ⟦EOL⟧
-// 해설 L857: 지역 변수를 선언합니다: var endY = plan.Motion.StageStartY + plan.Motion.StageDirection * plan.Motion.StageStroke; / 변수의 초기값을 지정합니다: endY = plan.Motion.StageStartY + plan.Motion.StageDirection * plan.Motion.StageStroke
-L000857 |             var endY = plan.Motion.StageStartY + plan.Motion.StageDirection * plan.Motion.StageStroke; ⟦EOL⟧
-// 해설 L858: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(endY) / 조건에 따라 분기합니다: if (!double.IsFinite(endY))
-L000858 |             if (!double.IsFinite(endY)) ⟦EOL⟧
-// 해설 L859: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("0선 Stage Y 가공 완료 위치가 유효하지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("0선 Stage Y 가공 완료 위치가 유효하지 않습니다.");
-L000859 |                 throw new InvalidDataException("0선 Stage Y 가공 완료 위치가 유효하지 않습니다."); ⟦EOL⟧
-// 해설 L860: 지역 변수를 선언합니다: var direction = plan.Motion.StageDirection; / 변수의 초기값을 지정합니다: direction = plan.Motion.StageDirection
-L000860 |             var direction = plan.Motion.StageDirection; ⟦EOL⟧
-// 해설 L861: 조건에 따라 분기합니다: if (direction is not (-1 or 1))
-L000861 |             if (direction is not (-1 or 1)) ⟦EOL⟧
-// 해설 L862: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("0선 Stage Y 가공 방향은 -1 또는 +1이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("0선 Stage Y 가공 방향은 -1 또는 +1이어야 합니다.");
-L000862 |                 throw new InvalidDataException("0선 Stage Y 가공 방향은 -1 또는 +1이어야 합니다."); ⟦EOL⟧
-// 해설 L863: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 지역 변수를 선언합니다: var clock = Stopwatch.StartNew(); / 변수의 초기값을 지정합니다: clock = Stopwatch.StartNew()
-L000863 |             var clock = Stopwatch.StartNew(); ⟦EOL⟧
-// 해설 L864: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) / 정리할 자원을 선언합니다: using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); / 변수의 초기값을 지정합니다: limit = CancellationTokenSource.CreateLinkedTokenSource(token)
-L000864 |             using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); ⟦EOL⟧
-// 해설 L865: 함수·델리게이트 또는 객체 생성자를 호출합니다: limit.CancelAfter(_owner._signalTimeout)
-L000865 |             limit.CancelAfter(_owner._signalTimeout); ⟦EOL⟧
-// 해설 L866: 지역 변수를 선언합니다: var ids = new[] { "MOTOR_STAGE_Y_CUR_POS", "MOTOR_STAGE_Y_BUSY" }; / 변수의 초기값을 지정합니다: ids = new[] { "MOTOR_STAGE_Y_CUR_POS", "MOTOR_STAGE_Y_BUSY" }
-L000866 |             var ids = new[] { "MOTOR_STAGE_Y_CUR_POS", "MOTOR_STAGE_Y_BUSY" }; ⟦EOL⟧
-// 해설 L867: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"Direction={direction}; TargetY={endY}; ElapsedMs={clock.ElapsedMilliseconds}; ")
-L000867 |             string Evidence() => FormattableString.Invariant($"Direction={direction}; TargetY={endY}; ElapsedMs={clock.ElapsedMilliseconds}; ") ⟦EOL⟧
-// 해설 L868: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(" | ", ids.Select(id => { try { return Describe(id); } catch (Exception error) { return $"{id}; DiagnosticUnavailable={error.Message}"; } })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ids.Select(id => { try { return Describe(id); } catch (Exception error) { return $"{id}; DiagnosticUnavailable={error.Message}"; } })
-L000868 |                 + string.Join(" | ", ids.Select(id => ⟦EOL⟧
-// 해설 L869: 구문 블록 경계입니다 · 소속 Evidence.
-L000869 |                 { ⟦EOL⟧
-// 해설 L870: 함수·델리게이트 또는 객체 생성자를 호출합니다: Describe(id) / 호출자에게 값 또는 제어를 반환합니다: return Describe(id); / 예외 처리 범위입니다: try
-L000870 |                     try { return Describe(id); } ⟦EOL⟧
-// 해설 L871: 지정 예외를 처리합니다: catch (Exception error) / 호출자에게 값 또는 제어를 반환합니다: return $"{id}; DiagnosticUnavailable={error.Message}";
-L000871 |                     catch (Exception error) { return $"{id}; DiagnosticUnavailable={error.Message}"; } ⟦EOL⟧
-// 해설 L872: 선언·서명/매개변수·접근 조건입니다 · string Evidence()
-L000872 |                 })); ⟦EOL⟧
-// 해설 L873: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("ZERO_LINE_STAGE_END_WAIT", FormattableString.Invariant($"TargetY={endY}; Direction={direction}; Required=PassedTarget AND Busy=0")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"TargetY={endY}; Direction={direction}; Required=PassedTarget AND Busy=0")
-L000873 |             Record("ZERO_LINE_STAGE_END_WAIT", FormattableString.Invariant($"TargetY={endY}; Direction={direction}; Required=PassedTarget AND Busy=0")); ⟦EOL⟧
-// 해설 L874: 예외 처리 범위입니다: try
-L000874 |             try ⟦EOL⟧
-// 해설 L875: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000875 |             { ⟦EOL⟧
-// 해설 L876: 조건을 먼저 확인하며 반복합니다: while (true)
-L000876 |                 while (true) ⟦EOL⟧
-// 해설 L877: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000877 |                 { ⟦EOL⟧
-// 해설 L878: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(limit.Token)
-L000878 |                     Check(limit.Token); ⟦EOL⟧
-// 해설 L879: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000879 |                     // This gate needs a new central-poller frame, just like motion arrival. ⟦EOL⟧
-// 해설 L880: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000880 |                     // Do not turn a transient Pending/Stale cache into a results failure. ⟦EOL⟧
-// 해설 L881: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L000881 |                     // Both inputs share a block; requesting them together avoids separate I/O. ⟦EOL⟧
-// 해설 L882: 조건에 따라 분기합니다: if (!_simulation)
-L000882 |                     if (!_simulation) ⟦EOL⟧
-// 해설 L883: 비동기 완료를 기다립니다: await RefreshInputs(ids, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(ids, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(ids, limit.Token)
-L000883 |                         await RefreshInputs(ids, limit.Token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L884: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(limit.Token)
-L000884 |                     Check(limit.Token); ⟦EOL⟧
-// 해설 L885: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.GetCachedSnapshot(ids, out _) / 조건에 따라 결과식을 선택합니다: _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _) / 지역 변수를 선언합니다: var values = _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _); / 변수의 초기값을 지정합니다: values = _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _)
-L000885 |                     var values = _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _); ⟦EOL⟧
-// 해설 L886: 함수·델리게이트 또는 객체 생성자를 호출합니다: ZeroLineFeedback(ids[0], values) / 지역 변수를 선언합니다: var y = ZeroLineFeedback(ids[0], values); / 변수의 초기값을 지정합니다: y = ZeroLineFeedback(ids[0], values)
-L000886 |                     var y = ZeroLineFeedback(ids[0], values); ⟦EOL⟧
-// 해설 L887: 함수·델리게이트 또는 객체 생성자를 호출합니다: ZeroLineFeedback(ids[1], values) / 지역 변수를 선언합니다: var busy = ZeroLineFeedback(ids[1], values); / 변수의 초기값을 지정합니다: busy = ZeroLineFeedback(ids[1], values)
-L000887 |                     var busy = ZeroLineFeedback(ids[1], values); ⟦EOL⟧
-// 해설 L888: 조건에 따라 결과식을 선택합니다: direction < 0 ? y < endY : y > endY / 지역 변수를 선언합니다: var passedTarget = direction < 0 ? y < endY : y > endY; / 변수의 초기값을 지정합니다: passedTarget = direction < 0 ? y < endY : y > endY
-L000888 |                     var passedTarget = direction < 0 ? y < endY : y > endY; ⟦EOL⟧
-// 해설 L889: 조건에 따라 분기합니다: if (passedTarget && busy == 0)
-L000889 |                     if (passedTarget && busy == 0) ⟦EOL⟧
-// 해설 L890: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000890 |                     { ⟦EOL⟧
-// 해설 L891: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("ZERO_LINE_STAGE_END_STOPPED", FormattableString.Invariant($"TargetY={endY}; ActualY={y}; Direction={direction}; PassedTarget=True; Busy={busy}; ElapsedMs={clock.ElapsedMilliseconds}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"TargetY={endY}; ActualY={y}; Direction={direction}; PassedTarget=True; Busy={busy}; ElapsedMs={clock.ElapsedMilliseconds}")
-L000891 |                         Record("ZERO_LINE_STAGE_END_STOPPED", FormattableString.Invariant($"TargetY={endY}; ActualY={y}; Direction={direction}; PassedTarget=True; Busy={busy}; ElapsedMs={clock.ElapsedMilliseconds}")); ⟦EOL⟧
-// 해설 L892: 호출자에게 값 또는 제어를 반환합니다: return;
-L000892 |                         return; ⟦EOL⟧
-// 해설 L893: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000893 |                     } ⟦EOL⟧
-// 해설 L894: 비동기 완료를 기다립니다: await Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token)
-L000894 |                     await Task.Delay(20, limit.Token).ConfigureAwait(false); ⟦EOL⟧
-// 해설 L895: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000895 |                 } ⟦EOL⟧
-// 해설 L896: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000896 |             } ⟦EOL⟧
-// 해설 L897: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stopRequested() / 지정 예외를 처리합니다: catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested)
-L000897 |             catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested) ⟦EOL⟧
-// 해설 L898: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000898 |             { ⟦EOL⟧
-// 해설 L899: 함수·델리게이트 또는 객체 생성자를 호출합니다: Evidence() / 지역 변수를 선언합니다: var detail = "0선 Stage Y 목표 통과 후 정지 대기 시간 초과: " + Evidence(); / 변수의 초기값을 지정합니다: detail = "0선 Stage Y 목표 통과 후 정지 대기 시간 초과: " + Evidence()
-L000899 |                 var detail = "0선 Stage Y 목표 통과 후 정지 대기 시간 초과: " + Evidence(); ⟦EOL⟧
-// 해설 L900: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("ZERO_LINE_STAGE_END_FAILED", detail)
-L000900 |                 Record("ZERO_LINE_STAGE_END_FAILED", detail); ⟦EOL⟧
-// 해설 L901: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException(detail, error) / 예외를 발생/전달합니다: throw new TimeoutException(detail, error);
-L000901 |                 throw new TimeoutException(detail, error); ⟦EOL⟧
+L000846 |         /// Starts the Stage-owned scan only in automatic simulation. Real Stage ⟦EOL⟧
+// 해설 L847: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000847 |         /// travel and triggers are owned by the PLC after IOF preparation; this ⟦EOL⟧
+// 해설 L848: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000848 |         /// method neither moves Review X nor compares individual capture positions. ⟦EOL⟧
+// 해설 L849: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000849 |         /// </summary> ⟦EOL⟧
+// 해설 L850: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Station.CStageReviewSequences.Session.BeginZeroLineSimulation(Drilling.Common.Review.ST_ZERO_LINE_CYCLE_PLAN, System.Threading.CancellationToken)
+L000850 |         public void BeginZeroLineSimulation(ST_ZERO_LINE_CYCLE_PLAN plan, CancellationToken token) ⟦EOL⟧
+// 해설 L851: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
+L000851 |         { ⟦EOL⟧
+// 해설 L852: 조건에 따라 분기합니다: if (!_stageBufferOwner)
+L000852 |             if (!_stageBufferOwner) ⟦EOL⟧
+// 해설 L853: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.");
+L000853 |                 throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다."); ⟦EOL⟧
+// 해설 L854: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(token)
+L000854 |             Check(token); ⟦EOL⟧
+// 해설 L855: 조건에 따라 분기합니다: if (_simulation && _automatic)
+L000855 |             if (_simulation && _automatic) ⟦EOL⟧
+// 해설 L856: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
+L000856 |             { ⟦EOL⟧
+// 해설 L857: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000857 |                 // Stop one MELSEC coordinate unit beyond the threshold in SIM only. ⟦EOL⟧
+// 해설 L858: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000858 |                 // A strict passed-target check must not stall at an exact virtual endpoint. ⟦EOL⟧
+// 해설 L859: 지역 변수를 선언합니다: var simulatedEndY = plan.Motion.StageStartY + plan.Motion.StageDirection * (plan.Motion.StageStroke + .0001); / 변수의 초기값을 지정합니다: simulatedEndY = plan.Motion.StageStartY + plan.Motion.StageDirection * (plan.Motion.StageStroke + .0001)
+L000859 |                 var simulatedEndY = plan.Motion.StageStartY + plan.Motion.StageDirection * (plan.Motion.StageStroke + .0001); ⟦EOL⟧
+// 해설 L860: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lease!.Move(EN_MANUAL_STAGE_AXIS.StageY, simulatedEndY, plan.Motion.StageSpeed, plan.Motion.StageAcceleration)
+L000860 |                 _lease!.Move(EN_MANUAL_STAGE_AXIS.StageY, simulatedEndY, plan.Motion.StageSpeed, plan.Motion.StageAcceleration); ⟦EOL⟧
+// 해설 L861: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
+L000861 |             } ⟦EOL⟧
+// 해설 L862: 구문 블록 경계입니다 · 소속 BeginZeroLineSimulation.
+L000862 |         } ⟦EOL⟧
+L000863 |  ⟦EOL⟧
+// 해설 L864: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000864 |         /// <summary>After machining, wait for a stop beyond the target in the scan direction.</summary> ⟦EOL⟧
+// 해설 L865: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.Common.Station.CStageReviewSequences.Session.WaitZeroLineEndPosition(Drilling.Common.Review.ST_ZERO_LINE_CYCLE_PLAN, System.Threading.CancellationToken)
+L000865 |         public async Task WaitZeroLineEndPosition(ST_ZERO_LINE_CYCLE_PLAN plan, CancellationToken token) ⟦EOL⟧
+// 해설 L866: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000866 |         { ⟦EOL⟧
+// 해설 L867: 조건에 따라 분기합니다: if (!_stageBufferOwner)
+L000867 |             if (!_stageBufferOwner) ⟦EOL⟧
+// 해설 L868: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다.");
+L000868 |                 throw new InvalidOperationException("0선 Stage Buffer 소유권이 필요합니다."); ⟦EOL⟧
+// 해설 L869: 지역 변수를 선언합니다: var endY = plan.Motion.StageStartY + plan.Motion.StageDirection * plan.Motion.StageStroke; / 변수의 초기값을 지정합니다: endY = plan.Motion.StageStartY + plan.Motion.StageDirection * plan.Motion.StageStroke
+L000869 |             var endY = plan.Motion.StageStartY + plan.Motion.StageDirection * plan.Motion.StageStroke; ⟦EOL⟧
+// 해설 L870: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(endY) / 조건에 따라 분기합니다: if (!double.IsFinite(endY))
+L000870 |             if (!double.IsFinite(endY)) ⟦EOL⟧
+// 해설 L871: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("0선 Stage Y 가공 완료 위치가 유효하지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("0선 Stage Y 가공 완료 위치가 유효하지 않습니다.");
+L000871 |                 throw new InvalidDataException("0선 Stage Y 가공 완료 위치가 유효하지 않습니다."); ⟦EOL⟧
+// 해설 L872: 지역 변수를 선언합니다: var direction = plan.Motion.StageDirection; / 변수의 초기값을 지정합니다: direction = plan.Motion.StageDirection
+L000872 |             var direction = plan.Motion.StageDirection; ⟦EOL⟧
+// 해설 L873: 조건에 따라 분기합니다: if (direction is not (-1 or 1))
+L000873 |             if (direction is not (-1 or 1)) ⟦EOL⟧
+// 해설 L874: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("0선 Stage Y 가공 방향은 -1 또는 +1이어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("0선 Stage Y 가공 방향은 -1 또는 +1이어야 합니다.");
+L000874 |                 throw new InvalidDataException("0선 Stage Y 가공 방향은 -1 또는 +1이어야 합니다."); ⟦EOL⟧
+// 해설 L875: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 지역 변수를 선언합니다: var clock = Stopwatch.StartNew(); / 변수의 초기값을 지정합니다: clock = Stopwatch.StartNew()
+L000875 |             var clock = Stopwatch.StartNew(); ⟦EOL⟧
+// 해설 L876: 함수·델리게이트 또는 객체 생성자를 호출합니다: CancellationTokenSource.CreateLinkedTokenSource(token) / 정리할 자원을 선언합니다: using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); / 변수의 초기값을 지정합니다: limit = CancellationTokenSource.CreateLinkedTokenSource(token)
+L000876 |             using var limit = CancellationTokenSource.CreateLinkedTokenSource(token); ⟦EOL⟧
+// 해설 L877: 함수·델리게이트 또는 객체 생성자를 호출합니다: limit.CancelAfter(_owner._signalTimeout)
+L000877 |             limit.CancelAfter(_owner._signalTimeout); ⟦EOL⟧
+// 해설 L878: 지역 변수를 선언합니다: var ids = new[] { "MOTOR_STAGE_Y_CUR_POS", "MOTOR_STAGE_Y_BUSY" }; / 변수의 초기값을 지정합니다: ids = new[] { "MOTOR_STAGE_Y_CUR_POS", "MOTOR_STAGE_Y_BUSY" }
+L000878 |             var ids = new[] { "MOTOR_STAGE_Y_CUR_POS", "MOTOR_STAGE_Y_BUSY" }; ⟦EOL⟧
+// 해설 L879: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"Direction={direction}; TargetY={endY}; ElapsedMs={clock.ElapsedMilliseconds}; ")
+L000879 |             string Evidence() => FormattableString.Invariant($"Direction={direction}; TargetY={endY}; ElapsedMs={clock.ElapsedMilliseconds}; ") ⟦EOL⟧
+// 해설 L880: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(" | ", ids.Select(id => { try { return Describe(id); } catch (Exception error) { return $"{id}; DiagnosticUnavailable={error.Message}"; } })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ids.Select(id => { try { return Describe(id); } catch (Exception error) { return $"{id}; DiagnosticUnavailable={error.Message}"; } })
+L000880 |                 + string.Join(" | ", ids.Select(id => ⟦EOL⟧
+// 해설 L881: 구문 블록 경계입니다 · 소속 Evidence.
+L000881 |                 { ⟦EOL⟧
+// 해설 L882: 함수·델리게이트 또는 객체 생성자를 호출합니다: Describe(id) / 호출자에게 값 또는 제어를 반환합니다: return Describe(id); / 예외 처리 범위입니다: try
+L000882 |                     try { return Describe(id); } ⟦EOL⟧
+// 해설 L883: 지정 예외를 처리합니다: catch (Exception error) / 호출자에게 값 또는 제어를 반환합니다: return $"{id}; DiagnosticUnavailable={error.Message}";
+L000883 |                     catch (Exception error) { return $"{id}; DiagnosticUnavailable={error.Message}"; } ⟦EOL⟧
+// 해설 L884: 선언·서명/매개변수·접근 조건입니다 · string Evidence()
+L000884 |                 })); ⟦EOL⟧
+// 해설 L885: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("ZERO_LINE_STAGE_END_WAIT", FormattableString.Invariant($"TargetY={endY}; Direction={direction}; Required=PassedTarget AND Busy=0")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"TargetY={endY}; Direction={direction}; Required=PassedTarget AND Busy=0")
+L000885 |             Record("ZERO_LINE_STAGE_END_WAIT", FormattableString.Invariant($"TargetY={endY}; Direction={direction}; Required=PassedTarget AND Busy=0")); ⟦EOL⟧
+// 해설 L886: 예외 처리 범위입니다: try
+L000886 |             try ⟦EOL⟧
+// 해설 L887: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000887 |             { ⟦EOL⟧
+// 해설 L888: 조건을 먼저 확인하며 반복합니다: while (true)
+L000888 |                 while (true) ⟦EOL⟧
+// 해설 L889: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000889 |                 { ⟦EOL⟧
+// 해설 L890: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(limit.Token)
+L000890 |                     Check(limit.Token); ⟦EOL⟧
+// 해설 L891: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000891 |                     // This gate needs a new central-poller frame, just like motion arrival. ⟦EOL⟧
+// 해설 L892: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000892 |                     // Do not turn a transient Pending/Stale cache into a results failure. ⟦EOL⟧
+// 해설 L893: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000893 |                     // Both inputs share a block; requesting them together avoids separate I/O. ⟦EOL⟧
+// 해설 L894: 조건에 따라 분기합니다: if (!_simulation)
+L000894 |                     if (!_simulation) ⟦EOL⟧
+// 해설 L895: 비동기 완료를 기다립니다: await RefreshInputs(ids, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(ids, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshInputs(ids, limit.Token)
+L000895 |                         await RefreshInputs(ids, limit.Token).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L896: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check(limit.Token)
+L000896 |                     Check(limit.Token); ⟦EOL⟧
+// 해설 L897: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.GetCachedSnapshot(ids, out _) / 조건에 따라 결과식을 선택합니다: _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _) / 지역 변수를 선언합니다: var values = _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _); / 변수의 초기값을 지정합니다: values = _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _)
+L000897 |                     var values = _simulation ? null : _interfaces.Melsec.GetCachedSnapshot(ids, out _); ⟦EOL⟧
+// 해설 L898: 함수·델리게이트 또는 객체 생성자를 호출합니다: ZeroLineFeedback(ids[0], values) / 지역 변수를 선언합니다: var y = ZeroLineFeedback(ids[0], values); / 변수의 초기값을 지정합니다: y = ZeroLineFeedback(ids[0], values)
+L000898 |                     var y = ZeroLineFeedback(ids[0], values); ⟦EOL⟧
+// 해설 L899: 함수·델리게이트 또는 객체 생성자를 호출합니다: ZeroLineFeedback(ids[1], values) / 지역 변수를 선언합니다: var busy = ZeroLineFeedback(ids[1], values); / 변수의 초기값을 지정합니다: busy = ZeroLineFeedback(ids[1], values)
+L000899 |                     var busy = ZeroLineFeedback(ids[1], values); ⟦EOL⟧
+// 해설 L900: 조건에 따라 결과식을 선택합니다: direction < 0 ? y < endY : y > endY / 지역 변수를 선언합니다: var passedTarget = direction < 0 ? y < endY : y > endY; / 변수의 초기값을 지정합니다: passedTarget = direction < 0 ? y < endY : y > endY
+L000900 |                     var passedTarget = direction < 0 ? y < endY : y > endY; ⟦EOL⟧
+// 해설 L901: 조건에 따라 분기합니다: if (passedTarget && busy == 0)
+L000901 |                     if (passedTarget && busy == 0) ⟦EOL⟧
 // 해설 L902: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000902 |             } ⟦EOL⟧
-// 해설 L903: 지정 예외를 처리합니다: catch (Exception error)
-L000903 |             catch (Exception error) ⟦EOL⟧
-// 해설 L904: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000904 |             { ⟦EOL⟧
-// 해설 L905: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record(error is OperationCanceledException ? "ZERO_LINE_STAGE_END_CANCELED" : "ZERO_LINE_STAGE_END_FAILED", Evidence() + "; " + error.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Evidence() / 조건에 따라 결과식을 선택합니다: error is OperationCanceledException ? "ZERO_LINE_STAGE_END_CANCELED" : "ZERO_LINE_STAGE_END_FAILED"
-L000905 |                 Record(error is OperationCanceledException ? "ZERO_LINE_STAGE_END_CANCELED" : "ZERO_LINE_STAGE_END_FAILED", Evidence() + "; " + error.Message); ⟦EOL⟧
-// 해설 L906: 예외를 발생/전달합니다: throw;
-L000906 |                 throw; ⟦EOL⟧
+L000902 |                     { ⟦EOL⟧
+// 해설 L903: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("ZERO_LINE_STAGE_END_STOPPED", FormattableString.Invariant($"TargetY={endY}; ActualY={y}; Direction={direction}; PassedTarget=True; Busy={busy}; ElapsedMs={clock.ElapsedMilliseconds}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormattableString.Invariant($"TargetY={endY}; ActualY={y}; Direction={direction}; PassedTarget=True; Busy={busy}; ElapsedMs={clock.ElapsedMilliseconds}")
+L000903 |                         Record("ZERO_LINE_STAGE_END_STOPPED", FormattableString.Invariant($"TargetY={endY}; ActualY={y}; Direction={direction}; PassedTarget=True; Busy={busy}; ElapsedMs={clock.ElapsedMilliseconds}")); ⟦EOL⟧
+// 해설 L904: 호출자에게 값 또는 제어를 반환합니다: return;
+L000904 |                         return; ⟦EOL⟧
+// 해설 L905: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000905 |                     } ⟦EOL⟧
+// 해설 L906: 비동기 완료를 기다립니다: await Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20, limit.Token)
+L000906 |                     await Task.Delay(20, limit.Token).ConfigureAwait(false); ⟦EOL⟧
 // 해설 L907: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000907 |             } ⟦EOL⟧
+L000907 |                 } ⟦EOL⟧
 // 해설 L908: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
-L000908 |         } ⟦EOL⟧
-L000909 |  ⟦EOL⟧
-// 해설 L910: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Station.CStageReviewSequences.Session.ZeroLineFeedback(string, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE>?)
-L000910 |         private double ZeroLineFeedback(string id, IReadOnlyDictionary<string, ST_MELSEC_CACHED_VALUE>? values = null) ⟦EOL⟧
-// 해설 L911: 구문 블록 경계입니다 · 소속 ZeroLineFeedback.
-L000911 |         { ⟦EOL⟧
-// 해설 L912: 조건에 따라 분기합니다: if (_simulation)
-L000912 |             if (_simulation) ⟦EOL⟧
-// 해설 L913: 함수·델리게이트 또는 객체 생성자를 호출합니다: Feedback(id) / 호출자에게 값 또는 제어를 반환합니다: return Feedback(id);
-L000913 |                 return Feedback(id); ⟦EOL⟧
-// 해설 L914: 함수·델리게이트 또는 객체 생성자를 호출합니다: Route(id) / 지역 변수를 선언합니다: var row = Route(id); / 변수의 초기값을 지정합니다: row = Route(id)
-L000914 |             var row = Route(id); ⟦EOL⟧
-// 해설 L915: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.GetCachedValue(id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.GetValueOrDefault(id) / 조건에 따라 결과식을 선택합니다: values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id) / 지역 변수를 선언합니다: var sample = values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id); / 변수의 초기값을 지정합니다: sample = values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id)
-L000915 |             var sample = values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id); ⟦EOL⟧
-// 해설 L916: 조건에 따라 분기합니다: if (row.Direction != EN_MELSEC_DIRECTION.In || row.Access is not (EN_MELSEC_ACCESS.Read or EN_MELSEC_ACCESS.ReadWrite) || string.IsNullOrWhiteSpace(row.Address) || row.Address.Equals("UNASSIGNED", StringComparison.OrdinalIgn…)
-L000916 |             if (row.Direction != EN_MELSEC_DIRECTION.In || row.Access is not (EN_MELSEC_ACCESS.Read or EN_MELSEC_ACCESS.ReadWrite) ⟦EOL⟧
-// 해설 L917: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(row.Address) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Address.Equals("UNASSIGNED", StringComparison.OrdinalIgnoreCase)
-L000917 |                 || string.IsNullOrWhiteSpace(row.Address) || row.Address.Equals("UNASSIGNED", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
-// 해설 L918: 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(2)
-L000918 |                 || sample is not { IsValid: true, Value: not null, UpdatedAt: not null } || DateTimeOffset.UtcNow - sample.UpdatedAt > TimeSpan.FromSeconds(2)) ⟦EOL⟧
-// 해설 L919: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 위치/상태의 유효한 최신 MELSEC 입력 스냅샷이 필요합니다: " + Describe(id)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Describe(id) / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 위치/상태의 유효한 최신 MELSEC 입력 스냅샷이 필요합니다: " + Describe(id));
-L000919 |                 throw new InvalidOperationException("0선 위치/상태의 유효한 최신 MELSEC 입력 스냅샷이 필요합니다: " + Describe(id)); ⟦EOL⟧
-// 해설 L920: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var result = Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: result = Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture)
-L000920 |             var result = Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture); ⟦EOL⟧
-// 해설 L921: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(result) / 조건에 따라 분기합니다: if (!double.IsFinite(result))
-L000921 |             if (!double.IsFinite(result)) ⟦EOL⟧
-// 해설 L922: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("0선 위치/상태 값이 유효하지 않습니다: " + id) / 예외를 발생/전달합니다: throw new InvalidDataException("0선 위치/상태 값이 유효하지 않습니다: " + id);
-L000922 |                 throw new InvalidDataException("0선 위치/상태 값이 유효하지 않습니다: " + id); ⟦EOL⟧
-// 해설 L923: 호출자에게 값 또는 제어를 반환합니다: return result;
-L000923 |             return result; ⟦EOL⟧
-// 해설 L924: 구문 블록 경계입니다 · 소속 ZeroLineFeedback.
-L000924 |         } ⟦EOL⟧
-L000925 |  ⟦EOL⟧
-// 해설 L926: 구문 블록 경계입니다.
-L000926 |     } ⟦EOL⟧
-// 해설 L927: 구문 블록 경계입니다.
-L000927 | } ⟦EOL⟧
-L000928 |  ⟦EOL⟧
-// 해설 L929: 타입의 구조/상속 선언입니다: public enum EN_STAGE_MOVE_MODE
-L000929 | public enum EN_STAGE_MOVE_MODE ⟦EOL⟧
-// 해설 L930: 구문 블록 경계입니다.
-L000930 | { ⟦EOL⟧
-// 해설 L931: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STAGE_MOVE_MODE.XY
-L000931 |     XY, ⟦EOL⟧
-// 해설 L932: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STAGE_MOVE_MODE.ReviewX
-L000932 |     ReviewX, ⟦EOL⟧
-// 해설 L933: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STAGE_MOVE_MODE.StageY
-L000933 |     StageY ⟦EOL⟧
-// 해설 L934: 구문 블록 경계입니다.
-L000934 | } ⟦EOL⟧
-L000935 |  ⟦EOL⟧
-// 해설 L936: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_MOVE_TARGET(double X, double Y, double SpeedX, double SpeedY, double AccelerationX = 150, EN_STAGE_MOVE_MODE Mode = EN_STAGE_MOVE_MODE.XY);
-L000936 | public sealed record ST_STAGE_MOVE_TARGET(double X, double Y, double SpeedX, double SpeedY, double AccelerationX = 150, EN_STAGE_MOVE_MODE Mode = EN_STAGE_MOVE_MODE.XY); ⟦EOL⟧
-// 해설 L937: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_IOF_POINT(double X, double Y);
-L000937 | public sealed record ST_STAGE_IOF_POINT(double X, double Y); ⟦EOL⟧
-// 해설 L938: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_IOF_PLAN(Guid Id, bool ZeroLine, IReadOnlyList<ST_STAGE_IOF_POINT> Points);
-L000938 | public sealed record ST_STAGE_IOF_PLAN(Guid Id, bool ZeroLine, IReadOnlyList<ST_STAGE_IOF_POINT> Points); ⟦EOL⟧
-// 해설 L939: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_FLOW_EVENT(long Number, int DeviceNo, string Phase, double? Value = null)
-L000939 | public sealed record ST_STAGE_FLOW_EVENT(long Number, int DeviceNo, string Phase, double? Value = null) ⟦EOL⟧
-// 해설 L940: 구문 블록 경계입니다.
-L000940 | { ⟦EOL⟧
-// 해설 L941: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.ST_STAGE_FLOW_EVENT.Detail
-L000941 |     public string Detail { get; init; } = ""; ⟦EOL⟧
+L000908 |             } ⟦EOL⟧
+// 해설 L909: 함수·델리게이트 또는 객체 생성자를 호출합니다: _stopRequested() / 지정 예외를 처리합니다: catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested)
+L000909 |             catch (OperationCanceledException error) when (!token.IsCancellationRequested && !_stopRequested() && limit.IsCancellationRequested) ⟦EOL⟧
+// 해설 L910: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000910 |             { ⟦EOL⟧
+// 해설 L911: 함수·델리게이트 또는 객체 생성자를 호출합니다: Evidence() / 지역 변수를 선언합니다: var detail = "0선 Stage Y 목표 통과 후 정지 대기 시간 초과: " + Evidence(); / 변수의 초기값을 지정합니다: detail = "0선 Stage Y 목표 통과 후 정지 대기 시간 초과: " + Evidence()
+L000911 |                 var detail = "0선 Stage Y 목표 통과 후 정지 대기 시간 초과: " + Evidence(); ⟦EOL⟧
+// 해설 L912: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record("ZERO_LINE_STAGE_END_FAILED", detail)
+L000912 |                 Record("ZERO_LINE_STAGE_END_FAILED", detail); ⟦EOL⟧
+// 해설 L913: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TimeoutException(detail, error) / 예외를 발생/전달합니다: throw new TimeoutException(detail, error);
+L000913 |                 throw new TimeoutException(detail, error); ⟦EOL⟧
+// 해설 L914: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000914 |             } ⟦EOL⟧
+// 해설 L915: 지정 예외를 처리합니다: catch (Exception error)
+L000915 |             catch (Exception error) ⟦EOL⟧
+// 해설 L916: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000916 |             { ⟦EOL⟧
+// 해설 L917: 함수·델리게이트 또는 객체 생성자를 호출합니다: Record(error is OperationCanceledException ? "ZERO_LINE_STAGE_END_CANCELED" : "ZERO_LINE_STAGE_END_FAILED", Evidence() + "; " + error.Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Evidence() / 조건에 따라 결과식을 선택합니다: error is OperationCanceledException ? "ZERO_LINE_STAGE_END_CANCELED" : "ZERO_LINE_STAGE_END_FAILED"
+L000917 |                 Record(error is OperationCanceledException ? "ZERO_LINE_STAGE_END_CANCELED" : "ZERO_LINE_STAGE_END_FAILED", Evidence() + "; " + error.Message); ⟦EOL⟧
+// 해설 L918: 예외를 발생/전달합니다: throw;
+L000918 |                 throw; ⟦EOL⟧
+// 해설 L919: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000919 |             } ⟦EOL⟧
+// 해설 L920: 구문 블록 경계입니다 · 소속 WaitZeroLineEndPosition.
+L000920 |         } ⟦EOL⟧
+L000921 |  ⟦EOL⟧
+// 해설 L922: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Station.CStageReviewSequences.Session.ZeroLineFeedback(string, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE>?)
+L000922 |         private double ZeroLineFeedback(string id, IReadOnlyDictionary<string, ST_MELSEC_CACHED_VALUE>? values = null) ⟦EOL⟧
+// 해설 L923: 구문 블록 경계입니다 · 소속 ZeroLineFeedback.
+L000923 |         { ⟦EOL⟧
+// 해설 L924: 조건에 따라 분기합니다: if (_simulation)
+L000924 |             if (_simulation) ⟦EOL⟧
+// 해설 L925: 함수·델리게이트 또는 객체 생성자를 호출합니다: Feedback(id) / 호출자에게 값 또는 제어를 반환합니다: return Feedback(id);
+L000925 |                 return Feedback(id); ⟦EOL⟧
+// 해설 L926: 함수·델리게이트 또는 객체 생성자를 호출합니다: Route(id) / 지역 변수를 선언합니다: var row = Route(id); / 변수의 초기값을 지정합니다: row = Route(id)
+L000926 |             var row = Route(id); ⟦EOL⟧
+// 해설 L927: 함수·델리게이트 또는 객체 생성자를 호출합니다: _interfaces.Melsec.GetCachedValue(id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: values.GetValueOrDefault(id) / 조건에 따라 결과식을 선택합니다: values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id) / 지역 변수를 선언합니다: var sample = values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id); / 변수의 초기값을 지정합니다: sample = values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id)
+L000927 |             var sample = values is null ? _interfaces.Melsec.GetCachedValue(id) : values.GetValueOrDefault(id); ⟦EOL⟧
+// 해설 L928: 조건에 따라 분기합니다: if (row.Direction != EN_MELSEC_DIRECTION.In || row.Access is not (EN_MELSEC_ACCESS.Read or EN_MELSEC_ACCESS.ReadWrite) || string.IsNullOrWhiteSpace(row.Address) || row.Address.Equals("UNASSIGNED", StringComparison.OrdinalIgn…)
+L000928 |             if (row.Direction != EN_MELSEC_DIRECTION.In || row.Access is not (EN_MELSEC_ACCESS.Read or EN_MELSEC_ACCESS.ReadWrite) ⟦EOL⟧
+// 해설 L929: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(row.Address) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Address.Equals("UNASSIGNED", StringComparison.OrdinalIgnoreCase)
+L000929 |                 || string.IsNullOrWhiteSpace(row.Address) || row.Address.Equals("UNASSIGNED", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L930: 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(2)
+L000930 |                 || sample is not { IsValid: true, Value: not null, UpdatedAt: not null } || DateTimeOffset.UtcNow - sample.UpdatedAt > TimeSpan.FromSeconds(2)) ⟦EOL⟧
+// 해설 L931: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("0선 위치/상태의 유효한 최신 MELSEC 입력 스냅샷이 필요합니다: " + Describe(id)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Describe(id) / 예외를 발생/전달합니다: throw new InvalidOperationException("0선 위치/상태의 유효한 최신 MELSEC 입력 스냅샷이 필요합니다: " + Describe(id));
+L000931 |                 throw new InvalidOperationException("0선 위치/상태의 유효한 최신 MELSEC 입력 스냅샷이 필요합니다: " + Describe(id)); ⟦EOL⟧
+// 해설 L932: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var result = Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: result = Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture)
+L000932 |             var result = Convert.ToDouble(sample.Value, CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L933: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(result) / 조건에 따라 분기합니다: if (!double.IsFinite(result))
+L000933 |             if (!double.IsFinite(result)) ⟦EOL⟧
+// 해설 L934: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("0선 위치/상태 값이 유효하지 않습니다: " + id) / 예외를 발생/전달합니다: throw new InvalidDataException("0선 위치/상태 값이 유효하지 않습니다: " + id);
+L000934 |                 throw new InvalidDataException("0선 위치/상태 값이 유효하지 않습니다: " + id); ⟦EOL⟧
+// 해설 L935: 호출자에게 값 또는 제어를 반환합니다: return result;
+L000935 |             return result; ⟦EOL⟧
+// 해설 L936: 구문 블록 경계입니다 · 소속 ZeroLineFeedback.
+L000936 |         } ⟦EOL⟧
+L000937 |  ⟦EOL⟧
+// 해설 L938: 구문 블록 경계입니다.
+L000938 |     } ⟦EOL⟧
+// 해설 L939: 구문 블록 경계입니다.
+L000939 | } ⟦EOL⟧
+L000940 |  ⟦EOL⟧
+// 해설 L941: 타입의 구조/상속 선언입니다: public enum EN_STAGE_MOVE_MODE
+L000941 | public enum EN_STAGE_MOVE_MODE ⟦EOL⟧
 // 해설 L942: 구문 블록 경계입니다.
-L000942 | } ⟦EOL⟧
+L000942 | { ⟦EOL⟧
+// 해설 L943: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STAGE_MOVE_MODE.XY
+L000943 |     XY, ⟦EOL⟧
+// 해설 L944: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STAGE_MOVE_MODE.ReviewX
+L000944 |     ReviewX, ⟦EOL⟧
+// 해설 L945: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Station.EN_STAGE_MOVE_MODE.StageY
+L000945 |     StageY ⟦EOL⟧
+// 해설 L946: 구문 블록 경계입니다.
+L000946 | } ⟦EOL⟧
+L000947 |  ⟦EOL⟧
+// 해설 L948: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_MOVE_TARGET(double X, double Y, double SpeedX, double SpeedY, double AccelerationX = 150, EN_STAGE_MOVE_MODE Mode = EN_STAGE_MOVE_MODE.XY);
+L000948 | public sealed record ST_STAGE_MOVE_TARGET(double X, double Y, double SpeedX, double SpeedY, double AccelerationX = 150, EN_STAGE_MOVE_MODE Mode = EN_STAGE_MOVE_MODE.XY); ⟦EOL⟧
+// 해설 L949: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_IOF_POINT(double X, double Y);
+L000949 | public sealed record ST_STAGE_IOF_POINT(double X, double Y); ⟦EOL⟧
+// 해설 L950: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_IOF_PLAN(Guid Id, bool ZeroLine, IReadOnlyList<ST_STAGE_IOF_POINT> Points);
+L000950 | public sealed record ST_STAGE_IOF_PLAN(Guid Id, bool ZeroLine, IReadOnlyList<ST_STAGE_IOF_POINT> Points); ⟦EOL⟧
+// 해설 L951: 타입의 구조/상속 선언입니다: public sealed record ST_STAGE_FLOW_EVENT(long Number, int DeviceNo, string Phase, double? Value = null)
+L000951 | public sealed record ST_STAGE_FLOW_EVENT(long Number, int DeviceNo, string Phase, double? Value = null) ⟦EOL⟧
+// 해설 L952: 구문 블록 경계입니다.
+L000952 | { ⟦EOL⟧
+// 해설 L953: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Station.ST_STAGE_FLOW_EVENT.Detail
+L000953 |     public string Detail { get; init; } = ""; ⟦EOL⟧
+// 해설 L954: 구문 블록 경계입니다.
+L000954 | } ⟦EOL⟧

@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "scope": "documentation verification, not equipment correctness",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "comparisonCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "codeReferenceCoverage": {
+    "trackedFiles": 3638,
+    "filePages": 3638,
+    "byKind": {
+      "build_or_reference": 170,
+      "data_schema": 1627,
+      "code": 1769,
+      "binary_reference": 72
+    },
+    "csharpFiles": 273,
+    "typeCount": 1215,
+    "memberCount": 20222,
+    "callSites": 72714,
+    "sourceLines": 40267543,
+    "annotatedFiles": 1939,
+    "ragRecords": 384090
+  },
+  "manualSourceReview": {
+    "chapters": 19,
+    "navigationGuides": 1,
+    "sourceCitationOccurrences": 1164,
+    "uniqueSourceCitationRanges": 962,
+    "runtimeCertified": false
+  },
+  "extractorTests": 29,
+  "pythonTests": 17,
+  "coreTests": {
+    "passed": 300,
+    "failed": 0
+  },
+  "controllerStub": "compile_failed",
+  "equipmentBuild": "not_run",
+  "equipmentExecution": "not_run",
+  "originalSourceModified": false
+}

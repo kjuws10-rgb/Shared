@@ -1,0 +1,842 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/ExternalResultsHarness/Program.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/ExternalResultsHarness/Program.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs">Git 원본</a></p><h1>tests/ManualInspection/ExternalResultsHarness/Program.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>6f5148a81a72ded2daf197c2f43bc170bf6e8bb50b604a4d3fc111a0ce06d37b</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>9,388 bytes / 79 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/2c76ada55e42e24d5c5c.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>5–79</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>Start</td><td>FieldDeclaration</td><td>L7–7</td><td>System.DateTimeOffset Program.Start</td></tr>
+<tr><td>Frame</td><td>FieldDeclaration</td><td>L8–8</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_FRAME Program.Frame</td></tr>
+<tr><td>Results</td><td>FieldDeclaration</td><td>L9–9</td><td>System.Collections.Generic.List&lt;object&gt; Program.Results</td></tr>
+<tr><td>Failed</td><td>FieldDeclaration</td><td>L10–10</td><td>int Program.Failed</td></tr>
+<tr><td>Target</td><td>MethodDeclaration</td><td>L11–12</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT Program.Target(int, int, int)</td></tr>
+<tr><td>Row</td><td>MethodDeclaration</td><td>L13–15</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW Program.Row(int, int, int, string, string, int)</td></tr>
+<tr><td>File</td><td>MethodDeclaration</td><td>L16–18</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Program.File(string, params Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW[])</td></tr>
+<tr><td>Merge</td><td>MethodDeclaration</td><td>L19–20</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Program.Merge(params Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA[])</td></tr>
+<tr><td>True</td><td>MethodDeclaration</td><td>L21–21</td><td>void Program.True(bool)</td></tr>
+<tr><td>Check</td><td>MethodDeclaration</td><td>L22–26</td><td>void Program.Check(string, System.Action)</td></tr>
+<tr><td>Main</td><td>MethodDeclaration</td><td>L27–76</td><td>int Program.Main(string[])</td></tr>
+<tr><td>VendorAssemblies</td><td>MethodDeclaration</td><td>L77–78</td><td>string[] Program.VendorAssemblies()</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L7">FieldDeclaration <code>Start</code> · L7–7</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L7-L7">tests/ManualInspection/ExternalResultsHarness/Program.cs:7–7</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset Program.Start</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>7</td><td>DateTimeOffset.Parse</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.Parse(string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>7</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.Parse(&quot;2026-11-20T10:00:00+09:00&quot;)</td></tr>
+<tr><td>7</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: Start = DateTimeOffset.Parse(&quot;2026-11-20T10:00:00+09:00&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L8">FieldDeclaration <code>Frame</code> · L8–8</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L8-L8">tests/ManualInspection/ExternalResultsHarness/Program.cs:8–8</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_FRAME Program.Frame</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_FRAME</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>8</td><td>new</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>8</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(&quot;R&quot;, &quot;GLASS-1&quot;, Start, 1, 2, false)</td></tr>
+<tr><td>8</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: Frame = new(&quot;R&quot;, &quot;GLASS-1&quot;, Start, 1, 2, false)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L9">FieldDeclaration <code>Results</code> · L9–9</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L9-L9">tests/ManualInspection/ExternalResultsHarness/Program.cs:9–9</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.List&lt;object&gt; Program.Results</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.List&lt;object&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>9</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: Results = []</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L10">FieldDeclaration <code>Failed</code> · L10–10</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L10-L10">tests/ManualInspection/ExternalResultsHarness/Program.cs:10–10</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Program.Failed</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L11">MethodDeclaration <code>Target</code> · L11–12</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L11-L12">tests/ManualInspection/ExternalResultsHarness/Program.cs:11–12</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT Program.Target(int, int, int)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>shot</td><td>int</td><td>None</td><td>True / 1</td></tr>
+<tr><td>cell</td><td>int</td><td>None</td><td>True / 1</td></tr>
+<tr><td>beam</td><td>int</td><td>None</td><td>True / 11</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>12</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT.ST_REVIEW_PLAN_POINT(int, string, int, int, int, int, int, bool, double, double, double, double, double, double, Drilling.Common.Review.EN_REVIEW_POINT_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4038</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>12</td><td>assignment</td><td>값을 대상에 대입합니다: BeamNo = beam</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(shot, $&quot;CELL{cell}_SHOT{shot}&quot;, 1, cell, shot, 20, 20, true, shot, 2, 1, 2, 0, 0, EN_REVIEW_POINT_STATE.Ready, &quot;WAIT&quot;) { BeamNo = beam }</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L13">MethodDeclaration <code>Row</code> · L13–15</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L13-L15">tests/ManualInspection/ExternalResultsHarness/Program.cs:13–15</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW Program.Row(int, int, int, string, string, int)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>shot</td><td>int</td><td>None</td><td>True / 1</td></tr>
+<tr><td>cell</td><td>int</td><td>None</td><td>True / 1</td></tr>
+<tr><td>beam</td><td>int</td><td>None</td><td>True / 11</td></tr>
+<tr><td>source</td><td>string</td><td>None</td><td>True / &quot;MEASURED&quot;</td></tr>
+<tr><td>judge</td><td>string</td><td>None</td><td>True / &quot;OK&quot;</td></tr>
+<tr><td>minute</td><td>int</td><td>None</td><td>True / 1</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>14</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW.ST_REVIEW_RESULT_FILE_ROW(System.DateTimeOffset, string, string, string, int, int, double, double, string) · Drilling.Common/Review/CReviewManager.cs:4233</td></tr>
+<tr><td>14</td><td>Start.AddMinutes</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.AddMinutes(double)</td></tr>
+<tr><td>14</td><td>CReviewShotNameFormatter.ToMatrixName</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Start.AddMinutes(minute)</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(shot, 20)</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(Start.AddMinutes(minute), &quot;R&quot;, $&quot;CELL{cell}_SHOT{shot}&quot;, CReviewShotNameFormatter.ToMatrixName(shot, 20), 1, cell, shot / 1000.0, -.002, judge) { BeamNo = beam, DesignX = shot, DesignY = 2, ResultSource = source }</td></tr>
+<tr><td>15</td><td>assignment</td><td>값을 대상에 대입합니다: BeamNo = beam</td></tr>
+<tr><td>15</td><td>assignment</td><td>값을 대상에 대입합니다: DesignX = shot</td></tr>
+<tr><td>15</td><td>assignment</td><td>값을 대상에 대입합니다: DesignY = 2</td></tr>
+<tr><td>15</td><td>assignment</td><td>값을 대상에 대입합니다: ResultSource = source</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L16">MethodDeclaration <code>File</code> · L16–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L16-L18">tests/ManualInspection/ExternalResultsHarness/Program.cs:16–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA Program.File(string, params Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW[])</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW[]</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>17</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA.ST_REVIEW_RESULT_FILE_DATA(string, string, string, System.DateTimeOffset, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW&gt;) · Drilling.Common/Review/CReviewManager.cs:4246</td></tr>
+<tr><td>17</td><td>Path.GetFileName</td><td>resolved</td><td>string? System.IO.Path.GetFileName(string?)</td></tr>
+<tr><td>17</td><td>rows.Max</td><td>resolved</td><td>System.DateTimeOffset System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW&gt;.Max&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, System.DateTimeOffset&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_ROW, System.DateTimeOffset&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFileName(path)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Max(r =&gt; r.SavedAt)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(path, Path.GetFileName(path), &quot;R&quot;, rows.Max(r =&gt; r.SavedAt), rows) { GlassId = &quot;GLASS-1&quot;, ShiftOffsetX = 1, ShiftOffsetY = 2, IsStageSimulation = false, IsVisionSimulation = false, BeamNo = 11 }</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: GlassId = &quot;GLASS-1&quot;</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: ShiftOffsetX = 1</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: ShiftOffsetY = 2</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: IsStageSimulation = false</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: IsVisionSimulation = false</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: BeamNo = 11</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">MethodDeclaration <code>Merge</code> · L19–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L19-L20">tests/ManualInspection/ExternalResultsHarness/Program.cs:19–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Program.Merge(params Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA[])</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>files</td><td>Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA[]</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>20</td><td>CManualInspectionResultProjection.Merge</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt;, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;) · Drilling.Common/Review/CManualInspectionResultProjection.cs:43</td></tr>
+<tr><td>20</td><td>files.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA&gt;.Select&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt;)</td></tr>
+<tr><td>20</td><td>new ST_MANUAL_EXTERNAL_RESULT</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT.ST_MANUAL_EXTERNAL_RESULT(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, string) · Drilling.Common/Review/CManualInspectionResultProjection.cs:20</td></tr>
+<tr><td>20</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>20</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>20</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>20</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame, files.Select(f =&gt; new ST_MANUAL_EXTERNAL_RESULT(f, &quot;TEST&quot;)), [Target(), Target(2), Target(1, 2), Target(1, 1, 1)])</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: files.Select(f =&gt; new ST_MANUAL_EXTERNAL_RESULT(f, &quot;TEST&quot;))</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_EXTERNAL_RESULT(f, &quot;TEST&quot;)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target()</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target(2)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target(1, 2)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target(1, 1, 1)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">MethodDeclaration <code>True</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L21-L21">tests/ManualInspection/ExternalResultsHarness/Program.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.True(bool)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>21</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Assertion failed&quot;)</td></tr>
+<tr><td>21</td><td>if</td><td>조건에 따라 분기합니다: if (!value)</td></tr>
+<tr><td>21</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Assertion failed&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;True&quot;]
+ N0[&quot;L21 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">MethodDeclaration <code>Check</code> · L22–26</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L22-L26">tests/ManualInspection/ExternalResultsHarness/Program.cs:22–26</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.Check(string, System.Action)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>name</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>action</td><td>System.Action</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>24</td><td>action</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action.Invoke()</td></tr>
+<tr><td>24</td><td>Results.Add</td><td>unresolved</td><td>None</td></tr>
+<tr><td>24</td><td>Console.WriteLine</td><td>resolved</td><td>void System.Console.WriteLine(string?)</td></tr>
+<tr><td>25</td><td>Results.Add</td><td>unresolved</td><td>None</td></tr>
+<tr><td>25</td><td>error.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Exception.ToString()</td></tr>
+<tr><td>25</td><td>Console.WriteLine</td><td>resolved</td><td>void System.Console.WriteLine(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: action()</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Results.Add(new { name, passed = true })</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine(&quot;PASS &quot; + name)</td></tr>
+<tr><td>24</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Results.Add(new { name, passed = false, error = error.ToString() })</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString()</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine(&quot;FAIL &quot; + name + &quot;: &quot; + error.Message)</td></tr>
+<tr><td>25</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Check&quot;]
+ N0[&quot;L24 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L25 catch&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">MethodDeclaration <code>Main</code> · L27–76</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L27-L76">tests/ManualInspection/ExternalResultsHarness/Program.cs:27–76</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Program.Main(string[])</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>args</td><td>string[]</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>29</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>29</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>29</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>29</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>29</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>30</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>30</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>31</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>31</td><td>Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(minute: 3) with { ErrorX = .004 })).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>31</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>Merge(File(&quot;old.csv&quot;, Row()), File(&quot;failed.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3))).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>32</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>33</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>33</td><td>Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3))).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>33</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>Merge(File(&quot;old.csv&quot;, Row()), File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;, minute: 3))).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>34</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>35</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>35</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>Merge(File(&quot;edited.csv&quot;, Row(source: &quot;EDITED&quot;))).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>36</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>37</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>37</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>37</td><td>Merge(File(&quot;manual.csv&quot;, Row(source: &quot;MANUAL&quot;))).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>37</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>37</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>37</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>38</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>38</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>38</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>38</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>38</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>39</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>39</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>40</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>40</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>40</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>40</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>40</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>CManualInspectionResultProjection.Merge</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt;, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;) · Drilling.Common/Review/CManualInspectionResultProjection.cs:43</td></tr>
+<tr><td>41</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT.ST_MANUAL_EXTERNAL_RESULT(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, string) · Drilling.Common/Review/CManualInspectionResultProjection.cs:20</td></tr>
+<tr><td>41</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>42</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>42</td><td>CManualInspectionResultProjection.Merge</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt;, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;) · Drilling.Common/Review/CManualInspectionResultProjection.cs:43</td></tr>
+<tr><td>42</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT.ST_MANUAL_EXTERNAL_RESULT(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, string) · Drilling.Common/Review/CManualInspectionResultProjection.cs:20</td></tr>
+<tr><td>42</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>43</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>43</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>44</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>44</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>46</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>46</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>46</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>46</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>46</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>48</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>48</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>48</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>49</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>49</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>49</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>50</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>50</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>50</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>50</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>50</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>51</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>51</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>52</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>52</td><td>CManualInspectionResultProjection.Merge</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT&gt;, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;) · Drilling.Common/Review/CManualInspectionResultProjection.cs:43</td></tr>
+<tr><td>53</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_EXTERNAL_RESULT.ST_MANUAL_EXTERNAL_RESULT(Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA, string) · Drilling.Common/Review/CManualInspectionResultProjection.cs:20</td></tr>
+<tr><td>53</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>Target</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>55</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>55</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>55</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>55</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>55</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>56</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>56</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>56</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>56</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>56</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>57</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>57</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>59</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>59</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>59</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>59</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>59</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>61</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>61</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>61</td><td>Merge(File(&quot;f.csv&quot;, Row(beam: 0))).Rows.Keys.Single().EndsWith</td><td>resolved</td><td>bool string.EndsWith(string)</td></tr>
+<tr><td>61</td><td>Merge(File(&quot;f.csv&quot;, Row(beam: 0))).Rows.Keys.Single</td><td>resolved</td><td>string System.Collections.Generic.IEnumerable&lt;string&gt;.Single&lt;string&gt;()</td></tr>
+<tr><td>61</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>61</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>61</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>62</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>62</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>62</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>62</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>62</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>62</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>Merge(File(&quot;z.csv&quot;, Row()), File(&quot;a.csv&quot;, Row())).Rows.Values.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;.Single&lt;Drilling.Common.Review.ST_MANUAL_IMPORTED_OBSERVATION&gt;()</td></tr>
+<tr><td>63</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>64</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>64</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>Merge</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>File</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>Row</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>66</td><td>RunHardeningChecks</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>VendorAssemblies</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>69</td><td>Directory.CreateDirectory</td><td>resolved</td><td>System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string)</td></tr>
+<tr><td>69</td><td>Path.GetDirectoryName</td><td>resolved</td><td>string? System.IO.Path.GetDirectoryName(string?)</td></tr>
+<tr><td>69</td><td>Path.GetFullPath</td><td>resolved</td><td>string System.IO.Path.GetFullPath(string)</td></tr>
+<tr><td>71</td><td>System.IO.File.WriteAllText</td><td>resolved</td><td>void System.IO.File.WriteAllText(string, string?)</td></tr>
+<tr><td>71</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;&lt;anonymous type: string schemaVersion, bool passed,  count, Program.Failed failed, Program.Results tests, string? commonAssembly, string commonAssemblySha256, string[] loadedVendorAssemblies, string scope&gt;&gt;(&lt;anonymous type: string schemaVersion, bool passed,  count, Program.Failed failed, Program.Results tests, string? commonAssembly, string commonAssemblySha256, string[] loadedVendorAssemblies, string scope&gt;, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>72</td><td>assembly.GetName</td><td>resolved · 동적 구현 선택 가능</td><td>System.Reflection.AssemblyName System.Reflection.Assembly.GetName()</td></tr>
+<tr><td>72</td><td>Convert.ToHexString(SHA256.HashData(System.IO.File.ReadAllBytes(assembly.Location))).ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>72</td><td>Convert.ToHexString</td><td>resolved</td><td>string System.Convert.ToHexString(byte[])</td></tr>
+<tr><td>72</td><td>SHA256.HashData</td><td>resolved</td><td>byte[] System.Security.Cryptography.SHA256.HashData(byte[])</td></tr>
+<tr><td>72</td><td>System.IO.File.ReadAllBytes</td><td>resolved</td><td>byte[] System.IO.File.ReadAllBytes(string)</td></tr>
+<tr><td>72</td><td>VendorAssemblies</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>new JsonSerializerOptions</td><td>resolved</td><td>System.Text.Json.JsonSerializerOptions.JsonSerializerOptions()</td></tr>
+<tr><td>74</td><td>Console.WriteLine</td><td>resolved</td><td>void System.Console.WriteLine(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;same_current_frame_accepted&quot;, () =&gt; True(Merge(File(&quot;rough.csv&quot;, Row())).Rows.Count == 1))</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;rough.csv&quot;, Row())).Rows.Count == 1)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;rough.csv&quot;, Row()))</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;rough.csv&quot;, Row())</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;different_menus_merge_distinct_coordinates&quot;, () =&gt; True(Merge(File(&quot;rough.csv&quot;, Row()), File(&quot;fine.csv&quot;, Row(2)), File(&quot;auto.csv&quot;, Row(cell: 2))).Rows.Count == 3))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;rough.csv&quot;, Row()), File(&quot;fine.csv&quot;, Row(2)), File(&quot;auto.csv&quot;, Row(cell: 2))).Rows.Count == 3)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;rough.csv&quot;, Row()), File(&quot;fine.csv&quot;, Row(2)), File(&quot;auto.csv&quot;, Row(cell: 2)))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;rough.csv&quot;, Row())</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;fine.csv&quot;, Row(2))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;auto.csv&quot;, Row(cell: 2))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(cell: 2)</td></tr>
+<tr><td>31</td><td>assignment</td><td>값을 대상에 대입합니다: ErrorX = .004</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;latest_actual_observation_wins&quot;, () =&gt; True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(minute: 3) with { ErrorX = .004 })).Rows.Values.Single().Row.ErrorX == .004))</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(minute: 3) with { ErrorX = .004 })).Rows.Values.Single().Row.ErrorX == .004)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(minute: 3) with { ErrorX = .004 })).Rows.Values.Single()</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(minute: 3) with { ErrorX = .004 }))</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;old.csv&quot;, Row())</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;new.csv&quot;, Row(minute: 3) with { ErrorX = .004 })</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: 3)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;latest_error_is_visible_not_old_ok&quot;, () =&gt; True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;failed.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3))).Rows.Values.Single().Row.Judge == &quot;ERROR&quot;))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;failed.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3))).Rows.Values.Single().Row.Judge == &quot;ERROR&quot;)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;failed.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3))).Rows.Values.Single()</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;failed.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3)))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;old.csv&quot;, Row())</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;failed.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;, minute: 3)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;unmeasured_does_not_erase_actual_measurement&quot;, () =&gt; True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3))).Rows.Values.Single().FilePath == &quot;old.csv&quot;))</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3))).Rows.Values.Single().FilePath == &quot;old.csv&quot;)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3))).Rows.Values.Single()</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;new.csv&quot;, Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3)))</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;old.csv&quot;, Row())</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;new.csv&quot;, Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3))</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;UNMEASURED&quot;, judge: &quot;UNMEASURED&quot;, minute: 3)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retained_new_save_time_cannot_overwrite_actual&quot;, () =&gt; True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;, minute: 3))).Rows.Values.Single().FilePath == &quot;old.csv&quot;))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;old.csv&quot;, Row()), File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;, minute: 3))).Rows.Values.Single().FilePath == &quot;old.csv&quot;)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;, minute: 3))).Rows.Values.Single()</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old.csv&quot;, Row()), File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;, minute: 3)))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;old.csv&quot;, Row())</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;, minute: 3))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;RETAINED&quot;, minute: 3)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retained_has_no_current_run_fallback&quot;, () =&gt; True(Merge(File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;))).Rows.Count == 0))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;))).Rows.Count == 0)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;)))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;retained.csv&quot;, Row(source: &quot;RETAINED&quot;))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;RETAINED&quot;)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;manual_edit_visible_without_measurement_promotion&quot;, () =&gt; True(Merge(File(&quot;edited.csv&quot;, Row(source: &quot;EDITED&quot;))).Rows.Values.Single().Row.ResultSource == &quot;EDITED&quot;))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;edited.csv&quot;, Row(source: &quot;EDITED&quot;))).Rows.Values.Single().Row.ResultSource == &quot;EDITED&quot;)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;edited.csv&quot;, Row(source: &quot;EDITED&quot;))).Rows.Values.Single()</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;edited.csv&quot;, Row(source: &quot;EDITED&quot;)))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;edited.csv&quot;, Row(source: &quot;EDITED&quot;))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;EDITED&quot;)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;manual_copy_result_source_preserved&quot;, () =&gt; True(Merge(File(&quot;manual.csv&quot;, Row(source: &quot;MANUAL&quot;))).Rows.Values.Single().Row.ResultSource == &quot;MANUAL&quot;))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;manual.csv&quot;, Row(source: &quot;MANUAL&quot;))).Rows.Values.Single().Row.ResultSource == &quot;MANUAL&quot;)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;manual.csv&quot;, Row(source: &quot;MANUAL&quot;))).Rows.Values.Single()</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;manual.csv&quot;, Row(source: &quot;MANUAL&quot;)))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;manual.csv&quot;, Row(source: &quot;MANUAL&quot;))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;MANUAL&quot;)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;unknown_source_is_not_auto_linked&quot;, () =&gt; True(Merge(File(&quot;unknown.csv&quot;, Row(source: &quot;&quot;))).Rows.Count == 0))</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;unknown.csv&quot;, Row(source: &quot;&quot;))).Rows.Count == 0)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;unknown.csv&quot;, Row(source: &quot;&quot;)))</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;unknown.csv&quot;, Row(source: &quot;&quot;))</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;&quot;)</td></tr>
+<tr><td>39</td><td>assignment</td><td>값을 대상에 대입합니다: RecipeId = &quot;OTHER&quot;</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;different_recipe_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { RecipeId = &quot;OTHER&quot; }).RejectedFileCount == 1))</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { RecipeId = &quot;OTHER&quot; }).RejectedFileCount == 1)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { RecipeId = &quot;OTHER&quot; })</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>40</td><td>assignment</td><td>값을 대상에 대입합니다: GlassId = &quot;GLASS-2&quot;</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;different_glass_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { GlassId = &quot;GLASS-2&quot; }).Rows.Count == 0))</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { GlassId = &quot;GLASS-2&quot; }).Rows.Count == 0)</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { GlassId = &quot;GLASS-2&quot; })</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: GlassId = &quot;UNLINKED&quot;</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;unlinked_current_glass_disables_auto_merge&quot;, () =&gt; True(CManualInspectionResultProjection.Merge(Frame with { GlassId = &quot;UNLINKED&quot; }, [new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)], [Target()]).Rows.Count == 0))</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(CManualInspectionResultProjection.Merge(Frame with { GlassId = &quot;UNLINKED&quot; }, [new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)], [Target()]).Rows.Count == 0)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame with { GlassId = &quot;UNLINKED&quot; }, [new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)], [Target()])</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target()</td></tr>
+<tr><td>42</td><td>assignment</td><td>값을 대상에 대입합니다: EarliestSavedAt = null</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;unknown_run_start_disables_auto_merge&quot;, () =&gt; True(CManualInspectionResultProjection.Merge(Frame with { EarliestSavedAt = null }, [new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)], [Target()]).Rows.Count == 0))</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(CManualInspectionResultProjection.Merge(Frame with { EarliestSavedAt = null }, [new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)], [Target()]).Rows.Count == 0)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame with { EarliestSavedAt = null }, [new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)], [Target()])</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(File(&quot;f.csv&quot;, Row()), &quot;TEST&quot;)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target()</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;previous_machining_run_excluded&quot;, () =&gt; True(Merge(File(&quot;old-run.csv&quot;, Row(minute: -1))).Rows.Count == 0))</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;old-run.csv&quot;, Row(minute: -1))).Rows.Count == 0)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;old-run.csv&quot;, Row(minute: -1)))</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;old-run.csv&quot;, Row(minute: -1))</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: -1)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;previous_row_cannot_hide_in_newer_file&quot;, () =&gt; True(Merge(File(&quot;mixed.csv&quot;, Row(minute: -1), Row(2, minute: 3))).Rows.Count == 1))</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;mixed.csv&quot;, Row(minute: -1), Row(2, minute: 3))).Rows.Count == 1)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;mixed.csv&quot;, Row(minute: -1), Row(2, minute: 3)))</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;mixed.csv&quot;, Row(minute: -1), Row(2, minute: 3))</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(minute: -1)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(2, minute: 3)</td></tr>
+<tr><td>45</td><td>assignment</td><td>값을 대상에 대입합니다: RecipeId = &quot;OTHER&quot;</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;row_recipe_mismatch_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row() with { RecipeId = &quot;OTHER&quot; })).RejectedRowCount == 1))</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row() with { RecipeId = &quot;OTHER&quot; })).RejectedRowCount == 1)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row() with { RecipeId = &quot;OTHER&quot; }))</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row() with { RecipeId = &quot;OTHER&quot; })</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>46</td><td>assignment</td><td>값을 대상에 대입합니다: ShiftOffsetX = 1.001</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;shift_x_mismatch_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetX = 1.001 }).Rows.Count == 0))</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetX = 1.001 }).Rows.Count == 0)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetX = 1.001 })</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>47</td><td>assignment</td><td>값을 대상에 대입합니다: ShiftOffsetY = -2</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;shift_y_mismatch_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetY = -2 }).Rows.Count == 0))</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetY = -2 }).Rows.Count == 0)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetY = -2 })</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>48</td><td>assignment</td><td>값을 대상에 대입합니다: ShiftOffsetX = double.NaN</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;nonfinite_shift_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetX = double.NaN }).Rows.Count == 0))</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetX = double.NaN }).Rows.Count == 0)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { ShiftOffsetX = double.NaN })</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>49</td><td>assignment</td><td>값을 대상에 대입합니다: IsStageSimulation = true</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;simulation_real_mismatch_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { IsStageSimulation = true }).Rows.Count == 0))</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { IsStageSimulation = true }).Rows.Count == 0)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { IsStageSimulation = true })</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>50</td><td>assignment</td><td>값을 대상에 대입합니다: IsVisionSimulation = true</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;vision_mode_mismatch_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { IsVisionSimulation = true }).Rows.Count == 0))</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { IsVisionSimulation = true }).Rows.Count == 0)</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { IsVisionSimulation = true })</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>51</td><td>assignment</td><td>값을 대상에 대입합니다: IsVisionSimulation = null</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;legacy_unknown_mode_is_explicit_view_only&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { IsVisionSimulation = null }).Rows.Count == 0))</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { IsVisionSimulation = null }).Rows.Count == 0)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { IsVisionSimulation = null })</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>52</td><td>assignment</td><td>값을 대상에 대입합니다: IsSimulation = true</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;matching_explicit_simulation_mode_is_viewable&quot;, () =&gt; True(CManualInspectionResultProjection.Merge(Frame with { IsSimulation = true }, [new(File(&quot;sim.csv&quot;, Row()) with { IsStageSimulation = true, IsVisionSimulatio…</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(CManualInspectionResultProjection.Merge(Frame with { IsSimulation = true }, [new(File(&quot;sim.csv&quot;, Row()) with { IsStageSimulation = true, IsVisionSimulation = true }, &quot;SIM&quot;)], [Target()]).Rows.Count == 1)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionResultProjection.Merge(Frame with { IsSimulation = true }, [new(File(&quot;sim.csv&quot;, Row()) with { IsStageSimulation = true, IsVisionSimulation = true }, &quot;SIM&quot;)], [Target()])</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: IsStageSimulation = true</td></tr>
+<tr><td>53</td><td>assignment</td><td>값을 대상에 대입합니다: IsVisionSimulation = true</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(File(&quot;sim.csv&quot;, Row()) with { IsStageSimulation = true, IsVisionSimulation = true }, &quot;SIM&quot;)</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;sim.csv&quot;, Row())</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Target()</td></tr>
+<tr><td>54</td><td>assignment</td><td>값을 대상에 대입합니다: DesignX = null</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;missing_geometry_is_explicit_view_only&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row() with { DesignX = null })).Rows.Count == 0))</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row() with { DesignX = null })).Rows.Count == 0)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row() with { DesignX = null }))</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row() with { DesignX = null })</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: HeadNo = 2</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;changed_head_geometry_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row() with { HeadNo = 2 })).Rows.Count == 0))</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row() with { HeadNo = 2 })).Rows.Count == 0)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row() with { HeadNo = 2 }))</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row() with { HeadNo = 2 })</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>56</td><td>assignment</td><td>값을 대상에 대입합니다: DesignY = 2.001</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;changed_design_geometry_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row() with { DesignY = 2.001 })).Rows.Count == 0))</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row() with { DesignY = 2.001 })).Rows.Count == 0)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row() with { DesignY = 2.001 }))</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row() with { DesignY = 2.001 })</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>57</td><td>assignment</td><td>값을 대상에 대입합니다: DesignX = 1.0000009</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;geometry_tolerance_boundary_allowed&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row() with { DesignX = 1.0000009 })).Rows.Count == 1))</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row() with { DesignX = 1.0000009 })).Rows.Count == 1)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row() with { DesignX = 1.0000009 }))</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row() with { DesignX = 1.0000009 })</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: ErrorX = double.PositiveInfinity</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;nonfinite_measurement_excluded&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row() with { ErrorX = double.PositiveInfinity })).Rows.Count == 0))</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row() with { ErrorX = double.PositiveInfinity })).Rows.Count == 0)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row() with { ErrorX = double.PositiveInfinity }))</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row() with { ErrorX = double.PositiveInfinity })</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>59</td><td>assignment</td><td>값을 대상에 대입합니다: ErrorX = double.NaN</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;error_has_no_invented_numeric_requirement&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;) with { ErrorX = double.NaN })).Rows.Count == 1))</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;) with { ErrorX = double.NaN })).Rows.Count == 1)</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;) with { ErrorX = double.NaN }))</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;) with { ErrorX = double.NaN })</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(source: &quot;ERROR&quot;, judge: &quot;ERROR&quot;)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;per_beam_identity_is_distinct&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row(), Row(beam: 1))).Rows.Count == 2))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row(), Row(beam: 1))).Rows.Count == 2)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(), Row(beam: 1)))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row(), Row(beam: 1))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(beam: 1)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;missing_row_beam_uses_file_beam&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row(beam: 0))).Rows.Keys.Single().EndsWith(&quot;B11&quot;)))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row(beam: 0))).Rows.Keys.Single().EndsWith(&quot;B11&quot;))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(beam: 0))).Rows.Keys.Single().EndsWith(&quot;B11&quot;)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(beam: 0))).Rows.Keys.Single()</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(beam: 0)))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row(beam: 0))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(beam: 0)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;duplicate_rows_reject_whole_file&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row(), Row())).RejectedFileCount == 1))</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row(), Row())).RejectedFileCount == 1)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(), Row()))</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row(), Row())</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;tie_break_is_deterministic&quot;, () =&gt; True(Merge(File(&quot;z.csv&quot;, Row()), File(&quot;a.csv&quot;, Row())).Rows.Values.Single().FilePath == &quot;a.csv&quot;))</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;z.csv&quot;, Row()), File(&quot;a.csv&quot;, Row())).Rows.Values.Single().FilePath == &quot;a.csv&quot;)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;z.csv&quot;, Row()), File(&quot;a.csv&quot;, Row())).Rows.Values.Single()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;z.csv&quot;, Row()), File(&quot;a.csv&quot;, Row()))</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;z.csv&quot;, Row())</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;a.csv&quot;, Row())</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;nonexistent_coordinate_not_invented&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row(19))).Rows.Count == 0))</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row(19))).Rows.Count == 0)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row(19)))</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row(19))</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row(19)</td></tr>
+<tr><td>65</td><td>assignment</td><td>값을 대상에 대입합니다: SavedAt = Start</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;future_row_cannot_override_file_timestamp&quot;, () =&gt; True(Merge(File(&quot;f.csv&quot;, Row()) with { SavedAt = Start }).Rows.Count == 0))</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Merge(File(&quot;f.csv&quot;, Row()) with { SavedAt = Start }).Rows.Count == 0)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Merge(File(&quot;f.csv&quot;, Row()) with { SavedAt = Start })</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File(&quot;f.csv&quot;, Row())</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Row()</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunHardeningChecks()</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;vendor_assemblies_not_loaded&quot;, () =&gt; True(VendorAssemblies().Length == 0))</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(VendorAssemblies().Length == 0)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: VendorAssemblies()</td></tr>
+<tr><td>68</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: args.Length == 2 &amp;&amp; args[0] == &quot;--report&quot; ? args[1] : &quot;external-results.json&quot;</td></tr>
+<tr><td>68</td><td>local-declaration</td><td>지역 변수를 선언합니다: var output = args.Length == 2 &amp;&amp; args[0] == &quot;--report&quot; ? args[1] : &quot;external-results.json&quot;;</td></tr>
+<tr><td>68</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: output = args.Length == 2 &amp;&amp; args[0] == &quot;--report&quot; ? args[1] : &quot;external-results.json&quot;</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(output))!)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(Path.GetFullPath(output))</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(output)</td></tr>
+<tr><td>70</td><td>local-declaration</td><td>지역 변수를 선언합니다: var assembly = typeof(CManualInspectionResultProjection).Assembly;</td></tr>
+<tr><td>70</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: assembly = typeof(CManualInspectionResultProjection).Assembly</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllText(output, JsonSerializer.Serialize(new { schemaVersion = &quot;a3-manual-external-results/1&quot;, passed = Failed == 0, count = Results.Count, failed = Failed, tests = Results, commonAssembly = assembly.…</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { schemaVersion = &quot;a3-manual-external-results/1&quot;, passed = Failed == 0, count = Results.Count, failed = Failed, tests = Results, commonAssembly = assembly.GetName().Name, commonAssemblySha256…</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: assembly.GetName()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(System.IO.File.ReadAllBytes(assembly.Location))).ToLowerInvariant()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(System.IO.File.ReadAllBytes(assembly.Location)))</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(System.IO.File.ReadAllBytes(assembly.Location))</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(assembly.Location)</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: VendorAssemblies()</td></tr>
+<tr><td>73</td><td>assignment</td><td>값을 대상에 대입합니다: WriteIndented = true</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions { WriteIndented = true }</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($&quot;External result projection: {Results.Count - Failed}/{Results.Count} passed. {output}&quot;)</td></tr>
+<tr><td>75</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: Failed == 0 ? 0 : 1</td></tr>
+<tr><td>75</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Failed == 0 ? 0 : 1;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L77">MethodDeclaration <code>VendorAssemblies</code> · L77–78</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L77-L78">tests/ManualInspection/ExternalResultsHarness/Program.cs:77–78</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string[] Program.VendorAssemblies()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string[]</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ExternalResultsHarness/Program.cs:95:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>77</td><td>AppDomain.CurrentDomain.GetAssemblies().Select(a =&gt; a.GetName().Name ?? &quot;&quot;) .Where(name =&gt; new[] { &quot;Aerotech&quot;, &quot;Automation1&quot;, &quot;ACS.SPii&quot;, &quot;Newport.XPS&quot;, &quot;CmdLib&quot;, &quot;DeviceIOLib&quot;, &quot;NpEthernet&quot;, &quot;NpSerial&quot;, &quot;UsbDllWrap&quot; }.Any(vendor =&gt; name.Contains(vendor, StringComparison.OrdinalIgnoreCase))).ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>77</td><td>AppDomain.CurrentDomain.GetAssemblies().Select(a =&gt; a.GetName().Name ?? &quot;&quot;) .Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Where&lt;string&gt;(System.Func&lt;string, bool&gt;)</td></tr>
+<tr><td>77</td><td>AppDomain.CurrentDomain.GetAssemblies().Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;System.Reflection.Assembly&gt;.Select&lt;System.Reflection.Assembly, string&gt;(System.Func&lt;System.Reflection.Assembly, string&gt;)</td></tr>
+<tr><td>77</td><td>AppDomain.CurrentDomain.GetAssemblies</td><td>resolved</td><td>System.Reflection.Assembly[] System.AppDomain.GetAssemblies()</td></tr>
+<tr><td>77</td><td>a.GetName</td><td>resolved · 동적 구현 선택 가능</td><td>System.Reflection.AssemblyName System.Reflection.Assembly.GetName()</td></tr>
+<tr><td>78</td><td>new[] { &quot;Aerotech&quot;, &quot;Automation1&quot;, &quot;ACS.SPii&quot;, &quot;Newport.XPS&quot;, &quot;CmdLib&quot;, &quot;DeviceIOLib&quot;, &quot;NpEthernet&quot;, &quot;NpSerial&quot;, &quot;UsbDllWrap&quot; }.Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Any&lt;string&gt;(System.Func&lt;string, bool&gt;)</td></tr>
+<tr><td>78</td><td>name.Contains</td><td>resolved</td><td>bool string.Contains(string, System.StringComparison)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: AppDomain.CurrentDomain.GetAssemblies().Select(a =&gt; a.GetName().Name ?? &quot;&quot;)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: AppDomain.CurrentDomain.GetAssemblies()</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: a.GetName()</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: AppDomain.CurrentDomain.GetAssemblies().Select(a =&gt; a.GetName().Name ?? &quot;&quot;) .Where(name =&gt; new[] { &quot;Aerotech&quot;, &quot;Automation1&quot;, &quot;ACS.SPii&quot;, &quot;Newport.XPS&quot;, &quot;CmdLib&quot;, &quot;DeviceIOLib&quot;, &quot;NpEthernet&quot;, &quot;NpSerial&quot;, &quot;UsbDllWrap&quot; }.A…</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: AppDomain.CurrentDomain.GetAssemblies().Select(a =&gt; a.GetName().Name ?? &quot;&quot;) .Where(name =&gt; new[] { &quot;Aerotech&quot;, &quot;Automation1&quot;, &quot;ACS.SPii&quot;, &quot;Newport.XPS&quot;, &quot;CmdLib&quot;, &quot;DeviceIOLib&quot;, &quot;NpEthernet&quot;, &quot;NpSerial&quot;, &quot;UsbDllWrap&quot; }.A…</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { &quot;Aerotech&quot;, &quot;Automation1&quot;, &quot;ACS.SPii&quot;, &quot;Newport.XPS&quot;, &quot;CmdLib&quot;, &quot;DeviceIOLib&quot;, &quot;NpEthernet&quot;, &quot;NpSerial&quot;, &quot;UsbDllWrap&quot; }.Any(vendor =&gt; name.Contains(vendor, StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: name.Contains(vendor, StringComparison.OrdinalIgnoreCase)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/ExternalResultsHarness/Program.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

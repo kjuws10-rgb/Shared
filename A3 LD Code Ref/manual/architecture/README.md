@@ -1,10 +1,22 @@
 # A3 전체 구조·데이터 흐름 상세 안내
 
-> 최신 원본 기준: **2026-11-25 · master Ver11.23.0 · `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`**. 이전 버전의 변경 설명은 연혁으로 보존하며, 이번 Stage Glass Data·Product 필드 변경은 [상세장](10-stage-glass-data-and-product-fields.md)에서 다룹니다.
+> 최신 원본 기준: **2026-12-02 · master Ver2026.11.30.0 · `20f78e62955134bfb69f97bca39bf93ccfaaa30f`**. 이번 Manual Inspection/Review 최종 보정 변경은 [현행 연결 상세](../architecture/11-manual-inspection-ui-and-offset-flow.md)와 함께 읽습니다.
+
+## 현재 갱신 · 12.02.0 문서 / 원본 Ver2026.11.30.0
+
+Manual Inspection이 master에 포함됐습니다. 작업 편차Δ와기존B·최종F,초기화상태,새CSV저장과다른화면/Station재준비경계를함께읽습니다. 현재 INSPECTION 탭은 SAMPLE 화면으로, 갱신 F=Δ / 누적 F=B+Δ를 사용자가 선택합니다. 별도 Controller의 B+Δ·Bulk·10단계 Undo API와 현재 탭의 동작을 구분합니다.
+
+| 새 상세장 | 내용 |
+| --- | --- |
+| [11. Manual Inspection UI·최종 보정 공유](11-manual-inspection-ui-and-offset-flow.md) | 현재 SAMPLE/provider와 별도 Controller·Δ/B/F·갱신/누적·모델 Init·Monitor/Recipe/DoReady |
+| [Review 08. 최종 보정 저장 경계](../review/08_ManualInspection_최종보정_연결.md) | 좌표계·writer·출처소비·초기화·Field·정전/재시작확인 |
+
+아래날짜별변경기록은과거검토범위입니다. 이전'feature미병합'설명을현재구현으로읽지않습니다. 최신소스링크는20f에고정하고각소스파일의줄범위를확인합니다.
+
 
 이 묶음은 프로그램 시작부터 조건 파일·좌표·Script·Product·장치·동시성까지 연결해서 읽는 상세 장입니다. 파일별 전체 레퍼런스와 함께 사용합니다. 원본 코드에 주석을 추가하거나 장비 프로그램을 변경한 산출물이 아닙니다.
 
-> 기준: `A3Drilling/master` · `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
+> 기준: `A3Drilling/master` · `20f78e62955134bfb69f97bca39bf93ccfaaa30f`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
 
 
 | 장 | 설명 |
@@ -34,10 +46,10 @@ Level은 오차 크기의 표시 등급이고 측정 JUDGE와 다릅니다. 현�
 
 기존 15개 전문 장과 이 안내를 보존하고, 로그 상세 장 1개를 추가했습니다. 자동 구문/부분 의미 분석의 멤버 목록과 이 수동 소스 추적은 별도입니다. 최신 타입 선언이 보인다는 사실을 정식 설비 빌드·런타임 안전성·장비 시험의 성공으로 해석하지 않습니다.
 
-## 이번 갱신 · 11.23.0
+## 이전 검토 기록 · 11.23.0
 
 | 상세장 | 목적 |
 |---|---|
 | [10. Stage Glass Data·Product 필드 분리](10-stage-glass-data-and-product-fields.md) | WF600 44개 수신 항목·43개 Product 필드·PPID와 Recipe·두 판정·CSV·SIM 경계 |
 
-`334b359` → `0219666` 한 Commit을 추적했다. 기존 가공/Review 구조는 보존하고, Stage 수신→Monitor 생성→Product 사전/CSV→표시의 생산자와 소비자를 갱신했다. 이 내용은 현재 master Ver11.23.0의 분석이며, 별도 미병합 Manual Inspection 개발 feature를 master에 적용된 것으로 취급하지 않는다.
+`334b359` → `0219666` 한 Commit을 추적했다. 기존 가공/Review 구조는 보존하고, Stage 수신→Monitor 생성→Product 사전/CSV→표시의 생산자와 소비자를 갱신했다. 이 문단은 당시 master Ver11.23.0의 검토 이력입니다. 현재20f는 Manual Inspection이 master에 포함되어 있으며 아래 현행 장을 우선합니다.

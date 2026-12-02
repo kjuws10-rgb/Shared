@@ -1,0 +1,451 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: docs/ManualInspection/validation/11.25.1/qa-refresh-review.json
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 구문 블록 경계입니다.
+L000001 | { ⟦EOL⟧
+// 해설 L2: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000002 |   "schema": "a3-manual-inspection-refresh-scope-independent-review/1", ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 |   "version": "11.25.1", ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 |   "status": "passed", ⟦EOL⟧
+// 해설 L5: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000005 |   "passed": true, ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 |   "observedAt": "2026-11-25T00:25:34.898636+00:00", ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 |   "productionEditedByThisAgent": false, ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 |   "checks": { ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |     "sourceController": { ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 |       "passed": true, ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |       "count": 315, ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |       "failed": 0, ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |       "path": "controller-source.json", ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 |       "sha256": "4c022565f5d19bb9d0e4c2adee45fcab88068b79e918c790dede173023690b77", ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |       "assemblySha256": "8edcf16c1bfc7e6f01827b94695e69a23d8bb9437c2e915dd72aa507691701fd", ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |       "loadedVendorAssemblies": [] ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 |     }, ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 |     "newSourceControllerCases": { ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 |       "refreshScope": 10, ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |       "locate": 6, ⟦EOL⟧
+// 해설 L21: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000021 |       "multiCellBulk": 6, ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 |       "allPassed": true ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 |     }, ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |     "nativePositionPureCases": { ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |       "count": 4, ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 |       "status": "actual_release_helper_passed", ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |       "scope": "Only actual pure FindPositionTargets; no station feedback, guards, Manager, motion or SDK instantiated.", ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |       "allPassed": true, ⟦EOL⟧
+// 해설 L29: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000029 |       "reflection": "Internal method is invoked via reflection because production reference assemblies hide internal symbols; no public API change." ⟦EOL⟧
+// 해설 L30: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000030 |     }, ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |     "existingAssertionsPreserved": [ ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |       "startup saved read failure recovers with final-only reread", ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 |       "committed Bulk READ_FAILED recovers without repeat CSV or raw consumption", ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 |       "same-frame Init trusted large Undo/Redo remains exact", ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |       "external Review completion remains full merge", ⟦EOL⟧
+// 해설 L36: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000036 |       "required Current authority/CSV SHA safety remains" ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 |     ], ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |     "approvedFixturePolicyChanges": [ ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |       "real watcher waits for dirty epoch then EnsureLoaded, rather than idle auto-merge", ⟦EOL⟧
+// 해설 L40: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000040 |       "changed observation fingerprint fixture explicitly notifies file dirtiness", ⟦EOL⟧
+// 해설 L41: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000041 |       "busy notifications defer final/catalog read and require explicit or next-tab refresh after command" ⟦EOL⟧
+// 해설 L42: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000042 |     ], ⟦EOL⟧
+// 해설 L43: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000043 |     "uiPeerSource": { ⟦EOL⟧
+// 해설 L44: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000044 |       "confirmed": true, ⟦EOL⟧
+// 해설 L45: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000045 |       "details": "Locate rechecks Recipe/Run/coordinate frame after fresh response, reveals exact Cell/filter/focus, independent 500ms cyan blink; Bulk freezes explicit selected Cell set and rechecks after modal; staged draft requires same singleton. Final Locate Execute returns bool and stops on declined/stale/failed dispatch, preventing an old position key from being rehighlighted." ⟦EOL⟧
+// 해설 L46: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000046 |     }, ⟦EOL⟧
+// 해설 L47: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000047 |     "uiVisualInspection": [ ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |       "ui-final/locate-cell-bulk/locate-dark.png", ⟦EOL⟧
+// 해설 L49: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000049 |       "ui-final/locate-cell-bulk/locate-light.png", ⟦EOL⟧
+// 해설 L50: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000050 |       "ui-dual-second/locate-cell-bulk/dual-readout-dark.png", ⟦EOL⟧
+// 해설 L51: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000051 |       "ui-dual-second/locate-cell-bulk/dual-readout-light.png" ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |     ], ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |     "actualController": { ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |       "passed": true, ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |       "count": 318, ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |       "failed": 0, ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |       "report": "controller-production.json", ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |       "sha256": "0e32367ae1ceaa45ee4063a654c9a9fddd60dbd009bab134f74d582f7d8a048b", ⟦EOL⟧
+// 해설 L59: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000059 |       "loadedVendorAssemblies": [], ⟦EOL⟧
+// 해설 L60: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000060 |       "all315SourceCasesPresent": true, ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |       "actualUiAssemblySha256": "87113c68fb3bc156016e2d8b616a591a84805a94f668155f8bacd4f56198ad58" ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |     }, ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |     "actualBackend": { ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |       "passed": true, ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |       "count": 194, ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |       "failed": 0, ⟦EOL⟧
+// 해설 L67: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000067 |       "report": "backend-read.json", ⟦EOL⟧
+// 해설 L68: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000068 |       "sha256": "611a0e10dee1a93a393d54d7ccbc0143d20d1ae1ba9c5050b0f8c949f66d8af5", ⟦EOL⟧
+// 해설 L69: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000069 |       "productionAssemblies": { ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |         "Drilling.UI": { ⟦EOL⟧
+// 해설 L71: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000071 |           "path": "D:\\CodexWork\\A3_Manual_Inspection_20261120\\repository\\tests\\ManualInspection\\BackendReadHarness\\bin\\Release\\net8.0-windows\\Drilling.UI.dll", ⟦EOL⟧
+// 해설 L72: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000072 |           "sha256": "87113c68fb3bc156016e2d8b616a591a84805a94f668155f8bacd4f56198ad58" ⟦EOL⟧
+// 해설 L73: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000073 |         }, ⟦EOL⟧
+// 해설 L74: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000074 |         "Drilling.Common": { ⟦EOL⟧
+// 해설 L75: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000075 |           "path": "D:\\CodexWork\\A3_Manual_Inspection_20261120\\repository\\tests\\ManualInspection\\BackendReadHarness\\bin\\Release\\net8.0-windows\\Drilling.Common.dll", ⟦EOL⟧
+// 해설 L76: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000076 |           "sha256": "ac9286754456ca6d8bb57215eb155588d71a4c5f731cdfb903991b581d83592d" ⟦EOL⟧
+// 해설 L77: 구문 블록 경계입니다.
+L000077 |         } ⟦EOL⟧
+// 해설 L78: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000078 |       }, ⟦EOL⟧
+// 해설 L79: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000079 |       "loadedFilesMatchCurrentReleaseBytes": true, ⟦EOL⟧
+// 해설 L80: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000080 |       "newCaseNames": [ ⟦EOL⟧
+// 해설 L81: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000081 |         "native_position_match_uses_actual_review_targets_not_design_or_recent_error", ⟦EOL⟧
+// 해설 L82: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000082 |         "native_position_match_requires_both_axes_within_half_micrometre_and_never_falls_back_to_nearest", ⟦EOL⟧
+// 해설 L83: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000083 |         "native_position_match_excludes_disabled_targets_and_nonfinite_feedback_without_inventing_a_point", ⟦EOL⟧
+// 해설 L84: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000084 |         "native_position_match_preserves_all_ambiguous_matches_for_native_rejection_instead_of_picking_first", ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 |         "manual_init_fresh_fractional_measure_bulk_refreshes_existing_monitor_same_shot_and_csv_sha" ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |       ] ⟦EOL⟧
+// 해설 L87: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000087 |     }, ⟦EOL⟧
+// 해설 L88: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000088 |     "releaseBuild": { ⟦EOL⟧
+// 해설 L89: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000089 |       "warnings": 0, ⟦EOL⟧
+// 해설 L90: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000090 |       "errors": 0, ⟦EOL⟧
+// 해설 L91: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000091 |       "seconds": 18.28, ⟦EOL⟧
+// 해설 L92: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000092 |       "log": "release-build.log", ⟦EOL⟧
+// 해설 L93: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000093 |       "sha256": "bfe98702fc6139ea2a4a995e577e2000b96feac612444bfdfb85714900e2c9bd" ⟦EOL⟧
+// 해설 L94: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000094 |     }, ⟦EOL⟧
+// 해설 L95: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000095 |     "ui": { ⟦EOL⟧
+// 해설 L96: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000096 |       "passed": true, ⟦EOL⟧
+// 해설 L97: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000097 |       "count": 1145, ⟦EOL⟧
+// 해설 L98: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000098 |       "modes": 21, ⟦EOL⟧
+// 해설 L99: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000099 |       "report": "ui-final/validation.json", ⟦EOL⟧
+// 해설 L100: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000100 |       "sha256": "74d328ddb27a3660a05ed14cce932a5e14193680fa84038fb080f3b98f298e5b", ⟦EOL⟧
+// 해설 L101: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000101 |       "sourceInputs": 31, ⟦EOL⟧
+// 해설 L102: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000102 |       "allSourceInputsMatchCurrentFiles": true, ⟦EOL⟧
+// 해설 L103: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000103 |       "all21ChildReportHashesMatch": true ⟦EOL⟧
+// 해설 L104: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000104 |     }, ⟦EOL⟧
+// 해설 L105: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000105 |     "core": { ⟦EOL⟧
+// 해설 L106: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000106 |       "passed": true, ⟦EOL⟧
+// 해설 L107: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000107 |       "count": 300, ⟦EOL⟧
+// 해설 L108: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000108 |       "report": "core-results.json", ⟦EOL⟧
+// 해설 L109: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000109 |       "sha256": "f9e562accc4691d90d0678ab5b5d6dc5af123c5004a191beb19aed7a1c2c5819" ⟦EOL⟧
+// 해설 L110: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000110 |     }, ⟦EOL⟧
+// 해설 L111: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000111 |     "scopeAtFinalRuntimeObservation": { ⟦EOL⟧
+// 해설 L112: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000112 |       "passed": true, ⟦EOL⟧
+// 해설 L113: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000113 |       "count": 39, ⟦EOL⟧
+// 해설 L114: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000114 |       "report": "scope-results.json", ⟦EOL⟧
+// 해설 L115: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000115 |       "sha256": "fa8160f1709e867c88693df13f2915df1fc059e8e05e483dc56b3c8c9156efb3", ⟦EOL⟧
+// 해설 L116: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000116 |       "note": "Scope may be regenerated for documentation/evidence path additions; this is the runtime-audit observation, not a self-referential manifest hash." ⟦EOL⟧
+// 해설 L117: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000117 |     }, ⟦EOL⟧
+// 해설 L118: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000118 |     "measurementVersusSavedFinal": { ⟦EOL⟧
+// 해설 L119: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000119 |       "policy": "Map/Level/scatter remain measured deviation; right-side dual readout uses canonical saved F independently. No Base/raw/candidate fallback for F.", ⟦EOL⟧
+// 해설 L120: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000120 |       "syntheticExample": "Delta +2/-3 and stored F -12/+34 remain separate; original NG red fill is retained." ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다.
+L000121 |     } ⟦EOL⟧
+// 해설 L122: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000122 |   }, ⟦EOL⟧
+// 해설 L123: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000123 |   "rounds": [ ⟦EOL⟧
+// 해설 L124: 구문 블록 경계입니다.
+L000124 |     { ⟦EOL⟧
+// 해설 L125: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000125 |       "round": 1, ⟦EOL⟧
+// 해설 L126: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000126 |       "status": "completed", ⟦EOL⟧
+// 해설 L127: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000127 |       "finding": "Old own-ONE_SHOT watcher/queued sync could trigger full catalog+final read after current measure; retain lightweight authority checks but defer file dirtiness. No change to raw/NG/duplicate/Stop/CSV semantics." ⟦EOL⟧
+// 해설 L128: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000128 |     }, ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다.
+L000129 |     { ⟦EOL⟧
+// 해설 L130: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000130 |       "round": 2, ⟦EOL⟧
+// 해설 L131: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000131 |       "status": "completed", ⟦EOL⟧
+// 해설 L132: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000132 |       "findingsResolved": [ ⟦EOL⟧
+// 해설 L133: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000133 |         "clean Ensure owner Dispatcher marshalling", ⟦EOL⟧
+// 해설 L134: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000134 |         "startup/committed FinalRead-failure retry preserved without catalog", ⟦EOL⟧
+// 해설 L135: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000135 |         "negative CurrentCellNo rejected while zero/null overview accepted" ⟦EOL⟧
+// 해설 L136: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000136 |       ], ⟦EOL⟧
+// 해설 L137: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000137 |       "result": "315/315 source Controller PASS; 22 new current-scope/locate/selected-Cell cases." ⟦EOL⟧
+// 해설 L138: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000138 |     }, ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다.
+L000139 |     { ⟦EOL⟧
+// 해설 L140: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000140 |       "round": 3, ⟦EOL⟧
+// 해설 L141: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000141 |       "status": "completed", ⟦EOL⟧
+// 해설 L142: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000142 |       "sourceReview": "Native matching uses finite feedback, enabled targets, both-axis 0.0005 mm tolerance and returns all ambiguous matches for native rejection. No nearest/recent fallback. Read-only Locate skips checkpoints; actual device branch source-reviewed only.", ⟦EOL⟧
+// 해설 L143: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000143 |       "actualController": 318, ⟦EOL⟧
+// 해설 L144: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000144 |       "actualBackend": 194, ⟦EOL⟧
+// 해설 L145: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000145 |       "ui": 1145, ⟦EOL⟧
+// 해설 L146: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000146 |       "uiModes": 21, ⟦EOL⟧
+// 해설 L147: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000147 |       "summary": "Current Release DLL hashes match both actual runtime reports. All 315 source Controller cases appear in actual318. New actual CSV Init→fresh fractional measurement→Bulk→same open Monitor passes at 100% and 50% scale; pure position helper4 passes. No native hardware path executed." ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다.
+L000148 |     } ⟦EOL⟧
+// 해설 L149: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000149 |   ], ⟦EOL⟧
+// 해설 L150: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000150 |   "limitations": [ ⟦EOL⟧
+// 해설 L151: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000151 |     "Actual equipment stationary feedback and native SaveCore device guard not executed.", ⟦EOL⟧
+// 해설 L152: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000152 |     "No claim of physical travel, Vision timing or actual production-PC speed improvement; this change is verified by call counts, ordering and synthetic fixtures.", ⟦EOL⟧
+// 해설 L153: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000153 |     "Other Review explicit notification and next-entry/manual refresh still may perform a full catalog load by design." ⟦EOL⟧
+// 해설 L154: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000154 |   ], ⟦EOL⟧
+// 해설 L155: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000155 |   "sourceSha256": { ⟦EOL⟧
+// 해설 L156: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000156 |     "Drilling.UI/Menu/Menus/CManualInspectionController.cs": "5677d618a3d0a00c19cc8eab1700de617b1d006893ea036006d40db98b9d0738", ⟦EOL⟧
+// 해설 L157: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000157 |     "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs": "d5f58a78916cf9b4318c111bff2b9a118e59ef368a53d068700609aec42d1ce5", ⟦EOL⟧
+// 해설 L158: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000158 |     "Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs": "2ded8102126e083b3493ba33ef71b9a91d0e34874e05ac8de11dd1d65d610e78", ⟦EOL⟧
+// 해설 L159: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000159 |     "Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs": "2f237b8efa8ee47de8aa6af04f4d934474bea4e3bcb759217dfbad1591bb9b8b", ⟦EOL⟧
+// 해설 L160: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000160 |     "Drilling.UI/Views/CManualInspectionUiContract.cs": "aa0371384c0ff175919f55eaaf82f46c3caf6987f7c2c17506ea8988ae9a9f4a", ⟦EOL⟧
+// 해설 L161: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000161 |     "Drilling.UI/Views/CManualInspectionView.xaml.cs": "52be416cb1f654c0cb1957a73e584282166f11d230e5ae98baab2a210c065509", ⟦EOL⟧
+// 해설 L162: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000162 |     "Drilling.UI/Views/CManualInspectionView.xaml": "9cd7fb588f73b61e05d1a00b5a69c4bb9aaab161198fc1b419b38893656b71a6", ⟦EOL⟧
+// 해설 L163: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000163 |     "Drilling.UI/Views/CManualInspectionMapControl.cs": "841ea3de05f846ae4379f8322f8460ee2c4eb3731cbd0cc61b3348977c50f1f4", ⟦EOL⟧
+// 해설 L164: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000164 |     "tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs": "b1af87bb239c01efb93d360fa3b0704065bdc484dbed30adfb00cc854176c499", ⟦EOL⟧
+// 해설 L165: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000165 |     "tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs": "f05728e61dcb91efd2c4ac862a01dc99c2282449a0c003db478486af858e618e", ⟦EOL⟧
+// 해설 L166: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000166 |     "tests/ManualInspection/ControllerHarness/Contracts.cs": "1a21f46b8bf35b183499c59107ac9b56f458060284964c638b708f8711b72990", ⟦EOL⟧
+// 해설 L167: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000167 |     "tests/ManualInspection/ControllerHarness/Program.cs": "10ecde77554808c14561ea94c2980424e555e77aa990a163c89291e6ea45cd70", ⟦EOL⟧
+// 해설 L168: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000168 |     "tests/ManualInspection/ControllerHarness/HardeningCases.cs": "9eb0f110d07c78b2c445a24b910713c20d4d9ecb3fd554ed58694f3cb51eb907", ⟦EOL⟧
+// 해설 L169: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000169 |     "tests/ManualInspection/ControllerHarness/InitRecoveryCases.cs": "7beefdc59dac2fbb76fd64055528240e259e818359189dda58690e7c15a8e3e7", ⟦EOL⟧
+// 해설 L170: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000170 |     "tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs": "d29b7c8e5bedd8ff56192d28b347ab779acd35431ff4b344c3d59e7f34f97217", ⟦EOL⟧
+// 해설 L171: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000171 |     "tests/ManualInspection/BackendReadHarness/CurrentPositionMatchCases.cs": "f6ff367836b226b15d1022df7e3eabc575c44d6070b69577c9db60a2c49df927", ⟦EOL⟧
+// 해설 L172: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000172 |     "tests/ManualInspection/BackendReadHarness/PortableOffsetCases.cs": "63d4d19c07bd9b2cfc9098d04e4ced93f67aabbf8c04e4870f136621687b42c0", ⟦EOL⟧
+// 해설 L173: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000173 |     "tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs": "e4c462555620f38aee98b06eb3c7408c92397f27a4df6d2f8799c3f046ba8466", ⟦EOL⟧
+// 해설 L174: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000174 |     "tests/ManualInspection/BackendReadHarness/Program.cs": "a3cfbafc9858bf51841f87df342f28df084015d3add0bab62f1b793c205ea452", ⟦EOL⟧
+// 해설 L175: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000175 |     "tests/ManualInspection/ControllerHarness/ControllerHarness.csproj": "fec87b63ab8ad75c5a1e9549c263b49229d039b818f89565f89914ab4889fc71", ⟦EOL⟧
+// 해설 L176: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000176 |     "tests/ManualInspection/UiHarness/LocateCellBulkCases.cs": "8fcf1af646efa5dc9c133fdd9f9b491e0388eaaa83cac6d00121eb184711e392" ⟦EOL⟧
+// 해설 L177: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000177 |   }, ⟦EOL⟧
+// 해설 L178: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000178 |   "crossMenuCoverage": { ⟦EOL⟧
+// 해설 L179: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000179 |     "actualOpenMonitorRefresh": "MonitorShotDetailCases.cs:41-53 invokes actual RefreshLiveData -> private BuildCoordinateViewerData -> ApplyCoordinateViewerData using the same selected Shot and real temp CSV writer; generic uninitialized Monitor fixture avoids equipment initialization.", ⟦EOL⟧
+// 해설 L180: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000180 |     "controllerWriterThenNewMonitor": "ReplacementWorkflowCsvCases.cs:29-40,77-91 uses actual Controller + synthetic measurement/save-guard seam + actual CSV conversion/parser/writer; creates a new Monitor builder after save. Does not prove existing-screen polling.", ⟦EOL⟧
+// 해설 L181: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000181 |     "planOnly": "BulkFinalConsistencyCases.cs:20-24 checks display snapshot overlay + planner, not actual Monitor UI callbacks.", ⟦EOL⟧
+// 해설 L182: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000182 |     "a1TextOnly": "ReplacementWorkflowCsvCases.cs:173-192 invokes actual pure Station model builder and four A1 text-generation modes. No upload/execution or equipment Guard.", ⟦EOL⟧
+// 해설 L183: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000183 |     "missingSequenceAdded": "InitMeasureMonitorCases.cs adds exactly one regression: existing selected Monitor -> current Cell immediate Init CSV -> fresh fractional micrometre measurement -> Bulk CSV -> RefreshLiveData. Parameterizes scale100/50 and checks Manual deviation, final DESIGN F, scaled Monitor DESIGN-mm contribution, common SHA, other Cell row and old CSV bytes separately.", ⟦EOL⟧
+// 해설 L184: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000184 |     "newSequenceStatus": "actual_release_passed_at_scale100_and50", ⟦EOL⟧
+// 해설 L185: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000185 |     "numericMeaning": { ⟦EOL⟧
+// 해설 L186: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000186 |       "measurementDeviationUm": [ ⟦EOL⟧
+// 해설 L187: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000187 |         1.234, ⟦EOL⟧
+// 해설 L188: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000188 |         -2.346 ⟦EOL⟧
+// 해설 L189: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000189 |       ], ⟦EOL⟧
+// 해설 L190: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000190 |       "afterInitBaseUm": [ ⟦EOL⟧
+// 해설 L191: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000191 |         0, ⟦EOL⟧
+// 해설 L192: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000192 |         0 ⟦EOL⟧
+// 해설 L193: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000193 |       ], ⟦EOL⟧
+// 해설 L194: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000194 |       "newSavedFinalDesignUm": [ ⟦EOL⟧
+// 해설 L195: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000195 |         1.234, ⟦EOL⟧
+// 해설 L196: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000196 |         -2.346 ⟦EOL⟧
+// 해설 L197: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000197 |       ], ⟦EOL⟧
+// 해설 L198: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000198 |       "monitorDesignRowMmScale100": [ ⟦EOL⟧
+// 해설 L199: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000199 |         0.001234, ⟦EOL⟧
+// 해설 L200: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000200 |         -0.002346 ⟦EOL⟧
+// 해설 L201: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000201 |       ], ⟦EOL⟧
+// 해설 L202: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000202 |       "monitorDesignRowMmScale50": [ ⟦EOL⟧
+// 해설 L203: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000203 |         0.000617, ⟦EOL⟧
+// 해설 L204: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000204 |         -0.001173 ⟦EOL⟧
+// 해설 L205: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000205 |       ], ⟦EOL⟧
+// 해설 L206: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000206 |       "sameCurrentCsvShaVerified": true, ⟦EOL⟧
+// 해설 L207: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000207 |       "sameAlreadyOpenMonitorAndSelectionVerified": true, ⟦EOL⟧
+// 해설 L208: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000208 |       "otherCellAndOldCsvBytesUnchanged": true ⟦EOL⟧
+// 해설 L209: 구문 블록 경계입니다.
+L000209 |     } ⟦EOL⟧
+// 해설 L210: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000210 |   }, ⟦EOL⟧
+// 해설 L211: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000211 |   "preflightFindings": [ ⟦EOL⟧
+// 해설 L212: 구문 블록 경계입니다.
+L000212 |     { ⟦EOL⟧
+// 해설 L213: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000213 |       "kind": "test_compile_only", ⟦EOL⟧
+// 해설 L214: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000214 |       "file": "backend-read-preflight-compile.log", ⟦EOL⟧
+// 해설 L215: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000215 |       "sha256": "32f479f5696da1a5015d47d708d957af6987e46a4b888a0dd0cb27e195a8c609", ⟦EOL⟧
+// 해설 L216: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000216 |       "diagnostic": "CS0117 direct internal method access in CurrentPositionMatchCases; reference assembly hides internals. Changed only test invocation to reflection, preserving four test cases/assertions. Final actual194 passes." ⟦EOL⟧
+// 해설 L217: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000217 |     }, ⟦EOL⟧
+// 해설 L218: 구문 블록 경계입니다.
+L000218 |     { ⟦EOL⟧
+// 해설 L219: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000219 |       "kind": "test_expectation_only", ⟦EOL⟧
+// 해설 L220: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000220 |       "diagnostic": "Locate reads feedback without issuing a device Stop; cancellation fixture now requires zero hardware Stop calls while proving Busy/StopAsync waits for reader cleanup." ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다.
+L000221 |     } ⟦EOL⟧
+// 해설 L222: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000222 |   ] ⟦EOL⟧
+// 해설 L223: 구문 블록 경계입니다.
+L000223 | } ⟦EOL⟧

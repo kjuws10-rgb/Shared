@@ -1,5 +1,12 @@
 # 코드 레퍼런스 변경 이력
 
+## 2026-12-02 · 12.02.0 · Manual Inspection과 최종 Review 보정
+
+원본 `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4` → `20f78e62955134bfb69f97bca39bf93ccfaaa30f`(Ver2026.11.30.0), 1 Commit·1,381경로를 반영했습니다. 현재 INSPECTION의 SAMPLE/provider 경로(갱신 F=Δ / 누적 F=B+Δ)와 별도 Controller API를 구분했습니다. 결과 편차·최종CSV·초기화 상태·Monitor/Recipe overlay·Station 재준비와 Fine 좌표를 추적했습니다. 활성 APPLY의 한계검사 연결 공백, INIT 저장 후 무효화의 부분 성공 가능성 등 확인 과제는 상세장에 남았습니다. 원본 프로그램은 수정하지 않았습니다.
+
+3,638추적파일과 C#273파일의 타입1,215·명시적멤버20,222·호출72,714를 전수 분류합니다. 추출기/생성기/검증기12.02.0은 파일+구문 위치 기반 선언ID, 프로젝트 혼합의 후보 처리, Python/HTML 원문 인식, 생성 docs의 선택 검색 분리를 보완했습니다. 운영CSV/DataJSON은 schema-only이고 DLL은 메타데이터뿐입니다. 이전 검증은 원래 Git 바이트로 history에 보존합니다. 문서 추출 진단·합성 Core300 PASS·Controller stub 컴파일 실패·장비 정식 빌드 미실행을 구분합니다. 모델 학습이나 Codex 동급 성능 검증은 아닙니다.
+
+
 ## 2026-11-25 · Stage Glass Data·Product 필드 분리
 
 원본 master `334b3599651b2e8e0181fd4459bafaf3cddafff3` → `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`의1 Commit·1,603파일변경을반영했습니다. Stage43필드/44map·WF600~WF767, Monitor의원본선택과Product생성, Host JUDGEMENT/내부 PRODUCT_RESULT분리·구형읽기호환을추적했습니다. PPID수신은Recipe자동전환/AutoJobChange가아닙니다. 좌표수식소스diff와달리Recipe의Align보정/허용값/Count·Setting실행옵션과추가ReviewOffset파일은실제공정입력에영향을줍니다. 실제운영CSV/세션JSON값은복제하지않고정의/구조만제공합니다. 생성AeroScript는미실행상태의원문해설과선택RAG로유지합니다.

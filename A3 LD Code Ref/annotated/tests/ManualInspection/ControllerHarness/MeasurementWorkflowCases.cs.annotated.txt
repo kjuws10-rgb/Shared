@@ -1,0 +1,214 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/MeasurementWorkflowCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000002 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000003 | using Drilling.UI.Views; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000005 | internal static partial class Program ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다.
+L000006 | { ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000007 |     private static async Task RunMeasurementWorkflowChecks() ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000008 |     { ⟦EOL⟧
+// 해설 L9: 선언·서명/매개변수·접근 조건입니다 · (Program.FakeBackend F, Drilling.UI.Menu.Menus.CManualInspectionController C) ScopedFixture()
+L000009 |         static (FakeBackend F,CManualInspectionController C) ScopedFixture() ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 ScopedFixture.
+L000010 |         { ⟦EOL⟧
+// 해설 L11: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: HeadNo=2 / 값을 대상에 대입합니다: CellNo=2 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 지역 변수를 선언합니다: var p1=f.Source.Points[0]; / 지역 변수를 선언합니다: var p2=f.Source.Points[1] with{HeadNo=2}; / 지역 변수를 선언합니다: var p3=f.Source.Points[2] with{CellNo=2,HeadNo=2}; / 변수의 초기값을 지정합니다: p1=f.Source.Points[0] / 변수의 초기값을 지정합니다: p2=f.Source.Points[1] with{HeadNo=2} / 변수의 초기값을 지정합니다: p3=f.Source.Points[2] with{CellNo=2,HeadNo=2}
+L000011 |             var(f,c)=Fixture();var p1=f.Source.Points[0];var p2=f.Source.Points[1] with{HeadNo=2};var p3=f.Source.Points[2] with{CellNo=2,HeadNo=2}; ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: Key="P1B" / 값을 대상에 대입합니다: BeamNo=1 / 값을 대상에 대입합니다: HeadNo=2 / 값을 대상에 대입합니다: Key="P4" / 값을 대상에 대입합니다: HeadNo=1 / 값을 대상에 대입합니다: ShotNo=4 / 지역 변수를 선언합니다: var sibling=p1 with{Key="P1B",BeamNo=1,HeadNo=2}; / 지역 변수를 선언합니다: var p4=p3 with{Key="P4",HeadNo=1,ShotNo=4}; / 변수의 초기값을 지정합니다: sibling=p1 with{Key="P1B",BeamNo=1,HeadNo=2} / 변수의 초기값을 지정합니다: p4=p3 with{Key="P4",HeadNo=1,ShotNo=4}
+L000012 |             var sibling=p1 with{Key="P1B",BeamNo=1,HeadNo=2};var p4=p3 with{Key="P4",HeadNo=1,ShotNo=4}; ⟦EOL⟧
+// 해설 L13: 값을 대상에 대입합니다: f.Source=f.Source with{Points=points,Values=points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(8,-5)),AppliedOffsetKeys=points.Select(p=>p.Key).ToHashSet()} / 값을 대상에 대입합니다: Points=points / 값을 대상에 대입합니다: Values=points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(8,-5)) / 값을 대상에 대입합니다: AppliedOffsetKeys=points.Select(p=>p.Key).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(8,-5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(8,-5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Sel
+L000013 |             var points=new[]{p1,sibling,p2,p3,p4};f.Source=f.Source with{Points=points,Values=points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(8,-5)),AppliedOffsetKeys=points.Select(p=>p.Key).ToHashSet()};return(f,c); ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 ScopedFixture.
+L000014 |         } ⟦EOL⟧
+// 해설 L15: 비동기 완료를 기다립니다: await Check("cell_init_stages_only_cell_and_all_shared_shot_beams",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);var originals=c.Snapshot.Points.ToArray(); await StageLegacyInitD / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("cell_init_stages_only_cell_and_all_shared_shot_beams",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);var originals=c.Snapshot.Points.ToArray(); await StageLegacyI…
+L000015 |         await Check("cell_init_stages_only_cell_and_all_shared_shot_beams",async()=> ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000016 |         { ⟦EOL⟧
+// 해설 L17: 값을 대상에 대입합니다: var(f,c)=ScopedFixture() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ScopedFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.ToArray() / 지역 변수를 선언합니다: var originals=c.Snapshot.Points.ToArray(); / 변수의 초기값을 지정합니다: originals=c.Snapshot.Points.ToArray()
+L000017 |             var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);var originals=c.Snapshot.Points.ToArray(); ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: OffsetInitScope="CELL" / 값을 대상에 대입합니다: OffsetInitCellNo=1 / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1})
+L000018 |             await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1}); ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.IsOffsetEditPending&&c.Snapshot.OffsetInitPending&&c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==1).All(r=>r.FinalXUm==0&&r.FinalYUm==0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==1).All(r=>r.FinalXUm==0&&r.FinalYUm==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Single(p=>p.K
+L000019 |             True(c.Snapshot.IsOffsetEditPending&&c.Snapshot.OffsetInitPending&&c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==1).All(r=>r.FinalXUm==0&&r.FinalYUm==0)); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==2).All(r=>r.FinalXUm==8&&r.FinalYUm==-5)&&f.Saves==0&&f.Executed.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==2).All(r=>r.FinalXUm==8&&r.FinalYUm==-5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Single(p=>p.Key==r.Key)
+L000020 |             True(c.Snapshot.CandidateRows.Where(r=>f.Source.Points.Single(p=>p.Key==r.Key).CellNo==2).All(r=>r.FinalXUm==8&&r.FinalYUm==-5)&&f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Source.Points.All(p=>!p.IsMeasurementOffsetInitialized)&&f.Source.Values.Values.All(v=>v==new ST_MANUAL_OFFSET(8,-5))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.All(p=>!p.IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Values.Values.All(v=>v==new ST_MANUAL_OFFSET(8,-5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(8,-5)
+L000021 |             True(f.Source.Points.All(p=>!p.IsMeasurementOffsetInitialized)&&f.Source.Values.Values.All(v=>v==new ST_MANUAL_OFFSET(8,-5))); ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000022 |         }); ⟦EOL⟧
+// 해설 L23: 비동기 완료를 기다립니다: await Check("manual_init_uses_current_cell_including_all_heads_and_shared_beams",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetI / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("manual_init_uses_current_cell_including_all_heads_and_shared_beams",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{Off…
+L000023 |         await Check("manual_init_uses_current_cell_including_all_heads_and_shared_beams",async()=> ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: var(f,c)=ScopedFixture() / 값을 대상에 대입합니다: OffsetInitScope="HEAD" / 값을 대상에 대입합니다: OffsetInitHeadNo=1 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="HEAD",OffsetInitHeadNo=1}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ScopedFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="HEAD",OffsetInitHeadNo=1})
+L000025 |             var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="HEAD",OffsetInitHeadNo=1}); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>{"P1","P1B","P2"} / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.CandidateRows.All(r=>affected.Contains(r.Key)?r.FinalXUm==0:r.FinalXUm==8)&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.All(r=>affected.Contains(r.Key)?r.FinalXUm==0:r.FinalXUm==8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: affected.Contains(r.Key) / 조건에 따라 결과식을 선택합니다: affected.Contains(r.Key)?r.FinalXUm==0:r.FinalXUm==8 / 지역 변수를 선언합니다: var affected=new HashSet<string>{"P1","P1B","P2"}; / 변수의 초기값을 지정합니다: affected=new Ha
+L000026 |             var affected=new HashSet<string>{"P1","P1B","P2"};True(c.Snapshot.CandidateRows.All(r=>affected.Contains(r.Key)?r.FinalXUm==0:r.FinalXUm==8)&&f.Saves==0); ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000027 |         }); ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await Check("scoped_init_missing_unknown_or_unsupported_scope_rejects_without_draft",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); foreach(var request in new[]{new CManualInspec / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_init_missing_unknown_or_unsupported_scope_rejects_without_draft",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); foreach(var request in new[]{new CManualIn…
+L000028 |         await Check("scoped_init_missing_unknown_or_unsupported_scope_rejects_without_draft",async()=> ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000029 |         { ⟦EOL⟧
+// 해설 L30: 값을 대상에 대입합니다: var(f,c)=ScopedFixture() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ScopedFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000030 |             var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: OffsetInitScope="CELL" / 값을 대상에 대입합니다: OffsetInitScope="HEAD" / 값을 대상에 대입합니다: OffsetInitCellNo=99 / 값을 대상에 대입합니다: OffsetInitHeadNo=99 / 값을 대상에 대입합니다: OffsetInitScope="INVALID" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionUiRequest{OffsetInitScope="CELL"} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){OffsetInitScope="HEAD"} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){OffsetInitScope="CELL",OffsetInitCellNo=99} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){OffsetInitScope="HEAD",OffsetInitHeadNo=99} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){OffsetInitScop
+L000031 |             foreach(var request in new[]{new CManualInspectionUiRequest{OffsetInitScope="CELL"},new(){OffsetInitScope="HEAD"},new(){OffsetInitScope="CELL",OffsetInitCellNo=99},new(){OffsetInitScope="HEAD",OffsetInitHeadNo=99},new(){OffsetInitScope="INVALID"}}) ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: ExpectedVersion=r.ExpectedVersion / 비동기 완료를 기다립니다: await Throws(()=>StageLegacyInitDraft(c,null,r=>request with{ExpectedVersion=r.ExpectedVersion})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>StageLegacyInitDraft(c,null,r=>request with{ExpectedVersion=r.ExpectedVersion})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c,null,r=>request with{ExpectedVersion=r.ExpectedVersion})
+L000032 |                 await Throws(()=>StageLegacyInitDraft(c,null,r=>request with{ExpectedVersion=r.ExpectedVersion})); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsOffsetEditPending&&f.Saves==0&&f.Executed.Count==0)
+L000033 |             True(!c.Snapshot.IsOffsetEditPending&&f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000034 |         }); ⟦EOL⟧
+// 해설 L35: 비동기 완료를 기다립니다: await Check("scoped_init_save_carries_metadata_and_keeps_outside_values",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_init_save_carries_metadata_and_keeps_outside_values",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetInitS…
+L000035 |         await Check("scoped_init_save_carries_metadata_and_keeps_outside_values",async()=> ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000036 |         { ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: var(f,c)=ScopedFixture() / 값을 대상에 대입합니다: OffsetInitScope="CELL" / 값을 대상에 대입합니다: OffsetInitCellNo=1 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ScopedFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1})
+L000037 |             var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1}); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Validate) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Validate) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)
+L000038 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Validate);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.Points.Where(p=>p.CellNo==1).All(p=>p.IsMeasurementOffsetInitialized&&p.BaseXUm==0)&&c.Snapshot.Points.Where(p=>p.CellNo==2).All(p=>!p.IsMeasurementOffsetInitialized&&p.BaseXUm==8)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>p.CellNo==1).All(p=>p.IsMeasurementOffsetInitialized&&p.BaseXUm==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>p.CellNo==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>p.CellNo==2).All(p=>!p.IsMeasurementOffsetInitialized&
+L000039 |             True(f.Saves==1&&c.Snapshot.Points.Where(p=>p.CellNo==1).All(p=>p.IsMeasurementOffsetInitialized&&p.BaseXUm==0)&&c.Snapshot.Points.Where(p=>p.CellNo==2).All(p=>!p.IsMeasurementOffsetInitialized&&p.BaseXUm==8)); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.SourceIds.Single().Contains("InitializationOffsetKeys")||f.SourceIds.Single().Contains("initializationOffsetKeys")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SourceIds.Single().Contains("InitializationOffsetKeys") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SourceIds.Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SourceIds.Single().Contains("initializationOffsetKeys")
+L000040 |             True(f.SourceIds.Single().Contains("InitializationOffsetKeys")||f.SourceIds.Single().Contains("initializationOffsetKeys")); ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000041 |         }); ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await Check("scoped_init_save_failure_preserves_native_baseline_and_draft_scope",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetI / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_init_save_failure_preserves_native_baseline_and_draft_scope",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{Off…
+L000042 |         await Check("scoped_init_save_failure_preserves_native_baseline_and_draft_scope",async()=> ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000043 |         { ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: var(f,c)=ScopedFixture() / 값을 대상에 대입합니다: OffsetInitScope="HEAD" / 값을 대상에 대입합니다: OffsetInitHeadNo=1 / 값을 대상에 대입합니다: f.FailSave=true / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="HEAD",OffsetInitHeadNo=1}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ScopedFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope=
+L000044 |             var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="HEAD",OffsetInitHeadNo=1});f.FailSave=true; ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.IsOffsetEditPending&&c.Snapshot.OffsetInitPending&&f.Saves==0&&f.Source.Values.Values.All(v=>v.XUm==8)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Values.Values.All(v=>v.XUm==8)
+L000045 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply));True(c.Snapshot.IsOffsetEditPending&&c.Snapshot.OffsetInitPending&&f.Saves==0&&f.Source.Values.Values.All(v=>v.XUm==8)); ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000046 |         }); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Check("scoped_init_saved_reload_retains_initialized_gray_state_without_clearing_other_raw",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("scoped_init_saved_reload_retains_initialized_gray_state_without_clearing_other_raw",async()=> { var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,nu…
+L000047 |         await Check("scoped_init_saved_reload_retains_initialized_gray_state_without_clearing_other_raw",async()=> ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: var(f,c)=ScopedFixture() / 값을 대상에 대입합니다: OffsetInitScope="CELL" / 값을 대상에 대입합니다: OffsetInitCellNo=1 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1}) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Refresh) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ScopedFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.
+L000049 |             var(f,c)=ScopedFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await StageLegacyInitDraft(c,null,r=>r with{OffsetInitScope="CELL",OffsetInitCellNo=1});await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Refresh); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Where(p=>p.CellNo==1).All(p=>p.IsMeasurementOffsetInitialized&&!p.HasMeasurementHistory)&&c.Snapshot.Points.Where(p=>p.CellNo==2).All(p=>!p.IsMeasurementOffsetInitialized&&p.HasMeasurementHistory)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>p.CellNo==1).All(p=>p.IsMeasurementOffsetInitialized&&!p.HasMeasurementHistory) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>p.CellNo==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Where(p=>p.CellNo==2).All(p=>!p.IsMeasur
+L000050 |             True(c.Snapshot.Points.Where(p=>p.CellNo==1).All(p=>p.IsMeasurementOffsetInitialized&&!p.HasMeasurementHistory)&&c.Snapshot.Points.Where(p=>p.CellNo==2).All(p=>!p.IsMeasurementOffsetInitialized&&p.HasMeasurementHistory)); ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000051 |         }); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await Check("initial_load_and_move_only_never_create_latest_measurement_notice",async()=> { var(f,c)=await Loaded();True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&c.Snapshot.LastMeasurementText.Le / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("initial_load_and_move_only_never_create_latest_measurement_notice",async()=> { var(f,c)=await Loaded();True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&c.Snapshot.LastMeasurementTex…
+L000052 |         await Check("initial_load_and_move_only_never_create_latest_measurement_notice",async()=> ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000053 |         { ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&c.Snapshot.LastMeasurementText.Length==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"])
+L000054 |             var(f,c)=await Loaded();True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&c.Snapshot.LastMeasurementText.Length==0);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&f.Saves==0)
+L000055 |             True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&f.Saves==0); ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000056 |         }); ⟦EOL⟧
+// 해설 L57: 비동기 완료를 기다립니다: await Check("move_then_measure_immediately_publishes_zero_ok_result_without_saving",async()=> { var(f,c)=await Loaded();f.NewX=0;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); True(c.Snapshot.MeasurementSequence==1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("move_then_measure_immediately_publishes_zero_ok_result_without_saving",async()=> { var(f,c)=await Loaded();f.NewX=0;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); True(c.Snapshot.MeasurementSequenc…
+L000057 |         await Check("move_then_measure_immediately_publishes_zero_ok_result_without_saving",async()=> ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000058 |         { ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.NewX=0 / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])
+L000059 |             var(f,c)=await Loaded();f.NewX=0;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&c.Snapshot.LastMeasurementText.Contains("OK")&&c.Snapshot.LastMeasurementText.Contains("0")&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.LastMeasurementText.Contains("OK") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.LastMeasurementText.Contains("0")
+L000060 |             True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&c.Snapshot.LastMeasurementText.Contains("OK")&&c.Snapshot.LastMeasurementText.Contains("0")&&f.Saves==0); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points.Single(p=>p.Key=="P1").WorkingXUm!.Value,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1")
+L000061 |             Near(c.Snapshot.Points.Single(p=>p.Key=="P1").WorkingXUm!.Value,0); ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000062 |         }); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await Check("multi_target_measure_publishes_each_result_and_last_target",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); True(c.Snapshot.MeasurementSequence==2&&c.Snapshot.La / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("multi_target_measure_publishes_each_result_and_last_target",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); True(c.Snapshot.MeasurementSequence==2&&c.Snapsho…
+L000063 |         await Check("multi_target_measure_publishes_each_result_and_last_target",async()=> ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])
+L000065 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==2&&c.Snapshot.LastMeasuredPointKey=="P2"&&c.Snapshot.LastMeasurementText.Contains("2")&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.LastMeasurementText.Contains("2")
+L000066 |             True(c.Snapshot.MeasurementSequence==2&&c.Snapshot.LastMeasuredPointKey=="P2"&&c.Snapshot.LastMeasurementText.Contains("2")&&f.Saves==0); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 비동기 완료를 기다립니다: await Check("ng_response_updates_latest_notice_without_automatic_correction",async()=> { var(f,c)=await Loaded();f.NewJudge="NG";await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); True(c.Snapshot.MeasurementSequence==1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("ng_response_updates_latest_notice_without_automatic_correction",async()=> { var(f,c)=await Loaded();f.NewJudge="NG";await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); True(c.Snapshot.MeasurementSequenc…
+L000068 |         await Check("ng_response_updates_latest_notice_without_automatic_correction",async()=> ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000069 |         { ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.NewJudge="NG" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])
+L000070 |             var(f,c)=await Loaded();f.NewJudge="NG";await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&c.Snapshot.LastMeasurementText.Contains("NG")&&c.Snapshot.Points[0].WorkingJudge=="NG"&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.LastMeasurementText.Contains("NG")
+L000071 |             True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&c.Snapshot.LastMeasurementText.Contains("NG")&&c.Snapshot.Points[0].WorkingJudge=="NG"&&f.Saves==0); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 비동기 완료를 기다립니다: await Check("failed_response_does_not_publish_fabricated_latest_measurement",async()=> { var(f,c)=await Loaded();f.FailKey="P1";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]));True(c.Snapshot.MeasurementS / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("failed_response_does_not_publish_fabricated_latest_measurement",async()=> { var(f,c)=await Loaded();f.FailKey="P1";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]));True(c.Snapshot.Measurem…
+L000073 |         await Check("failed_response_does_not_publish_fabricated_latest_measurement",async()=> ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FailKey="P1" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&f.Saves==0)
+L000075 |             var(f,c)=await Loaded();f.FailKey="P1";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]));True(c.Snapshot.MeasurementSequence==0&&c.Snapshot.LastMeasuredPointKey is null&&f.Saves==0); ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000076 |         }); ⟦EOL⟧
+// 해설 L77: 비동기 완료를 기다립니다: await Check("partial_batch_latest_notice_is_only_successful_completed_point",async()=> { var(f,c)=await Loaded();f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])); True(c.Snapshot.Measur / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("partial_batch_latest_notice_is_only_successful_completed_point",async()=> { var(f,c)=await Loaded();f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])); True(c.Snapshot.Me…
+L000077 |         await Check("partial_batch_latest_notice_is_only_successful_completed_point",async()=> ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000078 |         { ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FailKey="P2" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])
+L000079 |             var(f,c)=await Loaded();f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&c.Snapshot.HasIncomplete&&f.Saves==0)
+L000080 |             True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&c.Snapshot.HasIncomplete&&f.Saves==0); ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000081 |         }); ⟦EOL⟧
+// 해설 L82: 비동기 완료를 기다립니다: await Check("flying_callbacks_publish_latest_measurement_for_each_completed_point",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"}); True(c.Snaps / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("flying_callbacks_publish_latest_measurement_for_each_completed_point",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"}); True(c.S…
+L000082 |         await Check("flying_callbacks_publish_latest_measurement_for_each_completed_point",async()=> ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000083 |         { ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"})
+L000084 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"}); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==2&&c.Snapshot.LastMeasuredPointKey=="P2"&&f.FlyingKeys.SequenceEqual(["P1","P2"])&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.FlyingKeys.SequenceEqual(["P1","P2"])
+L000085 |             True(c.Snapshot.MeasurementSequence==2&&c.Snapshot.LastMeasuredPointKey=="P2"&&f.FlyingKeys.SequenceEqual(["P1","P2"])&&f.Saves==0); ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000086 |         }); ⟦EOL⟧
+// 해설 L87: 비동기 완료를 기다립니다: await Check("refresh_and_existing_file_import_do_not_advance_actual_measurement_sequence",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);var sequence=c.Snapshot.MeasurementSequenc / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("refresh_and_existing_file_import_do_not_advance_actual_measurement_sequence",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);var sequence=c.Snapshot.MeasurementSeq…
+L000087 |         await Check("refresh_and_existing_file_import_do_not_advance_actual_measurement_sequence",async()=> ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000088 |         { ⟦EOL⟧
+// 해설 L89: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Refresh) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Refresh) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==sequence) / 지역 변수를 선언합니다: var sequence=c.Snapshot.Measuremen
+L000089 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);var sequence=c.Snapshot.MeasurementSequence;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Refresh);True(c.Snapshot.MeasurementSequence==sequence); ⟦EOL⟧
+// 해설 L90: 값을 대상에 대입합니다: f.FileSources[file.SourcePath]=file / 비동기 완료를 기다립니다: await OpenFile(c,file.SourcePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Archive(f,"latest-notice-file",7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OpenFile(c,file.SourcePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==sequence&&f.Executed.Count==1) / 지역 변수를 선언합니다: var file=Archive(f,"latest-notice-file",7); / 변수의 초기값을 지정합니다: file=Archive(f,"latest-notice-file",7)
+L000090 |             var file=Archive(f,"latest-notice-file",7);f.FileSources[file.SourcePath]=file;await OpenFile(c,file.SourcePath);True(c.Snapshot.MeasurementSequence==sequence&&f.Executed.Count==1); ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000091 |         }); ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await Check("current_position_measure_publishes_result_after_existing_arrival_without_moving_again",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTI / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("current_position_measure_publishes_result_after_existing_arrival_without_moving_again",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_…
+L000092 |         await Check("current_position_measure_publishes_result_after_existing_arrival_without_moving_again",async()=> ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000093 |         { ⟦EOL⟧
+// 해설 L94: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])
+L000094 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&f.Executed.SequenceEqual(["P1","P1"])&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P1"])
+L000095 |             True(c.Snapshot.MeasurementSequence==1&&c.Snapshot.LastMeasuredPointKey=="P1"&&f.Executed.SequenceEqual(["P1","P1"])&&f.Saves==0); ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000096 |         }); ⟦EOL⟧
+// 해설 L97: 비동기 완료를 기다립니다: await Check("rollback_to_initialized_zero_renews_reset_boundary_in_persisted_identity",async()=> { var(f,c)=await Loaded();await StageLegacyInitDraft(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); await Do(c,EN_MANUAL_INSPEC / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("rollback_to_initialized_zero_renews_reset_boundary_in_persisted_identity",async()=> { var(f,c)=await Loaded();await StageLegacyInitDraft(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); await Do(c,EN_MANUAL_IN…
+L000097 |         await Check("rollback_to_initialized_zero_renews_reset_boundary_in_persisted_identity",async()=> ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000098 |         { ⟦EOL⟧
+// 해설 L99: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)
+L000099 |             var(f,c)=await Loaded();await StageLegacyInitDraft(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); ⟦EOL⟧
+// 해설 L100: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 비동기 완료를 기다립니다: await Prepared(c) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Rollback) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Rollback)
+L000100 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await Prepared(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Rollback); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Text.Json.JsonDocument.Parse(f.SourceIds.Last()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SourceIds.Last() / 함수·델리게이트 또는 객체 생성자를 호출합니다: json.RootElement.GetProperty("InitializationOffsetKeys").EnumerateArray().Select(x=>x.GetString()).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: json.RootElement.GetProperty("InitializationOffsetKeys").EnumerateArray().Select(x=>x.GetString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: json.RootElement.GetProperty("InitializationOffsetKeys").EnumerateArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: json.Root
+L000101 |             using var json=System.Text.Json.JsonDocument.Parse(f.SourceIds.Last());var keys=json.RootElement.GetProperty("InitializationOffsetKeys").EnumerateArray().Select(x=>x.GetString()).ToHashSet(); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(keys.Contains("C1/S1")&&c.Snapshot.Points.Single(p=>p.Key=="P1").IsMeasurementOffsetInitialized&&f.Saves==3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.Contains("C1/S1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1")
+L000102 |             True(keys.Contains("C1/S1")&&c.Snapshot.Points.Single(p=>p.Key=="P1").IsMeasurementOffsetInitialized&&f.Saves==3); ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMeasurementWorkflowChecks()
+L000103 |         }); ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다 · 소속 RunMeasurementWorkflowChecks.
+L000104 |     } ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다.
+L000105 | } ⟦EOL⟧

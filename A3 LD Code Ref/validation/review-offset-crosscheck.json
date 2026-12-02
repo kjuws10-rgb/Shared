@@ -1,0 +1,2655 @@
+{
+  "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
+  "sourceBranch": "master",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "comparisonCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "scope": "static_source_and_pure_numeric_crosscheck_only",
+  "sourceOrEquipmentExecuted": false,
+  "findings": [
+    {
+      "id": "R-01",
+      "risk": "medium",
+      "status": "source_confirmed_precision_policy_mismatch",
+      "description": "Manual EvaluateField rounds F to1um while Review plan reader retains six-decimal-mm file precision; boundary false acceptance/rejection possible.",
+      "evidence": [
+        "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:73-81",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:275-281",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1238-1239",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:663-669"
+      ],
+      "appliesTo": "Separate CManualInspectionBackend/Workspace core; not proven wired into active Sample view."
+    },
+    {
+      "id": "R-02",
+      "risk": "conditional",
+      "status": "requires_equipment_field_spec",
+      "description": "Manual field validation uses X width for both scanner axes; non-square field applicability requires confirmation.",
+      "evidence": [
+        "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:58-83"
+      ],
+      "appliesTo": "Separate CManualInspectionBackend/Workspace core; not proven wired into active Sample view."
+    },
+    {
+      "id": "R-03",
+      "risk": "medium",
+      "status": "requires_crash_fault_injection",
+      "description": "CSV publication and source-history publication are separate file changes; managed exceptions compensated, forced-termination gap not a single atomic transaction.",
+      "evidence": [
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:305-322",
+        "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1013-1029"
+      ]
+    },
+    {
+      "id": "R-04",
+      "risk": "conditional",
+      "status": "requires_operational_scenario",
+      "description": "New raw identity is not proof of new machining. Same-hole residual reuse and Fine extrapolation require physical/run workflow verification.",
+      "evidence": [
+        "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:28-84",
+        "Drilling.Common/Review/CManualInspectionResultProjection.cs:33-76"
+      ]
+    },
+    {
+      "id": "R-05",
+      "risk": "conditional",
+      "status": "inherited_fine_global_axis_assumption",
+      "description": "Rotated Cell global DesignX/Y are used as column/row keys. Generic non-axis-aligned rotation may leave targets without column anchors; validate supported rotation/Fine combinations. Not proven new regression.",
+      "evidence": [
+        "Drilling.Common/Recipe/CCellPatternCalculator.cs:179-205",
+        "Drilling.Common/Review/CAutoFineReviewCoordinator.cs:232-282",
+        "Drilling.Common/Review/CReviewRulePlanBuilder.cs:289-292",
+        "Drilling.Common/Review/CReviewManager.cs:3643-3652",
+        "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:28-58"
+      ]
+    },
+    {
+      "id": "R-06",
+      "risk": "high",
+      "status": "source_confirmed_active_sample_validation_gap",
+      "description": "Active Sample apply path checks finite/identity/basis but does not call separate Workspace30um delta/200um total or scanner Field validator. Confirm policy and connect common validation before current UI save.",
+      "appliesTo": "Active CManualInspectionSampleView -> CMenuReview SampleOffsetApply -> Correction shared writer",
+      "evidence": [
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:34-82",
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:304-342",
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:20-83",
+        "Drilling.UI/Menu/Menus/CMenuCorrection.cs:2474-2527",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:184-211",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:330-374",
+        "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1164-1183",
+        "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:400-403"
+      ]
+    },
+    {
+      "id": "R-07",
+      "risk": "medium_conditional",
+      "status": "source_confirmed_order_requires_race_test",
+      "description": "Active Init has initial Manual/PM/Ready/MOF blockers but saves authoritative CSV before Station invalidation final Ready/MOF checks. Concurrent state transition can yield committed Init followed by UI error. Existing Start/RunProcessStep current-file checks remain; no evidence running model is hot-overwritten.",
+      "appliesTo": "Active Sample Init",
+      "evidence": [
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:86-91",
+        "Drilling.UI/CRootView.cs:2690-2695",
+        "Drilling.UI/CRootView.cs:1339-1388",
+        "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:8-43",
+        "Drilling.Common/Station/CStationManager.cs:117-121",
+        "Drilling.Common/Station/CStationProcess.cs:1567-1575",
+        "Drilling.Common/Station/CStationProcess.cs:272-308",
+        "Drilling.Common/Station/CStationProcess.cs:564-570",
+        "Drilling.Common/Station/CStationProcess.cs:1579-1600"
+      ]
+    }
+  ],
+  "coreCallEvidence": [
+    {
+      "topic": "current_bulk_accumulation",
+      "chain": [
+        "Drilling.UI/Menu/Menus/CManualInspectionController.cs:1215-1247",
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:490-506"
+      ]
+    },
+    {
+      "topic": "reference_copy_staged_not_saved",
+      "chain": [
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:775-803",
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:847-852"
+      ]
+    },
+    {
+      "topic": "init_final_zero_and_state",
+      "chain": [
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:651-669",
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1184-1201",
+        "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1073-1089"
+      ]
+    },
+    {
+      "topic": "auto_fine_adds_design_delta",
+      "chain": [
+        "Drilling.Common/Review/CReviewManager.cs:3630-3653",
+        "Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs:16-84",
+        "Drilling.Common/Review/CAutoFineReviewCoordinator.cs:123-153",
+        "Drilling.Common/Review/CReviewMeasurementOffset.cs:12-18"
+      ]
+    },
+    {
+      "topic": "optimistic_compare_and_save",
+      "chain": [
+        "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:1032-1069",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:279-354",
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1092-1152"
+      ]
+    },
+    {
+      "topic": "undo_redo_keeps_consumed_raw",
+      "chain": [
+        "Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1230-1310",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:258-274",
+        "Drilling.File/ReviewOffset/CReviewOffsetFile.cs:469-484"
+      ]
+    },
+    {
+      "topic": "external_projection_same_frame",
+      "chain": [
+        "Drilling.Common/Review/CManualInspectionResultProjection.cs:33-83",
+        "Drilling.Common/Review/CReviewManager.cs:1619-1637"
+      ]
+    },
+    {
+      "topic": "active_sample_replace_and_accumulate",
+      "chain": [
+        "Drilling.UI/Views/CCorrectionView.xaml:254-264",
+        "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:108-164",
+        "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:20-83",
+        "Drilling.UI/Menu/Menus/CMenuCorrection.cs:2486-2527"
+      ]
+    }
+  ],
+  "changedDocuments": [
+    "manual/review/01_Review_계획과_좌표계.md",
+    "manual/review/04_ReviewOffset_적용과_롤백.md",
+    "manual/review/05_결과_Revision_Product_연결.md",
+    "manual/review/08_ManualInspection_최종보정_연결.md",
+    "manual/review/diagram-spec.json",
+    "manual/review/diagrams/review-01.svg",
+    "manual/review/diagrams/review-04.svg",
+    "manual/review/diagrams/review-05.svg",
+    "manual/review/diagrams/review-08.svg",
+    "manual/review/02_Masking_Sampling_IOF.md",
+    "manual/review/03_Vision_패킷과_단위.md",
+    "manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md"
+  ],
+  "historyPreservation": "Previous manual prose and version notes retained under explicit historical heading. Historical source links remapped to current corresponding line ranges; new current sections provide authoritative evidence for replaced/split implementations. Current false statements about direction conversion, STATE, tabs, external cache and rollback consumption were directly corrected; inherited behavior is explicitly labelled previous021.",
+  "historicalLinkRemappings": [
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        153,
+        196
+      ],
+      "newRange": [
+        154,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        2124,
+        2154
+      ],
+      "newRange": [
+        2135,
+        2165
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        501,
+        555
+      ],
+      "newRange": [
+        502,
+        556
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        680,
+        777
+      ],
+      "newRange": [
+        681,
+        778
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        153,
+        196
+      ],
+      "newRange": [
+        154,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1001,
+        1021
+      ],
+      "newRange": [
+        1002,
+        1022
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        203,
+        290
+      ],
+      "newRange": [
+        205,
+        292
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        177,
+        196
+      ],
+      "newRange": [
+        178,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        742,
+        777
+      ],
+      "newRange": [
+        743,
+        778
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        271,
+        280
+      ],
+      "newRange": [
+        273,
+        282
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        153,
+        187
+      ],
+      "newRange": [
+        154,
+        188
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        182,
+        196
+      ],
+      "newRange": [
+        183,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1001,
+        1021
+      ],
+      "newRange": [
+        1002,
+        1022
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1011,
+        1021
+      ],
+      "newRange": [
+        1012,
+        1022
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        3687,
+        3715
+      ],
+      "newRange": [
+        3658,
+        3686
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        501,
+        573
+      ],
+      "newRange": [
+        502,
+        574
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        742,
+        777
+      ],
+      "newRange": [
+        743,
+        778
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        273,
+        278
+      ],
+      "newRange": [
+        277,
+        282
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        210,
+        228
+      ],
+      "newRange": [
+        212,
+        230
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationProcess.cs",
+      "oldRange": [
+        4039,
+        4050
+      ],
+      "newRange": [
+        4039,
+        4050
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        238,
+        280
+      ],
+      "newRange": [
+        240,
+        282
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        153,
+        196
+      ],
+      "newRange": [
+        154,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        2713,
+        2762
+      ],
+      "newRange": [
+        2727,
+        2776
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        171,
+        198
+      ],
+      "newRange": [
+        173,
+        200
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        43,
+        76
+      ],
+      "newRange": [
+        43,
+        76
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CCorrectionView.xaml",
+      "oldRange": [
+        228,
+        265
+      ],
+      "newRange": [
+        223,
+        265
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        553,
+        592
+      ],
+      "newRange": [
+        615,
+        654
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CCorrectionView.xaml.cs",
+      "oldRange": [
+        18,
+        47
+      ],
+      "newRange": [
+        18,
+        53
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        508,
+        517
+      ],
+      "newRange": [
+        569,
+        579
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2606,
+        2677
+      ],
+      "newRange": [
+        2618,
+        2689
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        3162,
+        3193
+      ],
+      "newRange": [
+        3174,
+        3205
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        3345,
+        3365
+      ],
+      "newRange": [
+        3357,
+        3377
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        3062,
+        3079
+      ],
+      "newRange": [
+        3074,
+        3091
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1381,
+        1426
+      ],
+      "newRange": [
+        1382,
+        1427
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1392,
+        1422
+      ],
+      "newRange": [
+        1393,
+        1423
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
+      "oldRange": [
+        29,
+        59
+      ],
+      "newRange": [
+        29,
+        59
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        284,
+        293
+      ],
+      "newRange": [
+        288,
+        297
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        529,
+        536
+      ],
+      "newRange": [
+        536,
+        543
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "oldRange": [
+        119,
+        187
+      ],
+      "newRange": [
+        119,
+        187
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "oldRange": [
+        319,
+        332
+      ],
+      "newRange": [
+        319,
+        332
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        5205,
+        5281
+      ],
+      "newRange": [
+        5217,
+        5293
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "oldRange": [
+        127,
+        139
+      ],
+      "newRange": [
+        127,
+        139
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "oldRange": [
+        238,
+        250
+      ],
+      "newRange": [
+        238,
+        250
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Managers/CAlignKeyMarginSettings.cs",
+      "oldRange": [
+        6,
+        51
+      ],
+      "newRange": [
+        6,
+        51
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        152,
+        196
+      ],
+      "newRange": [
+        153,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        506,
+        545
+      ],
+      "newRange": [
+        507,
+        546
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        576,
+        598
+      ],
+      "newRange": [
+        577,
+        599
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        203,
+        237
+      ],
+      "newRange": [
+        205,
+        239
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2732,
+        2822
+      ],
+      "newRange": [
+        2744,
+        2834
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        29,
+        76
+      ],
+      "newRange": [
+        29,
+        76
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        165,
+        168
+      ],
+      "newRange": [
+        167,
+        170
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        79,
+        122
+      ],
+      "newRange": [
+        79,
+        122
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        103,
+        121
+      ],
+      "newRange": [
+        103,
+        121
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        3616,
+        3656
+      ],
+      "newRange": [
+        3630,
+        3647
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        3631,
+        3682
+      ],
+      "newRange": [
+        3643,
+        3647
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        123,
+        151
+      ],
+      "newRange": [
+        123,
+        153
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        260,
+        347
+      ],
+      "newRange": [
+        264,
+        355
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        468
+      ],
+      "newRange": [
+        451,
+        476
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        2375,
+        2386
+      ],
+      "newRange": [
+        2386,
+        2397
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        3687,
+        3715
+      ],
+      "newRange": [
+        3658,
+        3686
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        141,
+        156
+      ],
+      "newRange": [
+        141,
+        156
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        704,
+        777
+      ],
+      "newRange": [
+        897,
+        1012
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        1163,
+        1216
+      ],
+      "newRange": [
+        1164,
+        1239
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        1137,
+        1161
+      ],
+      "newRange": [
+        1137,
+        1162
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        1190,
+        1216
+      ],
+      "newRange": [
+        1193,
+        1239
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        224,
+        268
+      ],
+      "newRange": [
+        357,
+        416
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        150,
+        221
+      ],
+      "newRange": [
+        170,
+        254
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        633,
+        677
+      ],
+      "newRange": [
+        826,
+        870
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        84,
+        124
+      ],
+      "newRange": [
+        84,
+        124
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        271,
+        362
+      ],
+      "newRange": [
+        419,
+        518
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        319,
+        390
+      ],
+      "newRange": [
+        468,
+        546
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationProcess.cs",
+      "oldRange": [
+        1545,
+        1564
+      ],
+      "newRange": [
+        1545,
+        1564
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        141,
+        156
+      ],
+      "newRange": [
+        141,
+        156
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        304,
+        345
+      ],
+      "newRange": [
+        304,
+        345
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        371,
+        416
+      ],
+      "newRange": [
+        371,
+        416
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        157,
+        183
+      ],
+      "newRange": [
+        171,
+        197
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        33,
+        37
+      ],
+      "newRange": [
+        33,
+        37
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        141,
+        156
+      ],
+      "newRange": [
+        141,
+        156
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        204,
+        210
+      ],
+      "newRange": [
+        204,
+        210
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        385,
+        415
+      ],
+      "newRange": [
+        393,
+        423
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        480
+      ],
+      "newRange": [
+        451,
+        488
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        399,
+        403
+      ],
+      "newRange": [
+        456,
+        470
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        1031,
+        1040
+      ],
+      "newRange": [
+        1110,
+        1119
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        294,
+        297
+      ],
+      "newRange": [
+        298,
+        301
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        480
+      ],
+      "newRange": [
+        451,
+        488
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        229,
+        268
+      ],
+      "newRange": [
+        274,
+        315
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        633,
+        677
+      ],
+      "newRange": [
+        826,
+        870
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        315,
+        332
+      ],
+      "newRange": [
+        315,
+        332
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        789,
+        814
+      ],
+      "newRange": [
+        789,
+        814
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        1178,
+        1195
+      ],
+      "newRange": [
+        1178,
+        1195
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        713,
+        746
+      ],
+      "newRange": [
+        713,
+        746
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
+      "oldRange": [
+        141,
+        156
+      ],
+      "newRange": [
+        141,
+        156
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        3616,
+        3683
+      ],
+      "newRange": [
+        3630,
+        3654
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        123,
+        151
+      ],
+      "newRange": [
+        123,
+        153
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        3176,
+        3219
+      ],
+      "newRange": [
+        3267,
+        3314
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        480
+      ],
+      "newRange": [
+        451,
+        488
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        794,
+        907
+      ],
+      "newRange": [
+        795,
+        908
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        418,
+        466
+      ],
+      "newRange": [
+        426,
+        474
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        2731,
+        2774
+      ],
+      "newRange": [
+        2745,
+        2788
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        1188,
+        1206
+      ],
+      "newRange": [
+        1267,
+        1285
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        6769,
+        6778
+      ],
+      "newRange": [
+        6912,
+        6921
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        480
+      ],
+      "newRange": [
+        451,
+        488
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        131,
+        202
+      ],
+      "newRange": [
+        150,
+        235
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        409,
+        472
+      ],
+      "newRange": [
+        565,
+        671
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        306,
+        385
+      ],
+      "newRange": [
+        455,
+        541
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        2414,
+        2447
+      ],
+      "newRange": [
+        2487,
+        2524
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        264,
+        302
+      ],
+      "newRange": [
+        268,
+        306
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        515,
+        531
+      ],
+      "newRange": [
+        523,
+        538
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        142,
+        257
+      ],
+      "newRange": [
+        156,
+        304
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        123,
+        168
+      ],
+      "newRange": [
+        123,
+        170
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "oldRange": [
+        445,
+        507
+      ],
+      "newRange": [
+        445,
+        507
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "oldRange": [
+        339,
+        395
+      ],
+      "newRange": [
+        339,
+        395
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "oldRange": [
+        385,
+        411
+      ],
+      "newRange": [
+        385,
+        411
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        142,
+        227
+      ],
+      "newRange": [
+        156,
+        272
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        229,
+        257
+      ],
+      "newRange": [
+        274,
+        304
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        252,
+        268
+      ],
+      "newRange": [
+        299,
+        315
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        352,
+        376
+      ],
+      "newRange": [
+        399,
+        433
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        361,
+        365
+      ],
+      "newRange": [
+        418,
+        422
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        468
+      ],
+      "newRange": [
+        451,
+        476
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        471,
+        480
+      ],
+      "newRange": [
+        479,
+        488
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        229,
+        249
+      ],
+      "newRange": [
+        274,
+        296
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        371,
+        376
+      ],
+      "newRange": [
+        428,
+        433
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "oldRange": [
+        445,
+        507
+      ],
+      "newRange": [
+        445,
+        507
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "oldRange": [
+        25,
+        121
+      ],
+      "newRange": [
+        25,
+        121
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        43,
+        76
+      ],
+      "newRange": [
+        43,
+        76
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        171,
+        198
+      ],
+      "newRange": [
+        173,
+        200
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "oldRange": [
+        346,
+        398
+      ],
+      "newRange": [
+        346,
+        398
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        309,
+        341
+      ],
+      "newRange": [
+        313,
+        348
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "oldRange": [
+        150,
+        221
+      ],
+      "newRange": [
+        170,
+        254
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Station/CStationProcess.cs",
+      "oldRange": [
+        1549,
+        1564
+      ],
+      "newRange": [
+        1549,
+        1564
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        693,
+        855
+      ],
+      "newRange": [
+        693,
+        855
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "oldRange": [
+        89,
+        100
+      ],
+      "newRange": [
+        93,
+        104
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "oldRange": [
+        234,
+        256
+      ],
+      "newRange": [
+        238,
+        260
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs",
+      "oldRange": [
+        39,
+        49
+      ],
+      "newRange": [
+        39,
+        49
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        565,
+        584
+      ],
+      "newRange": [
+        565,
+        584
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        246,
+        279
+      ],
+      "newRange": [
+        246,
+        279
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        418,
+        469
+      ],
+      "newRange": [
+        418,
+        469
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        640,
+        720
+      ],
+      "newRange": [
+        640,
+        720
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        236,
+        240
+      ],
+      "newRange": [
+        236,
+        240
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        304,
+        416
+      ],
+      "newRange": [
+        304,
+        416
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        160,
+        216
+      ],
+      "newRange": [
+        160,
+        216
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewDataView.xaml.cs",
+      "oldRange": [
+        174,
+        236
+      ],
+      "newRange": [
+        174,
+        236
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        418,
+        530
+      ],
+      "newRange": [
+        418,
+        530
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        157,
+        268
+      ],
+      "newRange": [
+        171,
+        315
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        229,
+        268
+      ],
+      "newRange": [
+        274,
+        315
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        378,
+        429
+      ],
+      "newRange": [
+        435,
+        496
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        439,
+        467
+      ],
+      "newRange": [
+        439,
+        467
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        665,
+        667
+      ],
+      "newRange": [
+        665,
+        667
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        506,
+        524
+      ],
+      "newRange": [
+        573,
+        593
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        284,
+        300
+      ],
+      "newRange": [
+        284,
+        300
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        1481,
+        1507
+      ],
+      "newRange": [
+        1481,
+        1507
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1665,
+        1681
+      ],
+      "newRange": [
+        1676,
+        1692
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1765,
+        1788
+      ],
+      "newRange": [
+        1776,
+        1799
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/Product/CProductFile.cs",
+      "oldRange": [
+        157,
+        164
+      ],
+      "newRange": [
+        157,
+        164
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/Product/CProductFile.cs",
+      "oldRange": [
+        298,
+        309
+      ],
+      "newRange": [
+        298,
+        309
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        506,
+        524
+      ],
+      "newRange": [
+        573,
+        593
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        177,
+        190
+      ],
+      "newRange": [
+        177,
+        190
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2606,
+        2729
+      ],
+      "newRange": [
+        2618,
+        2741
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs",
+      "oldRange": [
+        12,
+        28
+      ],
+      "newRange": [
+        13,
+        29
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2732,
+        2856
+      ],
+      "newRange": [
+        2744,
+        2868
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1575,
+        1592
+      ],
+      "newRange": [
+        1576,
+        1598
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2750,
+        2822
+      ],
+      "newRange": [
+        2762,
+        2834
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        4987,
+        5017
+      ],
+      "newRange": [
+        4999,
+        5029
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Views/CReviewShotMapControl.cs",
+      "oldRange": [
+        282,
+        299
+      ],
+      "newRange": [
+        282,
+        299
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
+      "oldRange": [
+        274,
+        300
+      ],
+      "newRange": [
+        274,
+        300
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        508,
+        524
+      ],
+      "newRange": [
+        569,
+        586
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2504,
+        2524
+      ],
+      "newRange": [
+        2514,
+        2534
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        3903,
+        3913
+      ],
+      "newRange": [
+        3915,
+        3925
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "oldRange": [
+        274,
+        307
+      ],
+      "newRange": [
+        278,
+        311
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs",
+      "oldRange": [
+        415,
+        523
+      ],
+      "newRange": [
+        420,
+        521
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2683,
+        2730
+      ],
+      "newRange": [
+        2695,
+        2742
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuReview.cs",
+      "oldRange": [
+        2732,
+        2840
+      ],
+      "newRange": [
+        2744,
+        2852
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        371,
+        419
+      ],
+      "newRange": [
+        371,
+        419
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        377,
+        404
+      ],
+      "newRange": [
+        434,
+        471
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        422,
+        459
+      ],
+      "newRange": [
+        422,
+        459
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs",
+      "oldRange": [
+        665,
+        666
+      ],
+      "newRange": [
+        665,
+        666
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        443,
+        480
+      ],
+      "newRange": [
+        451,
+        488
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        1029,
+        1045
+      ],
+      "newRange": [
+        1030,
+        1046
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "oldRange": [
+        2740,
+        2749
+      ],
+      "newRange": [
+        2754,
+        2763
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Log/CLogManager.cs",
+      "oldRange": [
+        1045,
+        1107
+      ],
+      "newRange": [
+        1045,
+        1107
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Log/CLogManager.cs",
+      "oldRange": [
+        1251,
+        1267
+      ],
+      "newRange": [
+        1251,
+        1267
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "oldRange": [
+        790,
+        820
+      ],
+      "newRange": [
+        790,
+        820
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "oldRange": [
+        823,
+        878
+      ],
+      "newRange": [
+        823,
+        878
+      ],
+      "kind": "historical_correspondence"
+    },
+    {
+      "path": "Drilling.Common/Product/CProductManager.cs",
+      "oldRange": [
+        1050,
+        1058
+      ],
+      "newRange": [
+        1050,
+        1058
+      ],
+      "kind": "historical_correspondence"
+    }
+  ],
+  "validation": {
+    "performed": [
+      {
+        "check": "latest_source_commit_links_and_actual_ranges",
+        "count": 279,
+        "errors": 0
+      },
+      {
+        "check": "internal_document_image_links",
+        "count": 12
+      },
+      {
+        "check": "SVG_XML_and_UTF8",
+        "count": 4
+      },
+      {
+        "check": "balanced_fences_UTF8",
+        "count": 4
+      },
+      {
+        "check": "independent_numeric_examples",
+        "cases": [
+          "stage_to_design_um_accumulation_scanner_sign",
+          "three_anchor_lagrange_7.5",
+          "generic_rotation_column_key_precondition",
+          "field_quantization_boundary_example"
+        ],
+        "scope": "independent math, not C# execution"
+      },
+      {
+        "check": "final_all7_assigned_MD_latest_links_ranges_internal_fences_UTF8",
+        "sourceLinks": 446,
+        "internalLinks": 19,
+        "markdownFiles": 7,
+        "errors": 0
+      },
+      {
+        "check": "headless_chrome_SVG_render_and_direct_view_image_final_QA",
+        "diagrams": [
+          "review-01",
+          "review-04",
+          "review-05",
+          "review-08"
+        ],
+        "previewDirectory": "private/review-diagram-previews",
+        "passed": true,
+        "notes": "Final active-Sample vs separate-Controller labels, mode formulas, branch arrows, legibility and no clipping checked."
+      },
+      {
+        "check": "active_sample_followup_links_ranges_internal_UTF8_fences",
+        "sourceLinks": 463,
+        "internalLinks": 20,
+        "errors": 0
+      }
+    ],
+    "notPerformed": [
+      "equipment execution",
+      "vendor DLL load/decompile",
+      "AeroScript execution",
+      "formal equipment build",
+      "runtime UI verification",
+      "crash fault injection"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "parentRunVerification": {
+    "artifact": "verification-results/core.json",
+    "passed": true,
+    "count": 300,
+    "failed": 0,
+    "scope": "Linked production ManualInspection common files only; synthetic values/fake field evaluator. No equipment, WPF, SDK or device scripts executed.",
+    "executedBy": "parent isolated verification clone, not this read-only source clone",
+    "controllerHarnessOriginal": {
+      "exitCode": 1,
+      "equipmentBuild": false,
+      "error": "CS0246 ST_REVIEW_RESULT_LEVEL_SETTINGS missing synthetic contract, three locations",
+      "scope": "isolated production Controller/Common subset + synthetic Backend/WPF contract"
+    }
+  },
+  "sourceReadOnlyCheck": {
+    "head": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+    "status": "",
+    "pushUrl": "DISABLED"
+  },
+  "additionalManualLinkReview": [
+    {
+      "manual": "review/02_Masking_Sampling_IOF.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        284,
+        293
+      ],
+      "newRange": [
+        288,
+        297
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/02_Masking_Sampling_IOF.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        285,
+        295
+      ],
+      "newRange": [
+        288,
+        297
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/02_Masking_Sampling_IOF.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
+      "oldRange": [
+        515,
+        531
+      ],
+      "newRange": [
+        523,
+        539
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/03_Vision_패킷과_단위.md",
+      "source": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
+      "oldRange": [
+        95,
+        151
+      ],
+      "newRange": [
+        95,
+        153
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/03_Vision_패킷과_단위.md",
+      "source": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        352,
+        403
+      ],
+      "newRange": [
+        399,
+        470
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/03_Vision_패킷과_단위.md",
+      "source": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        534,
+        573
+      ],
+      "newRange": [
+        599,
+        642
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/03_Vision_패킷과_단위.md",
+      "source": "Drilling.File/ReviewResult/CReviewResultFile.cs",
+      "oldRange": [
+        1027,
+        1080
+      ],
+      "newRange": [
+        1110,
+        1161
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    },
+    {
+      "manual": "review/06_DefaultOffset_ZeroOrder_FirstBeam.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
+      "oldRange": [
+        7339,
+        7353
+      ],
+      "newRange": [
+        7552,
+        7571
+      ],
+      "decision": "current method read and semantic paragraphs corrected; commit+line migration"
+    }
+  ],
+  "activeEntryPointCorrection": {
+    "activeView": "CCorrectionView INSPECTION index2 -> CManualInspectionSampleView",
+    "evidence": [
+      "Drilling.UI/Views/CCorrectionView.xaml:254-264",
+      "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:43-50",
+      "Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs:108-164",
+      "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:20-83",
+      "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:8-43"
+    ],
+    "activePolicies": {
+      "replace": "F=calculatedDelta",
+      "accumulate": "F=nonInitializedB+calculatedDelta",
+      "default": "explicit preview mode required before Apply",
+      "init": "whole model zero + INITIALIZED"
+    },
+    "separateCoreOnly": [
+      "Controller Cell Bulk",
+      "point/raw durable consumption ledger",
+      "Cell/Head Init",
+      "10-step Undo/Redo",
+      "Manual EvaluateField validator"
+    ],
+    "documentationCorrected": true
+  },
+  "documentHashes": {
+    "manual/review/01_Review_계획과_좌표계.md": "b2aa725cfdb4a492c59385c44d67f449fdae2ff4417b1273a480ba6c483a9332",
+    "manual/review/04_ReviewOffset_적용과_롤백.md": "e75319edc60cfec1e9f8baf6cbce526dd582623f7a1aaa7d5f55b83669dccf7c",
+    "manual/review/05_결과_Revision_Product_연결.md": "f329bb37c72aaa0030fca25870581ac4e8d466a28be3ae9ff4a7cc97ff149f5f",
+    "manual/review/08_ManualInspection_최종보정_연결.md": "29f792820467866e37796302455e7b4ff14a3e97776a07c753f4a54f7f9fc23e",
+    "manual/review/diagram-spec.json": "bfb2b84d35e293d41650b447ad2f86dac3c33ff3936e80a5a03222f832eed6ed",
+    "manual/review/diagrams/review-01.svg": "faf5b7f67b3819681fb9f0991518d271b3d9b27ab388a61dfd7100c01000b26d",
+    "manual/review/diagrams/review-04.svg": "fed65742a453f31c13a3123851f5c3546dfddb372aa863ce8f708902e4e2ffea",
+    "manual/review/diagrams/review-05.svg": "3c2e81de3e393e10c4d51def4605f27c9ba888de72b093bbc14aa59df5b08cf8",
+    "manual/review/diagrams/review-08.svg": "bf6c19fb61133b149d6fdfe0814eec0636e72f1a9928bd8641e94a42384d8903",
+    "manual/review/02_Masking_Sampling_IOF.md": "3fcd6c37b2b7b2311ddc3e5dea77a8546147421c1a5ec6cc5e735aedf51610f3",
+    "manual/review/03_Vision_패킷과_단위.md": "9da027094b7d5165f6f1b09e36a426f3c4bc6fddd42c347c26a5fb2f2c16707c",
+    "manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md": "3f7772045a279ce29881dad267e006e9bce2511eadfe035ae24013c8483284b1"
+  },
+  "status": "complete_with_active_sample_safety_followup",
+  "activeSampleGuardTrace": {
+    "entryGuards": [
+      "Drilling.UI/CRootView.cs:2690-2695",
+      "Drilling.UI/CRootView.cs:1339-1388",
+      "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs:70-91"
+    ],
+    "numericAndFieldChecksConnected": false,
+    "separateCorePolicySource": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:403",
+    "saveRechecks": [
+      "same frame object and selected Recipe before provider save",
+      "completed result status",
+      "active Offset basis path and SHA held through writer transaction",
+      "finite and Cell/Shot uniqueness and INITIALIZED0"
+    ],
+    "saveRechecksNotFound": [
+      "30um delta",
+      "200um final",
+      "head scanner Field",
+      "source result CSV content SHA",
+      "full current Recipe/Setting geometry recalculation",
+      "atomic Station state reservation through commit"
+    ],
+    "initOrdering": [
+      "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:40 saves authoritative file",
+      "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:41 invalidates Station, may throw",
+      "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs:42 observes shared initialization"
+    ],
+    "existingStartProtection": [
+      "Drilling.Common/Station/CStationProcess.cs:289",
+      "Drilling.Common/Station/CStationProcess.cs:566",
+      "Drilling.Common/Station/CStationProcess.cs:1579-1600"
+    ],
+    "runtimeRaceTestPerformed": false
+  }
+}

@@ -1,0 +1,148 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/PresentationCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000002 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000003 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000004 | using Drilling.UI.Views; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000006 | internal static partial class Program ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 변수의 초기값을 지정합니다: PresentationObservations = []
+L000008 |     private static readonly List<object> PresentationObservations = []; ⟦EOL⟧
+// 해설 L9: 타입의 구조/상속 선언입니다: private sealed class PresentationClock : TimeProvider
+L000009 |     private sealed class PresentationClock : TimeProvider ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 |     { ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · long Program.PresentationClock.Ticks
+L000011 |         public long Ticks; ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · long Program.PresentationClock.TimestampFrequency
+L000012 |         public override long TimestampFrequency => 1000; ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · long Program.PresentationClock.GetTimestamp()
+L000013 |         public override long GetTimestamp() => Ticks; ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다.
+L000014 |     } ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · (Program.FakeBackend Backend, Drilling.UI.Menu.Menus.CManualInspectionController Controller, Program.PresentationClock Clock) Program.PresentationFixture()
+L000015 |     private static (FakeBackend Backend, CManualInspectionController Controller, PresentationClock Clock) PresentationFixture() ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 PresentationFixture.
+L000016 |     { ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeBackend(Path.Combine(Root,Guid.NewGuid().ToString("N")),false,false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Root,Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var f = new FakeBackend(Path.Combine(Root,Guid.NewGuid().ToString("N")),false,false); / 변수의 초기값을 지정합니다: f = new FakeBackend(Path.Combine(Root,Guid.NewGuid().ToString("N")),false,false)
+L000017 |         var f = new FakeBackend(Path.Combine(Root,Guid.NewGuid().ToString("N")),false,false); ⟦EOL⟧
+// 해설 L18: 지역 변수를 선언합니다: var context=f.Source.Context; / 변수의 초기값을 지정합니다: context=f.Source.Context
+L000018 |         var context=f.Source.Context; ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1,4000).Select(i=>new ST_MANUAL_POINT("V"+i,1,1,i,11,i*.001,.1) { Row=(i-1)/120,Column=(i-1)%120,Source="MEASURED",Judge="OK",ErrorXUm=.1,ErrorYUm=.2, OriginalMeasurement=new("OK",.1,.2,"INITIAL-V"+i,con… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(1,4000) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_POINT("V"+i,1,1,i,11,i*.001,.1) { Row=(i-1)/120,Column=(i-1)%120,Source="MEASURED",Judge="OK",ErrorXUm=.1,ErrorYUm=.2, OriginalMeasurement=new("OK",.1,.2,"INITIAL-V"+i,context.RecipeId,context.R
+L000019 |         var points=Enumerable.Range(1,4000).Select(i=>new ST_MANUAL_POINT("V"+i,1,1,i,11,i*.001,.1) ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: Row=(i-1)/120 / 값을 대상에 대입합니다: Column=(i-1)%120 / 값을 대상에 대입합니다: Source="MEASURED" / 값을 대상에 대입합니다: Judge="OK" / 값을 대상에 대입합니다: ErrorXUm=.1 / 값을 대상에 대입합니다: ErrorYUm=.2
+L000020 |         { Row=(i-1)/120,Column=(i-1)%120,Source="MEASURED",Judge="OK",ErrorXUm=.1,ErrorYUm=.2, ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: OriginalMeasurement=new("OK",.1,.2,"INITIAL-V"+i,context.RecipeId,context.RunId,context.CoordinateSignature) / 값을 대상에 대입합니다: MeasurementVersion=1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("OK",.1,.2,"INITIAL-V"+i,context.RecipeId,context.RunId,context.CoordinateSignature)
+L000021 |           OriginalMeasurement=new("OK",.1,.2,"INITIAL-V"+i,context.RecipeId,context.RunId,context.CoordinateSignature),MeasurementVersion=1 }).ToArray(); ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: f.Source=f.Source with {Points=points,Values=points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero)} / 값을 대상에 대입합니다: Points=points / 값을 대상에 대입합니다: Values=points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero)
+L000022 |         f.Source=f.Source with {Points=points,Values=points.ToDictionary(p=>p.Key,_=>ST_MANUAL_OFFSET.Zero)}; ⟦EOL⟧
+// 해설 L23: 값을 대상에 대입합니다: f.NewX=7 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new PresentationClock() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(f,presentationTime:clock) / 지역 변수를 선언합니다: var clock=new PresentationClock(); / 호출자에게 값 또는 제어를 반환합니다: return(f,new CManualInspectionController(f,presentationTime:clock),clock); / 변수의 초기값을 지정합니다: clock=new PresentationClock()
+L000023 |         f.NewX=7;var clock=new PresentationClock();return(f,new CManualInspectionController(f,presentationTime:clock),clock); ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 PresentationFixture.
+L000024 |     } ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPresentationChecks()
+L000025 |     private static async Task RunPresentationChecks() ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 RunPresentationChecks.
+L000026 |     { ⟦EOL⟧
+// 해설 L27: 비동기 완료를 기다립니다: await Check("presentation_flying_burst_coalesces_large_matrix_without_dropping_any_measurement",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var rebuilds=0;IReadOnl / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("presentation_flying_burst_coalesces_large_matrix_without_dropping_any_measurement",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var rebuilds=0;IRea…
+L000027 |         await Check("presentation_flying_burst_coalesces_large_matrix_without_dropping_any_measurement",async()=> ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다 · 소속 RunPresentationChecks.
+L000028 |         { ⟦EOL⟧
+// 해설 L29: 값을 대상에 대입합니다: var(f,c,clock)=PresentationFixture() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000029 |             var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L30: 지역 변수를 선언합니다: var rebuilds=0; / 지역 변수를 선언합니다: IReadOnlyList<CManualInspectionUiPoint> prior=c.Snapshot.Points; / 변수의 초기값을 지정합니다: rebuilds=0 / 변수의 초기값을 지정합니다: prior=c.Snapshot.Points
+L000030 |             var rebuilds=0;IReadOnlyList<CManualInspectionUiPoint> prior=c.Snapshot.Points; ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: prior=c.Snapshot.Points / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(prior,c.Snapshot.Points) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>{if(!ReferenceEquals(prior,c.Snapshot.Points)){rebuilds++;prior=c.Snapshot.Points;}} / 조건에 따라 분기합니다: if (!ReferenceEquals(prior,c.Snapshot.Points))
+L000031 |             c.Changed+=(_,_)=>{if(!ReferenceEquals(prior,c.Snapshot.Points)){rebuilds++;prior=c.Snapshot.Points;}}; ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})
+L000032 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.FlyingKeys.Count==120&&c.Snapshot.CompletedCount==120&&!c.Snapshot.HasIncomplete&&!c.IsBusy)
+L000033 |             True(f.FlyingKeys.Count==120&&c.Snapshot.CompletedCount==120&&!c.Snapshot.HasIncomplete&&!c.IsBusy); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7)&&c.Snapshot.Points.Skip(120).All(p=>p.WorkingXUm==.1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(120) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Skip(120).All(p=>p.WorkingXUm==.1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Skip(120)
+L000034 |             True(c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7)&&c.Snapshot.Points.Skip(120).All(p=>p.WorkingXUm==.1)); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(rebuilds<=6&&f.Saves==0&&clock.Ticks==0)
+L000035 |             True(rebuilds<=6&&f.Saves==0&&clock.Ticks==0); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationObservations.Add(new { matrixPoints=4000,receivedPoints=120,fullMatrixPublications=rebuilds, clock="deterministic fixed presentation clock",allMeasurementsRetained=true,deviceTimingChanged=false })
+L000036 |             PresentationObservations.Add(new { matrixPoints=4000,receivedPoints=120,fullMatrixPublications=rebuilds, ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPresentationChecks()
+L000037 |                 clock="deterministic fixed presentation clock",allMeasurementsRetained=true,deviceTimingChanged=false }); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Calculate,["V120"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Calculate,["V120"])
+L000038 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Calculate,["V120"]); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.CandidateRows.Single().FinalXUm,7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.Single()
+L000039 |             Near(c.Snapshot.CandidateRows.Single().FinalXUm,7); ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPresentationChecks()
+L000040 |         }); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await Check("presentation_error_flushes_all_recorded_points_and_preserves_remaining",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);f.FailKey="V4"; await Throws(()=>Do / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("presentation_error_flushes_all_recorded_points_and_preserves_remaining",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);f.FailKey="V4"; await Throws(()…
+L000041 |         await Check("presentation_error_flushes_all_recorded_points_and_preserves_remaining",async()=> ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 RunPresentationChecks.
+L000042 |         { ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: var(f,c,clock)=PresentationFixture() / 값을 대상에 대입합니다: f.FailKey="V4" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000043 |             var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);f.FailKey="V4"; ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})
+L000044 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&c.Snapshot.CompletedCount==3&&c.Snapshot.RemainingCount==117)
+L000045 |             True(!c.IsBusy&&c.Snapshot.CompletedCount==3&&c.Snapshot.RemainingCount==117); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7)&&c.Snapshot.Points[3].WorkingXUm==.1&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(3)
+L000046 |             True(c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7)&&c.Snapshot.Points[3].WorkingXUm==.1&&f.Saves==0); ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: f.FailKey=null / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining)
+L000047 |             f.FailKey=null;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.HasIncomplete&&c.Snapshot.CompletedCount==117&&c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(120)
+L000048 |             True(!c.Snapshot.HasIncomplete&&c.Snapshot.CompletedCount==117&&c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7)); ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPresentationChecks()
+L000049 |         }); ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await Check("presentation_elapsed_budget_exposes_intermediate_progress_and_immediate_last_result",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var observed=new List / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("presentation_elapsed_budget_exposes_intermediate_progress_and_immediate_last_result",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var observed=new …
+L000050 |         await Check("presentation_elapsed_budget_exposes_intermediate_progress_and_immediate_last_result",async()=> ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 RunPresentationChecks.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: var(f,c,clock)=PresentationFixture() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000052 |             var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() / 지역 변수를 선언합니다: var observed=new List<int>(); / 변수의 초기값을 지정합니다: observed=new List<int>()
+L000053 |             var observed=new List<int>(); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: observed.Add(c.Snapshot.CompletedCount) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>{observed.Add(c.Snapshot.CompletedCount);clock.Ticks+=80;} / 복합 대입 또는 이벤트 구독/해지 표현입니다: clock.Ticks+=80
+L000054 |             c.Changed+=(_,_)=>{observed.Add(c.Snapshot.CompletedCount);clock.Ticks+=80;}; ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})
+L000055 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(observed.Contains(1)&&observed.Contains(120)&&observed.Any(n=>n>1&&n<120)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: observed.Contains(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: observed.Contains(120) / 함수·델리게이트 또는 객체 생성자를 호출합니다: observed.Any(n=>n>1&&n<120)
+L000056 |             True(observed.Contains(1)&&observed.Contains(120)&&observed.Any(n=>n>1&&n<120)); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7)&&c.Snapshot.CompletedCount==120&&!c.IsBusy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(120)
+L000057 |             True(c.Snapshot.Points.Take(120).All(p=>p.WorkingXUm==7)&&c.Snapshot.CompletedCount==120&&!c.IsBusy); ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPresentationChecks()
+L000058 |         }); ⟦EOL⟧
+// 해설 L59: 비동기 완료를 기다립니다: await Check("presentation_stop_flushes_pending_points_before_delayed_device_cleanup",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); f.PointHook=key=>{if(key=="V4"){f. / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("presentation_stop_flushes_pending_points_before_delayed_device_cleanup",async()=> { var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); f.PointHook=key=>{if(key=="V4"…
+L000059 |         await Check("presentation_stop_flushes_pending_points_before_delayed_device_cleanup",async()=> ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다 · 소속 RunPresentationChecks.
+L000060 |         { ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: var(f,c,clock)=PresentationFixture() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PresentationFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000061 |             var(f,c,clock)=PresentationFixture();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L62: 값을 대상에 대입합니다: f.PointHook=key=>{if(key=="V4"){f.Hold=true;c.RequestStop();}} / 값을 대상에 대입합니다: f.Hold=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop() / 조건에 따라 분기합니다: if (key=="V4")
+L000062 |             f.PointHook=key=>{if(key=="V4"){f.Hold=true;c.RequestStop();}}; ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}) / 지역 변수를 선언합니다: var running=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}); / 변수의 초기값을 지정합니다: running=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"})
+L000063 |             var running=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["V1"],r=>r with{MeasurementMode="FLYING"}); ⟦EOL⟧
+// 해설 L64: 비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)
+L000064 |             await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&c.Snapshot.CompletedCount==3&&c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(3)
+L000065 |             True(c.IsBusy&&c.Snapshot.CompletedCount==3&&c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7)); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.StopAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!stopping.IsCompleted&&f.StopCalls>=1&&f.Saves==0) / 지역 변수를 선언합니다: var stopping=c.StopAsync(); / 변수의 초기값을 지정합니다: stopping=c.StopAsync()
+L000066 |             var stopping=c.StopAsync();True(!stopping.IsCompleted&&f.StopCalls>=1&&f.Saves==0); ⟦EOL⟧
+// 해설 L67: 비동기 완료를 기다립니다: await Task.WhenAll(running,stopping).WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(running,stopping).WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(running,stopping) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)
+L000067 |             f.Release.TrySetResult();await Task.WhenAll(running,stopping).WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&c.Snapshot.HasIncomplete&&c.Snapshot.CompletedCount==3&&c.Snapshot.RemainingCount==117)
+L000068 |             True(!c.IsBusy&&c.Snapshot.HasIncomplete&&c.Snapshot.CompletedCount==3&&c.Snapshot.RemainingCount==117); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7)&&c.Snapshot.Points[3].WorkingXUm==.1&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(3)
+L000069 |             True(c.Snapshot.Points.Take(3).All(p=>p.WorkingXUm==7)&&c.Snapshot.Points[3].WorkingXUm==.1&&f.Saves==0); ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPresentationChecks()
+L000070 |         }); ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 RunPresentationChecks.
+L000071 |     } ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다.
+L000072 | } ⟦EOL⟧

@@ -1,12 +1,61 @@
 """Synthetic regressions for documentation policy and offline output; no equipment input."""
 from pathlib import Path
 import argparse, collections, hashlib, json, re, subprocess, tempfile, unittest, xml.etree.ElementTree as ET
+from contextlib import contextmanager
 from unittest.mock import patch
 from build_reference import Builder, definition_cells, markdown, normalize_document_whitespace, xaml_structure, json_shape, MarkdownTransport
 from validate_reference import validate, expected_xaml_events
 
+@contextmanager
+def source_fixture(extra):
+    with tempfile.TemporaryDirectory(prefix='a3-source-policy-') as name:
+        root=Path(name);source=root/'source';source.mkdir();manual=root/'manual';manual.mkdir();output=root/'output'
+        fixtures={'Core/Fixture.cs':'// fixture source\n',**extra}
+        for rel,body in fixtures.items():
+            path=source/rel;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(body,encoding='utf-8',newline='\n')
+        def git(*args):return subprocess.check_output(['git','-C',str(source),*args],stderr=subprocess.PIPE,text=True).strip()
+        git('init','-q');git('remote','add','origin','DISABLED');git('add','.');git('-c','user.name=Documentation Fixture','-c','user.email=fixture@example.invalid','commit','-qm','synthetic policy fixture')
+        cs='Core/Fixture.cs';model={'sourceCommit':git('rev-parse','HEAD'),'files':[{'path':cs,'sha256':hashlib.sha256((source/cs).read_bytes()).hexdigest(),'types':[],'members':[],'calls':[],'operations':[]}],'analysisScope':{},'summary':{}}
+        modelpath=root/'model.json';modelpath.write_text(json.dumps(model),encoding='utf-8')
+        yield source,output,modelpath,manual
+
+def package_fixture(output):
+    (output/'tools').mkdir();(output/'tools/README.md').write_text('# Fixture tools\n',encoding='utf-8')
+
 
 class ReferenceRegression(unittest.TestCase):
+    def test_independent_validator_rejects_legacy_py_html_binary_classification(self):
+        import build_reference as generator
+        with source_fixture({'tests/probe.py':'def probe():\n    return 7  \n','docs/reference/probe.html':'<article>source fixture</article>\n'}) as (source,output,model,manual):
+            with patch('build_reference.CODE_EXT',generator.CODE_EXT-{'.py','.html'}),patch('build_reference.TEXT_EXT',generator.TEXT_EXT-{'.py','.html'}):
+                Builder(source,output,model,manual).run()
+            package_fixture(output);report=validate(source,output)
+            self.assertFalse(report['passed'])
+            self.assertTrue(any('probe.py source-code text classification/annotation mismatch' in error for error in report['errors']))
+            self.assertTrue(any('probe.html source-code text classification/annotation mismatch' in error for error in report['errors']))
+
+    def test_independent_validator_rejects_legacy_docs_primary_routing(self):
+        with source_fixture({'docs/history/report.json':'{"Result":"SOURCE_REPORT_CANARY","Cases":17,"HistoricalCitation":"https://github.com/kjuws10-rgb/A3Drilling/blob/0000000000000000000000000000000000000000/old.cs#L999"}\n','docs/readme.md':'# Historical source report\n'}) as (source,output,model,manual):
+            with patch('build_reference.optional_reference',lambda path:path.startswith('Data/')):Builder(source,output,model,manual).run()
+            package_fixture(output);report=validate(source,output)
+            self.assertFalse(report['passed']);self.assertTrue(any('retrieval scope mismatch' in error or 'combined RAG source routing/count mismatch' in error for error in report['errors']))
+            fixed=output.with_name('correct-output');Builder(source,fixed,model,manual).run();package_fixture(fixed)
+            self.assertTrue(validate(source,fixed)['passed'])
+            primary=(fixed/'offline-studio/A3_LD_Code_Ref_OfflineStudio.md').read_text(encoding='utf-8');optional=(fixed/'offline-studio/A3_LD_Generated_Output_Optional.md').read_text(encoding='utf-8')
+            self.assertNotIn('source_path: docs/',primary);self.assertIn('source_path: docs/history/report.json',optional);self.assertIn('SOURCE_REPORT_CANARY',optional)
+    def test_source_markdown_relative_links_are_fenced_outside_docs(self):
+        body='# Source report\n[historical source link](../../docs/history/validation.json)\n[fixture link](UiHarness/README.md)\n~~~text\nraw markdown fence is source evidence  \n'
+        with source_fixture({'tests/README.md':body}) as (source,output,model,manual):
+            Builder(source,output,model,manual).run();package_fixture(output)
+            report=validate(source,output)
+            self.assertTrue(report['passed'],report['errors'])
+            records=[json.loads(line) for path in (output/'offline-studio').glob('reference-*.jsonl') for line in path.read_text(encoding='utf-8').splitlines()]
+            records=[record for record in records if record['source_path']=='tests/README.md']
+            self.assertTrue(records)
+            self.assertTrue(all(record['text'].startswith('```markdown\n') and record['text'].endswith('\n```') for record in records))
+            restored=[match[2] for record in records for match in re.finditer(r'^L(\d+) \| (.*) ⟦EOL⟧$',record['text'],re.M)]
+            self.assertEqual(restored,body.splitlines())
+
     def test_runtime_json_shape_never_contains_values_or_dynamic_keys(self):
         shape=json_shape(json.dumps({'GlassId':'SENTINEL_PRIVATE_GLASS','Deviation':123456789.75,'Points':[{'X':999,'OK':True}], 'dynamic-id with spaces':{'Value':'PRIVATE_VALUE'},'Password':'SECRET_VALUE'}))
         body=json.dumps(shape)
@@ -128,6 +177,9 @@ class ReferenceRegression(unittest.TestCase):
                 'Data/ManualInspection/Sessions/fixture.json':'{"GlassId":"SENTINEL_OPERATIONAL_RECORD","Value":987654321,"Points":[{"X":1.25}]}\n',
                 'Data/ManualInspection/Sessions/broken.json':'{"GlassId":"SENTINEL_OPERATIONAL_RECORD",\n',
                 'Data/PROCESS_H01.ascript':'// Generated fixture\nvar $x = 1  \n',
+                'tests/verify_fixture.py':'def verify():\n    return True  \n',
+                'docs/reference/fixture.html':'<!doctype html>\n<article>SOURCE_HTML_CANARY</article>\n',
+                'docs/history/report.json':'{"Result":"SOURCE_REPORT_CANARY","Cases":17}\n',
             }
             for rel,body in fixtures.items():
                 path=source/rel;path.parent.mkdir(parents=True,exist_ok=True);path.write_text(body,encoding='utf-8',newline='\n')
@@ -146,11 +198,16 @@ class ReferenceRegression(unittest.TestCase):
             optional=(output/'offline-studio/A3_LD_Generated_Output_Optional.md').read_text(encoding='utf-8')
             self.assertIn('source_path: Drilling.File/Generator.cs',primary)
             self.assertNotIn('source_path: Data/',primary)
+            self.assertNotIn('source_path: docs/',primary)
             self.assertIn('source_path: Data/PROCESS_H01.ascript',optional)
+            self.assertIn('source_path: docs/reference/fixture.html',optional);self.assertIn('SOURCE_REPORT_CANARY',optional)
             inventory=json.loads((output/'metadata/file-inventory.json').read_text(encoding='utf-8'))
             for item in inventory:
-                if item['path'].endswith('.json'):
+                if item['path'].startswith('Data/') and item['path'].endswith('.json'):
                     self.assertEqual(item['kind'],'data_schema');self.assertIsNone(item['annotation'])
+                if item['path'].endswith(('.py','.html')):
+                    self.assertEqual(item['kind'],'code');self.assertEqual(item['coverage'],'structural_full_source');self.assertIsNotNone(item['annotation'])
+                if item['path']=='docs/history/report.json':self.assertEqual(item['kind'],'code');self.assertIsNotNone(item['annotation'])
             for folder in ['files','pages','offline-studio']:
                 body='\n'.join(p.read_text(encoding='utf-8') for p in (output/folder).rglob('*') if p.is_file())
                 self.assertNotIn('SENTINEL_OPERATIONAL_RECORD',body)

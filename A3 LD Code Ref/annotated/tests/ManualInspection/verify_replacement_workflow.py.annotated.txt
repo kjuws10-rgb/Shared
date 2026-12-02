@@ -1,0 +1,225 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/verify_replacement_workflow.py
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000001 | """11.24.8: Manual replacement UI and protected production scope, against .7.""" ⟦EOL⟧
+// 해설 L2: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000002 | import argparse, hashlib, json, re, subprocess ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 | from pathlib import Path ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 | import xml.etree.ElementTree as ET ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 | ROOT = Path(__file__).resolve().parents[2] ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 | BASE = '35ef09b13dddb2d581582689e34978b9ac285d39' ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 | ALLOWED = { ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |     'Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs', ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 |     'Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs', ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |     'Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs', ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |     'Drilling.UI/Drilling.UI.csproj', 'Drilling.UI/CRootView.cs', ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |     'Drilling.UI/Menu/Menus/CManualInspectionController.cs', ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 |     'Drilling.UI/Views/CManualInspectionUiContract.cs', ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |     'Drilling.UI/Views/CManualInspectionView.xaml', ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |     'Drilling.UI/Views/CManualInspectionView.xaml.cs', ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다.
+L000017 | } ⟦EOL⟧
+L000018 |  ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 | def git(*args): ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |     return subprocess.check_output(['git', *args], cwd=ROOT) ⟦EOL⟧
+L000021 |  ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 | def norm(data): ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 |     return data.decode('utf-8-sig').replace('\r\n', '\n') ⟦EOL⟧
+L000024 |  ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 | def now(path): ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 |     return norm((ROOT / path).read_bytes()) ⟦EOL⟧
+L000027 |  ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 | def old(path): ⟦EOL⟧
+// 해설 L29: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000029 |     return norm(git('show', BASE + ':' + path)) ⟦EOL⟧
+L000030 |  ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 | def between(text, start, end): ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |     return text.split(start, 1)[1].split(end, 1)[0] ⟦EOL⟧
+L000033 |  ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 | def main(): ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |     parser = argparse.ArgumentParser(description=__doc__) ⟦EOL⟧
+// 해설 L36: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000036 |     parser.add_argument('--report', required=True) ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 |     args = parser.parse_args() ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |     checks = [] ⟦EOL⟧
+L000039 |  ⟦EOL⟧
+// 해설 L40: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000040 |     def check(name, passed): ⟦EOL⟧
+// 해설 L41: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000041 |         checks.append({'name': name, 'passed': bool(passed)}) ⟦EOL⟧
+L000042 |  ⟦EOL⟧
+// 해설 L43: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000043 |     paths = set(norm(git('diff', '--name-only', BASE)).splitlines()) ⟦EOL⟧
+// 해설 L44: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000044 |     paths.update(norm(git('ls-files', '--others', '--exclude-standard')).splitlines()) ⟦EOL⟧
+// 해설 L45: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000045 |     check('only_manual_sources_tests_docs', all(p in ALLOWED or p.startswith(('docs/ManualInspection/', 'tests/ManualInspection/')) for p in paths)) ⟦EOL⟧
+// 해설 L46: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000046 |     check('no_settings_data_vendor_themes_changes', not any(p.startswith(('Config/', 'Data/', 'Drilling.Common/Motion/', 'Drilling.Common/Interface/', 'Drilling.UI/Themes/')) or p.endswith(('.dll', '.exe')) for p in paths)) ⟦EOL⟧
+// 해설 L47: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000047 |     check('program_version_11_24_8', ET.parse(ROOT / 'Drilling.UI/Drilling.UI.csproj').findtext('.//Version') == '2026.11.24.8') ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |     check('portable_version_11_24_8', 'ProgramVersion = "11.24.8"' in now('Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs')) ⟦EOL⟧
+// 해설 L49: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000049 |     protected = [ ⟦EOL⟧
+// 해설 L50: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000050 |         'Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs', ⟦EOL⟧
+// 해설 L51: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000051 |         'Drilling.Common/Review/CReviewManager.cs', ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |         'Drilling.Common/Review/CManualInspectionCoordinateBridge.cs', ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |         'Drilling.Common/Station/CStageReviewSequences.cs', ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |         'Drilling.UI/Menu/Menus/CManualInspectionBackend.cs', ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |         'Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs', ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |         'Drilling.UI/Menu/Menus/CMenuMonitor.cs', ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |         'Drilling.UI/Views/CMonitorView.xaml', ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |         'Drilling.UI/Views/CManualInspectionMapControl.cs', ⟦EOL⟧
+// 해설 L59: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000059 |         'Drilling.UI/Views/CManualInspectionScatterControl.cs', ⟦EOL⟧
+// 해설 L60: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000060 |         'Drilling.UI/Views/CCorrectionView.xaml', ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |         'Drilling.File/ReviewOffset/CReviewOffsetFile.cs', ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |         'Drilling.UI/CAppStartup.cs', 'Drilling.Common/Station/CStationProcess.cs', ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |         'Drilling.File/Script/CAutomation1ScriptFile.cs', ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |     ] ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |     protected += [p for p in norm(git('ls-files', 'Drilling.UI/Menu/Menus/CMenuCorrection*.cs')).splitlines() if p not in protected] ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |     for path in protected: ⟦EOL⟧
+// 해설 L67: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000067 |         check('preserved:' + path, now(path) == old(path)) ⟦EOL⟧
+// 해설 L68: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000068 |     root_now = now('Drilling.UI/CRootView.cs'); root_old = old('Drilling.UI/CRootView.cs') ⟦EOL⟧
+// 해설 L69: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000069 |     start = '        private IReadOnlyDictionary<string, string> CreateShiftOffsetPreviewParameters(' ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |     end = '        private static IReadOnlyList<ST_SHIFT_OFFSET_HEAD_ROW> BuildShiftOffsetHeadRows' ⟦EOL⟧
+// 해설 L71: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000071 |     current_method = between(root_now, start, end); old_method = between(root_old, start, end) ⟦EOL⟧
+// 해설 L72: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000072 |     check('root_only_shift_preview_overlay_changed', root_now.replace(current_method, '', 1) == root_old.replace(old_method, '', 1)) ⟦EOL⟧
+// 해설 L73: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000073 |     check('shift_preview_uses_latest_csv_after_setting_overlay', 'ReviewOffsetFile().LoadLatest(recipe.Id)' in current_method and 'CReviewOffsetData.RemoveFromParameters(parameters)' in current_method and 'CReviewOffsetData.ApplyToParameters(parameters, saved)' in current_method) ⟦EOL⟧
+// 해설 L74: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000074 |     core = now('Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs') ⟦EOL⟧
+// 해설 L75: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000075 |     previous = old('Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs') ⟦EOL⟧
+// 해설 L76: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000076 |     generic = between(core, 'public ST_MANUAL_REFERENCE_VALUE ResolveReferenceValue(', '/// <summary>Validated current/captured XY only.') ⟦EOL⟧
+// 해설 L77: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000077 |     original = between(previous, 'public ST_MANUAL_REFERENCE_VALUE ResolveReferenceValue(', 'public ST_MANUAL_COPY_PREVIEW PreviewReferenceCopy(') ⟦EOL⟧
+// 해설 L78: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000078 |     check('generic_other_review_reference_resolution_preserved', generic.rstrip() == original.rstrip()) ⟦EOL⟧
+// 해설 L79: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000079 |     check('manual_has_explicit_measurement_replacement_candidate', 'BuildMeasurementReplacementCandidate' in core and 'IsMeasurementReplacement' in core) ⟦EOL⟧
+// 해설 L80: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000080 |     controller = now('Drilling.UI/Menu/Menus/CManualInspectionController.cs') ⟦EOL⟧
+// 해설 L81: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000081 |     check('manual_copy_stages_replacement', 'ConfirmMeasurementReferenceCopy' in controller) ⟦EOL⟧
+// 해설 L82: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000082 |     check('manual_bulk_uses_replacement', 'PreviewMeasurementReplacement(cellKeys)' in controller and 'BuildMeasurementReplacementCandidate(preview.Keys)' in controller) ⟦EOL⟧
+// 해설 L83: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000083 |     check('cell_scope_is_explicit', 'RequireCurrentCell(currentCellNo)' in controller and 'ReplacementCellNo!=currentCellNo' in controller) ⟦EOL⟧
+// 해설 L84: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000084 |     view = now('Drilling.UI/Views/CManualInspectionView.xaml.cs') ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 |     xaml = now('Drilling.UI/Views/CManualInspectionView.xaml') ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |     for obsolete in ['ColorFilter', 'AllowManualCheck', 'CalculateButton', 'ValidateButton', 'CandidateGrid', 'CorrectionPaneTabs', 'ShowFinalOffsetsButton', 'InitScopeCombo', 'InitHeadCombo']: ⟦EOL⟧
+// 해설 L87: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000087 |         check('removed_control:' + obsolete, obsolete not in xaml and obsolete not in view) ⟦EOL⟧
+// 해설 L88: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000088 |     check('legacy_correction_actions_only_rejected_in_ui', view.count('EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets') == 1 and '보정은 현재 Cell 일괄 보정 · CSV 저장에서 진행하세요.' in view) ⟦EOL⟧
+// 해설 L89: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000089 |     check('no_separate_model_save_action_in_ui', 'Tag="Apply"' not in xaml) ⟦EOL⟧
+// 해설 L90: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000090 |     check('map_keeps_cell_and_measurement_interactions', all(p in view for p in ['PositionMap', 'MoveMeasure', 'CopyReference', 'BulkApply'])) ⟦EOL⟧
+// 해설 L91: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000091 |     contract = now('Drilling.UI/Views/CManualInspectionUiContract.cs') ⟦EOL⟧
+// 해설 L92: 타입의 구조/상속 선언입니다: enum = lambda text: re.findall(r'\b[A-Za-z_]\w*\b', between(text, 'public enum EN_MANUAL_INSPECTION_UI_ACTION', '}'))
+L000092 |     enum = lambda text: re.findall(r'\b[A-Za-z_]\w*\b', between(text, 'public enum EN_MANUAL_INSPECTION_UI_ACTION', '}')) ⟦EOL⟧
+// 해설 L93: 타입의 구조/상속 선언입니다: check('existing_action_enum_ordinals_preserved', enum(contract)[:len(enum(old('Drilling.UI/Views/CManualInspectionUiContract.cs')))] == enum(old('Drilling.UI/Views/CManualInspectionUiContract.cs')))
+L000093 |     check('existing_action_enum_ordinals_preserved', enum(contract)[:len(enum(old('Drilling.UI/Views/CManualInspectionUiContract.cs')))] == enum(old('Drilling.UI/Views/CManualInspectionUiContract.cs'))) ⟦EOL⟧
+// 해설 L94: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000094 |     check('saved_offset_not_fabricated_as_measurement', 'UsesAppliedMeasurement => false' in contract and 'MeasurementXUm => HasWorkingMeasurement ? WorkingXUm : null' in contract) ⟦EOL⟧
+// 해설 L95: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000095 |     bad = [] ⟦EOL⟧
+// 해설 L96: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000096 |     for path in paths: ⟦EOL⟧
+// 해설 L97: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000097 |         file = ROOT / path ⟦EOL⟧
+// 해설 L98: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000098 |         if file.is_file() and file.suffix.lower() in {'.cs', '.xaml', '.md', '.json', '.py', '.csproj'}: ⟦EOL⟧
+// 해설 L99: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000099 |             try: ⟦EOL⟧
+// 해설 L100: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000100 |                 if '\ufffd' in file.read_text(encoding='utf-8-sig'): ⟦EOL⟧
+// 해설 L101: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000101 |                     bad.append(path) ⟦EOL⟧
+// 해설 L102: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000102 |             except UnicodeError: ⟦EOL⟧
+// 해설 L103: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000103 |                 bad.append(path) ⟦EOL⟧
+// 해설 L104: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000104 |     check('utf8_no_replacement_characters', not bad) ⟦EOL⟧
+// 해설 L105: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000105 |     report = {'baseCommit': BASE, 'passed': all(c['passed'] for c in checks), 'count': len(checks), 'checks': checks, 'changedPaths': sorted(paths), 'badTextPaths': bad, ⟦EOL⟧
+// 해설 L106: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000106 |               'productionSha256': {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in sorted(ALLOWED | set(protected))}, ⟦EOL⟧
+// 해설 L107: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000107 |               'sourceHashPolicy': 'Tested Windows checkout raw bytes; Git publication additionally normalized for line endings/BOM.'} ⟦EOL⟧
+// 해설 L108: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000108 |     target = Path(args.report) ⟦EOL⟧
+// 해설 L109: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000109 |     target.parent.mkdir(parents=True, exist_ok=True) ⟦EOL⟧
+// 해설 L110: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000110 |     target.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8') ⟦EOL⟧
+// 해설 L111: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000111 |     print(json.dumps({'passed': report['passed'], 'count': len(checks), 'failed': [c['name'] for c in checks if not c['passed']]})) ⟦EOL⟧
+// 해설 L112: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000112 |     return 0 if report['passed'] else 1 ⟦EOL⟧
+L000113 |  ⟦EOL⟧
+// 해설 L114: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000114 | if __name__ == '__main__': ⟦EOL⟧
+// 해설 L115: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000115 |     raise SystemExit(main()) ⟦EOL⟧

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 4d63ccb44f16c33e57672fa63f88dd46a9ab26a9a27f490d41048f26bec8e712 |
 | 파일 분류 | code |
 | 원본 크기/행 | 22,116 bytes / 443 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -118,14 +118,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_timer` · L17–17
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L17-L17)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DispatcherTimer Drilling.UI.Popup.CMelsecStageSimulationDialog._timer |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | DispatcherTimer |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -133,14 +133,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Panel` · L18–18
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CMelsecStageSimulationPanel Drilling.UI.Popup.CMelsecStageSimulationDialog.Panel |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Popup.CMelsecStageSimulationPanel |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -148,14 +148,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Panel` · L18–18
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CMelsecStageSimulationPanel Drilling.UI.Popup.CMelsecStageSimulationDialog.Panel.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Popup.CMelsecStageSimulationPanel |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -163,14 +163,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L20–42
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:20–42](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L20-L42)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:20–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L20-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CMelsecStageSimulationDialog.CMelsecStageSimulationDialog(Drilling.Common.Interface.CInterfaceManager, System.Func<System.Threading.CancellationToken, System.Threading.Tasks.Task<Drilling.Common.Managers.ST_RECIPE_DEFINITION?>>?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration |
 
 입력 계약:
 
@@ -183,7 +183,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3323–3326](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L3323-L3326) | new CMelsecStageSimulationDialog | False |
+| [Drilling.UI/CRootView.cs:3379–3382](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3379-L3382) | new CMelsecStageSimulationDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -226,14 +226,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `RefreshSnapshot` · L45–45
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationDialog.RefreshSnapshot(object?, System.EventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration |
 
 입력 계약:
 
@@ -260,14 +260,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CloseClicked` · L46–46
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L46-L46)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationDialog.CloseClicked(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:432:ClassDeclaration |
 
 입력 계약:
 
@@ -294,14 +294,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_map` · L51–51
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L51-L51)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.UI.Popup.CMelsecStageSimulationPanel._map |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -315,14 +315,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_connectionText` · L52–52
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L52-L52)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel._connectionText |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -336,14 +336,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastCanChangeReplies` · L53–53
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastCanChangeReplies |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -357,14 +357,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastAutomaticReplies` · L53–53
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastAutomaticReplies |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -378,14 +378,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastCanSetZeroSegments` · L53–53
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastCanSetZeroSegments |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -393,14 +393,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_zeroSegmentInput` · L54–54
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel._zeroSegmentInput |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -414,14 +414,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastZeroSegmentState` · L54–54
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel._lastZeroSegmentState |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -435,14 +435,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_setZeroSegments` · L55–55
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L55-L55)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L55-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand? Drilling.UI.Popup.CMelsecStageSimulationPanel._setZeroSegments |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -450,14 +450,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_seedMeasurements` · L56–56
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L56-L56)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand? Drilling.UI.Popup.CMelsecStageSimulationPanel._seedMeasurements |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -465,14 +465,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_seeding` · L57–57
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel._seeding |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -480,14 +480,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastCanSeed` · L57–57
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel._lastCanSeed |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -495,14 +495,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_measurementStatus` · L58–58
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L58-L58)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L58-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel._measurementStatus |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -516,14 +516,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `MeasurementStatus` · L59–59
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L59-L59)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L59-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel.MeasurementStatus |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -531,14 +531,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CanSeedMeasurements` · L60–61
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:60–61](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L60-L61)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:60–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L60-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel.CanSeedMeasurements |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -562,14 +562,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SeedMeasurementsCommand` · L62–87
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:62–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L62-L87)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:62–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L62-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationPanel.SeedMeasurementsCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -595,7 +595,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 82 | new | resolved | System.ComponentModel.PropertyChangedEventArgs.PropertyChangedEventArgs(string?) |
 | 82 | nameof | unresolved | None |
 | 83 | Refresh | resolved | void Drilling.UI.Popup.CMelsecStageSimulationPanel.Refresh() · Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:143 |
-| 85 | CRecipeConfirmDialog.ShowWarning | resolved | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110 |
+| 85 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 86 | .NotifyCanExecuteChanged | resolved | void Drilling.UI.Menu.CButtonCommand.NotifyCanExecuteChanged() · Drilling.UI/Menu/CButtonCommand.cs:24 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -678,14 +678,14 @@ flowchart TD
 
 ### PropertyDeclaration `ZeroSegmentInput` · L89–99
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:89–99](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L89-L99)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:89–99](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L89-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentInput |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -693,14 +693,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ZeroSegmentInput` · L91–91
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L91-L91)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentInput.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -708,14 +708,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ZeroSegmentInput` · L92–98
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:92–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L92-L98)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:92–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L92-L98)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentInput.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 입력 계약:
 
@@ -757,14 +757,14 @@ flowchart TD
 
 ### PropertyDeclaration `ZeroSegmentState` · L101–101
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L101-L101)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel.ZeroSegmentState |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -778,14 +778,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanSetZeroSegments` · L102–102
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L102-L102)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel.CanSetZeroSegments |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -807,14 +807,14 @@ flowchart TD
 
 ### PropertyDeclaration `SetZeroSegmentsCommand` · L103–115
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:103–115](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L103-L115)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:103–115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L103-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationPanel.SetZeroSegmentsCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -826,7 +826,7 @@ flowchart TD
 | 107 | int.TryParse | resolved | bool int.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out int) |
 | 108 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 109 | interfaces.StageReviewSequences.SetSimulatedZeroLineCompletedSegments | resolved | void Drilling.Common.Station.CStageReviewSequences.SetSimulatedZeroLineCompletedSegments(int) · Drilling.Common/Station/CStageReviewSequences.cs:36 |
-| 113 | CRecipeConfirmDialog.ShowWarning | resolved | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110 |
+| 113 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -860,14 +860,14 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L117–117
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L117-L117)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CMelsecStageSimulationPanel.PropertyChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.ComponentModel.PropertyChangedEventHandler? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -875,14 +875,14 @@ flowchart TD
 
 ### PropertyDeclaration `Rows` · L118–118
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.CMelsecStageSimulationRow> Drilling.UI.Popup.CMelsecStageSimulationPanel.Rows |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.CMelsecStageSimulationRow> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -890,14 +890,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Rows` · L118–118
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.CMelsecStageSimulationRow> Drilling.UI.Popup.CMelsecStageSimulationPanel.Rows.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.ObjectModel.ObservableCollection<Drilling.UI.Popup.CMelsecStageSimulationRow> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -905,14 +905,14 @@ flowchart TD
 
 ### PropertyDeclaration `ConnectionText` · L119–119
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L119-L119)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L119-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationPanel.ConnectionText |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -920,14 +920,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanChangeAutomaticReplies` · L120–120
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L120-L120)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L120-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel.CanChangeAutomaticReplies |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -935,14 +935,14 @@ flowchart TD
 
 ### PropertyDeclaration `AutomaticReplies` · L122–141
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:122–141](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L122-L141)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:122–141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L122-L141)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel.AutomaticReplies |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -950,14 +950,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AutomaticReplies` · L124–124
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L124-L124)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L124-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationPanel.AutomaticReplies.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -965,14 +965,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AutomaticReplies` · L125–140
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:125–140](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L125-L140)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:125–140](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L125-L140)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationPanel.AutomaticReplies.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 입력 계약:
 
@@ -986,7 +986,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 135 | CRecipeConfirmDialog.ShowWarning | resolved | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110 |
+| 135 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 139 | .Invoke | resolved · 동적 구현 선택 가능 | void System.ComponentModel.PropertyChangedEventHandler.Invoke(object?, System.ComponentModel.PropertyChangedEventArgs) |
 | 139 | new | resolved | System.ComponentModel.PropertyChangedEventArgs.PropertyChangedEventArgs(string?) |
 | 139 | nameof | unresolved | None |
@@ -1023,23 +1023,23 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L143–218
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:143–218](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L143-L218)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:143–218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L143-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationPanel.Refresh() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L33-L33) | Panel.Refresh | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L41-L41) | Panel.Refresh | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45) | Panel.Refresh | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L83-L83) | Refresh | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L33-L33) | Panel.Refresh | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L41-L41) | Panel.Refresh | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L45-L45) | Panel.Refresh | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L83-L83) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1263,14 +1263,14 @@ flowchart TD
 
 ### MethodDeclaration `ScenarioOrder` · L220–234
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:220–234](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L220-L234)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:220–234](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L220-L234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CMelsecStageSimulationPanel.ScenarioOrder(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 입력 계약:
 
@@ -1282,7 +1282,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | ScenarioOrder | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | ScenarioOrder | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1310,14 +1310,14 @@ flowchart TD
 
 ### MethodDeclaration `SignalOrder` · L235–235
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L235-L235)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:235–235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L235-L235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CMelsecStageSimulationPanel.SignalOrder(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationPanel |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:1766:ClassDeclaration |
 
 입력 계약:
 
@@ -1329,7 +1329,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | SignalOrder | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | SignalOrder | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1357,14 +1357,14 @@ flowchart TD
 
 ### FieldDeclaration `_canSet` · L240–240
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L240-L240)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow._canSet |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1372,14 +1372,14 @@ flowchart TD
 
 ### FieldDeclaration `_currentValue` · L241–241
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L241-L241)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:241–241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L241-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow._currentValue |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1393,14 +1393,14 @@ flowchart TD
 
 ### FieldDeclaration `_inputValue` · L242–242
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L242-L242)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L242-L242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow._inputValue |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1408,14 +1408,14 @@ flowchart TD
 
 ### FieldDeclaration `_readScale` · L243–243
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L243-L243)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L243-L243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Popup.CMelsecStageSimulationRow._readScale |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1423,14 +1423,14 @@ flowchart TD
 
 ### FieldDeclaration `_stateBrush` · L244–244
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L244-L244)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L244-L244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Popup.CMelsecStageSimulationRow._stateBrush |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1444,14 +1444,14 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L245–245
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L245-L245)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:245–245](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L245-L245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CMelsecStageSimulationRow.PropertyChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.ComponentModel.PropertyChangedEventHandler? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1459,14 +1459,14 @@ flowchart TD
 
 ### PropertyDeclaration `Id` · L246–246
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Id |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1474,14 +1474,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Id` · L246–246
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L246-L246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Id.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1489,14 +1489,14 @@ flowchart TD
 
 ### PropertyDeclaration `DeviceNo` · L247–247
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CMelsecStageSimulationRow.DeviceNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1504,14 +1504,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DeviceNo` · L247–247
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L247-L247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Popup.CMelsecStageSimulationRow.DeviceNo.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1519,14 +1519,14 @@ flowchart TD
 
 ### PropertyDeclaration `Scenario` · L248–248
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Scenario |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1534,14 +1534,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Scenario` · L248–248
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L248-L248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Scenario.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1549,14 +1549,14 @@ flowchart TD
 
 ### PropertyDeclaration `Name` · L249–249
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Name |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1564,14 +1564,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Name` · L249–249
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L249-L249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Name.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1579,14 +1579,14 @@ flowchart TD
 
 ### PropertyDeclaration `Address` · L250–250
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Address |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1594,14 +1594,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Address` · L250–250
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L250-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Address.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1609,14 +1609,14 @@ flowchart TD
 
 ### PropertyDeclaration `Description` · L251–251
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Description |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1624,14 +1624,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Description` · L251–251
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:251–251](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L251-L251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.Description.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1639,14 +1639,14 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentValue` · L252–252
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L252-L252)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L252-L252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.CurrentValue |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1654,14 +1654,14 @@ flowchart TD
 
 ### PropertyDeclaration `StateBrush` · L253–253
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L253-L253)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L253-L253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Popup.CMelsecStageSimulationRow.StateBrush |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1669,14 +1669,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanSet` · L254–254
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L254-L254)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:254–254](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L254-L254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.CanSet |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1684,14 +1684,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsNumeric` · L255–255
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsNumeric |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1699,14 +1699,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsNumeric` · L255–255
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L255-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsNumeric.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1714,14 +1714,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsText` · L256–256
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsText |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1729,14 +1729,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsText` · L256–256
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:256–256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L256-L256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsText.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1744,14 +1744,14 @@ flowchart TD
 
 ### PropertyDeclaration `HasValueInput` · L257–257
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L257-L257)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L257-L257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.HasValueInput |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1759,14 +1759,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsCount` · L258–258
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1774,14 +1774,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsCount` · L258–258
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:258–258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L258-L258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsCount.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1789,14 +1789,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsMeasurement` · L259–259
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsMeasurement |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1804,14 +1804,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsMeasurement` · L259–259
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsMeasurement.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1819,14 +1819,14 @@ flowchart TD
 
 ### PropertyDeclaration `InputHint` · L260–260
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L260-L260)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L260-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.InputHint |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1841,14 +1841,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsAlignBusyWord` · L261–261
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsAlignBusyWord |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1856,14 +1856,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsAlignBusyWord` · L261–261
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:261–261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L261-L261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMelsecStageSimulationRow.IsAlignBusyWord.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1871,14 +1871,14 @@ flowchart TD
 
 ### PropertyDeclaration `InputValue` · L263–273
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:263–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L263-L273)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:263–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L263-L273)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.InputValue |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1886,14 +1886,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InputValue` · L265–265
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L265-L265)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L265-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMelsecStageSimulationRow.InputValue.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1901,14 +1901,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_InputValue` · L266–272
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:266–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L266-L272)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:266–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L266-L272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationRow.InputValue.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 입력 계약:
 
@@ -1946,14 +1946,14 @@ flowchart TD
 
 ### PropertyDeclaration `SetOnCommand` · L275–275
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOnCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1961,14 +1961,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SetOnCommand` · L275–275
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L275-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOnCommand.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1976,14 +1976,14 @@ flowchart TD
 
 ### PropertyDeclaration `SetOffCommand` · L276–276
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOffCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1991,14 +1991,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SetOffCommand` · L276–276
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L276-L276)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetOffCommand.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2006,14 +2006,14 @@ flowchart TD
 
 ### PropertyDeclaration `SetValueCommand` · L277–277
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetValueCommand |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2021,14 +2021,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SetValueCommand` · L277–277
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:277–277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L277-L277)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.CButtonCommand Drilling.UI.Popup.CMelsecStageSimulationRow.SetValueCommand.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.CButtonCommand |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2036,14 +2036,14 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L279–376
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:279–376](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L279-L376)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:279–376](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L279-L376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CMelsecStageSimulationRow.CMelsecStageSimulationRow(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, System.Action<int>, System.Action<string>?, System.Action<double>?, System.Action<string>?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 입력 계약:
 
@@ -2059,7 +2059,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:165–178](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L165-L178) | new | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:165–178](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L165-L178) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2078,7 +2078,7 @@ flowchart TD
 | 320 | CMelsec.IsStageGlassDataSimulationValue | resolved | bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) · Drilling.Common/Interface/Melsec/CMelsec.cs:3060 |
 | 321 | CMelsec.IsStageAlignSimulationSignal | resolved | bool Drilling.Common.Interface.CMelsec.IsStageAlignSimulationSignal(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) · Drilling.Common/Interface/Melsec/CMelsec.cs:3165 |
 | 322 | CMelsec.IsStageGlassDataSimulationValue | resolved | bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) · Drilling.Common/Interface/Melsec/CMelsec.cs:3060 |
-| 325 | CRecipeConfirmDialog.ShowWarning | resolved | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110 |
+| 325 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 340 | new | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
 | 340 | Set | resolved | void Set(int) · Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:326 |
 | 341 | new | resolved | Drilling.UI.Menu.CButtonCommand.CButtonCommand(System.Action<object?>, System.Predicate<object?>?) · Drilling.UI/Menu/CButtonCommand.cs:9 |
@@ -2227,14 +2227,14 @@ flowchart TD
 
 ### LocalFunctionStatement `Set` · L326–338
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:326–338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L326-L338)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:326–338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L326-L338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Set(int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 입력 계약:
 
@@ -2246,9 +2246,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L340-L340) | Set | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L341-L341) | Set | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L374-L374) | Set | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L340-L340) | Set | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L341-L341) | Set | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L374-L374) | Set | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2285,14 +2285,14 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L378–439
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:378–439](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L378-L439)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:378–439](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L378-L439)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationRow.Refresh(Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE?, bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 입력 계약:
 
@@ -2305,7 +2305,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L198-L198) | row.Refresh | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L198-L198) | row.Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2423,14 +2423,14 @@ flowchart TD
 
 ### MethodDeclaration `Changed` · L441–441
 
-[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L441-L441)
+[Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:441–441](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L441-L441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMelsecStageSimulationRow.Changed(string?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMelsecStageSimulationRow |
+| 소속 타입 | source:Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:12298:ClassDeclaration |
 
 입력 계약:
 
@@ -2442,10 +2442,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L271-L271) | Changed | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L383-L383) | Changed | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L431-L431) | Changed | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L437-L437) | Changed | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:271–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L271-L271) | Changed | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L383-L383) | Changed | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:431–431](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L431-L431) | Changed | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:437–437](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L437-L437) | Changed | False |
 
 호출하는 대상과 해석 범위:
 

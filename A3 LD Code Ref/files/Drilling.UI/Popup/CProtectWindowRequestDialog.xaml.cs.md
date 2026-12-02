@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 01b6fb02245335c153d26ac244fda71d7d2b56e74ffde769294ca6d5f435719d |
 | 파일 분류 | code |
 | 원본 크기/행 | 4,685 bytes / 122 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -53,14 +53,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L11–17
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:11–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L11-L17)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:11–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L11-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CProtectWindowRequestDialog.CProtectWindowRequestDialog(Drilling.UI.Menu.Menus.CMainProtectWindowPanel) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:206:ClassDeclaration |
 
 입력 계약:
 
@@ -72,7 +72,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L41-L41) | new | False |
+| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L41-L41) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -97,14 +97,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `CloseClicked` · L19–19
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L19-L19)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CProtectWindowRequestDialog.CloseClicked(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:206:ClassDeclaration |
 
 입력 계약:
 
@@ -131,14 +131,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_interfaces` · L25–25
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L25-L25)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CInterfaceManager Drilling.UI.Popup.CProtectWindowRequestNotice._interfaces |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Interface.CInterfaceManager |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -146,14 +146,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_owner` · L26–26
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L26-L26)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Window Drilling.UI.Popup.CProtectWindowRequestNotice._owner |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Window |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -161,14 +161,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_createDialog` · L27–27
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L27-L27)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Func<Drilling.UI.Menu.Menus.CMainProtectWindowPanel, Drilling.UI.Popup.CProtectWindowRequestDialog> Drilling.UI.Popup.CProtectWindowRequestNotice._createDialog |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Func<Drilling.UI.Menu.Menus.CMainProtectWindowPanel, Drilling.UI.Popup.CProtectWindowRequestDialog> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -176,14 +176,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_timer` · L28–28
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L28-L28)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DispatcherTimer Drilling.UI.Popup.CProtectWindowRequestNotice._timer |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | DispatcherTimer |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -191,14 +191,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_dialog` · L29–29
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L29-L29)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CProtectWindowRequestDialog? Drilling.UI.Popup.CProtectWindowRequestNotice._dialog |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Popup.CProtectWindowRequestDialog? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -206,14 +206,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pending` · L30–30
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L30-L30)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CProtectWindowRequestNotice._pending |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -221,14 +221,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_disposed` · L31–31
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L31-L31)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CProtectWindowRequestNotice._disposed |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -236,14 +236,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_lastError` · L32–32
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L32-L32)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CProtectWindowRequestNotice._lastError |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -257,14 +257,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Status` · L33–33
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L33-L33)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMainProtectWindowPanel Drilling.UI.Popup.CProtectWindowRequestNotice.Status |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMainProtectWindowPanel |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -284,14 +284,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Status` · L33–33
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L33-L33)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.CMainProtectWindowPanel Drilling.UI.Popup.CProtectWindowRequestNotice.Status.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.CMainProtectWindowPanel |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -299,14 +299,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `CurrentDialog` · L34–34
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L34-L34)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CProtectWindowRequestDialog? Drilling.UI.Popup.CProtectWindowRequestNotice.CurrentDialog |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.Popup.CProtectWindowRequestDialog? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -314,14 +314,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `RefreshInterval` · L35–35
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L35-L35)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.TimeSpan Drilling.UI.Popup.CProtectWindowRequestNotice.RefreshInterval |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.TimeSpan |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -329,14 +329,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L37–48
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:37–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L37-L48)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:37–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L37-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CProtectWindowRequestNotice.CProtectWindowRequestNotice(Drilling.Common.Interface.CInterfaceManager, Window, System.Func<Drilling.UI.Menu.Menus.CMainProtectWindowPanel, Drilling.UI.Popup.CProtectWindowRequestDialog>?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 입력 계약:
 
@@ -350,7 +350,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3158–3158](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L3158-L3158) | new | False |
+| [Drilling.UI/CRootView.cs:3214–3214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3214-L3214) | new | False |
 
 호출하는 대상과 해석 범위:
 
@@ -379,20 +379,20 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Start` · L50–57
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:50–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L50-L57)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:50–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L50-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CProtectWindowRequestNotice.Start() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:3159–3159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L3159-L3159) | _protectWindowNotice.Start | False |
+| [Drilling.UI/CRootView.cs:3215–3215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3215-L3215) | _protectWindowNotice.Start | False |
 
 호출하는 대상과 해석 범위:
 
@@ -425,21 +425,21 @@ flowchart TD
 
 ### MethodDeclaration `Refresh` · L59–92
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:59–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L59-L92)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:59–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L59-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CProtectWindowRequestNotice.Refresh() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L55-L55) | Refresh | False |
-| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L98-L98) | Refresh | False |
+| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L55-L55) | Refresh | False |
+| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L98-L98) | Refresh | False |
 
 호출하는 대상과 해석 범위:
 
@@ -521,14 +521,14 @@ flowchart TD
 
 ### MethodDeclaration `Tick` · L94–107
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:94–107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L94-L107)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:94–107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L94-L107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CProtectWindowRequestNotice.Tick(object?, System.EventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 입력 계약:
 
@@ -575,14 +575,14 @@ flowchart TD
 
 ### MethodDeclaration `OwnerClosed` · L109–109
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L109-L109)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CProtectWindowRequestNotice.OwnerClosed(object?, System.EventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 입력 계약:
 
@@ -609,22 +609,22 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L110–120
 
-[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:110–120](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L110-L120)
+[Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:110–120](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L110-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CProtectWindowRequestNotice.Dispose() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CProtectWindowRequestNotice |
+| 소속 타입 | source:Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:825:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CRootView.cs:280–280](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L280-L280) | .Dispose | False |
-| [Drilling.UI/CRootView.cs:3157–3157](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.cs#L3157-L3157) | .Dispose | False |
-| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L109-L109) | Dispose | False |
+| [Drilling.UI/CRootView.cs:281–281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L281-L281) | .Dispose | False |
+| [Drilling.UI/CRootView.cs:3213–3213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3213-L3213) | .Dispose | False |
+| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L109-L109) | Dispose | False |
 
 호출하는 대상과 해석 범위:
 

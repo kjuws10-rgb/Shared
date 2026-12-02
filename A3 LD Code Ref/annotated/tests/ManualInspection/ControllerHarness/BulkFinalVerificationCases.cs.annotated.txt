@@ -1,0 +1,130 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/BulkFinalVerificationCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000002 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000003 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000004 | using Drilling.UI.Views; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000006 | internal static partial class Program ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000008 |     private static async Task RunBulkFinalVerificationChecks() ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 비동기 완료를 기다립니다: await Check("bulk_final_verification_confirms_new_revision_values_and_status_after_actual_apply",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoad / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_final_verification_confirms_new_revision_values_and_status_after_actual_apply",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.Ensure…
+L000010 |         await Check("bulk_final_verification_confirms_new_revision_values_and_status_after_actual_apply",async()=> ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000011 |         { ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역 변수를 선언합니다
+L000012 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.LastSavedRevisionId=="REV-1"&&c.Snapshot.FinalOffsetRevisionId=="REV-1"&&c.Snapshot.StatusText.Contains("확인 완료")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.StatusText.Contains("확인 완료")
+L000013 |             True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.LastSavedRevisionId=="REV-1"&&c.Snapshot.FinalOffsetRevisionId=="REV-1"&&c.Snapshot.StatusText.Contains("확인 완료")); ⟦EOL⟧
+// 해설 L14: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.LastSavedRevisionId=="REV-1")
+L000014 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply));True(f.Saves==1&&c.Snapshot.LastSavedRevisionId=="REV-1"); ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000015 |         }); ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await Check("bulk_final_readback_error_does_not_abort_committed_values_or_reconsume_raw_and_can_recover",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.En / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_final_readback_error_does_not_abort_committed_values_or_reconsume_raw_and_can_recover",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await …
+L000016 |         await Check("bulk_final_readback_error_does_not_abort_committed_values_or_reconsume_raw_and_can_recover",async()=> ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000017 |         { ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 값을 대상에 대입합니다: b.FailRead=true / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 지역 변수를 선언합니다: var b=new FinalBackend(f){
+L000018 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();b.FailRead=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="READ_FAILED"&&c.Snapshot.StatusText.Contains("재확인 실패")&&!c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.UndoOffsetCount==1&&c.Snapshot.Points.Single(p=>p.Key=="P1").B… / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.StatusText.Contains("재확인 실패") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1")
+L000019 |             True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="READ_FAILED"&&c.Snapshot.StatusText.Contains("재확인 실패")&&!c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.UndoOffsetCount==1&&c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm==3); ⟦EOL⟧
+// 해설 L20: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1)
+L000020 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply));True(f.Saves==1); ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: b.FailRead=false / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.FinalOffsetPoints["P1"].XUm==3&&f.Saves==1)
+L000021 |             b.FailRead=false;await c.EnsureLoaded();True(c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.FinalOffsetPoints["P1"].XUm==3&&f.Saves==1); ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000022 |         }); ⟦EOL⟧
+// 해설 L23: 비동기 완료를 기다립니다: await Check("bulk_final_followup_revision_is_reported_as_superseded_without_rolling_back_our_commit",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.Ensure / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_final_followup_revision_is_reported_as_superseded_without_rolling_back_our_commit",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.En…
+L000023 |         await Check("bulk_final_followup_revision_is_reported_as_superseded_without_rolling_back_our_commit",async()=> ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 값을 대상에 대입합니다: b.UseCurrent=false / 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"OTHER-LATEST",44) / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"OTHER-LATEST",44) / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역
+L000025 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();b.UseCurrent=false;b.Saved=Saved(f.Source,"OTHER-LATEST",44); ⟦EOL⟧
+// 해설 L26: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="SUPERSEDED"&&c.Snapshot.LastSavedRevisionId=="REV-1" &&c.Snapshot.FinalOffsetRevisionId=="OTHER-LATEST"&&c.Snapshot.FinalOffsetPoints["P1"].XUm==44&&c.Snapshot.Point…
+L000026 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="SUPERSEDED"&&c.Snapshot.LastSavedRevisionId=="REV-1" ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.StatusText.Contains("최신값 변경")
+L000027 |                 &&c.Snapshot.FinalOffsetRevisionId=="OTHER-LATEST"&&c.Snapshot.FinalOffsetPoints["P1"].XUm==44&&c.Snapshot.Points.Single(p=>p.Key=="P1").BaseXUm==3&&c.Snapshot.StatusText.Contains("최신값 변경")); ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000028 |         }); ⟦EOL⟧
+// 해설 L29: 비동기 완료를 기다립니다: await Check("bulk_final_same_revision_wrong_values_is_not_claimed_verified",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();b.UseCurrent=fal / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("bulk_final_same_revision_wrong_values_is_not_claimed_verified",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();b.UseCurrent…
+L000029 |         await Check("bulk_final_same_revision_wrong_values_is_not_claimed_verified",async()=> ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 값을 대상에 대입합니다: b.UseCurrent=false / 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"REV-1",44) / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"REV-1",44) / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역 변수를 선언합니다: va
+L000031 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();b.UseCurrent=false;b.Saved=Saved(f.Source,"REV-1",44); ⟦EOL⟧
+// 해설 L32: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="MISMATCH"&&c.Snapshot.StatusText.Contains("내용 불일치")&&c.Snapshot.UndoOffsetCount==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.StatusText.Contains("내용 불일치")
+L000032 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(f.Saves==1&&c.Snapshot.LastSaveVerificationCode=="MISMATCH"&&c.Snapshot.StatusText.Contains("내용 불일치")&&c.Snapshot.UndoOffsetCount==1); ⟦EOL⟧
+// 해설 L33: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1)
+L000033 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply));True(f.Saves==1); ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000034 |         }); ⟦EOL⟧
+// 해설 L35: 비동기 완료를 기다립니다: await Check("offset_init_final_verification_checks_initialized_state_not_only_numeric_zero",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded(); / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_init_final_verification_checks_initialized_state_not_only_numeric_zero",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoade…
+L000035 |         await Check("offset_init_final_verification_checks_initialized_state_not_only_numeric_zero",async()=> ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000036 |         { ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역 변수를 선언합니다: var c=new CManualInspectionController(b); / 변수의 초기값을 지정합니다: b=new FinalBackend(f){UseCurrent=true} / 변수의 초기값을 지정합니다: c=new CManualInspectionCont
+L000037 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded(); ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: b.UseCurrent=false / 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"REV-1",0) / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"REV-1",0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)
+L000038 |             b.UseCurrent=false;b.Saved=Saved(f.Source,"REV-1",0);await StageLegacyInitDraft(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.Points.All(p=>p.IsMeasurementOffsetInitialized)&&c.Snapshot.LastSaveVerificationCode=="MISMATCH"&&c.Snapshot.LastSavedRevisionId=="REV-1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p=>p.IsMeasurementOffsetInitialized)
+L000039 |             True(f.Saves==1&&c.Snapshot.Points.All(p=>p.IsMeasurementOffsetInitialized)&&c.Snapshot.LastSaveVerificationCode=="MISMATCH"&&c.Snapshot.LastSavedRevisionId=="REV-1"); ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000040 |         }); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await Check("offset_undo_redo_refresh_their_own_verified_revision_without_extra_measurement",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_undo_redo_refresh_their_own_verified_revision_without_extra_measurement",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoad…
+L000041 |         await Check("offset_undo_redo_refresh_their_own_verified_revision_without_extra_measurement",async()=> ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000042 |         { ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역 변수를 선언합니다
+L000043 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply); ⟦EOL⟧
+// 해설 L44: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.LastSavedRevisionId=="REV-2")
+L000044 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);True(c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.LastSavedRevisionId=="REV-2"); ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.LastSavedRevisionId=="REV-3"&&f.Saves==3&&f.Executed.Count==0)
+L000045 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets);True(c.Snapshot.LastSaveVerificationCode=="VERIFIED"&&c.Snapshot.LastSavedRevisionId=="REV-3"&&f.Saves==3&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000046 |         }); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Check("generic_saved_read_unsupported_and_force_only_never_pretend_a_new_verified_csv",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(c.Snapshot.LastSaveVerificationCode=="UNSUP / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("generic_saved_read_unsupported_and_force_only_never_pretend_a_new_verified_csv",async()=> { var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(c.Snapshot.LastSaveVerificationCode=="U…
+L000047 |         await Check("generic_saved_read_unsupported_and_force_only_never_pretend_a_new_verified_csv",async()=> ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.LastSaveVerificationCode=="UNSUPPORTED"&&f.Saves==1) / 지역 변수를 선언합니다: var revision=c.Snapshot.LastSavedRevisionId; / 변수의 초기값을 지정합니다: revision=c.Snapshot.LastSavedRevisionId
+L000049 |             var(f,c)=await Loaded();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(c.Snapshot.LastSaveVerificationCode=="UNSUPPORTED"&&f.Saves==1);var revision=c.Snapshot.LastSavedRevisionId; ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: Reason="same consumed observation cannot create another application" / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{Reason="same consumed observation cannot create another application"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{Reason="same consumed observation cannot create another application"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{
+L000050 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{Reason="same consumed observation cannot create another application"}));True(c.Snapshot.LastSavedRevisionId==revision&&c.Snapshot.LastSaveVerificationCode=="UNSUPPORTED"&&f.Saves==1); ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: f.FailSave=true / 값을 대상에 대입합니다: ForcedXUm=1 / 값을 대상에 대입합니다: ForcedYUm=0 / 값을 대상에 대입합니다: Reason="new unsaved operator value" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=1,ForcedYUm=0,Reason="new unsaved operator value"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=1,ForcedYUm=0,Reason="new unsaved operator value"})
+L000051 |             f.FailSave=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=1,ForcedYUm=0,Reason="new unsaved operator value"}); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.LastSavedRevisionId==revision&&f.Saves==1)
+L000052 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P1"]));True(c.Snapshot.LastSavedRevisionId==revision&&f.Saves==1); ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000053 |         }); ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await Check("stale_current_reconnect_refreshes_latest_final_even_when_the_old_request_is_rejected",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLo / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("stale_current_reconnect_refreshes_latest_final_even_when_the_old_request_is_rejected",async()=> { var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.Ensu…
+L000054 |         await Check("stale_current_reconnect_refreshes_latest_final_even_when_the_old_request_is_rejected",async()=> ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000055 |         { ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: UseCurrent=true / 비동기 완료를 기다립니다: await c.EnsureLoaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){UseCurrent=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(b) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded() / 지역 변수를 선언합니다: var b=new FinalBackend(f){UseCurrent=true}; / 지역 변수를 선언합니다: var c=new CManualInspectionController(b); / 변수의 초기값을 지정합니다: b=new FinalBackend(f){UseCurrent=true} / 변수의 초기값을 지정합니다: c=new CManualInspectionCont
+L000056 |             var(f,_)=Fixture();var b=new FinalBackend(f){UseCurrent=true};var c=new CManualInspectionController(b);await c.EnsureLoaded(); ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: ForcedXUm=2 / 값을 대상에 대입합니다: ForcedYUm=0 / 값을 대상에 대입합니다: Reason="old source" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=2,ForcedYUm=0,Reason="old source"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=2,ForcedYUm=0,Reason="old source"})
+L000057 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement,["P1"],r=>r with{ForcedXUm=2,ForcedYUm=0,Reason="old source"}); ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: f.Source=f.Source with{Context=f.Source.Context with{RevisionId="EXTERNAL-1"},Values=f.Source.Values.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(22,0))} / 값을 대상에 대입합니다: Context=f.Source.Context with{RevisionId="EXTERNAL-1"} / 값을 대상에 대입합니다: RevisionId="EXTERNAL-1" / 값을 대상에 대입합니다: Values=f.Source.Values.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(22,0)) / 값을 대상에 대입합니다: f.Stale=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Values.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(22,0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUA
+L000058 |             f.Source=f.Source with{Context=f.Source.Context with{RevisionId="EXTERNAL-1"},Values=f.Source.Values.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(22,0))};f.Stale=true; ⟦EOL⟧
+// 해설 L59: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0&&c.Snapshot.ActiveRevisionId=="EXTERNAL-1"&&c.Snapshot.FinalOffsetRevisionId=="EXTERNAL-1" &&c.Snapshot.FinalOffsetPoints["P1"].XUm==22&&c.Snapshot.LastSaveVerificationCode=="NONE")
+L000059 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply));True(f.Saves==0&&c.Snapshot.ActiveRevisionId=="EXTERNAL-1"&&c.Snapshot.FinalOffsetRevisionId=="EXTERNAL-1" ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000060 |                 &&c.Snapshot.FinalOffsetPoints["P1"].XUm==22&&c.Snapshot.LastSaveVerificationCode=="NONE"); ⟦EOL⟧
+// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunBulkFinalVerificationChecks()
+L000061 |         }); ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 RunBulkFinalVerificationChecks.
+L000062 |     } ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다.
+L000063 | } ⟦EOL⟧

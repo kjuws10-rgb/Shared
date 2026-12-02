@@ -11,7 +11,9 @@ using Microsoft.CodeAnalysis.Text;
 
 internal static class Program
 {
-    private const string Version = "1.0.3";
+    private const string Version = "12.02.0";
+    private static string[] ProjectFiles = [];
+    private static readonly Dictionary<INamedTypeSymbol, bool> ContainerConflicts = new(SymbolEqualityComparer.Default);
     private static readonly JsonSerializerOptions Json = new()
     {
         PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
@@ -59,6 +61,8 @@ internal static class Program
                 path = relative,
                 implicitUsings = System.Xml.Linq.XDocument.Load(SafeChild(source, relative)).Descendants().Any(element => element.Name.LocalName == "ImplicitUsings" && element.Value.Trim().Equals("enable", StringComparison.OrdinalIgnoreCase))
             }).ToArray();
+            ProjectFiles = projects.Select(project => project.path).ToArray();
+            ContainerConflicts.Clear();
             bool synthesizeStandardImplicitUsings = projects.Length > 0 && projects.All(project => project.implicitUsings);
             IEnumerable<SyntaxTree> compilationTrees = files.Select(file => file.Tree);
             if (synthesizeStandardImplicitUsings) compilationTrees = compilationTrees.Append(CSharpSyntaxTree.ParseText(
@@ -93,7 +97,9 @@ internal static class Program
                     compilationErrorsAreDocumentationLimitations = true,
                     standardImplicitUsingsSynthesized = synthesizeStandardImplicitUsings,
                     implicitUsingEvidence = projects,
-                    projectBoundaries = "Source declarations are combined into one compilation. Project-reference accessibility and exact target-framework overload selection are not build-verified."
+                    projectBoundaries = "Source declarations are combined into one compilation. Nearest csproj ancestry is an ownership hint, not a reconstruction of Compile items, project references or target frameworks. Conflicting source containers and multi-declaration targets remain candidates.",
+                    sourceIdentity = "Every explicit type/member declaration has a Git path + syntax-span ID. Partial declarations remain separate and share only a logical display group; that group is not proof of cross-project type identity.",
+                    projectScopeHints = ProjectFiles
                 },
                 summary = new
                 {
@@ -221,7 +227,7 @@ internal static class Program
             symbol?.DeclaredAccessibility.ToString(), Modifiers(node), Line(node), End(node), Declaration(node),
             baseSyntax, symbol?.BaseType is { } b ? Display(b) : null,
             symbol?.Interfaces.Select(Display).ToArray() ?? [], XmlDoc(node), symbol?.TypeParameters.Select(t => t.Name).ToArray() ?? [],
-            symbol is not null && !symbol.TypeKind.Equals(TypeKind.Error));
+            symbol is not null && !symbol.TypeKind.Equals(TypeKind.Error), LogicalId(symbol, node), ProjectScope(node.SyntaxTree.FilePath));
     }
 
     private static MemberModel Member(SyntaxNode node, SemanticModel semantic, SyntaxNode? declaration = null)
@@ -254,28 +260,34 @@ internal static class Program
             parameters.Select(parameter => new ParameterModel(parameter.Name, Display(parameter.Type), parameter.RefKind.ToString(), parameter.IsOptional,
                 parameter.IsParams, parameter.HasExplicitDefaultValue ? Literal(parameter.ExplicitDefaultValue) : null)).ToArray(),
             XmlDoc(original), Declaration(original), symbol is not null,
-            node.DescendantNodes().OfType<StatementSyntax>().GroupBy(statement => statement.Kind().ToString()).ToDictionary(group => group.Key, group => group.Count()));
+            node.DescendantNodes().OfType<StatementSyntax>().GroupBy(statement => statement.Kind().ToString()).ToDictionary(group => group.Key, group => group.Count()),
+            LogicalId(symbol, node), ProjectScope(node.SyntaxTree.FilePath));
     }
 
     private static CallModel Call(SyntaxNode node, SemanticModel semantic)
     {
         var info = semantic.GetSymbolInfo(node);
-        var symbol = info.Symbol;
-        string state = symbol is not null ? "resolved" : info.CandidateSymbols.Length > 0 ? "candidate" : "unresolved";
-        var original = symbol?.OriginalDefinition;
-        var sourceLocation = original?.Locations.FirstOrDefault(location => location.IsInSource);
+        var bound = info.Symbol;
+        bool ambiguousSource = bound is not null && (SourceDeclarations(bound).Length > 1 || ConflictingContainer(bound));
+        var symbol = ambiguousSource ? null : bound;
+        var candidateSymbols = ambiguousSource ? RelatedSourceSymbols(bound!) : info.CandidateSymbols;
+        var candidates = candidateSymbols.SelectMany(SourceCandidates).DistinctBy(candidate => candidate.Id).ToArray();
+        string state = symbol is not null ? "resolved" : candidates.Length > 0 ? "candidate" : "unresolved";
+        var original = symbol is null ? null : Definition(symbol);
+        var targetDeclaration = symbol is null ? null : SourceDeclarations(symbol).SingleOrDefault();
+        var sourceLocation = targetDeclaration?.GetLocation() ?? original?.Locations.FirstOrDefault(location => location.IsInSource);
         var args = node switch { InvocationExpressionSyntax invocation => invocation.ArgumentList.Arguments, ObjectCreationExpressionSyntax creation => creation.ArgumentList?.Arguments ?? default, ImplicitObjectCreationExpressionSyntax creation => creation.ArgumentList.Arguments, _ => default };
         string expression = node switch { InvocationExpressionSyntax invocation => invocation.Expression.ToString(), ObjectCreationExpressionSyntax creation => "new " + creation.Type, ImplicitObjectCreationExpressionSyntax => "new", _ => node.Kind().ToString() };
         var method = symbol as IMethodSymbol;
         return new(Caller(node, semantic), Line(node), End(node), node.Kind().ToString(), Short(expression, 350), Short(node.ToString(), 500),
-            args.Select(arg => Short(arg.ToString(), 180)).ToArray(), state, info.CandidateReason.ToString(),
-            symbol is null ? null : Id(symbol), symbol is null ? null : Display(symbol),
+            args.Select(arg => Short(arg.ToString(), 180)).ToArray(), state, ambiguousSource ? "AmbiguousSourceDeclarationsOrProjectContainers" : info.CandidateReason.ToString(),
+            symbol is null ? null : Id(symbol, targetDeclaration), symbol is null ? null : Display(symbol),
             sourceLocation?.SourceTree?.FilePath, sourceLocation is null ? null : sourceLocation.GetLineSpan().StartLinePosition.Line + 1,
             symbol is null ? "unknown" : sourceLocation is null ? "runtime-reference-or-external" : "source",
             symbol?.Kind.ToString(), symbol?.IsImplicitlyDeclared == true,
             method?.IsVirtual == true || method?.IsOverride == true || method?.ContainingType.TypeKind == TypeKind.Interface || method?.MethodKind == MethodKind.DelegateInvoke,
             node.ExpressionIsDynamic(semantic),
-            info.CandidateSymbols.Select(candidate => new CandidateModel(Id(candidate), Display(candidate), candidate.Locations.FirstOrDefault(l => l.IsInSource)?.SourceTree?.FilePath)).ToArray());
+            candidates, targetDeclaration?.Kind().ToString());
     }
 
     private static string? Caller(SyntaxNode node, SemanticModel semantic)
@@ -295,25 +307,55 @@ internal static class Program
     }
     private static string Id(ISymbol? symbol, SyntaxNode? fallback = null)
     {
-        if (symbol is not null)
+        if (fallback is not null) return "source:" + fallback.SyntaxTree.FilePath.Replace('\\', '/') + ":" + fallback.SpanStart + ":" + fallback.Kind();
+        if (symbol is null) return "unknown";
+        var declarations = SourceDeclarations(symbol);
+        if (declarations.Length == 1) return Id(symbol, declarations[0]);
+        if (declarations.Length > 1) return "ambiguous-source:" + LogicalId(symbol);
+        var location = Definition(symbol).Locations.FirstOrDefault(candidate => candidate.IsInSource);
+        return LogicalId(symbol) + (location is null ? "" : "@" + location.SourceTree!.FilePath.Replace('\\', '/') + ":" + location.SourceSpan.Start);
+    }
+    private static ISymbol Definition(ISymbol symbol) => symbol is IMethodSymbol { ReducedFrom: { } reduced } ? reduced.OriginalDefinition : symbol.OriginalDefinition;
+    private static string LogicalId(ISymbol? symbol, SyntaxNode? fallback = null) => symbol is null ? "syntax:" + (fallback?.Kind().ToString() ?? "unknown") : symbol.Kind + ":" + Display(Definition(symbol));
+    private static SyntaxNode[] SourceDeclarations(ISymbol symbol)
+    {
+        var original = Definition(symbol);
+        IEnumerable<SyntaxReference> references = original.DeclaringSyntaxReferences;
+        if (original is IMethodSymbol method)
         {
-            var original = symbol.OriginalDefinition;
-            string id = symbol.Kind + ":" + Display(original);
-            // Roslyn's display string omits the enclosing method for local functions.
-            // Equal names/signatures in unrelated scopes must never merge their callers.
-            if (original is IMethodSymbol { MethodKind: MethodKind.LocalFunction })
-            {
-                var declaration = original.DeclaringSyntaxReferences.FirstOrDefault();
-                var location = original.Locations.FirstOrDefault(candidate => candidate.IsInSource);
-                string? path = declaration?.SyntaxTree.FilePath ?? location?.SourceTree?.FilePath;
-                int? position = declaration?.Span.Start ?? location?.SourceSpan.Start;
-                if (path is not null && position is not null) id += "@" + path.Replace('\\', '/') + ":" + position.Value;
-                else if (fallback is not null) id += "@" + fallback.SyntaxTree.FilePath.Replace('\\', '/') + ":" + fallback.SpanStart;
-                else throw new InvalidDataException("A local function symbol has no source identity.");
-            }
-            return id;
+            if (method.PartialDefinitionPart is { } definition) references = references.Concat(definition.DeclaringSyntaxReferences);
+            if (method.PartialImplementationPart is { } implementation) references = references.Concat(implementation.DeclaringSyntaxReferences);
         }
-        return fallback is null ? "unknown" : $"syntax:{fallback.SyntaxTree.FilePath}:{Line(fallback)}:{fallback.Kind()}";
+        return references.DistinctBy(reference => (reference.SyntaxTree.FilePath, reference.Span.Start, reference.Span.Length)).Select(reference => reference.GetSyntax()).ToArray();
+    }
+    private static string ProjectScope(string path) => ProjectFiles.Where(project => path.StartsWith((Path.GetDirectoryName(project)?.Replace('\\', '/') ?? "") + "/", StringComparison.Ordinal)).OrderByDescending(project => project.Length).FirstOrDefault() ?? "[unmapped]:" + (Path.GetDirectoryName(path)?.Replace('\\', '/') ?? "");
+    private static bool ConflictingContainer(ISymbol symbol)
+    {
+        var type = symbol as INamedTypeSymbol ?? symbol.ContainingType;
+        if (type is null) return false;
+        if (ContainerConflicts.TryGetValue(type, out bool conflict)) return conflict;
+        var declarations = SourceDeclarations(type);
+        conflict = declarations.Length > 1 && (declarations.Select(node => ProjectScope(node.SyntaxTree.FilePath)).Distinct().Count() > 1 || declarations.Any(node => !node.ChildTokens().Any(token => token.IsKind(SyntaxKind.PartialKeyword))));
+        if (!conflict && type.ContainingType is { } parent) conflict = ConflictingContainer(parent);
+        ContainerConflicts[type] = conflict;
+        return conflict;
+    }
+    private static IEnumerable<ISymbol> RelatedSourceSymbols(ISymbol symbol)
+    {
+        yield return symbol;
+        if (symbol.ContainingType is not { } type) yield break;
+        foreach (var candidate in type.GetMembers(symbol.Name))
+            if (candidate.Kind == symbol.Kind && LogicalId(candidate) == LogicalId(symbol)) yield return candidate;
+    }
+    private static IEnumerable<CandidateModel> SourceCandidates(ISymbol symbol)
+    {
+        var declarations = SourceDeclarations(symbol);
+        if (declarations.Length == 0)
+        {
+            yield return new(Id(symbol), Display(symbol), null, null, null, symbol.IsImplicitlyDeclared);
+            yield break;
+        }
+        foreach (var node in declarations) yield return new(Id(symbol, node), Display(symbol), node.SyntaxTree.FilePath, Line(node), node.Kind().ToString(), symbol.IsImplicitlyDeclared);
     }
     private static string Display(ISymbol symbol) => symbol.ToDisplayString(SymbolFormat);
     private static string Namespace(SyntaxNode node, ISymbol? symbol) => symbol?.ContainingNamespace is { IsGlobalNamespace: false } ns ? ns.ToDisplayString() :
@@ -404,14 +446,36 @@ internal static class Program
         var allMembers = models.SelectMany(model => model.Members).ToArray();
         if (allMembers.Select(member => member.Id).Distinct(StringComparer.Ordinal).Count() != allMembers.Length)
             throw new InvalidDataException("Member IDs are not unique across source declarations.");
+        var allTypes = models.SelectMany(model => model.Types).ToArray();
+        if (allTypes.Select(type => type.Id).Distinct(StringComparer.Ordinal).Count() != allTypes.Length)
+            throw new InvalidDataException("Type declaration IDs are not unique across source declarations.");
+        var memberIds = allMembers.Select(member => member.Id).ToHashSet(StringComparer.Ordinal);
+        var typeIds = allTypes.Select(type => type.Id).ToHashSet(StringComparer.Ordinal);
+        foreach (var file in models)
+        {
+            if (file.Members.Any(member => member.ContainingTypeId is { } owner && !typeIds.Contains(owner)) || file.Types.Any(type => type.ContainingTypeId is { } owner && !typeIds.Contains(owner)))
+                throw new InvalidDataException("A source declaration container ID has no matching type: " + file.Path);
+            if (file.Calls.Any(call => call.CallerMemberId is { } caller && !memberIds.Contains(caller)) || file.Operations.Any(operation => operation.MemberId is { } owner && !memberIds.Contains(owner)))
+                throw new InvalidDataException("A caller/operation owner ID has no matching source member: " + file.Path);
+            foreach (var call in file.Calls)
+            {
+                if (call.Resolution == "resolved" && call.TargetLocation == "source" && !call.TargetIsImplicitlyDeclared && ExplicitMemberKind(call.TargetDeclarationKind) && !memberIds.Contains(call.TargetSymbolId ?? ""))
+                    throw new InvalidDataException("A resolved source target has no matching declaration: " + file.Path);
+                foreach (var candidate in call.Candidates)
+                    if (candidate.SourcePath is not null && !candidate.ImplicitlyDeclared && ExplicitMemberKind(candidate.DeclarationKind) && !memberIds.Contains(candidate.Id))
+                        throw new InvalidDataException("A source candidate ID has no matching declaration: " + file.Path);
+            }
+        }
         var locals = models.SelectMany(model => model.Members).Where(member => member.Kind == nameof(SyntaxKind.LocalFunctionStatement)).ToArray();
         if (locals.Select(local => local.Id).Distinct(StringComparer.Ordinal).Count() != locals.Length)
             throw new InvalidDataException("Local function source IDs are not unique across scopes.");
         return new { allFileHashesRecorded = true, sourceRangesChecked = ranges, everyRangeWithinPhysicalFile = true, allTypeAndCallNodesCovered = true,
-            allExplicitMemberNodesCovered = true, allMemberSourceIdsUnique = true,
+            allExplicitMemberNodesCovered = true, allMemberSourceIdsUnique = true, allTypeDeclarationIdsUnique = true,
+            callerTargetCandidateAndContainerIdsConsistent = true,
             memberScope = "Explicit source declarations, including accessors, enum values and local functions. Compiler-synthesized primary-constructor/record members and WPF-generated XAML fields are not counted as source declarations.",
             localFunctionCount = locals.Length, localFunctionSourceIdsUnique = true, parsedCSharpFiles = models.Count };
     }
+    private static bool ExplicitMemberKind(string? kind) => kind is "MethodDeclaration" or "ConstructorDeclaration" or "DestructorDeclaration" or "OperatorDeclaration" or "ConversionOperatorDeclaration" or "PropertyDeclaration" or "IndexerDeclaration" or "EventDeclaration" or "DelegateDeclaration" or "LocalFunctionStatement" or "VariableDeclarator" or "EnumMemberDeclaration" || kind?.EndsWith("AccessorDeclaration", StringComparison.Ordinal) == true;
     private static IEnumerable<MetadataReference> RuntimeReferences() => ((string?)AppContext.GetData("TRUSTED_PLATFORM_ASSEMBLIES") ?? "")
         .Split(Path.PathSeparator, StringSplitOptions.RemoveEmptyEntries).Where(path => !Path.GetFileName(path).StartsWith("Microsoft.CodeAnalysis", StringComparison.OrdinalIgnoreCase))
         .Distinct(StringComparer.OrdinalIgnoreCase).Select(path => MetadataReference.CreateFromFile(path));
@@ -468,7 +532,7 @@ internal static class Program
         var modernInput = new InputFile("Modern.cs", Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(modernSource))).ToLowerInvariant(), Encoding.UTF8.GetByteCount(modernSource), modernText, modernTree);
         var modernModel = Extract(modernInput, modernCompilation.GetSemanticModel(modernTree));
         Check(!modernModel.ParseDiagnostics.Any(diagnostic => diagnostic.Severity == "Error"), "modern record, primary constructor, required/init and partial syntax parses");
-        Check(modernModel.Types.Count == 5 && modernModel.Types.Count(type => type.Name == "Modern") == 2, "partial declarations retain distinct source ranges and a shared type identity");
+        Check(modernModel.Types.Count == 5 && modernModel.Types.Count(type => type.Name == "Modern") == 2 && modernModel.Types.Where(type => type.Name == "Modern").Select(type => type.Id).Distinct().Count() == 2 && modernModel.Types.Where(type => type.Name == "Modern").Select(type => type.LogicalSymbolId).Distinct().Count() == 1, "partial declarations retain distinct source IDs and a non-authoritative logical group");
         Check(modernModel.Members.Any(member => member.Kind == "OperatorDeclaration") && modernModel.Members.Any(member => member.Kind == "IndexerDeclaration") && modernModel.Members.Any(member => member.Name == "Busy"), "operator, indexer and enum member coverage");
         Check(modernModel.Members.Count(member => member.Kind.EndsWith("AccessorDeclaration", StringComparison.Ordinal)) == 6, "explicit get, init, add and remove accessors are preserved");
         var fieldMembers = modernModel.Members.Where(member => member.Kind == "FieldDeclaration").ToDictionary(member => member.Name);
@@ -477,6 +541,40 @@ internal static class Program
         Check(fieldMembers.All(field => modernModel.Operations.Any(operation => operation.Kind == "variable-initializer" && operation.Detail?.StartsWith("name=" + field.Key + ";", StringComparison.Ordinal) == true && operation.MemberId == field.Value.Id)), "each field initializer operation belongs to its own declared variable");
         Check(modernModel.Members.All(member => member.Name != "X" && member.Name != ".ctor"), "compiler-synthesized record properties and primary constructors are not claimed as explicit source members");
         _ = Validate([modernModel], [modernInput]);
+        InputFile Fixture(string path, string code)
+        {
+            var content = SourceText.From(code); var syntax = CSharpSyntaxTree.ParseText(content, new CSharpParseOptions(LanguageVersion.Preview), path);
+            return new(path, Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(code))).ToLowerInvariant(), Encoding.UTF8.GetByteCount(code), content, syntax);
+        }
+        var scopes = new[]
+        {
+            Fixture("tests/A/Program.cs", "class Program { static int Calc(int n)=>n; static string Calc(string n)=>n; static int Main()=>Calc(1); }"),
+            Fixture("tests/B/Program.cs", "class Program { static int Calc(int n)=>n+1; static string Calc(string n)=>n; static int Main()=>Calc(2); }"),
+            Fixture("src/PartialA.cs", "namespace Stable; partial class Probe { public int Run()=>Helper(2); public int Extension()=>this.Echo(3); static int Helper(int n)=>n; partial void Touch(); } static class ExtensionMethods { public static int Echo(this Probe probe,int value)=>value; }"),
+            Fixture("src/PartialB.cs", "namespace Stable; partial class Probe { partial void Touch(){} public int Self(int n)=>n==0?0:Self(n-1); public int Over(int n)=>n; public string Over(string n)=>n; public int Invoke(){Touch();return Over(1);} public int Record()=>new Snapshot(1).Read(); } record Snapshot(int X){ public int Read()=>X; }")
+        };
+        ProjectFiles = ["tests/A/A.csproj", "tests/B/B.csproj", "src/Stable.csproj"]; ContainerConflicts.Clear();
+        var scopedCompilation = CSharpCompilation.Create("MultipleProjectFixture", scopes.Select(file => file.Tree), RuntimeReferences(), new CSharpCompilationOptions(OutputKind.DynamicallyLinkedLibrary));
+        var scopedModels = scopes.Select(file => Extract(file, scopedCompilation.GetSemanticModel(file.Tree))).ToArray();
+        var programs = scopedModels.SelectMany(file => file.Types).Where(type => type.Name == "Program").ToArray();
+        Check(programs.Length == 2 && programs.Select(type => type.Id).Distinct().Count() == 2, "same global Program in two projects receives distinct declaration IDs");
+        var scopedMembers = scopedModels.SelectMany(file => file.Members).ToArray(); var scopedIds = scopedMembers.Select(member => member.Id).ToHashSet();
+        Check(scopedIds.Count == scopedMembers.Length, "duplicate-project, partial, record and overload source members are all retained once");
+        var programCalls = scopedModels.Take(2).SelectMany(file => file.Calls).ToArray();
+        Check(programCalls.All(call => call.Resolution == "candidate" && call.TargetSymbolId is null && call.Candidates.Any(candidate => candidate.SourcePath == "tests/A/Program.cs") && call.Candidates.Any(candidate => candidate.SourcePath == "tests/B/Program.cs")), "conflicting project containers stay candidate with both source paths");
+        Check(scopedModels.All(file => file.Members.All(member => member.ContainingTypeId is null || file.Types.Any(type => type.Id == member.ContainingTypeId))) && programCalls.All(call => call.CallerMemberId is not null && scopedIds.Contains(call.CallerMemberId) && call.Candidates.All(candidate => scopedIds.Contains(candidate.Id))), "container, caller and candidate identities point to the exact source declarations");
+        var helper = scopedMembers.Single(member => member.Name == "Helper");
+        Check(scopedModels[2].Calls.Any(call => call.Expression == "Helper" && call.Resolution == "resolved" && call.TargetSymbolId == helper.Id), "genuine partial type does not turn a unique method into an ambiguous target");
+        var self = scopedMembers.Single(member => member.Name == "Self");
+        Check(scopedModels[3].Calls.Any(call => call.Expression == "Self" && call.CallerMemberId == self.Id && call.TargetSymbolId == self.Id), "recursive self reference has matching source caller and target IDs");
+        var overload = scopedMembers.Single(member => member.Name == "Over" && member.Parameters[0].Type == "int");
+        Check(scopedModels[3].Calls.Any(call => call.Expression == "Over" && call.Resolution == "resolved" && call.TargetSymbolId == overload.Id), "overload binding preserves the selected source declaration");
+        var touch = scopedModels[3].Calls.Single(call => call.Expression == "Touch");
+        Check(touch.Resolution == "candidate" && touch.Candidates.Length == 2 && touch.Candidates.All(candidate => scopedIds.Contains(candidate.Id)), "partial method definition and implementation remain two source candidates");
+        Check(scopedModels[3].Calls.Any(call => call.Expression.EndsWith(".Read", StringComparison.Ordinal) && call.Resolution == "resolved" && scopedIds.Contains(call.TargetSymbolId ?? "")), "record construction and explicit record method binding retain their separate source scopes");
+        Check(scopedModels[2].Calls.Any(call => call.Expression == "this.Echo" && call.Resolution == "resolved" && call.TargetSymbolId == scopedMembers.Single(member => member.Name == "Echo").Id), "reduced extension method target uses the original source declaration identity");
+        _ = Validate(scopedModels, scopes);
+        Console.WriteLine("PASS all multi-project source ranges and identity references");
     }
     private static void Check(bool ok, string message) { if (!ok) throw new InvalidDataException("SELF TEST FAILED: " + message); Console.WriteLine("PASS " + message); }
 }
@@ -496,15 +594,16 @@ internal sealed record FileModel(string Path, string Sha256, long Bytes, int Lin
     List<MemberModel> Members, List<CallModel> Calls, List<OperationModel> Operations, List<DiagnosticModel> ParseDiagnostics, List<DisabledRegion> DisabledRegions);
 internal sealed record UsingModel(string Namespace, string? Alias, bool Static, int Line);
 internal sealed record TypeModel(string Id, string Name, string Kind, string Namespace, string? ContainingTypeId, string? Accessibility, string[] Modifiers,
-    int StartLine, int EndLine, string Declaration, string[] BaseSyntax, string? ResolvedBaseType, string[] ResolvedInterfaces, string XmlDoc, string[] TypeParameters, bool DeclaredSymbolAvailable);
+    int StartLine, int EndLine, string Declaration, string[] BaseSyntax, string? ResolvedBaseType, string[] ResolvedInterfaces, string XmlDoc, string[] TypeParameters, bool DeclaredSymbolAvailable,
+    string LogicalSymbolId, string ProjectScopeHint);
 internal sealed record MemberModel(string Id, string Name, string Kind, string Signature, string Namespace, string? ContainingTypeId, string? Accessibility,
     string[] Modifiers, string[] MethodFlags, int StartLine, int EndLine, int IdentifierStartLine, int IdentifierEndLine, string? ReturnType, ParameterModel[] Parameters,
-    string XmlDoc, string Declaration, bool DeclaredSymbolAvailable, Dictionary<string, int> BodyStatementCounts);
+    string XmlDoc, string Declaration, bool DeclaredSymbolAvailable, Dictionary<string, int> BodyStatementCounts, string LogicalSymbolId, string ProjectScopeHint);
 internal sealed record ParameterModel(string Name, string Type, string RefKind, bool Optional, bool Params, string? DefaultValue);
-internal sealed record CandidateModel(string Id, string Signature, string? SourcePath);
+internal sealed record CandidateModel(string Id, string Signature, string? SourcePath, int? SourceLine, string? DeclarationKind, bool ImplicitlyDeclared);
 internal sealed record CallModel(string? CallerMemberId, int StartLine, int EndLine, string Kind, string Expression, string Text, string[] Arguments, string Resolution,
     string CandidateReason, string? TargetSymbolId, string? TargetSignature, string? TargetSourcePath, int? TargetSourceLine, string TargetLocation,
-    string? TargetSymbolKind, bool TargetIsImplicitlyDeclared, bool RuntimeDispatchPotential, bool DynamicExpression, CandidateModel[] Candidates);
+    string? TargetSymbolKind, bool TargetIsImplicitlyDeclared, bool RuntimeDispatchPotential, bool DynamicExpression, CandidateModel[] Candidates, string? TargetDeclarationKind);
 internal sealed record OperationModel(string Kind, int StartLine, int EndLine, string? MemberId, string Text, string? Detail = null, string? Resolution = null,
     string? TargetSymbolId = null, string? CategoryHint = null, string? ClassificationBasis = null);
 internal sealed record DiagnosticModel(string Code, string Severity, int? Line, string Message);

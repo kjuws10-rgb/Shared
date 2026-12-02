@@ -1,0 +1,171 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Review/CManualInspectionResultProjection.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections.ObjectModel;
+L000001 | using System.Collections.ObjectModel; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review;
+L000003 | namespace Drilling.Common.Review; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000005 | /// <summary> ⟦EOL⟧
+// 해설 L6: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000006 | /// External result files have no native Manual Inspection Run id. Automatic observation is therefore ⟦EOL⟧
+// 해설 L7: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000007 | /// limited to a known current product, its creation/latest machining time, identical Shift and mode, ⟦EOL⟧
+// 해설 L8: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000008 | /// and row geometry that matches the current recipe. The result remains IMPORTED, never a live anchor. ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 | /// </summary> ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_RESULT_FRAME(string RecipeId, string GlassId, DateTimeOffset? EarliestSavedAt,
+L000010 | public sealed record ST_MANUAL_RESULT_FRAME(string RecipeId, string GlassId, DateTimeOffset? EarliestSavedAt, ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |     double ShiftXmm, double ShiftYmm, bool IsStageSimulation, bool IsVisionSimulation) ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 | { ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(RecipeId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsKnownGlass(GlassId)
+L000013 |     public bool IsLinked => !string.IsNullOrWhiteSpace(RecipeId) && IsKnownGlass(GlassId) ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(ShiftXmm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(ShiftYmm)
+L000014 |         && EarliestSavedAt is not null && double.IsFinite(ShiftXmm) && double.IsFinite(ShiftYmm); ⟦EOL⟧
+L000015 |  ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(glass)
+L000016 |     public static bool IsKnownGlass(string glass) => !string.IsNullOrWhiteSpace(glass) ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: glass.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: glass.Trim()
+L000017 |         && glass.Trim().ToUpperInvariant() is not ("UNLINKED" or "UNKNOWN" or "NONE" or "-"); ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다.
+L000018 | } ⟦EOL⟧
+L000019 |  ⟦EOL⟧
+// 해설 L20: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_EXTERNAL_RESULT(ST_REVIEW_RESULT_FILE_DATA File, string Origin);
+L000020 | public sealed record ST_MANUAL_EXTERNAL_RESULT(ST_REVIEW_RESULT_FILE_DATA File, string Origin); ⟦EOL⟧
+// 해설 L21: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_IMPORTED_OBSERVATION(ST_REVIEW_RESULT_FILE_ROW Row,
+L000021 | public sealed record ST_MANUAL_IMPORTED_OBSERVATION(ST_REVIEW_RESULT_FILE_ROW Row, ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 |     string FilePath, string Origin); ⟦EOL⟧
+// 해설 L23: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_RESULT_PROJECTION(
+L000023 | public sealed record ST_MANUAL_RESULT_PROJECTION( ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |     IReadOnlyDictionary<string, ST_MANUAL_IMPORTED_OBSERVATION> Rows, ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |     int RejectedFileCount, int RejectedRowCount, int IgnoredUnmeasuredCount); ⟦EOL⟧
+L000026 |  ⟦EOL⟧
+// 해설 L27: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000027 | /// <summary>Pure read projection. It never changes a result file, offset, native measurement or judge.</summary> ⟦EOL⟧
+// 해설 L28: 타입의 구조/상속 선언입니다: public static class CManualInspectionResultProjection
+L000028 | public static class CManualInspectionResultProjection ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다.
+L000029 | { ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.CManualInspectionResultProjection.RowKey(int, string, int)
+L000030 |     public static string RowKey(int cell, string matrixName, int beam) ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(matrixName)
+L000031 |         => $"{cell}:{Normalize(matrixName)}:B{beam}"; ⟦EOL⟧
+L000032 |  ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.CManualInspectionResultProjection.IsSameFrame(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000033 |     public static bool IsSameFrame(ST_MANUAL_RESULT_FRAME frame, ST_REVIEW_RESULT_FILE_DATA file) ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.CManualInspectionResultProjection.IsSameFrame(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000034 |         => frame.IsLinked ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: file.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)
+L000035 |         && file.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: file.GlassId.Equals(frame.GlassId, StringComparison.OrdinalIgnoreCase)
+L000036 |         && file.GlassId.Equals(frame.GlassId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.CManualInspectionResultProjection.IsSameFrame(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000037 |         && file.SavedAt >= frame.EarliestSavedAt ⟦EOL⟧
+// 해설 L38: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.CManualInspectionResultProjection.IsSameFrame(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, Drilling.Common.Review.ST_REVIEW_RESULT_FILE_DATA)
+L000038 |         && file.IsStageSimulation == frame.IsStageSimulation && file.IsVisionSimulation == frame.IsVisionSimulation ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(file.ShiftOffsetX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(file.ShiftOffsetY)
+L000039 |         && double.IsFinite(file.ShiftOffsetX) && double.IsFinite(file.ShiftOffsetY) ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(file.ShiftOffsetX - frame.ShiftXmm)
+L000040 |         && Math.Abs(file.ShiftOffsetX - frame.ShiftXmm) <= .000000001 ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(file.ShiftOffsetY - frame.ShiftYmm)
+L000041 |         && Math.Abs(file.ShiftOffsetY - frame.ShiftYmm) <= .000000001; ⟦EOL⟧
+L000042 |  ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000043 |     public static ST_MANUAL_RESULT_PROJECTION Merge(ST_MANUAL_RESULT_FRAME frame, ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000044 |         IEnumerable<ST_MANUAL_EXTERNAL_RESULT> files, IEnumerable<ST_REVIEW_PLAN_POINT> actualTargets) ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 Merge.
+L000045 |     { ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: actualTargets.ToDictionary(p => RowKey(p.CellNo, CReviewShotNameFormatter.ToMatrixName(p.ShotNo, p.PixelCountX), p.BeamNo), StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(p.CellNo, CReviewShotNameFormatter.ToMatrixName(p.ShotNo, p.PixelCountX), p.BeamNo) / 지역 변수를 선언합니다: var targets = actualTargets.ToDictionary(p => RowKey(p.CellNo, CReviewShotNameFormatter.ToMatrixName(p.ShotNo, p.PixelCountX), p.BeamNo), StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: targets = actualTargets.ToDi
+L000046 |         var targets = actualTargets.ToDictionary(p => RowKey(p.CellNo, ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(p.ShotNo, p.PixelCountX)
+L000047 |             CReviewShotNameFormatter.ToMatrixName(p.ShotNo, p.PixelCountX), p.BeamNo), StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var direct = new Dictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: direct = new Dictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(StringComparer.OrdinalIgnoreCase)
+L000048 |         var direct = new Dictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L49: 지역 변수를 선언합니다: var rejectedFiles = 0; / 지역 변수를 선언합니다: var rejectedRows = 0; / 지역 변수를 선언합니다: var unmeasured = 0; / 변수의 초기값을 지정합니다: rejectedFiles = 0 / 변수의 초기값을 지정합니다: rejectedRows = 0 / 변수의 초기값을 지정합니다: unmeasured = 0
+L000049 |         var rejectedFiles = 0; var rejectedRows = 0; var unmeasured = 0; ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: files.OrderByDescending(f => f.File.SavedAt) .ThenBy(f => f.File.FilePath, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: files.OrderByDescending(f => f.File.SavedAt) / 컬렉션 요소를 순회합니다: foreach (var item in files.OrderByDescending(f => f.File.SavedAt) .ThenBy(f => f.File.FilePath, StringComparer.OrdinalIgnoreCase))
+L000050 |         foreach (var item in files.OrderByDescending(f => f.File.SavedAt) ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000051 |                      .ThenBy(f => f.File.FilePath, StringComparer.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 Merge.
+L000052 |         { ⟦EOL⟧
+// 해설 L53: 지역 변수를 선언합니다: var file = item.File; / 변수의 초기값을 지정합니다: file = item.File
+L000053 |             var file = item.File; ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSameFrame(frame, file) / 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (!IsSameFrame(frame, file))
+L000054 |             if (!IsSameFrame(frame, file)) { rejectedFiles++; continue; } ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: file.Rows.GroupBy(r => RowKey(r.CellNo, r.ShotName, r.BeamNo > 0 ? r.BeamNo : file.BeamNo), StringComparer.OrdinalIgnoreCase).Any(g => g.Count() > 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: file.Rows.GroupBy(r => RowKey(r.CellNo, r.ShotName, r.BeamNo > 0 ? r.BeamNo : file.BeamNo), StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(r.CellNo, r.ShotName, r.BeamNo > 0 ? r.BeamNo : file.BeamNo) / 조건에 따라 결과식을 선택합니다: r.BeamNo > 0 ? r.BeamNo : file.BeamNo / 지역 변수를 선언합니다: var duplicate = file.Rows.GroupBy(r
+L000055 |             var duplicate = file.Rows.GroupBy(r => RowKey(r.CellNo, r.ShotName, r.BeamNo > 0 ? r.BeamNo : file.BeamNo), ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: g.Count()
+L000056 |                 StringComparer.OrdinalIgnoreCase).Any(g => g.Count() > 1); ⟦EOL⟧
+// 해설 L57: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (duplicate)
+L000057 |             if (duplicate) { rejectedFiles++; continue; } ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: file.Rows.OrderByDescending(r => r.SavedAt) / 컬렉션 요소를 순회합니다: foreach (var row in file.Rows.OrderByDescending(r => r.SavedAt))
+L000058 |             foreach (var row in file.Rows.OrderByDescending(r => r.SavedAt)) ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 Merge.
+L000059 |             { ⟦EOL⟧
+// 해설 L60: 조건에 따라 분기합니다: if (row.Judge is "UNMEASURED" or "UNKNOWN" or "WAIT" or "미검사" || row.ResultSource == "UNMEASURED")
+L000060 |                 if (row.Judge is "UNMEASURED" or "UNKNOWN" or "WAIT" or "미검사" || row.ResultSource == "UNMEASURED") ⟦EOL⟧
+// 해설 L61: 다음 반복으로 진행합니다: continue;
+L000061 |                 { unmeasured++; continue; } ⟦EOL⟧
+// 해설 L62: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000062 |                 // RETAINED is saved with the new file's timestamp, not its original capture time. ⟦EOL⟧
+// 해설 L63: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000063 |                 // It cannot prove this machining run and therefore is explicit-file-view only. ⟦EOL⟧
+// 해설 L64: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (row.ResultSource == "RETAINED")
+L000064 |                 if (row.ResultSource == "RETAINED") { unmeasured++; continue; } ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(row.CellNo, row.ShotName, row.BeamNo > 0 ? row.BeamNo : file.BeamNo) / 조건에 따라 결과식을 선택합니다: row.BeamNo > 0 ? row.BeamNo : file.BeamNo / 지역 변수를 선언합니다: var key = RowKey(row.CellNo, row.ShotName, row.BeamNo > 0 ? row.BeamNo : file.BeamNo); / 변수의 초기값을 지정합니다: key = RowKey(row.CellNo, row.ShotName, row.BeamNo > 0 ? row.BeamNo : file.BeamNo)
+L000065 |                 var key = RowKey(row.CellNo, row.ShotName, row.BeamNo > 0 ? row.BeamNo : file.BeamNo); ⟦EOL⟧
+// 해설 L66: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000066 |                 // Missing design coordinates cannot prove that a legacy result belongs to this recipe ⟦EOL⟧
+// 해설 L67: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000067 |                 // geometry. Those files remain available through explicit read-only file selection. ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!row.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase) || row.SavedAt < frame.EarliestSavedAt || row.SavedAt > file.SavedAt || !targets.TryGetValue(key, out var target) || row.HeadNo != target.HeadNo ||…)
+L000068 |                 if (!row.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000069 |                     || row.SavedAt < frame.EarliestSavedAt || row.SavedAt > file.SavedAt ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.TryGetValue(key, out var target)
+L000070 |                     || !targets.TryGetValue(key, out var target) || row.HeadNo != target.HeadNo ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000071 |                     || row.DesignX is not double x || row.DesignY is not double y ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)
+L000072 |                     || !double.IsFinite(x) || !double.IsFinite(y) ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(x - target.DesignX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(y - target.DesignY)
+L000073 |                     || Math.Abs(x - target.DesignX) > .000001 || Math.Abs(y - target.DesignY) > .000001 ⟦EOL⟧
+// 해설 L74: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000074 |                     || row.Judge is not ("OK" or "NG" or "ERROR") ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_MANUAL_RESULT_PROJECTION Drilling.Common.Review.CManualInspectionResultProjection.Merge(Drilling.Common.Review.ST_MANUAL_RESULT_FRAME, System.Collections.Generic.IEnumerable<Drilling.C
+L000075 |                     || row.ResultSource is not ("MEASURED" or "EDITED" or "MANUAL" or "ERROR") ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ErrorX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ErrorY)
+L000076 |                     || row.Judge is "OK" or "NG" && (!double.IsFinite(row.ErrorX) || !double.IsFinite(row.ErrorY))) ⟦EOL⟧
+// 해설 L77: 다음 반복으로 진행합니다: continue;
+L000077 |                 { rejectedRows++; continue; } ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_IMPORTED_OBSERVATION(row, file.FilePath, item.Origin) / 지역 변수를 선언합니다: var observation = new ST_MANUAL_IMPORTED_OBSERVATION(row, file.FilePath, item.Origin); / 변수의 초기값을 지정합니다: observation = new ST_MANUAL_IMPORTED_OBSERVATION(row, file.FilePath, item.Origin)
+L000078 |                 var observation = new ST_MANUAL_IMPORTED_OBSERVATION(row, file.FilePath, item.Origin); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: direct.TryGetValue(key, out var previous) / 조건에 따라 분기합니다: if (!direct.TryGetValue(key, out var previous) || previous.Row.SavedAt < row.SavedAt)
+L000079 |                 if (!direct.TryGetValue(key, out var previous) || previous.Row.SavedAt < row.SavedAt) ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: direct[key] = observation
+L000080 |                     direct[key] = observation; ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 Merge.
+L000081 |             } ⟦EOL⟧
+// 해설 L82: 구문 블록 경계입니다 · 소속 Merge.
+L000082 |         } ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(new ReadOnlyDictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(direct), rejectedFiles, rejectedRows, unmeasured) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ReadOnlyDictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(direct) / 호출자에게 값 또는 제어를 반환합니다: return new(new ReadOnlyDictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(direct), rejectedFiles, rejectedRows, unmeasured);
+L000083 |         return new(new ReadOnlyDictionary<string, ST_MANUAL_IMPORTED_OBSERVATION>(direct), rejectedFiles, rejectedRows, unmeasured); ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 Merge.
+L000084 |     } ⟦EOL⟧
+L000085 |  ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(value.Where(char.IsLetterOrDigit).Select(char.ToUpperInvariant).ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Where(char.IsLetterOrDigit).Select(char.ToUpperInvariant).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Where(char.IsLetterOrDigit).Select(char.ToUpperInvariant) / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Where(char.IsLetterOrDigit)
+L000086 |     private static string Normalize(string value) => new(value.Where(char.IsLetterOrDigit).Select(char.ToUpperInvariant).ToArray()); ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다.
+L000087 | } ⟦EOL⟧

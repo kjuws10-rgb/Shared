@@ -1,6 +1,116 @@
 # Review Offset: 누적 보정·좌표계 태그·중복 방지·원복
 
-> 최신 원본 기준: **2026-11-25 · master Ver11.23.0 · `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`**. 이전 버전의 변경 설명은 연혁으로 보존하며, 이번 Stage Glass Data·Product 필드 변경은 [Stage Glass 상세장](../architecture/10-stage-glass-data-and-product-fields.md)에서 다룹니다.
+## 현행 화면 진입점 확인: Sample 화면과 Controller 코어를 구분
+
+**20f 상위 메뉴의 실제 INSPECTION(index2)은 `CManualInspectionSampleView`입니다.** SIMPLE(index0), BEAM INSPECTION(index1)의 `CReviewView`와도 구별합니다. `CManualInspectionController`/`CManualInspectionWorkspace`의 API가 소스에 있다는 사실만으로 이 상위 메뉴의 모든 버튼이 그 API를 호출한다고 설명하면 안 됩니다. 별도 `CManualInspectionView`의 풍부한 Controller 경로는 아래에서 **별도 코어/API**로 표기합니다. [CCorrectionView.xaml:254–264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CCorrectionView.xaml#L254-L264)
+
+현재 Sample 화면의 실제 저장 흐름은 다음과 같습니다.
+
+```mermaid
+flowchart LR
+ S[검사 결과와 계산 방식 선택] --> D[보정 편차 계산]
+ D --> M[갱신 또는 누적 미리보기 선택]
+ M --> R[갱신 F=Δ / 누적 F=B+Δ]
+ R --> C[적용 확인창]
+ C --> W[Correction 공통 저장]
+ W --> N[새 Review Offset CSV와 이력]
+```
+
+- **갱신(Replace)**: 기존 B를 사용하지 않고 계산 Δ를 F로 저장합니다.
+- **누적(Accumulate)**: INITIALIZED가 아닌 최신 B를 DESIGN µm로 변환하여 Δ를 더합니다. B가 없거나 Init이면0에서 시작합니다.
+- 계산만 하면 적용 mode 미리보기가 비워집니다. 사용자가 갱신/누적 미리보기를 고르기 전에는 적용 버튼이 활성화되지 않습니다. 따라서 특정 모드가 자동 기본값이라고 단정하지 않습니다.
+- 적용 확인창 후 `SaveSampleOffsetApplyPreviewAsync` → `SaveSampleOffsetFromResultAsync` → Correction의 `SaveNewFromSourceIfUnchanged` 공통 writer를 호출합니다. 이 활성 경로는 source 파일 기준 중복 확인/사용자 재적용 확인 정책을 사용하며, 별도 Controller의 raw-token ledger가 모두 적용되는 것으로 단정하지 않습니다.
+
+[CManualInspectionSampleView.OffsetPreview.cs:43–50](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L43-L50) [CManualInspectionSampleView.OffsetPreview.cs:108–164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.OffsetPreview.cs#L108-L164) [CMenuReview.SampleOffsetApply.cs:20–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L20-L83) [CMenuCorrection.cs:2486–2527](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2486-L2527)
+
+현행 Sample의 OFFSET INIT는 **모델 전체** 저장행과 현재 Plan Shot을 합쳐0+INITIALIZED 새 파일을 만듭니다. Controller 코어의 선택 Cell/Head Init와 다릅니다. Sample 원복도 기존 Offset 이력 경로에 연결되므로 코어의 최대10회 Undo/Redo가 상위 메뉴에서 제공된다고 설명하지 않습니다. [CMenuCorrection.SampleOffsetHistory.cs:8–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs#L8-L43) [CMenuReview.SampleOffsetApply.cs:86–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs#L86-L91)
+
+
+> 현재 원본: master `20f78e62955134bfb69f97bca39bf93ccfaaa30f` · 2026-12-02 · 정적 분석. 신규 설명은 아래 20f 절을 우선합니다.
+
+### 현행 Sample 경로의 추가 검증 갭
+
+30µm 증감·200µm 총량·Scanner Field 검증은 별도 Controller/Workspace 코어에서 확인한 보호입니다. 현행 Sample의 계산→미리보기→공통 writer 경로는 finite·Recipe/대상·기준 Offset path/SHA를 확인하지만 이 수치/Field 검증기에 연결되지 않습니다. 또한 Sample Init는 진입 시 운전 blocker를 확인하나 CSV 저장 뒤 Station 준비무효화를 호출하므로 조건부 상태변화 때 저장 성공과 후속 경고가 갈릴 수 있습니다. 실제 연결 근거·실패 순서·추가 시험은 [08장 R-06/R-07](08_ManualInspection_최종보정_연결.md)을 따릅니다.
+
+## 20f 현행 정정: 하나의 최종값, 별개의 측정편차, 저장 성공 경계
+
+최신 원본은 **master `20f78e62955134bfb69f97bca39bf93ccfaaa30f`**(2026-12-02 확인)입니다. 비교 기준 `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`에서 Manual Inspection 코어·좌표 bridge·저장 보호가 추가됐습니다. 이 절이 아래 누적 기록의 변경 전 설명보다 우선합니다.
+
+### 1. 별도 Controller 코어에서 B + Δ = F의 의미
+
+- **B**: Recipe의 최신 활성 Review Offset 파일에서 읽은 현재 누적 보정값입니다.
+- **Δ**: 지금 새로 측정하거나 대표점에서 복사한 측정편차입니다.
+- **F**: 이번에 CSV에 확정할 `B+Δ`입니다. 편차 화면의 Δ와 Monitor의 Review 기여분은 같은 값일 필요가 없습니다.
+- 별도 Controller 코어의 일괄 보정은 `BuildMeasurementReplacementCandidate`를 호출합니다. 함수명에 Replacement가 있으나 실제 구현은 직접·대표·수동입력 편차를 B에 **한 번 더하는** 경로입니다. 일반 `BuildDirectCandidate`의 proxy 절대 F 경로와 혼동하지 않습니다. [CManualInspectionController.cs:1215–1247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionController.cs#L1215-L1247) [CManualInspectionWorkspace.cs:490–506](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L490-L506)
+
+대표 복사는 즉시 최종 파일을 고치는 동작이 아닙니다. `ConfirmMeasurementReferenceCopy`는 편차/판정/출처를 작업판에 복사하고 후보를 제거합니다. 그 뒤 일괄 보정이 대상마다 `B_target+Δ_reference`를 저장합니다. NG/미측정은 보정 후보에서 제외됩니다. [CManualInspectionWorkspace.cs:775–803](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L775-L803) [CManualInspectionWorkspace.cs:847–852](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L847-L852) [CManualInspectionWorkspace.cs:397–438](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L397-L438)
+
+### 2. final 파일은 별도 이름이 아니라 최신 활성 snapshot
+
+경로는 `Config/RECIPE/<RecipeId>_reviewoffset/`입니다. 바로 아래의 `*_reviewoffset.csv`를 파일명 내림차순으로 읽습니다. 저장은 `yyyyMMdd_HHmmss_fff_reviewoffset.csv` 새 파일이며, 시계가 뒤로 가더라도 기존 최신명보다1ms 뒤로 밀어 새 버전 순서를 유지합니다. `Rollback`, `_apply_history`, `_committed` 안의 자료는 활성 선택 대상이 아닙니다. [CReviewOffsetFile.cs:93–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L93-L117) [CReviewOffsetFile.cs:357–416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L357-L416) [CReviewOffsetFile.cs:561–565](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L561-L565) [CReviewOffsetFile.cs:952–955](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L952-L955)
+
+| CSV 열 | 의미 |
+|---|---|
+| CELLID / SHOTID | Cell별 Shot 한 값. Beam별 서로 다른 F는 저장할 수 없음 |
+| REVIEWOFFSETX/Y | mm, 저장 소수6자리(0.001µm 단위) |
+| COORDINATE_SPACE | DESIGN 또는 SCANNER; Legacy 공란은 SCANNER |
+| MEASUREMENT_STATE | MEASURED / INITIALIZED; 실제 측정된0과 초기화0을 구별 |
+| MEASUREMENT_INITIALIZED_AT | 초기화 경계시각; INITIALIZED일 때만 허용 |
+
+새 포맷 파서는 비유한 수치·중복행·알 수 없는 SPACE/STATE·초기화인데0이 아닌 행을 거부합니다. 이전 파일에 초기화 시각이 없으면 파일 저장시각을 한 번 고정하여 이후 무관한 저장 때문에 초기화 경계가 이동하지 않게 합니다. [CReviewOffsetFile.cs:908–947](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L908-L947) [CReviewOffsetFile.cs:957–1011](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L957-L1011)
+
+### 3. 저장은 예약 → 검증 → 새 파일 → 확정
+
+```mermaid
+flowchart TD
+ B[현재 B와 측정/출처] --> C[후보 F 계산]
+ C --> V[OK·동일 Shot·한계·Field 검증]
+ V --> S[불변 ApplySnapshot 예약]
+ S --> R[현재 Recipe/Run/파일 기준 재검사]
+ R --> L[프로세스 내부 잠금 + 파일 lease]
+ L --> H[활성 경로 + SHA 비교]
+ H --> W[임시 CSV를 새 활성명으로 이동]
+ W --> A[적용 이력 원자적 기록]
+ A --> K[실제 저장값으로 작업판 확정]
+ K --> P[공유 좌표 재계산 및 갱신]
+```
+
+별도 Workspace의 `CreateApplySnapshot`는 값·초기화 상태·측정 소비 토큰을 고정하고 Applying으로 만듭니다. 이후 저장 성공 전에 활성 B를 바꾸지 않습니다. 서버 writer는 동일 경로 파일의 내용이 달라져도 SHA로 거부합니다. 저장 성공 반환 후 실제 파일의6소수 mm 표현을 `CommitApplied`에서 검증한 뒤 활성값·Revision을 바꿉니다. [CManualInspectionWorkspace.cs:1092–1152](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1092-L1152) [CReviewOffsetFile.cs:279–325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L279-L325) [CManualInspectionBackend.cs:1032–1069](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1032-L1069)
+
+일반 예외/취소로 적용 이력 기록이 실패하면 신규 CSV를 삭제해 이전 활성 파일을 유지하려 합니다. 삭제까지 실패하면 AggregateException으로 보고합니다. 단, CSV rename과 이력 rename은 서로 다른 파일 작업이므로 그 사이 강제종료/전원상실까지 완전 원자적이라고 주장할 수 없습니다. [08장 R-03](08_ManualInspection_최종보정_연결.md) 참조. [CReviewOffsetFile.cs:305–322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L305-L322)
+
+### 4. 별도 Controller 코어의 Init·Undo/Redo
+
+- Init는 선택 Cell/Head의 **현재 최종 Review F도0으로 저장**하고 INITIALIZED로 표시합니다. 화면에는 잔차 X/Y를 비우고 UNMEASURED로 바꿉니다. Default/FirstBeam/Align·Distortion 등 다른 보정 소스는 수정하지 않습니다. 전체 Init는 화면에 안 보이는 Legacy/unassigned 저장행까지 처리하는 backend 분기가 있습니다. [CManualInspectionWorkspace.cs:651–669](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L651-L669) [CManualInspectionWorkspace.cs:1184–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1184-L1201) [CManualInspectionBackend.cs:1073–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L1073-L1089)
+- 선택 범위 밖의 예전 B가 제한을 넘더라도, 그 값을 유지하는 `OFFSET_KEEP`를 새 보정으로 재판정하지 않도록 분기했습니다. Init가 예전 총량200µm 때문에 막히는 문제를 완화하는 코드 경계입니다. 변경 대상의 숫자·Field 검증은 남습니다. [CManualInspectionWorkspace.cs:1048–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1048-L1082)
+- Manual Undo/Redo는 과거 값/STATE를 **새 snapshot으로 저장**합니다. 최대10회 이전, 중간에서 새 적용하면 그 이후 redo 경로 제거입니다. 같은 raw를 소비한 기록은 되돌리기 이후에도 유지합니다. [CManualInspectionWorkspace.cs:1230–1310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1230-L1310)
+- 기존 `RollbackLatest`는 최신 활성본을 Rollback 폴더로 옮기는 별도 기능입니다. 활성 적용 이력에서는 제거하되 `_committed`에 성공 증거를 보존하여 Manual의 같은 raw 재누적 차단에 사용합니다. [CReviewOffsetFile.cs:419–484](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L419-L484) [CReviewOffsetFile.cs:258–274](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L258-L274)
+
+### 5. Fine와 Rough는 다른 보정 레이어가 아니다
+
+검사 방식별 측정 결과는 별도로 남아도 최종 Review 파일은 같은 Cell/Shot map입니다. AUTO Fine은 최신 B를 DESIGN으로 바꾸고 Stage 잔차를 DESIGN으로 변환한 뒤 더합니다. 따라서 Rough의 저장값을 B로 읽은 뒤 Fine Δ를 더할 수 있습니다. 다만 측정 자체는 재가공 후 현재 잔차여야 합니다. **같은 구멍을 재측정한 Δ를 자동으로 새로운 가공 결과라고 볼 수는 없습니다.** [CAutoFineReviewCoordinator.cs:123–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L123-L153) [CMenuCorrection.ReviewData.Offset.cs:325–337](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L325-L337)
+
+Fine 수학은 새 `CFineOffsetInterpolator`로 공통화되었습니다. Cell+설계 X(6자리 반올림)별 Y Lagrange이며 Head는 그룹 키가 아닙니다.1개 기준점이면 상수, 없는 열은 유지, 중복 Y는 실패입니다. 기준점 범위 밖은 외삽하므로 overshoot 검증은 별도입니다. [CReviewManager.cs:3630–3653](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3630-L3653) [CFineOffsetInterpolator.cs:16–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CFineOffsetInterpolator.cs#L16-L84)
+
+### 6. 검증 시나리오(이번 분석에서 장비 실행 미실시)
+
+1. B=(10,-4)µm, 새 Δ=(2,3)µm → F=(12,-1)µm, 동일 raw 재적용 거부.
+2. 대상 B가 서로 다른 두 점에 같은 대표 Δ 복사 → 각 B에 같은 Δ를 더함.
+3. Init 후 CSV는0+INITIALIZED, 화면 편차 공란. 실측0 저장은 MEASURED 유지.
+4. 다른 프로세스가 새 snapshot을 만든 뒤 저장 → expected path 불일치로 거부.
+5. 같은 이름 CSV를 내용만 바꿈 → SHA 불일치로 거부.
+6. 이력 쓰기 오류·CSV 정리 오류·강제종료를 각각 주입하여 실제 활성본과 재시작 복구 확인.
+7. Undo/Redo 후 같은 raw는 재누적 차단, 새 관측은 허용 여부 확인.
+
+
+---
+
+## 이전 누적 검토 기록(수기 기록 보존)
+
+다음은 과거 검토 기록을 보존한 본문입니다. 변경 전 동작·미확인 사항을 포함하므로 현행 판단은 위 20f 절을 우선합니다. 예전 인용 링크는 최신 Commit의 대응 줄로 이동했으며, 삭제/분리된 구현은 위 현행 절의 신규 함수 근거를 따릅니다. 이전 기록의 날짜·버전·판단 이력은 소급 수정하지 않았습니다.
+
+
+> 이전 누적 검토의 기준: **2026-11-25 · master Ver11.23.0 · `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`**. 이전 버전의 변경 설명은 연혁으로 보존하며, 이번 Stage Glass Data·Product 필드 변경은 [Stage Glass 상세장](../architecture/10-stage-glass-data-and-product-fields.md)에서 다룹니다.
 
 ![오프라인 흐름 그림](diagrams/review-04.svg)
 
@@ -13,7 +123,7 @@
 
 ## 1. 측정 결과와 적용된 Offset을 분리해서 이해하기
 
-Review 측정 결과는 “지금 어떤 오차가 관찰되었는가”이고, Review Offset은 “다음 가공 좌표에 어떤 값을 더할 것인가”입니다. AUTO Fine은 측정·검증·저장을 별도 단계로 실행합니다. 저장 성공 시 outcome에도 **다음 Glass에 적용**한다고 남깁니다. 결과 CSV를 열었다고 보정값이 자동으로 적용된 것은 아닙니다. [CAutoFineReviewCoordinator.cs:29–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L29-L76) [CAutoFineReviewCoordinator.cs:165–168](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L165-L168)
+Review 측정 결과는 “지금 어떤 오차가 관찰되었는가”이고, Review Offset은 “다음 가공 좌표에 어떤 값을 더할 것인가”입니다. AUTO Fine은 측정·검증·저장을 별도 단계로 실행합니다. 저장 성공 시 outcome에도 **다음 Glass에 적용**한다고 남깁니다. 결과 CSV를 열었다고 보정값이 자동으로 적용된 것은 아닙니다. [CAutoFineReviewCoordinator.cs:29–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L29-L76) [CAutoFineReviewCoordinator.cs:167–170](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L167-L170)
 
 ```mermaid
 flowchart TD
@@ -30,13 +140,13 @@ flowchart TD
 
 ## 2. AUTO 저장은 어디서 차단되는가
 
-`Save`는 semaphore를 얻은 뒤 `_saved`를 다시 확인합니다. 이는 동시에 들어온 저장 호출 중 먼저 기다리던 호출이 중복 파일을 만들지 못하게 하는 경계입니다. `SaveCore`는 Prepared/Result 존재, Completed 상태, 결과 파일 저장 성공, 점 식별자 정합성, 전체 OK를 다시 검사합니다. 측정 완료 때 한 번 검사했다는 이유로 저장 검증을 생략하지 않습니다. [CAutoFineReviewCoordinator.cs:79–122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L79-L122)
+`Save`는 semaphore를 얻은 뒤 `_saved`를 다시 확인합니다. 이는 동시에 들어온 저장 호출 중 먼저 기다리던 호출이 중복 파일을 만들지 못하게 하는 경계입니다. `SaveCore`는 Prepared/Result 존재, Completed 상태, 결과 파일 저장 성공, 점 식별자 정합성, 전체 OK를 다시 검사합니다. 측정 완료 때 한 번 검사했다는 이유로 저장 검증을 생략하지 않습니다. [CAutoFineReviewCoordinator.cs:79–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L79-L122)
 
-ZeroLine Follow-up은 검사 이력만 남기고 현재 Review Offset을 load하지도 않는 분기가 있습니다. 따라서 “모든 Review 완료는 Offset을 갱신한다”는 설명은 틀립니다. 일반 AUTO Fine과 진단용 후속 검사는 목적이 다릅니다. [CAutoFineReviewCoordinator.cs:103–121](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L103-L121)
+ZeroLine Follow-up은 검사 이력만 남기고 현재 Review Offset을 load하지도 않는 분기가 있습니다. 따라서 “모든 Review 완료는 Offset을 갱신한다”는 설명은 틀립니다. 일반 AUTO Fine과 진단용 후속 검사는 목적이 다릅니다. [CAutoFineReviewCoordinator.cs:103–121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L103-L121)
 
 ## 3. FINE 보간의 실제 차원
 
-`CalculateFineOffsets`는 측정점이 비어 있거나 NG, 미완료, 중복 ShotKey, 비유한 좌표를 포함하면 전체 적용을 거부합니다. 측정점을 `(CellNo, Round(DesignX,6))`로 묶고 각 열에서 DesignY 순으로 anchor를 만듭니다. 대상 Shot도 같은 키로 묶습니다. **Cell별 같은 설계 X열의 Y방향 보간입니다. HeadNo는 그룹 키에 없으므로 같은 Cell/X열에 여러 Head가 속하면 anchor가 함께 묶일 수 있습니다. X방향 표면 보간은 아닙니다.** [CReviewManager.cs:3616–3656](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L3616-L3656)
+`CalculateFineOffsets`는 측정점이 비어 있거나 NG, 미완료, 중복 ShotKey, 비유한 좌표를 포함하면 전체 적용을 거부합니다. 측정점을 `(CellNo, Round(DesignX,6))`로 묶고 각 열에서 DesignY 순으로 anchor를 만듭니다. 대상 Shot도 같은 키로 묶습니다. **Cell별 같은 설계 X열의 Y방향 보간입니다. HeadNo는 그룹 키에 없으므로 같은 Cell/X열에 여러 Head가 속하면 anchor가 함께 묶일 수 있습니다. X방향 표면 보간은 아닙니다.** [CReviewManager.cs:3630–3647](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3630-L3647)
 
 | 경우 | 코드 동작 | 의미 |
 |---|---|---|
@@ -46,22 +156,23 @@ ZeroLine Follow-up은 검사 이력만 남기고 현재 Review Offset을 load하
 | 같은 열에 같은 Y anchor 중복 | 예외 | 보간 분모가 0이 되는 모호한 입력을 차단한다. |
 | 제외 때문에 anchor가 없는 열 | 그 열을 건너뜀 | 기존 저장값을 보존하려는 주석이 있다. |
 
-표는 실제 함수 분기를 풀어쓴 것입니다. anchor 바깥 Y에 대한 계산식도 같은 다항식이므로, “언제나 보간 범위 안에서만 평가한다”는 보장은 함수 자체에 없습니다. 외삽의 물리적 적절성과 overshoot 제한은 별도 검토가 필요합니다. [CReviewManager.cs:3631–3682](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L3631-L3682)
+표는 실제 함수 분기를 풀어쓴 것입니다. anchor 바깥 Y에 대한 계산식도 같은 다항식이므로, “언제나 보간 범위 안에서만 평가한다”는 보장은 함수 자체에 없습니다. 외삽의 물리적 적절성과 overshoot 제한은 별도 검토가 필요합니다. [CReviewManager.cs:3643–3647](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3643-L3647)
 
 ## 4. 보정 방향과 누적식
 
-AUTO는 raw 측정 오차를 Plan의 VisionFlip으로 변환해 delta를 구합니다. 기존 파일의 각 Shot 값을 `CReviewOffsetData.ToDesign`으로 변환한 뒤 **기존 design 값 + 이번 delta**를 계산하고 `IsDesignCoordinate=true`로 저장합니다. 기존값을 이번 delta로 단순 대체하지 않으며, Legacy scanner 좌표를 design이라고 가정하지 않습니다. [CAutoFineReviewCoordinator.cs:123–151](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L123-L151)
+현행20f AUTO는 raw 측정 오차를 Plan의 VisionFlip으로 Stage delta로 바꾸고 StageToDesign으로 DESIGN delta를 구합니다. 이전021에는 이 Stage 방향 해제 경계가 없었습니다. 기존 파일의 각 Shot 값을 `CReviewOffsetData.ToDesign`으로 변환한 뒤 **기존 design 값 + 이번 delta**를 계산하고 `IsDesignCoordinate=true`로 저장합니다. 기존값을 이번 delta로 단순 대체하지 않으며, Legacy scanner 좌표를 design이라고 가정하지 않습니다. [CAutoFineReviewCoordinator.cs:123–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L123-L153)
 
 ```text
 currentDesign = ToDesign(parameters, HeadNo, oldX, oldY, old.IsDesignCoordinate)
-finalDesignX  = Round(currentDesign.X + delta.X)
-finalDesignY  = Round(currentDesign.Y + delta.Y)
+designDelta   = StageToDesign(parameters, delta.X, delta.Y)
+finalDesignX  = Round(currentDesign.X + designDelta.X)
+finalDesignY  = Round(currentDesign.Y + designDelta.Y)
 savedSpace    = DESIGN
 ```
 
-UI 수동 적용도 `Current / Delta / Final`을 구성하고 같은 누적식을 사용합니다. 적용 대상은 현재 Recipe에서 Head가 배정되어 있고 `Use`인 Shot입니다. ALL_SHOT/ONE_SHOT, ROUGH, FINE/AUTO는 각각 별도 delta builder를 사용합니다. FINE/AUTO 결과에 NG가 있으면 전체 적용을 거부합니다. [CMenuCorrection.ReviewData.Offset.cs:260–347](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L260-L347) [CMenuCorrection.ReviewData.Offset.cs:443–468](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L443-L468)
+UI 수동 적용도 `Current / Delta / Final`을 구성하고 같은 누적식을 사용합니다. 적용 대상은 현재 Recipe에서 Head가 배정되어 있고 `Use`인 Shot입니다. ALL_SHOT/ONE_SHOT, ROUGH, FINE/AUTO는 각각 별도 delta builder를 사용합니다. FINE/AUTO 결과에 NG가 있으면 전체 적용을 거부합니다. [CMenuCorrection.ReviewData.Offset.cs:264–355](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L264-L355) [CMenuCorrection.ReviewData.Offset.cs:451–476](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L451-L476)
 
-**해설:** “오차가 +X이므로 Offset에도 무조건 −X를 입력한다”는 구두 규칙으로 이 함수를 바꾸면 안 됩니다. raw 오차가 Target−Hole인지, VisionFlip이 어느 방향으로 변환하는지, 저장 좌표가 DESIGN인지 SCANNER인지, 최종 Scanner builder가 어떻게 적용하는지까지 연결해 시험해야 합니다. [CReviewManager.cs:2375–2386](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L2375-L2386) [CReviewManager.cs:3687–3715](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L3687-L3715) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156)
+**해설:** “오차가 +X이므로 Offset에도 무조건 −X를 입력한다”는 구두 규칙으로 이 함수를 바꾸면 안 됩니다. raw 오차가 Target−Hole인지, VisionFlip이 어느 방향으로 변환하는지, 저장 좌표가 DESIGN인지 SCANNER인지, 최종 Scanner builder가 어떻게 적용하는지까지 연결해 시험해야 합니다. [CReviewManager.cs:2386–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2386-L2397) [CReviewManager.cs:3658–3686](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3658-L3686) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156)
 
 ## 5. CSV 저장 구조와 Legacy 호환
 
@@ -72,20 +183,22 @@ UI 수동 적용도 `Current / Delta / Final`을 구성하고 같은 누적식�
 | `REVIEWOFFSETX` | 보정 X | 유한 double |
 | `REVIEWOFFSETY` | 보정 Y | 유한 double |
 | `COORDINATE_SPACE` | DESIGN 또는 SCANNER | 빈 값은 Legacy SCANNER, 그 외 알 수 없는 값은 오류 |
+| `MEASUREMENT_STATE` |20f 추가 MEASURED/INITIALIZED | 초기화0과 실측0 구별 |
+| `MEASUREMENT_INITIALIZED_AT` |20f 추가 초기화시각 | INITIALIZED일 때만 허용 |
 
-저장 파일은 Recipe별 `recipeId_reviewoffset` 폴더 아래 timestamp `_reviewoffset.csv`로 만들어집니다. 현재 loader는 required header와 실제 CSV 행 번호를 포함해 오류를 보고합니다. 새 값을 적용하기 전 **전체 행을 먼저 검증**한 다음 기존 parameter key를 제거합니다. 입력 중 한 행이 잘못되었다고 정상 기존값을 먼저 지우지 않도록 한 순서입니다. [CReviewOffsetFile.cs:704–777](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L704-L777) [CShotCoordinatePlanBuilder.cs:1163–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1163-L1216)
+저장 파일은 Recipe별 `recipeId_reviewoffset` 폴더 아래 timestamp `_reviewoffset.csv`로 만들어집니다. 현재 loader는 required header와 실제 CSV 행 번호를 포함해 오류를 보고합니다. 새 값을 적용하기 전 **전체 행을 먼저 검증**한 다음 기존 parameter key를 제거합니다. 입력 중 한 행이 잘못되었다고 정상 기존값을 먼저 지우지 않도록 한 순서입니다. [CReviewOffsetFile.cs:897–1012](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L897-L1012) [CShotCoordinatePlanBuilder.cs:1164–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1164-L1239)
 
-Parameter 병합 시에는 `CELL{cell}_{shot}_REVIEW_OFFSET_X/Y/SPACE`로 저장됩니다. 과거 공통 `REVIEW_OFFSET_X/Y`도 제거합니다. DESIGN이면 최종 Scanner 좌표를 만드는 시점에 Head와 Stage 방향으로 변환하고, SCANNER면 이미 변환된 값으로 취급합니다. [CShotCoordinatePlanBuilder.cs:1137–1161](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1137-L1161) [CShotCoordinatePlanBuilder.cs:1190–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1190-L1216)
+현행 Parameter 병합 시에는 `CELL{cell}_{shot}_REVIEW_OFFSET_X/Y/SPACE/STATE`로 저장됩니다. 이전021은 STATE가 없었습니다. 과거 공통 `REVIEW_OFFSET_X/Y`도 제거합니다. DESIGN이면 최종 Scanner 좌표를 만드는 시점에 Head와 Stage 방향으로 변환하고, SCANNER면 이미 변환된 값으로 취급합니다. [CShotCoordinatePlanBuilder.cs:1137–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1137-L1162) [CShotCoordinatePlanBuilder.cs:1193–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L1193-L1239)
 
 ## 6. 새 파일과 적용 이력을 함께 남기는 순서
 
-`SaveNewCore`는 검증된 행을 임시 파일에 쓴 후 고유 timestamp 파일명으로 이동합니다. 파일명이 겹치면 millisecond를 증가시킵니다. 기존 활성 파일을 덮어쓰는 저장 방식이 아닙니다. 임시 파일은 finally에서 정리합니다. [CReviewOffsetFile.cs:224–268](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L224-L268)
+`SaveNewCore`는 검증된 행을 임시 파일에 쓴 후 고유 timestamp 파일명으로 이동합니다. 파일명이 겹치면 millisecond를 증가시킵니다. 기존 활성 파일을 덮어쓰는 저장 방식이 아닙니다. 임시 파일은 finally에서 정리합니다. [CReviewOffsetFile.cs:357–416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L357-L416)
 
-`SaveNewFromSource`는 source result 파일의 identity를 만들고 해당 시점의 history에서 기존 적용을 찾습니다. duplicate가 있고 allowDuplicate가 false면 예외입니다. 새 Offset을 만든 뒤 history append가 실패하면 방금 만든 Offset 파일을 제거하려고 합니다. 이 제거마저 실패하면 원래 오류와 cleanup 오류를 함께 올립니다. 파일 생성만 성공한 상태를 조용히 정상 처리하지 않으려는 보상 동작입니다. [CReviewOffsetFile.cs:150–221](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L150-L221)
+`SaveNewFromSource`는 source result 파일의 identity를 만들고 해당 시점의 history에서 기존 적용을 찾습니다. duplicate가 있고 allowDuplicate가 false면 예외입니다. 새 Offset을 만든 뒤 history 전체를 임시파일로 기록·교체하는 단계가 실패하면 방금 만든 Offset 파일을 제거하려고 합니다. 이 제거마저 실패하면 원래 오류와 cleanup 오류를 함께 올립니다. 파일 생성만 성공한 상태를 조용히 정상 처리하지 않으려는 보상 동작입니다. [CReviewOffsetFile.cs:170–254](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L170-L254)
 
 ### 중복 방지의 범위를 과장하지 않기
 
-이 history 경로는 `appliedAt.ToLocalTime()`의 년/월/일 하위 파일입니다. source identity는 application root 내부라면 상대 경로, 외부라면 full path를 `/` 구분자로 정규화한 값입니다. **content hash 기반의 영구 전역 중복 제거가 아닙니다.** 현재는 Recipe의 모든 날짜별 이력을 검색하므로 같은 경로를 다음 날 다시 적용해도 차단합니다. 같은 내용을 다른 경로로 복사한 경우는 별도 identity라 허용될 수 있습니다. [CReviewOffsetFile.cs:633–677](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L633-L677)
+이 history 경로는 `appliedAt.ToLocalTime()`의 년/월/일 하위 파일입니다. source identity는 application root 내부라면 상대 경로, 외부라면 full path를 `/` 구분자로 정규화한 값입니다. **content hash 기반의 영구 전역 중복 제거가 아닙니다.** 현재는 Recipe의 모든 날짜별 이력을 검색하므로 같은 경로를 다음 날 다시 적용해도 차단합니다. 같은 내용을 다른 경로로 복사한 경우는 별도 identity라 허용될 수 있습니다. [CReviewOffsetFile.cs:826–870](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L826-L870)
 
 | 보호 수단 | 막는 문제 | 단독으로 입증할 수 없는 것 |
 |---|---|---|
@@ -94,17 +207,17 @@ Parameter 병합 시에는 `CELL{cell}_{shot}_REVIEW_OFFSET_X/Y/SPACE`로 저장
 | Recipe ID 검사 | 다른 Recipe Offset과 합산 | Recipe 내용 revision 전체 동일성 |
 | UI 최신 파일 재확인 | dialog를 연 사이 최신 Offset이 바뀜 | 다른 프로세스와 모든 filesystem race 해소 |
 
-UI는 확인 대화상자 후 latest 파일을 다시 읽고 `SameOffsetSource`를 비교한 뒤 저장합니다. 사용자에게 보인 Current와 실제 저장 대상이 달라지는 것을 막으려는 경계입니다. [CMenuCorrection.ReviewData.Offset.cs:84–124](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L84-L124)
+UI는 확인 대화상자 후 latest 파일을 다시 읽고 `SameOffsetSource`를 비교한 뒤 저장합니다. 사용자에게 보인 Current와 실제 저장 대상이 달라지는 것을 막으려는 경계입니다. [CMenuCorrection.ReviewData.Offset.cs:84–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L84-L124)
 
 ## 7. Rollback은 무엇을 원복하는가
 
-`RollbackLatest`는 현재 활성 파일 목록을 읽고 `expectedLatestFilePath`가 최신 파일과 다르면 중단합니다. 그 후 최신 파일을 `Rollback` 하위 보관 경로로 이동하고 이전 활성 파일을 현재값으로 삼습니다. 제거한 Offset 파일에 해당하는 적용 history도 조정합니다. 이 동작은 **최신 활성 snapshot 한 단계 원복**이며 임의 날짜의 모든 Recipe/Setting/측정 결과를 함께 되돌리는 전체 프로젝트 복원은 아닙니다. [CReviewOffsetFile.cs:271–362](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L271-L362)
+`RollbackLatest`는 현재 활성 파일 목록을 읽고 `expectedLatestFilePath`가 최신 파일과 다르면 중단합니다. 그 후 최신 파일을 `Rollback` 하위 보관 경로로 이동하고 이전 활성 파일을 현재값으로 삼습니다. 제거한 Offset 파일에 해당하는 적용 history도 조정합니다. 이 동작은 **최신 활성 snapshot 한 단계 원복**이며 임의 날짜의 모든 Recipe/Setting/측정 결과를 함께 되돌리는 전체 프로젝트 복원은 아닙니다. [CReviewOffsetFile.cs:419–518](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L419-L518)
 
-원복 중 history 쓰기나 현재값 확인이 실패하면 이동한 파일과 history를 되살리는 cleanup 경로가 있습니다. 실제 실패 주입 테스트에서는 파일 이동 실패, history 쓰기 실패, 원복 cleanup 실패를 따로 검증해야 합니다. source 코드에 복구 분기가 있다는 사실만으로 파일시스템 장애에 대한 원복 성공을 보장하지 않습니다. [CReviewOffsetFile.cs:319–390](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L319-L390)
+원복 중 history 쓰기나 현재값 확인이 실패하면 이동한 파일과 history를 되살리는 cleanup 경로가 있습니다. 실제 실패 주입 테스트에서는 파일 이동 실패, history 쓰기 실패, 원복 cleanup 실패를 따로 검증해야 합니다. source 코드에 복구 분기가 있다는 사실만으로 파일시스템 장애에 대한 원복 성공을 보장하지 않습니다. [CReviewOffsetFile.cs:468–546](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L468-L546)
 
 ## 8. 다음 가공에서 값이 사용되는 경계
 
-`CStationProcess.MergeLatestReviewOffsets`는 가공 준비 parameter를 구성하면서 해당 Recipe의 latest Offset을 load하고 파일 경로·저장 시각을 준비 상태에 보관한 뒤 parameter에 병합합니다. 최종 `CShotCoordinatePlanBuilder`는 이 값을 `ToScanner`로 옮겨 다른 offset 성분과 합칩니다. 따라서 지금 저장한 Offset이 이미 진행 중인 Glass의 명령을 소급 변경한다고 설명해서는 안 됩니다. [CStationProcess.cs:1545–1564](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L1545-L1564) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156)
+`CStationProcess.MergeLatestReviewOffsets`는 가공 준비 parameter를 구성하면서 해당 Recipe의 latest Offset을 load하고 파일 경로·저장 시각을 준비 상태에 보관한 뒤 parameter에 병합합니다. 최종 `CShotCoordinatePlanBuilder`는 이 값을 `ToScanner`로 옮겨 다른 offset 성분과 합칩니다. 따라서 지금 저장한 Offset이 이미 진행 중인 Glass의 명령을 소급 변경한다고 설명해서는 안 됩니다. [CStationProcess.cs:1545–1564](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L1545-L1564) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156)
 
 ## 9. 개발자용 검증 과제
 
@@ -125,7 +238,7 @@ UI는 확인 대화상자 후 latest 파일을 다시 읽고 `SameOffsetSource`�
 
 ## 10. 결과 COPY, 보정값 복사, 보정율을 구별한다
 
-11.13.0의 COPY MODE가 직접 복제하는 것은 **Review 결과 X/Y 또는 JUDGE**입니다. 이미 적용된 ReviewOffset snapshot이나 Head Default를 다른 Shot에 복사하는 함수가 아닙니다. COPY X·COPY Y·COPY JUDGE·COPY ALL은 메모리상의 편집 후보를 채우고, RESULT SAVE가 별도 _EDIT_ 파일을 만듭니다. OFFSET APPLY는 여전히 독립 동작입니다. [CMenuCorrection.ReviewData.Edit.cs:304–345](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L304-L345) [CMenuCorrection.ReviewData.Edit.cs:371–416](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L371-L416) [CReviewResultFile.cs:157–183](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewResult/CReviewResultFile.cs#L157-L183)
+11.13.0의 COPY MODE가 직접 복제하는 것은 **Review 결과 X/Y 또는 JUDGE**입니다. 이미 적용된 ReviewOffset snapshot이나 Head Default를 다른 Shot에 복사하는 함수가 아닙니다. COPY X·COPY Y·COPY JUDGE·COPY ALL은 메모리상의 편집 후보를 채우고, RESULT SAVE가 별도 _EDIT_ 파일을 만듭니다. OFFSET APPLY는 여전히 독립 동작입니다. [CMenuCorrection.ReviewData.Edit.cs:304–345](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L304-L345) [CMenuCorrection.ReviewData.Edit.cs:371–416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L371-L416) [CReviewResultFile.cs:171–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.cs#L171-L197)
 
 | 동작 | 바뀌는 자료 | 실측/가공에 대한 의미 |
 |---|---|---|
@@ -136,32 +249,32 @@ UI는 확인 대화상자 후 latest 파일을 다시 읽고 `SameOffsetSource`�
 | REVIEW_OFFSET_SCALE / ALIGN_OFFSET_SCALE | 현재 가공 기여값에 곱하는 비율 | 원래 저장 Offset을 축소 저장하거나 반복 곱하지 않음 |
 | Default APPLY | Recipe의 Head별 기본값 | Review 결과 수정·ReviewOffset 원복과 다른 수명 |
 
-보정 레벨을 비율(%)이라는 뜻으로 쓸 때, ReadOffsetScale은 키가 없으면100%, 있으면0 이상 정수만 허용하고 percent/100을 반환합니다. 소스에 100% 상한은 없습니다. 두 비율은 각각 Align/Review의 Scanner 변환 후 기여값에 한 번 곱합니다. Default·FirstBeam·RecipeOffset에는 이 곱셈이 적용되지 않습니다. 0%도 저장 이력 삭제가 아니라 이번 가공 기여를0으로 만드는 선택입니다. [CShotCoordinatePlanBuilder.cs:33–37](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L33-L37) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156) [CShotCoordinatePlanBuilder.cs:204–210](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L204-L210)
+보정 레벨을 비율(%)이라는 뜻으로 쓸 때, ReadOffsetScale은 키가 없으면100%, 있으면0 이상 정수만 허용하고 percent/100을 반환합니다. 소스에 100% 상한은 없습니다. 두 비율은 각각 Align/Review의 Scanner 변환 후 기여값에 한 번 곱합니다. Default·FirstBeam·RecipeOffset에는 이 곱셈이 적용되지 않습니다. 0%도 저장 이력 삭제가 아니라 이번 가공 기여를0으로 만드는 선택입니다. [CShotCoordinatePlanBuilder.cs:33–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L33-L37) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156) [CShotCoordinatePlanBuilder.cs:204–210](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L204-L210)
 
 ### EDIT 결과가 Offset으로 들어가는지는 결과 형식에 따라 다르다
 
-MeasuredRows는 RESULT_SOURCE가 한 행이라도 있으면 MEASURED·RETAINED·EDITED를 사용합니다. UNMEASURED·ERROR 및 보간행은 제외합니다. Direct·ROUGH는 이 후보 중 OK만 사용하고 FINE/AUTO는 후보 중 비OK가 하나라도 있으면 전체를 차단합니다. 반면 RESULT_SOURCE가 전혀 없는 파일은 OK/NG 판정 행으로 fallback합니다. 새 ONE SHOT writer도 그 열을 만들지 않으므로, 그 파일을 EDIT해 OK로 저장하면 수정값이 fallback 적용 후보가 될 수 있습니다. “편집 결과는 언제나 보정에 적용된다” 또는 “언제나 적용에서 제외된다”는 설명은 둘 다 현재 코드와 맞지 않습니다. [CMenuCorrection.ReviewData.Offset.cs:385–415](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L385-L415) [CMenuCorrection.ReviewData.Offset.cs:443–480](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L443-L480) [CReviewResultFile.cs:399–403](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewResult/CReviewResultFile.cs#L399-L403) [CReviewResultFile.cs:1031–1040](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewResult/CReviewResultFile.cs#L1031-L1040)
+MeasuredRows는 RESULT_SOURCE가 한 행이라도 있으면 MEASURED·RETAINED·EDITED를 사용합니다. UNMEASURED·ERROR 및 보간행은 제외합니다. Direct·ROUGH는 이 후보 중 OK만 사용하고 FINE/AUTO는 후보 중 비OK가 하나라도 있으면 전체를 차단합니다. 반면 RESULT_SOURCE가 전혀 없는 파일은 OK/NG 판정 행으로 fallback합니다. 새 ONE SHOT writer도 그 열을 만들지 않으므로, 그 파일을 EDIT해 OK로 저장하면 수정값이 fallback 적용 후보가 될 수 있습니다. “편집 결과는 언제나 보정에 적용된다” 또는 “언제나 적용에서 제외된다”는 설명은 둘 다 현재 코드와 맞지 않습니다. [CMenuCorrection.ReviewData.Offset.cs:393–423](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L393-L423) [CMenuCorrection.ReviewData.Offset.cs:451–488](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L451-L488) [CReviewResultFile.cs:456–470](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.cs#L456-L470) [CReviewResultFile.cs:1110–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.cs#L1110-L1119)
 
-FINE에서는 이제 EDITED도 anchor 후보입니다. NG를 EDITED/OK로 바꾸면 그 수정값이 계산에 사용될 수 있으나 새 실측 합격을 의미하지 않습니다. EDITED/NG는 후보에서 사라지지 않아 전체 적용을 차단합니다. 따라서 편집 후에는 숫자와 판정·출처·적용 범위를 함께 검토해야 합니다. [CMenuCorrection.ReviewData.Offset.cs:294–297](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L294-L297) [CMenuCorrection.ReviewData.Offset.cs:443–480](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L443-L480)
+FINE에서는 이제 EDITED도 anchor 후보입니다. NG를 EDITED/OK로 바꾸면 그 수정값이 계산에 사용될 수 있으나 새 실측 합격을 의미하지 않습니다. EDITED/NG는 후보에서 사라지지 않아 전체 적용을 차단합니다. 따라서 편집 후에는 숫자와 판정·출처·적용 범위를 함께 검토해야 합니다. [CMenuCorrection.ReviewData.Offset.cs:298–301](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L298-L301) [CMenuCorrection.ReviewData.Offset.cs:451–488](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L451-L488)
 
 ### 중복 적용과 원복 경계
 
-EDIT/REINSP 파일은 BASE와 다른 경로입니다. source identity가 경로 기준인 history에서 새 Revision을 과거 BASE와 같은 측정 계보로 묶어 중복 차단한다는 근거는 없습니다. 먼저 BASE를 적용한 뒤 부분 EDIT 또는 REINSP Revision을 다시 적용하면, 아직 MEASURED로 남은 다른 행의 delta가 재누적되는 경로를 시험해야 합니다. 파일명에 Revision이 있다고 기준 OffsetRevision·부모 결과 해시·적용 소비 ID가 자동 기록되는 것은 아닙니다. [CReviewResultFile.cs:229–268](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewResult/CReviewResultFile.cs#L229-L268) [CReviewOffsetFile.cs:633–677](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L633-L677)
+EDIT/REINSP 파일은 BASE와 다른 경로입니다. source identity가 경로 기준인 history에서 새 Revision을 과거 BASE와 같은 측정 계보로 묶어 중복 차단한다는 근거는 없습니다. 먼저 BASE를 적용한 뒤 부분 EDIT 또는 REINSP Revision을 다시 적용하면, 아직 MEASURED로 남은 다른 행의 delta가 재누적되는 경로를 시험해야 합니다. 파일명에 Revision이 있다고 기준 OffsetRevision·부모 결과 해시·적용 소비 ID가 자동 기록되는 것은 아닙니다. [CReviewResultFile.cs:274–315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.cs#L274-L315) [CReviewOffsetFile.cs:826–870](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L826-L870)
 
 검증할 조합은 (1) BASE 적용 후 일부 EDIT, (2) BASE 적용 후 일부 REINSP, (3) 다음 날짜 같은 경로, (4) 다른 경로 복제, (5) Offset Rollback 후 같은 결과 재적용입니다. 기대 관찰값은 실제 후보 키·Current/Delta/Final·새 snapshot·history source identity입니다. ReviewOffset Rollback은 결과 EDIT/REINSP 파일이나 판정을 되돌리지 않으며, Default의 실패 쌍 복원과도 다릅니다.
 
 
 ## 11. 화면 색·산포도 축·보정율·품질 판정의 차이
 
-11.13.0의 산포도는 Judge 색, ShotMap은 결과존재 색이었습니다. **11.17.0은 L1~L4 임계색으로 변경**되어 산포도는 행 LevelBrush, Shot은 같은 Shot의 최대 Level, Cell은 포함 행의 최대 Level을 씁니다. 기본0.010/0.020/0.030mm는 품질 tolerance가 아닌 표시값입니다. 이전 색 설명을 대체합니다. [CMenuCorrection.ReviewData.Display.cs:315–332](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L315-L332) [CMenuCorrection.ReviewData.Display.cs:789–814](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L789-L814) [CMenuCorrection.ReviewData.Display.cs:1178–1195](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1178-L1195)
+11.13.0의 산포도는 Judge 색, ShotMap은 결과존재 색이었습니다. **11.17.0은 L1~L4 임계색으로 변경**되어 산포도는 행 LevelBrush, Shot은 같은 Shot의 최대 Level, Cell은 포함 행의 최대 Level을 씁니다. 기본0.010/0.020/0.030mm는 품질 tolerance가 아닌 표시값입니다. 이전 색 설명을 대체합니다. [CMenuCorrection.ReviewData.Display.cs:315–332](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L315-L332) [CMenuCorrection.ReviewData.Display.cs:789–814](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L789-L814) [CMenuCorrection.ReviewData.Display.cs:1178–1195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L1178-L1195)
 
-산포도 MIN/MAX/UNIT는 mm 그리기 범위입니다. 점 선택·축 확대·색 편집은 ReviewOffset이나 Judge를 재저장하지 않습니다. Offset scale(%)는 저장된 값의 현재 가공 기여율이며 L1~L4와 별개입니다. [CMenuCorrection.ReviewData.Display.cs:713–746](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L713-L746) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156)
+산포도 MIN/MAX/UNIT는 mm 그리기 범위입니다. 점 선택·축 확대·색 편집은 ReviewOffset이나 Judge를 재저장하지 않습니다. Offset scale(%)는 저장된 값의 현재 가공 기여율이며 L1~L4와 별개입니다. [CMenuCorrection.ReviewData.Display.cs:713–746](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L713-L746) [CShotCoordinatePlanBuilder.cs:141–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs#L141-L156)
 
 ## 12. Fine 보간의 유지 사항과 재개 파일 필터 개선
 
-같은 X열에서 세 줄을 측정했다고 실제 보정이 구간 선형인 것은 아닙니다. AUTO SaveCore, 수동 FINE APPLY, 파일 FINE/AUTO APPLY는 모두 CalculateFineOffsets를 사용합니다. anchor가1개면 상수,2개면 직선,3개면2차 Lagrange이며 n개면 n−1차입니다. 모든 anchor를 한꺼번에 사용하고 범위 밖을 고정하지 않습니다. 함수 본문은 이번 diff에서 바뀌지 않은 **기존 요구 정합성 잔건**입니다. [CReviewManager.cs:3616–3683](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L3616-L3683) [CAutoFineReviewCoordinator.cs:123–151](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L123-L151) [CMenuCorrection.cs:3176–3219](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3176-L3219) [CMenuCorrection.ReviewData.Offset.cs:443–480](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L443-L480)
+같은 X열에서 세 줄을 측정했다고 실제 보정이 구간 선형인 것은 아닙니다. AUTO SaveCore, 수동 FINE APPLY, 파일 FINE/AUTO APPLY는 모두 CalculateFineOffsets를 사용합니다. anchor가1개면 상수,2개면 직선,3개면2차 Lagrange이며 n개면 n−1차입니다. 모든 anchor를 한꺼번에 사용하고 범위 밖을 고정하지 않습니다. 함수 본문은 이번 diff에서 바뀌지 않은 **기존 요구 정합성 잔건**입니다. [CReviewManager.cs:3630–3654](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3630-L3654) [CAutoFineReviewCoordinator.cs:123–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L123-L153) [CMenuCorrection.cs:3267–3314](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3267-L3314) [CMenuCorrection.ReviewData.Offset.cs:451–488](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L451-L488)
 
-별도 ProjectFineResultRows에는 인접 Y 선형 확장과 양 끝 고정 코드가 남아 있습니다. 현재 ReviewData Offset의 ProjectCorrectionRows 호출은 ROUGH 경로이며 별도 Fine projection을 활성 Fine UI가 호출한다고 확정한 근거는 없습니다. “화면은 선형인데 저장은 Lagrange”라고 일반화하지 않습니다. [CReviewManager.cs:794–907](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L794-L907) [CMenuCorrection.ReviewData.Offset.cs:418–466](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L418-L466)
+별도 ProjectFineResultRows에는 인접 Y 선형 확장과 양 끝 고정 코드가 남아 있습니다. 현재 ReviewData Offset의 ProjectCorrectionRows 호출은 ROUGH 경로이며 별도 Fine projection을 활성 Fine UI가 호출한다고 확정한 근거는 없습니다. “화면은 선형인데 저장은 Lagrange”라고 일반화하지 않습니다. [CReviewManager.cs:795–908](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L795-L908) [CMenuCorrection.ReviewData.Offset.cs:426–474](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L426-L474)
 
 | 기존 조건 | 확인된 경계 | 후속 시험 |
 |---|---|---|
@@ -172,22 +285,22 @@ EDIT/REINSP 파일은 BASE와 다른 경로입니다. source identity가 경로 
 | 수동 FINE 대상 | HeadNo>0 전체, Use 필터 없음 | AUTO/REVIEW DATA의 Use=true 비교 |
 | 같은 Cell/X 여러 Head | 그룹 키 HeadNo 없음 | 혼합 구성·동일Y 예외 |
 
-[CReviewManager.cs:2731–2774](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Review/CReviewManager.cs#L2731-L2774) [CReviewResultFile.cs:1188–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewResult/CReviewResultFile.cs#L1188-L1206) [CMenuCorrection.cs:6769–6778](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6769-L6778) [CMenuCorrection.ReviewData.Offset.cs:443–480](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L443-L480)
+[CReviewManager.cs:2745–2788](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2745-L2788) [CReviewResultFile.cs:1267–1285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.cs#L1267-L1285) [CMenuCorrection.cs:6912–6921](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L6912-L6921) [CMenuCorrection.ReviewData.Offset.cs:451–488](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L451-L488)
 
 이전 필터의 가상 반례는 Y0의0µm RETAINED와 Y50/100의10/0µm MEASURED에서 live의 Y25=7.5µm, 파일=15µm였습니다. 현재 필터는 RETAINED를 포함하므로 같은 원본 함수를 복사한 회귀에서 live/파일 모두7.5µm로 일치했습니다. 다항식 자체는 그대로이며 실제 장비의 정확도를 검증한 결과는 아닙니다.
 
-## 13. 11.19 저장·중복 방지의 확인 범위
+## 13. 저장·중복 방지: 11.19 검증 기록과20f 정정
 
 | 항목 | 현재 실행 경로 | 이번 검증과 한계 |
 |---|---|---|
-| 날짜 중복 | `FindSourceApplicationAcrossHistory`가 Recipe의 `_apply/**/AppliedSources.csv`를 한 번 색인 | 같은/새 인스턴스 모두 익일 동일경로 차단 재현 |
+| 날짜 중복 | `FindSourceApplicationAcrossHistory`가 Recipe의 날짜별 `_apply/**/AppliedSources.csv`를 fingerprint 검증하여 색인 | 같은/새 인스턴스 모두 익일 동일경로 차단 재현 |
 | 명시적 재적용 | UI가 기존 이력을 보여 주고 재적용을 확인한 경우 `allowDuplicate=true` | 사용자 선택으로 재누적 가능; 자동 무조건 차단이 아님 |
-| 원복 | 최신본 이동·해당 이력 제거 후 Recipe cache 무효화 | 이전 이력이 남으면 계속 중복 차단, 전부 원복하면 재적용 가능 |
+| 원복 | 최신본 이동·활성 이력 조정 후 cache 무효화 |20f Manual은 _committed 성공 증거와 소비 토큰을 유지해 같은 raw 재누적을 차단 |
 | 경로/계보 | identity는 파일 경로 | 다른 경로 복제·새 Revision을 같은 측정계보로 묶지는 않음 |
-| 외부 변경 | 같은 writer 내부 저장/원복은 cache 갱신 | 별도 writer/프로세스가 history를 바꿀 때 cache 자동 재색인은 없음 |
+| 외부 변경 |20f는 경로·크기·시각·SHA fingerprint로 외부 이력 변경 재색인 | 이전021에서 재현한 cache 한계에 대한 보호가 추가됨 |
 
-[CReviewOffsetFile.cs:131–202](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L131-L202) [CReviewOffsetFile.cs:409–472](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L409-L472) [CReviewOffsetFile.cs:306–385](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L306-L385) [CMenuCorrection.cs:2414–2447](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2414-L2447)
+[CReviewOffsetFile.cs:150–235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L150-L235) [CReviewOffsetFile.cs:565–671](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L565-L671) [CReviewOffsetFile.cs:455–541](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L455-L541) [CMenuCorrection.cs:2487–2524](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2487-L2524)
 
-별도 writer 두 개로 cache를 먼저 만든 뒤 다른 writer가 저장하는 합성 시험에서는 첫 writer가 외부 새 이력을 보지 못하는 한계를 재현했습니다. 실제 앱의 다중 인스턴스 운전이나 외부 이력 수정이 일어났다는 뜻은 아닙니다. 단일 writer 소유 계약을 명시하거나 파일 변경/프로세스 간 잠금을 별도 설계할 때 참고할 근거입니다.
+이전021 동작의 합성 시험에서는 두 writer의 cache 갱신 한계를 재현했습니다.20f에는 프로세스간 lease와 history fingerprint/SHA 재검사가 추가되어 이 문장을 현재 미보호 상태로 인용하면 안 됩니다. 이번 전체 장비 다중 인스턴스·네트워크 파일시스템 장애 시험을 새로 실행한 것은 아닙니다. 현행 근거: [CReviewOffsetFile.cs:568–604](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewOffset/CReviewOffsetFile.cs#L568-L604)
 
-현재 보정 적격 형식은 ALL_SHOT/ONE_SHOT/ONE_LINE/ROUGH/FINE/AUTO입니다. BEAM_INSPECTION은 UI와 적용형식 switch 모두 보정 대상에서 제외됩니다. 완료 여부, 현재 Recipe 대상키·최신 Offset·같은 source 재적용 확인은 각각 별도 가드입니다. [CMenuCorrection.ReviewData.Offset.cs:264–302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L264-L302) [CMenuCorrection.ReviewData.Offset.cs:515–531](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L515-L531)
+현재 보정 적격 형식은 ALL_SHOT/ONE_SHOT/ONE_LINE/ROUGH/FINE/AUTO입니다. BEAM_INSPECTION은 UI와 적용형식 switch 모두 보정 대상에서 제외됩니다. 완료 여부, 현재 Recipe 대상키·최신 Offset·같은 source 재적용 확인은 각각 별도 가드입니다. [CMenuCorrection.ReviewData.Offset.cs:268–306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L268-L306) [CMenuCorrection.ReviewData.Offset.cs:523–538](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L523-L538)

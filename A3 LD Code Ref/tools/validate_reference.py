@@ -4,7 +4,10 @@ import html
 from urllib.parse import unquote,urlsplit
 import argparse,collections,hashlib,json,re,subprocess,xml.etree.ElementTree as ET
 
-VERSION='1.1.4'
+VERSION='12.02.0'
+SOURCE_CODE_EXTENSIONS=frozenset(['.cs','.xaml','.ascript','.scan','.csproj','.sln','.config','.xml','.json','.py','.html'])
+SOURCE_MEMBER_KINDS=frozenset(['MethodDeclaration','ConstructorDeclaration','DestructorDeclaration','OperatorDeclaration','ConversionOperatorDeclaration','PropertyDeclaration','IndexerDeclaration','EventDeclaration','DelegateDeclaration','LocalFunctionStatement','VariableDeclarator','EnumMemberDeclaration'])
+def explicit_member_kind(kind):return kind in SOURCE_MEMBER_KINDS or isinstance(kind,str) and kind.endswith('AccessorDeclaration')
 
 class SchemaLineBounds:
     """Retain range checks without retaining non-published operational record bodies."""
@@ -63,10 +66,17 @@ def validate(source,output):
     check(manifest['sourceCommit']==head,'manifest HEAD mismatch')
     check({p['path'] for p in inventory}==set(tracked),'tracked-file coverage mismatch')
     check(len(inventory)==len(tracked),'duplicate file inventory')
-    sources={};hashes={};symbol_ids=[];expected_bad=collections.Counter();inherited_bad=[];xaml_paths=[];cs_paths=[]
+    sources={};hashes={};symbol_ids=[];type_ids=[];identity_references=[];expected_bad=collections.Counter();inherited_bad=[];xaml_paths=[];cs_paths=[]
     for item in inventory:
         rel=item['path'];p=source/rel;hashes[rel]=sha(p)
         check(item['sha256']==hashes[rel],rel+' SHA mismatch')
+        operational_json=rel.startswith('Data/') and p.suffix.lower()=='.json'
+        if manifest.get('generatorVersion')=='12.02.0':check(item.get('retrievalScope')==('optional_reference' if rel.startswith(('Data/','docs/')) else 'primary_source'),rel+' inventory retrieval scope mismatch')
+        if p.suffix.lower() in SOURCE_CODE_EXTENSIONS and not operational_json:
+            check(item['kind']=='code' and item['coverage']=='structural_full_source' and bool(item['annotation']),rel+' source-code text classification/annotation mismatch')
+        if operational_json:
+            check(item['kind']=='data_schema' and item['coverage']=='schema_only' and not item['annotation'],rel+' operational JSON must remain schema-only')
+            counts['operational_json_schema_files']+=1
         lines=[] if item['kind']=='binary_reference' else text(p).splitlines();sources[rel]=SchemaLineBounds(len(lines)) if item['kind']=='data_schema' else lines
         bad=sum(l.count('\ufffd') for l in lines)
         if bad:inherited_bad.append({'sourcePath':rel,'lines':[n for n,l in enumerate(lines,1) if '\ufffd' in l],'replacementCharacters':bad})
@@ -90,14 +100,26 @@ def validate(source,output):
             check(data['sha256']==hashes[rel],rel+' metadata SHA mismatch')
             check(item['types']==len(data['types']) and item['members']==len(data['members']) and item['calls']==len(data['calls']),rel+' inventory/model count mismatch')
             declarations=[]
+            local_members={entry['id'] for entry in data['members']};local_types={entry['id'] for entry in data['types']}
             for t in data['types']:
                 check(1<=t['startLine']<=t['endLine']<=len(lines),rel+' type range invalid')
                 declarations.append((t['id'],t['kind'],t['startLine'],t['endLine']))
+                type_ids.append(t['id'])
             check(len(declarations)==len(set(declarations)),rel+' duplicate type source declaration')
             for m in data['members']:
                 symbol_ids.append(m['id']);check(1<=m['startLine']<=m['endLine']<=len(lines),rel+' member range invalid')
             for collection in ['calls','operations']:
                 for entry in data[collection]:check(1<=entry['startLine']<=entry['endLine']<=len(lines),rel+' '+collection+' range invalid')
+            if manifest.get('extractorVersion')=='12.02.0':
+                for entry in data['types']+data['members']:
+                    check(entry['id'].startswith('source:'+rel+':'),rel+' declaration ID origin mismatch')
+                    check(entry.get('containingTypeId') is None or entry['containingTypeId'] in local_types,rel+' declaration container ID mismatch')
+                for call in data['calls']:
+                    check(call.get('callerMemberId') is None or call['callerMemberId'] in local_members,rel+' caller ID mismatch')
+                    if call.get('targetLocation')=='source' and not call.get('targetIsImplicitlyDeclared') and explicit_member_kind(call.get('targetDeclarationKind')):identity_references.append(call.get('targetSymbolId'))
+                    for candidate in call.get('candidates',[]):
+                        if candidate.get('sourcePath') is not None and not candidate.get('implicitlyDeclared') and explicit_member_kind(candidate.get('declarationKind')):identity_references.append(candidate['id'])
+                for operation in data['operations']:check(operation.get('memberId') is None or operation['memberId'] in local_members,rel+' operation owner ID mismatch')
             counts['csharp_files']+=1;counts['types']+=len(data['types']);counts['members']+=len(data['members']);counts['calls']+=len(data['calls'])
         if p.suffix.lower()=='.xaml':
             xaml_paths.append(rel);data=json.loads((output/'metadata/xaml'/Path(rel+'.json')).read_text(encoding='utf-8'))
@@ -128,6 +150,10 @@ def validate(source,output):
                 check(not any(value in body for value in private_ips),rel+' private endpoint copied to schema document')
             counts['schema_only_files']+=1
     check(len(set(symbol_ids))==len(symbol_ids),'duplicate member IDs')
+    if manifest.get('extractorVersion')=='12.02.0':
+        check(len(set(type_ids))==len(type_ids),'duplicate source type declaration IDs')
+        known_member_ids=set(symbol_ids)
+        check(all(identity in known_member_ids for identity in identity_references),'source target/candidate declaration ID mismatch')
     check(set(cs_paths)=={rel for rel in tracked if Path(rel).suffix.lower()=='.cs'},'C# tracked-file/model coverage mismatch')
     check({str(p.relative_to(output/'metadata/files')).replace('\\','/')[:-5] for p in (output/'metadata/files').rglob('*.cs.json')}==set(cs_paths),'missing/stale C# metadata files')
     check({str(p.relative_to(output/'metadata/xaml')).replace('\\','/')[:-5] for p in (output/'metadata/xaml').rglob('*.xaml.json')}==set(xaml_paths),'missing/stale XAML metadata files')
@@ -141,7 +167,9 @@ def validate(source,output):
     for p in sorted((output/'offline-studio').glob('reference-*.jsonl')):
         for line in p.read_text(encoding='utf-8').splitlines():
             rec=json.loads(line);r=rec['source_path'];a,b=rec['source_start_line'],rec['source_end_line']
-            rag_routes['optional' if r.startswith('Data/') else 'primary'][r]+=1
+            optional=r.startswith(('Data/','docs/'))
+            rag_routes['optional' if optional else 'primary'][r]+=1
+            if manifest.get('generatorVersion')=='12.02.0':check(rec.get('retrieval_scope')==('optional_reference' if optional else 'primary_source'),r+' RAG retrieval scope mismatch')
             bad=rec['text'].count('\ufffd');expected_bad[str(p.relative_to(output)).replace('\\','/')]+=bad
             rag_bad[(r,a,b,rec['evidence_kind'])]=bad
             check(rec['source_commit']==head and rec['source_sha256']==hashes[r],r+' RAG provenance mismatch')

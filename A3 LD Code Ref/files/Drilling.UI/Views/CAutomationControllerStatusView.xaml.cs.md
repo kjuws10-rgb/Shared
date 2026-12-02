@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 396a81dad5902e8a497f64839e93903191ef5624b4a3cb63bd7c067ea644a8f0 |
 | 파일 분류 | code |
 | 원본 크기/행 | 999 bytes / 24 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -41,14 +41,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `IsCompactProperty` · L8–9
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:8–9](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L8-L9)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:8–9](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L8-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DependencyProperty Drilling.UI.Views.CAutomationControllerStatusView.IsCompactProperty |
 | 접근/수식자 | Public / public, static, readonly |
 | 반환/값 타입 | DependencyProperty |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -73,14 +73,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsCompact` · L10–14
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:10–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L10-L14)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:10–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L10-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CAutomationControllerStatusView.IsCompact |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -88,14 +88,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsCompact` · L12–12
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L12-L12)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CAutomationControllerStatusView.IsCompact.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -115,14 +115,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_IsCompact` · L13–13
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L13-L13)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CAutomationControllerStatusView.IsCompact.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 입력 계약:
 
@@ -148,14 +148,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `TaskColumnsProperty` · L15–17
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:15–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L15-L17)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:15–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L15-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DependencyProperty Drilling.UI.Views.CAutomationControllerStatusView.TaskColumnsProperty |
 | 접근/수식자 | Public / public, static, readonly |
 | 반환/값 타입 | DependencyProperty |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -180,14 +180,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `TaskColumns` · L18–22
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:18–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L18-L22)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:18–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L18-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Views.CAutomationControllerStatusView.TaskColumns |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -195,14 +195,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_TaskColumns` · L20–20
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L20-L20)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Views.CAutomationControllerStatusView.TaskColumns.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -222,14 +222,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_TaskColumns` · L21–21
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L21-L21)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CAutomationControllerStatusView.TaskColumns.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 입력 계약:
 
@@ -255,14 +255,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L23–23
 
-[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L23-L23)
+[Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CAutomationControllerStatusView.CAutomationControllerStatusView() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CAutomationControllerStatusView |
+| 소속 타입 | source:Drilling.UI/Views/CAutomationControllerStatusView.xaml.cs:89:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

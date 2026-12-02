@@ -1,0 +1,236 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/HardeningCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000002 | using System.Text.Json; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000003 | using System.Windows; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000004 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000005 | using Drilling.UI.Views; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000007 | internal static partial class Program ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000009 |     private static int Hardening() ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 Hardening.
+L000010 |     { ⟦EOL⟧
+// 해설 L11: 예외 처리 범위입니다: try
+L000011 |         try ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 Hardening.
+L000012 |         { ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark")
+L000013 |             LoadResources("Dark"); ⟦EOL⟧
+// 해설 L14: 값을 대상에 대입합니다: Message = "이전 자료를 불러왔습니다." / 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(240) / 지역 변수를 선언합니다: var initial = Snapshot(240) with { Message = "이전 자료를 불러왔습니다." }; / 변수의 초기값을 지정합니다: initial = Snapshot(240) with { Message = "이전 자료를 불러왔습니다." }
+L000014 |             var initial = Snapshot(240) with { Message = "이전 자료를 불러왔습니다." }; ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(initial) / 지역 변수를 선언합니다: var fake = new FakeController(initial); / 변수의 초기값을 지정합니다: fake = new FakeController(initial)
+L000015 |             var fake = new FakeController(initial); ⟦EOL⟧
+// 해설 L16: 값을 대상에 대입합니다: DataContext = fake / 값을 대상에 대입합니다: ConfirmationForTesting = (_, _, _) => true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true } / 지역 변수를 선언합니다: var view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true }; / 변수의 초기값을 지정합니다: view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true }
+L000016 |             var view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true }; ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_scatterScope", "CELL")
+L000017 |             Set(view, "_scatterScope", "CELL"); // Explicit legacy working-data scope. ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: Width = 1120 / 값을 대상에 대입합니다: Height = 720 / 값을 대상에 대입합니다: Content = view / 값을 대상에 대입합니다: Left = -20000 / 값을 대상에 대입합니다: Top = -20000 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Window { Width = 1120, Height = 720, Content = view, Left = -20000, Top = -20000, ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None } / 지역 변수를 선언합니다: var window = new Window { Width = 1120, Height = 720, Content = view, Left = -20000, Top = -20000, ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None }; / 변수의
+L000018 |             var window = new Window { Width = 1120, Height = 720, Content = view, Left = -20000, Top = -20000, ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: ShowInTaskbar = false / 값을 대상에 대입합니다: ShowActivated = false / 값을 대상에 대입합니다: WindowStyle = WindowStyle.None
+L000019 |                 ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None }; ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectMeasurementView(view)
+L000020 |             window.Show(); Pump(); SelectMeasurementView(view); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("PositionMap") / 지역 변수를 선언합니다: var map = (CManualInspectionMapControl)view.FindName("PositionMap"); / 변수의 초기값을 지정합니다: map = (CManualInspectionMapControl)view.FindName("PositionMap")
+L000021 |             var map = (CManualInspectionMapControl)view.FindName("PositionMap"); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot") / 지역 변수를 선언합니다: var scatter = (CManualInspectionScatterControl)view.FindName("ScatterPlot"); / 변수의 초기값을 지정합니다: scatter = (CManualInspectionScatterControl)view.FindName("ScatterPlot")
+L000022 |             var scatter = (CManualInspectionScatterControl)view.FindName("ScatterPlot"); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy) / 지역 변수를 선언합니다: var first = fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy); / 변수의 초기값을 지정합니다: first = fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy)
+L000023 |             var first = fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 2 && p.CanCopyAsReference && !p.IsProxy) / 지역 변수를 선언합니다: var target = fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 2 && p.CanCopyAsReference && !p.IsProxy); / 변수의 초기값을 지정합니다: target = fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 2 && p.CanCopyAsReference && !p.IsProxy)
+L000024 |             var target = fake.Snapshot.Points.First(p => p.CellNo == 1 && p.HeadNo == 2 && p.CanCopyAsReference && !p.IsProxy); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.First(p => p.CellNo == 2 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy) / 지역 변수를 선언합니다: var another = fake.Snapshot.Points.First(p => p.CellNo == 2 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy); / 변수의 초기값을 지정합니다: another = fake.Snapshot.Points.First(p => p.CellNo == 2 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy)
+L000025 |             var another = fake.Snapshot.Points.First(p => p.CellNo == 2 && p.HeadNo == 1 && p.CanCopyAsReference && !p.IsProxy); ⟦EOL⟧
+// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · void ClickScatter(Drilling.UI.Views.CManualInspectionUiPoint, bool)
+L000026 |             void ClickScatter(CManualInspectionUiPoint point, bool additive = false) => ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "Scatter_SelectionRequested", scatter, new CManualInspectionSelectionEventArgs([point.Key], point.Key, additive)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([point.Key], point.Key, additive)
+L000027 |                 Invoke(view, "Scatter_SelectionRequested", scatter, new CManualInspectionSelectionEventArgs([point.Key], point.Key, additive)); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<IReadOnlyList<CManualInspectionUiPoint>>(map, "_visible")
+L000028 |             IReadOnlyList<CManualInspectionUiPoint> Visible() => Field<IReadOnlyList<CManualInspectionUiPoint>>(map, "_visible"); ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · void Execute(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest)
+L000029 |             void Execute(EN_MANUAL_INSPECTION_UI_ACTION action, CManualInspectionUiRequest request) => ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view, "Execute", action, request)!).GetAwaiter().GetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view, "Execute", action, request)!).GetAwaiter() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "Execute", action, request)
+L000030 |                 ((Task)Invoke(view, "Execute", action, request)!).GetAwaiter().GetResult(); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000031 |             void Refresh() { Invoke(view, "Refresh"); Pump(); } ⟦EOL⟧
+L000032 |  ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_head", 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_judge", "NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_source", "CORRECTION_BASED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_query", "not-a-point") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()
+L000033 |             Set(view, "_head", 1); Set(view, "_judge", "NG"); Set(view, "_source", "CORRECTION_BASED"); Set(view, "_query", "not-a-point"); Refresh(); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("hidden_scatter_target_is_outside_current_map_filters", !Visible().Any(p => p.Key == target.Key) && scatter.Metrics.Total == 80) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Visible().Any(p => p.Key == target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Visible()
+L000034 |             Test("hidden_scatter_target_is_outside_current_map_filters", !Visible().Any(p => p.Key == target.Key) && scatter.Metrics.Total == 80); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClickScatter(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000035 |             ClickScatter(target); Pump(); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("same_cell_scatter_click_reveals_hidden_head_judge_source_search_target", Visible().Any(p => p.Key == target.Key) && Field<string>(view, "_query") == "" && Field<string>(view, "_judge") == "ALL" && Field<string>(vie… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Visible().Any(p => p.Key == target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Visible()
+L000036 |             Test("same_cell_scatter_click_reveals_hidden_head_judge_source_search_target", Visible().Any(p => p.Key == target.Key) ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string>(view, "_query") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string>(view, "_judge") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string>(view, "_source")
+L000037 |                 && Field<string>(view, "_query") == "" && Field<string>(view, "_judge") == "ALL" && Field<string>(view, "_source") == "ALL"); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("scatter_click_selects_target_without_device_request", Field<HashSet<string>>(view, "_selected").SetEquals([target.Key]) && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals([target.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000038 |             Test("scatter_click_selects_target_without_device_request", Field<HashSet<string>>(view, "_selected").SetEquals([target.Key]) && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_head", 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ClickScatter(target) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000039 |             Set(view, "_head", 2); Refresh(); ClickScatter(target); Pump(); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("already_visible_scatter_click_preserves_useful_filter", Field<int>(view, "_head") == 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<int>(view, "_head")
+L000040 |             Test("already_visible_scatter_click_preserves_useful_filter", Field<int>(view, "_head") == 2); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_scatterScope", "HEAD") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_scatterHead", 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()
+L000041 |             Set(view, "_scatterScope", "HEAD"); Set(view, "_scatterHead", 1); Refresh(); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: ClickScatter(another, true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000042 |             ClickScatter(another, true); Pump(); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("cross_cell_scatter_focus_reveals_cell_and_preserves_ctrl_selection", Field<int>(view, "_cell") == 2 && Visible().Any(p => p.Key == another.Key) && Field<HashSet<string>>(view, "_selected").SetEquals([target.Key, an… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<int>(view, "_cell")
+L000043 |             Test("cross_cell_scatter_focus_reveals_cell_and_preserves_ctrl_selection", Field<int>(view, "_cell") == 2 ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: Visible().Any(p => p.Key == another.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Visible() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals([target.Key, another.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000044 |                 && Visible().Any(p => p.Key == another.Key) && Field<HashSet<string>>(view, "_selected").SetEquals([target.Key, another.Key])); ⟦EOL⟧
+L000045 |  ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_cell", 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_head", 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_focusKey", first.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()
+L000046 |             Set(view, "_cell", 1); Set(view, "_head", 0); Set(view, "_focusKey", first.Key); Refresh(); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "SetReference_Click", view, new RoutedEventArgs()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs()
+L000047 |             Invoke(view, "SetReference_Click", view, new RoutedEventArgs()); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([target.Key], target.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([target.Key], target.Key)
+L000048 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([target.Key], target.Key)); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("direct_reference_enables_copy_to_other_selected_point", ((Button)view.FindName("CopyReferenceButton")).IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("CopyReferenceButton")
+L000049 |             Test("direct_reference_enables_copy_to_other_selected_point", ((Button)view.FindName("CopyReferenceButton")).IsEnabled); ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, Points = fake.Snapshot.Points.Select(p => p.Key == first.Key ? p with { Source = "IMPORTED" } : p).ToArray() })
+L000050 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: Points = fake.Snapshot.Points.Select(p => p.Key == first.Key ? p with { Source = "IMPORTED" } : p).ToArray() / 값을 대상에 대입합니다: Source = "IMPORTED" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.Select(p => p.Key == first.Key ? p with { Source = "IMPORTED" } : p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.Select(p => p.Key == first.Key ? p with { Source = "IMPORTED" } : p) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 조건에 따라 결과식을 선택합니다: p.Key == first.Key ? p with { Source = "IMPORTED" } : p
+L000051 |                 Points = fake.Snapshot.Points.Select(p => p.Key == first.Key ? p with { Source = "IMPORTED" } : p).ToArray() }); Pump(); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("external_source_change_keeps_selected_representative_with_updated_value_eligibility", Field<string?>(view, "_representativeKey") == first.Key && ((TextBlock)view.FindName("ReferenceText")).Text.Contains(first.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view, "_representativeKey")
+L000052 |             Test("external_source_change_keeps_selected_representative_with_updated_value_eligibility", Field<string?>(view, "_representativeKey") == first.Key ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("ReferenceText")).Text.Contains(first.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ReferenceText")
+L000053 |                 && ((TextBlock)view.FindName("ReferenceText")).Text.Contains(first.Key)); ⟦EOL⟧
+L000054 |  ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 값을 대상에 대입합니다: IsReadOnly = true / 값을 대상에 대입합니다: Message = "" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsReadOnly = true, Message = "" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000055 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsReadOnly = true, Message = "" }); Pump(); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("legacy_readonly_flag_does_not_show_readonly_mode", !((TextBlock)view.FindName("MessageText")).Text.Contains("조회 전용")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("MessageText")).Text.Contains("조회 전용") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("MessageText")
+L000056 |             Test("legacy_readonly_flag_does_not_show_readonly_mode", !((TextBlock)view.FindName("MessageText")).Text.Contains("조회 전용")); ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 값을 대상에 대입합니다: IsReadOnly = false / 값을 대상에 대입합니다: Message = "" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsReadOnly = false, Message = "" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000057 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsReadOnly = false, Message = "" }); Pump(); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("read_only_recovery_clears_old_notice", ((TextBlock)view.FindName("MessageText")).Visibility == Visibility.Collapsed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("MessageText")
+L000058 |             Test("read_only_recovery_clears_old_notice", ((TextBlock)view.FindName("MessageText")).Visibility == Visibility.Collapsed); ⟦EOL⟧
+L000059 |  ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: CanApply=true / 값을 대상에 대입합니다: ValidationPassed=true / 값을 대상에 대입합니다: CandidateStatus="VALIDATED" / 값을 대상에 대입합니다: CandidateRows=[new CManualInspectionUiCandidateRow{Key=target.Key,Source="MEASURED",FinalXUm=1}] / 값을 대상에 대입합니다: Key=target.Key / 값을 대상에 대입합니다: Source="MEASURED" / 값을 대상에 대입합니다: FinalXUm=1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { CanApply=true,ValidationPassed=true,CandidateStatus="VALIDATED",CandidateRows=[new CManualInspectionUiCandidateRow{Key=target.Key,Source="MEASURED",FinalXUm=1}] }
+L000060 |             fake.Replace(fake.Snapshot with { CanApply=true,ValidationPassed=true,CandidateStatus="VALIDATED",CandidateRows=[new CManualInspectionUiCandidateRow{Key=target.Key,Source="MEASURED",FinalXUm=1}] });Pump(); ⟦EOL⟧
+// 해설 L61: 지역 변수를 선언합니다: var before = fake.Calls.Count; / 변수의 초기값을 지정합니다: before = fake.Calls.Count
+L000061 |             var before = fake.Calls.Count; ⟦EOL⟧
+// 해설 L62: 지역 변수를 선언합니다: var version = fake.Snapshot.Version; / 변수의 초기값을 지정합니다: version = fake.Snapshot.Version
+L000062 |             var version = fake.Snapshot.Version; ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: view.ConfirmationForTesting = (_, _, _) => false
+L000063 |             view.ConfirmationForTesting = (_, _, _) => false; ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: ExpectedVersion=fake.Snapshot.Version / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(EN_MANUAL_INSPECTION_UI_ACTION.Apply,new(){ExpectedVersion=fake.Snapshot.Version}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){ExpectedVersion=fake.Snapshot.Version} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000064 |             Execute(EN_MANUAL_INSPECTION_UI_ACTION.Apply,new(){ExpectedVersion=fake.Snapshot.Version});Pump(); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("apply_confirmation_cancel_dispatches_nothing", fake.Calls.Count == before)
+L000065 |             Test("apply_confirmation_cancel_dispatches_nothing", fake.Calls.Count == before); ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: before=fake.Calls.Count
+L000066 |             before=fake.Calls.Count; ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: view.ConfirmationForTesting = (_, _, _) => true
+L000067 |             view.ConfirmationForTesting = (_, _, _) => true; ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: ExpectedVersion=fake.Snapshot.Version / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(EN_MANUAL_INSPECTION_UI_ACTION.Apply,new(){ExpectedVersion=fake.Snapshot.Version}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){ExpectedVersion=fake.Snapshot.Version} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000068 |             Execute(EN_MANUAL_INSPECTION_UI_ACTION.Apply,new(){ExpectedVersion=fake.Snapshot.Version}); Pump(); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("apply_confirmation_accept_dispatches_one_current_request", fake.Calls.Count == before&&fake.Snapshot.Version==version)
+L000069 |             Test("apply_confirmation_accept_dispatches_one_current_request", fake.Calls.Count == before&&fake.Snapshot.Version==version); ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: before=fake.Calls.Count
+L000070 |             before=fake.Calls.Count; ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: view.ConfirmationForTesting = (_, _, _) => throw new InvalidOperationException("synthetic confirmation failure") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("synthetic confirmation failure") / 예외를 발생/전달합니다: throw new InvalidOperationException("synthetic confirmation failure")
+L000071 |             view.ConfirmationForTesting = (_, _, _) => throw new InvalidOperationException("synthetic confirmation failure"); ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: ExpectedVersion=fake.Snapshot.Version / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(EN_MANUAL_INSPECTION_UI_ACTION.Apply,new(){ExpectedVersion=fake.Snapshot.Version}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){ExpectedVersion=fake.Snapshot.Version} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000072 |             Execute(EN_MANUAL_INSPECTION_UI_ACTION.Apply,new(){ExpectedVersion=fake.Snapshot.Version});Pump(); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("apply_confirmation_failure_keeps_model_and_version", fake.Calls.Count==before&&fake.Snapshot.Version == version)
+L000073 |             Test("apply_confirmation_failure_keeps_model_and_version", fake.Calls.Count==before&&fake.Snapshot.Version == version); ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: view.ConfirmationForTesting = (_, _, _) => true
+L000074 |             view.ConfirmationForTesting = (_, _, _) => true; ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: before=fake.Calls.Count
+L000075 |             before=fake.Calls.Count; ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: ExpectedVersion = fake.Snapshot.Version - 1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(EN_MANUAL_INSPECTION_UI_ACTION.CopyReference, new() { ExpectedVersion = fake.Snapshot.Version - 1 }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { ExpectedVersion = fake.Snapshot.Version - 1 }
+L000076 |             Execute(EN_MANUAL_INSPECTION_UI_ACTION.CopyReference, new() { ExpectedVersion = fake.Snapshot.Version - 1 }); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("common_request_gate_rejects_stale_copy", fake.Calls.Count == before)
+L000077 |             Test("common_request_gate_rejects_stale_copy", fake.Calls.Count == before); ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 값을 대상에 대입합니다: IsReadOnly = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsReadOnly = true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000078 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsReadOnly = true }); Pump(); ⟦EOL⟧
+// 해설 L79: 컬렉션 요소를 순회합니다: foreach (var action in new[] { EN_MANUAL_INSPECTION_UI_ACTION.Move, EN_MANUAL_INSPECTION_UI_ACTION.Measure, EN_MANUAL_INSPECTION_UI_ACTION.Apply, EN_MANUAL_INSPECTION_UI_ACTION.CopyReference, EN_MANUAL_INSPECTION_UI_ACTION.UpdateL
+L000079 |             foreach (var action in new[] { EN_MANUAL_INSPECTION_UI_ACTION.Move, EN_MANUAL_INSPECTION_UI_ACTION.Measure, ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000080 |                 EN_MANUAL_INSPECTION_UI_ACTION.Apply, EN_MANUAL_INSPECTION_UI_ACTION.CopyReference, EN_MANUAL_INSPECTION_UI_ACTION.UpdateLimits, ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000081 |                 EN_MANUAL_INSPECTION_UI_ACTION.UpdateLevels, EN_MANUAL_INSPECTION_UI_ACTION.SetAllowManual }) ⟦EOL⟧
+// 해설 L82: 구문 블록 경계입니다 · 소속 Hardening.
+L000082 |             { ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: ExpectedVersion = fake.Snapshot.Version / 값을 대상에 대입합니다: Keys = [target.Key] / 값을 대상에 대입합니다: FocusKey = target.Key / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(action, new() { ExpectedVersion = fake.Snapshot.Version, Keys = [target.Key], FocusKey = target.Key, ReferenceKey=action==EN_MANUAL_INSPECTION_UI_ACTION.CopyReference?first.Key:null,Reason="현재 대표값 · 기존 조회 전용 플래그의… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { ExpectedVersion = fake.Snapshot.Version, Keys = [target.Key], FocusKey = target.Key, ReferenceKey=action==EN_MANUAL_INSPECTI
+L000083 |                 Execute(action, new() { ExpectedVersion = fake.Snapshot.Version, Keys = [target.Key], FocusKey = target.Key, ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: ReferenceKey=action==EN_MANUAL_INSPECTION_UI_ACTION.CopyReference?first.Key:null / 값을 대상에 대입합니다: Reason="현재 대표값 · 기존 조회 전용 플래그의 편집 허용 확인" / 조건에 따라 결과식을 선택합니다: action==EN_MANUAL_INSPECTION_UI_ACTION.CopyReference?first.Key:null
+L000084 |                     ReferenceKey=action==EN_MANUAL_INSPECTION_UI_ACTION.CopyReference?first.Key:null,Reason="현재 대표값 · 기존 조회 전용 플래그의 편집 허용 확인" }); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("legacy_readonly_still_respects_replacement_policy_" + action, action is EN_MANUAL_INSPECTION_UI_ACTION.Apply or EN_MANUAL_INSPECTION_UI_ACTION.CopyReference ? fake.Calls.Count==before : fake.Calls.Count == before +… / 조건에 따라 결과식을 선택합니다: action is EN_MANUAL_INSPECTION_UI_ACTION.Apply or EN_MANUAL_INSPECTION_UI_ACTION.CopyReference ? fake.Calls.Count==before : fake.Calls.Count == before + 1
+L000085 |                 Test("legacy_readonly_still_respects_replacement_policy_" + action, action is EN_MANUAL_INSPECTION_UI_ACTION.Apply or EN_MANUAL_INSPECTION_UI_ACTION.CopyReference ? fake.Calls.Count==before : fake.Calls.Count == before + 1); ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: before=fake.Calls.Count
+L000086 |                 before=fake.Calls.Count; ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 Hardening.
+L000087 |             } ⟦EOL⟧
+// 해설 L88: 컬렉션 요소를 순회합니다: foreach (var action in new[] { EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, EN_MANUAL_INSPECTION_UI_ACTION.ExportCsv, EN_MANUAL_INSPECTION_UI_ACTION.ExportSession, EN_MANUAL_INSPECTION_UI_ACTION.Refresh, EN_MANUAL_INSPECTION_UI_ACTIO
+L000088 |             foreach (var action in new[] { EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, EN_MANUAL_INSPECTION_UI_ACTION.ExportCsv, ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000089 |                 EN_MANUAL_INSPECTION_UI_ACTION.ExportSession, EN_MANUAL_INSPECTION_UI_ACTION.Refresh, EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile, ⟦EOL⟧
+// 해설 L90: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000090 |                 EN_MANUAL_INSPECTION_UI_ACTION.ImportSession }) ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 Hardening.
+L000091 |             { ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: before = fake.Calls.Count
+L000092 |                 before = fake.Calls.Count; ⟦EOL⟧
+// 해설 L93: 값을 대상에 대입합니다: ExpectedVersion = fake.Snapshot.Version / 값을 대상에 대입합니다: Keys = [target.Key] / 값을 대상에 대입합니다: FocusKey = target.Key / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(action, new() { ExpectedVersion = fake.Snapshot.Version, Keys = [target.Key], FocusKey = target.Key }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { ExpectedVersion = fake.Snapshot.Version, Keys = [target.Key], FocusKey = target.Key }
+L000093 |                 Execute(action, new() { ExpectedVersion = fake.Snapshot.Version, Keys = [target.Key], FocusKey = target.Key }); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("read_only_allows_non_device_action_" + action, fake.Calls.Count == before + 1 && fake.Calls[^1].Action == action)
+L000094 |                 Test("read_only_allows_non_device_action_" + action, fake.Calls.Count == before + 1 && fake.Calls[^1].Action == action); ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 Hardening.
+L000095 |             } ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 값을 대상에 대입합니다: IsBusy = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsBusy = true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000096 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsBusy = true }); Pump(); ⟦EOL⟧
+// 해설 L97: 값을 대상에 대입합니다: before = fake.Calls.Count
+L000097 |             before = fake.Calls.Count; ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: ExpectedVersion = fake.Snapshot.Version / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, new() { ExpectedVersion = fake.Snapshot.Version }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { ExpectedVersion = fake.Snapshot.Version }
+L000098 |             Execute(EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, new() { ExpectedVersion = fake.Snapshot.Version }); ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("busy_request_gate_keeps_showpoint_disabled", fake.Calls.Count == before)
+L000099 |             Test("busy_request_gate_keeps_showpoint_disabled", fake.Calls.Count == before); ⟦EOL⟧
+// 해설 L100: 값을 대상에 대입합니다: ExpectedVersion = -1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Execute(EN_MANUAL_INSPECTION_UI_ACTION.Stop, new() { ExpectedVersion = -1 }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { ExpectedVersion = -1 }
+L000100 |             Execute(EN_MANUAL_INSPECTION_UI_ACTION.Stop, new() { ExpectedVersion = -1 }); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("stop_bypasses_busy_readonly_and_stale_guards", fake.Calls.Count == before + 1 && fake.Calls[^1].Action == EN_MANUAL_INSPECTION_UI_ACTION.Stop)
+L000101 |             Test("stop_bypasses_busy_readonly_and_stale_guards", fake.Calls.Count == before + 1 && fake.Calls[^1].Action == EN_MANUAL_INSPECTION_UI_ACTION.Stop); ⟦EOL⟧
+// 해설 L102: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 값을 대상에 대입합니다: IsBusy = false / 값을 대상에 대입합니다: IsReadOnly = false / 값을 대상에 대입합니다: Message = "이전 작업 메시지" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsBusy = false, IsReadOnly = false, Message = "이전 작업 메시지" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000102 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, IsBusy = false, IsReadOnly = false, Message = "이전 작업 메시지" }); Pump(); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ShowMessage", "현재 입력 확인 오류") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Refresh()
+L000103 |             Invoke(view, "ShowMessage", "현재 입력 확인 오류"); Refresh(); ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("local_validation_message_survives_same_snapshot_refresh", ((TextBlock)view.FindName("MessageText")).Text == "현재 입력 확인 오류") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("MessageText")
+L000104 |             Test("local_validation_message_survives_same_snapshot_refresh", ((TextBlock)view.FindName("MessageText")).Text == "현재 입력 확인 오류"); ⟦EOL⟧
+// 해설 L105: 값을 대상에 대입합니다: Version = fake.Snapshot.Version + 1 / 값을 대상에 대입합니다: Message = "새 자료를 확인했습니다." / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, Message = "새 자료를 확인했습니다." }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000105 |             fake.Replace(fake.Snapshot with { Version = fake.Snapshot.Version + 1, Message = "새 자료를 확인했습니다." }); Pump(); ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("new_snapshot_replaces_old_local_notice", ((TextBlock)view.FindName("MessageText")).Text == "새 자료를 확인했습니다.") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("MessageText")
+L000106 |             Test("new_snapshot_replaces_old_local_notice", ((TextBlock)view.FindName("MessageText")).Text == "새 자료를 확인했습니다."); ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view, "hardening-dark.png")
+L000107 |             Render(view, "hardening-dark.png"); ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _application.Shutdown()
+L000108 |             window.Close(); _application.Shutdown(); ⟦EOL⟧
+// 해설 L109: 구문 블록 경계입니다 · 소속 Hardening.
+L000109 |         } ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("unhandled_ui_hardening_failure", false, ex.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ex.ToString() / 지정 예외를 처리합니다: catch (Exception ex)
+L000110 |         catch (Exception ex) { Test("unhandled_ui_hardening_failure", false, ex.ToString()); } ⟦EOL⟧
+// 해설 L111: 지역 변수를 선언합니다: var result = new { schemaVersion = "a3-manual-inspection-ui-hardening/1", passed = _failures == 0, tests = Checks.Count, failures = _failures, scope = "Actual WPF view and current themes with a request-recording fake controller. N / 변수의 초기값을 지정합니다: result = new { schemaVersion = "a3-manual-inspection-ui-hardening/1", passed = _failures == 0, tests = Checks.Count, failures = _failures, scope = "Actual WPF view and current themes with a request-recording fake controller. No eq
+L000111 |         var result = new { schemaVersion = "a3-manual-inspection-ui-hardening/1", passed = _failures == 0, ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000112 |             tests = Checks.Count, failures = _failures, ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · int Program.Hardening()
+L000113 |             scope = "Actual WPF view and current themes with a request-recording fake controller. No equipment app, vendor SDK, Vision or motion execution.", checks = Checks }; ⟦EOL⟧
+// 해설 L114: 값을 대상에 대입합니다: WriteIndented = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output, "ui-hardening-results.json"), JsonSerializer.Serialize(result, new JsonSerializerOptions { WriteIndented = true })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output, "ui-hardening-results.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(result, new JsonSerializerOptions { WriteIndented = true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions { WriteIndented = true }
+L000114 |         File.WriteAllText(Path.Combine(_output, "ui-hardening-results.json"), JsonSerializer.Serialize(result, new JsonSerializerOptions { WriteIndented = true })); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine(JsonSerializer.Serialize(new { result.passed, result.tests, result.failures })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { result.passed, result.tests, result.failures })
+L000115 |         Console.WriteLine(JsonSerializer.Serialize(new { result.passed, result.tests, result.failures })); ⟦EOL⟧
+// 해설 L116: 조건에 따라 결과식을 선택합니다: _failures == 0 ? 0 : 1 / 호출자에게 값 또는 제어를 반환합니다: return _failures == 0 ? 0 : 1;
+L000116 |         return _failures == 0 ? 0 : 1; ⟦EOL⟧
+// 해설 L117: 구문 블록 경계입니다 · 소속 Hardening.
+L000117 |     } ⟦EOL⟧
+// 해설 L118: 구문 블록 경계입니다.
+L000118 | } ⟦EOL⟧

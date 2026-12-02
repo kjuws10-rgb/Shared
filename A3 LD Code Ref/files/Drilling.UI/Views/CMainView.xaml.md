@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | c80452177574a135609caa6bb5e691faa193009840b4affb96c80d91b311b794 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | 749e4866c0056a9983885b339fe19dfd8d4d18a5392bf8a32d353bbc62cbb7df |
 | 파일 분류 | code |
-| 원본 크기/행 | 62,809 bytes / 827 physical lines |
+| 원본 크기/행 | 62,357 bytes / 817 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMainView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMainView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -30,25 +30,25 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| TopStatusRow | L228–228 |
-| HeadStatusPanel | L234–234 |
-| SequenceStatusPanel | L249–249 |
-| SequenceStatusView | L250–250 |
-| InterlockStatusPanel | L252–252 |
-| InterlockGrid | L255–255 |
-| BottomStatusRow | L299–299 |
-| ParameterStatusPanel | L304–304 |
-| MainParameterTabs | L311–311 |
-| RunOptionView | L333–333 |
-| ProtectWindowView | L335–335 |
-| ScannerStatusWorkspace | L715–715 |
-| ScannerHeadSelector | L737–737 |
-| ScannerAxisCards | L752–752 |
-| AutomationStatusPanel | L822–822 |
+| TopStatusRow | L218–218 |
+| HeadStatusPanel | L224–224 |
+| SequenceStatusPanel | L239–239 |
+| SequenceStatusView | L240–240 |
+| InterlockStatusPanel | L242–242 |
+| InterlockGrid | L245–245 |
+| BottomStatusRow | L289–289 |
+| ParameterStatusPanel | L294–294 |
+| MainParameterTabs | L301–301 |
+| RunOptionView | L323–323 |
+| ProtectWindowView | L325–325 |
+| ScannerStatusWorkspace | L705–705 |
+| ScannerHeadSelector | L727–727 |
+| ScannerAxisCards | L742–742 |
+| AutomationStatusPanel | L812–812 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
-| Click | OpenInterlockDetailsDialog | L264–264 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenInterlockDetailsDialog | L254–254 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -58,104 +58,104 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding StatusBrush} | L84–84 |
 | {Binding Status} | L88–88 |
 | {Binding StatusTextBrush} | L91–91 |
-| {Binding CurrentScreen.MainOperating.HeadPreviews} | L241–241 |
-| {Binding CurrentScreen.MainOperating.SequenceStatus} | L250–250 |
-| {Binding CurrentScreen.MainOperating.InterlockItems} | L255–255 |
-| {Binding Item} | L264–264 |
-| {Binding State} | L289–289 |
-| {Binding StateBrush} | L289–289 |
-| {Binding CurrentScreen.MainOperating.ParameterTabs} | L312–312 |
-| {Binding Name} | L321–321 |
-| {Binding DataContext.CurrentScreen.MainOperating.SelectParameterTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L322–322 |
-| {Binding Key} | L323–323 |
-| {Binding BackgroundBrush} | L324–324 |
-| {Binding BorderBrush} | L325–325 |
-| {Binding TextBrush} | L326–326 |
-| {Binding CurrentScreen.MainOperating.RunOptions} | L333–333 |
-| {Binding PanelVisibility} | L334–334 |
-| {Binding CurrentScreen.MainOperating.ProtectWindow} | L335–335 |
-| {Binding PanelVisibility, FallbackValue=Collapsed, TargetNullValue=Collapsed} | L336–336 |
-| {Binding CurrentScreen.MainOperating.HeadParameters} | L337–337 |
-| {Binding CurrentScreen.MainOperating.HeadParameterVisibility} | L338–338 |
-| {Binding Head} | L344–344 |
-| {Binding Power, StringFormat=F2} | L345–345 |
-| {Binding Frequency, StringFormat=F1} | L346–346 |
-| {Binding Shot} | L347–347 |
-| {Binding JumpSpeed, StringFormat=F0} | L348–348 |
-| {Binding DoeZPosition, StringFormat=F3} | L349–349 |
-| {Binding CurrentScreen.MainOperating.OpticParameterVisibility} | L353–353 |
-| {Binding CurrentScreen.MainOperating.OpticStatusTabs} | L360–360 |
-| {Binding Name} | L368–368 |
-| {Binding DataContext.CurrentScreen.MainOperating.SelectOpticStatusCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L369–369 |
-| {Binding Key} | L370–370 |
-| {Binding BackgroundBrush} | L371–371 |
-| {Binding BorderBrush} | L372–372 |
-| {Binding TextBrush} | L373–373 |
-| {Binding CurrentScreen.MainOperating.OpticParameterGroups} | L381–381 |
-| {Binding Device} | L392–392 |
-| {Binding Items} | L403–403 |
-| {Binding Item} | L414–414 |
-| {Binding Current} | L417–417 |
-| {Binding RecipeTarget} | L420–420 |
-| {Binding StateBrush} | L431–431 |
-| {Binding State} | L432–432 |
-| {Binding CurrentScreen.MainOperating.OpticLaserVisibility} | L454–454 |
-| {Binding CurrentScreen.MainOperating.OpticHeadParameters} | L466–466 |
-| {Binding Head} | L480–480 |
-| {Binding LaserPower} | L501–501 |
-| {Binding LaserPowerBrush} | L502–502 |
-| {Binding LaserShutter} | L509–509 |
-| {Binding LaserShutterBrush} | L510–510 |
-| {Binding LaserGate} | L517–517 |
-| {Binding LaserGateBrush} | L518–518 |
-| {Binding CurrentScreen.MainOperating.OpticAttenuatorVisibility} | L531–531 |
-| {Binding CurrentScreen.MainOperating.OpticHeadParameters} | L543–543 |
-| {Binding Head} | L557–557 |
-| {Binding AttenuatorCurrent} | L577–577 |
-| {Binding AttenuatorStateBrush} | L579–579 |
-| {Binding AttenuatorTarget} | L585–585 |
-| {Binding CurrentScreen.MainOperating.OpticBetVisibility} | L600–600 |
-| {Binding CurrentScreen.MainOperating.OpticHeadParameters} | L612–612 |
-| {Binding Head} | L626–626 |
-| {Binding BetMagnificationCurrentStep} | L656–656 |
-| {Binding BetStateBrush} | L658–658 |
-| {Binding BetMagnificationTargetStep} | L661–661 |
-| {Binding BetDivergenceCurrentStep} | L669–669 |
-| {Binding BetStateBrush} | L671–671 |
-| {Binding BetDivergenceTargetStep} | L674–674 |
-| {Binding CurrentScreen.MainOperating.MotorStatusVisibility} | L689–689 |
-| {Binding CurrentScreen.MainOperating.MotorStatusItems} | L690–690 |
-| {Binding Name} | L698–698 |
-| {Binding Position} | L699–699 |
-| {Binding PositionMessage} | L702–702 |
-| {Binding Speed} | L706–706 |
-| {Binding SpeedMessage} | L709–709 |
-| {Binding CurrentScreen.MainOperating.ScannerStatusVisibility} | L715–715 |
-| {Binding Text, RelativeSource={RelativeSource Self}} | L730–730 |
-| {Binding CurrentScreen.MainOperating.ScannerStatusHeadTabs} | L738–738 |
-| {Binding Name} | L744–744 |
-| {Binding DataContext.CurrentScreen.MainOperating.SelectScannerStatusHeadCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L745–745 |
-| {Binding Key} | L746–746 |
-| {Binding BackgroundBrush} | L747–747 |
-| {Binding BorderBrush} | L747–747 |
-| {Binding TextBrush} | L747–747 |
-| {Binding CurrentScreen.MainOperating.ScannerStatusItems} | L753–753 |
-| {Binding Axis} | L782–782 |
-| {Binding AxisNo} | L783–783 |
-| {Binding Position} | L787–787 |
-| {Binding AuxFeedback} | L790–790 |
-| {Binding CurrentFeedback} | L793–793 |
-| {Binding GalvoTemperature} | L796–796 |
-| {Binding GalvoLaserOutputRaw} | L799–799 |
-| {Binding Able} | L802–802 |
-| {Binding AbleBrush} | L802–802 |
-| {Binding Home} | L805–805 |
-| {Binding HomeBrush} | L805–805 |
-| {Binding Fault} | L808–808 |
-| {Binding FaultBrush} | L808–808 |
-| {Binding Error} | L811–811 |
-| {Binding ErrorBrush} | L811–811 |
-| {Binding CurrentScreen.MainOperating.AutomationControllerStatusItems} | L823–823 |
+| {Binding CurrentScreen.MainOperating.HeadPreviews} | L231–231 |
+| {Binding CurrentScreen.MainOperating.SequenceStatus} | L240–240 |
+| {Binding CurrentScreen.MainOperating.InterlockItems} | L245–245 |
+| {Binding Item} | L254–254 |
+| {Binding State} | L279–279 |
+| {Binding StateBrush} | L279–279 |
+| {Binding CurrentScreen.MainOperating.ParameterTabs} | L302–302 |
+| {Binding Name} | L311–311 |
+| {Binding DataContext.CurrentScreen.MainOperating.SelectParameterTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L312–312 |
+| {Binding Key} | L313–313 |
+| {Binding BackgroundBrush} | L314–314 |
+| {Binding BorderBrush} | L315–315 |
+| {Binding TextBrush} | L316–316 |
+| {Binding CurrentScreen.MainOperating.RunOptions} | L323–323 |
+| {Binding PanelVisibility} | L324–324 |
+| {Binding CurrentScreen.MainOperating.ProtectWindow} | L325–325 |
+| {Binding PanelVisibility, FallbackValue=Collapsed, TargetNullValue=Collapsed} | L326–326 |
+| {Binding CurrentScreen.MainOperating.HeadParameters} | L327–327 |
+| {Binding CurrentScreen.MainOperating.HeadParameterVisibility} | L328–328 |
+| {Binding Head} | L334–334 |
+| {Binding Power, StringFormat=F2} | L335–335 |
+| {Binding Frequency, StringFormat=F1} | L336–336 |
+| {Binding Shot} | L337–337 |
+| {Binding JumpSpeed, StringFormat=F0} | L338–338 |
+| {Binding DoeZPosition, StringFormat=F3} | L339–339 |
+| {Binding CurrentScreen.MainOperating.OpticParameterVisibility} | L343–343 |
+| {Binding CurrentScreen.MainOperating.OpticStatusTabs} | L350–350 |
+| {Binding Name} | L358–358 |
+| {Binding DataContext.CurrentScreen.MainOperating.SelectOpticStatusCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L359–359 |
+| {Binding Key} | L360–360 |
+| {Binding BackgroundBrush} | L361–361 |
+| {Binding BorderBrush} | L362–362 |
+| {Binding TextBrush} | L363–363 |
+| {Binding CurrentScreen.MainOperating.OpticParameterGroups} | L371–371 |
+| {Binding Device} | L382–382 |
+| {Binding Items} | L393–393 |
+| {Binding Item} | L404–404 |
+| {Binding Current} | L407–407 |
+| {Binding RecipeTarget} | L410–410 |
+| {Binding StateBrush} | L421–421 |
+| {Binding State} | L422–422 |
+| {Binding CurrentScreen.MainOperating.OpticLaserVisibility} | L444–444 |
+| {Binding CurrentScreen.MainOperating.OpticHeadParameters} | L456–456 |
+| {Binding Head} | L470–470 |
+| {Binding LaserPower} | L491–491 |
+| {Binding LaserPowerBrush} | L492–492 |
+| {Binding LaserShutter} | L499–499 |
+| {Binding LaserShutterBrush} | L500–500 |
+| {Binding LaserGate} | L507–507 |
+| {Binding LaserGateBrush} | L508–508 |
+| {Binding CurrentScreen.MainOperating.OpticAttenuatorVisibility} | L521–521 |
+| {Binding CurrentScreen.MainOperating.OpticHeadParameters} | L533–533 |
+| {Binding Head} | L547–547 |
+| {Binding AttenuatorCurrent} | L567–567 |
+| {Binding AttenuatorStateBrush} | L569–569 |
+| {Binding AttenuatorTarget} | L575–575 |
+| {Binding CurrentScreen.MainOperating.OpticBetVisibility} | L590–590 |
+| {Binding CurrentScreen.MainOperating.OpticHeadParameters} | L602–602 |
+| {Binding Head} | L616–616 |
+| {Binding BetMagnificationCurrentStep} | L646–646 |
+| {Binding BetStateBrush} | L648–648 |
+| {Binding BetMagnificationTargetStep} | L651–651 |
+| {Binding BetDivergenceCurrentStep} | L659–659 |
+| {Binding BetStateBrush} | L661–661 |
+| {Binding BetDivergenceTargetStep} | L664–664 |
+| {Binding CurrentScreen.MainOperating.MotorStatusVisibility} | L679–679 |
+| {Binding CurrentScreen.MainOperating.MotorStatusItems} | L680–680 |
+| {Binding Name} | L688–688 |
+| {Binding Position} | L689–689 |
+| {Binding PositionMessage} | L692–692 |
+| {Binding Speed} | L696–696 |
+| {Binding SpeedMessage} | L699–699 |
+| {Binding CurrentScreen.MainOperating.ScannerStatusVisibility} | L705–705 |
+| {Binding Text, RelativeSource={RelativeSource Self}} | L720–720 |
+| {Binding CurrentScreen.MainOperating.ScannerStatusHeadTabs} | L728–728 |
+| {Binding Name} | L734–734 |
+| {Binding DataContext.CurrentScreen.MainOperating.SelectScannerStatusHeadCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L735–735 |
+| {Binding Key} | L736–736 |
+| {Binding BackgroundBrush} | L737–737 |
+| {Binding BorderBrush} | L737–737 |
+| {Binding TextBrush} | L737–737 |
+| {Binding CurrentScreen.MainOperating.ScannerStatusItems} | L743–743 |
+| {Binding Axis} | L772–772 |
+| {Binding AxisNo} | L773–773 |
+| {Binding Position} | L777–777 |
+| {Binding AuxFeedback} | L780–780 |
+| {Binding CurrentFeedback} | L783–783 |
+| {Binding GalvoTemperature} | L786–786 |
+| {Binding GalvoLaserOutputRaw} | L789–789 |
+| {Binding Able} | L792–792 |
+| {Binding AbleBrush} | L792–792 |
+| {Binding Home} | L795–795 |
+| {Binding HomeBrush} | L795–795 |
+| {Binding Fault} | L798–798 |
+| {Binding FaultBrush} | L798–798 |
+| {Binding Error} | L801–801 |
+| {Binding ErrorBrush} | L801–801 |
+| {Binding CurrentScreen.MainOperating.AutomationControllerStatusItems} | L813–813 |
 
 ## 원문 전체 주석 해설본
 

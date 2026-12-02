@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | 12f20241df43233b1a70df521106cdf4be52f7ca2af3f8862b324330d282cc3c |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | 4720ea0f6ed74638db8b01f3ed5e35b575fb748dbb92809436c4fe76a13fbded |
 | 파일 분류 | code |
-| 원본 크기/행 | 141,571 bytes / 1,788 physical lines |
+| 원본 크기/행 | 141,094 bytes / 1,778 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CRecipeView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CRecipeView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,63 +34,63 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | ToggleButton | L87–87 |
 | Shell | L88–88 |
 | PART_Popup | L90–90 |
-| RecipeFilesPanel | L232–232 |
-| RecipeEditorPanel | L516–516 |
-| CellParameterPanel | L664–664 |
-| CellShotMapViewport | L1182–1182 |
-| CellShotMapZoomContent | L1194–1194 |
-| CellShotMapScaleTransform | L1198–1198 |
-| CellShotMapTranslateTransform | L1201–1201 |
-| CellShotMapSurface | L1205–1205 |
-| CellShotMapHoverTip | L1219–1219 |
-| CellShotMapHoverTipTranslateTransform | L1231–1231 |
-| CellShotMapHoverTipText | L1233–1233 |
-| RecipePreviewViewport | L1433–1433 |
-| RecipePreviewZoomContent | L1448–1448 |
-| RecipePreviewScaleTransform | L1452–1452 |
-| RecipePreviewTranslateTransform | L1455–1455 |
-| RecipePreviewHoverTip | L1505–1505 |
-| RecipePreviewHoverTipTranslateTransform | L1517–1517 |
-| RecipePreviewHoverTipText | L1519–1519 |
-| HistoryPanel | L1735–1735 |
-| HistoryExpandButton | L1749–1749 |
-| ChangeHistoryGrid | L1754–1754 |
+| RecipeFilesPanel | L222–222 |
+| RecipeEditorPanel | L506–506 |
+| CellParameterPanel | L654–654 |
+| CellShotMapViewport | L1172–1172 |
+| CellShotMapZoomContent | L1184–1184 |
+| CellShotMapScaleTransform | L1188–1188 |
+| CellShotMapTranslateTransform | L1191–1191 |
+| CellShotMapSurface | L1195–1195 |
+| CellShotMapHoverTip | L1209–1209 |
+| CellShotMapHoverTipTranslateTransform | L1221–1221 |
+| CellShotMapHoverTipText | L1223–1223 |
+| RecipePreviewViewport | L1423–1423 |
+| RecipePreviewZoomContent | L1438–1438 |
+| RecipePreviewScaleTransform | L1442–1442 |
+| RecipePreviewTranslateTransform | L1445–1445 |
+| RecipePreviewHoverTip | L1495–1495 |
+| RecipePreviewHoverTipTranslateTransform | L1507–1507 |
+| RecipePreviewHoverTipText | L1509–1509 |
+| HistoryPanel | L1725–1725 |
+| HistoryExpandButton | L1739–1739 |
+| ChangeHistoryGrid | L1744–1744 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | IsVisibleChanged | RecipeView_IsVisibleChanged | L10–10 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L728–728 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L740–740 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L752–752 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L824–824 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L836–836 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L855–855 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L928–928 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | ToggleCellPlacement_Click | L965–965 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenCellPlacementWizard_Click | L974–974 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenCellOverviewInput | L1054–1054 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenCellOverviewInput | L1055–1055 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenCellOverviewInput | L1056–1056 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | CellShotMap_PreviewMouseWheel | L1187–1187 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseRightButtonDown | CellShotMap_PreviewMouseRightButtonDown | L1188–1188 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | CellShotMapResize_Click | L1191–1191 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeftButtonDown | SelectShotGroupFromMap | L1210–1210 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseMove | CellShotMapSurface_MouseMove | L1211–1211 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | CellShotMapSurface_MouseLeave | L1212–1212 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenShotGroupOffsetInput | L1381–1381 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenShotGroupOffsetInput | L1390–1390 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| LostMouseCapture | RecipePreview_LostMouseCapture | L1437–1437 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseWheel | RecipePreview_PreviewMouseWheel | L1438–1438 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | RecipePreview_PreviewMouseLeftButtonDown | L1439–1439 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseRightButtonDown | RecipePreview_PreviewMouseRightButtonDown | L1440–1440 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseMove | RecipePreview_PreviewMouseMove | L1441–1441 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonUp | RecipePreview_PreviewMouseLeftButtonUp | L1442–1442 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | RecipePreviewResize_Click | L1445–1445 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseMove | CellPreviewLabel_MouseMove | L1473–1473 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | CellPreviewLabel_MouseLeave | L1474–1474 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L1594–1594 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | OpenManagedItemInput | L1714–1714 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| Click | ToggleHistory_Click | L1750–1750 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L718–718 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L730–730 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L742–742 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L814–814 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L826–826 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L845–845 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L918–918 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | ToggleCellPlacement_Click | L955–955 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenCellPlacementWizard_Click | L964–964 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenCellOverviewInput | L1044–1044 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenCellOverviewInput | L1045–1045 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenCellOverviewInput | L1046–1046 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | CellShotMap_PreviewMouseWheel | L1177–1177 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseRightButtonDown | CellShotMap_PreviewMouseRightButtonDown | L1178–1178 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | CellShotMapResize_Click | L1181–1181 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeftButtonDown | SelectShotGroupFromMap | L1200–1200 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseMove | CellShotMapSurface_MouseMove | L1201–1201 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | CellShotMapSurface_MouseLeave | L1202–1202 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenShotGroupOffsetInput | L1371–1371 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenShotGroupOffsetInput | L1380–1380 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| LostMouseCapture | RecipePreview_LostMouseCapture | L1427–1427 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseWheel | RecipePreview_PreviewMouseWheel | L1428–1428 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | RecipePreview_PreviewMouseLeftButtonDown | L1429–1429 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseRightButtonDown | RecipePreview_PreviewMouseRightButtonDown | L1430–1430 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseMove | RecipePreview_PreviewMouseMove | L1431–1431 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonUp | RecipePreview_PreviewMouseLeftButtonUp | L1432–1432 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | RecipePreviewResize_Click | L1435–1435 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseMove | CellPreviewLabel_MouseMove | L1463–1463 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | CellPreviewLabel_MouseLeave | L1464–1464 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L1584–1584 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | OpenManagedItemInput | L1704–1704 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| Click | ToggleHistory_Click | L1740–1740 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -100,177 +100,177 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding SelectionBoxItem, RelativeSource={RelativeSource AncestorType=ComboBox}} | L88–88 |
 | {Binding ActualWidth, ElementName=ToggleButton} | L90–90 |
 | {Binding CurrentScreen.IsRecipeLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L202–202 |
-| {Binding CurrentScreen.Recipe.IsZeroDefenceCategory} | L223–223 |
-| {Binding CurrentScreen.Recipe.RecipeFiles} | L278–278 |
-| {Binding DataContext.CurrentScreen.Recipe.ViewCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L282–282 |
-| {Binding FileName} | L283–283 |
-| {Binding IsView} | L289–289 |
-| {Binding IsSelect} | L292–292 |
-| {Binding No} | L303–303 |
-| {Binding IsView} | L311–311 |
-| {Binding IsSelect} | L314–314 |
-| {Binding FileName} | L325–325 |
-| {Binding IsView} | L332–332 |
-| {Binding IsSelect} | L335–335 |
-| {Binding CurrentScreen.Recipe.PreviousRecipePageCommand} | L365–365 |
-| {Binding CurrentScreen.Recipe.RecipeFilesPageText} | L367–367 |
-| {Binding CurrentScreen.Recipe.NextRecipePageCommand} | L380–380 |
-| {Binding CurrentScreen.Recipe.SelectCommand} | L389–389 |
-| {Binding CurrentScreen.Recipe.CreateCommand} | L415–415 |
-| {Binding CurrentScreen.Recipe.ModifyCommand} | L440–440 |
-| {Binding CurrentScreen.Recipe.SaveCommand} | L467–467 |
-| {Binding CurrentScreen.Recipe.DeleteCommand} | L490–490 |
-| {Binding CurrentScreen.Recipe.IsCellCategory} | L527–527 |
-| {Binding CurrentScreen.Recipe.IsCellCategory} | L539–539 |
-| {Binding CurrentScreen.Recipe.ItemTabs} | L559–559 |
-| {Binding DisplayName} | L567–567 |
-| {Binding DataContext.CurrentScreen.Recipe.SelectCategoryCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L568–568 |
-| {Binding Category} | L569–569 |
-| {Binding IsSelected} | L576–576 |
-| {Binding CurrentScreen.Recipe.GroupTabs} | L591–591 |
-| {Binding CurrentScreen.Recipe.IsCellCategory} | L597–597 |
-| {Binding CurrentScreen.Recipe.IsHeadCategory} | L600–600 |
-| {Binding CurrentScreen.Recipe.IsZeroDefenceCategory} | L603–603 |
-| {Binding Group} | L616–616 |
-| {Binding DataContext.CurrentScreen.Recipe.SelectGroupCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L617–617 |
-| {Binding Group} | L618–618 |
-| {Binding IsSelected} | L628–628 |
-| {Binding DataContext.CurrentScreen.Recipe.IsHeadCategory, RelativeSource={RelativeSource AncestorType=UserControl}} | L633–633 |
-| {Binding CurrentScreen.Recipe.IsCellCategory, Converter={StaticResource BooleanToVisibilityConverter}} | L650–650 |
-| {Binding DataContext.CurrentScreen.Recipe.IsCellPlacementExpanded, RelativeSource={RelativeSource AncestorType=UserControl}} | L677–677 |
-| {Binding CurrentScreen.Recipe.GlassSizeXItem.Value} | L728–728 |
-| {Binding CurrentScreen.Recipe.GlassSizeXItem} | L728–728 |
-| {Binding CurrentScreen.Recipe.GlassSizeYItem.Value} | L740–740 |
-| {Binding CurrentScreen.Recipe.GlassSizeYItem} | L740–740 |
-| {Binding CurrentScreen.Recipe.MaxCellNumberItem.Value} | L752–752 |
-| {Binding CurrentScreen.Recipe.MaxCellNumberItem} | L752–752 |
-| {Binding CurrentScreen.Recipe.AkMarginXText} | L772–772 |
-| {Binding CurrentScreen.Recipe.AkMarginYText} | L786–786 |
-| {Binding CurrentScreen.Recipe.CellModelTypeCountItem.ValueOptions} | L800–800 |
-| {Binding CurrentScreen.Recipe.CellModelTypeCountItem.Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L801–801 |
-| {Binding CurrentScreen.Recipe.EscEdgeToGlassEdgeItem.Value} | L824–824 |
-| {Binding CurrentScreen.Recipe.EscEdgeToGlassEdgeItem} | L824–824 |
-| {Binding CurrentScreen.Recipe.GlassCenterToScannerCenterItem.Value} | L836–836 |
-| {Binding CurrentScreen.Recipe.GlassCenterToScannerCenterItem} | L836–836 |
-| {Binding CurrentScreen.Recipe.PixelSizeItem.Value} | L855–855 |
-| {Binding CurrentScreen.Recipe.PixelSizeItem} | L855–855 |
-| {Binding CurrentScreen.Recipe.SplitBeamCountItem.ValueOptions} | L875–875 |
-| {Binding CurrentScreen.Recipe.SplitBeamCountItem.Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L876–876 |
-| {Binding CurrentScreen.Recipe.ShotGroupPatternSummary} | L887–887 |
-| {Binding CurrentScreen.Recipe.DistortionKeyItems} | L898–898 |
-| {Binding DisplayText} | L921–921 |
-| {Binding YItem.Value} | L926–926 |
-| {Binding YItem} | L927–927 |
-| {Binding YLabel} | L930–930 |
-| {Binding CurrentScreen.Recipe.CurrentCellIndicatorText} | L958–958 |
-| {Binding DataContext.CurrentScreen.Recipe.CellPlacementExpandButtonText, RelativeSource={RelativeSource AncestorType=UserControl}} | L964–964 |
-| {Binding CurrentScreen.Recipe.CellOverviewRows} | L992–992 |
-| {Binding IsCurrent} | L1028–1028 |
-| {Binding CellNo} | L1039–1039 |
-| {Binding DataContext.CurrentScreen.Recipe.SelectCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1040–1040 |
-| {Binding CellNo} | L1041–1041 |
-| {Binding FirstX} | L1054–1054 |
-| {Binding FirstY} | L1055–1055 |
-| {Binding Rotation} | L1056–1056 |
-| {Binding ModelOptions} | L1060–1060 |
-| {Binding ModelType, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1061–1061 |
-| {Binding CurrentScreen.Recipe.IsCellDetailVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1081–1081 |
-| {Binding CurrentScreen.Recipe.PreviousCellCommand} | L1095–1095 |
-| {Binding CurrentScreen.Recipe.SelectedCellNavigationText} | L1110–1110 |
-| {Binding CurrentScreen.Recipe.NextCellCommand} | L1118–1118 |
-| {Binding CurrentScreen.Recipe.BackToCellPreviewCommand} | L1130–1130 |
-| {Binding CurrentScreen.Recipe.SelectedCellShotGroupTitle} | L1137–1137 |
-| {Binding CurrentScreen.Recipe.CellShotMapPanelHeight} | L1151–1151 |
-| {Binding CurrentScreen.Recipe.CellShotMapGridRow} | L1163–1163 |
-| {Binding CurrentScreen.Recipe.CellShotMapGridRowSpan} | L1164–1164 |
-| {Binding CurrentScreen.Recipe.CellShotMapGridColumn} | L1165–1165 |
-| {Binding CurrentScreen.Recipe.CellShotMapGridColumnSpan} | L1166–1166 |
-| {Binding CurrentScreen.Recipe.CellShotMapSurfaceWidth} | L1206–1206 |
-| {Binding CurrentScreen.Recipe.CellShotMapSurfaceHeight} | L1207–1207 |
-| {Binding CurrentScreen.Recipe.CellShotMapImage} | L1213–1213 |
-| {Binding CurrentScreen.Recipe.CellShotDetailGridRow} | L1253–1253 |
-| {Binding CurrentScreen.Recipe.CellShotDetailGridRowSpan} | L1254–1254 |
-| {Binding CurrentScreen.Recipe.CellShotDetailGridColumn} | L1255–1255 |
-| {Binding CurrentScreen.Recipe.CellShotDetailGridColumnSpan} | L1256–1256 |
-| {Binding CurrentScreen.Recipe.CellShotDetailVerticalGap} | L1259–1259 |
-| {Binding CurrentScreen.Recipe.SelectedShotDetailGridRow} | L1268–1268 |
-| {Binding CurrentScreen.Recipe.SelectedShotDetailGridColumn} | L1269–1269 |
-| {Binding CurrentScreen.Recipe.SelectedShotDetailGridColumnSpan} | L1270–1270 |
-| {Binding CurrentScreen.Recipe.SelectedShotDetailImage} | L1287–1287 |
-| {Binding CurrentScreen.Recipe.ShotInformationGridRow} | L1308–1308 |
-| {Binding CurrentScreen.Recipe.ShotInformationGridColumn} | L1309–1309 |
-| {Binding CurrentScreen.Recipe.ShotInformationGridColumnSpan} | L1310–1310 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroupGridText} | L1339–1339 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroupCenterText} | L1341–1341 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroupStateText} | L1344–1344 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsChessSkipped} | L1349–1349 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsInsideGlass} | L1352–1352 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsMasked} | L1355–1355 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.MaskingStateText} | L1363–1363 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsMasked} | L1368–1368 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.OffsetX} | L1381–1381 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup} | L1381–1381 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup.OffsetY} | L1390–1390 |
-| {Binding CurrentScreen.Recipe.SelectedShotGroup} | L1390–1390 |
-| {Binding CurrentScreen.Recipe.IsCellPreviewVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1403–1403 |
-| {Binding CurrentScreen.Recipe.CellPreviewSummaryText} | L1418–1418 |
-| {Binding CurrentScreen.Recipe.CellPreviewImage} | L1458–1458 |
-| {Binding CurrentScreen.Recipe.CellPreviewLabels} | L1462–1462 |
-| {Binding Width} | L1467–1467 |
-| {Binding Height} | L1468–1468 |
-| {Binding DataContext.CurrentScreen.Recipe.SelectPreviewCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1475–1475 |
-| {Binding CellNo} | L1476–1476 |
-| {Binding CurrentScreen.Recipe.IsHeadCategory, Converter={StaticResource BooleanToVisibilityConverter}} | L1531–1531 |
-| {Binding CurrentScreen.Recipe.GroupTabs} | L1543–1543 |
-| {Binding Group} | L1552–1552 |
-| {Binding DataContext.CurrentScreen.Recipe.SelectGroupCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1553–1553 |
-| {Binding Group} | L1554–1554 |
-| {Binding IsSelected} | L1565–1565 |
-| {Binding CurrentScreen.Recipe.ManagedItems} | L1581–1581 |
-| {Binding Group} | L1588–1588 |
-| {Binding Item} | L1589–1589 |
-| {Binding Value} | L1594–1594 |
-| {Binding} | L1594–1594 |
-| {Binding UsesSelectionEditor} | L1596–1596 |
-| {Binding ValueOptions} | L1598–1598 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1598–1598 |
-| {Binding UsesSelectionEditor} | L1601–1601 |
-| {Binding Unit} | L1607–1607 |
-| {Binding CurrentScreen.Recipe.HeadPreviewSummaryText} | L1628–1628 |
-| {Binding CurrentScreen.Recipe.HeadPreviewImage} | L1649–1649 |
-| {Binding CurrentScreen.Recipe.HeadPreviewLabels} | L1653–1653 |
-| {Binding Width} | L1657–1657 |
-| {Binding Height} | L1658–1658 |
-| {Binding BackgroundBrush} | L1660–1660 |
-| {Binding BorderBrush} | L1661–1661 |
-| {Binding DisplayText} | L1665–1665 |
-| {Binding TextBrush} | L1666–1666 |
-| {Binding CurrentScreen.Recipe.ZeroDefence} | L1682–1682 |
-| {Binding DataContext.CurrentScreen.Recipe.IsZeroDefenceCategory, RelativeSource={RelativeSource AncestorType=views:CRecipeView}, Converter={StaticResource BooleanToVisibilityConverter}} | L1683–1683 |
-| {Binding CurrentScreen.Recipe.ManagedItems} | L1686–1686 |
-| {Binding CurrentScreen.Recipe.IsCellCategory} | L1695–1695 |
-| {Binding CurrentScreen.Recipe.IsHeadCategory} | L1698–1698 |
-| {Binding CurrentScreen.Recipe.IsZeroDefenceCategory} | L1701–1701 |
-| {Binding Group} | L1708–1708 |
-| {Binding Item} | L1709–1709 |
-| {Binding Value} | L1714–1714 |
-| {Binding} | L1714–1714 |
-| {Binding UsesSelectionEditor} | L1716–1716 |
-| {Binding ValueOptions} | L1718–1718 |
-| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1718–1718 |
-| {Binding UsesSelectionEditor} | L1721–1721 |
-| {Binding Unit} | L1727–1727 |
-| {Binding Description} | L1728–1728 |
-| {Binding CurrentScreen.Recipe.ChangeHistory} | L1756–1756 |
-| {Binding Time} | L1764–1764 |
-| {Binding Action} | L1765–1765 |
-| {Binding Recipe} | L1766–1766 |
-| {Binding Tab} | L1767–1767 |
-| {Binding Group} | L1768–1768 |
-| {Binding Item} | L1769–1769 |
-| {Binding Before} | L1770–1770 |
-| {Binding After} | L1771–1771 |
-| {Binding AfterBrush} | L1774–1774 |
+| {Binding CurrentScreen.Recipe.IsZeroDefenceCategory} | L213–213 |
+| {Binding CurrentScreen.Recipe.RecipeFiles} | L268–268 |
+| {Binding DataContext.CurrentScreen.Recipe.ViewCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L272–272 |
+| {Binding FileName} | L273–273 |
+| {Binding IsView} | L279–279 |
+| {Binding IsSelect} | L282–282 |
+| {Binding No} | L293–293 |
+| {Binding IsView} | L301–301 |
+| {Binding IsSelect} | L304–304 |
+| {Binding FileName} | L315–315 |
+| {Binding IsView} | L322–322 |
+| {Binding IsSelect} | L325–325 |
+| {Binding CurrentScreen.Recipe.PreviousRecipePageCommand} | L355–355 |
+| {Binding CurrentScreen.Recipe.RecipeFilesPageText} | L357–357 |
+| {Binding CurrentScreen.Recipe.NextRecipePageCommand} | L370–370 |
+| {Binding CurrentScreen.Recipe.SelectCommand} | L379–379 |
+| {Binding CurrentScreen.Recipe.CreateCommand} | L405–405 |
+| {Binding CurrentScreen.Recipe.ModifyCommand} | L430–430 |
+| {Binding CurrentScreen.Recipe.SaveCommand} | L457–457 |
+| {Binding CurrentScreen.Recipe.DeleteCommand} | L480–480 |
+| {Binding CurrentScreen.Recipe.IsCellCategory} | L517–517 |
+| {Binding CurrentScreen.Recipe.IsCellCategory} | L529–529 |
+| {Binding CurrentScreen.Recipe.ItemTabs} | L549–549 |
+| {Binding DisplayName} | L557–557 |
+| {Binding DataContext.CurrentScreen.Recipe.SelectCategoryCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L558–558 |
+| {Binding Category} | L559–559 |
+| {Binding IsSelected} | L566–566 |
+| {Binding CurrentScreen.Recipe.GroupTabs} | L581–581 |
+| {Binding CurrentScreen.Recipe.IsCellCategory} | L587–587 |
+| {Binding CurrentScreen.Recipe.IsHeadCategory} | L590–590 |
+| {Binding CurrentScreen.Recipe.IsZeroDefenceCategory} | L593–593 |
+| {Binding Group} | L606–606 |
+| {Binding DataContext.CurrentScreen.Recipe.SelectGroupCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L607–607 |
+| {Binding Group} | L608–608 |
+| {Binding IsSelected} | L618–618 |
+| {Binding DataContext.CurrentScreen.Recipe.IsHeadCategory, RelativeSource={RelativeSource AncestorType=UserControl}} | L623–623 |
+| {Binding CurrentScreen.Recipe.IsCellCategory, Converter={StaticResource BooleanToVisibilityConverter}} | L640–640 |
+| {Binding DataContext.CurrentScreen.Recipe.IsCellPlacementExpanded, RelativeSource={RelativeSource AncestorType=UserControl}} | L667–667 |
+| {Binding CurrentScreen.Recipe.GlassSizeXItem.Value} | L718–718 |
+| {Binding CurrentScreen.Recipe.GlassSizeXItem} | L718–718 |
+| {Binding CurrentScreen.Recipe.GlassSizeYItem.Value} | L730–730 |
+| {Binding CurrentScreen.Recipe.GlassSizeYItem} | L730–730 |
+| {Binding CurrentScreen.Recipe.MaxCellNumberItem.Value} | L742–742 |
+| {Binding CurrentScreen.Recipe.MaxCellNumberItem} | L742–742 |
+| {Binding CurrentScreen.Recipe.AkMarginXText} | L762–762 |
+| {Binding CurrentScreen.Recipe.AkMarginYText} | L776–776 |
+| {Binding CurrentScreen.Recipe.CellModelTypeCountItem.ValueOptions} | L790–790 |
+| {Binding CurrentScreen.Recipe.CellModelTypeCountItem.Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L791–791 |
+| {Binding CurrentScreen.Recipe.EscEdgeToGlassEdgeItem.Value} | L814–814 |
+| {Binding CurrentScreen.Recipe.EscEdgeToGlassEdgeItem} | L814–814 |
+| {Binding CurrentScreen.Recipe.GlassCenterToScannerCenterItem.Value} | L826–826 |
+| {Binding CurrentScreen.Recipe.GlassCenterToScannerCenterItem} | L826–826 |
+| {Binding CurrentScreen.Recipe.PixelSizeItem.Value} | L845–845 |
+| {Binding CurrentScreen.Recipe.PixelSizeItem} | L845–845 |
+| {Binding CurrentScreen.Recipe.SplitBeamCountItem.ValueOptions} | L865–865 |
+| {Binding CurrentScreen.Recipe.SplitBeamCountItem.Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L866–866 |
+| {Binding CurrentScreen.Recipe.ShotGroupPatternSummary} | L877–877 |
+| {Binding CurrentScreen.Recipe.DistortionKeyItems} | L888–888 |
+| {Binding DisplayText} | L911–911 |
+| {Binding YItem.Value} | L916–916 |
+| {Binding YItem} | L917–917 |
+| {Binding YLabel} | L920–920 |
+| {Binding CurrentScreen.Recipe.CurrentCellIndicatorText} | L948–948 |
+| {Binding DataContext.CurrentScreen.Recipe.CellPlacementExpandButtonText, RelativeSource={RelativeSource AncestorType=UserControl}} | L954–954 |
+| {Binding CurrentScreen.Recipe.CellOverviewRows} | L982–982 |
+| {Binding IsCurrent} | L1018–1018 |
+| {Binding CellNo} | L1029–1029 |
+| {Binding DataContext.CurrentScreen.Recipe.SelectCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1030–1030 |
+| {Binding CellNo} | L1031–1031 |
+| {Binding FirstX} | L1044–1044 |
+| {Binding FirstY} | L1045–1045 |
+| {Binding Rotation} | L1046–1046 |
+| {Binding ModelOptions} | L1050–1050 |
+| {Binding ModelType, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1051–1051 |
+| {Binding CurrentScreen.Recipe.IsCellDetailVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1071–1071 |
+| {Binding CurrentScreen.Recipe.PreviousCellCommand} | L1085–1085 |
+| {Binding CurrentScreen.Recipe.SelectedCellNavigationText} | L1100–1100 |
+| {Binding CurrentScreen.Recipe.NextCellCommand} | L1108–1108 |
+| {Binding CurrentScreen.Recipe.BackToCellPreviewCommand} | L1120–1120 |
+| {Binding CurrentScreen.Recipe.SelectedCellShotGroupTitle} | L1127–1127 |
+| {Binding CurrentScreen.Recipe.CellShotMapPanelHeight} | L1141–1141 |
+| {Binding CurrentScreen.Recipe.CellShotMapGridRow} | L1153–1153 |
+| {Binding CurrentScreen.Recipe.CellShotMapGridRowSpan} | L1154–1154 |
+| {Binding CurrentScreen.Recipe.CellShotMapGridColumn} | L1155–1155 |
+| {Binding CurrentScreen.Recipe.CellShotMapGridColumnSpan} | L1156–1156 |
+| {Binding CurrentScreen.Recipe.CellShotMapSurfaceWidth} | L1196–1196 |
+| {Binding CurrentScreen.Recipe.CellShotMapSurfaceHeight} | L1197–1197 |
+| {Binding CurrentScreen.Recipe.CellShotMapImage} | L1203–1203 |
+| {Binding CurrentScreen.Recipe.CellShotDetailGridRow} | L1243–1243 |
+| {Binding CurrentScreen.Recipe.CellShotDetailGridRowSpan} | L1244–1244 |
+| {Binding CurrentScreen.Recipe.CellShotDetailGridColumn} | L1245–1245 |
+| {Binding CurrentScreen.Recipe.CellShotDetailGridColumnSpan} | L1246–1246 |
+| {Binding CurrentScreen.Recipe.CellShotDetailVerticalGap} | L1249–1249 |
+| {Binding CurrentScreen.Recipe.SelectedShotDetailGridRow} | L1258–1258 |
+| {Binding CurrentScreen.Recipe.SelectedShotDetailGridColumn} | L1259–1259 |
+| {Binding CurrentScreen.Recipe.SelectedShotDetailGridColumnSpan} | L1260–1260 |
+| {Binding CurrentScreen.Recipe.SelectedShotDetailImage} | L1277–1277 |
+| {Binding CurrentScreen.Recipe.ShotInformationGridRow} | L1298–1298 |
+| {Binding CurrentScreen.Recipe.ShotInformationGridColumn} | L1299–1299 |
+| {Binding CurrentScreen.Recipe.ShotInformationGridColumnSpan} | L1300–1300 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroupGridText} | L1329–1329 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroupCenterText} | L1331–1331 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroupStateText} | L1334–1334 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsChessSkipped} | L1339–1339 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsInsideGlass} | L1342–1342 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsMasked} | L1345–1345 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.MaskingStateText} | L1353–1353 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.IsMasked} | L1358–1358 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.OffsetX} | L1371–1371 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup} | L1371–1371 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup.OffsetY} | L1380–1380 |
+| {Binding CurrentScreen.Recipe.SelectedShotGroup} | L1380–1380 |
+| {Binding CurrentScreen.Recipe.IsCellPreviewVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1393–1393 |
+| {Binding CurrentScreen.Recipe.CellPreviewSummaryText} | L1408–1408 |
+| {Binding CurrentScreen.Recipe.CellPreviewImage} | L1448–1448 |
+| {Binding CurrentScreen.Recipe.CellPreviewLabels} | L1452–1452 |
+| {Binding Width} | L1457–1457 |
+| {Binding Height} | L1458–1458 |
+| {Binding DataContext.CurrentScreen.Recipe.SelectPreviewCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1465–1465 |
+| {Binding CellNo} | L1466–1466 |
+| {Binding CurrentScreen.Recipe.IsHeadCategory, Converter={StaticResource BooleanToVisibilityConverter}} | L1521–1521 |
+| {Binding CurrentScreen.Recipe.GroupTabs} | L1533–1533 |
+| {Binding Group} | L1542–1542 |
+| {Binding DataContext.CurrentScreen.Recipe.SelectGroupCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L1543–1543 |
+| {Binding Group} | L1544–1544 |
+| {Binding IsSelected} | L1555–1555 |
+| {Binding CurrentScreen.Recipe.ManagedItems} | L1571–1571 |
+| {Binding Group} | L1578–1578 |
+| {Binding Item} | L1579–1579 |
+| {Binding Value} | L1584–1584 |
+| {Binding} | L1584–1584 |
+| {Binding UsesSelectionEditor} | L1586–1586 |
+| {Binding ValueOptions} | L1588–1588 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1588–1588 |
+| {Binding UsesSelectionEditor} | L1591–1591 |
+| {Binding Unit} | L1597–1597 |
+| {Binding CurrentScreen.Recipe.HeadPreviewSummaryText} | L1618–1618 |
+| {Binding CurrentScreen.Recipe.HeadPreviewImage} | L1639–1639 |
+| {Binding CurrentScreen.Recipe.HeadPreviewLabels} | L1643–1643 |
+| {Binding Width} | L1647–1647 |
+| {Binding Height} | L1648–1648 |
+| {Binding BackgroundBrush} | L1650–1650 |
+| {Binding BorderBrush} | L1651–1651 |
+| {Binding DisplayText} | L1655–1655 |
+| {Binding TextBrush} | L1656–1656 |
+| {Binding CurrentScreen.Recipe.ZeroDefence} | L1672–1672 |
+| {Binding DataContext.CurrentScreen.Recipe.IsZeroDefenceCategory, RelativeSource={RelativeSource AncestorType=views:CRecipeView}, Converter={StaticResource BooleanToVisibilityConverter}} | L1673–1673 |
+| {Binding CurrentScreen.Recipe.ManagedItems} | L1676–1676 |
+| {Binding CurrentScreen.Recipe.IsCellCategory} | L1685–1685 |
+| {Binding CurrentScreen.Recipe.IsHeadCategory} | L1688–1688 |
+| {Binding CurrentScreen.Recipe.IsZeroDefenceCategory} | L1691–1691 |
+| {Binding Group} | L1698–1698 |
+| {Binding Item} | L1699–1699 |
+| {Binding Value} | L1704–1704 |
+| {Binding} | L1704–1704 |
+| {Binding UsesSelectionEditor} | L1706–1706 |
+| {Binding ValueOptions} | L1708–1708 |
+| {Binding Value, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1708–1708 |
+| {Binding UsesSelectionEditor} | L1711–1711 |
+| {Binding Unit} | L1717–1717 |
+| {Binding Description} | L1718–1718 |
+| {Binding CurrentScreen.Recipe.ChangeHistory} | L1746–1746 |
+| {Binding Time} | L1754–1754 |
+| {Binding Action} | L1755–1755 |
+| {Binding Recipe} | L1756–1756 |
+| {Binding Tab} | L1757–1757 |
+| {Binding Group} | L1758–1758 |
+| {Binding Item} | L1759–1759 |
+| {Binding Before} | L1760–1760 |
+| {Binding After} | L1761–1761 |
+| {Binding AfterBrush} | L1764–1764 |
 
 ## 원문 전체 주석 해설본
 

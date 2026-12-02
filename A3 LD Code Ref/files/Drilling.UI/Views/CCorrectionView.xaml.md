@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | d83d8ae20a08304d97cafeba8399cc5d7ddc23e40c5173ef770547085808daed |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | 54c490a602711dce21828e7e19d67701dbcc6b8c30091eceefe40273f5e67466 |
 | 파일 분류 | code |
-| 원본 크기/행 | 58,949 bytes / 902 physical lines |
+| 원본 크기/행 | 59,048 bytes / 902 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CCorrectionView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CCorrectionView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -30,8 +30,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| DefaultWorkspace | L217–217 |
-| CorrectionReviewTabControl | L228–228 |
+| DefaultWorkspace | L212–212 |
+| CorrectionReviewTabControl | L223–223 |
 | OutputViewerPreviewViewport | L530–530 |
 | OutputViewerPreviewHoverTip | L586–586 |
 | OutputViewerPreviewHoverTipTranslateTransform | L598–598 |
@@ -42,7 +42,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
-| SelectionChanged | CorrectionReviewTabControl_SelectionChanged | L229–229 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SelectionChanged | CorrectionReviewTabControl_SelectionChanged | L224–224 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | MouseMove | OutputViewerCellPreviewLabel_MouseMove | L549–549 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | MouseLeave | OutputViewerCellPreviewLabel_MouseLeave | L550–550 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 | MouseLeftButtonDown | SelectOutputViewerShotFromMap | L660–660 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
@@ -60,25 +60,25 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding XyFlip} | L57–57 |
 | {Binding IsSelected} | L115–115 |
 | {Binding CurrentScreen.IsCorrectionLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L132–132 |
-| {Binding CurrentScreen.Correction.Title} | L143–143 |
-| {Binding CurrentScreen.Correction.Subtitle} | L147–147 |
-| {Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L154–154 |
-| {Binding CurrentScreen.Correction.ExecuteCommand} | L157–157 |
-| {Binding CurrentScreen.Correction.ExecuteCommand} | L164–164 |
-| {Binding CurrentScreen.Correction.ExecuteCommand} | L171–171 |
-| {Binding CurrentScreen.Correction.ExecuteCommand} | L178–178 |
-| {Binding CurrentScreen.Correction.Tabs} | L189–189 |
-| {Binding Name} | L198–198 |
-| {Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L199–199 |
-| {Binding Name} | L200–200 |
-| {Binding IsSelected} | L204–204 |
-| {Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}} | L218–218 |
-| {Binding CurrentScreen.Correction.DefaultOffset} | L219–219 |
-| {Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L223–223 |
-| {Binding CurrentScreen.Correction.AlignDistortion} | L225–225 |
-| {Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay} | L230–230 |
-| {Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L232–232 |
-| {Binding CurrentScreen.Correction.Simple} | L260–260 |
+| {Binding CurrentScreen.Correction.IsCorrectionCommandsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L150–150 |
+| {Binding CurrentScreen.Correction.ExecuteCommand} | L153–153 |
+| {Binding CurrentScreen.Correction.ExecuteCommand} | L160–160 |
+| {Binding CurrentScreen.Correction.ExecuteCommand} | L167–167 |
+| {Binding CurrentScreen.Correction.ExecuteCommand} | L174–174 |
+| {Binding CurrentScreen.Correction.Tabs} | L183–183 |
+| {Binding Name} | L192–192 |
+| {Binding DataContext.CurrentScreen.Correction.SelectTabCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L193–193 |
+| {Binding Name} | L194–194 |
+| {Binding IsSelected} | L198–198 |
+| {Binding CurrentScreen.Correction.IsDefaultTab, Converter={StaticResource BooleanToVisibilityConverter}} | L213–213 |
+| {Binding CurrentScreen.Correction.DefaultOffset} | L214–214 |
+| {Binding CurrentScreen.Correction.IsAlignDistortionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L218–218 |
+| {Binding CurrentScreen.Correction.AlignDistortion} | L220–220 |
+| {Binding CurrentScreen.Correction.SelectedReviewTabIndex, Mode=TwoWay} | L225–225 |
+| {Binding CurrentScreen.Correction.IsReviewCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L227–227 |
+| {Binding CurrentScreen.Correction.Simple} | L255–255 |
+| {Binding CurrentScreen.Correction.ManualInspection} | L262–262 |
+| {Binding DataContext.CurrentScreen.Review, RelativeSource={RelativeSource AncestorType={x:Type views:CCorrectionView}}} | L263–263 |
 | {Binding CurrentScreen.Correction.SummaryItems} | L268–268 |
 | {Binding CurrentScreen.Correction.IsOtherCorrectionTab, Converter={StaticResource BooleanToVisibilityConverter}} | L269–269 |
 | {Binding Name} | L286–286 |

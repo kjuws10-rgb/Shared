@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 806ffafa140d6f0baa1d791225aec09a033f799f8a440b1aa07effeb3602a641 |
 | 파일 분류 | code |
 | 원본 크기/행 | 24,068 bytes / 340 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -108,14 +108,14 @@
 
 ### MethodDeclaration `Parameters` · L14–20
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:14–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L14-L20)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:14–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L14-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.Common.Correction.CDefaultOffsetCalibration.Parameters(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -128,9 +128,9 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3290–3290](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3290-L3290) | CDefaultOffsetCalibration.Parameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3570–3570](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3570-L3570) | CDefaultOffsetCalibration.Parameters | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3935–3935](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3935-L3935) | CDefaultOffsetCalibration.Parameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3387–3387](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3387-L3387) | CDefaultOffsetCalibration.Parameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3667–3667](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3667-L3667) | CDefaultOffsetCalibration.Parameters | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4032–4032](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4032-L4032) | CDefaultOffsetCalibration.Parameters | False |
 
 호출하는 대상과 해석 범위:
 
@@ -166,14 +166,14 @@ flowchart TD
 
 ### MethodDeclaration `Number` · L22–27
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L22-L27)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L22-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -186,51 +186,51 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L69-L69) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L71-L71) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L72-L72) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L72-L72) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L83-L83) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L84-L84) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L85-L85) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L97-L97) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L98-L98) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L99-L99) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L109-L109) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L111-L111) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L112-L112) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L112-L112) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L116-L116) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L116-L116) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L118-L118) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L119-L119) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L119-L119) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L150-L150) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L151-L151) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L164-L164) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L175-L175) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L250-L250) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L252-L252) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L253-L253) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L253-L253) | Number | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L289-L289) | Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3615–3615](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3615-L3615) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3703–3703](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3703-L3703) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3731–3731](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3731-L3731) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3751–3751](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3751-L3751) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3843–3843](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3843-L3843) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3893–3893](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3893-L3893) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3893–3893](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3893-L3893) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3893–3893](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3893-L3893) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3898–3898](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3898-L3898) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3898–3898](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3898-L3898) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3898–3898](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3898-L3898) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3898–3898](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3898-L3898) | CDefaultOffsetCalibration.Number | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3899–3899](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3899-L3899) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L69-L69) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L71-L71) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L72-L72) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L72-L72) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L83-L83) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L84-L84) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L85-L85) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L97-L97) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:98–98](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L98-L98) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:99–99](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L99-L99) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L109-L109) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L111-L111) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L112-L112) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L112-L112) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L116-L116) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L116-L116) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L117-L117) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L118-L118) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L119-L119) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L119-L119) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L150-L150) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L151-L151) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L164-L164) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L175-L175) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:250–250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L250-L250) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L252-L252) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L253-L253) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L253-L253) | Number | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:289–289](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L289-L289) | Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3712–3712](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3712-L3712) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3800–3800](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3800-L3800) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3828–3828](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3828-L3828) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3848–3848](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3848-L3848) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3940–3940](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3940-L3940) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3990-L3990) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3990-L3990) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3990-L3990) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3995-L3995) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3995-L3995) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3995-L3995) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3995–3995](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3995-L3995) | CDefaultOffsetCalibration.Number | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3996–3996](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3996-L3996) | CDefaultOffsetCalibration.Number | False |
 
 호출하는 대상과 해석 범위:
 
@@ -266,14 +266,14 @@ flowchart TD
 
 ### MethodDeclaration `DoeExists` · L29–41
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:29–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L29-L41)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:29–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L29-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Correction.CDefaultOffsetCalibration.DoeExists(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -286,14 +286,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L47-L47) | DoeExists | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L58-L58) | DoeExists | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3303–3303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3303-L3303) | CDefaultOffsetCalibration.DoeExists | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3744–3744](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3744-L3744) | CDefaultOffsetCalibration.DoeExists | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3904–3904](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3904-L3904) | CDefaultOffsetCalibration.DoeExists | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4590–4590](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4590-L4590) | CDefaultOffsetCalibration.DoeExists | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4781–4781](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4781-L4781) | CDefaultOffsetCalibration.DoeExists | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4857–4857](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4857-L4857) | CDefaultOffsetCalibration.DoeExists | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L47-L47) | DoeExists | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L58-L58) | DoeExists | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3400–3400](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3400-L3400) | CDefaultOffsetCalibration.DoeExists | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3841–3841](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3841-L3841) | CDefaultOffsetCalibration.DoeExists | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4001–4001](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4001-L4001) | CDefaultOffsetCalibration.DoeExists | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4716–4716](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4716-L4716) | CDefaultOffsetCalibration.DoeExists | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4907–4907](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4907-L4907) | CDefaultOffsetCalibration.DoeExists | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4983–4983](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4983-L4983) | CDefaultOffsetCalibration.DoeExists | False |
 
 호출하는 대상과 해석 범위:
 
@@ -345,14 +345,14 @@ flowchart TD
 
 ### MethodDeclaration `DefaultInspectionGridSize` · L44–48
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:44–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L44-L48)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:44–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L44-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.CDefaultOffsetCalibration.DefaultInspectionGridSize(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -366,10 +366,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L52-L52) | DefaultInspectionGridSize | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3905–3905](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3905-L3905) | CDefaultOffsetCalibration.DefaultInspectionGridSize | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4782–4782](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4782-L4782) | CDefaultOffsetCalibration.DefaultInspectionGridSize | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4860–4860](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4860-L4860) | CDefaultOffsetCalibration.DefaultInspectionGridSize | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L52-L52) | DefaultInspectionGridSize | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4002-L4002) | CDefaultOffsetCalibration.DefaultInspectionGridSize | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4908–4908](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4908-L4908) | CDefaultOffsetCalibration.DefaultInspectionGridSize | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4986–4986](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4986-L4986) | CDefaultOffsetCalibration.DefaultInspectionGridSize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -391,14 +391,14 @@ flowchart TD
 
 ### MethodDeclaration `DefaultInspectionPointCount` · L50–54
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:50–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L50-L54)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:50–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L50-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.CDefaultOffsetCalibration.DefaultInspectionPointCount(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -429,14 +429,14 @@ flowchart TD
 
 ### MethodDeclaration `DefaultInspectionDescription` · L56–62
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:56–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L56-L62)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:56–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L56-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Correction.CDefaultOffsetCalibration.DefaultInspectionDescription(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -450,7 +450,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3838–3838](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3838-L3838) | CDefaultOffsetCalibration.DefaultInspectionDescription | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3935–3935](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3935-L3935) | CDefaultOffsetCalibration.DefaultInspectionDescription | False |
 
 호출하는 대상과 해석 범위:
 
@@ -481,14 +481,14 @@ flowchart TD
 
 ### MethodDeclaration `Conditions` · L67–79
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:67–79](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L67-L79)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:67–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L67-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS Drilling.Common.Correction.CDefaultOffsetCalibration.Conditions(System.Collections.Generic.IReadOnlyDictionary<string, string>, double?) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -501,7 +501,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3459–3459](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3459-L3459) | CDefaultOffsetCalibration.Conditions | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3556–3556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3556-L3556) | CDefaultOffsetCalibration.Conditions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -560,14 +560,14 @@ flowchart TD
 
 ### MethodDeclaration `DesignAlignKey3ReviewX` · L81–91
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:81–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L81-L91)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:81–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L81-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.CDefaultOffsetCalibration.DesignAlignKey3ReviewX(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -579,8 +579,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L70-L70) | DesignAlignKey3ReviewX | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3305–3305](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3305-L3305) | CDefaultOffsetCalibration.DesignAlignKey3ReviewX | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L70-L70) | DesignAlignKey3ReviewX | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3402–3402](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3402-L3402) | CDefaultOffsetCalibration.DesignAlignKey3ReviewX | False |
 
 호출하는 대상과 해석 범위:
 
@@ -628,14 +628,14 @@ flowchart TD
 
 ### MethodDeclaration `HeadGeometry` · L93–103
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:93–103](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L93-L103)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:93–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L93-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_HEAD_GEOMETRY Drilling.Common.Correction.CDefaultOffsetCalibration.HeadGeometry(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_HEAD_GEOMETRY |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -648,10 +648,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L128-L128) | HeadGeometry | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3302–3302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3302-L3302) | CDefaultOffsetCalibration.HeadGeometry | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3743–3743](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3743-L3743) | CDefaultOffsetCalibration.HeadGeometry | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3903–3903](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3903-L3903) | CDefaultOffsetCalibration.HeadGeometry | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L128-L128) | HeadGeometry | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3399–3399](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3399-L3399) | CDefaultOffsetCalibration.HeadGeometry | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3840–3840](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3840-L3840) | CDefaultOffsetCalibration.HeadGeometry | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4000–4000](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4000-L4000) | CDefaultOffsetCalibration.HeadGeometry | False |
 
 호출하는 대상과 해석 범위:
 
@@ -705,14 +705,14 @@ flowchart TD
 
 ### MethodDeclaration `PredictCenter` · L105–122
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:105–122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L105-L122)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:105–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L105-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_PREVIEW_POINT Drilling.Common.Correction.CDefaultOffsetCalibration.PredictCenter(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_PREVIEW_POINT |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -726,7 +726,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4751–4752](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4751-L4752) | CDefaultOffsetCalibration.PredictCenter | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4877–4878](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4877-L4878) | CDefaultOffsetCalibration.PredictCenter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -738,7 +738,7 @@ flowchart TD
 | 108 | new ArgumentOutOfRangeException | resolved | System.ArgumentOutOfRangeException.ArgumentOutOfRangeException(string?) |
 | 108 | nameof | unresolved | None |
 | 109 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
-| 110 | CScannerAxisTransform.ReadStageDirection | resolved | double Drilling.Common.Recipe.CScannerAxisTransform.ReadStageDirection(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1256 |
+| 110 | CScannerAxisTransform.ReadStageDirection | resolved | double Drilling.Common.Recipe.CScannerAxisTransform.ReadStageDirection(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1279 |
 | 111 | values.ContainsKey | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<string, string>.ContainsKey(string) |
 | 111 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
 | 112 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
@@ -828,14 +828,14 @@ flowchart TD
 
 ### MethodDeclaration `FitsField` · L126–130
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:126–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L126-L130)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:126–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L126-L130)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Correction.CDefaultOffsetCalibration.FitsField(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -850,7 +850,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L157-L157) | FitsField | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L157-L157) | FitsField | False |
 
 호출하는 대상과 해석 범위:
 
@@ -879,14 +879,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateOptions` · L132–144
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:132–144](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L132-L144)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:132–144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L132-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.CDefaultOffsetCalibration.ValidateOptions(Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -898,12 +898,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L46-L46) | ValidateOptions | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L149-L149) | ValidateOptions | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L243-L243) | ValidateOptions | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L273-L273) | ValidateOptions | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3590–3590](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3590-L3590) | CDefaultOffsetCalibration.ValidateOptions | False |
-| [Drilling.UI/Views/CDefaultOffsetView.xaml.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CDefaultOffsetView.xaml.cs#L190-L190) | CDefaultOffsetCalibration.ValidateOptions | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L46-L46) | ValidateOptions | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:149–149](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L149-L149) | ValidateOptions | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L243-L243) | ValidateOptions | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:273–273](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L273-L273) | ValidateOptions | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3687–3687](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3687-L3687) | CDefaultOffsetCalibration.ValidateOptions | False |
+| [Drilling.UI/Views/CDefaultOffsetView.xaml.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CDefaultOffsetView.xaml.cs#L190-L190) | CDefaultOffsetCalibration.ValidateOptions | False |
 
 호출하는 대상과 해석 범위:
 
@@ -966,14 +966,14 @@ flowchart TD
 
 ### MethodDeclaration `CenterScannerTargets` · L147–160
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:147–160](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L147-L160)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:147–160](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L147-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<(double X, double Y)> Drilling.Common.Correction.CDefaultOffsetCalibration.CenterScannerTargets(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<(double X, double Y)> |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -987,9 +987,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3619–3619](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3619-L3619) | CDefaultOffsetCalibration.CenterScannerTargets | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3754–3754](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3754-L3754) | CDefaultOffsetCalibration.CenterScannerTargets | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3842–3842](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3842-L3842) | CDefaultOffsetCalibration.CenterScannerTargets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3716–3716](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3716-L3716) | CDefaultOffsetCalibration.CenterScannerTargets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3851–3851](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3851-L3851) | CDefaultOffsetCalibration.CenterScannerTargets | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3939–3939](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3939-L3939) | CDefaultOffsetCalibration.CenterScannerTargets | False |
 
 호출하는 대상과 해석 범위:
 
@@ -998,10 +998,10 @@ flowchart TD
 | 149 | ValidateOptions | resolved | void Drilling.Common.Correction.CDefaultOffsetCalibration.ValidateOptions(Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:132 |
 | 150 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
 | 151 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
-| 152 | CScannerAxisTransform.Read | resolved | Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.Read(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1262 |
+| 152 | CScannerAxisTransform.Read | resolved | Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.Read(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1285 |
 | 156 | design.Select(p => transform.Apply(p.X, -p.Y)).ToArray | resolved | (double X, double Y)[] System.Collections.Generic.IEnumerable<(double X, double Y)>.ToArray<(double X, double Y)>() |
 | 156 | design.Select | resolved | System.Collections.Generic.IEnumerable<(double X, double Y)> System.Collections.Generic.IEnumerable<(double X, double Y)>.Select<(double X, double Y), (double X, double Y)>(System.Func<(double X, double Y), (double X, double Y)>) |
-| 156 | transform.Apply | resolved | (double X, double Y) Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM.Apply(double, double) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1233 |
+| 156 | transform.Apply | resolved | (double X, double Y) Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM.Apply(double, double) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1256 |
 | 157 | targets.Any | resolved | bool System.Collections.Generic.IEnumerable<(double X, double Y)>.Any<(double X, double Y)>(System.Func<(double X, double Y), bool>) |
 | 157 | FitsField | resolved | bool Drilling.Common.Correction.CDefaultOffsetCalibration.FitsField(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:126 |
 | 158 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
@@ -1050,14 +1050,14 @@ flowchart TD
 
 ### MethodDeclaration `BeamGridSize` · L162–168
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:162–168](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L162-L168)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:162–168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L162-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.CDefaultOffsetCalibration.BeamGridSize(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1069,8 +1069,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L77-L77) | BeamGridSize | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L172-L172) | BeamGridSize | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L77-L77) | BeamGridSize | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L172-L172) | BeamGridSize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1106,14 +1106,14 @@ flowchart TD
 
 ### MethodDeclaration `Pitch` · L170–178
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:170–178](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L170-L178)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:170–178](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L170-L178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.CDefaultOffsetCalibration.Pitch(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1126,8 +1126,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3309–3309](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3309-L3309) | CDefaultOffsetCalibration.Pitch | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4784–4784](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4784-L4784) | CDefaultOffsetCalibration.Pitch | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3406–3406](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3406-L3406) | CDefaultOffsetCalibration.Pitch | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4910–4910](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4910-L4910) | CDefaultOffsetCalibration.Pitch | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1175,14 +1175,14 @@ flowchart TD
 
 ### MethodDeclaration `Slot` · L180–191
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:180–191](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L180-L191)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:180–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L180-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | (double X, double Y) Drilling.Common.Correction.CDefaultOffsetCalibration.Slot(int, int, double, double) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | (double X, double Y) |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1197,10 +1197,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3913–3913](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3913-L3913) | CDefaultOffsetCalibration.Slot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4787–4787](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4787-L4787) | CDefaultOffsetCalibration.Slot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4828–4828](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4828-L4828) | CDefaultOffsetCalibration.Slot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4896–4896](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4896-L4896) | CDefaultOffsetCalibration.Slot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4010–4010](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4010-L4010) | CDefaultOffsetCalibration.Slot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4913–4913](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4913-L4913) | CDefaultOffsetCalibration.Slot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4954–4954](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4954-L4954) | CDefaultOffsetCalibration.Slot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5022–5022](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5022-L5022) | CDefaultOffsetCalibration.Slot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1254,14 +1254,14 @@ flowchart TD
 
 ### MethodDeclaration `Fit` · L193–236
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:193–236](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L193-L236)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:193–236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L193-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_OFFSET_FIT Drilling.Common.Correction.CDefaultOffsetCalibration.Fit(System.Collections.Generic.IReadOnlyList<Drilling.Common.Correction.ST_DEFAULT_OFFSET_MARK>, int, double, double, double) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_OFFSET_FIT |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1277,7 +1277,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3919–3919](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3919-L3919) | CDefaultOffsetCalibration.Fit | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4016–4016](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4016-L4016) | CDefaultOffsetCalibration.Fit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1475,14 +1475,14 @@ flowchart TD
 
 ### LocalFunctionStatement `Coefficient` · L214–214
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L214-L214)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L214-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Coefficient(bool, bool) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1495,10 +1495,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L215-L215) | Coefficient | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L215-L215) | Coefficient | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L216-L216) | Coefficient | False |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L216-L216) | Coefficient | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L215-L215) | Coefficient | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L215-L215) | Coefficient | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L216-L216) | Coefficient | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L216-L216) | Coefficient | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1518,14 +1518,14 @@ flowchart TD
 
 ### MethodDeclaration `WithHeadReference` · L241–266
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:241–266](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L241-L266)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:241–266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L241-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT Drilling.Common.Correction.CDefaultOffsetCalibration.WithHeadReference(System.Collections.Generic.IReadOnlyDictionary<string, string>, Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS, Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1539,8 +1539,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L283-L283) | WithHeadReference | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3920–3922](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3920-L3922) | CDefaultOffsetCalibration.WithHeadReference | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L283-L283) | WithHeadReference | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4017–4019](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4017-L4019) | CDefaultOffsetCalibration.WithHeadReference | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1559,7 +1559,7 @@ flowchart TD
 | 248 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 249 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 250 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
-| 251 | CScannerAxisTransform.ReadStageDirection | resolved | double Drilling.Common.Recipe.CScannerAxisTransform.ReadStageDirection(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1256 |
+| 251 | CScannerAxisTransform.ReadStageDirection | resolved | double Drilling.Common.Recipe.CScannerAxisTransform.ReadStageDirection(System.Collections.Generic.IReadOnlyDictionary<string, string>) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1279 |
 | 252 | values.ContainsKey | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlyDictionary<string, string>.ContainsKey(string) |
 | 252 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
 | 253 | Number | resolved | double Drilling.Common.Correction.CDefaultOffsetCalibration.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, string) · Drilling.Common/Correction/CDefaultOffsetCalibration.cs:22 |
@@ -1640,14 +1640,14 @@ flowchart TD
 
 ### MethodDeclaration `ActiveHeads` · L268–269
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:268–269](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L268-L269)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:268–269](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L268-L269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int[] Drilling.Common.Correction.CDefaultOffsetCalibration.ActiveHeads(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | int[] |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1659,11 +1659,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L274-L274) | ActiveHeads | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3330–3330](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3330-L3330) | CDefaultOffsetCalibration.ActiveHeads | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3349–3349](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3349-L3349) | CDefaultOffsetCalibration.ActiveHeads | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3463–3463](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3463-L3463) | CDefaultOffsetCalibration.ActiveHeads | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3942–3942](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3942-L3942) | CDefaultOffsetCalibration.ActiveHeads | False |
+| [Drilling.Common/Correction/CDefaultOffsetCalibration.cs:274–274](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L274-L274) | ActiveHeads | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3427–3427](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3427-L3427) | CDefaultOffsetCalibration.ActiveHeads | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3446–3446](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3446-L3446) | CDefaultOffsetCalibration.ActiveHeads | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3560–3560](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3560-L3560) | CDefaultOffsetCalibration.ActiveHeads | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:4039–4039](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L4039-L4039) | CDefaultOffsetCalibration.ActiveHeads | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1687,14 +1687,14 @@ flowchart TD
 
 ### MethodDeclaration `Recommend` · L271–295
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:271–295](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L271-L295)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:271–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L271-L295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.Common.Correction.CDefaultOffsetCalibration.Recommend(System.Collections.Generic.IReadOnlyDictionary<string, string>, Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS, System.Collections.Generic.IReadOnlyCollection<Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT>, System.Collections.Generic.IReadOnlyCollection<int>?) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.Common.Correction.CDefaultOffsetCalibration |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:464:ClassDeclaration |
 
 입력 계약:
 
@@ -1709,8 +1709,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3319–3319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3319-L3319) | CDefaultOffsetCalibration.Recommend | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3499–3499](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3499-L3499) | CDefaultOffsetCalibration.Recommend | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3416–3416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3416-L3416) | CDefaultOffsetCalibration.Recommend | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3596–3596](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3596-L3596) | CDefaultOffsetCalibration.Recommend | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1809,14 +1809,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Shot` · L298–298
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L298-L298)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L298-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE.Shot |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE |
-| 소속 타입 | NamedType:Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19306:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1824,14 +1824,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Cross` · L298–298
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L298-L298)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L298-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE.Cross |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE |
-| 소속 타입 | NamedType:Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19306:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1839,14 +1839,14 @@ flowchart TD
 
 ### PropertyDeclaration `BoardCenterX` · L301–301
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L301-L301)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:301–301](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L301-L301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.BoardCenterX |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1854,14 +1854,14 @@ flowchart TD
 
 ### PropertyDeclaration `MachiningMode` · L302–302
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L302-L302)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L302-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.MachiningMode |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1869,14 +1869,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MachiningMode` · L302–302
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L302-L302)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L302-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.MachiningMode.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Correction.EN_DEFAULT_MACHINING_MODE |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1884,14 +1884,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_MachiningMode` · L302–302
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L302-L302)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L302-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.MachiningMode.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 입력 계약:
 
@@ -1905,14 +1905,14 @@ flowchart TD
 
 ### PropertyDeclaration `CrossSize` · L303–303
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L303-L303)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L303-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.CrossSize |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1920,14 +1920,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CrossSize` · L303–303
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L303-L303)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L303-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.CrossSize.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1935,14 +1935,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CrossSize` · L303–303
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L303-L303)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L303-L303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.CrossSize.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 입력 계약:
 
@@ -1956,14 +1956,14 @@ flowchart TD
 
 ### PropertyDeclaration `DoeBeamGridSize` · L304–304
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L304-L304)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L304-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.DoeBeamGridSize |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1971,14 +1971,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DoeBeamGridSize` · L304–304
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L304-L304)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L304-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.DoeBeamGridSize.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1986,14 +1986,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DoeBeamGridSize` · L304–304
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L304-L304)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L304-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.DoeBeamGridSize.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 입력 계약:
 
@@ -2007,14 +2007,14 @@ flowchart TD
 
 ### PropertyDeclaration `InspectionPointCount` · L307–307
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L307-L307)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L307-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.InspectionPointCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2022,14 +2022,14 @@ flowchart TD
 
 ### PropertyDeclaration `VisionMethod` · L312–314
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:312–314](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L312-L314)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:312–314](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L312-L314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_ONE_SHOT_METHOD Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.VisionMethod |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Review.EN_ONE_SHOT_METHOD |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2043,14 +2043,14 @@ flowchart TD
 
 ### PropertyDeclaration `InspectionDescription` · L315–317
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:315–317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L315-L317)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:315–317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L315-L317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.InspectionDescription |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2064,14 +2064,14 @@ flowchart TD
 
 ### PropertyDeclaration `MachiningDescription` · L318–320
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:318–320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L318-L320)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:318–320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L318-L320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.MachiningDescription |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2092,14 +2092,14 @@ flowchart TD
 
 ### PropertyDeclaration `VisionDescription` · L321–321
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L321-L321)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L321-L321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS.VisionDescription |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_OPTIONS |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:19361:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2113,14 +2113,14 @@ flowchart TD
 
 ### PropertyDeclaration `DoeExists` · L329–329
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L329-L329)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L329-L329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.DoeExists |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2128,14 +2128,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DoeExists` · L329–329
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L329-L329)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L329-L329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.DoeExists.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2143,14 +2143,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DoeExists` · L329–329
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L329-L329)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:329–329](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L329-L329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.DoeExists.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2164,14 +2164,14 @@ flowchart TD
 
 ### PropertyDeclaration `Model` · L330–330
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L330-L330)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L330-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.Model |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2179,14 +2179,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Model` · L330–330
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L330-L330)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L330-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.Model.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2194,14 +2194,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Model` · L330–330
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L330-L330)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:330–330](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L330-L330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.Model.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2215,14 +2215,14 @@ flowchart TD
 
 ### PropertyDeclaration `ReferenceCell` · L331–331
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L331-L331)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L331-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.ReferenceCell |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2230,14 +2230,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReferenceCell` · L331–331
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L331-L331)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L331-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.ReferenceCell.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2245,14 +2245,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReferenceCell` · L331–331
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L331-L331)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L331-L331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.ReferenceCell.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2266,14 +2266,14 @@ flowchart TD
 
 ### PropertyDeclaration `Geometry` · L332–332
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L332-L332)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L332-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_HEAD_GEOMETRY? Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.Geometry |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_HEAD_GEOMETRY? |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2281,14 +2281,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Geometry` · L332–332
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L332-L332)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L332-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Correction.ST_DEFAULT_HEAD_GEOMETRY? Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.Geometry.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Correction.ST_DEFAULT_HEAD_GEOMETRY? |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2296,14 +2296,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Geometry` · L332–332
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L332-L332)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:332–332](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L332-L332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.Geometry.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2317,14 +2317,14 @@ flowchart TD
 
 ### PropertyDeclaration `TargetReviewX` · L333–333
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L333-L333)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L333-L333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.TargetReviewX |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2332,14 +2332,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TargetReviewX` · L333–333
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L333-L333)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L333-L333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.TargetReviewX.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2347,14 +2347,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_TargetReviewX` · L333–333
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L333-L333)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L333-L333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.TargetReviewX.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2368,14 +2368,14 @@ flowchart TD
 
 ### PropertyDeclaration `TargetStageY` · L334–334
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L334-L334)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L334-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.TargetStageY |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2383,14 +2383,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TargetStageY` · L334–334
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L334-L334)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L334-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.TargetStageY.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2398,14 +2398,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_TargetStageY` · L334–334
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L334-L334)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L334-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.TargetStageY.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2419,14 +2419,14 @@ flowchart TD
 
 ### PropertyDeclaration `CenterReviewX` · L335–335
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L335-L335)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L335-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterReviewX |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2434,14 +2434,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CenterReviewX` · L335–335
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L335-L335)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L335-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterReviewX.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2449,14 +2449,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CenterReviewX` · L335–335
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L335-L335)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:335–335](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L335-L335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterReviewX.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2470,14 +2470,14 @@ flowchart TD
 
 ### PropertyDeclaration `CenterStageY` · L336–336
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L336-L336)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L336-L336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterStageY |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2485,14 +2485,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CenterStageY` · L336–336
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L336-L336)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L336-L336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterStageY.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2500,14 +2500,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CenterStageY` · L336–336
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L336-L336)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:336–336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L336-L336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterStageY.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2521,14 +2521,14 @@ flowchart TD
 
 ### PropertyDeclaration `CenterErrorX` · L337–337
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L337-L337)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L337-L337)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterErrorX |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2536,14 +2536,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CenterErrorX` · L337–337
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L337-L337)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L337-L337)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterErrorX.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2551,14 +2551,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CenterErrorX` · L337–337
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L337-L337)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:337–337](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L337-L337)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterErrorX.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 
@@ -2572,14 +2572,14 @@ flowchart TD
 
 ### PropertyDeclaration `CenterErrorY` · L338–338
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L338-L338)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L338-L338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterErrorY |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2587,14 +2587,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CenterErrorY` · L338–338
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L338-L338)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L338-L338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterErrorY.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2602,14 +2602,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CenterErrorY` · L338–338
 
-[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L338-L338)
+[Drilling.Common/Correction/CDefaultOffsetCalibration.cs:338–338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CDefaultOffsetCalibration.cs#L338-L338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT.CenterErrorY.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Correction.ST_DEFAULT_OFFSET_HEAD_RESULT |
+| 소속 타입 | source:Drilling.Common/Correction/CDefaultOffsetCalibration.cs:21770:RecordDeclaration |
 
 입력 계약:
 

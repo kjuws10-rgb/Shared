@@ -1,0 +1,74 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/MASTER_INTEGRATION_QA.md
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: # 11.24.2 · master 통합 교차검증
+L000001 | # 11.24.2 · master 통합 교차검증 ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 | 기준 master `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`, 가져온 feature `fb869deb2e02b695c8fd39d57bbd01f80932e5c7`. 새 브랜치 `feature/manual-inspection-master-integration-20261124.2`만 게시하고 master에 병합하지 않는다. ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: ## 검증을 나눈 이유
+L000005 | ## 검증을 나눈 이유 ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 | `master..feature`의 전체 파일 차이를 덮어쓰면 master에서 추가된 운영 자료·MELSEC/Product 기능을 지울 수 있다. 공통 조상부터 각 이력의 변경을 따로 분류한 뒤 3-way로 통합했다. 독립 검토자는 Git blob과 작업 트리를 대조하고, Monitor의 변경 구간을 별도 방식으로 합쳐 최종 본문을 확인했다. ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: ## 교차검증
+L000009 | ## 교차검증 ⟦EOL⟧
+L000010 |  ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 | 1. **이식 범위:** master 고유 1,601파일·전체 Config/Data 2,051파일 보존, feature 239파일 전부 포함. 공유 변경은 Monitor와 csproj뿐이다. 실제 생산 소스는 29개다. ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 | 2. **호환성·실행 근거:** master의 Product 필드 확장·Stage Glass Data와 기존 Review/Manual 소비자 계약을 추적했다. Release DLL과 실제 Controller/Backend 보고서 SHA를 대조한다. Core와 WPF는 소스 링크 검사이며 실제 Assembly 검사와 구분한다. ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 | 3. **최종 자료:** 현재 소스/DLL·검사 결과·manifest·내부 링크·화면 그림·버전과 master 보존을 최종 독립 감사한다. 완료 여부와 수치는 [현재 manifest](../../docs/ManualInspection/validation.json)의 이번 `.2` 보고서를 따른다. ⟦EOL⟧
+L000014 |  ⟦EOL⟧
+// 해설 L15: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: ## 재실행한 검사
+L000015 | ## 재실행한 검사 ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 | | 검사 | 확인 범위 | ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 | | --- | --- | ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 | | `dotnet build Drilling.sln -c Release --no-restore` | 통합 생산 코드 전체 컴파일. 설비 실행은 없음 | ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 | | Core | 최초 상태·NG·대표 복사·Init·후보·중복·Undo/Redo·모델/Run/좌표·checkpoint | ⟦EOL⟧
+// 해설 L21: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000021 | | 실제 Controller Assembly | 측정·부분 실패·새 선택·STOP 정리·파일 복귀·저장/자동 갱신·상태 복사 | ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 | | 실제 Backend | 현재 레시피/CSV 연결·Native 최초 로딩·휴대 Offset 버전·Recipe 13/Monitor 15 표시 회귀 포함 | ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 | | Bridge/Writer | 좌표 변환·단위·설계/스캐너 축·저장·원복·동시 파일 잠금 | ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 | | 실제 Common 외부 결과 투영 | 다른 Review 결과 출처·모델/Run/회차·값 없음/실측 0·모호한 대상 | ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 | | WPF 13종 | native / integration-impact / sync-levels / coverage-compact / hardening / visual-usability / map-first / cell-overview / offset-init / measurement-workflow / bulk-history / representative / side-panels | ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 | | 통합 범위 검사 | master 보존과 `.1` 구현 보존을 분리, Monitor의 정확한 3-way 결과, 버전·탭 연결·Init·충돌·diff check | ⟦EOL⟧
+L000027 |  ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 | 최종 실행 결과는 Release 경고/오류 **0/0**, Core **221**, 실제 Controller **214**, 실제 Backend **111**, Bridge/Writer **35**, 실제 Common 외부 투영 **53**, WPF **843**, 통합 범위 **40** 전부 통과다. Backend에는 master 호환 신규 4개가 포함된다. `MasterCompatibilityCases.cs`는 실제 임시 Product 파일·정적 필드 변환·RunIdentity만 실행하고, CMelsec·장비 Manager 인스턴스를 만들지 않는다. Round2의 Backend **107** 보고서는 신규 4개 추가 전 시점의 근거로 별도 보존하며 Round3 및 현재 manifest는 최종 **111**을 따른다. ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000030 | 실행 예: ⟦EOL⟧
+L000031 |  ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 | ```powershell ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 | python tests/ManualInspection/verify_master_integration.py --report D:/A3Qa/11.24.2/scope-results.json ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 | dotnet run --project tests/ManualInspection/BackendReadHarness/BackendReadHarness.csproj -c Release -- --report D:/A3Qa/11.24.2/backend-read.json ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 | ``` ⟦EOL⟧
+L000036 |  ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 | Controller의 `UseActualAssemblies=true` 경로는 [기존 실행 설명](ControllerHarness/README.md)을 따른다. WPF는 [기존 설명](UiHarness/README.md)의 각 모드를 별도 실행한다. 생산 빌드는 직렬로 실행하고, 검사 도구에 공통 `BaseIntermediateOutputPath`를 전이 참조까지 넘겨 서로 다른 프로젝트의 `project.assets.json`을 공유시키지 않는다. ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: ## 주장하지 않는 범위
+L000039 | ## 주장하지 않는 범위 ⟦EOL⟧
+L000040 |  ⟦EOL⟧
+// 해설 L41: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000041 | 합성 측정 자료·임시 CSV와 일반 WPF Window만 사용한다. 설비 Root/Manager 생성·벤더 SDK 로드/실행·실제 통신/이동·AeroScript·레이저 및 실제 기판 가공은 하지 않았다. UI의 실설비 표기는 합성 fixture 모드이며 장비 접속 사진이 아니다. 물리 축 방향·인터락·실물 보정 결과는 현장 검수 항목이다. ⟦EOL⟧

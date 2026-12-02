@@ -1,0 +1,171 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/CoverageCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000003 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000004 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000005 | using Drilling.UI.Views; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Microsoft.VisualBasic.FileIO;
+L000006 | using Microsoft.VisualBasic.FileIO; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000010 |     private static async Task RunCoverageChecks() ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 비동기 완료를 기다립니다: await Check("existing_corrections_without_residual_are_not_displayed_as_current_measurements", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); True(c.Snapshot.Points.A / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("existing_corrections_without_residual_are_not_displayed_as_current_measurements", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); True(c.Snapshot.Poin…
+L000012 |         await Check("existing_corrections_without_residual_are_not_displayed_as_current_measurements", async () => ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000013 |         { ⟦EOL⟧
+// 해설 L14: 값을 대상에 대입합니다: var (f, c) = CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture()
+L000014 |             var (f, c) = CorrectionFixture(); ⟦EOL⟧
+// 해설 L15: 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000015 |             await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.All(p => !p.HasMeasurementHistory && !p.UsesAppliedMeasurement&&p.MeasurementXUm is null)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p => !p.HasMeasurementHistory && !p.UsesAppliedMeasurement&&p.MeasurementXUm is null)
+L000016 |             True(c.Snapshot.Points.All(p => !p.HasMeasurementHistory && !p.UsesAppliedMeasurement&&p.MeasurementXUm is null)); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points.All(p => p.WorkingJudge == "UNMEASURED" && p.WorkingXUm is null && p.OriginalXUm is null && p.MeasurementToken == "" && p.CanBeReference&&!p.CanCopyAsReference)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.All(p => p.WorkingJudge == "UNMEASURED" && p.WorkingXUm is null && p.OriginalXUm is null && p.MeasurementToken == "" && p.CanBeReference&&!p.CanCopyAsReference)
+L000017 |             True(c.Snapshot.Points.All(p => p.WorkingJudge == "UNMEASURED" && p.WorkingXUm is null ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000018 |                 && p.OriginalXUm is null && p.MeasurementToken == "" && p.CanBeReference&&!p.CanCopyAsReference)); ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.Points[0].BaseXUm,7)
+L000019 |             Near(c.Snapshot.Points[0].BaseXUm,7); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[1].MeasurementXUm is null && c.Snapshot.Points[1].AppliedLevel == 0 && f.Saves == 0 && f.Executed.Count == 0)
+L000020 |             True(c.Snapshot.Points[1].MeasurementXUm is null && c.Snapshot.Points[1].AppliedLevel == 0 ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000021 |                 && f.Saves == 0 && f.Executed.Count == 0); ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000022 |         }); ⟦EOL⟧
+// 해설 L23: 비동기 완료를 기다립니다: await Check("displayed_history_cannot_reapply_its_stored_offset_as_new_raw", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); await Throws(() => Do(c, EN_MANUAL_INSPECT / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("displayed_history_cannot_reapply_its_stored_offset_as_new_raw", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); await Throws(() => Do(c, EN_MANUAL_INS…
+L000023 |         await Check("displayed_history_cannot_reapply_its_stored_offset_as_new_raw", async () => ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: var (f, c) = CorrectionFixture() / 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000025 |             var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L26: 비동기 완료를 기다립니다: await Throws(() => Do(c, EN_MANUAL_INSPECTION_UI_ACTION.Calculate, ["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(() => Do(c, EN_MANUAL_INSPECTION_UI_ACTION.Calculate, ["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.Calculate, ["P1"])
+L000026 |             await Throws(() => Do(c, EN_MANUAL_INSPECTION_UI_ACTION.Calculate, ["P1"])); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves == 0 && c.Snapshot.Points[0].BaseXUm == 7 && !c.Snapshot.CanApply)
+L000027 |             True(f.Saves == 0 && c.Snapshot.Points[0].BaseXUm == 7 && !c.Snapshot.CanApply); ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000028 |         }); ⟦EOL⟧
+// 해설 L29: 비동기 완료를 기다립니다: await Check("fresh_direct_measurement_overrides_display_fallback_only", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.Move / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("fresh_direct_measurement_overrides_display_fallback_only", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.…
+L000029 |         await Check("fresh_direct_measurement_overrides_display_fallback_only", async () => ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: var (f, c) = CorrectionFixture() / 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000031 |             var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L32: 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure, ["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure, ["P1"])
+L000032 |             await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure, ["P1"]); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p => p.Key == "P1") / 지역 변수를 선언합니다: var p = c.Snapshot.Points.Single(p => p.Key == "P1"); / 변수의 초기값을 지정합니다: p = c.Snapshot.Points.Single(p => p.Key == "P1")
+L000033 |             var p = c.Snapshot.Points.Single(p => p.Key == "P1"); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(p.HasWorkingMeasurement && !p.UsesAppliedMeasurement && p.CanBeReference && p.Source == "MEASURED")
+L000034 |             True(p.HasWorkingMeasurement && !p.UsesAppliedMeasurement && p.CanBeReference && p.Source == "MEASURED"); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(p.MeasurementXUm!.Value, f.NewX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(p.BaseXUm, 7)
+L000035 |             Near(p.MeasurementXUm!.Value, f.NewX); Near(p.BaseXUm, 7); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(p.OriginalXUm == f.NewX && p.MeasurementToken.Length > 0 && f.Saves == 0)
+L000036 |             True(p.OriginalXUm == f.NewX && p.MeasurementToken.Length > 0 && f.Saves == 0); ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000037 |         }); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Check("coverage_export_keeps_original_raw_columns_and_adds_display_basis", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var path = Path.Combine(f.StateDirecto / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("coverage_export_keeps_original_raw_columns_and_adds_display_basis", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); var path = Path.Combine(f.StateDir…
+L000038 |         await Check("coverage_export_keeps_original_raw_columns_and_adds_display_basis", async () => ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 값을 대상에 대입합니다: var (f, c) = CorrectionFixture() / 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000040 |             var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: c.ChooseFile = (_, _) => path / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory, "coverage-export.csv") / 지역 변수를 선언합니다: var path = Path.Combine(f.StateDirectory, "coverage-export.csv"); / 변수의 초기값을 지정합니다: path = Path.Combine(f.StateDirectory, "coverage-export.csv")
+L000041 |             var path = Path.Combine(f.StateDirectory, "coverage-export.csv"); c.ChooseFile = (_, _) => path; ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.ExportCsv) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.ExportCsv)
+L000042 |             await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.ExportCsv); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: TextFieldType = FieldType.Delimited / 값을 대상에 대입합니다: HasFieldsEnclosedInQuotes = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextFieldParser(path) { TextFieldType = FieldType.Delimited, HasFieldsEnclosedInQuotes = true } / 정리할 자원을 선언합니다: using var parser = new TextFieldParser(path) { TextFieldType = FieldType.Delimited, HasFieldsEnclosedInQuotes = true }; / 변수의 초기값을 지정합니다: parser = new TextFieldParser(path) { TextFieldType = FieldType.Delimited, HasFieldsEnclosedInQuotes = true }
+L000043 |             using var parser = new TextFieldParser(path) { TextFieldType = FieldType.Delimited, HasFieldsEnclosedInQuotes = true }; ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: parser.SetDelimiters(",") / 함수·델리게이트 또는 객체 생성자를 호출합니다: parser.ReadFields() / 지역 변수를 선언합니다: var header = parser.ReadFields()!; / 지역 변수를 선언합니다: var values = parser.ReadFields()!; / 변수의 초기값을 지정합니다: header = parser.ReadFields()! / 변수의 초기값을 지정합니다: values = parser.ReadFields()!
+L000044 |             parser.SetDelimiters(","); var header = parser.ReadFields()!; var values = parser.ReadFields()!; ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: header.Select((name, index) => (name, value: values[index])).ToDictionary(p => p.name, p => p.value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: header.Select((name, index) => (name, value: values[index])) / 지역 변수를 선언합니다: var row = header.Select((name, index) => (name, value: values[index])).ToDictionary(p => p.name, p => p.value); / 변수의 초기값을 지정합니다: row = header.Select((name, index) => (name, value: values[index])).ToDictionary(p => p.name, p => p.value)
+L000045 |             var row = header.Select((name, index) => (name, value: values[index])).ToDictionary(p => p.name, p => p.value); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.ContainsKey("MEASUREMENT_HISTORY") && row.ContainsKey("MEASUREMENT_BASIS") && row.ContainsKey("DISPLAY_DX_DESIGN_UM") && row.ContainsKey("DISPLAY_DY_DESIGN_UM") && row.ContainsKey("MEASUREMENT_LEVEL")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ContainsKey("MEASUREMENT_HISTORY") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ContainsKey("MEASUREMENT_BASIS")
+L000046 |             True(row.ContainsKey("MEASUREMENT_HISTORY") && row.ContainsKey("MEASUREMENT_BASIS") ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ContainsKey("DISPLAY_DX_DESIGN_UM") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ContainsKey("DISPLAY_DY_DESIGN_UM") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ContainsKey("MEASUREMENT_LEVEL")
+L000047 |                 && row.ContainsKey("DISPLAY_DX_DESIGN_UM") && row.ContainsKey("DISPLAY_DY_DESIGN_UM") && row.ContainsKey("MEASUREMENT_LEVEL")); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row["WORK_JUDGE"] == "UNMEASURED" && row["WORK_DX_DESIGN_UM"] == "" && row["ORIGINAL_DX_DESIGN_UM"] == "" && row["ORIGINAL_RAW"] == "")
+L000048 |             True(row["WORK_JUDGE"] == "UNMEASURED" && row["WORK_DX_DESIGN_UM"] == "" ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000049 |                 && row["ORIGINAL_DX_DESIGN_UM"] == "" && row["ORIGINAL_RAW"] == ""); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row["DISPLAY_DX_DESIGN_UM"]=="")
+L000050 |             True(row["DISPLAY_DX_DESIGN_UM"]==""); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(double.Parse(row["BASE_X_DESIGN_UM"], CultureInfo.InvariantCulture), 7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(row["BASE_X_DESIGN_UM"], CultureInfo.InvariantCulture)
+L000051 |             Near(double.Parse(row["BASE_X_DESIGN_UM"], CultureInfo.InvariantCulture), 7); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row["MEASUREMENT_BASIS"].Contains("유효 편차 없음") && row["MEASUREMENT_LEVEL"]=="" && f.Saves == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row["MEASUREMENT_BASIS"].Contains("유효 편차 없음")
+L000052 |             True(row["MEASUREMENT_BASIS"].Contains("유효 편차 없음") && row["MEASUREMENT_LEVEL"]=="" && f.Saves == 0); ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000053 |         }); ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await Check("point_history_explains_correction_coverage_and_keeps_null_original", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); string detail = ""; c.ShowDetails = ( / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("point_history_explains_correction_coverage_and_keeps_null_original", async () => { var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); string detail = ""; c.ShowDetails…
+L000054 |         await Check("point_history_explains_correction_coverage_and_keeps_null_original", async () => ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000055 |         { ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: var (f, c) = CorrectionFixture() / 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000056 |             var (f, c) = CorrectionFixture(); await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: c.ShowDetails = (_, text) => detail = text / 값을 대상에 대입합니다: detail = text / 지역 변수를 선언합니다: string detail = ""; / 변수의 초기값을 지정합니다: detail = ""
+L000057 |             string detail = ""; c.ShowDetails = (_, text) => detail = text; ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, ["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, ["P1"])
+L000058 |             await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.ShowPoint, ["P1"]); ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(detail.Contains("Level 없음") && detail.Contains("유효 편차 없음")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: detail.Contains("Level 없음") / 함수·델리게이트 또는 객체 생성자를 호출합니다: detail.Contains("유효 편차 없음")
+L000059 |             True(detail.Contains("Level 없음") && detail.Contains("유효 편차 없음")); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[0].OriginalXUm is null && c.Snapshot.Points[0].WorkingXUm is null && f.Saves == 0 && f.Executed.Count == 0)
+L000060 |             True(c.Snapshot.Points[0].OriginalXUm is null && c.Snapshot.Points[0].WorkingXUm is null && f.Saves == 0 && f.Executed.Count == 0); ⟦EOL⟧
+// 해설 L61: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000061 |         }); ⟦EOL⟧
+// 해설 L62: 비동기 완료를 기다립니다: await Check("masked_stored_offset_is_excluded_from_measured_coverage", async () => { var (f, c) = CorrectionFixture(); f.Source = f.Source with { Points = f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p).ToA / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("masked_stored_offset_is_excluded_from_measured_coverage", async () => { var (f, c) = CorrectionFixture(); f.Source = f.Source with { Points = f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p)…
+L000062 |         await Check("masked_stored_offset_is_excluded_from_measured_coverage", async () => ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000063 |         { ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: var (f, c) = CorrectionFixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CorrectionFixture()
+L000064 |             var (f, c) = CorrectionFixture(); ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: f.Source = f.Source with { Points = f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p).ToArray() } / 값을 대상에 대입합니다: Points = f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p).ToArray() / 값을 대상에 대입합니다: Masked = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p) / 조건에 따라 결과식을 선택합니다: i == 0 ? p with { Masked = true } :
+L000065 |             f.Source = f.Source with { Points = f.Source.Points.Select((p, i) => i == 0 ? p with { Masked = true } : p).ToArray() }; ⟦EOL⟧
+// 해설 L66: 비동기 완료를 기다립니다: await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000066 |             await Do(c, EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); ⟦EOL⟧
+// 해설 L67: 지역 변수를 선언합니다: var p = c.Snapshot.Points[0]; / 변수의 초기값을 지정합니다: p = c.Snapshot.Points[0]
+L000067 |             var p = c.Snapshot.Points[0]; ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(p.HasAppliedOffset && !p.HasMeasurementHistory && !p.UsesAppliedMeasurement && p.MeasurementXUm is null && p.AppliedLevel is null)
+L000068 |             True(p.HasAppliedOffset && !p.HasMeasurementHistory && !p.UsesAppliedMeasurement && p.MeasurementXUm is null && p.AppliedLevel is null); ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunCoverageChecks()
+L000069 |         }); ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다 · 소속 RunCoverageChecks.
+L000070 |     } ⟦EOL⟧
+L000071 |  ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · (Program.FakeBackend, Drilling.UI.Menu.Menus.CManualInspectionController) Program.CorrectionFixture()
+L000072 |     private static (FakeBackend, CManualInspectionController) CorrectionFixture() ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 CorrectionFixture.
+L000073 |     { ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: var (f, c) = Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()
+L000074 |         var (f, c) = Fixture(); ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: f.Source = f.Source with { Points = f.Source.Points.Select(p => p with { Judge = "UNMEASURED", Source = "KEPT", ErrorXUm = null, ErrorYUm = null, OriginalMeasurement = null, MeasurementVersion = 0 }).ToArray(), Values = new Dictio
+L000075 |         f.Source = f.Source with ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 CorrectionFixture.
+L000076 |         { ⟦EOL⟧
+// 해설 L77: 값을 대상에 대입합니다: Points = f.Source.Points.Select(p => p with { Judge = "UNMEASURED", Source = "KEPT", ErrorXUm = null, ErrorYUm = null, OriginalMeasurement = null, MeasurementVersion = 0 }).ToArray() / 값을 대상에 대입합니다: Judge = "UNMEASURED" / 값을 대상에 대입합니다: Source = "KEPT" / 값을 대상에 대입합니다: ErrorXUm = null / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p => p with { Judge = "UNMEASURED", Source = "KEPT", ErrorXUm = null, ErrorYUm = null, OriginalMeasurement = null, MeasurementVersion = 0 }).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.P
+L000077 |             Points = f.Source.Points.Select(p => p with { Judge = "UNMEASURED", Source = "KEPT", ErrorXUm = null, ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: ErrorYUm = null / 값을 대상에 대입합니다: OriginalMeasurement = null / 값을 대상에 대입합니다: MeasurementVersion = 0
+L000078 |                 ErrorYUm = null, OriginalMeasurement = null, MeasurementVersion = 0 }).ToArray(), ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: Values = new Dictionary<string, ST_MANUAL_OFFSET> { ["P1"] = new(7, -2), ["P2"] = new(0, 0), ["P3"] = new(12, 0) } / 값을 대상에 대입합니다: ["P1"] = new(7, -2) / 값을 대상에 대입합니다: ["P2"] = new(0, 0) / 값을 대상에 대입합니다: ["P3"] = new(12, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, ST_MANUAL_OFFSET> { ["P1"] = new(7, -2), ["P2"] = new(0, 0), ["P3"] = new(12, 0) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(7, -2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(12, 0)
+L000079 |             Values = new Dictionary<string, ST_MANUAL_OFFSET> { ["P1"] = new(7, -2), ["P2"] = new(0, 0), ["P3"] = new(12, 0) }, ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: AppliedOffsetKeys = new HashSet<string>(["P1", "P2", "P3"], StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(["P1", "P2", "P3"], StringComparer.Ordinal)
+L000080 |             AppliedOffsetKeys = new HashSet<string>(["P1", "P2", "P3"], StringComparer.Ordinal) ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 CorrectionFixture.
+L000081 |         }; ⟦EOL⟧
+// 해설 L82: 호출자에게 값 또는 제어를 반환합니다: return (f, c);
+L000082 |         return (f, c); ⟦EOL⟧
+// 해설 L83: 구문 블록 경계입니다 · 소속 CorrectionFixture.
+L000083 |     } ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다.
+L000084 | } ⟦EOL⟧

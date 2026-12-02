@@ -1,0 +1,372 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json.Serialization;
+L000004 | using System.Text.Json.Serialization; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.RegularExpressions;
+L000005 | using System.Text.RegularExpressions; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review.ManualInspection;
+L000007 | namespace Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 | /// <summary> ⟦EOL⟧
+// 해설 L10: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000010 | /// Portable absolute Review-offset map. Previous version files are audit history, not increments to ⟦EOL⟧
+// 해설 L11: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000011 | /// sum again. Protected settings and final scanner coordinates are reference snapshots only; opening ⟦EOL⟧
+// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000012 | /// this document never writes those settings and never executes the exported scanner commands. ⟦EOL⟧
+// 해설 L13: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000013 | /// All types in this file are pure data and do not reference equipment, UI or vendor assemblies. ⟦EOL⟧
+// 해설 L14: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000014 | /// </summary> ⟦EOL⟧
+// 해설 L15: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OFFSET_BUNDLE
+L000015 | public sealed record ST_MANUAL_OFFSET_BUNDLE ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다.
+L000016 | { ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.SchemaVersion
+L000017 |     public string SchemaVersion { get; init; } = ""; ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProgramVersion
+L000018 |     public string ProgramVersion { get; init; } = ""; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RecipeId
+L000019 |     public string RecipeId { get; init; } = ""; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.CoordinateSignature
+L000020 |     public string CoordinateSignature { get; init; } = ""; ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetFileName
+L000021 |     public string ActiveOffsetFileName { get; init; } = ""; ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ActiveOffsetContentSha256
+L000022 |     public string ActiveOffsetContentSha256 { get; init; } = ""; ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ExportedAt
+L000023 |     public DateTimeOffset ExportedAt { get; init; } ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.IsDraft
+L000024 |     public bool IsDraft { get; init; } ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.InitializeAllReviewRows
+L000025 |     public bool InitializeAllReviewRows { get; init; } ⟦EOL⟧
+// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewCoordinateSpace
+L000026 |     public string ReviewCoordinateSpace { get; init; } = ""; ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewUnit
+L000027 |     public string ReviewUnit { get; init; } = ""; ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateSpace
+L000028 |     public string FinalCoordinateSpace { get; init; } = ""; ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinateUnit
+L000029 |     public string FinalCoordinateUnit { get; init; } = ""; ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ProtectedSnapshotPolicy
+L000030 |     public string ProtectedSnapshotPolicy { get; init; } = ""; ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_POINT> Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.Points
+L000031 |     public IReadOnlyList<ST_MANUAL_OFFSET_BUNDLE_POINT> Points { get; init; } = []; ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW> Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.ReviewRows
+L000032 |     public IReadOnlyList<ST_MANUAL_OFFSET_BUNDLE_ROW> ReviewRows { get; init; } = []; ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW> Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.RetainedHistoricalRows
+L000033 |     public IReadOnlyList<ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW> RetainedHistoricalRows { get; init; } = []; ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,string>()
+L000034 |     public IReadOnlyDictionary<string,string> ProtectedParameters { get; init; } = new Dictionary<string,string>(); ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_SHOT> Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE.FinalCoordinates
+L000035 |     public IReadOnlyList<ST_MANUAL_OFFSET_BUNDLE_SHOT> FinalCoordinates { get; init; } = []; ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다.
+L000036 | } ⟦EOL⟧
+L000037 |  ⟦EOL⟧
+// 해설 L38: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OFFSET_BUNDLE_POINT(string Key, int CellNo, int HeadNo, int ShotNo,
+L000038 | public sealed record ST_MANUAL_OFFSET_BUNDLE_POINT(string Key, int CellNo, int HeadNo, int ShotNo, ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |     int BeamNo, double XMm, double YMm, bool Masked, string ShotId); ⟦EOL⟧
+L000040 |  ⟦EOL⟧
+// 해설 L41: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000041 | /// <summary>One absolute, unscaled DESIGN-mm final Review value for a Cell/Shot shared by its Beams.</summary> ⟦EOL⟧
+// 해설 L42: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OFFSET_BUNDLE_ROW(int CellNo, string ShotId, double XMm, double YMm)
+L000042 | public sealed record ST_MANUAL_OFFSET_BUNDLE_ROW(int CellNo, string ShotId, double XMm, double YMm) ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다.
+L000043 | { ⟦EOL⟧
+// 해설 L44: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000044 |     /// <summary>True only for an explicit measurement-offset reset; a measured zero remains false.</summary> ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.IsMeasurementOffsetInitialized
+L000045 |     public bool IsMeasurementOffsetInitialized { get; init; } ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_ROW.MeasurementInitializedAt
+L000046 |     public DateTimeOffset? MeasurementInitializedAt { get; init; } ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다.
+L000047 | } ⟦EOL⟧
+L000048 |  ⟦EOL⟧
+// 해설 L49: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000049 | /// <summary>Rows outside the current Recipe/point geometry are retained only as audit, never imported.</summary> ⟦EOL⟧
+// 해설 L50: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW(int CellNo, string ShotId, double XMm,
+L000050 | public sealed record ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW(int CellNo, string ShotId, double XMm, ⟦EOL⟧
+// 해설 L51: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000051 |     double YMm, bool IsDesignCoordinate) ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다.
+L000052 | { ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.IsMeasurementOffsetInitialized
+L000053 |     public bool IsMeasurementOffsetInitialized { get; init; } ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE_HISTORY_ROW.MeasurementInitializedAt
+L000054 |     public DateTimeOffset? MeasurementInitializedAt { get; init; } ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다.
+L000055 | } ⟦EOL⟧
+L000056 |  ⟦EOL⟧
+// 해설 L57: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000057 | /// <summary> ⟦EOL⟧
+// 해설 L58: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000058 | /// Exact current pure-planner output. The aggregate offset and GX/GY are SCANNER mm, with MOF stage ⟦EOL⟧
+// 해설 L59: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000059 | /// following included in GX/GY. EncoderWaitPosition is encoder counts, not mm. Default/First raw ⟦EOL⟧
+// 해설 L60: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000060 | /// values below retain their original Recipe basis and must not be naively added to SCANNER values. ⟦EOL⟧
+// 해설 L61: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000061 | /// </summary> ⟦EOL⟧
+// 해설 L62: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OFFSET_BUNDLE_SHOT(int CellNo, int HeadNo, int ShotNo,
+L000062 | public sealed record ST_MANUAL_OFFSET_BUNDLE_SHOT(int CellNo, int HeadNo, int ShotNo, ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |     double DesignXmm, double DesignYmm, double ScannerGxMm, double ScannerGyMm, ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |     double StageXmm, double StageYmm, double RecipeScannerOffsetXmm, double RecipeScannerOffsetYmm, ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |     double DefaultRecipeOffsetXmm, double DefaultRecipeOffsetYmm, ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |     double FirstBeamRecipeOffsetXmm, double FirstBeamRecipeOffsetYmm, ⟦EOL⟧
+// 해설 L67: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000067 |     double DistortionDesignOffsetXmm, double DistortionDesignOffsetYmm, ⟦EOL⟧
+// 해설 L68: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000068 |     double DistortionScannerOffsetXmm, double DistortionScannerOffsetYmm, ⟦EOL⟧
+// 해설 L69: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000069 |     double ReviewScannerOffsetXmm, double ReviewScannerOffsetYmm, ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |     double ShiftDesignOffsetXmm, double ShiftDesignOffsetYmm, ⟦EOL⟧
+// 해설 L71: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000071 |     double ShiftScannerOffsetXmm, double ShiftScannerOffsetYmm, ⟦EOL⟧
+// 해설 L72: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000072 |     double CombinedScannerOffsetXmm, double CombinedScannerOffsetYmm, double EncoderWaitPosition); ⟦EOL⟧
+L000073 |  ⟦EOL⟧
+// 해설 L74: 타입의 구조/상속 선언입니다: public static class CManualInspectionOffsetBundle
+L000074 | public static class CManualInspectionOffsetBundle ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다.
+L000075 | { ⟦EOL⟧
+// 해설 L76: 변수의 초기값을 지정합니다: Schema = "a3-manual-inspection-offsets/2"
+L000076 |     public const string Schema = "a3-manual-inspection-offsets/2"; ⟦EOL⟧
+// 해설 L77: 변수의 초기값을 지정합니다: LegacySchema = "a3-manual-inspection-offsets/1"
+L000077 |     public const string LegacySchema = "a3-manual-inspection-offsets/1"; ⟦EOL⟧
+// 해설 L78: 변수의 초기값을 지정합니다: ProgramVersion = "11.26.0"
+L000078 |     public const string ProgramVersion = "11.26.0"; ⟦EOL⟧
+// 해설 L79: 변수의 초기값을 지정합니다: ReferenceOnly = "REFERENCE_ONLY_NEVER_APPLY_PROTECTED_SETTINGS"
+L000079 |     public const string ReferenceOnly = "REFERENCE_ONLY_NEVER_APPLY_PROTECTED_SETTINGS"; ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { PropertyNamingPolicy = JsonNamingPolicy.CamelCase, WriteIndented = true, UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow } / 변수의 초기값을 지정합니다: JsonOptions = new() { PropertyNamingPolicy = JsonNamingPolicy.CamelCase, WriteIndented = true, UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow }
+L000080 |     private static readonly JsonSerializerOptions JsonOptions = new() ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 JsonOptions.
+L000081 |     { ⟦EOL⟧
+// 해설 L82: 값을 대상에 대입합니다: PropertyNamingPolicy = JsonNamingPolicy.CamelCase / 값을 대상에 대입합니다: WriteIndented = true
+L000082 |         PropertyNamingPolicy = JsonNamingPolicy.CamelCase, WriteIndented = true, ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow
+L000083 |         UnmappedMemberHandling = JsonUnmappedMemberHandling.Disallow ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 JsonOptions.
+L000084 |     }; ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.OrdinalIgnoreCase) { "HeadGapX", "HeadGapY", "REVIEW_TO_HEAD1_GAP_Y", "SCAN_ENCODER_SCALE", "STAGE_SCAN_DIRECTION_Y", "ESC_EDGE_TO_GLASS_EDGE", "ESC_EDGE_TO_GLASS_EDGE_X", "GLASS_CENTER_TO_SCANNER_CENT… / 변수의 초기값을 지정합니다: ProtectedGlobalKeys = new(StringComparer.OrdinalIgnoreCase) { "HeadGapX", "HeadGapY", "REVIEW_TO_HEAD1_GAP_Y", "SCAN_ENCODER_SCALE", "STAGE_SCAN_DIRECTION_Y", "ESC_EDGE_TO_GLASS_EDGE", "ESC_EDGE_TO_GLASS_EDGE_X", "GLASS_CENTER_TO_
+L000085 |     private static readonly HashSet<string> ProtectedGlobalKeys = new(StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 ProtectedGlobalKeys.
+L000086 |     { ⟦EOL⟧
+// 해설 L87: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys
+L000087 |         "HeadGapX", "HeadGapY", "REVIEW_TO_HEAD1_GAP_Y", "SCAN_ENCODER_SCALE", "STAGE_SCAN_DIRECTION_Y", ⟦EOL⟧
+// 해설 L88: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys
+L000088 |         "ESC_EDGE_TO_GLASS_EDGE", "ESC_EDGE_TO_GLASS_EDGE_X", "GLASS_CENTER_TO_SCANNER_CENTER", "GLASS_CENTER_TO_SCANNER_CENTER_X", ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys
+L000089 |         "REVIEW_CAMERA_ALIGN_KEY_POS_X", "REVIEW_CAMERA_ALIGN_KEY_POS_Y", ⟦EOL⟧
+// 해설 L90: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys
+L000090 |         "ALIGN_KEY_MARGIN_X", "ALIGN_KEY_MARGIN_Y", "AK_MARGIN_X", "AK_MARGIN_Y", ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.HashSet<string> Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.ProtectedGlobalKeys
+L000091 |         "ALIGN_OFFSET_SCALE", "REVIEW_OFFSET_SCALE" ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 ProtectedGlobalKeys.
+L000092 |     }; ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.IsProtectedParameter(string)
+L000093 |     public static bool IsProtectedParameter(string key) ⟦EOL⟧
+// 해설 L94: 구문 블록 경계입니다 · 소속 IsProtectedParameter.
+L000094 |     { ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: key.Contains("PASSWORD",StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: key.Contains("SECRET",StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (key.Contains("PASSWORD",StringComparison.OrdinalIgnoreCase) || key.Contains("SECRET",StringComparison.OrdinalIgnoreCase) || key.Contains("TOKEN",StringComparison.OrdinalIgnoreCase))
+L000095 |         if(key.Contains("PASSWORD",StringComparison.OrdinalIgnoreCase) || key.Contains("SECRET",StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: key.Contains("TOKEN",StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return false;
+L000096 |             || key.Contains("TOKEN",StringComparison.OrdinalIgnoreCase)) return false; ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: ProtectedGlobalKeys.Contains(key) / 호출자에게 값 또는 제어를 반환합니다: return ProtectedGlobalKeys.Contains(key) || Regex.IsMatch(key, @"^H0[1-8]_(DEFAULT_OFFSET_[XY]|FIRST_BEAM_OFFSET_[XY]|AK_POSITION_[XY]|ENCODER_SCALE|SCANNER_(XY_FLIP|X_FLIP|Y_FLIP))$",RegexOptions.IgnoreCase|RegexOptions.CultureIn
+L000097 |         return ProtectedGlobalKeys.Contains(key) ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: Regex.IsMatch(key, @"^H0[1-8]_(DEFAULT_OFFSET_[XY]|FIRST_BEAM_OFFSET_[XY]|AK_POSITION_[XY]|ENCODER_SCALE|SCANNER_(XY_FLIP|X_FLIP|Y_FLIP))$",RegexOptions.IgnoreCase|RegexOptions.CultureInvariant)
+L000098 |             || Regex.IsMatch(key, @"^H0[1-8]_(DEFAULT_OFFSET_[XY]|FIRST_BEAM_OFFSET_[XY]|AK_POSITION_[XY]|ENCODER_SCALE|SCANNER_(XY_FLIP|X_FLIP|Y_FLIP))$",RegexOptions.IgnoreCase|RegexOptions.CultureInvariant) ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: Regex.IsMatch(key, @"^CELL[1-9][0-9]*_.+_(ALIGN|RECIPE)_OFFSET_[XY]$",RegexOptions.IgnoreCase|RegexOptions.CultureInvariant)
+L000099 |             || Regex.IsMatch(key, @"^CELL[1-9][0-9]*_.+_(ALIGN|RECIPE)_OFFSET_[XY]$",RegexOptions.IgnoreCase|RegexOptions.CultureInvariant); ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 IsProtectedParameter.
+L000100 |     } ⟦EOL⟧
+L000101 |  ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Serialize(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000102 |     public static string Serialize(ST_MANUAL_OFFSET_BUNDLE value) ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다 · 소속 Serialize.
+L000103 |     { ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value)
+L000104 |         Validate(value); ⟦EOL⟧
+// 해설 L105: 값을 대상에 대입합니다: SchemaVersion = Schema / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(value with { SchemaVersion = Schema },JsonOptions) / 호출자에게 값 또는 제어를 반환합니다: return JsonSerializer.Serialize(value with { SchemaVersion = Schema },JsonOptions)+"\n";
+L000105 |         return JsonSerializer.Serialize(value with { SchemaVersion = Schema },JsonOptions)+"\n"; ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 Serialize.
+L000106 |     } ⟦EOL⟧
+L000107 |  ⟦EOL⟧
+// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Deserialize(string)
+L000108 |     public static ST_MANUAL_OFFSET_BUNDLE Deserialize(string json) ⟦EOL⟧
+// 해설 L109: 구문 블록 경계입니다 · 소속 Deserialize.
+L000109 |     { ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonDocument.Parse(json) / 정리할 자원을 선언합니다: using var parsed = JsonDocument.Parse(json); / 변수의 초기값을 지정합니다: parsed = JsonDocument.Parse(json)
+L000110 |         using var parsed = JsonDocument.Parse(json); ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckUniqueProperties(parsed.RootElement)
+L000111 |         CheckUniqueProperties(parsed.RootElement); ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: parsed.RootElement.Deserialize<ST_MANUAL_OFFSET_BUNDLE>(JsonOptions) / 지역 변수를 선언합니다: var value = parsed.RootElement.Deserialize<ST_MANUAL_OFFSET_BUNDLE>(JsonOptions) ?? throw new InvalidDataException("통합 Offset 파일이 비어 있습니다."); / 변수의 초기값을 지정합니다: value = parsed.RootElement.Deserialize<ST_MANUAL_OFFSET_BUNDLE>(JsonOptions) ?? throw new InvalidDataException("통합 Offset 파일이 비어 있습니다.")
+L000112 |         var value = parsed.RootElement.Deserialize<ST_MANUAL_OFFSET_BUNDLE>(JsonOptions) ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Offset 파일이 비어 있습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Offset 파일이 비어 있습니다.")
+L000113 |             ?? throw new InvalidDataException("통합 Offset 파일이 비어 있습니다."); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: Validate(value)
+L000114 |         Validate(value); ⟦EOL⟧
+// 해설 L115: 호출자에게 값 또는 제어를 반환합니다: return value;
+L000115 |         return value; ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 Deserialize.
+L000116 |     } ⟦EOL⟧
+L000117 |  ⟦EOL⟧
+// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000118 |     public static void Validate(ST_MANUAL_OFFSET_BUNDLE value) ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다 · 소속 Validate.
+L000119 |     { ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(value)
+L000120 |         ArgumentNullException.ThrowIfNull(value); ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value.RecipeId) / 조건에 따라 분기합니다: if (value.SchemaVersion is not (Schema or LegacySchema) || string.IsNullOrWhiteSpace(value.RecipeId) || string.IsNullOrWhiteSpace(value.CoordinateSignature) || string.IsNullOrWhiteSpace(value.ProgramVersion) || value.Exporte…)
+L000121 |         if(value.SchemaVersion is not (Schema or LegacySchema) || string.IsNullOrWhiteSpace(value.RecipeId) ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value.CoordinateSignature) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value.ProgramVersion)
+L000122 |             || string.IsNullOrWhiteSpace(value.CoordinateSignature) || string.IsNullOrWhiteSpace(value.ProgramVersion) ⟦EOL⟧
+// 해설 L123: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000123 |             || value.ExportedAt==default || value.ReviewCoordinateSpace!="DESIGN" || value.ReviewUnit!="mm" ⟦EOL⟧
+// 해설 L124: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000124 |             || value.FinalCoordinateSpace!="SCANNER" || value.FinalCoordinateUnit!="mm" ⟦EOL⟧
+// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000125 |             || value.ProtectedSnapshotPolicy!=ReferenceOnly) ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Offset 형식·Recipe·좌표계·단위·보호 설정 정책을 확인하세요.") / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Offset 형식·Recipe·좌표계·단위·보호 설정 정책을 확인하세요.");
+L000126 |             throw new InvalidDataException("통합 Offset 형식·Recipe·좌표계·단위·보호 설정 정책을 확인하세요."); ⟦EOL⟧
+// 해설 L127: 조건에 따라 분기합니다: if (value.Points is null || value.ReviewRows is null || value.RetainedHistoricalRows is null || value.ProtectedParameters is null || value.FinalCoordinates is null)
+L000127 |         if(value.Points is null || value.ReviewRows is null || value.RetainedHistoricalRows is null ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000128 |             || value.ProtectedParameters is null || value.FinalCoordinates is null) ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Offset의 필수 목록이 없습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Offset의 필수 목록이 없습니다.");
+L000129 |             throw new InvalidDataException("통합 Offset의 필수 목록이 없습니다."); ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal) / 지역 변수를 선언합니다: var pointKeys = new HashSet<string>(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: pointKeys = new HashSet<string>(StringComparer.Ordinal)
+L000130 |         var pointKeys = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal) / 지역 변수를 선언합니다: var rowKeys = new HashSet<string>(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: rowKeys = new HashSet<string>(StringComparer.Ordinal)
+L000131 |         var rowKeys = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L132: 컬렉션 요소를 순회합니다: foreach (var row in value.ReviewRows)
+L000132 |         foreach(var row in value.ReviewRows) ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidShot(row.ShotId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(row.XMm,row.YMm) / 조건에 따라 분기합니다: if (row is null || row.CellNo<=0 || !ValidShot(row.ShotId) || !Finite(row.XMm,row.YMm) || row.IsMeasurementOffsetInitialized && (row.XMm!=0 || row.YMm!=0 || value.SchemaVersion==LegacySchema) || !row.IsMeasurementOffsetIniti…)
+L000133 |             if(row is null || row.CellNo<=0 || !ValidShot(row.ShotId) || !Finite(row.XMm,row.YMm) ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000134 |                 || row.IsMeasurementOffsetInitialized && (row.XMm!=0 || row.YMm!=0 || value.SchemaVersion==LegacySchema) ⟦EOL⟧
+// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000135 |                 || !row.IsMeasurementOffsetInitialized && row.MeasurementInitializedAt.HasValue ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: rowKeys.Add(RowKey(row.CellNo,row.ShotId)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(row.CellNo,row.ShotId)
+L000136 |                 || !rowKeys.Add(RowKey(row.CellNo,row.ShotId))) ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Review Offset에 잘못된 값 또는 중복 Cell/Shot이 있습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Review Offset에 잘못된 값 또는 중복 Cell/Shot이 있습니다.");
+L000137 |                 throw new InvalidDataException("통합 Review Offset에 잘못된 값 또는 중복 Cell/Shot이 있습니다."); ⟦EOL⟧
+// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal) / 지역 변수를 선언합니다: var usedRows = new HashSet<string>(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: usedRows = new HashSet<string>(StringComparer.Ordinal)
+L000138 |         var usedRows = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L139: 컬렉션 요소를 순회합니다: foreach (var p in value.Points)
+L000139 |         foreach(var p in value.Points) ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 Validate.
+L000140 |         { ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: pointKeys.Add(p.Key) / 조건에 따라 분기합니다: if (p is null || string.IsNullOrWhiteSpace(p.Key) || !pointKeys.Add(p.Key) || p.CellNo<=0 || p.HeadNo is <0 or >8 || p.ShotNo<=0 || p.BeamNo<=0 || !Finite(p.XMm,p.YMm) || !ValidShot(p.ShotId) || !rowKeys.Contains(RowKey(p.Ce…)
+L000141 |             if(p is null || string.IsNullOrWhiteSpace(p.Key) || !pointKeys.Add(p.Key) || p.CellNo<=0 || p.HeadNo is <0 or >8 ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(p.XMm,p.YMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidShot(p.ShotId)
+L000142 |                 || p.ShotNo<=0 || p.BeamNo<=0 || !Finite(p.XMm,p.YMm) || !ValidShot(p.ShotId) ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: rowKeys.Contains(RowKey(p.CellNo,p.ShotId)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(p.CellNo,p.ShotId)
+L000143 |                 || !rowKeys.Contains(RowKey(p.CellNo,p.ShotId))) ⟦EOL⟧
+// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Offset의 위치 또는 전체 Review 맵이 올바르지 않습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Offset의 위치 또는 전체 Review 맵이 올바르지 않습니다.");
+L000144 |                 throw new InvalidDataException("통합 Offset의 위치 또는 전체 Review 맵이 올바르지 않습니다."); ⟦EOL⟧
+// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: usedRows.Add(RowKey(p.CellNo,p.ShotId)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(p.CellNo,p.ShotId)
+L000145 |             usedRows.Add(RowKey(p.CellNo,p.ShotId)); ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 Validate.
+L000146 |         } ⟦EOL⟧
+// 해설 L147: 함수·델리게이트 또는 객체 생성자를 호출합니다: usedRows.SetEquals(rowKeys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("현재 위치에 없는 Review 행은 이력 영역으로 분리해야 합니다.") / 조건에 따라 분기합니다: if (!usedRows.SetEquals(rowKeys)) / 예외를 발생/전달합니다: throw new InvalidDataException("현재 위치에 없는 Review 행은 이력 영역으로 분리해야 합니다.");
+L000147 |         if(!usedRows.SetEquals(rowKeys)) throw new InvalidDataException("현재 위치에 없는 Review 행은 이력 영역으로 분리해야 합니다."); ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal) / 지역 변수를 선언합니다: var historicalKeys = new HashSet<string>(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: historicalKeys = new HashSet<string>(StringComparer.Ordinal)
+L000148 |         var historicalKeys = new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L149: 컬렉션 요소를 순회합니다: foreach (var row in value.RetainedHistoricalRows)
+L000149 |         foreach(var row in value.RetainedHistoricalRows) ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidShot(row.ShotId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(row.XMm,row.YMm) / 조건에 따라 분기합니다: if (row is null || row.CellNo<=0 || !ValidShot(row.ShotId) || !Finite(row.XMm,row.YMm) || row.IsMeasurementOffsetInitialized && (row.XMm!=0 || row.YMm!=0 || value.SchemaVersion==LegacySchema) || !row.IsMeasurementOffsetIniti…)
+L000150 |             if(row is null || row.CellNo<=0 || !ValidShot(row.ShotId) || !Finite(row.XMm,row.YMm) ⟦EOL⟧
+// 해설 L151: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000151 |                 || row.IsMeasurementOffsetInitialized && (row.XMm!=0 || row.YMm!=0 || value.SchemaVersion==LegacySchema) ⟦EOL⟧
+// 해설 L152: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000152 |                 || !row.IsMeasurementOffsetInitialized && row.MeasurementInitializedAt.HasValue ⟦EOL⟧
+// 해설 L153: 함수·델리게이트 또는 객체 생성자를 호출합니다: rowKeys.Contains(RowKey(row.CellNo,row.ShotId)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RowKey(row.CellNo,row.ShotId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: historicalKeys.Add(RowKey(row.CellNo,row.ShotId))
+L000153 |                 || rowKeys.Contains(RowKey(row.CellNo,row.ShotId)) || !historicalKeys.Add(RowKey(row.CellNo,row.ShotId))) ⟦EOL⟧
+// 해설 L154: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("참고용 이전 Offset 행이 유효하지 않거나 현재 맵과 중복됩니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("참고용 이전 Offset 행이 유효하지 않거나 현재 맵과 중복됩니다.");
+L000154 |                 throw new InvalidDataException("참고용 이전 Offset 행이 유효하지 않거나 현재 맵과 중복됩니다."); ⟦EOL⟧
+// 해설 L155: 컬렉션 요소를 순회합니다: foreach (var pair in value.ProtectedParameters)
+L000155 |         foreach(var pair in value.ProtectedParameters) ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsProtectedParameter(pair.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(pair.Value) / 조건에 따라 분기합니다: if (!IsProtectedParameter(pair.Key) || string.IsNullOrWhiteSpace(pair.Value))
+L000156 |             if(!IsProtectedParameter(pair.Key) || string.IsNullOrWhiteSpace(pair.Value)) ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Offset 보호 설정에 허용되지 않은 항목이 있습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Offset 보호 설정에 허용되지 않은 항목이 있습니다.");
+L000157 |                 throw new InvalidDataException("통합 Offset 보호 설정에 허용되지 않은 항목이 있습니다."); ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<(int,int)>() / 지역 변수를 선언합니다: var coordinateKeys = new HashSet<(int,int)>(); / 변수의 초기값을 지정합니다: coordinateKeys = new HashSet<(int,int)>()
+L000158 |         var coordinateKeys = new HashSet<(int,int)>(); ⟦EOL⟧
+// 해설 L159: 컬렉션 요소를 순회합니다: foreach (var shot in value.FinalCoordinates)
+L000159 |         foreach(var shot in value.FinalCoordinates) ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 Validate.
+L000160 |         { ⟦EOL⟧
+// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: coordinateKeys.Add((shot.CellNo,shot.ShotNo)) / 조건에 따라 분기합니다: if (shot is null || shot.CellNo<=0 || shot.HeadNo is <1 or >8 || shot.ShotNo<=0 || !coordinateKeys.Add((shot.CellNo,shot.ShotNo)) || !Finite(shot.DesignXmm,shot.DesignYmm,shot.ScannerGxMm,shot.ScannerGyMm,shot.StageXmm,shot.…)
+L000161 |             if(shot is null || shot.CellNo<=0 || shot.HeadNo is <1 or >8 || shot.ShotNo<=0 || !coordinateKeys.Add((shot.CellNo,shot.ShotNo)) ⟦EOL⟧
+// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(shot.DesignXmm,shot.DesignYmm,shot.ScannerGxMm,shot.ScannerGyMm,shot.StageXmm,shot.StageYmm, shot.RecipeScannerOffsetXmm,shot.RecipeScannerOffsetYmm,shot.DefaultRecipeOffsetXmm,shot.DefaultRecipeOffsetYmm, shot.Fi…
+L000162 |                 || !Finite(shot.DesignXmm,shot.DesignYmm,shot.ScannerGxMm,shot.ScannerGyMm,shot.StageXmm,shot.StageYmm, ⟦EOL⟧
+// 해설 L163: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000163 |                     shot.RecipeScannerOffsetXmm,shot.RecipeScannerOffsetYmm,shot.DefaultRecipeOffsetXmm,shot.DefaultRecipeOffsetYmm, ⟦EOL⟧
+// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000164 |                     shot.FirstBeamRecipeOffsetXmm,shot.FirstBeamRecipeOffsetYmm,shot.DistortionDesignOffsetXmm,shot.DistortionDesignOffsetYmm, ⟦EOL⟧
+// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000165 |                     shot.DistortionScannerOffsetXmm,shot.DistortionScannerOffsetYmm,shot.ReviewScannerOffsetXmm,shot.ReviewScannerOffsetYmm, ⟦EOL⟧
+// 해설 L166: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000166 |                     shot.ShiftDesignOffsetXmm,shot.ShiftDesignOffsetYmm,shot.ShiftScannerOffsetXmm,shot.ShiftScannerOffsetYmm, ⟦EOL⟧
+// 해설 L167: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.Validate(Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET_BUNDLE)
+L000167 |                     shot.CombinedScannerOffsetXmm,shot.CombinedScannerOffsetYmm,shot.EncoderWaitPosition)) ⟦EOL⟧
+// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("참고용 최종 좌표에 잘못된 수치 또는 중복 Shot이 있습니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("참고용 최종 좌표에 잘못된 수치 또는 중복 Shot이 있습니다.");
+L000168 |                 throw new InvalidDataException("참고용 최종 좌표에 잘못된 수치 또는 중복 Shot이 있습니다."); ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다 · 소속 Validate.
+L000169 |         } ⟦EOL⟧
+// 해설 L170: 구문 블록 경계입니다 · 소속 Validate.
+L000170 |     } ⟦EOL⟧
+L000171 |  ⟦EOL⟧
+// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: cell.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: shot.ToUpperInvariant()
+L000172 |     public static string RowKey(int cell,string shot) => cell.ToString(CultureInfo.InvariantCulture)+":"+shot.ToUpperInvariant(); ⟦EOL⟧
+// 해설 L173: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value)
+L000173 |     private static bool ValidShot(string? value) => !string.IsNullOrWhiteSpace(value) ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.All(c=>char.IsAsciiLetterOrDigit(c)||c=='_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: char.IsAsciiLetterOrDigit(c)
+L000174 |         && value==value.Trim().ToUpperInvariant() && value.All(c=>char.IsAsciiLetterOrDigit(c)||c=='_'); ⟦EOL⟧
+// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.All(double.IsFinite)
+L000175 |     private static bool Finite(params double[] values) => values.All(double.IsFinite); ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Review.ManualInspection.CManualInspectionOffsetBundle.CheckUniqueProperties(System.Text.Json.JsonElement)
+L000176 |     private static void CheckUniqueProperties(JsonElement value) ⟦EOL⟧
+// 해설 L177: 구문 블록 경계입니다 · 소속 CheckUniqueProperties.
+L000177 |     { ⟦EOL⟧
+// 해설 L178: 조건에 따라 분기합니다: if (value.ValueKind==JsonValueKind.Object)
+L000178 |         if(value.ValueKind==JsonValueKind.Object) ⟦EOL⟧
+// 해설 L179: 구문 블록 경계입니다 · 소속 CheckUniqueProperties.
+L000179 |         { ⟦EOL⟧
+// 해설 L180: 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal) / 지역 변수를 선언합니다: var names=new HashSet<string>(StringComparer.Ordinal); / 변수의 초기값을 지정합니다: names=new HashSet<string>(StringComparer.Ordinal)
+L000180 |             var names=new HashSet<string>(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.EnumerateObject() / 컬렉션 요소를 순회합니다: foreach (var p in value.EnumerateObject())
+L000181 |             foreach(var p in value.EnumerateObject()) ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 CheckUniqueProperties.
+L000182 |             { ⟦EOL⟧
+// 해설 L183: 함수·델리게이트 또는 객체 생성자를 호출합니다: names.Add(p.Name) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("통합 Offset JSON에 중복 항목이 있습니다.") / 조건에 따라 분기합니다: if (!names.Add(p.Name)) / 예외를 발생/전달합니다: throw new InvalidDataException("통합 Offset JSON에 중복 항목이 있습니다.");
+L000183 |                 if(!names.Add(p.Name)) throw new InvalidDataException("통합 Offset JSON에 중복 항목이 있습니다."); ⟦EOL⟧
+// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckUniqueProperties(p.Value)
+L000184 |                 CheckUniqueProperties(p.Value); ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다 · 소속 CheckUniqueProperties.
+L000185 |             } ⟦EOL⟧
+// 해설 L186: 구문 블록 경계입니다 · 소속 CheckUniqueProperties.
+L000186 |         } ⟦EOL⟧
+// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.EnumerateArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckUniqueProperties(p) / 앞 조건이 거짓인 경로입니다: else / 컬렉션 요소를 순회합니다: foreach (var p in value.EnumerateArray()) / 조건에 따라 분기합니다: if (value.ValueKind==JsonValueKind.Array)
+L000187 |         else if(value.ValueKind==JsonValueKind.Array) foreach(var p in value.EnumerateArray())CheckUniqueProperties(p); ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 CheckUniqueProperties.
+L000188 |     } ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다.
+L000189 | } ⟦EOL⟧

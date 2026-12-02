@@ -1,0 +1,243 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/LegacySerializationHarness/generate_and_check.py
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000001 | """Generate JSON with the actual .7 pure source, then restore with current pure source.""" ⟦EOL⟧
+// 해설 L2: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000002 | import argparse, hashlib, json, subprocess ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 | from pathlib import Path ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 | from xml.sax.saxutils import escape ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 | ROOT = Path(__file__).resolve().parents[3] ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 | BASE = '35ef09b13dddb2d581582689e34978b9ac285d39' ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 | FILES = ['CManualInspectionModels.cs', 'CManualInspectionOffsetBundle.cs', 'CManualInspectionWorkspace.cs'] ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 | COMMON = ROOT / 'Drilling.Common/Review/ManualInspection' ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 | PROGRAM = r''' ⟦EOL⟧
+// 해설 L11: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000011 | using System.Text.Json; ⟦EOL⟧
+// 해설 L12: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000012 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 | var root=args[0];Directory.CreateDirectory(root); ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 | var context=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","SYNTHETIC_RUN","REV0","SYNTHETIC_GEOMETRY"); ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 | ST_MANUAL_POINT P(int n)=>new($"C1/H1/S{n}/B11",1,1,n,11,n*.01,0){Row=0,Column=n,Judge="OK",Source="MEASURED",ErrorXUm=3,ErrorYUm=1, ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |  OriginalMeasurement=new("OK",3,1,$"SYNTHETIC_RAW_{n}",context.RecipeId,context.RunId,context.CoordinateSignature){MeasuredAt=DateTimeOffset.Parse("2026-11-24T00:00:00Z")}}; ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 | var points=new[]{P(1),P(2)};var values=points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(10,-2)); ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 | CManualInspectionWorkspace W(){var w=new CManualInspectionWorkspace();w.Load(context,points,values,new(30,200,5),(_,_,_)=>new(true,"synthetic field"));return w;} ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 | var results=new List<object>(); ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 | foreach(var mode in new[]{"proxy","operator","model-import","saved-proxy","saved-operator"}) ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다.
+L000021 | { ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 |  var path=Path.Combine(root,mode+".json");var w=W(); ⟦EOL⟧
+// 해설 L23: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #if GENERATE
+L000023 | #if GENERATE ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |  if(mode.EndsWith("proxy"))w.ConfirmReferenceCopy(w.PreviewReferenceCopy(points[0].Key,[points[1].Key]),[points[1].Key],"synthetic legacy copy"); ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |  else if(mode.EndsWith("operator")){w.RecordOperatorResults([points[0].Key],3,1,"synthetic legacy operator");w.BuildDirectCandidate([points[0].Key]);} ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 |  else w.BuildOffsetReplacementCandidate(points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(7,2)),"synthetic legacy full model",false); ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |  if(mode.StartsWith("saved-")){if(!w.ValidateCandidate(true).Ok)throw new Exception("old save validation");w.CommitApplied(w.CreateApplySnapshot(true),"LEGACY_SAVED","synthetic old applied");} ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |  File.WriteAllText(path,w.ExportSessionJson()); ⟦EOL⟧
+// 해설 L29: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000029 |  results.Add(new{mode,generated=true,oldCandidateRows=w.Candidate!.Rows.Count,oldPolicyIsAccumulationOrFullModel=true}); ⟦EOL⟧
+// 해설 L30: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #else
+L000030 | #else ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |  var saved=mode.StartsWith("saved-");var expectedValues=values.ToDictionary(p=>p.Key,p=>p.Value); ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |  var expectedContext=saved?context with{RevisionId="LEGACY_SAVED"}:context; ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 |  var subject=mode.EndsWith("proxy")?points[1].Key:points[0].Key; ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 |  if(saved)expectedValues[subject]=new(13,-1); ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |  var actualGeometry=saved?points.Select(p=>p with{HasAppliedOffsetEvidence=true}).ToArray():points; ⟦EOL⟧
+// 해설 L36: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000036 |  w.RestoreSessionJson(File.ReadAllText(path),expectedContext,actualGeometry,expectedValues,(_,_,_)=>new(true,"synthetic field")); ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 |  void Assert(bool ok,string why){if(!ok)throw new InvalidOperationException(mode+": "+why);results.Add(new{mode,check=why,passed=true});} ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |  Assert(w.Context!.LineageValid,"legacy proof and raw lineage survived real old serializer"); ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |  Assert(w.Points.All(p=>p.OriginalMeasurement!.RawToken.StartsWith("SYNTHETIC_RAW_")),"original raw preserved"); ⟦EOL⟧
+// 해설 L40: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000040 |  Assert(w.ActiveOffsets.All(p=>p.Value==expectedValues[p.Key]),"old saved base preserved on restore"); ⟦EOL⟧
+// 해설 L41: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000041 |  Assert(w.Candidate is not null&&!w.Candidate.IsMeasurementReplacement&&w.Candidate.ReplacementCellNo is null,"old candidate not silently reclassified"); ⟦EOL⟧
+// 해설 L42: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000042 |  if(saved) ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다.
+L000043 |  { ⟦EOL⟧
+// 해설 L44: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000044 |   Assert(w.PreviewMeasurementReplacement([subject]).Keys.Count==0,"already applied legacy manual result not silently replaced"); ⟦EOL⟧
+// 해설 L45: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000045 |   var reference=points.Single(p=>p.Key!=subject).Key; ⟦EOL⟧
+// 해설 L46: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000046 |   if(mode=="saved-proxy") ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다.
+L000047 |   { ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |    var rejected=false;try{w.PreviewMeasurementReferenceCopy(reference,[subject]);}catch(InvalidOperationException){rejected=true;} ⟦EOL⟧
+// 해설 L49: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000049 |    Assert(rejected,"same already-applied legacy representative cannot create another increment"); ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다.
+L000050 |   } ⟦EOL⟧
+// 해설 L51: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000051 |   w.RecordMeasurement(reference,new("OK",2,1,"FRESH_RAW_"+mode,context.RecipeId,context.RunId,context.CoordinateSignature)); ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |   var copy=w.PreviewMeasurementReferenceCopy(reference,[subject]); ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |   w.ConfirmMeasurementReferenceCopy(copy,[subject],"explicit fresh copy after legacy save"); ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |   Assert(w.PreviewMeasurementReplacement([subject]).Keys.SequenceEqual([subject]),"explicit fresh copy can be applied under new policy"); ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |   w.BuildMeasurementReplacementCandidate([subject]);Assert(w.ValidateCandidate(true).Ok,"fresh copied residual validates after legacy restore"); ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |   w.CommitApplied(w.CreateApplySnapshot(true),"FRESH_COPY_SAVED","synthetic new residual"); ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |   Assert(w.ActiveOffsets[subject]==new ST_MANUAL_OFFSET(15,0),"legacy saved13 plus fresh2 becomes15"); ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다.
+L000058 |  } ⟦EOL⟧
+// 해설 L59: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000059 |  else if(mode=="model-import") ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다.
+L000060 |  { ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |   Assert(w.HasPendingOffsetEdit,"old model draft remains explicit");w.CancelOffsetReplacement(); ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |   w.BuildScopedOffsetReplacementCandidate(1,points.ToDictionary(p=>p.Key,_=>new ST_MANUAL_OFFSET(7,2)),new HashSet<string>(),"restaged Cell"); ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |   Assert(w.Candidate!.ReplacementCellNo==1,"explicit current Cell restage required"); ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다.
+L000064 |  } ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |  else ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다.
+L000066 |  { ⟦EOL⟧
+// 해설 L67: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000067 |   var key=mode=="proxy"?points[1].Key:points[0].Key; ⟦EOL⟧
+// 해설 L68: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000068 |   Assert(w.ResolveMeasurementReferenceValue(key).Final==new ST_MANUAL_OFFSET(3,1),"old captured final13 is not reused as deviation"); ⟦EOL⟧
+// 해설 L69: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000069 |   w.BuildMeasurementReplacementCandidate([key]);Assert(w.ValidateCandidate(mode=="proxy"||mode=="operator").Ok,"new replacement validates against restored provenance"); ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |   var snapshot=w.CreateApplySnapshot(true);w.CommitApplied(snapshot,"SYNTHETIC_REPLACED","synthetic no-device commit"); ⟦EOL⟧
+// 해설 L71: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000071 |   Assert(w.ActiveOffsets[key]==new ST_MANUAL_OFFSET(13,-1),"current base10 plus raw3 becomes13 without adding captured13 again"); ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다.
+L000072 |  } ⟦EOL⟧
+// 해설 L73: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endif
+L000073 | #endif ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다.
+L000074 | } ⟦EOL⟧
+// 해설 L75: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000075 | File.WriteAllText(Path.Combine(root, ⟦EOL⟧
+// 해설 L76: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #if GENERATE
+L000076 | #if GENERATE ⟦EOL⟧
+// 해설 L77: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000077 |  "generated.json" ⟦EOL⟧
+// 해설 L78: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #else
+L000078 | #else ⟦EOL⟧
+// 해설 L79: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000079 |  "verified.json" ⟦EOL⟧
+// 해설 L80: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: #endif
+L000080 | #endif ⟦EOL⟧
+// 해설 L81: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000081 |  ),JsonSerializer.Serialize(results,new JsonSerializerOptions{WriteIndented=true})); ⟦EOL⟧
+// 해설 L82: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000082 | Console.WriteLine("No-device legacy serialization checks: "+results.Count); ⟦EOL⟧
+// 해설 L83: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000083 | ''' ⟦EOL⟧
+L000084 |  ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 | def run(command, cwd, log): ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |     result = subprocess.run(command, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT) ⟦EOL⟧
+// 해설 L87: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000087 |     log.write_bytes(result.stdout) ⟦EOL⟧
+// 해설 L88: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000088 |     if result.returncode: ⟦EOL⟧
+// 해설 L89: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000089 |         print(result.stdout.decode('utf-8', errors='replace')[-5000:]) ⟦EOL⟧
+// 해설 L90: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000090 |         raise RuntimeError('Command failed: ' + str(command)) ⟦EOL⟧
+L000091 |  ⟦EOL⟧
+// 해설 L92: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000092 | def main(): ⟦EOL⟧
+// 해설 L93: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000093 |     p = argparse.ArgumentParser(description=__doc__) ⟦EOL⟧
+// 해설 L94: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000094 |     p.add_argument('--output', required=True) ⟦EOL⟧
+// 해설 L95: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000095 |     args = p.parse_args() ⟦EOL⟧
+// 해설 L96: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000096 |     output = Path(args.output).resolve() ⟦EOL⟧
+// 해설 L97: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000097 |     output.mkdir(parents=True, exist_ok=True) ⟦EOL⟧
+// 해설 L98: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000098 |     sources = {} ⟦EOL⟧
+// 해설 L99: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000099 |     for name in FILES: ⟦EOL⟧
+// 해설 L100: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000100 |         rel = 'Drilling.Common/Review/ManualInspection/' + name ⟦EOL⟧
+// 해설 L101: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000101 |         data = subprocess.check_output(['git', 'show', BASE + ':' + rel], cwd=ROOT) ⟦EOL⟧
+// 해설 L102: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000102 |         target = output / 'old-source' / name ⟦EOL⟧
+// 해설 L103: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000103 |         target.parent.mkdir(exist_ok=True) ⟦EOL⟧
+// 해설 L104: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000104 |         target.write_bytes(data) ⟦EOL⟧
+// 해설 L105: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000105 |         sources[rel] = {'oldGitSha256': hashlib.sha256(data).hexdigest(), 'currentSha256': hashlib.sha256((COMMON / name).read_bytes()).hexdigest()} ⟦EOL⟧
+// 해설 L106: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000106 |     for mode in ['generate', 'verify']: ⟦EOL⟧
+// 해설 L107: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000107 |         directory = output / mode ⟦EOL⟧
+// 해설 L108: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000108 |         directory.mkdir(exist_ok=True) ⟦EOL⟧
+// 해설 L109: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000109 |         (directory / 'Program.cs').write_text(PROGRAM, encoding='utf-8') ⟦EOL⟧
+// 해설 L110: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000110 |         source = output / 'old-source' if mode == 'generate' else COMMON ⟦EOL⟧
+// 해설 L111: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000111 |         items = ''.join('<Compile Include="' + escape(str(source / name)) + '" />' for name in FILES) ⟦EOL⟧
+// 해설 L112: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000112 |         (directory / 'Harness.csproj').write_text('<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>' + ('<DefineConstants>GENERATE</DefineConstants>' if mode == 'generate' else '') + '</PropertyGroup><ItemGroup>' + items + '</ItemGroup></Project>', encoding='utf-8') ⟦EOL⟧
+// 해설 L113: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000113 |         run(['dotnet', 'run', '--project', str(directory / 'Harness.csproj'), '-c', 'Release', '--', str(output / 'fixtures')], ROOT, output / (mode + '.log')) ⟦EOL⟧
+// 해설 L114: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000114 |     checks = json.loads((output / 'fixtures/verified.json').read_text()) ⟦EOL⟧
+// 해설 L115: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000115 |     report = {'passed': all(c['passed'] for c in checks), 'count': len(checks), 'checks': checks, 'legacySourceCommit': BASE, 'sourceSha256': sources, ⟦EOL⟧
+// 해설 L116: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000116 |               'scope': 'Actual git-show .7 pure source serializer -> current pure source restorer; synthetic data only; no production device App/SDK/driver.'} ⟦EOL⟧
+// 해설 L117: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000117 |     (output.parent / 'legacy-serialization.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8') ⟦EOL⟧
+// 해설 L118: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000118 |     print(json.dumps({'passed': report['passed'], 'count': len(checks)})) ⟦EOL⟧
+L000119 |  ⟦EOL⟧
+// 해설 L120: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000120 | if __name__ == '__main__': ⟦EOL⟧
+// 해설 L121: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000121 |     main() ⟦EOL⟧

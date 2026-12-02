@@ -1,0 +1,294 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000002 | using System.Reflection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Threading;
+L000003 | using System.Threading; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000004 | using System.Windows.Threading; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000005 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000006 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000007 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000009 | internal static partial class Program ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | { ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000011 |     private static async Task RunMonitorShotDetailChecks() ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 비동기 완료를 기다립니다: await Check("monitor_actual_shot_detail_saved_design_offsets_match_each_basis_and_head_transform", () => MonitorSta(async () => { foreach (var flipped in new[] { false, true }) { var f = new Fixture(settingOverrides: new() { ["H01 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_actual_shot_detail_saved_design_offsets_match_each_basis_and_head_transform", () => MonitorSta(async () => { foreach (var flipped in new[] { false, true }) { var f = new Fixture(settingOverrides: new() { [… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000013 |         await Check("monitor_actual_shot_detail_saved_design_offsets_match_each_basis_and_head_transform", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000014 |         { ⟦EOL⟧
+// 해설 L15: 컬렉션 요소를 순회합니다: foreach (var flipped in new[] { false, true })
+L000015 |             foreach (var flipped in new[] { false, true }) ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000016 |             { ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides: new() { ["H01_SCANNER_XY_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_X_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_Y_FLIP"] = "OFF" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new() { ["H01_SCANNER_XY_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_X_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_Y_FLIP"] = "OFF" } / 지역 변수를 선언합니다: var f = new Fixture(settingOverrides: new() { ["H01_SCANNER_XY_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_X_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNE
+L000017 |                 var f = new Fixture(settingOverrides: new() ⟦EOL⟧
+// 해설 L18: 값을 대상에 대입합니다: ["H01_SCANNER_XY_FLIP"] = flipped ? "ON" : "OFF" / 값을 대상에 대입합니다: ["H01_SCANNER_X_FLIP"] = flipped ? "ON" : "OFF" / 값을 대상에 대입합니다: ["H01_SCANNER_Y_FLIP"] = "OFF" / 조건에 따라 결과식을 선택합니다: flipped ? "ON" : "OFF"
+L000018 |                 { ["H01_SCANNER_XY_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_X_FLIP"] = flipped ? "ON" : "OFF", ["H01_SCANNER_Y_FLIP"] = "OFF" }); ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA", [new(1,"A1",.012,-.023) { IsDesignCoordinate=true }]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA", [new(1,"A1",.012,-.023) { IsDesignCoordinate=true }]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.012,-.023) { IsDesignCoordinate=true }
+L000019 |                 await f.Offsets.SaveNew("QA", [new(1,"A1",.012,-.023) { IsDesignCoordinate=true }]); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 지역 변수를 선언합니다: var monitor = ShotDetailMonitor(f); / 변수의 초기값을 지정합니다: monitor = ShotDetailMonitor(f)
+L000020 |                 var monitor = ShotDetailMonitor(f); ⟦EOL⟧
+// 해설 L21: 컬렉션 요소를 순회합니다: foreach (var basis in new[] { "DESIGN", "SCANNER", "STAGE", "REVIEW_CAMERA" })
+L000021 |                 foreach (var basis in new[] { "DESIGN", "SCANNER", "STAGE", "REVIEW_CAMERA" }) ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000022 |                 { ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateBasis",basis)
+L000023 |                     SetDisplay(monitor,"_coordinateBasis",basis); ⟦EOL⟧
+// 해설 L24: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor) / 지역 변수를 선언합니다: var data = await BuildActualShotDetail(monitor); / 변수의 초기값을 지정합니다: data = await BuildActualShotDetail(monitor)
+L000024 |                     var data = await BuildActualShotDetail(monitor); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var row = data.CalculationRows.Single(r=>r.Key=="REVIEW"); / 변수의 초기값을 지정합니다: row = data.CalculationRows.Single(r=>r.Key=="REVIEW")
+L000025 |                     var row = data.CalculationRows.Single(r=>r.Key=="REVIEW"); ⟦EOL⟧
+// 해설 L26: 조건에 따라 결과식을 선택합니다: basis=="SCANNER" ? flipped ? (-.023,.012) : (.012,.023) : basis=="REVIEW_CAMERA" ? (.012,.023) : (.012,-.023) / 조건에 따라 결과식을 선택합니다: flipped ? (-.023,.012) : (.012,.023) / 지역 변수를 선언합니다: var expected = basis=="SCANNER" ? flipped ? (-.023,.012) : (.012,.023) : basis=="REVIEW_CAMERA" ? (.012,.023) : (.012,-.023); / 변수의 초기값을 지정합니다: expected = basis=="SCANNER" ? flipped ? (-.023,.012) : (.012,.023) : basis=="REVIEW_CAMERA" ? (.012,.023) : (.012,-.023)
+L000026 |                     var expected = basis=="SCANNER" ? flipped ? (-.023,.012) : (.012,.023) ⟦EOL⟧
+// 해설 L27: 조건에 따라 결과식을 선택합니다: basis=="REVIEW_CAMERA" ? (.012,.023) : (.012,-.023)
+L000027 |                         : basis=="REVIEW_CAMERA" ? (.012,.023) : (.012,-.023); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(row,expected.Item1,expected.Item2)
+L000028 |                     NearReview(row,expected.Item1,expected.Item2); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.Unit=="mm" && row.Description.Contains("DESIGN") && row.Description.Contains("100%")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Description.Contains("DESIGN") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Description.Contains("100%")
+L000029 |                     True(row.Unit=="mm" && row.Description.Contains("DESIGN") && row.Description.Contains("100%")); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW")==row) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW")
+L000030 |                     True(monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW")==row); ⟦EOL⟧
+// 해설 L31: 조건에 따라 분기합니다: if (basis=="DESIGN")
+L000031 |                     if (basis=="DESIGN") ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000032 |                     { ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.ValueRows.Where(r=>r.Key is "CALC_DESIGN_X" or "CALC_DESIGN_Y").ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.ValueRows.Where(r=>r.Key is "CALC_DESIGN_X" or "CALC_DESIGN_Y") / 지역 변수를 선언합니다: var selected = data.ValueRows.Where(r=>r.Key is "CALC_DESIGN_X" or "CALC_DESIGN_Y").ToArray(); / 변수의 초기값을 지정합니다: selected = data.ValueRows.Where(r=>r.Key is "CALC_DESIGN_X" or "CALC_DESIGN_Y").ToArray()
+L000033 |                         var selected = data.ValueRows.Where(r=>r.Key is "CALC_DESIGN_X" or "CALC_DESIGN_Y").ToArray(); ⟦EOL⟧
+// 해설 L34: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000034 |                         // Selected-position summary and Shot Detail must use the same DESIGN axes. ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="RESULT") / 지역 변수를 선언합니다: var result=data.CalculationRows.Single(r=>r.Key=="RESULT"); / 변수의 초기값을 지정합니다: result=data.CalculationRows.Single(r=>r.Key=="RESULT")
+L000035 |                         var result=data.CalculationRows.Single(r=>r.Key=="RESULT"); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(selected.Any(r=>r.Value==result.X) && selected.Any(r=>r.Value==result.Y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Any(r=>r.Value==result.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Any(r=>r.Value==result.Y)
+L000036 |                         True(selected.Any(r=>r.Value==result.X) && selected.Any(r=>r.Value==result.Y)); ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000037 |                     } ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000038 |                 } ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000039 |             } ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000040 |         })); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await Check("monitor_actual_saved_offset_refresh_rebuilds_selected_shot_without_reselection", () => MonitorSta(async () => { var f=new Fixture(); var monitor=ShotDetailMonitor(f); var empty=await BuildActualShotDetail(monitor);Tru / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_actual_saved_offset_refresh_rebuilds_selected_shot_without_reselection", () => MonitorSta(async () => { var f=new Fixture(); var monitor=ShotDetailMonitor(f); var empty=await BuildActualShotDetail(monitor)… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000041 |         await Check("monitor_actual_saved_offset_refresh_rebuilds_selected_shot_without_reselection", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000042 |         { ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var monitor=ShotDetailMonitor(f); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: monitor=ShotDetailMonitor(f)
+L000043 |             var f=new Fixture(); var monitor=ShotDetailMonitor(f); ⟦EOL⟧
+// 해설 L44: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(empty.CalculationRows.Single(r=>r.Key=="REVIEW").X=="—") / 함수·델리게이트 또는 객체 생성자를 호출합니다: empty.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var empty=await BuildActualShotDetail(monitor); / 변수의 초기값을 지정합니다: empty=await BuildActualShotDetail(monitor)
+L000044 |             var empty=await BuildActualShotDetail(monitor);True(empty.CalculationRows.Single(r=>r.Key=="REVIEW").X=="—"); ⟦EOL⟧
+// 해설 L45: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_refreshCurrentScreen",(Func<Task>)(async()=>{await BuildActualShotDetail(monitor);})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor)
+L000045 |             SetDisplay(monitor,"_refreshCurrentScreen",(Func<Task>)(async()=>{await BuildActualShotDetail(monitor);})); ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.015,-.027){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.015,-.027){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.015,-.027){IsDesignCoordinate=true}
+L000046 |             await f.Offsets.SaveNew("QA",[new(1,"A1",.015,-.027){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW"),.015,-.027) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW")
+L000047 |             await monitor.RefreshLiveData();NearReview(monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW"),.015,-.027); ⟦EOL⟧
+// 해설 L48: 지역 변수를 선언합니다: var saved=monitor.CoordinateCalculationRows; / 변수의 초기값을 지정합니다: saved=monitor.CoordinateCalculationRows
+L000048 |             var saved=monitor.CoordinateCalculationRows; ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,"_coordinateSelectedShotKey") / 지역 변수를 선언합니다: var shot=GetDisplay(monitor,"_coordinateSelectedShotKey"); / 변수의 초기값을 지정합니다: shot=GetDisplay(monitor,"_coordinateSelectedShotKey")
+L000049 |             var shot=GetDisplay(monitor,"_coordinateSelectedShotKey"); ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.031,.042){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.031,.042){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.031,.042){IsDesignCoordinate=true}
+L000050 |             await f.Offsets.SaveNew("QA",[new(1,"A1",.031,.042){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L51: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW"),.031,.042) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW")
+L000051 |             await monitor.RefreshLiveData();NearReview(monitor.CoordinateCalculationRows.Single(r=>r.Key=="REVIEW"),.031,.042); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Equals(shot,GetDisplay(monitor,"_coordinateSelectedShotKey"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(shot,GetDisplay(monitor,"_coordinateSelectedShotKey")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,"_coordinateSelectedShotKey")
+L000052 |             True(Equals(shot,GetDisplay(monitor,"_coordinateSelectedShotKey"))); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!ReferenceEquals(saved,monitor.CoordinateCalculationRows)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(saved,monitor.CoordinateCalculationRows)
+L000053 |             True(!ReferenceEquals(saved,monitor.CoordinateCalculationRows)); ⟦EOL⟧
+// 해설 L54: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000054 |         })); ⟦EOL⟧
+// 해설 L55: 비동기 완료를 기다립니다: await Check("monitor_review_scale_zero_hundred_twohundred_preserves_saved_value_and_shows_contribution", () => MonitorSta(async () => { foreach(var scale in new[]{0,100,200}) { var f=new Fixture(settingOverrides:new(){["REVIEW_OFF / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_review_scale_zero_hundred_twohundred_preserves_saved_value_and_shows_contribution", () => MonitorSta(async () => { foreach(var scale in new[]{0,100,200}) { var f=new Fixture(settingOverrides:new(){["REVIEW… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000055 |         await Check("monitor_review_scale_zero_hundred_twohundred_preserves_saved_value_and_shows_contribution", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000056 |         { ⟦EOL⟧
+// 해설 L57: 컬렉션 요소를 순회합니다: foreach (var scale in new[]{0,100,200})
+L000057 |             foreach(var scale in new[]{0,100,200}) ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000058 |             { ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: ["REVIEW_OFFSET_SCALE"]=scale.ToString(CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]=scale.ToString(CultureInfo.InvariantCulture)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["REVIEW_OFFSET_SCALE"]=scale.ToString(CultureInfo.InvariantCulture)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: scale.ToString(CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]=scale.ToString(CultureInfo.InvariantCulture)}); / 변수의 초기값을 지정합
+L000059 |                 var f=new Fixture(settingOverrides:new(){["REVIEW_OFFSET_SCALE"]=scale.ToString(CultureInfo.InvariantCulture)}); ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.012,-.023){IsDesignCoordinate=true}
+L000060 |                 await f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L61: 비동기 완료를 기다립니다: await BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var data=await BuildActualShotDetail(ShotDetailMonitor(f)); / 지역 변수를 선언합니다: var row=data.CalculationRows.Single(r=>r.Key=="REVIEW"); / 변수의 초기값을 지정합니다: data=await BuildActualShotDetail(ShotDetailMonitor(f)) / 변수의 초기값을 지정합니다: row=data.CalculationRows.Single(r=>
+L000061 |                 var data=await BuildActualShotDetail(ShotDetailMonitor(f));var row=data.CalculationRows.Single(r=>r.Key=="REVIEW"); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(row,.012*scale/100,-.023*scale/100)
+L000062 |                 NearReview(row,.012*scale/100,-.023*scale/100); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.Description.Contains("X 0.012000 / Y -0.023000") && row.Description.Contains(scale+"%")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Description.Contains("X 0.012000 / Y -0.023000") / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Description.Contains(scale+"%")
+L000063 |                 True(row.Description.Contains("X 0.012000 / Y -0.023000") && row.Description.Contains(scale+"%")); ⟦EOL⟧
+// 해설 L64: 비동기 완료를 기다립니다: await f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest("QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(stored.Rows.Single().ReviewOffsetX==.012) / 함수·델리게이트 또는 객체 생성자를 호출합니다: stored.Rows.Single() / 지역 변수를 선언합니다: var stored=await f.Offsets.LoadLatest("QA"); / 변수의 초기값을 지정합니다: stored=await f.Offsets.LoadLatest("QA")
+L000064 |                 var stored=await f.Offsets.LoadLatest("QA");True(stored.Rows.Single().ReviewOffsetX==.012); ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000065 |             } ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000066 |         })); ⟦EOL⟧
+// 해설 L67: 비동기 완료를 기다립니다: await Check("monitor_review_init_and_absence_are_empty_but_measured_zero_is_valid", () => MonitorSta(async () => { var f=new Fixture();var monitor=ShotDetailMonitor(f); var none=await BuildActualShotDetail(monitor);True(none.Calcu / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_review_init_and_absence_are_empty_but_measured_zero_is_valid", () => MonitorSta(async () => { var f=new Fixture();var monitor=ShotDetailMonitor(f); var none=await BuildActualShotDetail(monitor);True(none.C… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000067 |         await Check("monitor_review_init_and_absence_are_empty_but_measured_zero_is_valid", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000068 |         { ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var monitor=ShotDetailMonitor(f); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: monitor=ShotDetailMonitor(f)
+L000069 |             var f=new Fixture();var monitor=ShotDetailMonitor(f); ⟦EOL⟧
+// 해설 L70: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(none.CalculationRows.Single(r=>r.Key=="REVIEW").X=="—") / 함수·델리게이트 또는 객체 생성자를 호출합니다: none.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var none=await BuildActualShotDetail(monitor); / 변수의 초기값을 지정합니다: none=await BuildActualShotDetail(monitor)
+L000070 |             var none=await BuildActualShotDetail(monitor);True(none.CalculationRows.Single(r=>r.Key=="REVIEW").X=="—"); ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",0,0){IsDesignCoordinate=true}
+L000071 |             await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L72: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(measured.CalculationRows.Single(r=>r.Key=="REVIEW"),0,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measured.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var measured=await BuildActualShotDetail(monitor); / 변수의 초기값을 지정합니다: measured=await BuildActualShotDetail(monitor)
+L000072 |             var measured=await BuildActualShotDetail(monitor);NearReview(measured.CalculationRows.Single(r=>r.Key=="REVIEW"),0,0); ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: IsDesignCoordinate=true / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}
+L000073 |             await f.Offsets.SaveNew("QA",[new(1,"A1",0,0){IsDesignCoordinate=true,IsMeasurementOffsetInitialized=true}]); ⟦EOL⟧
+// 해설 L74: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: init.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var init=await BuildActualShotDetail(monitor); / 지역 변수를 선언합니다: var row=init.CalculationRows.Single(r=>r.Key=="REVIEW"); / 변수의 초기값을 지정합니다: init=await BuildActualShotDetail(monitor) / 변수의 초기값을 지정합니다: row=init.CalculationRows.Single(r=>r.Key=="REVIEW")
+L000074 |             var init=await BuildActualShotDetail(monitor);var row=init.CalculationRows.Single(r=>r.Key=="REVIEW"); ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.X=="—" && row.Y=="—" && row.Description.Contains("Offset Init")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Description.Contains("Offset Init")
+L000075 |             True(row.X=="—" && row.Y=="—" && row.Description.Contains("Offset Init")); ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000076 |         })); ⟦EOL⟧
+// 해설 L77: 비동기 완료를 기다립니다: await Check("monitor_review_subtenth_micron_value_remains_visible_in_shot_detail", () => MonitorSta(async () => { var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.000012,-.000023){IsDesignCoordinate=true}]); var data= / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_review_subtenth_micron_value_remains_visible_in_shot_detail", () => MonitorSta(async () => { var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.000012,-.000023){IsDesignCoordinate=true}]); var d… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000077 |         await Check("monitor_review_subtenth_micron_value_remains_visible_in_shot_detail", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000078 |         { ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.000012,-.000023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.000012,-.000023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.000012,-.000023){IsDesignCoordinate=true} / 지역 변수를 선언합니다: var f=new Fixture(); / 변수의 초기값을 지정합니다: f=new Fixture()
+L000079 |             var f=new Fixture();await f.Offsets.SaveNew("QA",[new(1,"A1",.000012,-.000023){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L80: 비동기 완료를 기다립니다: await BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var data=await BuildActualShotDetail(ShotDetailMonitor(f)); / 지역 변수를 선언합니다: var row=data.CalculationRows.Single(r=>r.Key=="REVIEW"); / 변수의 초기값을 지정합니다: data=await BuildActualShotDetail(ShotDetailMonitor(f)) / 변수의 초기값을 지정합니다: row=data.CalculationRows.Single(r=>
+L000080 |             var data=await BuildActualShotDetail(ShotDetailMonitor(f));var row=data.CalculationRows.Single(r=>r.Key=="REVIEW"); ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.X=="0.000012" && row.Y=="-0.000023")
+L000081 |             True(row.X=="0.000012" && row.Y=="-0.000023"); ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000082 |         })); ⟦EOL⟧
+// 해설 L83: 비동기 완료를 기다립니다: await Check("monitor_latest_file_overrides_stale_recipe_setting_values_without_mutating_them", () => MonitorSta(async () => { var f=new Fixture(recipeOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="9",["CELL1_A1_REVIEW_OFFSET_Y"]="8 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_latest_file_overrides_stale_recipe_setting_values_without_mutating_them", () => MonitorSta(async () => { var f=new Fixture(recipeOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="9",["CELL1_A1_REVIEW_OFFSET_Y"… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000083 |         await Check("monitor_latest_file_overrides_stale_recipe_setting_values_without_mutating_them", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000084 |         { ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: ["CELL1_A1_REVIEW_OFFSET_X"]="9" / 값을 대상에 대입합니다: ["CELL1_A1_REVIEW_OFFSET_Y"]="8" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(recipeOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="9",["CELL1_A1_REVIEW_OFFSET_Y"]="8"}, settingOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="7",["CELL1_A1_REVIEW_OFFSET_Y"]="6"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["CELL1_A1_REVIEW_OFFSET_X"]="9",["CELL1_A1_REVIEW_OFFSET_Y"]="8"} / 지역 변수를 선언합니다: var f=new Fixture(recipeOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="9",["CELL1_A1_REVIEW_OFFSET_Y"]="8
+L000085 |             var f=new Fixture(recipeOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="9",["CELL1_A1_REVIEW_OFFSET_Y"]="8"}, ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: ["CELL1_A1_REVIEW_OFFSET_X"]="7" / 값을 대상에 대입합니다: ["CELL1_A1_REVIEW_OFFSET_Y"]="6" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["CELL1_A1_REVIEW_OFFSET_X"]="7",["CELL1_A1_REVIEW_OFFSET_Y"]="6"}
+L000086 |                 settingOverrides:new(){["CELL1_A1_REVIEW_OFFSET_X"]="7",["CELL1_A1_REVIEW_OFFSET_Y"]="6"}); ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.012,-.023){IsDesignCoordinate=true}
+L000087 |             await f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L88: 비동기 완료를 기다립니다: await BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(data.CalculationRows.Single(r=>r.Key=="REVIEW"),.012,-.023) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var data=await BuildActualShotDetail(ShotDetailMonitor(f)); / 변수의 초기값을 지정합니다: data=await BuildActualShotDetail(ShotDetailMonitor(f))
+L000088 |             var data=await BuildActualShotDetail(ShotDetailMonitor(f));NearReview(data.CalculationRows.Single(r=>r.Key=="REVIEW"),.012,-.023); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Recipe.Parameters.Single(p=>p.Key=="CELL1_A1_REVIEW_OFFSET_X").Value=="9") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Recipe.Parameters.Single(p=>p.Key=="CELL1_A1_REVIEW_OFFSET_X")
+L000089 |             True(f.Recipe.Parameters.Single(p=>p.Key=="CELL1_A1_REVIEW_OFFSET_X").Value=="9"); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.SettingRows.Single(p=>p.Key=="CELL1_A1_REVIEW_OFFSET_X").Value=="7") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SettingRows.Single(p=>p.Key=="CELL1_A1_REVIEW_OFFSET_X")
+L000090 |             True(f.SettingRows.Single(p=>p.Key=="CELL1_A1_REVIEW_OFFSET_X").Value=="7"); ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000091 |         })); ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await Check("monitor_restored_review_rows_roundtrip_through_writer_and_actual_detail", () => MonitorSta(async () => { var f=new Fixture();var monitor=ShotDetailMonitor(f); foreach(var pair in new[]{(.012,-.023),(.031,.042),(.012,- / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_restored_review_rows_roundtrip_through_writer_and_actual_detail", () => MonitorSta(async () => { var f=new Fixture();var monitor=ShotDetailMonitor(f); foreach(var pair in new[]{(.012,-.023),(.031,.042),(.0… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000092 |         await Check("monitor_restored_review_rows_roundtrip_through_writer_and_actual_detail", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000093 |         { ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var monitor=ShotDetailMonitor(f); / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: monitor=ShotDetailMonitor(f)
+L000094 |             var f=new Fixture();var monitor=ShotDetailMonitor(f); ⟦EOL⟧
+// 해설 L95: 컬렉션 요소를 순회합니다: foreach (var pair in new[]{(.012,-.023),(.031,.042),(.012,-.023),(.031,.042)})
+L000095 |             foreach(var pair in new[]{(.012,-.023),(.031,.042),(.012,-.023),(.031,.042)}) ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000096 |             { ⟦EOL⟧
+// 해설 L97: 값을 대상에 대입합니다: IsDesignCoordinate=true / 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",pair.Item1,pair.Item2){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",pair.Item1,pair.Item2){IsDesignCoordinate=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",pair.Item1,pair.Item2){IsDesignCoordinate=true}
+L000097 |                 await f.Offsets.SaveNew("QA",[new(1,"A1",pair.Item1,pair.Item2){IsDesignCoordinate=true}]); ⟦EOL⟧
+// 해설 L98: 비동기 완료를 기다립니다: await BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(monitor) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(data.CalculationRows.Single(r=>r.Key=="REVIEW"),pair.Item1,pair.Item2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var data=await BuildActualShotDetail(monitor); / 변수의 초기값을 지정합니다: data=await BuildActualShotDetail(monitor)
+L000098 |                 var data=await BuildActualShotDetail(monitor);NearReview(data.CalculationRows.Single(r=>r.Key=="REVIEW"),pair.Item1,pair.Item2); ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000099 |             } ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000100 |         })); ⟦EOL⟧
+// 해설 L101: 비동기 완료를 기다립니다: await Check("monitor_legacy_scanner_saved_row_is_converted_once_not_as_design_twice", () => MonitorSta(async () => { var f=new Fixture(settingOverrides:new(){["H01_SCANNER_XY_FLIP"]="OFF",["H01_SCANNER_X_FLIP"]="OFF",["H01_SCANNER / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_legacy_scanner_saved_row_is_converted_once_not_as_design_twice", () => MonitorSta(async () => { var f=new Fixture(settingOverrides:new(){["H01_SCANNER_XY_FLIP"]="OFF",["H01_SCANNER_X_FLIP"]="OFF",["H01_SCA… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(asy
+L000101 |         await Check("monitor_legacy_scanner_saved_row_is_converted_once_not_as_design_twice", () => MonitorSta(async () => ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000102 |         { ⟦EOL⟧
+// 해설 L103: 값을 대상에 대입합니다: ["H01_SCANNER_XY_FLIP"]="OFF" / 값을 대상에 대입합니다: ["H01_SCANNER_X_FLIP"]="OFF" / 값을 대상에 대입합니다: ["H01_SCANNER_Y_FLIP"]="OFF" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(settingOverrides:new(){["H01_SCANNER_XY_FLIP"]="OFF",["H01_SCANNER_X_FLIP"]="OFF",["H01_SCANNER_Y_FLIP"]="OFF"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){["H01_SCANNER_XY_FLIP"]="OFF",["H01_SCANNER_X_FLIP"]="OFF",["H01_SCANNER_Y_FLIP"]="OFF"} / 지역 변수를 선언합니다: var f=new Fixture(settingOverrides:new(){["H01_SCANNER_XY_FLIP"]="OFF",["H01_SCANNER_X_FLIP"]="OFF",["H01_SCANNE
+L000103 |             var f=new Fixture(settingOverrides:new(){["H01_SCANNER_XY_FLIP"]="OFF",["H01_SCANNER_X_FLIP"]="OFF",["H01_SCANNER_Y_FLIP"]="OFF"}); ⟦EOL⟧
+// 해설 L104: 비동기 완료를 기다립니다: await f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,"A1",.012,-.023)
+L000104 |             await f.Offsets.SaveNew("QA",[new(1,"A1",.012,-.023)]); ⟦EOL⟧
+// 해설 L105: 비동기 완료를 기다립니다: await BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildActualShotDetail(ShotDetailMonitor(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f) / 함수·델리게이트 또는 객체 생성자를 호출합니다: data.CalculationRows.Single(r=>r.Key=="REVIEW") / 지역 변수를 선언합니다: var data=await BuildActualShotDetail(ShotDetailMonitor(f)); / 지역 변수를 선언합니다: var row=data.CalculationRows.Single(r=>r.Key=="REVIEW"); / 변수의 초기값을 지정합니다: data=await BuildActualShotDetail(ShotDetailMonitor(f)) / 변수의 초기값을 지정합니다: row=data.CalculationRows.Single(r=>
+L000105 |             var data=await BuildActualShotDetail(ShotDetailMonitor(f));var row=data.CalculationRows.Single(r=>r.Key=="REVIEW"); ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(row,.012,.023) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(row.Description.Contains("SCANNER")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.Description.Contains("SCANNER")
+L000106 |             NearReview(row,.012,.023);True(row.Description.Contains("SCANNER")); ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorShotDetailChecks()
+L000107 |         })); ⟦EOL⟧
+// 해설 L108: 구문 블록 경계입니다 · 소속 RunMonitorShotDetailChecks.
+L000108 |     } ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuMonitor Program.ShotDetailMonitor(Program.Fixture)
+L000109 |     private static CMenuMonitor ShotDetailMonitor(Fixture f) ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 ShotDetailMonitor.
+L000110 |     { ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f,new DisplayOffsets(),()=>Task.CompletedTask) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 지역 변수를 선언합니다: var monitor=DisplayMonitor(f,new DisplayOffsets(),()=>Task.CompletedTask); / 변수의 초기값을 지정합니다: monitor=DisplayMonitor(f,new DisplayOffsets(),()=>Task.CompletedTask)
+L000111 |         var monitor=DisplayMonitor(f,new DisplayOffsets(),()=>Task.CompletedTask); ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_reviewOffsetFile",f.Offsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_settingManager",f.Settings)
+L000112 |         SetDisplay(monitor,"_reviewOffsetFile",f.Offsets);SetDisplay(monitor,"_settingManager",f.Settings); ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateBasis","DESIGN") / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateSelectedCellNo",1)
+L000113 |         SetDisplay(monitor,"_coordinateBasis","DESIGN");SetDisplay(monitor,"_coordinateSelectedCellNo",1); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateIsCellDetailVisible",true)
+L000114 |         SetDisplay(monitor,"_coordinateIsCellDetailVisible",true); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateSelectedShotKey","CELL1_SHOT1")
+L000115 |         SetDisplay(monitor,"_coordinateSelectedShotKey","CELL1_SHOT1"); ⟦EOL⟧
+// 해설 L116: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000116 |         // Use the actual planner's stable key; no hardware objects are created. ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Recipe.Parameters.ToDictionary(p=>p.Key,p=>p.Value,StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var p=f.Recipe.Parameters.ToDictionary(p=>p.Key,p=>p.Value,StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: p=f.Recipe.Parameters.ToDictionary(p=>p.Key,p=>p.Value,StringComparer.OrdinalIgnoreCase)
+L000117 |         var p=f.Recipe.Parameters.ToDictionary(p=>p.Key,p=>p.Value,StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: p[s.Key]=s.Value / 컬렉션 요소를 순회합니다: foreach (var s in f.SettingRows)
+L000118 |         foreach(var s in f.SettingRows)p[s.Key]=s.Value; ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateSelectedShotKey",CShotCoordinatePlanBuilder.BuildDesignShots(p).First().ShotKey) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.BuildDesignShots(p).First() / 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.BuildDesignShots(p)
+L000119 |         SetDisplay(monitor,"_coordinateSelectedShotKey",CShotCoordinatePlanBuilder.BuildDesignShots(p).First().ShotKey); ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateSelectedOffsetKeys",new HashSet<string>(["RECIPE","HEAD_DEFAULT","FIRST_BEAM","REVIEW","ALIGN","SHIFT"],StringComparer.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(["RECIPE","HEAD_DEFAULT","FIRST_BEAM","REVIEW","ALIGN","SHIFT"],StringComparer.OrdinalIgnoreCase)
+L000120 |         SetDisplay(monitor,"_coordinateSelectedOffsetKeys",new HashSet<string>(["RECIPE","HEAD_DEFAULT","FIRST_BEAM","REVIEW","ALIGN","SHIFT"],StringComparer.OrdinalIgnoreCase)); ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateOffsetPreviewMinimum",-5.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateOffsetPreviewMaximum",5.0)
+L000121 |         SetDisplay(monitor,"_coordinateOffsetPreviewMinimum",-5.0);SetDisplay(monitor,"_coordinateOffsetPreviewMaximum",5.0); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_lastNotifiedLiveValues",new Dictionary<string,object?>(StringComparer.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,object?>(StringComparer.Ordinal)
+L000122 |         SetDisplay(monitor,"_lastNotifiedLiveValues",new Dictionary<string,object?>(StringComparer.Ordinal)); ⟦EOL⟧
+// 해설 L123: 호출자에게 값 또는 제어를 반환합니다: return monitor;
+L000123 |         return monitor; ⟦EOL⟧
+// 해설 L124: 구문 블록 경계입니다 · 소속 ShotDetailMonitor.
+L000124 |     } ⟦EOL⟧
+// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_VIEWER_DATA> Program.BuildActualShotDetail(Drilling.UI.Menu.Menus.CMenuMonitor)
+L000125 |     private static async Task<ST_MONITOR_COORDINATE_VIEWER_DATA> BuildActualShotDetail(CMenuMonitor monitor) ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 BuildActualShotDetail.
+L000126 |     { ⟦EOL⟧
+// 해설 L127: 비동기 완료를 기다립니다: await (Task<ST_MONITOR_COORDINATE_VIEWER_DATA>)typeof(CMenuMonitor).GetMethod("BuildCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(monitor,[CancellationToken.None])! / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod("BuildCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(monitor,[CancellationToken.None]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod("BuildCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic) / 지역 변수를 선언합니다: var
+L000127 |         var data=await (Task<ST_MONITOR_COORDINATE_VIEWER_DATA>)typeof(CMenuMonitor).GetMethod("BuildCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(monitor,[CancellationToken.None])!; ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod("ApplyCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(monitor,[data]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod("ApplyCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic)
+L000128 |         typeof(CMenuMonitor).GetMethod("ApplyCoordinateViewerData",BindingFlags.Instance|BindingFlags.NonPublic)!.Invoke(monitor,[data]); ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(data.CalculationRows.Count>0 && monitor.CoordinateCalculationRows.Count>0)
+L000129 |         True(data.CalculationRows.Count>0 && monitor.CoordinateCalculationRows.Count>0); ⟦EOL⟧
+// 해설 L130: 호출자에게 값 또는 제어를 반환합니다: return data;
+L000130 |         return data; ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 BuildActualShotDetail.
+L000131 |     } ⟦EOL⟧
+// 해설 L132: 선언·서명/매개변수·접근 조건입니다 · void Program.NearReview(Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, double, double)
+L000132 |     private static void NearReview(ST_MONITOR_COORDINATE_CALCULATION_ROW row,double x,double y) ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Math.Abs(double.Parse(row.X,CultureInfo.InvariantCulture)-x)<.00000051 && Math.Abs(double.Parse(row.Y,CultureInfo.InvariantCulture)-y)<.00000051) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(double.Parse(row.X,CultureInfo.InvariantCulture)-x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(row.X,CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(double.Parse(row.Y,CultureInfo.InvariantCulture)-y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(row.Y,CultureInfo.InvariantCulture)
+L000133 |     {True(Math.Abs(double.Parse(row.X,CultureInfo.InvariantCulture)-x)<.00000051 && Math.Abs(double.Parse(row.Y,CultureInfo.InvariantCulture)-y)<.00000051);} ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MonitorSta(System.Func<System.Threading.Tasks.Task>)
+L000134 |     private static Task MonitorSta(Func<Task> body) ⟦EOL⟧
+// 해설 L135: 구문 블록 경계입니다 · 소속 MonitorSta.
+L000135 |     { ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var done=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: done=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000136 |         var done=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Thread(()=> { var dispatcher=Dispatcher.CurrentDispatcher;SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(dispatcher)); dispatcher.InvokeAsync(async()=>{try{await body();done.Set… / 지역 변수를 선언합니다: var thread=new Thread(()=> { var dispatcher=Dispatcher.CurrentDispatcher;SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(dispatcher)); dispatcher.InvokeAsync(async()=>{try{await body();done.Se / 변수의 초기값을 지정합니다: thread=new Thread(()=> { v
+L000137 |         var thread=new Thread(()=> ⟦EOL⟧
+// 해설 L138: 구문 블록 경계입니다 · 소속 MonitorSta.
+L000138 |         { ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(dispatcher)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DispatcherSynchronizationContext(dispatcher) / 지역 변수를 선언합니다: var dispatcher=Dispatcher.CurrentDispatcher; / 변수의 초기값을 지정합니다: dispatcher=Dispatcher.CurrentDispatcher
+L000139 |             var dispatcher=Dispatcher.CurrentDispatcher;SynchronizationContext.SetSynchronizationContext(new DispatcherSynchronizationContext(dispatcher)); ⟦EOL⟧
+// 해설 L140: 비동기 완료를 기다립니다: await body() / 함수·델리게이트 또는 객체 생성자를 호출합니다: dispatcher.InvokeAsync(async()=>{try{await body();done.SetResult();}catch(Exception e){done.SetException(e);}finally{dispatcher.BeginInvokeShutdown(DispatcherPriority.Background);}}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: body() / 함수·델리게이트 또는 객체 생성자를 호출합니다: done.SetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: done.SetException(e) / 함수·델리게이트 또는 객체 생성자를 호출합니다: dispatcher.BeginInvokeShutdown(DispatcherPriority.Background) / 지정 예외를 처리합니다: catch (Exception e) / 종료 정리 구간입니다: finally / 예외 처리 범위입니다: try
+L000140 |             dispatcher.InvokeAsync(async()=>{try{await body();done.SetResult();}catch(Exception e){done.SetException(e);}finally{dispatcher.BeginInvokeShutdown(DispatcherPriority.Background);}}); ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Run()
+L000141 |             Dispatcher.Run(); ⟦EOL⟧
+// 해설 L142: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MonitorSta(System.Func<System.Threading.Tasks.Task>)
+L000142 |         }); ⟦EOL⟧
+// 해설 L143: 값을 대상에 대입합니다: thread.IsBackground=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: thread.SetApartmentState(ApartmentState.STA) / 함수·델리게이트 또는 객체 생성자를 호출합니다: thread.Start() / 호출자에게 값 또는 제어를 반환합니다: return done.Task;
+L000143 |         thread.SetApartmentState(ApartmentState.STA);thread.IsBackground=true;thread.Start();return done.Task; ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 MonitorSta.
+L000144 |     } ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다.
+L000145 | } ⟦EOL⟧

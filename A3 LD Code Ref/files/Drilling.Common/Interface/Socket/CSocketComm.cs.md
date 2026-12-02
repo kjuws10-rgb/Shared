@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | c130d9f8306ea43776fa309ec60cdbe64a11f2ee12342a69dcd960b2460fe392 |
 | 파일 분류 | code |
 | 원본 크기/행 | 4,770 bytes / 134 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -39,14 +39,14 @@
 
 ### FieldDeclaration `_client` · L16–16
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L16-L16)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Net.Sockets.TcpClient? Drilling.Common.Interface.CSocketComm._client |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Net.Sockets.TcpClient? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -54,14 +54,14 @@
 
 ### MethodDeclaration `Connect` · L17–58
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:17–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L17-L58)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:17–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L17-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketComm.Connect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 입력 계약:
 
@@ -73,7 +73,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L73-L73) | Connect | True |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L73-L73) | Connect | True |
 
 호출하는 대상과 해석 범위:
 
@@ -162,14 +162,14 @@ flowchart TD
 
 ### LocalFunctionStatement `RunBackgroundTask` · L35–38
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:35–38](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L35-L38)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:35–38](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L35-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void RunBackgroundTask() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -189,14 +189,14 @@ flowchart TD
 
 ### MethodDeclaration `Disconnect` · L60–65
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:60–65](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L60-L65)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:60–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L60-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketComm.Disconnect(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 입력 계약:
 
@@ -227,14 +227,14 @@ flowchart TD
 
 ### MethodDeclaration `Execute` · L67–104
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:67–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L67-L104)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:67–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L67-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketComm.Execute(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 입력 계약:
 
@@ -323,22 +323,22 @@ flowchart TD
 
 ### MethodDeclaration `DisconnectSocket` · L106–111
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:106–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L106-L111)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:106–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L106-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.Common.Interface.CSocketComm.DisconnectSocket() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L19-L19) | DisconnectSocket | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L63-L63) | DisconnectSocket | False |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L100-L100) | DisconnectSocket | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L19-L19) | DisconnectSocket | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L63-L63) | DisconnectSocket | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L100-L100) | DisconnectSocket | False |
 
 호출하는 대상과 해석 범위:
 
@@ -358,14 +358,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadResponse` · L113–133
 
-[Drilling.Common/Interface/Socket/CSocketComm.cs:113–133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L113-L133)
+[Drilling.Common/Interface/Socket/CSocketComm.cs:113–133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L113-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<string> Drilling.Common.Interface.CSocketComm.ReadResponse(System.Net.Sockets.NetworkStream, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CSocketComm |
+| 소속 타입 | source:Drilling.Common/Interface/Socket/CSocketComm.cs:299:ClassDeclaration |
 
 입력 계약:
 
@@ -378,7 +378,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Socket/CSocketComm.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Socket/CSocketComm.cs#L88-L88) | ReadResponse | False |
+| [Drilling.Common/Interface/Socket/CSocketComm.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Socket/CSocketComm.cs#L88-L88) | ReadResponse | False |
 
 호출하는 대상과 해석 범위:
 

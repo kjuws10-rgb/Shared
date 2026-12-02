@@ -1,0 +1,526 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/MultiCellBulkCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/MultiCellBulkCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/MultiCellBulkCases.cs">Git 원본</a></p><h1>tests/ManualInspection/MultiCellBulkCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>52fc9d313dd68ed224578c1738b355b8c4266eda0a4b04af8df89315c34f708d</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>7,596 bytes / 82 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/MultiCellBulkCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/1d034a13eea0c7a1d5cf.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>3–82</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunMultiCellBulkChecks</td><td>MethodDeclaration</td><td>L5–81</td><td>void Program.RunMultiCellBulkChecks()</td></tr>
+<tr><td>Preview</td><td>LocalFunctionStatement</td><td>L7–8</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW Preview(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, params int[])</td></tr>
+<tr><td>Save</td><td>LocalFunctionStatement</td><td>L9–13</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT Save(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, string, bool)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L5">MethodDeclaration <code>RunMultiCellBulkChecks</code> · L5–81</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/MultiCellBulkCases.cs#L5-L81">tests/ManualInspection/MultiCellBulkCases.cs:5–81</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.RunMultiCellBulkChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/MultiCellBulkCases.cs:50:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>14</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>16</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>16</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>16</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>17</td><td>Workspace</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>17</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Dictionary()</td></tr>
+<tr><td>17</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>17</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>17</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>18</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>19</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>19</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>19</td><td>preview.Keys.ToHashSet().SetEquals</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.SetEquals(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>19</td><td>preview.Keys.ToHashSet</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.ToHashSet&lt;string&gt;()</td></tr>
+<tr><td>20</td><td>w.BuildMeasurementReplacementCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildMeasurementReplacementCandidate(System.Collections.Generic.IEnumerable&lt;string&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:491</td></tr>
+<tr><td>20</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>21</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>21</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>22</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>23</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>23</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>24</td><td>w.CreateRestorePreviousSnapshot</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CreateRestorePreviousSnapshot() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1224</td></tr>
+<tr><td>24</td><td>w.CommitRestored</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CommitRestored(Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT, string, string, System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1261</td></tr>
+<tr><td>25</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>w.CreateRestoreNextSnapshot</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CreateRestoreNextSnapshot() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1227</td></tr>
+<tr><td>26</td><td>w.CommitRestored</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CommitRestored(Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT, string, string, System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1261</td></tr>
+<tr><td>27</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>27</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>27</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>27</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>29</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>31</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>Workspace</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>preview.Keys.ToHashSet().SetEquals</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.SetEquals(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>34</td><td>preview.Keys.ToHashSet</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.ToHashSet&lt;string&gt;()</td></tr>
+<tr><td>35</td><td>w.BuildMeasurementReplacementCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildMeasurementReplacementCandidate(System.Collections.Generic.IEnumerable&lt;string&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:491</td></tr>
+<tr><td>35</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>37</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>37</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>37</td><td>Preview(w,3).Keys.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>37</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Workspace</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>w.SeedConsumedMeasurements</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.SeedConsumedMeasurements(System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.KeyValuePair&lt;string, string&gt;&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1450</td></tr>
+<tr><td>44</td><td>new</td><td>resolved</td><td>System.Collections.Generic.KeyValuePair&lt;string, string&gt;.KeyValuePair(string, string)</td></tr>
+<tr><td>44</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>45</td><td>w.BuildMeasurementReplacementCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildMeasurementReplacementCandidate(System.Collections.Generic.IEnumerable&lt;string&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:491</td></tr>
+<tr><td>45</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>46</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>46</td><td>w.ActiveInitializedOffsetKeys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Contains&lt;string&gt;(string)</td></tr>
+<tr><td>46</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>47</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>47</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>47</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>48</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>w.WasConsumed</td><td>resolved</td><td>bool Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.WasConsumed(string, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1442</td></tr>
+<tr><td>48</td><td>w.CaptureSession().ConsumedMeasurementHistory.Count</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_CONSUMED_MEASUREMENT&gt;.Count&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_CONSUMED_MEASUREMENT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_CONSUMED_MEASUREMENT, bool&gt;)</td></tr>
+<tr><td>48</td><td>w.CaptureSession</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CaptureSession() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1425</td></tr>
+<tr><td>49</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>Preview(w,4).Keys.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>49</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>49</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>55</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>55</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>55</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>56</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT.ST_MANUAL_FIELD_RESULT(bool, string) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:257</td></tr>
+<tr><td>57</td><td>Workspace</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>w.BuildMeasurementReplacementCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildMeasurementReplacementCandidate(System.Collections.Generic.IEnumerable&lt;string&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:491</td></tr>
+<tr><td>58</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>w.ValidateCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_VALIDATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ValidateCandidate(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:954</td></tr>
+<tr><td>58</td><td>Throws</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>w.CreateApplySnapshot</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CreateApplySnapshot(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1093</td></tr>
+<tr><td>59</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>59</td><td>w.CaptureSession</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CaptureSession() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1425</td></tr>
+<tr><td>60</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>Workspace</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Dictionary()</td></tr>
+<tr><td>65</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>65</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>66</td><td>w.BuildMeasurementReplacementCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildMeasurementReplacementCandidate(System.Collections.Generic.IEnumerable&lt;string&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:491</td></tr>
+<tr><td>66</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>66</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>66</td><td>w.ValidateCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_VALIDATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ValidateCandidate(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:954</td></tr>
+<tr><td>66</td><td>w.CreateApplySnapshot</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CreateApplySnapshot(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1093</td></tr>
+<tr><td>67</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>w.AbortApply</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.AbortApply(Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1217</td></tr>
+<tr><td>67</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>w.CaptureSession</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CaptureSession() · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1425</td></tr>
+<tr><td>68</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>Throws</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>68</td><td>w.CommitApplied</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CommitApplied(Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT, string, string, System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1140</td></tr>
+<tr><td>69</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>69</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>69</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>69</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>69</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>71</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>73</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>73</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>73</td><td>Point</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>74</td><td>Workspace</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>74</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;.Dictionary()</td></tr>
+<tr><td>74</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>74</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>74</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>74</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET.ST_MANUAL_OFFSET(double, double) · Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:6</td></tr>
+<tr><td>75</td><td>w.PreviewMeasurementReferenceCopy</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewMeasurementReferenceCopy(string, System.Collections.Generic.IEnumerable&lt;string&gt;, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:772</td></tr>
+<tr><td>75</td><td>w.ConfirmMeasurementReferenceCopy</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ConfirmMeasurementReferenceCopy(Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW, System.Collections.Generic.IEnumerable&lt;string&gt;, string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:847</td></tr>
+<tr><td>76</td><td>w.BuildMeasurementReplacementCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.BuildMeasurementReplacementCandidate(System.Collections.Generic.IEnumerable&lt;string&gt;) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:491</td></tr>
+<tr><td>76</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>Offset</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>78</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>78</td><td>w.GetPoint</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.GetPoint(string) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:147</td></tr>
+<tr><td>78</td><td>Preview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>Throws</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>79</td><td>w.PreviewMeasurementReferenceCopy</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewMeasurementReferenceCopy(string, System.Collections.Generic.IEnumerable&lt;string&gt;, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:772</td></tr>
+<tr><td>79</td><td>Throws</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>79</td><td>w.PreviewMeasurementReferenceCopy</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewMeasurementReferenceCopy(string, System.Collections.Generic.IEnumerable&lt;string&gt;, bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:772</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;multiple_selected_cells_commit_once_and_undo_redo_together_without_changing_other_cells&quot;,()=&gt; { var a=Point(1,3,1,cell:1);var b=Point(1,-2,4,cell:3);var outside=Point(1,7,2,cell:2); var w=Workspace([a,b,outside],n…</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,1,cell:1)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,-2,4,cell:3)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,7,2,cell:2)</td></tr>
+<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a=Point(1,3,1,cell:1);</td></tr>
+<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b=Point(1,-2,4,cell:3);</td></tr>
+<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var outside=Point(1,7,2,cell:2);</td></tr>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a=Point(1,3,1,cell:1)</td></tr>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b=Point(1,-2,4,cell:3)</td></tr>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: outside=Point(1,7,2,cell:2)</td></tr>
+<tr><td>17</td><td>assignment</td><td>값을 대상에 대입합니다: [a.Key]=new(10,5)</td></tr>
+<tr><td>17</td><td>assignment</td><td>값을 대상에 대입합니다: [b.Key]=new(20,-5)</td></tr>
+<tr><td>17</td><td>assignment</td><td>값을 대상에 대입합니다: [outside.Key]=new(222,-7)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,outside],new(){[a.Key]=new(10,5),[b.Key]=new(20,-5),[outside.Key]=new(222,-7)})</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[a.Key]=new(10,5),[b.Key]=new(20,-5),[outside.Key]=new(222,-7)}</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(10,5)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,-5)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(222,-7)</td></tr>
+<tr><td>17</td><td>local-declaration</td><td>지역 변수를 선언합니다: var w=Workspace([a,b,outside],new(){[a.Key]=new(10,5),[b.Key]=new(20,-5),[outside.Key]=new(222,-7)});</td></tr>
+<tr><td>17</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: w=Workspace([a,b,outside],new(){[a.Key]=new(10,5),[b.Key]=new(20,-5),[outside.Key]=new(222,-7)})</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(outside.Key)</td></tr>
+<tr><td>18</td><td>local-declaration</td><td>지역 변수를 선언합니다: var outsideBefore=w.GetPoint(outside.Key);</td></tr>
+<tr><td>18</td><td>local-declaration</td><td>지역 변수를 선언합니다: var revisions=w.Revisions.Count;</td></tr>
+<tr><td>18</td><td>local-declaration</td><td>지역 변수를 선언합니다: var undo=w.UndoCount;</td></tr>
+<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: outsideBefore=w.GetPoint(outside.Key)</td></tr>
+<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: revisions=w.Revisions.Count</td></tr>
+<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: undo=w.UndoCount</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,3)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(preview.Keys.ToHashSet().SetEquals([a.Key,b.Key]))</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Keys.ToHashSet().SetEquals([a.Key,b.Key])</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Keys.ToHashSet()</td></tr>
+<tr><td>19</td><td>local-declaration</td><td>지역 변수를 선언합니다: var preview=Preview(w,1,3);</td></tr>
+<tr><td>19</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: preview=Preview(w,1,3)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate(preview.Keys)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(candidate.Rows.Count==2&amp;&amp;candidate.ReplacementCellNo is null)</td></tr>
+<tr><td>20</td><td>local-declaration</td><td>지역 변수를 선언합니다: var candidate=w.BuildMeasurementReplacementCandidate(preview.Keys);</td></tr>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: candidate=w.BuildMeasurementReplacementCandidate(preview.Keys)</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,&quot;MULTI-CELL&quot;)</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(snapshot.ValuesByPointKey.Count==3&amp;&amp;snapshot.Rows.Count==2)</td></tr>
+<tr><td>21</td><td>local-declaration</td><td>지역 변수를 선언합니다: var snapshot=Save(w,&quot;MULTI-CELL&quot;);</td></tr>
+<tr><td>21</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: snapshot=Save(w,&quot;MULTI-CELL&quot;)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[a.Key],13,6)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],18,-1)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[outside.Key],222,-7)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(outside.Key)==outsideBefore&amp;&amp;w.Revisions.Count==revisions+1&amp;&amp;w.UndoCount==undo+1)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(outside.Key)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot()</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(previous,&quot;MULTI-UNDO&quot;,&quot;one undo restores both Cells&quot;)</td></tr>
+<tr><td>24</td><td>local-declaration</td><td>지역 변수를 선언합니다: var previous=w.CreateRestorePreviousSnapshot();</td></tr>
+<tr><td>24</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: previous=w.CreateRestorePreviousSnapshot()</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[a.Key],10,5)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],20,-5)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[outside.Key],222,-7)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestoreNextSnapshot()</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(next,&quot;MULTI-REDO&quot;,&quot;one redo restores both Cells&quot;)</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var next=w.CreateRestoreNextSnapshot();</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: next=w.CreateRestoreNextSnapshot()</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[a.Key],13,6)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],18,-1)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Preview(w,1,3).Keys.Count==0)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,3)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;multi_cell_population_excludes_ng_empty_masked_and_numeric_rows_without_expanding_to_other_cells&quot;,()=&gt; { var a=Point(1,3,1,cell:1);var b=Point(1,2,-1,cell:2);var ng=Point(2,9,9,&quot;NG&quot;,cell:1); var empty=Point(2,judg…</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,1,cell:1)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,2,-1,cell:2)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,9,9,&quot;NG&quot;,cell:1)</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a=Point(1,3,1,cell:1);</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b=Point(1,2,-1,cell:2);</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var ng=Point(2,9,9,&quot;NG&quot;,cell:1);</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a=Point(1,3,1,cell:1)</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b=Point(1,2,-1,cell:2)</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ng=Point(2,9,9,&quot;NG&quot;,cell:1)</td></tr>
+<tr><td>32</td><td>assignment</td><td>값을 대상에 대입합니다: Masked=true</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,judge:&quot;UNMEASURED&quot;,cell:2)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3,31,0,cell:2)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3,cell:1)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,5,5,cell:3)</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var empty=Point(2,judge:&quot;UNMEASURED&quot;,cell:2);</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var numeric=Point(3,31,0,cell:2);</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var masked=Point(3,cell:1) with{Masked=true};</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var outside=Point(1,5,5,cell:3);</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: empty=Point(2,judge:&quot;UNMEASURED&quot;,cell:2)</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: numeric=Point(3,31,0,cell:2)</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: masked=Point(3,cell:1) with{Masked=true}</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: outside=Point(1,5,5,cell:3)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,ng,empty,numeric,masked,outside])</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var w=Workspace([a,b,ng,empty,numeric,masked,outside]);</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var preview=Preview(w,1,2);</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: w=Workspace([a,b,ng,empty,numeric,masked,outside])</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: preview=Preview(w,1,2)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(preview.Total==6&amp;&amp;preview.Keys.ToHashSet().SetEquals([a.Key,b.Key])&amp;&amp;preview.ExcludedNg==1&amp;&amp;preview.ExcludedUnmeasured==1&amp;&amp;preview.ExcludedNumeric==1&amp;&amp;preview.ExcludedMasked==1)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Keys.ToHashSet().SetEquals([a.Key,b.Key])</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Keys.ToHashSet()</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate(preview.Keys)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,&quot;MULTI-ELIGIBLE&quot;)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[point.Key],0,0)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(point.Key)==point)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(point.Key)</td></tr>
+<tr><td>36</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var point in new[]{ng,empty,numeric,masked,outside})</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Preview(w,1,2).Keys.Count==0&amp;&amp;Preview(w,3).Keys.SequenceEqual([outside.Key]))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,3).Keys.SequenceEqual([outside.Key])</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,3)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;multi_cell_commit_preserves_unselected_initialized_and_real_zero_states_raw_and_consumed_ledger&quot;,()=&gt; { var a=Point(1,3,0,cell:1);var b=Point(1,2,0,cell:2); var initialized=Point(1,judge:&quot;UNMEASURED&quot;,cell:3) with{…</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,0,cell:1)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,2,0,cell:2)</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a=Point(1,3,0,cell:1);</td></tr>
+<tr><td>41</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b=Point(1,2,0,cell:2);</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a=Point(1,3,0,cell:1)</td></tr>
+<tr><td>41</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b=Point(1,2,0,cell:2)</td></tr>
+<tr><td>42</td><td>assignment</td><td>값을 대상에 대입합니다: OriginalMeasurement=null</td></tr>
+<tr><td>42</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:&quot;UNMEASURED&quot;,cell:3)</td></tr>
+<tr><td>42</td><td>local-declaration</td><td>지역 변수를 선언합니다: var initialized=Point(1,judge:&quot;UNMEASURED&quot;,cell:3) with{OriginalMeasurement=null,IsMeasurementOffsetInitialized=true};</td></tr>
+<tr><td>42</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: initialized=Point(1,judge:&quot;UNMEASURED&quot;,cell:3) with{OriginalMeasurement=null,IsMeasurementOffsetInitialized=true}</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,0,0,cell:4)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,initialized,realZero])</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var realZero=Point(1,0,0,cell:4);</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var w=Workspace([a,b,initialized,realZero]);</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: realZero=Point(1,0,0,cell:4)</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: w=Workspace([a,b,initialized,realZero])</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.SeedConsumedMeasurements([new(realZero.Key,&quot;PREVIOUS-DURABLE-ZERO&quot;)])</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(realZero.Key,&quot;PREVIOUS-DURABLE-ZERO&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(realZero.Key)</td></tr>
+<tr><td>44</td><td>local-declaration</td><td>지역 변수를 선언합니다: var original=w.GetPoint(realZero.Key).OriginalMeasurement;</td></tr>
+<tr><td>44</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: original=w.GetPoint(realZero.Key).OriginalMeasurement</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate(Preview(w,1,2).Keys)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,&quot;MULTI-PRESERVE&quot;)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveInitializedOffsetKeys.Contains(initialized.OffsetKey)&amp;&amp;w.GetPoint(initialized.Key)==initialized)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveInitializedOffsetKeys.Contains(initialized.OffsetKey)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(initialized.Key)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(realZero.Key)==realZero&amp;&amp;w.GetPoint(realZero.Key).OriginalMeasurement==original&amp;&amp;!w.GetPoint(realZero.Key).IsMeasurementOffsetInitialized)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(realZero.Key)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(realZero.Key)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(realZero.Key)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.WasConsumed(realZero.Key,&quot;PREVIOUS-DURABLE-ZERO&quot;)&amp;&amp;w.CaptureSession().ConsumedMeasurementHistory.Count(x=&gt;x.Key==realZero.Key)==1)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.WasConsumed(realZero.Key,&quot;PREVIOUS-DURABLE-ZERO&quot;)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession().ConsumedMeasurementHistory.Count(x=&gt;x.Key==realZero.Key)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession()</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(Preview(w,4).Keys.SequenceEqual([realZero.Key]))</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,4).Keys.SequenceEqual([realZero.Key])</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,4)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[realZero.Key],0,0)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;multi_cell_shared_shot_conflict_or_field_error_rejects_the_whole_candidate_before_write&quot;,()=&gt; { foreach(var fieldFailure in new[]{false,true}) { var a=Point(1,3,0,cell:1);var sibling=Point(1,fieldFailure?3:4,0,cel…</td></tr>
+<tr><td>53</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var fieldFailure in new[]{false,true})</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,0,cell:1)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,fieldFailure?3:4,0,cell:1,beam:12)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,2,0,cell:2)</td></tr>
+<tr><td>55</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: fieldFailure?3:4</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a=Point(1,3,0,cell:1);</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sibling=Point(1,fieldFailure?3:4,0,cell:1,beam:12);</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b=Point(1,2,0,cell:2);</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a=Point(1,3,0,cell:1)</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sibling=Point(1,fieldFailure?3:4,0,cell:1,beam:12)</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b=Point(1,2,0,cell:2)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(!fieldFailure||p.CellNo!=2,&quot;synthetic Cell2 field failure&quot;)</td></tr>
+<tr><td>56</td><td>local-declaration</td><td>지역 변수를 선언합니다: ManualInspectionFieldEvaluator field=(p,_,_)=&gt;new(!fieldFailure||p.CellNo!=2,&quot;synthetic Cell2 field failure&quot;);</td></tr>
+<tr><td>56</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: field=(p,_,_)=&gt;new(!fieldFailure||p.CellNo!=2,&quot;synthetic Cell2 field failure&quot;)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,sibling,b],evaluator:field)</td></tr>
+<tr><td>57</td><td>local-declaration</td><td>지역 변수를 선언합니다: var w=Workspace([a,sibling,b],evaluator:field);</td></tr>
+<tr><td>57</td><td>local-declaration</td><td>지역 변수를 선언합니다: var active=w.ActiveOffsets;</td></tr>
+<tr><td>57</td><td>local-declaration</td><td>지역 변수를 선언합니다: var revisions=w.Revisions.Count;</td></tr>
+<tr><td>57</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: w=Workspace([a,sibling,b],evaluator:field)</td></tr>
+<tr><td>57</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: active=w.ActiveOffsets</td></tr>
+<tr><td>57</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: revisions=w.Revisions.Count</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate(Preview(w,1,2).Keys)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;w.CreateApplySnapshot(false))</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false)</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.IsBusy&amp;&amp;w.Revisions.Count==revisions&amp;&amp;w.UndoCount==0&amp;&amp;w.CaptureSession().ConsumedMeasurementHistory.Count==0)</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveOffsets[pair.Key]==pair.Value)</td></tr>
+<tr><td>60</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var pair in active)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;multi_cell_aborted_writer_keeps_both_cells_and_consumption_unchanged_until_one_successful_retry&quot;,()=&gt; { var a=Point(1,3,1,cell:1);var b=Point(1,2,-1,cell:2);var w=Workspace([a,b],new(){[a.Key]=new(10,0),[b.Key]=ne…</td></tr>
+<tr><td>65</td><td>assignment</td><td>값을 대상에 대입합니다: [a.Key]=new(10,0)</td></tr>
+<tr><td>65</td><td>assignment</td><td>값을 대상에 대입합니다: [b.Key]=new(20,0)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,1,cell:1)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,2,-1,cell:2)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b],new(){[a.Key]=new(10,0),[b.Key]=new(20,0)})</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[a.Key]=new(10,0),[b.Key]=new(20,0)}</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(10,0)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,0)</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a=Point(1,3,1,cell:1);</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b=Point(1,2,-1,cell:2);</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var w=Workspace([a,b],new(){[a.Key]=new(10,0),[b.Key]=new(20,0)});</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a=Point(1,3,1,cell:1)</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b=Point(1,2,-1,cell:2)</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: w=Workspace([a,b],new(){[a.Key]=new(10,0),[b.Key]=new(20,0)})</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate(Preview(w,1,2).Keys)</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok)</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false)</td></tr>
+<tr><td>66</td><td>local-declaration</td><td>지역 변수를 선언합니다: var failed=w.CreateApplySnapshot(false);</td></tr>
+<tr><td>66</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: failed=w.CreateApplySnapshot(false)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.IsBusy&amp;&amp;failed.Rows.Count==2)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.AbortApply(failed)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.IsBusy&amp;&amp;w.UndoCount==0&amp;&amp;w.CaptureSession().ConsumedMeasurementHistory.Count==0)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession()</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[a.Key],10,0)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],20,0)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;w.CommitApplied(failed,&quot;INVALID-LATE-COMMIT&quot;,&quot;aborted token&quot;))</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(failed,&quot;INVALID-LATE-COMMIT&quot;,&quot;aborted token&quot;)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,&quot;MULTI-RETRY&quot;)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[a.Key],13,1)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],22,-1)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.UndoCount==1&amp;&amp;Preview(w,1,2).ExcludedConsumed==2)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;copied_residuals_across_selected_cells_are_added_once_and_share_duplicate_guards_with_sibling_beams&quot;,()=&gt; { var source=Point(1,3,1,cell:3);var a=Point(1,9,2,&quot;NG&quot;,cell:1);var sibling=Point(1,cell:1,beam:12);var b=P…</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,1,cell:3)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,9,2,&quot;NG&quot;,cell:1)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,cell:1,beam:12)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,cell:2)</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=Point(1,3,1,cell:3);</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a=Point(1,9,2,&quot;NG&quot;,cell:1);</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var sibling=Point(1,cell:1,beam:12);</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b=Point(1,cell:2);</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=Point(1,3,1,cell:3)</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a=Point(1,9,2,&quot;NG&quot;,cell:1)</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: sibling=Point(1,cell:1,beam:12)</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b=Point(1,cell:2)</td></tr>
+<tr><td>74</td><td>assignment</td><td>값을 대상에 대입합니다: [source.Key]=new(10,0)</td></tr>
+<tr><td>74</td><td>assignment</td><td>값을 대상에 대입합니다: [a.Key]=new(20,5)</td></tr>
+<tr><td>74</td><td>assignment</td><td>값을 대상에 대입합니다: [sibling.Key]=new(20,5)</td></tr>
+<tr><td>74</td><td>assignment</td><td>값을 대상에 대입합니다: [b.Key]=new(30,-5)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([source,a,sibling,b],new(){[source.Key]=new(10,0),[a.Key]=new(20,5),[sibling.Key]=new(20,5),[b.Key]=new(30,-5)})</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[source.Key]=new(10,0),[a.Key]=new(20,5),[sibling.Key]=new(20,5),[b.Key]=new(30,-5)}</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(10,0)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,5)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,5)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(30,-5)</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var w=Workspace([source,a,sibling,b],new(){[source.Key]=new(10,0),[a.Key]=new(20,5),[sibling.Key]=new(20,5),[b.Key]=new(30,-5)});</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: w=Workspace([source,a,sibling,b],new(){[source.Key]=new(10,0),[a.Key]=new(20,5),[sibling.Key]=new(20,5),[b.Key]=new(30,-5)})</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewMeasurementReferenceCopy(source.Key,[a.Key,b.Key])</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmMeasurementReferenceCopy(copy,[a.Key,b.Key],&quot;same residual for selected Cells&quot;)</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var raw=a.OriginalMeasurement;</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var copy=w.PreviewMeasurementReferenceCopy(source.Key,[a.Key,b.Key]);</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: raw=a.OriginalMeasurement</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: copy=w.PreviewMeasurementReferenceCopy(source.Key,[a.Key,b.Key])</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate([a.Key,b.Key])</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,&quot;MULTI-COPY&quot;,true)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[source.Key],10,0)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[a.Key],23,6)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[sibling.Key],23,6)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],33,-4)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(a.Key).OriginalMeasurement==raw&amp;&amp;raw!.Judge==&quot;NG&quot;&amp;&amp;Preview(w,1,2).Keys.Count==0)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(a.Key)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Preview(w,1,2)</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;w.PreviewMeasurementReferenceCopy(source.Key,[a.Key,b.Key]))</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewMeasurementReferenceCopy(source.Key,[a.Key,b.Key])</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;w.PreviewMeasurementReferenceCopy(source.Key,[sibling.Key]))</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewMeasurementReferenceCopy(source.Key,[sibling.Key])</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunMultiCellBulkChecks&quot;]
+ N0[&quot;L36 foreach&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L53 foreach&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L60 foreach&quot;]
+ N1 --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L7">LocalFunctionStatement <code>Preview</code> · L7–8</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/MultiCellBulkCases.cs#L7-L8">tests/ManualInspection/MultiCellBulkCases.cs:7–8</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW Preview(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, params int[])</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/MultiCellBulkCases.cs:50:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>w</td><td>Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace</td><td>None</td><td>False /</td></tr>
+<tr><td>cells</td><td>int[]</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>8</td><td>w.PreviewMeasurementReplacement</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.PreviewMeasurementReplacement(System.Collections.Generic.IEnumerable&lt;string&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:368</td></tr>
+<tr><td>8</td><td>w.Points.Where(p=&gt;cells.Contains(p.CellNo)).Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Select&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, string&gt;)</td></tr>
+<tr><td>8</td><td>w.Points.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Where&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>8</td><td>cells.Contains</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;int&gt;.Contains&lt;int&gt;(int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>8</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewMeasurementReplacement(w.Points.Where(p=&gt;cells.Contains(p.CellNo)).Select(p=&gt;p.Key))</td></tr>
+<tr><td>8</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Where(p=&gt;cells.Contains(p.CellNo)).Select(p=&gt;p.Key)</td></tr>
+<tr><td>8</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Where(p=&gt;cells.Contains(p.CellNo))</td></tr>
+<tr><td>8</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: cells.Contains(p.CellNo)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L9">LocalFunctionStatement <code>Save</code> · L9–13</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/MultiCellBulkCases.cs#L9-L13">tests/ManualInspection/MultiCellBulkCases.cs:9–13</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT Save(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, string, bool)</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/MultiCellBulkCases.cs:50:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>w</td><td>Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace</td><td>None</td><td>False /</td></tr>
+<tr><td>revision</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>manual</td><td>bool</td><td>None</td><td>True / false</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>11</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>11</td><td>w.ValidateCandidate</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_VALIDATION Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.ValidateCandidate(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:954</td></tr>
+<tr><td>11</td><td>w.CreateApplySnapshot</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CreateApplySnapshot(bool) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1093</td></tr>
+<tr><td>12</td><td>w.CommitApplied</td><td>resolved</td><td>void Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace.CommitApplied(Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT, string, string, System.Collections.Generic.IReadOnlyDictionary&lt;string, Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET&gt;?) · Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1140</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(manual).Ok)</td></tr>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(manual)</td></tr>
+<tr><td>11</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(manual)</td></tr>
+<tr><td>11</td><td>local-declaration</td><td>지역 변수를 선언합니다: var snapshot=w.CreateApplySnapshot(manual);</td></tr>
+<tr><td>11</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: snapshot=w.CreateApplySnapshot(manual)</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(snapshot,revision,&quot;one synthetic writer transaction for selected Cells&quot;)</td></tr>
+<tr><td>12</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return snapshot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/MultiCellBulkCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

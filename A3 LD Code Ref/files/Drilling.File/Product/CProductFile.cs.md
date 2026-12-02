@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 450b06158f48549c563ec41a8ef58a22614382b29effa8361879af0bcf1d2900 |
 | 파일 분류 | code |
 | 원본 크기/행 | 21,739 bytes / 497 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -86,14 +86,14 @@
 
 ### FieldDeclaration `DefaultReviewBeamNo` · L8–8
 
-[Drilling.File/Product/CProductFile.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L8-L8)
+[Drilling.File/Product/CProductFile.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.File.Product.CProductFile.DefaultReviewBeamNo |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -107,14 +107,14 @@
 
 ### FieldDeclaration `ActiveHeaders` · L9–9
 
-[Drilling.File/Product/CProductFile.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L9-L9)
+[Drilling.File/Product/CProductFile.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.File.Product.CProductFile.ActiveHeaders |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -128,14 +128,14 @@
 
 ### FieldDeclaration `HistoryHeaders` · L10–10
 
-[Drilling.File/Product/CProductFile.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L10-L10)
+[Drilling.File/Product/CProductFile.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.File.Product.CProductFile.HistoryHeaders |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -149,14 +149,14 @@
 
 ### FieldDeclaration `_productRoot` · L11–11
 
-[Drilling.File/Product/CProductFile.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L11-L11)
+[Drilling.File/Product/CProductFile.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile._productRoot |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -179,14 +179,14 @@
 
 ### MethodDeclaration `LoadActive` · L12–39
 
-[Drilling.File/Product/CProductFile.cs:12–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L12-L39)
+[Drilling.File/Product/CProductFile.cs:12–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L12-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Product.ST_PRODUCT_DATA?> Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Product.ST_PRODUCT_DATA?> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -194,7 +194,17 @@
 | --- | --- | --- | --- |
 | cancellationToken | System.Threading.CancellationToken | None | True / null |
 
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+정적 호출자로 확인된 위치:
+
+| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
+| --- | --- | --- |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L41-L41) | store.LoadActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L53-L53) | store.LoadActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L55-L55) | store.LoadActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L63-L63) | store.LoadActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L64-L64) | store.LoadActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L73-L73) | store.LoadActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L75-L75) | store.LoadActive | True |
 
 호출하는 대상과 해석 범위:
 
@@ -260,14 +270,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L27–30
 
-[Drilling.File/Product/CProductFile.cs:27–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L27-L30)
+[Drilling.File/Product/CProductFile.cs:27–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L27-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesItem(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -296,14 +306,14 @@ flowchart TD
 
 ### MethodDeclaration `LoadCompactActive` · L41–96
 
-[Drilling.File/Product/CProductFile.cs:41–96](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L41-L96)
+[Drilling.File/Product/CProductFile.cs:41–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L41-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Product.ST_PRODUCT_DATA? Drilling.File.Product.CProductFile.LoadCompactActive(System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Product.ST_PRODUCT_DATA? |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -315,7 +325,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L37-L37) | LoadCompactActive | False |
+| [Drilling.File/Product/CProductFile.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L37-L37) | LoadCompactActive | False |
 
 호출하는 대상과 해석 범위:
 
@@ -445,14 +455,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L52–55
 
-[Drilling.File/Product/CProductFile.cs:52–55](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L52-L55)
+[Drilling.File/Product/CProductFile.cs:52–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L52-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -479,14 +489,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L68–71
 
-[Drilling.File/Product/CProductFile.cs:68–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L68-L71)
+[Drilling.File/Product/CProductFile.cs:68–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L68-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectName(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -506,14 +516,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L73–76
 
-[Drilling.File/Product/CProductFile.cs:73–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L73-L76)
+[Drilling.File/Product/CProductFile.cs:73–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L73-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectValue(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -540,14 +550,14 @@ flowchart TD
 
 ### MethodDeclaration `SaveActive` · L98–169
 
-[Drilling.File/Product/CProductFile.cs:98–169](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L98-L169)
+[Drilling.File/Product/CProductFile.cs:98–169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L98-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -556,7 +566,16 @@ flowchart TD
 | product | Drilling.Common.Product.ST_PRODUCT_DATA | None | False /  |
 | cancellationToken | System.Threading.CancellationToken | None | True / null |
 
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+정적 호출자로 확인된 위치:
+
+| 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
+| --- | --- | --- |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L41-L41) | store.SaveActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L53-L53) | store.SaveActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L55-L55) | store.SaveActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L64-L64) | store.SaveActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L73-L73) | store.SaveActive | True |
+| [tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L75-L75) | store.SaveActive | True |
 
 호출하는 대상과 해석 범위:
 
@@ -705,14 +724,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L107–110
 
-[Drilling.File/Product/CProductFile.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L107-L110)
+[Drilling.File/Product/CProductFile.cs:107–110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L107-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -739,14 +758,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L112–115
 
-[Drilling.File/Product/CProductFile.cs:112–115](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L112-L115)
+[Drilling.File/Product/CProductFile.cs:112–115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L112-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectKey(System.Collections.Generic.KeyValuePair<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -766,14 +785,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildRecipeParameterCompactRow` · L117–120
 
-[Drilling.File/Product/CProductFile.cs:117–120](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L117-L120)
+[Drilling.File/Product/CProductFile.cs:117–120](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L117-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string> BuildRecipeParameterCompactRow(System.Collections.Generic.KeyValuePair<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -800,14 +819,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectCellNo` · L147–150
 
-[Drilling.File/Product/CProductFile.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L147-L150)
+[Drilling.File/Product/CProductFile.cs:147–150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L147-L150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int SelectCellNo(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -827,14 +846,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectShotKey` · L152–155
 
-[Drilling.File/Product/CProductFile.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L152-L155)
+[Drilling.File/Product/CProductFile.cs:152–155](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L152-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectShotKey(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -854,14 +873,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteActiveProductAtomically` · L171–191
 
-[Drilling.File/Product/CProductFile.cs:171–191](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L171-L191)
+[Drilling.File/Product/CProductFile.cs:171–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L171-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.Product.CProductFile.WriteActiveProductAtomically(System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -873,7 +892,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L167-L167) | WriteActiveProductAtomically | False |
+| [Drilling.File/Product/CProductFile.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L167-L167) | WriteActiveProductAtomically | False |
 
 호출하는 대상과 해석 범위:
 
@@ -926,14 +945,14 @@ flowchart TD
 
 ### MethodDeclaration `ClearActive` · L193–198
 
-[Drilling.File/Product/CProductFile.cs:193–198](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L193-L198)
+[Drilling.File/Product/CProductFile.cs:193–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L193-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.Product.CProductFile.ClearActive(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -964,14 +983,14 @@ flowchart TD
 
 ### MethodDeclaration `AppendHistory` · L200–212
 
-[Drilling.File/Product/CProductFile.cs:200–212](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L200-L212)
+[Drilling.File/Product/CProductFile.cs:200–212](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L200-L212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.Product.CProductFile.AppendHistory(Drilling.Common.Product.ST_PRODUCT_HISTORY, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1023,14 +1042,14 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L214–245
 
-[Drilling.File/Product/CProductFile.cs:214–245](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L214-L245)
+[Drilling.File/Product/CProductFile.cs:214–245](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L214-L245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Drilling.Common.Product.ST_PRODUCT_HISTORY>> Drilling.File.Product.CProductFile.LoadHistory(int, int, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Drilling.Common.Product.ST_PRODUCT_HISTORY>> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1091,14 +1110,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L218–221
 
-[Drilling.File/Product/CProductFile.cs:218–221](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L218-L221)
+[Drilling.File/Product/CProductFile.cs:218–221](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L218-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTime SelectValue(int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.DateTime |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1125,14 +1144,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectHistoryPath` · L223–226
 
-[Drilling.File/Product/CProductFile.cs:223–226](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L223-L226)
+[Drilling.File/Product/CProductFile.cs:223–226](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L223-L226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectHistoryPath(System.DateTime) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1161,14 +1180,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L228–231
 
-[Drilling.File/Product/CProductFile.cs:228–231](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L228-L231)
+[Drilling.File/Product/CProductFile.cs:228–231](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L228-L231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.Common.Product.ST_PRODUCT_HISTORY?) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1188,14 +1207,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectItem` · L233–236
 
-[Drilling.File/Product/CProductFile.cs:233–236](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L233-L236)
+[Drilling.File/Product/CProductFile.cs:233–236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L233-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Product.ST_PRODUCT_HISTORY SelectItem(Drilling.Common.Product.ST_PRODUCT_HISTORY?) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.Product.ST_PRODUCT_HISTORY |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1215,14 +1234,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectOccurredAt` · L238–241
 
-[Drilling.File/Product/CProductFile.cs:238–241](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L238-L241)
+[Drilling.File/Product/CProductFile.cs:238–241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L238-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset SelectOccurredAt(Drilling.Common.Product.ST_PRODUCT_HISTORY) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1242,22 +1261,22 @@ flowchart TD
 
 ### MethodDeclaration `GetActiveProductPath` · L247–250
 
-[Drilling.File/Product/CProductFile.cs:247–250](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L247-L250)
+[Drilling.File/Product/CProductFile.cs:247–250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L247-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile.GetActiveProductPath() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L15-L15) | GetActiveProductPath | False |
-| [Drilling.File/Product/CProductFile.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L173-L173) | GetActiveProductPath | False |
-| [Drilling.File/Product/CProductFile.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L196-L196) | GetActiveProductPath | False |
+| [Drilling.File/Product/CProductFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L15-L15) | GetActiveProductPath | False |
+| [Drilling.File/Product/CProductFile.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L173-L173) | GetActiveProductPath | False |
+| [Drilling.File/Product/CProductFile.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L196-L196) | GetActiveProductPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1276,14 +1295,14 @@ flowchart TD
 
 ### MethodDeclaration `GetHistoryPath` · L252–255
 
-[Drilling.File/Product/CProductFile.cs:252–255](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L252-L255)
+[Drilling.File/Product/CProductFile.cs:252–255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L252-L255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile.GetHistoryPath(System.DateTimeOffset) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1295,8 +1314,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L203-L203) | GetHistoryPath | False |
-| [Drilling.File/Product/CProductFile.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L225-L225) | GetHistoryPath | False |
+| [Drilling.File/Product/CProductFile.cs:203–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L203-L203) | GetHistoryPath | False |
+| [Drilling.File/Product/CProductFile.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L225-L225) | GetHistoryPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1317,14 +1336,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateReview` · L257–268
 
-[Drilling.File/Product/CProductFile.cs:257–268](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L257-L268)
+[Drilling.File/Product/CProductFile.cs:257–268](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L257-L268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.Product.CProductFile.ValidateReview(Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1336,7 +1355,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L67-L67) | ValidateReview | False |
+| [Drilling.File/Product/CProductFile.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L67-L67) | ValidateReview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1371,14 +1390,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseCompactReview` · L270–327
 
-[Drilling.File/Product/CProductFile.cs:270–327](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L270-L327)
+[Drilling.File/Product/CProductFile.cs:270–327](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L270-L327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA Drilling.File.Product.CProductFile.ParseCompactReview(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1391,7 +1410,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L66-L66) | ParseCompactReview | False |
+| [Drilling.File/Product/CProductFile.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L66-L66) | ParseCompactReview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1509,14 +1528,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L272–275
 
-[Drilling.File/Product/CProductFile.cs:272–275](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L272-L275)
+[Drilling.File/Product/CProductFile.cs:272–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L272-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1543,14 +1562,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectCellNo` · L277–280
 
-[Drilling.File/Product/CProductFile.cs:277–280](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L277-L280)
+[Drilling.File/Product/CProductFile.cs:277–280](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L277-L280)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int SelectCellNo(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1570,14 +1589,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectShotKey` · L282–285
 
-[Drilling.File/Product/CProductFile.cs:282–285](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L282-L285)
+[Drilling.File/Product/CProductFile.cs:282–285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L282-L285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectShotKey(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1597,14 +1616,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadSection` · L329–357
 
-[Drilling.File/Product/CProductFile.cs:329–357](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L329-L357)
+[Drilling.File/Product/CProductFile.cs:329–357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L329-L357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, string> Drilling.File.Product.CProductFile.ReadSection(System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyDictionary<string, string>>, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1617,12 +1636,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L43-L43) | ReadSection | False |
-| [Drilling.File/Product/CProductFile.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L51-L51) | ReadSection | False |
-| [Drilling.File/Product/CProductFile.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L62-L62) | ReadSection | False |
-| [Drilling.File/Product/CProductFile.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L63-L63) | ReadSection | False |
-| [Drilling.File/Product/CProductFile.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L64-L64) | ReadSection | False |
-| [Drilling.File/Product/CProductFile.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L65-L65) | ReadSection | False |
+| [Drilling.File/Product/CProductFile.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L43-L43) | ReadSection | False |
+| [Drilling.File/Product/CProductFile.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L51-L51) | ReadSection | False |
+| [Drilling.File/Product/CProductFile.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L62-L62) | ReadSection | False |
+| [Drilling.File/Product/CProductFile.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L63-L63) | ReadSection | False |
+| [Drilling.File/Product/CProductFile.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L64-L64) | ReadSection | False |
+| [Drilling.File/Product/CProductFile.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L65-L65) | ReadSection | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1647,14 +1666,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesSectionType` · L331–334
 
-[Drilling.File/Product/CProductFile.cs:331–334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L331-L334)
+[Drilling.File/Product/CProductFile.cs:331–334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L331-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesSectionType(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1683,14 +1702,14 @@ flowchart TD
 
 ### LocalFunctionStatement `HasSectionName` · L336–339
 
-[Drilling.File/Product/CProductFile.cs:336–339](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L336-L339)
+[Drilling.File/Product/CProductFile.cs:336–339](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L336-L339)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool HasSectionName(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1719,14 +1738,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectGroupKey` · L341–344
 
-[Drilling.File/Product/CProductFile.cs:341–344](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L341-L344)
+[Drilling.File/Product/CProductFile.cs:341–344](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L341-L344)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectGroupKey(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1753,14 +1772,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectKey` · L346–349
 
-[Drilling.File/Product/CProductFile.cs:346–349](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L346-L349)
+[Drilling.File/Product/CProductFile.cs:346–349](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L346-L349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectKey(System.Linq.IGrouping<string, System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1780,14 +1799,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L351–354
 
-[Drilling.File/Product/CProductFile.cs:351–354](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L351-L354)
+[Drilling.File/Product/CProductFile.cs:351–354](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L351-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectValue(System.Linq.IGrouping<string, System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1816,14 +1835,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadAny` · L359–370
 
-[Drilling.File/Product/CProductFile.cs:359–370](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L359-L370)
+[Drilling.File/Product/CProductFile.cs:359–370](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L359-L370)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile.ReadAny(System.Collections.Generic.IReadOnlyDictionary<string, string>, params string[]) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1836,36 +1855,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L44-L44) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L75-L75) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L80-L80) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L81-L81) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L86-L86) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L87-L87) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L88-L88) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L89-L89) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L90-L90) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L92-L92) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L92-L92) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L92-L92) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L303-L303) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L304-L304) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L305-L305) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L306-L306) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L307-L307) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L308-L308) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L312-L312) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L313-L313) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L316-L316) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L317-L317) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L318-L318) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L319-L319) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L320-L320) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L321-L321) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L322-L322) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L323-L323) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L324-L324) | ReadAny | False |
-| [Drilling.File/Product/CProductFile.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L325-L325) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L44-L44) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L75-L75) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L80-L80) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L81-L81) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L86-L86) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L87-L87) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L88-L88) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L89-L89) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L90-L90) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L303-L303) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L304-L304) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L305-L305) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L306-L306) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L307-L307) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:308–308](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L308-L308) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L312-L312) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L313-L313) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L316-L316) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:317–317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L317-L317) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L318-L318) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L319-L319) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L320-L320) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L321-L321) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L322-L322) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:323–323](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L323-L323) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L324-L324) | ReadAny | False |
+| [Drilling.File/Product/CProductFile.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L325-L325) | ReadAny | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1898,14 +1917,14 @@ flowchart TD
 
 ### MethodDeclaration `AddCompactRow` · L372–375
 
-[Drilling.File/Product/CProductFile.cs:372–375](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L372-L375)
+[Drilling.File/Product/CProductFile.cs:372–375](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L372-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.Product.CProductFile.AddCompactRow(System.Collections.Generic.ICollection<System.Collections.Generic.IReadOnlyDictionary<string, string>>, string, string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1920,33 +1939,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L104-L104) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L123-L123) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L124-L124) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L125-L125) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L126-L126) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L127-L127) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L128-L128) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L129-L129) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L130-L130) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L131-L131) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L132-L132) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L133-L133) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L134-L134) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L135-L135) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L136-L136) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L137-L137) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L138-L138) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L139-L139) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L140-L140) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L141-L141) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L144-L144) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L159-L159) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L160-L160) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L161-L161) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L162-L162) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L163-L163) | AddCompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L164-L164) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L104-L104) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L123-L123) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:124–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L124-L124) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L125-L125) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L126-L126) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L127-L127) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L128-L128) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L129-L129) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L130-L130) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:131–131](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L131-L131) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L132-L132) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:133–133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L133-L133) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L134-L134) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L135-L135) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:136–136](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L136-L136) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L137-L137) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L138-L138) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L139-L139) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L140-L140) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L141-L141) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L144-L144) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L159-L159) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L160-L160) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:161–161](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L161-L161) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L162-L162) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L163-L163) | AddCompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:164–164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L164-L164) | AddCompactRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1966,14 +1985,14 @@ flowchart TD
 
 ### MethodDeclaration `CompactRow` · L377–385
 
-[Drilling.File/Product/CProductFile.cs:377–385](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L377-L385)
+[Drilling.File/Product/CProductFile.cs:377–385](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L377-L385)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.Product.CProductFile.CompactRow(string, string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -1987,8 +2006,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L119-L119) | CompactRow | False |
-| [Drilling.File/Product/CProductFile.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L374-L374) | CompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L119-L119) | CompactRow | False |
+| [Drilling.File/Product/CProductFile.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L374-L374) | CompactRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2010,14 +2029,14 @@ flowchart TD
 
 ### MethodDeclaration `IsCompactProductCoreName` · L387–390
 
-[Drilling.File/Product/CProductFile.cs:387–390](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L387-L390)
+[Drilling.File/Product/CProductFile.cs:387–390](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L387-L390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.File.Product.CProductFile.IsCompactProductCoreName(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2029,7 +2048,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L109-L109) | IsCompactProductCoreName | False |
+| [Drilling.File/Product/CProductFile.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L109-L109) | IsCompactProductCoreName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2050,14 +2069,14 @@ flowchart TD
 
 ### MethodDeclaration `DefaultText` · L392–395
 
-[Drilling.File/Product/CProductFile.cs:392–395](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L392-L395)
+[Drilling.File/Product/CProductFile.cs:392–395](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L392-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile.DefaultText(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2070,8 +2089,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L87-L87) | DefaultText | False |
-| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L92-L92) | DefaultText | False |
+| [Drilling.File/Product/CProductFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L87-L87) | DefaultText | False |
+| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92) | DefaultText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2091,14 +2110,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseInt` · L397–400
 
-[Drilling.File/Product/CProductFile.cs:397–400](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L397-L400)
+[Drilling.File/Product/CProductFile.cs:397–400](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L397-L400)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.File.Product.CProductFile.ParseInt(string, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2111,12 +2130,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L303-L303) | ParseInt | False |
-| [Drilling.File/Product/CProductFile.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L304-L304) | ParseInt | False |
-| [Drilling.File/Product/CProductFile.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L305-L305) | ParseInt | False |
-| [Drilling.File/Product/CProductFile.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L320-L320) | ParseInt | False |
-| [Drilling.File/Product/CProductFile.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L324-L324) | ParseInt | False |
-| [Drilling.File/Product/CProductFile.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L325-L325) | ParseInt | False |
+| [Drilling.File/Product/CProductFile.cs:303–303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L303-L303) | ParseInt | False |
+| [Drilling.File/Product/CProductFile.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L304-L304) | ParseInt | False |
+| [Drilling.File/Product/CProductFile.cs:305–305](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L305-L305) | ParseInt | False |
+| [Drilling.File/Product/CProductFile.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L320-L320) | ParseInt | False |
+| [Drilling.File/Product/CProductFile.cs:324–324](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L324-L324) | ParseInt | False |
+| [Drilling.File/Product/CProductFile.cs:325–325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L325-L325) | ParseInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2136,14 +2155,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseNullableInt` · L402–405
 
-[Drilling.File/Product/CProductFile.cs:402–405](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L402-L405)
+[Drilling.File/Product/CProductFile.cs:402–405](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L402-L405)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int? Drilling.File.Product.CProductFile.ParseNullableInt(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int? |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2155,7 +2174,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L321-L321) | ParseNullableInt | False |
+| [Drilling.File/Product/CProductFile.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L321-L321) | ParseNullableInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2175,14 +2194,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseNullableDouble` · L407–410
 
-[Drilling.File/Product/CProductFile.cs:407–410](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L407-L410)
+[Drilling.File/Product/CProductFile.cs:407–410](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L407-L410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double? Drilling.File.Product.CProductFile.ParseNullableDouble(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double? |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2194,12 +2213,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L88-L88) | ParseNullableDouble | False |
-| [Drilling.File/Product/CProductFile.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L89-L89) | ParseNullableDouble | False |
-| [Drilling.File/Product/CProductFile.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L90-L90) | ParseNullableDouble | False |
-| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L92-L92) | ParseNullableDouble | False |
-| [Drilling.File/Product/CProductFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L306-L306) | ParseNullableDouble | False |
-| [Drilling.File/Product/CProductFile.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L307-L307) | ParseNullableDouble | False |
+| [Drilling.File/Product/CProductFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L88-L88) | ParseNullableDouble | False |
+| [Drilling.File/Product/CProductFile.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L89-L89) | ParseNullableDouble | False |
+| [Drilling.File/Product/CProductFile.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L90-L90) | ParseNullableDouble | False |
+| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92) | ParseNullableDouble | False |
+| [Drilling.File/Product/CProductFile.cs:306–306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L306-L306) | ParseNullableDouble | False |
+| [Drilling.File/Product/CProductFile.cs:307–307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L307-L307) | ParseNullableDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2219,14 +2238,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatDouble` · L412–415
 
-[Drilling.File/Product/CProductFile.cs:412–415](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L412-L415)
+[Drilling.File/Product/CProductFile.cs:412–415](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L412-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile.FormatDouble(double?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2238,10 +2257,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L125-L125) | FormatDouble | False |
-| [Drilling.File/Product/CProductFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L126-L126) | FormatDouble | False |
-| [Drilling.File/Product/CProductFile.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L127-L127) | FormatDouble | False |
-| [Drilling.File/Product/CProductFile.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L130-L130) | FormatDouble | False |
+| [Drilling.File/Product/CProductFile.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L125-L125) | FormatDouble | False |
+| [Drilling.File/Product/CProductFile.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L126-L126) | FormatDouble | False |
+| [Drilling.File/Product/CProductFile.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L127-L127) | FormatDouble | False |
+| [Drilling.File/Product/CProductFile.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L130-L130) | FormatDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2260,14 +2279,14 @@ flowchart TD
 
 ### MethodDeclaration `ToHistoryRow` · L417–431
 
-[Drilling.File/Product/CProductFile.cs:417–431](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L417-L431)
+[Drilling.File/Product/CProductFile.cs:417–431](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L417-L431)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.File.Product.CProductFile.ToHistoryRow(Drilling.Common.Product.ST_PRODUCT_HISTORY) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2279,8 +2298,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L207-L207) | ToHistoryRow | False |
-| [Drilling.File/Product/CProductFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L208-L208) | ToHistoryRow | False |
+| [Drilling.File/Product/CProductFile.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L207-L207) | ToHistoryRow | False |
+| [Drilling.File/Product/CProductFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L208-L208) | ToHistoryRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2310,14 +2329,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseHistory` · L433–451
 
-[Drilling.File/Product/CProductFile.cs:433–451](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L433-L451)
+[Drilling.File/Product/CProductFile.cs:433–451](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L433-L451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Product.ST_PRODUCT_HISTORY? Drilling.File.Product.CProductFile.ParseHistory(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Product.ST_PRODUCT_HISTORY? |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2375,14 +2394,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteRowsAtomically` · L453–472
 
-[Drilling.File/Product/CProductFile.cs:453–472](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L453-L472)
+[Drilling.File/Product/CProductFile.cs:453–472](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L453-L472)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.Product.CProductFile.WriteRowsAtomically(string, System.Collections.Generic.IReadOnlyList<string>, System.Collections.Generic.IReadOnlyList<System.Collections.Generic.IReadOnlyDictionary<string, string>>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2396,7 +2415,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L210-L210) | WriteRowsAtomically | False |
+| [Drilling.File/Product/CProductFile.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L210-L210) | WriteRowsAtomically | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2445,14 +2464,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseEnum` · L474–478
 
-[Drilling.File/Product/CProductFile.cs:474–478](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L474-L478)
+[Drilling.File/Product/CProductFile.cs:474–478](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L474-L478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | T Drilling.File.Product.CProductFile.ParseEnum<T>(string, T) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | T |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2465,9 +2484,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L86-L86) | ParseEnum | False |
-| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L92-L92) | ParseEnum | False |
-| [Drilling.File/Product/CProductFile.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L312-L312) | ParseEnum | False |
+| [Drilling.File/Product/CProductFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L86-L86) | ParseEnum | False |
+| [Drilling.File/Product/CProductFile.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92) | ParseEnum | False |
+| [Drilling.File/Product/CProductFile.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L312-L312) | ParseEnum | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2487,14 +2506,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatDate` · L480–483
 
-[Drilling.File/Product/CProductFile.cs:480–483](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L480-L483)
+[Drilling.File/Product/CProductFile.cs:480–483](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L480-L483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.Product.CProductFile.FormatDate(System.DateTimeOffset?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2506,8 +2525,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L144-L144) | FormatDate | False |
-| [Drilling.File/Product/CProductFile.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L421-L421) | FormatDate | False |
+| [Drilling.File/Product/CProductFile.cs:144–144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L144-L144) | FormatDate | False |
+| [Drilling.File/Product/CProductFile.cs:421–421](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L421-L421) | FormatDate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2526,14 +2545,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseDate` · L485–488
 
-[Drilling.File/Product/CProductFile.cs:485–488](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L485-L488)
+[Drilling.File/Product/CProductFile.cs:485–488](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L485-L488)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.File.Product.CProductFile.ParseDate(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2545,8 +2564,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L313-L313) | ParseDate | False |
-| [Drilling.File/Product/CProductFile.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L435-L435) | ParseDate | False |
+| [Drilling.File/Product/CProductFile.cs:313–313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L313-L313) | ParseDate | False |
+| [Drilling.File/Product/CProductFile.cs:435–435](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L435-L435) | ParseDate | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2566,14 +2585,14 @@ flowchart TD
 
 ### MethodDeclaration `DeleteIfExists` · L490–496
 
-[Drilling.File/Product/CProductFile.cs:490–496](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L490-L496)
+[Drilling.File/Product/CProductFile.cs:490–496](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L490-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.Product.CProductFile.DeleteIfExists(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.Product.CProductFile |
+| 소속 타입 | source:Drilling.File/Product/CProductFile.cs:126:ClassDeclaration |
 
 입력 계약:
 
@@ -2585,9 +2604,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/Product/CProductFile.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L189-L189) | DeleteIfExists | False |
-| [Drilling.File/Product/CProductFile.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L196-L196) | DeleteIfExists | False |
-| [Drilling.File/Product/CProductFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/Product/CProductFile.cs#L470-L470) | DeleteIfExists | False |
+| [Drilling.File/Product/CProductFile.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L189-L189) | DeleteIfExists | False |
+| [Drilling.File/Product/CProductFile.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L196-L196) | DeleteIfExists | False |
+| [Drilling.File/Product/CProductFile.cs:470–470](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L470-L470) | DeleteIfExists | False |
 
 호출하는 대상과 해석 범위:
 

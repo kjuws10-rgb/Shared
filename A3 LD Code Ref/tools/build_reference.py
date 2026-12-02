@@ -9,9 +9,9 @@ from pathlib import Path
 from urllib.parse import quote,unquote
 from datetime import datetime, timezone
 
-VERSION = '1.1.5'
+VERSION = '12.02.0'
 REPO = 'https://github.com/kjuws10-rgb/A3Drilling'
-CODE_EXT = {'.cs','.xaml','.ascript','.scan','.csproj','.sln','.config','.xml','.json'}
+CODE_EXT = {'.cs','.xaml','.ascript','.scan','.csproj','.sln','.config','.xml','.json','.py','.html'}
 TEXT_EXT = CODE_EXT | {'.md','.txt','.gitignore','.gitattributes','.editorconfig','.props','.targets','.csv','.bak'}
 EOL = ' ⟦EOL⟧'
 MARKDOWN_TRANSPORT_BYTES = 8_000_000
@@ -35,6 +35,9 @@ def digest(p):
 
 def operational_json(path):
     return path.startswith('Data/') and Path(path).suffix.lower()=='.json'
+
+def optional_reference(path):
+    return path.startswith(('Data/','docs/'))
 
 def json_shape(text):
     """Describe structure only. Never serialize runtime values, even on parse errors."""
@@ -160,6 +163,9 @@ def module(path):
         return '/'.join(ps[:2]) if len(ps)>2 else ps[0]
     return ps[0]
 def purpose(path):
+    if path.startswith('docs/'):return '소스 저장소의 설명·예시·과거 검증 보고서입니다. 현재 구현 원문 및 이번 실행의 검증 결과와 구분하며 선택 검색 자료로 제공합니다. Git 원문과 출처는 전량 보존합니다.'
+    if path.endswith('.py'):return '저장소에 포함된 Python 보조/검증 소스입니다. 원문을 정적으로 설명하며 이 레퍼런스 생성이 해당 프로그램을 실행했다는 뜻은 아닙니다.'
+    if path.endswith('.html'):return '저장소의 HTML 소스입니다. 원문은 코드 블록/주석 사본으로 보존하며 원본 페이지나 포함된 스크립트를 실행하지 않습니다.'
     if '/Review/' in path:return '리뷰 계획·측정·결과 해석 계층입니다. 물리 이동 좌표와 Vision 식별 패킷, 측정 저장의 역할을 별도로 확인합니다.'
     if '/Station/' in path:return '설비·가공·Stage 시퀀스와 단계 상태를 연결하는 계층입니다. 실제 호출 순서는 본문·상태 조건과 수동 해설장을 함께 확인합니다.'
     if '/Correction/' in path:return '보정 계산·설정·원본/적용값의 관계를 다루는 계층입니다. 값의 좌표계와 단위는 호출부의 근거를 따릅니다.'
@@ -274,7 +280,7 @@ class Builder:
         s+='변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.\n\n'
         return s
     def add_rag(self,path,sha,a,b,title,text,kind='syntax_reference'):
-        self.rag.append({'id':key(path+'\0'+str(a)+'\0'+str(b)+'\0'+title),'source_repository':REPO+'.git','source_branch':'master','source_commit':self.commit,'source_path':path,'source_sha256':sha,'source_start_line':a,'source_end_line':b,'evidence_kind':kind,'title':title,'text':text})
+        self.rag.append({'id':key(path+'\0'+str(a)+'\0'+str(b)+'\0'+title),'source_repository':REPO+'.git','source_branch':'master','source_commit':self.commit,'source_path':path,'source_sha256':sha,'source_start_line':a,'source_end_line':b,'evidence_kind':kind,'retrieval_scope':'optional_reference' if optional_reference(path) else 'primary_source','title':title,'text':text})
     def annotated(self,path,lines,f):
         ops=collections.defaultdict(list);starts={};active=[]
         if f:
@@ -359,7 +365,8 @@ class Builder:
         else:
             s+='## 설정/빌드 연결\n\n'+purpose(path)+'\n\n'
             for start in range(1,len(lines)+1,36):
-                end=min(len(lines),start+35);raw='\n'.join(f'L{i} | {lines[i-1]}'+EOL for i in range(start,end+1));self.add_rag(path,sha,start,end,Path(path).name,raw,'configuration_source')
+                end=min(len(lines),start+35);raw='\n'.join(f'L{i} | {lines[i-1]}'+EOL for i in range(start,end+1));language={'.py':'python','.html':'html','.md':'markdown'}.get(ext) or ({'.json':'json','.md':'markdown'}.get(ext,'text') if path.startswith('docs/') else None)
+                self.add_rag(path,sha,start,end,Path(path).name,('```'+language+'\n'+raw+'\n```') if language else raw,'source_document_reference' if path.startswith('docs/') else 'configuration_source')
         if not binary and not data_schema:
             ann=self.annotated(path,lines,f);annrel=Path('..')/Path('../'*len(Path(path).parts[0:-1]))/ann.relative_to(self.out)
             s+='## 원문 전체 주석 해설본\n\n[원본 모든 행과 행별 해설 보기]('+str(annrel).replace('\\','/')+')\n\n원본을 빠뜨리거나 임의로 줄이지 않았습니다. `L000001 |` 표시는 원본 행 번호, `// 해설`은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.\n\n'
@@ -371,6 +378,7 @@ class Builder:
         body='<p><a href="../'+quote(docpath,safe='/')+'">Markdown 원문</a> · <a href="'+src_url(self.commit,path)+'">Git 원본</a></p>'+body
         put(self.out/pagepath,page(path,body))
         item={'id':fid,'path':path,'module':module(path),'kind':kind,'sha256':sha,'bytes':size,'lines':len(lines),'types':len(f.get('types',[])) if f else 0,'members':len(f.get('members',[])) if f else 0,'calls':len(f.get('calls',[])) if f else 0,'document':docpath,'html':pagepath,'diagram':svgpath,'annotation':('annotated/'+path+'.annotated.txt') if not binary and not data_schema else None,'coverage':'structural_full_source' if kind=='code' else 'schema_only' if data_schema else 'binary_metadata_only' if binary else 'reference_source'}
+        item['retrievalScope']='optional_reference' if optional_reference(path) else 'primary_source'
         item['search']=purpose(path)+' '+(' '.join(m.get('name','') for m in f.get('members',[])) if f else '')+' '+('리뷰 측정 검사 좌표 Review Vision' if 'review' in path.lower() else '비전 통신 Vision' if 'vision' in path.lower() else '레시피 Recipe' if 'recipe' in path.lower() else '보정 오프셋 Offset' if 'offset' in path.lower() or 'correction' in path.lower() else '')
         self.catalog.append(item);self.coverage.append(item)
         return len(s)
@@ -393,6 +401,7 @@ class Builder:
         groups=collections.Counter(x['kind'] for x in self.catalog)
         manifest={'schemaVersion':'a3-code-reference/1','generatorVersion':VERSION,'sourceRepository':REPO+'.git','sourceBranch':'master','sourceCommit':self.commit,'generatedAt':datetime.now(timezone.utc).isoformat(),'coverage':{'trackedFiles':len(self.tracked),'filePages':len(self.catalog),'byKind':dict(groups),'csharpFiles':len(self.cs),'typeCount':sum(x['types'] for x in self.catalog),'memberCount':sum(x['members'] for x in self.catalog),'callSites':sum(x['calls'] for x in self.catalog),'sourceLines':sum(x['lines'] for x in self.catalog),'annotatedFiles':sum(bool(x['annotation']) for x in self.catalog),'ragRecords':len(self.rag)},'semanticScope':self.model.get('analysisScope'),'syntaxSummary':self.model.get('summary'),'originalSourceModified':False,'detailedReview':'Agent-authored and cross-checked static tracing chapters cover selected critical domains; generated per-file/member/line explanations are structural analysis, not human semantic certification','build':'Equipment project not built/executed by documentation generator','operationalRecords':'CSV record bodies omitted; schema and definitions only','binaryPolicy':'names/path/size/SHA only; no code load or decompilation'}
         manifest['operationalRecords']='CSV and Data JSON runtime record bodies omitted; schema and definitions only'
+        manifest['retrievalPolicy']='Primary: implementation/configuration and authored manual. Optional: Data generated evidence and docs source reports. JSONL and individual documents retain every record; docs JSON values are not schema-filtered.'
         manifest['extractorVersion']=self.model.get('generatorVersion')
         manifest['xamlCoverage']=dict(self.xaml_counts)
         manifest['memberScope']='Explicit C# source declarations; compiler-synthesized record/primary-constructor members and WPF-generated fields are not counted. Static XAML named elements/events/bindings are recorded separately in metadata/xaml.'
@@ -426,7 +435,7 @@ class Builder:
                     put(root/f'reference-{n:03d}.jsonl',''.join(shard));n+=1;shard=[];size=0
                 shard.append(data);size+=len(data.encode())
                 block='## '+rec['title']+'\n\nsource_repository: '+rec['source_repository']+'\nsource_commit: '+self.commit+'\nsource_path: '+rec['source_path']+'\nsource_sha256: '+rec['source_sha256']+'\nsource_lines: '+str(rec['source_start_line'])+'–'+str(rec['source_end_line'])+'\nevidence_kind: '+rec['evidence_kind']+'\n\n'+rec['text']+'\n\n'
-                if rec['source_path'].startswith('Data/'):generated.write_record(block)
+                if optional_reference(rec['source_path']):generated.write_record(block)
                 else:primary.write(block)
         generated.close()
         if shard:put(root/f'reference-{n:03d}.jsonl',''.join(shard))
@@ -436,7 +445,7 @@ class Builder:
 2. `A3_LD_Code_Ref_OfflineStudio.md` 한 파일을 기존 Studio의 **자료 추가**에서 선택합니다. 임의 자료 용량 제한을 새로 두지 않았습니다. 큰 문서는 최초 색인에 시간이 걸립니다.
 3. 자료 업데이트 후 **“코드 레퍼런스 문서 기준으로 Review 좌표와 Vision 송신, CSV 저장을 구분하고 원본 파일 근거를 확인해줘”**처럼 질문합니다.
 
-일차 검색 자료는 실제 소스·설정·수동 상세 해설입니다. 수십만 줄의 생성 스크립트가 코드 설명 검색을 압도하지 않도록 `A3_LD_Generated_Output_Optional.md`는 선택 자료로 분리했습니다. 실제 생성 명령을 분석할 때만 추가하세요. 자료를 삭제하거나 분량을 생략한 것이 아닙니다.
+일차 검색 자료는 실제 소스·설정·수동 상세 해설입니다. 대량 생성 스크립트와 `docs/`의 설명·과거 검증 보고서가 현재 코드 검색을 압도하지 않도록 `A3_LD_Generated_Output_Optional.md`에 선택 자료로 분리했습니다. 생성 명령이나 과거 보고서를 분석할 때 해당 조각을 추가하세요. 자료를 삭제하거나 분량을 생략한 것이 아닙니다. `docs/` JSON은 Data 운영 JSON과 달리 원문을 보존하며 이번에 실행한 검증 결과로 간주하지 않습니다.
 
 선택 자료가 커지면 위 파일은 목차가 되고 `A3_LD_Generated_Output_Optional-part-*.md`로 나뉩니다. 이는 Git 전송을 위한 분할이며 모든 근거 레코드는 정확히 한 조각에 보존합니다. 필요한 조각만 첨부할 수 있으며 JSONL 전체에도 같은 근거가 유지됩니다. `Data/` 운영 JSON은 CSV와 같이 값·원문을 복제하지 않고 구조만 제공합니다.
 

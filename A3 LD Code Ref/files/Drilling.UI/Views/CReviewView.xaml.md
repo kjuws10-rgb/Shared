@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | f2f28f9ff41dc24eb14f67373d7029c379fc870f4d4a932317d7b0d729174537 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | e70b6e2185f541ed47c0bef7926c2103936469ab6c41a475399e76b4b0880ded |
 | 파일 분류 | code |
-| 원본 크기/행 | 160,823 bytes / 2,188 physical lines |
+| 원본 크기/행 | 156,775 bytes / 2,124 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,9 +22,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/Views/CReviewView.xaml.cs |
-| 이름 있는 요소 | ButtonChrome, ButtonContent, ItemBorder, ToggleButton, Shell, PART_Popup, ReviewCurrentShotBlink, RunWorkspace, StandardInspectionRunWorkspace, OpenReviewCorrectionButton, ShotHeaderOngoingBlink, ReviewHeadCards, RunGlassPreviewViewport, RunGlassPreviewHoverTip, RunGlassPreviewHoverTipTranslateTransform, RunGlassPreviewHoverTipText, SelectedShotStatusBlink, ReviewBeamSelectionPanel, BeamInspectionSelectionPanel, BeamResultOngoingBlink, BeamInspectionRunCommands, BeamInspectionStartButton, BeamInspectionStopButton, BeamInspectionLoadCommands, OneShotActionPanel, OneShotSelectionText, OneShotMethodCombo, OneShotMoveButton, OneShotInspectionButton, OneShotMoveInspectionButton, OneShotStopButton, AllShotRunCommands, AllShotStartButton, AllShotStopButton, RoughInspectionRunWorkspace, FineInspectionRunWorkspace, InspectionResultWorkspace, ReviewResultsPanel, OneShotResultText, ReviewResultGrid |
+| 이름 있는 요소 | ButtonChrome, ButtonContent, ItemBorder, ToggleButton, Shell, PART_Popup, ReviewCurrentShotBlink, RunWorkspace, StandardInspectionRunWorkspace, OpenReviewCorrectionButton, ShotHeaderOngoingBlink, ReviewHeadCards, RunGlassPreviewViewport, RunGlassPreviewHoverTip, RunGlassPreviewHoverTipTranslateTransform, RunGlassPreviewHoverTipText, SelectedShotStatusBlink, ReviewBeamSelectionPanel, BeamInspectionSelectionPanel, BeamResultOngoingBlink, BeamInspectionRunCommands, BeamInspectionStartButton, BeamInspectionStopButton, BeamInspectionLoadCommands, OneShotActionPanel, OneShotSelectionText, OneShotMethodCombo, OneShotMoveButton, OneShotInspectionButton, OneShotMoveInspectionButton, OneShotStopButton, AllShotRunCommands, AllShotStartButton, AllShotStopButton, InspectionResultWorkspace, ReviewResultsPanel, OneShotResultText, ReviewResultGrid |
 | 이벤트 개수 | 6 |
-| Binding 표현 개수 | 257 |
+| Binding 표현 개수 | 241 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
@@ -37,48 +37,46 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | Shell | L326–326 |
 | PART_Popup | L365–365 |
 | ReviewCurrentShotBlink | L426–426 |
-| RunWorkspace | L614–614 |
-| StandardInspectionRunWorkspace | L617–617 |
-| OpenReviewCorrectionButton | L698–698 |
-| ShotHeaderOngoingBlink | L817–817 |
-| ReviewHeadCards | L856–856 |
-| RunGlassPreviewViewport | L918–918 |
-| RunGlassPreviewHoverTip | L959–959 |
-| RunGlassPreviewHoverTipTranslateTransform | L971–971 |
-| RunGlassPreviewHoverTipText | L973–973 |
-| SelectedShotStatusBlink | L1216–1216 |
-| ReviewBeamSelectionPanel | L1469–1469 |
-| BeamInspectionSelectionPanel | L1655–1655 |
-| BeamResultOngoingBlink | L1814–1814 |
-| BeamInspectionRunCommands | L1911–1911 |
-| BeamInspectionStartButton | L1915–1915 |
-| BeamInspectionStopButton | L1918–1918 |
-| BeamInspectionLoadCommands | L1922–1922 |
-| OneShotActionPanel | L2015–2015 |
-| OneShotSelectionText | L2018–2018 |
-| OneShotMethodCombo | L2021–2021 |
-| OneShotMoveButton | L2026–2026 |
-| OneShotInspectionButton | L2028–2028 |
-| OneShotMoveInspectionButton | L2031–2031 |
-| OneShotStopButton | L2033–2033 |
-| AllShotRunCommands | L2078–2078 |
-| AllShotStartButton | L2085–2085 |
-| AllShotStopButton | L2088–2088 |
-| RoughInspectionRunWorkspace | L2135–2135 |
-| FineInspectionRunWorkspace | L2139–2139 |
-| InspectionResultWorkspace | L2144–2144 |
-| ReviewResultsPanel | L2150–2150 |
-| OneShotResultText | L2163–2163 |
-| ReviewResultGrid | L2167–2167 |
+| RunWorkspace | L557–557 |
+| StandardInspectionRunWorkspace | L560–560 |
+| OpenReviewCorrectionButton | L641–641 |
+| ShotHeaderOngoingBlink | L760–760 |
+| ReviewHeadCards | L799–799 |
+| RunGlassPreviewViewport | L861–861 |
+| RunGlassPreviewHoverTip | L902–902 |
+| RunGlassPreviewHoverTipTranslateTransform | L914–914 |
+| RunGlassPreviewHoverTipText | L916–916 |
+| SelectedShotStatusBlink | L1159–1159 |
+| ReviewBeamSelectionPanel | L1412–1412 |
+| BeamInspectionSelectionPanel | L1598–1598 |
+| BeamResultOngoingBlink | L1757–1757 |
+| BeamInspectionRunCommands | L1854–1854 |
+| BeamInspectionStartButton | L1858–1858 |
+| BeamInspectionStopButton | L1861–1861 |
+| BeamInspectionLoadCommands | L1865–1865 |
+| OneShotActionPanel | L1958–1958 |
+| OneShotSelectionText | L1961–1961 |
+| OneShotMethodCombo | L1964–1964 |
+| OneShotMoveButton | L1969–1969 |
+| OneShotInspectionButton | L1971–1971 |
+| OneShotMoveInspectionButton | L1974–1974 |
+| OneShotStopButton | L1976–1976 |
+| AllShotRunCommands | L2021–2021 |
+| AllShotStartButton | L2028–2028 |
+| AllShotStopButton | L2031–2031 |
+| InspectionResultWorkspace | L2080–2080 |
+| ReviewResultsPanel | L2086–2086 |
+| OneShotResultText | L2099–2099 |
+| ReviewResultGrid | L2103–2103 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 | IsVisibleChanged | ReviewView_IsVisibleChanged | L10–10 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| SizeChanged | ReviewPreview_SizeChanged | L918–918 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseMove | RunCellPreviewLabel_MouseMove | L945–945 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| MouseLeave | RunCellPreviewLabel_MouseLeave | L946–946 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| PreviewMouseLeftButtonDown | CellPreviewLabel_PreviewMouseLeftButtonDown | L947–947 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
-| AutoGeneratingColumn | ReviewResultDataGrid_AutoGeneratingColumn | L2172–2172 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| SizeChanged | ReviewPreview_SizeChanged | L861–861 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseMove | RunCellPreviewLabel_MouseMove | L888–888 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| MouseLeave | RunCellPreviewLabel_MouseLeave | L889–889 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| PreviewMouseLeftButtonDown | CellPreviewLabel_PreviewMouseLeftButtonDown | L890–890 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
+| AutoGeneratingColumn | ReviewResultDataGrid_AutoGeneratingColumn | L2108–2108 | 코드 비하인드/이벤트 라우팅에서 실제 연결 확인 필요 |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
@@ -98,247 +96,231 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding Use} | L477–477 |
 | {Binding IsExcluded} | L495–495 |
 | {Binding ExclusionReason} | L501–501 |
-| {Binding CurrentScreen.Review.SelectModeCommand} | L547–547 |
-| {Binding CurrentScreen.Review.IsAllShotReviewMode} | L549–549 |
-| {Binding CurrentScreen.Review.SelectModeCommand} | L552–552 |
-| {Binding CurrentScreen.Review.IsOneShotReviewMode} | L554–554 |
-| {Binding CurrentScreen.Review.SelectModeCommand} | L557–557 |
-| {Binding CurrentScreen.Review.IsOneLineReviewMode} | L559–559 |
-| {Binding CurrentScreen.Review.SelectModeCommand} | L563–563 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L565–565 |
-| {Binding CurrentScreen.Review.SelectModeCommand} | L579–579 |
-| {Binding CurrentScreen.Review.IsRoughInspectionMode} | L581–581 |
-| {Binding CurrentScreen.Review.SelectModeCommand} | L586–586 |
-| {Binding CurrentScreen.Review.IsFineInspectionMode} | L588–588 |
-| {Binding CurrentScreen.Review.SelectWorkspaceCommand} | L599–599 |
-| {Binding CurrentScreen.Review.IsInspectionRunWorkspace} | L601–601 |
-| {Binding CurrentScreen.Review.SelectWorkspaceCommand} | L607–607 |
-| {Binding CurrentScreen.Review.IsInspectionResultWorkspace} | L609–609 |
-| {Binding CurrentScreen.Review.IsInspectionRunWorkspace, Converter={StaticResource BooleanToVisibilityConverter}} | L616–616 |
-| {Binding CurrentScreen.Review.IsStandardInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L618–618 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L626–626 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L638–638 |
-| {Binding CurrentScreen.Review.Modes} | L665–665 |
-| {Binding SelectCommand} | L673–673 |
-| {Binding Name} | L674–674 |
-| {Binding IsSelected} | L678–678 |
-| {Binding DisplayName} | L687–687 |
-| {Binding RelativeSource={RelativeSource AncestorType=Button}, Path=Foreground} | L688–688 |
-| {Binding CurrentScreen.Review.OpenCorrectionReviewCommand} | L700–700 |
-| {Binding CurrentScreen.Review.TargetItems} | L720–720 |
-| {Binding Name} | L728–728 |
-| {Binding Value} | L733–733 |
-| {Binding Value} | L739–739 |
-| {Binding CurrentScreen.Review.RunWorkspaceTitle} | L786–786 |
-| {Binding CurrentScreen.Review.RunGlassPreviewSummary} | L789–789 |
-| {Binding CurrentScreen.Review.IsShotInspectionOngoing} | L815–815 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L845–845 |
-| {Binding CurrentScreen.Review.InspectionHeadRows} | L859–859 |
-| {Binding CurrentScreen.Review.IsReviewHeadCardsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L861–861 |
-| {Binding Summary} | L870–870 |
-| {Binding HasSelectedShots} | L876–876 |
-| {Binding Name} | L882–882 |
-| {Binding HasSelectedShots} | L888–888 |
-| {Binding CurrentScreen.Review.IsRunGlassPreviewVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L900–900 |
-| {Binding CurrentScreen.Review.IsRunStageStatusVisible} | L912–912 |
-| {Binding CurrentScreen.Review.RunGlassPreviewImage} | L919–919 |
-| {Binding CurrentScreen.Review.RunCellPreviewLabels} | L923–923 |
-| {Binding CanvasCenterX} | L928–928 |
-| {Binding CanvasCenterY} | L929–929 |
-| {Binding RelativeSource={RelativeSource AncestorType=ItemsControl}, Path=ActualWidth} | L930–930 |
-| {Binding RelativeSource={RelativeSource AncestorType=ItemsControl}, Path=ActualHeight} | L931–931 |
-| {Binding DesignWidth} | L932–932 |
-| {Binding DesignHeight} | L933–933 |
-| {Binding Height} | L935–935 |
-| {Binding CellNo} | L940–940 |
-| {Binding Height} | L942–942 |
-| {Binding DataContext.CurrentScreen.Review.SelectRunCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L943–943 |
-| {Binding CellNo} | L944–944 |
-| {Binding CurrentScreen.Review.RunGlassPreviewInspectionOverlayImage} | L952–952 |
-| {Binding CurrentScreen.Review.Camera} | L958–958 |
-| {Binding CurrentScreen.Review.IsRunStageStatusVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L990–990 |
-| {Binding CurrentScreen.Review.Camera.StageY} | L1001–1001 |
-| {Binding CurrentScreen.Review.Camera.StageYSpeed} | L1005–1005 |
-| {Binding CurrentScreen.Review.Camera.ReviewX} | L1009–1009 |
-| {Binding CurrentScreen.Review.Camera.ReviewXSpeed} | L1013–1013 |
-| {Binding CurrentScreen.Review.Camera.Mode} | L1016–1016 |
-| {Binding CurrentScreen.Review.IsRunCellDetailVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1027–1027 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1035–1035 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1047–1047 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1070–1070 |
-| {Binding CurrentScreen.Review.IsRunShotMapVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1083–1083 |
-| {Binding CurrentScreen.Review.RunCellShotMatrixRows} | L1085–1085 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1086–1086 |
-| {Binding CurrentScreen.Review.ReviewLevelLegendItems} | L1108–1108 |
-| {Binding ColorBrush} | L1128–1128 |
-| {Binding Name} | L1131–1131 |
-| {Binding RangeText} | L1136–1136 |
-| {Binding RangeText} | L1137–1137 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1161–1161 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.Caption} | L1189–1189 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.ShotText} | L1196–1196 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.ShotText} | L1197–1197 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.StatusText} | L1205–1205 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1206–1206 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.IsInspecting} | L1214–1214 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.PositionXText} | L1265–1265 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.PositionYText} | L1266–1266 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.ResultXText} | L1267–1267 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1267–1267 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.ResultYText} | L1268–1268 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1268–1268 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.JudgeText} | L1270–1270 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1270–1270 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.LevelText} | L1271–1271 |
-| {Binding CurrentScreen.Review.SelectedShotInspection.LevelBrush} | L1271–1271 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1282–1282 |
-| {Binding CurrentScreen.Review.BeamSelectionSummary} | L1294–1294 |
-| {Binding CurrentScreen.Review.ActiveInspectionShotText} | L1300–1300 |
-| {Binding CurrentScreen.Review.ActiveInspectionShotText} | L1306–1306 |
-| {Binding CurrentScreen.Review.RunBeamRows} | L1337–1337 |
-| {Binding Beams} | L1341–1341 |
-| {Binding SelectCommand} | L1345–1345 |
-| {Binding BeamNo} | L1346–1346 |
-| {Binding BackgroundBrush} | L1350–1350 |
-| {Binding IsSelected, Mode=OneWay} | L1371–1371 |
-| {Binding BeamNo} | L1376–1376 |
-| {Binding TextBrush} | L1377–1377 |
-| {Binding TargetX} | L1380–1380 |
-| {Binding TextBrush} | L1381–1381 |
-| {Binding TargetY} | L1384–1384 |
-| {Binding TextBrush} | L1385–1385 |
-| {Binding CurrentScreen.Review.SelectAllInspectionBeamsCommand} | L1401–1401 |
-| {Binding CurrentScreen.Review.ClearInspectionBeamsCommand} | L1405–1405 |
-| {Binding CurrentScreen.Review.InspectionListCommitText} | L1408–1408 |
-| {Binding CurrentScreen.Review.AddInspectionShotCommand} | L1409–1409 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1433–1433 |
-| {Binding CurrentScreen.Review.IsAllShotReviewMode} | L1447–1447 |
-| {Binding CurrentScreen.Review.IsOneLineReviewMode} | L1451–1451 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1455–1455 |
-| {Binding CurrentScreen.Review.IsOneShotReviewMode} | L1459–1459 |
-| {Binding CurrentScreen.Review.IsSingleBeamSelectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1472–1472 |
-| {Binding CurrentScreen.Review.BeamSelectionSummary} | L1485–1485 |
-| {Binding CurrentScreen.Review.IsInspectionExecutionViewVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1491–1491 |
-| {Binding CurrentScreen.Review.PreviousInspectionShotCommand} | L1498–1498 |
-| {Binding CurrentScreen.Review.InspectionShotSummary} | L1499–1499 |
-| {Binding CurrentScreen.Review.NextInspectionShotCommand} | L1502–1502 |
-| {Binding CurrentScreen.Review.InspectionProgressText} | L1504–1504 |
-| {Binding CurrentScreen.Review.InspectionProgressText} | L1506–1506 |
-| {Binding CurrentScreen.Review.BeamOptions} | L1512–1512 |
-| {Binding CurrentScreen.Review.SelectedBeam, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1513–1513 |
-| {Binding CurrentScreen.Review.CanSelectBeam} | L1514–1514 |
-| {Binding CurrentScreen.Review.IsSingleBeamSelectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1516–1516 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1522–1522 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1526–1526 |
-| {Binding ActualWidth, RelativeSource={RelativeSource Self}} | L1527–1527 |
-| {Binding CurrentScreen.Review.RunBeamRows} | L1532–1532 |
-| {Binding CurrentScreen.Review.CanSelectBeam} | L1535–1535 |
-| {Binding Beams} | L1543–1543 |
-| {Binding SelectCommand} | L1553–1553 |
-| {Binding BeamNo} | L1554–1554 |
-| {Binding BackgroundBrush} | L1559–1559 |
-| {Binding BorderBrush} | L1560–1560 |
-| {Binding DataContext.CurrentScreen.Review.IsBeamInspectionMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1567–1567 |
-| {Binding DataContext.CurrentScreen.Review.IsOneShotReviewMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1570–1570 |
-| {Binding BeamName} | L1588–1588 |
-| {Binding TextBrush} | L1589–1589 |
-| {Binding DataContext.CurrentScreen.Review.IsBeamInspectionMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1597–1597 |
-| {Binding DataContext.CurrentScreen.Review.IsOneShotReviewMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1600–1600 |
-| {Binding DataContext.CurrentScreen.Review.IsOneShotReviewMode, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibilityConverter}} | L1609–1609 |
-| {Binding TextBrush} | L1610–1610 |
-| {Binding TargetX, Mode=OneWay} | L1611–1611 |
-| {Binding TextBrush} | L1613–1613 |
-| {Binding TargetY, Mode=OneWay} | L1614–1614 |
-| {Binding DataContext.CurrentScreen.Review.IsInspectionExecutionViewVisible, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibilityConverter}} | L1617–1617 |
-| {Binding InspectionStatus} | L1618–1618 |
-| {Binding TextBrush} | L1618–1618 |
-| {Binding InspectionResultText} | L1620–1620 |
-| {Binding TextBrush} | L1620–1620 |
-| {Binding CurrentScreen.Review.CanSelectBeam} | L1635–1635 |
-| {Binding CurrentScreen.Review.IsInspectionSelectionControlsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1636–1636 |
-| {Binding CurrentScreen.Review.SelectAllInspectionBeamsCommand} | L1638–1638 |
-| {Binding CurrentScreen.Review.ClearInspectionBeamsCommand} | L1645–1645 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1657–1657 |
-| {Binding CurrentScreen.Review.BeamInspectionAssignmentSummary} | L1679–1679 |
-| {Binding CurrentScreen.Review.BeamInspectionShotAssignments} | L1688–1688 |
-| {Binding CurrentScreen.Review.SelectedBeamInspectionAssignment, Mode=TwoWay} | L1689–1689 |
-| {Binding IndexText} | L1704–1704 |
-| {Binding CellText} | L1705–1705 |
-| {Binding HeadText} | L1706–1706 |
-| {Binding ShotName} | L1707–1707 |
-| {Binding BeamText} | L1711–1711 |
-| {Binding BeamText} | L1712–1712 |
-| {Binding State} | L1721–1721 |
-| {Binding StateBrush} | L1722–1722 |
-| {Binding CurrentScreen.Review.DeleteInspectionShotCommand} | L1734–1734 |
-| {Binding CurrentScreen.Review.ClearInspectionShotsCommand} | L1741–1741 |
-| {Binding CurrentScreen.Review.InspectionShotSummary} | L1766–1766 |
-| {Binding CurrentScreen.Review.InspectionShotSummary} | L1770–1770 |
-| {Binding CurrentScreen.Review.InspectionProgressText} | L1776–1776 |
-| {Binding CurrentScreen.Review.InspectionProgressText} | L1781–1781 |
-| {Binding CurrentScreen.Review.InspectionBeamResultRows} | L1783–1783 |
-| {Binding Beams} | L1793–1793 |
-| {Binding BackgroundBrush} | L1808–1808 |
-| {Binding BorderBrush} | L1809–1809 |
-| {Binding IsCurrent} | L1812–1812 |
-| {Binding BeamName} | L1836–1836 |
-| {Binding TextBrush} | L1837–1837 |
-| {Binding InspectionStatus} | L1840–1840 |
-| {Binding StateBrush} | L1842–1842 |
-| {Binding InspectionResultText} | L1847–1847 |
-| {Binding TextBrush} | L1848–1848 |
-| {Binding InspectionStatus} | L1860–1860 |
-| {Binding InspectionStatus} | L1875–1875 |
-| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1913–1913 |
-| {Binding CurrentScreen.Review.StartCommand} | L1915–1915 |
-| {Binding CurrentScreen.Review.StopCommand} | L1918–1918 |
-| {Binding CurrentScreen.Review.LoadLastBeamInspectionResultCommand} | L1929–1929 |
-| {Binding CurrentScreen.Review.CanLoadBeamInspectionResult} | L1930–1930 |
-| {Binding CurrentScreen.Review.ClearLoadedBeamInspectionResultCommand} | L1938–1938 |
-| {Binding CurrentScreen.Review.CanClearLoadedBeamInspectionResult} | L1939–1939 |
-| {Binding CurrentScreen.Review.IsAllShotStyleReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1952–1952 |
-| {Binding CurrentScreen.Review.SelectedInspectionMethod} | L1963–1963 |
-| {Binding CurrentScreen.Review.InspectionMethodItems} | L1970–1970 |
-| {Binding CurrentScreen.Review.CanSelectInspectionMethod} | L1971–1971 |
-| {Binding SelectCommand} | L1981–1981 |
-| {Binding Name} | L1982–1982 |
-| {Binding BackgroundBrush} | L1986–1986 |
-| {Binding BorderBrush} | L1987–1987 |
-| {Binding DisplayName} | L2002–2002 |
-| {Binding TextBrush} | L2003–2003 |
-| {Binding CurrentScreen.Review.IsOneShotReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L2016–2016 |
-| {Binding CurrentScreen.Review.OneShotSelection} | L2018–2018 |
-| {Binding CurrentScreen.Review.OneShotMethods} | L2021–2021 |
-| {Binding CurrentScreen.Review.SelectedOneShotMethod, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L2022–2022 |
-| {Binding CurrentScreen.Review.CanSelectBeam} | L2023–2023 |
-| {Binding CurrentScreen.Review.OneShotActionCommand} | L2026–2026 |
-| {Binding CurrentScreen.Review.OneShotActionCommand} | L2028–2028 |
-| {Binding CurrentScreen.Review.OneShotActionCommand} | L2031–2031 |
-| {Binding CurrentScreen.Review.StopCommand} | L2033–2033 |
-| {Binding CurrentScreen.Review.CanStopOneShot} | L2034–2034 |
-| {Binding CurrentScreen.Review.LoadLastRunReviewResultCommand} | L2044–2044 |
-| {Binding CurrentScreen.Review.ClearLoadedRunReviewResultCommand} | L2052–2052 |
-| {Binding CurrentScreen.Review.IsRunReviewResultLoading, Converter={StaticResource BooleanToVisibilityConverter}} | L2060–2060 |
-| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2069–2069 |
-| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2070–2070 |
-| {Binding CurrentScreen.Review.IsAllShotStyleReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L2082–2082 |
-| {Binding CurrentScreen.Review.StartCommand} | L2085–2085 |
-| {Binding CurrentScreen.Review.StopCommand} | L2088–2088 |
-| {Binding CurrentScreen.Review.LoadLastRunReviewResultCommand} | L2099–2099 |
-| {Binding CurrentScreen.Review.ClearLoadedRunReviewResultCommand} | L2107–2107 |
-| {Binding CurrentScreen.Review.IsRunReviewResultLoading, Converter={StaticResource BooleanToVisibilityConverter}} | L2115–2115 |
-| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2124–2124 |
-| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2125–2125 |
-| {Binding CurrentScreen.Correction.Rough} | L2136–2136 |
-| {Binding DataContext.CurrentScreen.Review.IsRoughInspectionMode, RelativeSource={RelativeSource AncestorType=views:CReviewView}, Converter={StaticResource BooleanToVisibilityConverter}} | L2137–2137 |
-| {Binding CurrentScreen.Correction.Fine} | L2140–2140 |
-| {Binding DataContext.CurrentScreen.Review.IsFineInspectionMode, RelativeSource={RelativeSource AncestorType=views:CReviewView}, Converter={StaticResource BooleanToVisibilityConverter}} | L2141–2141 |
-| {Binding CurrentScreen.Correction.InspectionReviewData} | L2147–2147 |
-| {Binding DataContext.CurrentScreen.Review.IsInspectionResultWorkspace, RelativeSource={RelativeSource AncestorType=views:CReviewView}, Converter={StaticResource BooleanToVisibilityConverter}} | L2148–2148 |
-| {Binding CurrentScreen.Review.IsReviewResultDeferred, Converter={StaticResource BooleanToVisibilityConverter}} | L2162–2162 |
-| {Binding CurrentScreen.Review.OneShotResultText} | L2163–2163 |
-| {Binding CurrentScreen.Review.IsOneShotReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L2165–2165 |
-| {Binding CurrentScreen.Review.ResultMatrix} | L2170–2170 |
+| {Binding CurrentScreen.Review.SelectWorkspaceCommand} | L542–542 |
+| {Binding CurrentScreen.Review.IsInspectionRunWorkspace} | L544–544 |
+| {Binding CurrentScreen.Review.SelectWorkspaceCommand} | L550–550 |
+| {Binding CurrentScreen.Review.IsInspectionResultWorkspace} | L552–552 |
+| {Binding CurrentScreen.Review.IsInspectionRunWorkspace, Converter={StaticResource BooleanToVisibilityConverter}} | L559–559 |
+| {Binding CurrentScreen.Review.IsStandardInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L561–561 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L569–569 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L581–581 |
+| {Binding CurrentScreen.Review.Modes} | L608–608 |
+| {Binding SelectCommand} | L616–616 |
+| {Binding Name} | L617–617 |
+| {Binding IsSelected} | L621–621 |
+| {Binding DisplayName} | L630–630 |
+| {Binding RelativeSource={RelativeSource AncestorType=Button}, Path=Foreground} | L631–631 |
+| {Binding CurrentScreen.Review.OpenCorrectionReviewCommand} | L643–643 |
+| {Binding CurrentScreen.Review.TargetItems} | L663–663 |
+| {Binding Name} | L671–671 |
+| {Binding Value} | L676–676 |
+| {Binding Value} | L682–682 |
+| {Binding CurrentScreen.Review.RunWorkspaceTitle} | L729–729 |
+| {Binding CurrentScreen.Review.RunGlassPreviewSummary} | L732–732 |
+| {Binding CurrentScreen.Review.IsShotInspectionOngoing} | L758–758 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L788–788 |
+| {Binding CurrentScreen.Review.InspectionHeadRows} | L802–802 |
+| {Binding CurrentScreen.Review.IsReviewHeadCardsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L804–804 |
+| {Binding Summary} | L813–813 |
+| {Binding HasSelectedShots} | L819–819 |
+| {Binding Name} | L825–825 |
+| {Binding HasSelectedShots} | L831–831 |
+| {Binding CurrentScreen.Review.IsRunGlassPreviewVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L843–843 |
+| {Binding CurrentScreen.Review.IsRunStageStatusVisible} | L855–855 |
+| {Binding CurrentScreen.Review.RunGlassPreviewImage} | L862–862 |
+| {Binding CurrentScreen.Review.RunCellPreviewLabels} | L866–866 |
+| {Binding CanvasCenterX} | L871–871 |
+| {Binding CanvasCenterY} | L872–872 |
+| {Binding RelativeSource={RelativeSource AncestorType=ItemsControl}, Path=ActualWidth} | L873–873 |
+| {Binding RelativeSource={RelativeSource AncestorType=ItemsControl}, Path=ActualHeight} | L874–874 |
+| {Binding DesignWidth} | L875–875 |
+| {Binding DesignHeight} | L876–876 |
+| {Binding Height} | L878–878 |
+| {Binding CellNo} | L883–883 |
+| {Binding Height} | L885–885 |
+| {Binding DataContext.CurrentScreen.Review.SelectRunCellCommand, RelativeSource={RelativeSource AncestorType=UserControl}} | L886–886 |
+| {Binding CellNo} | L887–887 |
+| {Binding CurrentScreen.Review.RunGlassPreviewInspectionOverlayImage} | L895–895 |
+| {Binding CurrentScreen.Review.Camera} | L901–901 |
+| {Binding CurrentScreen.Review.IsRunStageStatusVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L933–933 |
+| {Binding CurrentScreen.Review.Camera.StageY} | L944–944 |
+| {Binding CurrentScreen.Review.Camera.StageYSpeed} | L948–948 |
+| {Binding CurrentScreen.Review.Camera.ReviewX} | L952–952 |
+| {Binding CurrentScreen.Review.Camera.ReviewXSpeed} | L956–956 |
+| {Binding CurrentScreen.Review.Camera.Mode} | L959–959 |
+| {Binding CurrentScreen.Review.IsRunCellDetailVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L970–970 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L978–978 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L990–990 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1013–1013 |
+| {Binding CurrentScreen.Review.IsRunShotMapVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1026–1026 |
+| {Binding CurrentScreen.Review.RunCellShotMatrixRows} | L1028–1028 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1029–1029 |
+| {Binding CurrentScreen.Review.ReviewLevelLegendItems} | L1051–1051 |
+| {Binding ColorBrush} | L1071–1071 |
+| {Binding Name} | L1074–1074 |
+| {Binding RangeText} | L1079–1079 |
+| {Binding RangeText} | L1080–1080 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1104–1104 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.Caption} | L1132–1132 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.ShotText} | L1139–1139 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.ShotText} | L1140–1140 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.StatusText} | L1148–1148 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1149–1149 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.IsInspecting} | L1157–1157 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.PositionXText} | L1208–1208 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.PositionYText} | L1209–1209 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.ResultXText} | L1210–1210 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1210–1210 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.ResultYText} | L1211–1211 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1211–1211 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.JudgeText} | L1213–1213 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.StatusBrush} | L1213–1213 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.LevelText} | L1214–1214 |
+| {Binding CurrentScreen.Review.SelectedShotInspection.LevelBrush} | L1214–1214 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1225–1225 |
+| {Binding CurrentScreen.Review.BeamSelectionSummary} | L1237–1237 |
+| {Binding CurrentScreen.Review.ActiveInspectionShotText} | L1243–1243 |
+| {Binding CurrentScreen.Review.ActiveInspectionShotText} | L1249–1249 |
+| {Binding CurrentScreen.Review.RunBeamRows} | L1280–1280 |
+| {Binding Beams} | L1284–1284 |
+| {Binding SelectCommand} | L1288–1288 |
+| {Binding BeamNo} | L1289–1289 |
+| {Binding BackgroundBrush} | L1293–1293 |
+| {Binding IsSelected, Mode=OneWay} | L1314–1314 |
+| {Binding BeamNo} | L1319–1319 |
+| {Binding TextBrush} | L1320–1320 |
+| {Binding TargetX} | L1323–1323 |
+| {Binding TextBrush} | L1324–1324 |
+| {Binding TargetY} | L1327–1327 |
+| {Binding TextBrush} | L1328–1328 |
+| {Binding CurrentScreen.Review.SelectAllInspectionBeamsCommand} | L1344–1344 |
+| {Binding CurrentScreen.Review.ClearInspectionBeamsCommand} | L1348–1348 |
+| {Binding CurrentScreen.Review.InspectionListCommitText} | L1351–1351 |
+| {Binding CurrentScreen.Review.AddInspectionShotCommand} | L1352–1352 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1376–1376 |
+| {Binding CurrentScreen.Review.IsAllShotReviewMode} | L1390–1390 |
+| {Binding CurrentScreen.Review.IsOneLineReviewMode} | L1394–1394 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1398–1398 |
+| {Binding CurrentScreen.Review.IsOneShotReviewMode} | L1402–1402 |
+| {Binding CurrentScreen.Review.IsSingleBeamSelectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1415–1415 |
+| {Binding CurrentScreen.Review.BeamSelectionSummary} | L1428–1428 |
+| {Binding CurrentScreen.Review.IsInspectionExecutionViewVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1434–1434 |
+| {Binding CurrentScreen.Review.PreviousInspectionShotCommand} | L1441–1441 |
+| {Binding CurrentScreen.Review.InspectionShotSummary} | L1442–1442 |
+| {Binding CurrentScreen.Review.NextInspectionShotCommand} | L1445–1445 |
+| {Binding CurrentScreen.Review.InspectionProgressText} | L1447–1447 |
+| {Binding CurrentScreen.Review.InspectionProgressText} | L1449–1449 |
+| {Binding CurrentScreen.Review.BeamOptions} | L1455–1455 |
+| {Binding CurrentScreen.Review.SelectedBeam, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1456–1456 |
+| {Binding CurrentScreen.Review.CanSelectBeam} | L1457–1457 |
+| {Binding CurrentScreen.Review.IsSingleBeamSelectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1459–1459 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1465–1465 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode} | L1469–1469 |
+| {Binding ActualWidth, RelativeSource={RelativeSource Self}} | L1470–1470 |
+| {Binding CurrentScreen.Review.RunBeamRows} | L1475–1475 |
+| {Binding CurrentScreen.Review.CanSelectBeam} | L1478–1478 |
+| {Binding Beams} | L1486–1486 |
+| {Binding SelectCommand} | L1496–1496 |
+| {Binding BeamNo} | L1497–1497 |
+| {Binding BackgroundBrush} | L1502–1502 |
+| {Binding BorderBrush} | L1503–1503 |
+| {Binding DataContext.CurrentScreen.Review.IsBeamInspectionMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1510–1510 |
+| {Binding DataContext.CurrentScreen.Review.IsOneShotReviewMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1513–1513 |
+| {Binding BeamName} | L1531–1531 |
+| {Binding TextBrush} | L1532–1532 |
+| {Binding DataContext.CurrentScreen.Review.IsBeamInspectionMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1540–1540 |
+| {Binding DataContext.CurrentScreen.Review.IsOneShotReviewMode, RelativeSource={RelativeSource AncestorType=UserControl}} | L1543–1543 |
+| {Binding DataContext.CurrentScreen.Review.IsOneShotReviewMode, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibilityConverter}} | L1552–1552 |
+| {Binding TextBrush} | L1553–1553 |
+| {Binding TargetX, Mode=OneWay} | L1554–1554 |
+| {Binding TextBrush} | L1556–1556 |
+| {Binding TargetY, Mode=OneWay} | L1557–1557 |
+| {Binding DataContext.CurrentScreen.Review.IsInspectionExecutionViewVisible, RelativeSource={RelativeSource AncestorType=UserControl}, Converter={StaticResource BooleanToVisibilityConverter}} | L1560–1560 |
+| {Binding InspectionStatus} | L1561–1561 |
+| {Binding TextBrush} | L1561–1561 |
+| {Binding InspectionResultText} | L1563–1563 |
+| {Binding TextBrush} | L1563–1563 |
+| {Binding CurrentScreen.Review.CanSelectBeam} | L1578–1578 |
+| {Binding CurrentScreen.Review.IsInspectionSelectionControlsVisible, Converter={StaticResource BooleanToVisibilityConverter}} | L1579–1579 |
+| {Binding CurrentScreen.Review.SelectAllInspectionBeamsCommand} | L1581–1581 |
+| {Binding CurrentScreen.Review.ClearInspectionBeamsCommand} | L1588–1588 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1600–1600 |
+| {Binding CurrentScreen.Review.BeamInspectionAssignmentSummary} | L1622–1622 |
+| {Binding CurrentScreen.Review.BeamInspectionShotAssignments} | L1631–1631 |
+| {Binding CurrentScreen.Review.SelectedBeamInspectionAssignment, Mode=TwoWay} | L1632–1632 |
+| {Binding IndexText} | L1647–1647 |
+| {Binding CellText} | L1648–1648 |
+| {Binding HeadText} | L1649–1649 |
+| {Binding ShotName} | L1650–1650 |
+| {Binding BeamText} | L1654–1654 |
+| {Binding BeamText} | L1655–1655 |
+| {Binding State} | L1664–1664 |
+| {Binding StateBrush} | L1665–1665 |
+| {Binding CurrentScreen.Review.DeleteInspectionShotCommand} | L1677–1677 |
+| {Binding CurrentScreen.Review.ClearInspectionShotsCommand} | L1684–1684 |
+| {Binding CurrentScreen.Review.InspectionShotSummary} | L1709–1709 |
+| {Binding CurrentScreen.Review.InspectionShotSummary} | L1713–1713 |
+| {Binding CurrentScreen.Review.InspectionProgressText} | L1719–1719 |
+| {Binding CurrentScreen.Review.InspectionProgressText} | L1724–1724 |
+| {Binding CurrentScreen.Review.InspectionBeamResultRows} | L1726–1726 |
+| {Binding Beams} | L1736–1736 |
+| {Binding BackgroundBrush} | L1751–1751 |
+| {Binding BorderBrush} | L1752–1752 |
+| {Binding IsCurrent} | L1755–1755 |
+| {Binding BeamName} | L1779–1779 |
+| {Binding TextBrush} | L1780–1780 |
+| {Binding InspectionStatus} | L1783–1783 |
+| {Binding StateBrush} | L1785–1785 |
+| {Binding InspectionResultText} | L1790–1790 |
+| {Binding TextBrush} | L1791–1791 |
+| {Binding InspectionStatus} | L1803–1803 |
+| {Binding InspectionStatus} | L1818–1818 |
+| {Binding CurrentScreen.Review.IsBeamInspectionMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1856–1856 |
+| {Binding CurrentScreen.Review.StartCommand} | L1858–1858 |
+| {Binding CurrentScreen.Review.StopCommand} | L1861–1861 |
+| {Binding CurrentScreen.Review.LoadLastBeamInspectionResultCommand} | L1872–1872 |
+| {Binding CurrentScreen.Review.CanLoadBeamInspectionResult} | L1873–1873 |
+| {Binding CurrentScreen.Review.ClearLoadedBeamInspectionResultCommand} | L1881–1881 |
+| {Binding CurrentScreen.Review.CanClearLoadedBeamInspectionResult} | L1882–1882 |
+| {Binding CurrentScreen.Review.IsAllShotStyleReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1895–1895 |
+| {Binding CurrentScreen.Review.SelectedInspectionMethod} | L1906–1906 |
+| {Binding CurrentScreen.Review.InspectionMethodItems} | L1913–1913 |
+| {Binding CurrentScreen.Review.CanSelectInspectionMethod} | L1914–1914 |
+| {Binding SelectCommand} | L1924–1924 |
+| {Binding Name} | L1925–1925 |
+| {Binding BackgroundBrush} | L1929–1929 |
+| {Binding BorderBrush} | L1930–1930 |
+| {Binding DisplayName} | L1945–1945 |
+| {Binding TextBrush} | L1946–1946 |
+| {Binding CurrentScreen.Review.IsOneShotReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L1959–1959 |
+| {Binding CurrentScreen.Review.OneShotSelection} | L1961–1961 |
+| {Binding CurrentScreen.Review.OneShotMethods} | L1964–1964 |
+| {Binding CurrentScreen.Review.SelectedOneShotMethod, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged} | L1965–1965 |
+| {Binding CurrentScreen.Review.CanSelectBeam} | L1966–1966 |
+| {Binding CurrentScreen.Review.OneShotActionCommand} | L1969–1969 |
+| {Binding CurrentScreen.Review.OneShotActionCommand} | L1971–1971 |
+| {Binding CurrentScreen.Review.OneShotActionCommand} | L1974–1974 |
+| {Binding CurrentScreen.Review.StopCommand} | L1976–1976 |
+| {Binding CurrentScreen.Review.CanStopOneShot} | L1977–1977 |
+| {Binding CurrentScreen.Review.LoadLastRunReviewResultCommand} | L1987–1987 |
+| {Binding CurrentScreen.Review.ClearLoadedRunReviewResultCommand} | L1995–1995 |
+| {Binding CurrentScreen.Review.IsRunReviewResultLoading, Converter={StaticResource BooleanToVisibilityConverter}} | L2003–2003 |
+| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2012–2012 |
+| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2013–2013 |
+| {Binding CurrentScreen.Review.IsAllShotStyleReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L2025–2025 |
+| {Binding CurrentScreen.Review.StartCommand} | L2028–2028 |
+| {Binding CurrentScreen.Review.StopCommand} | L2031–2031 |
+| {Binding CurrentScreen.Review.LoadLastRunReviewResultCommand} | L2042–2042 |
+| {Binding CurrentScreen.Review.ClearLoadedRunReviewResultCommand} | L2050–2050 |
+| {Binding CurrentScreen.Review.IsRunReviewResultLoading, Converter={StaticResource BooleanToVisibilityConverter}} | L2058–2058 |
+| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2067–2067 |
+| {Binding CurrentScreen.Review.RunResultLoadStatus} | L2068–2068 |
+| {Binding CurrentScreen.Correction.InspectionReviewData} | L2083–2083 |
+| {Binding DataContext.CurrentScreen.Review.IsInspectionResultWorkspace, RelativeSource={RelativeSource AncestorType=views:CReviewView}, Converter={StaticResource BooleanToVisibilityConverter}} | L2084–2084 |
+| {Binding CurrentScreen.Review.IsReviewResultDeferred, Converter={StaticResource BooleanToVisibilityConverter}} | L2098–2098 |
+| {Binding CurrentScreen.Review.OneShotResultText} | L2099–2099 |
+| {Binding CurrentScreen.Review.IsOneShotReviewMode, Converter={StaticResource BooleanToVisibilityConverter}} | L2101–2101 |
+| {Binding CurrentScreen.Review.ResultMatrix} | L2106–2106 |
 
 ## 원문 전체 주석 해설본
 

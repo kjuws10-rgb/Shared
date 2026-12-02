@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 141e3b12b439092785cb9f41f3565aa688d69bac23e5bd4bb884893d9c6b4992 |
 | 파일 분류 | code |
 | 원본 크기/행 | 66,669 bytes / 1,873 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -88,14 +88,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CanvasWidth` · L14–14
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L14-L14)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.CanvasWidth |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -109,14 +109,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CanvasHeight` · L15–15
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L15-L15)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.CanvasHeight |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -130,14 +130,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `FrameLeft` · L16–16
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.FrameLeft |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -151,14 +151,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `FrameTop` · L17–17
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L17-L17)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.FrameTop |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -172,14 +172,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `FrameMaxWidth` · L18–18
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L18-L18)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.FrameMaxWidth |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -193,14 +193,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `FrameMaxHeight` · L19–19
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L19-L19)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.FrameMaxHeight |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -214,14 +214,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MinimumLayoutPatternWidth` · L23–23
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.MinimumLayoutPatternWidth |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -235,14 +235,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MinimumLayoutPatternHeight` · L24–24
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.MinimumLayoutPatternHeight |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -256,14 +256,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `RecipeParameterIndexes` · L25–27
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:25–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L25-L27)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:25–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L25-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Runtime.CompilerServices.ConditionalWeakTable<Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.Dictionary<string, string>> Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.RecipeParameterIndexes |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Runtime.CompilerServices.ConditionalWeakTable<Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.Dictionary<string, string>> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -284,14 +284,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Build` · L31–881
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:31–881](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L31-L881)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:31–881](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L31-L881)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.Build(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>?, bool, System.Collections.Generic.IReadOnlySet<int>?, Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_AXIS_INDICATOR?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_AXIS_INDICATOR>?, Drilling.Common.Review.EN_REVIEW_POINT_STATE, System.Collections.Generic.IReadOnlySet<string>?, bool, bool, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>?, Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE?, System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_SCOPE_TARGET>?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>?, int, int, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_HEAD_SCOPE>?, Drilling.Common.Review.ST_REVIEW_PLAN_POINT?, bool, bool, System.Collections.Generic.IReadOnlySet<int>?, System.Collections.Generic.IReadOnlySet<int>?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>?) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -327,11 +327,12 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:1285–1302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuReview.cs#L1285-L1302) | CReviewGlassPreviewBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3448–3457](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuReview.cs#L3448-L3457) | CReviewGlassPreviewBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4114–4126](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuReview.cs#L4114-L4126) | CReviewGlassPreviewBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4611–4628](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuReview.cs#L4611-L4628) | CReviewGlassPreviewBuilder.Build | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4632–4649](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuReview.cs#L4632-L4649) | CReviewGlassPreviewBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:241–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L241-L253) | CReviewGlassPreviewBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:1290–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L1290-L1307) | CReviewGlassPreviewBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3460–3469](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L3460-L3469) | CReviewGlassPreviewBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4126–4138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L4126-L4138) | CReviewGlassPreviewBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4623–4640](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L4623-L4640) | CReviewGlassPreviewBuilder.Build | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4644–4661](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L4644-L4661) | CReviewGlassPreviewBuilder.Build | False |
 
 호출하는 대상과 해석 범위:
 
@@ -426,7 +427,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 263 | physicalGlobalScopeHeads.Contains | resolved | bool System.Collections.Generic.HashSet<int>.Contains(int) |
 | 264 | requestedLocalScopeTargets.Any | resolved | bool System.Collections.Generic.IEnumerable<(int HeadNo, int CellNo)>.Any<(int HeadNo, int CellNo)>(System.Func<(int HeadNo, int CellNo), bool>) |
 | 265 | physicalLocalScopeTargets.Contains | resolved | bool System.Collections.Generic.HashSet<(int HeadNo, int CellNo)>.Contains((int HeadNo, int CellNo)) |
-| 270 | BuildHeadScopeColumnIndex | resolved | System.Collections.Generic.IReadOnlyDictionary<(int CellNo, int HeadNo), (int FirstColumn, int LastColumn)> Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.BuildHeadScopeColumnIndex(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1121 |
+| 270 | BuildHeadScopeColumnIndex | resolved | System.Collections.Generic.IReadOnlyDictionary<(int CellNo, int HeadNo), (int FirstColumn, int LastColumn)> Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.BuildHeadScopeColumnIndex(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1119 |
 | 271 | new Dictionary< (int CellNo, int HeadNo), (int FirstColumn, int LastColumn)> | resolved | System.Collections.Generic.Dictionary<(int CellNo, int HeadNo), (int FirstColumn, int LastColumn)>.Dictionary() |
 | 275 | drawing.Open | unresolved | None |
 | 277 | context.DrawRectangle | unresolved | None |
@@ -477,8 +478,8 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 567 | AddCircle | candidate | OverloadResolutionFailure |
 | 571 | geometry.Freeze | unresolved | None |
 | 572 | context.DrawGeometry | unresolved | None |
-| 574 | CReviewStatusBrush.ForSampleSelection | resolved | Brush Drilling.UI.Menu.Menus.CReviewStatusBrush.ForSampleSelection(Drilling.Common.Review.EN_REVIEW_POINT_STATE) · Drilling.UI/Menu/Menus/CMenuReview.cs:5864 |
-| 575 | CReviewStatusBrush.ForPreviewBaseState | resolved | Brush Drilling.UI.Menu.Menus.CReviewStatusBrush.ForPreviewBaseState(Drilling.Common.Review.EN_REVIEW_POINT_STATE) · Drilling.UI/Menu/Menus/CMenuReview.cs:5857 |
+| 574 | CReviewStatusBrush.ForSampleSelection | resolved | Brush Drilling.UI.Menu.Menus.CReviewStatusBrush.ForSampleSelection(Drilling.Common.Review.EN_REVIEW_POINT_STATE) · Drilling.UI/Menu/Menus/CMenuReview.cs:5876 |
+| 575 | CReviewStatusBrush.ForPreviewBaseState | resolved | Brush Drilling.UI.Menu.Menus.CReviewStatusBrush.ForPreviewBaseState(Drilling.Common.Review.EN_REVIEW_POINT_STATE) · Drilling.UI/Menu/Menus/CMenuReview.cs:5869 |
 | 589 | roughInspectionHeadNosByCell.ContainsKey | resolved | bool System.Collections.Generic.Dictionary<int, int>.ContainsKey(int) |
 | 597 | roughInspectionHeadNosByCell.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, int>.TryGetValue(int, out int) |
 | 606 | requestedLocalScopeTargets.Contains | resolved | bool System.Collections.Generic.HashSet<(int HeadNo, int CellNo)>.Contains((int HeadNo, int CellNo)) |
@@ -1242,14 +1243,14 @@ flowchart TD
 
 ### LocalFunctionStatement `AddPreviewShot` · L503–556
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:503–556](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L503-L556)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:503–556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L503-L556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void AddPreviewShot(Drilling.Common.Recipe.ST_SHOT_GROUP_CENTER) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1261,7 +1262,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L499-L499) | AddPreviewShot | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:499–499](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L499-L499) | AddPreviewShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1275,7 +1276,7 @@ flowchart TD
 | 533 | Math.Max | resolved | double System.Math.Max(double, double) |
 | 540 | cellPixels.Add | resolved | bool System.Collections.Generic.HashSet<long>.Add(long) |
 | 542 | .Contains | resolved · 동적 구현 선택 가능 | bool System.Collections.Generic.IReadOnlySet<string>.Contains(string) |
-| 543 | CReviewManager.ToShotKey | resolved | string Drilling.Common.Review.CReviewManager.ToShotKey(int, int) · Drilling.Common/Review/CReviewManager.cs:1240 |
+| 543 | CReviewManager.ToShotKey | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 545 | shotStates.GetValueOrDefault | resolved | Drilling.Common.Review.EN_REVIEW_POINT_STATE System.Collections.Generic.IReadOnlyDictionary<(int, int), Drilling.Common.Review.EN_REVIEW_POINT_STATE>.GetValueOrDefault<(int, int), Drilling.Common.Review.EN_REVIEW_POINT_STATE>((int, int), Drilling.Common.Review.EN_REVIEW_POINT_STATE) |
 | 550 | shotVisuals.Add | resolved | void System.Collections.Generic.List<(double X, double Y, double Size, Drilling.Common.Review.EN_REVIEW_POINT_STATE State)>.Add((double X, double Y, double Size, Drilling.Common.Review.EN_REVIEW_POINT_STATE State)) |
 
@@ -1332,14 +1333,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawInspectionPoints` · L883–941
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:883–941](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L883-L941)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:883–941](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L883-L941)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawInspectionPoints(DrawingContext, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE?, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double, System.Collections.Generic.IReadOnlyDictionary<int, Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ST_REVIEW_CELL_DISPLAY>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1418,14 +1419,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawEdgeInspectionAreas` · L943–1000
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:943–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L943-L1000)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:943–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L943-L1000)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawEdgeInspectionAreas(DrawingContext, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double, System.Collections.Generic.IReadOnlyDictionary<int, Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ST_REVIEW_CELL_DISPLAY>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1441,7 +1442,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:906–906](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L906-L906) | DrawEdgeInspectionAreas | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:906–906](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L906-L906) | DrawEdgeInspectionAreas | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1535,14 +1536,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawFineInspectionLines` · L1002–1049
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1002–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1002-L1049)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1002–1049](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1002-L1049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawFineInspectionLines(DrawingContext, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1557,7 +1558,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:900–900](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L900-L900) | DrawFineInspectionLines | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:900–900](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L900-L900) | DrawFineInspectionLines | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1646,14 +1647,14 @@ flowchart TD
 
 ### MethodDeclaration `TryProjectCellPoint` · L1051–1082
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1051–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1051-L1082)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1051–1082](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1051-L1082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.TryProjectCellPoint(Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double, out Point) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1668,9 +1669,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:922–926](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L922-L926) | TryProjectCellPoint | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:973–977](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L973-L977) | TryProjectCellPoint | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1024–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1024-L1028) | TryProjectCellPoint | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:922–926](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L922-L926) | TryProjectCellPoint | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:973–977](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L973-L977) | TryProjectCellPoint | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1024–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1024-L1028) | TryProjectCellPoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1704,14 +1705,14 @@ flowchart TD
 
 ### MethodDeclaration `TryGetHeadScopeBounds` · L1084–1117
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1084–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1084-L1117)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1084–1117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1084-L1117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.TryGetHeadScopeBounds(System.Collections.Generic.IReadOnlyDictionary<(int CellNo, int HeadNo), (int FirstColumn, int LastColumn)>, int, int, int, Rect, out Rect) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1766,14 +1767,14 @@ flowchart TD
 
 ### MethodDeclaration `BuildHeadScopeColumnIndex` · L1119–1154
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1119–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1119-L1154)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1119–1154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1119-L1154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<(int CellNo, int HeadNo), (int FirstColumn, int LastColumn)> Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.BuildHeadScopeColumnIndex(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<(int CellNo, int HeadNo), (int FirstColumn, int LastColumn)> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1785,7 +1786,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L270-L270) | BuildHeadScopeColumnIndex | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:270–270](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L270-L270) | BuildHeadScopeColumnIndex | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1843,14 +1844,14 @@ flowchart TD
 
 ### MethodDeclaration `AddScopeCorners` · L1156–1167
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1156–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1156-L1167)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1156–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1156-L1167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.AddScopeCorners(System.Collections.Generic.ICollection<Point>, Rect) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1863,8 +1864,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:403–403](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L403-L403) | AddScopeCorners | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L459-L459) | AddScopeCorners | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:403–403](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L403-L403) | AddScopeCorners | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L459-L459) | AddScopeCorners | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1899,14 +1900,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawHeadScope` · L1169–1186
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1169–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1169-L1186)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1169–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1169-L1186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawHeadScope(DrawingContext, int, Rect) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1920,7 +1921,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1291–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1291-L1294) | DrawHeadScope | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1291–1294](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1291-L1294) | DrawHeadScope | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1962,14 +1963,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawHeadCellScope` · L1188–1201
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1188–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1188-L1201)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1188–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1188-L1201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawHeadCellScope(DrawingContext, int, Geometry) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -1983,7 +1984,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1316–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1316-L1316) | DrawHeadCellScope | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1316–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1316-L1316) | DrawHeadCellScope | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2020,14 +2021,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawCurrentCellOutline` · L1203–1220
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1203–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1203-L1220)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1203–1220](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1203-L1220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawCurrentCellOutline(DrawingContext, Geometry) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2043,7 +2044,7 @@ flowchart TD
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
 | 1212 | new Pen | unresolved | None |
-| 1213 | CReviewStatusBrush.ForState | resolved | Brush Drilling.UI.Menu.Menus.CReviewStatusBrush.ForState(Drilling.Common.Review.EN_REVIEW_POINT_STATE) · Drilling.UI/Menu/Menus/CMenuReview.cs:5844 |
+| 1213 | CReviewStatusBrush.ForState | resolved | Brush Drilling.UI.Menu.Menus.CReviewStatusBrush.ForState(Drilling.Common.Review.EN_REVIEW_POINT_STATE) · Drilling.UI/Menu/Menus/CMenuReview.cs:5856 |
 | 1218 | stroke.Freeze | unresolved | None |
 | 1219 | context.DrawGeometry | unresolved | None |
 
@@ -2074,14 +2075,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawGlobalHeadScope` · L1222–1245
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1222–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1222-L1245)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1222–1245](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1222-L1245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawGlobalHeadScope(DrawingContext, int, System.Collections.Generic.IReadOnlyCollection<Point>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2159,14 +2160,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawPhysicalHeadScope` · L1247–1317
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1247–1317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1247-L1317)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1247–1317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1247-L1317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawPhysicalHeadScope(DrawingContext, int, Drilling.Common.Review.ST_REVIEW_HEAD_SCOPE, System.Collections.Generic.IReadOnlyDictionary<int, Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ST_REVIEW_CELL_DISPLAY>, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double, double, double, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2267,14 +2268,14 @@ flowchart TD
 
 ### MethodDeclaration `TryBuildRecipeCellBoundary` · L1319–1398
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1319–1398](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1319-L1398)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1319–1398](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1319-L1398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.TryBuildRecipeCellBoundary(Drilling.Common.Recipe.ST_CELL_PATTERN_DEFINITION, double, int, int, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double, out StreamGeometry) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2292,7 +2293,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:335–350](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L335-L350) | TryBuildRecipeCellBoundary | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:335–350](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L335-L350) | TryBuildRecipeCellBoundary | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2394,14 +2395,14 @@ flowchart TD
 
 ### MethodDeclaration `ShouldUseExpandedPreviewBounds` · L1400–1405
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1400–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1400-L1405)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1400–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1400-L1405)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ShouldUseExpandedPreviewBounds(Rect, Rect) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2430,14 +2431,14 @@ flowchart TD
 
 ### MethodDeclaration `ExpandPreviewBounds` · L1407–1422
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1407–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1407-L1422)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1407–1422](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1407-L1422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Rect Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ExpandPreviewBounds(Rect, double, double, Rect) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Rect |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2491,14 +2492,14 @@ flowchart TD
 
 ### MethodDeclaration `TryProjectReviewPreviewPixel` · L1426–1474
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1426–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1426-L1474)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1426–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1426-L1474)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.TryProjectReviewPreviewPixel(double, double, Drilling.UI.Menu.Menus.ST_GLASS_PREVIEW_FRAME, double, out double, out double, out int, out int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2517,8 +2518,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:508–525](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L508-L525) | TryProjectReviewPreviewPixel | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1058–1075](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1058-L1075) | TryProjectReviewPreviewPixel | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:508–525](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L508-L525) | TryProjectReviewPreviewPixel | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1058–1075](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1058-L1075) | TryProjectReviewPreviewPixel | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2578,14 +2579,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateErrorPreview` · L1476–1483
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1476–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1476-L1483)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1476–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1476-L1483)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.CreateErrorPreview(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2597,16 +2598,16 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L87-L87) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L97-L97) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:113–115](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L113-L115) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:120–121](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L120-L121) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:126–127](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L126-L127) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L143-L143) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:193–194](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L193-L194) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L326-L326) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L352-L352) | CreateErrorPreview | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:472–474](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L472-L474) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L87-L87) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L97-L97) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:113–115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L113-L115) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:120–121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L120-L121) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:126–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L126-L127) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L143-L143) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:193–194](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L193-L194) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:326–326](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L326-L326) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:352–352](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L352-L352) | CreateErrorPreview | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:472–474](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L472-L474) | CreateErrorPreview | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2625,14 +2626,14 @@ flowchart TD
 
 ### MethodDeclaration `AddCircle` · L1485–1518
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1485–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1485-L1518)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1485–1518](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1485-L1518)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.AddCircle(StreamGeometryContext, double, double, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2699,14 +2700,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawPreviewAxisIndicator` · L1520–1596
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1520–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1520-L1596)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1520–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1520-L1596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawPreviewAxisIndicator(DrawingContext, Rect, Rect, Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_AXIS_INDICATOR) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2827,14 +2828,14 @@ flowchart TD
 
 ### MethodDeclaration `GetPreviewAxisTitlePoint` · L1598–1621
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1598–1621](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1598-L1621)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1598–1621](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1598-L1621)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Point Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.GetPreviewAxisTitlePoint(Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_AXIS_INDICATOR, Point, Rect) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Point |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2848,7 +2849,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1592–1592](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1592-L1592) | GetPreviewAxisTitlePoint | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1592–1592](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1592-L1592) | GetPreviewAxisTitlePoint | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2899,14 +2900,14 @@ flowchart TD
 
 ### MethodDeclaration `GetPreviewAxisOrigin` · L1623–1677
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1623–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1623-L1677)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1623–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1623-L1677)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Point Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.GetPreviewAxisOrigin(Rect, Rect, Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_AXIS_INDICATOR) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Point |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -2920,7 +2921,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1535-L1535) | GetPreviewAxisOrigin | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1535–1535](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1535-L1535) | GetPreviewAxisOrigin | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3008,14 +3009,14 @@ flowchart TD
 
 ### MethodDeclaration `ClampPreviewAxisCoordinate` · L1679–1686
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1679–1686](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1679-L1686)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1679–1686](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1679-L1686)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ClampPreviewAxisCoordinate(double, double, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3048,14 +3049,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawHorizontalArrowHead` · L1688–1697
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1688–1697](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1688-L1697)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1688–1697](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1688-L1697)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawHorizontalArrowHead(DrawingContext, Pen, Point, bool) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3070,7 +3071,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1546–1546](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1546-L1546) | DrawHorizontalArrowHead | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1546–1546](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1546-L1546) | DrawHorizontalArrowHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3097,14 +3098,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawVerticalArrowHead` · L1699–1708
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1699–1708](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1699-L1708)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1699–1708](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1699-L1708)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawVerticalArrowHead(DrawingContext, Pen, Point, bool) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3119,7 +3120,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1552–1552](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1552-L1552) | DrawVerticalArrowHead | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1552–1552](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1552-L1552) | DrawVerticalArrowHead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3146,14 +3147,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawPreviewAxisText` · L1710–1735
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1710–1735](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1710-L1735)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1710–1735](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1710-L1735)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.DrawPreviewAxisText(DrawingContext, string, Point, Brush, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3189,14 +3190,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1737–1751
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1737–1751](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1737-L1751)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1737–1751](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1737-L1751)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ReadInt(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int, params string[]) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3210,7 +3211,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L157-L157) | ReadInt | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L157-L157) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3249,14 +3250,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateParameterMap` · L1753–1758
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1753–1758](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1753-L1758)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1753–1758](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1753-L1758)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.CreateParameterMap(Drilling.Common.Managers.ST_RECIPE_DEFINITION) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3268,7 +3269,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L158-L158) | CreateParameterMap | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L158-L158) | CreateParameterMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3291,14 +3292,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1760–1770
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1760–1770](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1760-L1770)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1760–1770](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1760-L1770)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ReadDouble(Drilling.Common.Managers.ST_RECIPE_DEFINITION, double, params string[]) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3312,14 +3313,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L83-L83) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L84-L84) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L106-L106) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L107-L107) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L156-L156) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:285–288](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L285-L288) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:289–292](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L289-L292) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:293–296](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L293-L296) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L83-L83) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L84-L84) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:106–106](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L106-L106) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:107–107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L107-L107) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L156-L156) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:285–288](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L285-L288) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:289–292](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L289-L292) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:293–296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L293-L296) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3343,14 +3344,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadNullableDouble` · L1772–1781
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1772–1781](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1772-L1781)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1772–1781](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1772-L1781)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double? Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ReadNullableDouble(Drilling.Common.Managers.ST_RECIPE_DEFINITION, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3383,14 +3384,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadText` · L1783–1797
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1783–1797](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1783-L1797)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1783–1797](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1783-L1797)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.ReadText(Drilling.Common.Managers.ST_RECIPE_DEFINITION, params string[]) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3403,9 +3404,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1742–1742](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1742-L1742) | ReadText | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1765–1765](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1765-L1765) | ReadText | False |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1776–1776](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1776-L1776) | ReadText | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1742–1742](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1742-L1742) | ReadText | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1765–1765](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1765-L1765) | ReadText | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1776–1776](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1776-L1776) | ReadText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3440,14 +3441,14 @@ flowchart TD
 
 ### MethodDeclaration `TryReadParameterText` · L1799–1808
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1799–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1799-L1808)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1799–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1799-L1808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.TryReadParameterText(Drilling.Common.Managers.ST_RECIPE_DEFINITION, string, out string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3461,7 +3462,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1789–1789](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1789-L1789) | TryReadParameterText | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1789–1789](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1789-L1789) | TryReadParameterText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3486,14 +3487,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateRecipeParameterIndex` · L1810–1829
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1810–1829](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1810-L1829)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1810–1829](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1810-L1829)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, string> Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.CreateRecipeParameterIndex(Drilling.Common.Managers.ST_RECIPE_DEFINITION) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3505,7 +3506,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1806–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1806-L1806) | CreateRecipeParameterIndex | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1806–1806](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1806-L1806) | CreateRecipeParameterIndex | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3554,14 +3555,14 @@ flowchart TD
 
 ### MethodDeclaration `FindParameter` · L1831–1838
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1831–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1831-L1838)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1831–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1831-L1838)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.ST_RECIPE_PARAMETER? Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.FindParameter(Drilling.Common.Managers.ST_RECIPE_DEFINITION, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Managers.ST_RECIPE_PARAMETER? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3574,7 +3575,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L130-L130) | FindParameter | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L130-L130) | FindParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3597,14 +3598,14 @@ flowchart TD
 
 ### MethodDeclaration `GetParameterMinimum` · L1840–1845
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1840–1845](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1840-L1845)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1840–1845](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1840-L1845)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.GetParameterMinimum(Drilling.Common.Managers.ST_RECIPE_PARAMETER?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3616,7 +3617,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L134-L134) | GetParameterMinimum | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:134–134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L134-L134) | GetParameterMinimum | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3638,14 +3639,14 @@ flowchart TD
 
 ### MethodDeclaration `GetParameterMaximum` · L1847–1852
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1847–1852](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1847-L1852)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1847–1852](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1847-L1852)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int? Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder.GetParameterMaximum(Drilling.Common.Managers.ST_RECIPE_PARAMETER?, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int? |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.CReviewGlassPreviewBuilder |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:273:ClassDeclaration |
 
 입력 계약:
 
@@ -3658,7 +3659,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L135-L135) | GetParameterMaximum | False |
+| [Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:135–135](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L135-L135) | GetParameterMaximum | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3678,14 +3679,14 @@ flowchart TD
 
 ### PropertyDeclaration `GlassBounds` · L1861–1861
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1861–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1861-L1861)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1861–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1861-L1861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Rect Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW.GlassBounds |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Rect |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:66069:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3693,14 +3694,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassBounds` · L1861–1861
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1861–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1861-L1861)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1861–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1861-L1861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Rect Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW.GlassBounds.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Rect |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:66069:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3708,14 +3709,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassBounds` · L1861–1861
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1861–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1861-L1861)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1861–1861](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1861-L1861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW.GlassBounds.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:66069:RecordDeclaration |
 
 입력 계약:
 
@@ -3729,14 +3730,14 @@ flowchart TD
 
 ### PropertyDeclaration `CanvasSize` · L1862–1862
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1862–1862](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1862-L1862)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1862–1862](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1862-L1862)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Size Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW.CanvasSize |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Size |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:66069:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3744,14 +3745,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CanvasSize` · L1862–1862
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1862–1862](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1862-L1862)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1862–1862](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1862-L1862)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Size Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW.CanvasSize.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Size |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:66069:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3759,14 +3760,14 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CanvasSize` · L1862–1862
 
-[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1862–1862](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1862-L1862)
+[Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:1862–1862](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs#L1862-L1862)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW.CanvasSize.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW |
+| 소속 타입 | source:Drilling.UI/Menu/Menus/CReviewGlassPreviewBuilder.cs:66069:RecordDeclaration |
 
 입력 계약:
 

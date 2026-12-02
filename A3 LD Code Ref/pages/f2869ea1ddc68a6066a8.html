@@ -1,0 +1,895 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/UiHarness/LocateCellBulkCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs">Git 원본</a></p><h1>tests/ManualInspection/UiHarness/LocateCellBulkCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>8acae8351997349edae73b6da5ca6a835bc77b11dc14137eef510b93b70e7ef9</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>17,037 bytes / 165 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/f2869ea1ddc68a6066a8.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>10–165</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>LocateCellBulk</td><td>MethodDeclaration</td><td>L12–24</td><td>int Program.LocateCellBulk()</td></tr>
+<tr><td>RunLocatedPointChecks</td><td>MethodDeclaration</td><td>L26–84</td><td>void Program.RunLocatedPointChecks()</td></tr>
+<tr><td>RunOverviewBulkChecks</td><td>MethodDeclaration</td><td>L86–122</td><td>void Program.RunOverviewBulkChecks()</td></tr>
+<tr><td>Choose</td><td>LocalFunctionStatement</td><td>L95–95</td><td>void Choose(params string[])</td></tr>
+<tr><td>Save</td><td>LocalFunctionStatement</td><td>L96–96</td><td>void Save()</td></tr>
+<tr><td>RunSavedFinalReadoutChecks</td><td>MethodDeclaration</td><td>L124–164</td><td>void Program.RunSavedFinalReadoutChecks()</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L12">MethodDeclaration <code>LocateCellBulk</code> · L12–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L12-L24">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:12–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Program.LocateCellBulk()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:225:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>14</td><td>RunLocatedPointChecks</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>14</td><td>RunOverviewBulkChecks</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>14</td><td>RunSavedFinalReadoutChecks</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>15</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>15</td><td>error.ToString</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Exception.ToString()</td></tr>
+<tr><td>16</td><td>new[]{&quot;Views/CManualInspectionView.xaml&quot;,&quot;Views/CManualInspectionView.xaml.cs&quot;,&quot;Views/CManualInspectionUiContract.cs&quot;,&quot;Views/CManualInspectionMapControl.cs&quot;,&quot;Views/CManualInspectionScatterControl.cs&quot;} .ToDictionary</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,path)))).ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>17</td><td>Convert.ToHexString</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>SHA256.HashData</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>File.ReadAllBytes</td><td>unresolved</td><td>None</td></tr>
+<tr><td>17</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>18</td><td>File.WriteAllText</td><td>unresolved</td><td>None</td></tr>
+<tr><td>18</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>18</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;&lt;anonymous type: bool passed,  tests, int failures, Program.Checks checks,  sourceHashes, string scope&gt;&gt;(&lt;anonymous type: bool passed,  tests, int failures, Program.Checks checks,  sourceHashes, string scope&gt;, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>22</td><td>new JsonSerializerOptions</td><td>resolved</td><td>System.Text.Json.JsonSerializerOptions.JsonSerializerOptions()</td></tr>
+<tr><td>23</td><td>Console.WriteLine</td><td>resolved</td><td>void System.Console.WriteLine(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunLocatedPointChecks()</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunOverviewBulkChecks()</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunSavedFinalReadoutChecks()</td></tr>
+<tr><td>14</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;locate_bulk_unexpected_exception&quot;,false,error.ToString())</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString()</td></tr>
+<tr><td>15</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception error)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new[]{&quot;Views/CManualInspectionView.xaml&quot;,&quot;Views/CManualInspectionView.xaml.cs&quot;,&quot;Views/CManualInspectionUiContract.cs&quot;,&quot;Views/CManualInspectionMapControl.cs&quot;,&quot;Views/CManualInspectionScatterControl.cs&quot;} .ToDictionary(path=…</td></tr>
+<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var hashes=new[]{&quot;Views/CManualInspectionView.xaml&quot;,&quot;Views/CManualInspectionView.xaml.cs&quot;,&quot;Views/CManualInspectionUiContract.cs&quot;,&quot;Views/CManualInspectionMapControl.cs&quot;,&quot;Views/CManualInspectionScatterControl.cs&quot;} .ToDictionary(path</td></tr>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: hashes=new[]{&quot;Views/CManualInspectionView.xaml&quot;,&quot;Views/CManualInspectionView.xaml.cs&quot;,&quot;Views/CManualInspectionUiContract.cs&quot;,&quot;Views/CManualInspectionMapControl.cs&quot;,&quot;Views/CManualInspectionScatterControl.cs&quot;} .ToDictionary(path=&gt;pa</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,path)))).ToLowerInvariant()</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,path))))</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,path)))</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(Path.Combine(_uiSource,path))</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_uiSource,path)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output,&quot;ui-locate-cell-bulk-results.json&quot;)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output,&quot;ui-locate-cell-bulk-results.json&quot;),JsonSerializer.Serialize(new { passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes, scope=&quot;Actual source-…</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes, scope=&quot;Actual source-linked standalone WPF and current themes with immutable synthetic data and …</td></tr>
+<tr><td>22</td><td>assignment</td><td>값을 대상에 대입합니다: WriteIndented=true</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions{WriteIndented=true}</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($&quot;Locate/Cell bulk UI: {Checks.Count-_failures}/{Checks.Count}&quot;)</td></tr>
+<tr><td>23</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _failures==0?0:1</td></tr>
+<tr><td>23</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return _failures==0?0:1;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;LocateCellBulk&quot;]
+ N0[&quot;L14 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L15 catch&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L26">MethodDeclaration <code>RunLocatedPointChecks</code> · L26–84</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L26-L84">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:26–84</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.RunLocatedPointChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:225:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>30</td><td>LoadResources</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>Snapshot</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>new FakeController</td><td>resolved</td><td>FakeController.FakeController(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:15</td></tr>
+<tr><td>31</td><td>new CManualInspectionView</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionView.CManualInspectionView() · Drilling.UI/Views/CManualInspectionView.xaml.cs:137</td></tr>
+<tr><td>32</td><td>HostRepresentativeView</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>35</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>36</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>37</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;&gt;(System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>38</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>38</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>38</td><td>ReferenceEquals</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>39</td><td>SelectViewChoice</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>40</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>41</td><td>locate.RaiseEvent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>41</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>41</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Field&lt;int&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Field&lt;IReadOnlyList&lt;CManualInspectionUiPoint&gt;&gt;(view,&quot;_filtered&quot;).Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Any&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, bool&gt;)</td></tr>
+<tr><td>43</td><td>Field&lt;IReadOnlyList&lt;CManualInspectionUiPoint&gt;&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Field&lt;bool&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>Field&lt;DispatcherTimer&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>TimeSpan.FromMilliseconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromMilliseconds(long)</td></tr>
+<tr><td>45</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>JsonSerializer.Serialize</td><td>resolved</td><td>string System.Text.Json.JsonSerializer.Serialize&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;&gt;(System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>46</td><td>Slots</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
+<tr><td>47</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>47</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
+<tr><td>48</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>rendered.IntersectsWith</td><td>unresolved</td><td>None</td></tr>
+<tr><td>48</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
+<tr><td>49</td><td>Render</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>theme.ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>50</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>50</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>51</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Field&lt;bool&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>53</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>Field&lt;DispatcherTimer&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>55</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>56</td><td>locate.RaiseEvent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>56</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>56</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>Field&lt;string&gt;(view,&quot;_localMessage&quot;).Contains</td><td>resolved</td><td>bool string.Contains(string)</td></tr>
+<tr><td>57</td><td>Field&lt;string&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>59</td><td>locate.RaiseEvent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>59</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>59</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Field&lt;string&gt;(view,&quot;_localMessage&quot;).Contains</td><td>resolved</td><td>bool string.Contains(string)</td></tr>
+<tr><td>60</td><td>Field&lt;string&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>61</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>61</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>Set</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>locate.RaiseEvent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>64</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>64</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>66</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>66</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>67</td><td>new IOException</td><td>resolved</td><td>System.IO.IOException.IOException(string?)</td></tr>
+<tr><td>68</td><td>locate.RaiseEvent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>68</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>68</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>69</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>69</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>71</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>71</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>Invoke</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>73</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>74</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>75</td><td>Field&lt;bool&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>75</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>76</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>76</td><td>Field&lt;bool&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>77</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>map.LocatePoint</td><td>resolved</td><td>bool Drilling.UI.Views.CManualInspectionMapControl.LocatePoint(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1149</td></tr>
+<tr><td>78</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>78</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>Field&lt;string?&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>80</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>80</td><td>map.LocatePoint</td><td>resolved</td><td>bool Drilling.UI.Views.CManualInspectionMapControl.LocatePoint(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1149</td></tr>
+<tr><td>82</td><td>window.Close</td><td>unresolved</td><td>None</td></tr>
+<tr><td>82</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>28</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var theme in new[]{&quot;Dark&quot;,&quot;Light&quot;})</td></tr>
+<tr><td>30</td><td>assignment</td><td>값을 대상에 대입합니다: CoordinateSignature=&quot;LOCATE_FRAME&quot;</td></tr>
+<tr><td>30</td><td>assignment</td><td>값을 대상에 대입합니다: StageXmm=0</td></tr>
+<tr><td>30</td><td>assignment</td><td>값을 대상에 대입합니다: StageYmm=0</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(240)</td></tr>
+<tr><td>30</td><td>local-declaration</td><td>지역 변수를 선언합니다: var state=Snapshot(240) with {CoordinateSignature=&quot;LOCATE_FRAME&quot;,StageXmm=0,StageYmm=0};</td></tr>
+<tr><td>30</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: state=Snapshot(240) with {CoordinateSignature=&quot;LOCATE_FRAME&quot;,StageXmm=0,StageYmm=0}</td></tr>
+<tr><td>31</td><td>assignment</td><td>값을 대상에 대입합니다: DataContext=fake</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake}</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fake=new FakeController(state);</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake};</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fake=new FakeController(state)</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: view=new CManualInspectionView{DataContext=fake}</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view,theme==&quot;Dark&quot;?1120:1490,theme==&quot;Dark&quot;?560:900)</td></tr>
+<tr><td>32</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: theme==&quot;Dark&quot;?1120:1490</td></tr>
+<tr><td>32</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: theme==&quot;Dark&quot;?560:900</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var window=HostRepresentativeView(view,theme==&quot;Dark&quot;?1120:1490,theme==&quot;Dark&quot;?560:900);</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: window=HostRepresentativeView(view,theme==&quot;Dark&quot;?1120:1490,theme==&quot;Dark&quot;?560:900)</td></tr>
+<tr><td>33</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: ((Expander)view.FindName(&quot;InspectorSection&quot;)).IsExpanded=true</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;InspectorSection&quot;)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;PositionMap&quot;)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;LocateCurrentButton&quot;)</td></tr>
+<tr><td>36</td><td>local-declaration</td><td>지역 변수를 선언합니다: var map=(CManualInspectionMapControl)view.FindName(&quot;PositionMap&quot;);</td></tr>
+<tr><td>36</td><td>local-declaration</td><td>지역 변수를 선언합니다: var locate=(Button)view.FindName(&quot;LocateCurrentButton&quot;);</td></tr>
+<tr><td>36</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: map=(CManualInspectionMapControl)view.FindName(&quot;PositionMap&quot;)</td></tr>
+<tr><td>36</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: locate=(Button)view.FindName(&quot;LocateCurrentButton&quot;)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(state.Points)</td></tr>
+<tr><td>37</td><td>local-declaration</td><td>지역 변수를 선언합니다: var point=state.Points[165];</td></tr>
+<tr><td>37</td><td>local-declaration</td><td>지역 변수를 선언합니다: var raw=JsonSerializer.Serialize(state.Points);</td></tr>
+<tr><td>37</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: point=state.Points[165]</td></tr>
+<tr><td>37</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: raw=JsonSerializer.Serialize(state.Points)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_button_beside_measure&quot;,locate.IsVisible&amp;&amp;view.FindName(&quot;MeasureCurrentButton&quot;) is Button measure&amp;&amp;ReferenceEquals(locate.Parent,measure.Parent))</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;MeasureCurrentButton&quot;)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(locate.Parent,measure.Parent)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,&quot;JudgeFilter&quot;,&quot;NG&quot;)</td></tr>
+<tr><td>40</td><td>assignment</td><td>값을 대상에 대입합니다: fake.OnExecute=(action,request)=&gt;{if(action==EN_MANUAL_INSPECTION_UI_ACTION.LocateCurrentPosition)fake.Replace(state with{Version=8,CurrentPositionPointKey=point.Key,StageXmm=12,StageYmm=34});}</td></tr>
+<tr><td>40</td><td>assignment</td><td>값을 대상에 대입합니다: Version=8</td></tr>
+<tr><td>40</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>40</td><td>assignment</td><td>값을 대상에 대입합니다: StageXmm=12</td></tr>
+<tr><td>40</td><td>assignment</td><td>값을 대상에 대입합니다: StageYmm=34</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=8,CurrentPositionPointKey=point.Key,StageXmm=12,StageYmm=34})</td></tr>
+<tr><td>40</td><td>if</td><td>조건에 따라 분기합니다: if (action==EN_MANUAL_INSPECTION_UI_ACTION.LocateCurrentPosition)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: locate.RaiseEvent(new RoutedEventArgs(Button.ClickEvent))</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_fresh_display_only_action&quot;,fake.Calls.Count==1&amp;&amp;fake.Calls[0].Action==EN_MANUAL_INSPECTION_UI_ACTION.LocateCurrentPosition)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_opens_exact_cell_focus_and_reveals_filtered_point&quot;,Field&lt;int&gt;(view,&quot;_cell&quot;)==point.CellNo&amp;&amp;Field&lt;string?&gt;(view,&quot;_focusKey&quot;)==point.Key&amp;&amp;Field&lt;IReadOnlyList&lt;CManualInspectionUiPoint&gt;&gt;(view,&quot;_filtered…</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;int&gt;(view,&quot;_cell&quot;)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(view,&quot;_focusKey&quot;)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;IReadOnlyList&lt;CManualInspectionUiPoint&gt;&gt;(view,&quot;_filtered&quot;).Any(p=&gt;p.Key==point.Key)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;IReadOnlyList&lt;CManualInspectionUiPoint&gt;&gt;(view,&quot;_filtered&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_starts_distinct_500ms_locator&quot;,Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)==point.Key&amp;&amp;Field&lt;bool&gt;(map,&quot;_locationBlinkVisible&quot;)&amp;&amp;Field&lt;DispatcherTimer&gt;(map,&quot;_locationBlinkTimer&quot;).Interval==TimeSpan.FromM…</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;bool&gt;(map,&quot;_locationBlinkVisible&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;DispatcherTimer&gt;(map,&quot;_locationBlinkTimer&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(500)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_leaves_measurements_unchanged&quot;,JsonSerializer.Serialize(fake.Snapshot.Points)==raw&amp;&amp;fake.Snapshot.MeasurementSequence==state.MeasurementSequence)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(fake.Snapshot.Points)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(map)</td></tr>
+<tr><td>46</td><td>local-declaration</td><td>지역 변수를 선언합니다: var mapped=Slots(map)[point.Key];</td></tr>
+<tr><td>46</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mapped=Slots(map)[point.Key]</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(new Point(mapped.Left*map.Zoom+map.Pan.X,mapped.Top*map.Zoom+map.Pan.Y),new Size(mapped.Width*map.Zoom,mapped.Height*map.Zoom))</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapped.Left*map.Zoom+map.Pan.X,mapped.Top*map.Zoom+map.Pan.Y)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(mapped.Width*map.Zoom,mapped.Height*map.Zoom)</td></tr>
+<tr><td>47</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rendered=new Rect(new Point(mapped.Left*map.Zoom+map.Pan.X,mapped.Top*map.Zoom+map.Pan.Y),new Size(mapped.Width*map.Zoom,mapped.Height*map.Zoom));</td></tr>
+<tr><td>47</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rendered=new Rect(new Point(mapped.Left*map.Zoom+map.Pan.X,mapped.Top*map.Zoom+map.Pan.Y),new Size(mapped.Width*map.Zoom,mapped.Height*map.Zoom))</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_actual_slot_inside_viewport&quot;,rendered.IntersectsWith(new Rect(map.RenderSize)))</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rendered.IntersectsWith(new Rect(map.RenderSize))</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(map.RenderSize)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,$&quot;locate-{theme.ToLowerInvariant()}.png&quot;)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant()</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_large_map_and_no_workspace_scroll&quot;,map.ActualWidth&gt;=350&amp;&amp;((ScrollViewer)view.FindName(&quot;WorkspaceScroll&quot;)).ScrollableHeight&lt;1)</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;WorkspaceScroll&quot;)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map,&quot;AdvanceLocationBlink&quot;)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_blink_toggles_without_equipment&quot;,!Field&lt;bool&gt;(map,&quot;_locationBlinkVisible&quot;)&amp;&amp;fake.Calls.Count==1)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;bool&gt;(map,&quot;_locationBlinkVisible&quot;)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map,&quot;AdvanceLocationBlink&quot;)</td></tr>
+<tr><td>52</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var i=0; i&lt;8; i++)</td></tr>
+<tr><td>52</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: i=0</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_blink_expires_and_stops_timer&quot;,Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;) is null&amp;&amp;!Field&lt;DispatcherTimer&gt;(map,&quot;_locationBlinkTimer&quot;).IsEnabled)</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;DispatcherTimer&gt;(map,&quot;_locationBlinkTimer&quot;)</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: fake.OnExecute=(action,request)=&gt;{if(action==EN_MANUAL_INSPECTION_UI_ACTION.LocateCurrentPosition)fake.Replace(state with{Version=9,CurrentPositionPointKey=null,LastMeasuredPointKey=point.Key});}</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: Version=9</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=null</td></tr>
+<tr><td>55</td><td>assignment</td><td>값을 대상에 대입합니다: LastMeasuredPointKey=point.Key</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=9,CurrentPositionPointKey=null,LastMeasuredPointKey=point.Key})</td></tr>
+<tr><td>55</td><td>if</td><td>조건에 따라 분기합니다: if (action==EN_MANUAL_INSPECTION_UI_ACTION.LocateCurrentPosition)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: locate.RaiseEvent(new RoutedEventArgs(Button.ClickEvent))</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_no_match_never_falls_back_to_recent&quot;,Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;) is null&amp;&amp;Field&lt;string&gt;(view,&quot;_localMessage&quot;).Contains(&quot;일치하는 측정점이 없습니다&quot;))</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string&gt;(view,&quot;_localMessage&quot;).Contains(&quot;일치하는 측정점이 없습니다&quot;)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string&gt;(view,&quot;_localMessage&quot;)</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: fake.OnExecute=(action,request)=&gt;fake.Replace(state with{Version=10,RunId=&quot;OTHER_RUN&quot;,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: Version=10</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: RunId=&quot;OTHER_RUN&quot;</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=10,RunId=&quot;OTHER_RUN&quot;,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: locate.RaiseEvent(new RoutedEventArgs(Button.ClickEvent))</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent)</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_frame_change_during_read_blocks_highlight&quot;,Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;) is null&amp;&amp;Field&lt;string&gt;(view,&quot;_localMessage&quot;).Contains(&quot;기준이 바뀌었습니다&quot;))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string&gt;(view,&quot;_localMessage&quot;).Contains(&quot;기준이 바뀌었습니다&quot;)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string&gt;(view,&quot;_localMessage&quot;)</td></tr>
+<tr><td>61</td><td>assignment</td><td>값을 대상에 대입합니다: Version=20</td></tr>
+<tr><td>61</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=20,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: Version=21</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(fake,&quot;&lt;Snapshot&gt;k__BackingField&quot;,state with{Version=21,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: locate.RaiseEvent(new RoutedEventArgs(Button.ClickEvent))</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rejectedCalls=fake.Calls.Count;</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rejectedCalls=fake.Calls.Count</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_stale_preflight_never_blinks_old_acknowledged_key&quot;,fake.Calls.Count==rejectedCalls&amp;&amp;Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;) is null)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>66</td><td>assignment</td><td>값을 대상에 대입합니다: Version=22</td></tr>
+<tr><td>66</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=22,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>67</td><td>assignment</td><td>값을 대상에 대입합니다: fake.OnExecute=(_,_)=&gt;throw new IOException(&quot;synthetic read failed; old response deliberately retained&quot;)</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException(&quot;synthetic read failed; old response deliberately retained&quot;)</td></tr>
+<tr><td>67</td><td>throw</td><td>예외를 발생/전달합니다: throw new IOException(&quot;synthetic read failed; old response deliberately retained&quot;)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: locate.RaiseEvent(new RoutedEventArgs(Button.ClickEvent))</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_failed_dispatch_never_blinks_old_key&quot;,fake.Calls.Count==rejectedCalls+1&amp;&amp;Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;) is null)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: Version=11</td></tr>
+<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: IsBusy=true</td></tr>
+<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementInProgress=true</td></tr>
+<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: ActiveMeasurementPointKeys=[point.Key]</td></tr>
+<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>70</td><td>local-declaration</td><td>지역 변수를 선언합니다: var busy=state with{Version=11,IsBusy=true,IsMeasurementInProgress=true,ActiveMeasurementPointKeys=[point.Key],CurrentPositionPointKey=point.Key};</td></tr>
+<tr><td>70</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: busy=state with{Version=11,IsBusy=true,IsMeasurementInProgress=true,ActiveMeasurementPointKeys=[point.Key],CurrentPositionPointKey=point.Key}</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(busy)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>71</td><td>local-declaration</td><td>지역 변수를 선언합니다: var count=fake.Calls.Count;</td></tr>
+<tr><td>71</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: count=fake.Calls.Count</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_busy_button_disabled&quot;,!locate.IsEnabled)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;LocateCurrent_Click&quot;,locate,new RoutedEventArgs())</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs()</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_busy_cannot_dispatch_second_read&quot;,fake.Calls.Count==count)</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;bool&gt;(map,&quot;_measurementBlinkVisible&quot;)</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map,&quot;AdvanceLocationBlink&quot;)</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var measured=Field&lt;bool&gt;(map,&quot;_measurementBlinkVisible&quot;);</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: measured=Field&lt;bool&gt;(map,&quot;_measurementBlinkVisible&quot;)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_independent_locator_never_changes_measurement_blink&quot;,Field&lt;bool&gt;(map,&quot;_measurementBlinkVisible&quot;)==measured)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;bool&gt;(map,&quot;_measurementBlinkVisible&quot;)</td></tr>
+<tr><td>77</td><td>assignment</td><td>값을 대상에 대입합니다: Version=12</td></tr>
+<tr><td>77</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=12,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: map.LocatePoint(point.Key)</td></tr>
+<tr><td>78</td><td>assignment</td><td>값을 대상에 대입합니다: Version=13</td></tr>
+<tr><td>78</td><td>assignment</td><td>값을 대상에 대입합니다: RunId=&quot;NEW_FRAME&quot;</td></tr>
+<tr><td>78</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentPositionPointKey=point.Key</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=13,RunId=&quot;NEW_FRAME&quot;,CurrentPositionPointKey=point.Key})</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_new_frame_clears_old_locator_even_same_key&quot;,Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;) is null)</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Field&lt;string?&gt;(map,&quot;_locatedPointKey&quot;)</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;locate_{theme}_unknown_map_key_rejected&quot;,!map.LocatePoint(&quot;missing&quot;))</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: map.LocatePoint(&quot;missing&quot;)</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close()</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>82</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunLocatedPointChecks&quot;]
+ N0[&quot;L28 foreach&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L33 try&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L40 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L52 for&quot;]
+ N1 --&gt;|포함| N3
+ N4[&quot;L55 if&quot;]
+ N1 --&gt;|포함| N4
+ N5[&quot;L82 finally&quot;]
+ N1 --&gt;|포함| N5</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L86">MethodDeclaration <code>RunOverviewBulkChecks</code> · L86–122</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L86-L122">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:86–122</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.RunOverviewBulkChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:225:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>88</td><td>LoadResources</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>88</td><td>Snapshot</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>88</td><td>original.Points.Select(p=&gt;p with{IsMasked=false}).ToArray</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.ToArray&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
+<tr><td>88</td><td>original.Points.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Select&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint&gt;)</td></tr>
+<tr><td>89</td><td>new Dictionary&lt;int,int&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;int, int&gt;.Dictionary()</td></tr>
+<tr><td>89</td><td>new Dictionary&lt;int,string&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;int, string&gt;.Dictionary()</td></tr>
+<tr><td>90</td><td>new FakeController</td><td>resolved</td><td>FakeController.FakeController(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:15</td></tr>
+<tr><td>90</td><td>new CManualInspectionView</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionView.CManualInspectionView() · Drilling.UI/Views/CManualInspectionView.xaml.cs:137</td></tr>
+<tr><td>90</td><td>HostRepresentativeView</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>93</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>97</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>97</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>98</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>99</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>99</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>100</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>101</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>101</td><td>SelectViewChoice</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>101</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>102</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>102</td><td>((TextBlock)view.FindName(&quot;SaveStatusText&quot;)).Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>102</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>102</td><td>((Expander)view.FindName(&quot;CorrectionSection&quot;)).Header.ToString()!.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>102</td><td>((Expander)view.FindName(&quot;CorrectionSection&quot;)).Header.ToString</td><td>unresolved</td><td>None</td></tr>
+<tr><td>102</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>103</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>103</td><td>fake.Calls[0].Request.CellNos.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;int&gt;.SequenceEqual&lt;int&gt;(System.Collections.Generic.IEnumerable&lt;int&gt;)</td></tr>
+<tr><td>104</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>104</td><td>text.Contains</td><td>resolved</td><td>bool string.Contains(string)</td></tr>
+<tr><td>104</td><td>text.Contains</td><td>resolved</td><td>bool string.Contains(string)</td></tr>
+<tr><td>104</td><td>text.Contains</td><td>resolved</td><td>bool string.Contains(string)</td></tr>
+<tr><td>105</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>105</td><td>bulk.Content.ToString()!.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>105</td><td>bulk.Content.ToString</td><td>unresolved</td><td>None</td></tr>
+<tr><td>105</td><td>((TextBlock)view.FindName(&quot;BulkSummaryText&quot;)).Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>105</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>106</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>106</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>107</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>108</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>108</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>108</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>109</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>109</td><td>fake.Calls[^1].Request.CellNos.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;int&gt;.SequenceEqual&lt;int&gt;(System.Collections.Generic.IEnumerable&lt;int&gt;)</td></tr>
+<tr><td>110</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>110</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>110</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>111</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>111</td><td>fake.Calls[^1].Request.CellNos.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;int&gt;.SequenceEqual&lt;int&gt;(System.Collections.Generic.IEnumerable&lt;int&gt;)</td></tr>
+<tr><td>112</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>112</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>112</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>113</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>114</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>114</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>115</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>115</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>115</td><td>fake.Calls[^1].Request.CellNos.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;int&gt;.SequenceEqual&lt;int&gt;(System.Collections.Generic.IEnumerable&lt;int&gt;)</td></tr>
+<tr><td>116</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>116</td><td>new Dictionary&lt;int,int&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;int, int&gt;.Dictionary()</td></tr>
+<tr><td>116</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>116</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>117</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>118</td><td>Choose</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>118</td><td>Save</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>119</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>121</td><td>window.Close</td><td>unresolved</td><td>None</td></tr>
+<tr><td>121</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>88</td><td>assignment</td><td>값을 대상에 대입합니다: IsMasked=false</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(&quot;Dark&quot;)</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(240)</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: original.Points.Select(p=&gt;p with{IsMasked=false}).ToArray()</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: original.Points.Select(p=&gt;p with{IsMasked=false})</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var original=Snapshot(240);</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var points=original.Points.Select(p=&gt;p with{IsMasked=false}).ToArray();</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: original=Snapshot(240)</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: points=original.Points.Select(p=&gt;p with{IsMasked=false}).ToArray()</td></tr>
+<tr><td>89</td><td>assignment</td><td>값을 대상에 대입합니다: Version=300</td></tr>
+<tr><td>89</td><td>assignment</td><td>값을 대상에 대입합니다: Points=points</td></tr>
+<tr><td>89</td><td>assignment</td><td>값을 대상에 대입합니다: CanBulkApply=true</td></tr>
+<tr><td>89</td><td>assignment</td><td>값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary&lt;int,int&gt;{{1,5},{2,3},{3,2}}</td></tr>
+<tr><td>89</td><td>assignment</td><td>값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary&lt;int,string&gt;{{1,&quot;Cell 1 · 새 OK 5&quot;},{2,&quot;Cell 2 · 새 OK 3&quot;},{3,&quot;Cell 3 · 새 OK 2&quot;}}</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;int,int&gt;{{1,5},{2,3},{3,2}}</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;int,string&gt;{{1,&quot;Cell 1 · 새 OK 5&quot;},{2,&quot;Cell 2 · 새 OK 3&quot;},{3,&quot;Cell 3 · 새 OK 2&quot;}}</td></tr>
+<tr><td>89</td><td>local-declaration</td><td>지역 변수를 선언합니다: var state=original with{Version=300,Points=points,CanBulkApply=true,CellBulkEligibleCounts=new Dictionary&lt;int,int&gt;{{1,5},{2,3},{3,2}},CellBulkSummaryTexts=new Dictionary&lt;int,string&gt;{{1,&quot;Cell 1 · 새 OK 5&quot;},{2,&quot;Cell 2 · 새 OK 3&quot;},{3,&quot;</td></tr>
+<tr><td>89</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: state=original with{Version=300,Points=points,CanBulkApply=true,CellBulkEligibleCounts=new Dictionary&lt;int,int&gt;{{1,5},{2,3},{3,2}},CellBulkSummaryTexts=new Dictionary&lt;int,string&gt;{{1,&quot;Cell 1 · 새 OK 5&quot;},{2,&quot;Cell 2 · 새 OK 3&quot;},{3,&quot;Cell</td></tr>
+<tr><td>90</td><td>assignment</td><td>값을 대상에 대입합니다: DataContext=fake</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake}</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view)</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fake=new FakeController(state);</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake};</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var window=HostRepresentativeView(view);</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fake=new FakeController(state)</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: view=new CManualInspectionView{DataContext=fake}</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: window=HostRepresentativeView(view)</td></tr>
+<tr><td>91</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;BulkApplyButton&quot;)</td></tr>
+<tr><td>93</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bulk=(Button)view.FindName(&quot;BulkApplyButton&quot;);</td></tr>
+<tr><td>93</td><td>local-declaration</td><td>지역 변수를 선언합니다: var confirmations=0;</td></tr>
+<tr><td>93</td><td>local-declaration</td><td>지역 변수를 선언합니다: string text=&quot;&quot;;</td></tr>
+<tr><td>93</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bulk=(Button)view.FindName(&quot;BulkApplyButton&quot;)</td></tr>
+<tr><td>93</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: confirmations=0</td></tr>
+<tr><td>93</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: text=&quot;&quot;</td></tr>
+<tr><td>94</td><td>assignment</td><td>값을 대상에 대입합니다: view.ConfirmationForTesting=(_,message,_)=&gt;{confirmations++;text=message;return true;}</td></tr>
+<tr><td>94</td><td>assignment</td><td>값을 대상에 대입합니다: text=message</td></tr>
+<tr><td>94</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;SetMapCellScope&quot;,0)</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose()</td></tr>
+<tr><td>98</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_no_selection_disabled&quot;,!bulk.IsEnabled)</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;Execute&quot;,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply,null!)</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>100</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_empty_never_means_whole_model&quot;,fake.Calls.Count==0&amp;&amp;confirmations==0)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[1].Key,points[161].Key)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view,&quot;JudgeFilter&quot;,&quot;NG&quot;)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_correction_status_and_section_describe_selected_cells&quot;,((TextBlock)view.FindName(&quot;SaveStatusText&quot;)).Text.Contains(&quot;선택 Cell들&quot;)&amp;&amp;((Expander)view.FindName(&quot;CorrectionSection&quot;)).Header.ToString()!.Contain…</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName(&quot;SaveStatusText&quot;)).Text.Contains(&quot;선택 Cell들&quot;)</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;SaveStatusText&quot;)</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((Expander)view.FindName(&quot;CorrectionSection&quot;)).Header.ToString()!.Contains(&quot;선택 Cell들&quot;)</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((Expander)view.FindName(&quot;CorrectionSection&quot;)).Header.ToString()</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;CorrectionSection&quot;)</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_uses_only_selected_cell_set_not_focus_or_filter&quot;,fake.Calls.Count==1&amp;&amp;fake.Calls[0].Request.CurrentCellNo is null&amp;&amp;fake.Calls[0].Request.CellNos.SequenceEqual([1,3]))</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Calls[0].Request.CellNos.SequenceEqual([1,3])</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_confirmation_lists_cells_and_combined_eligibility&quot;,text.Contains(&quot;Cell 1, 3&quot;)&amp;&amp;text.Contains(&quot;새 OK 7&quot;)&amp;&amp;text.Contains(&quot;다른 Cell은 유지&quot;))</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.Contains(&quot;Cell 1, 3&quot;)</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.Contains(&quot;새 OK 7&quot;)</td></tr>
+<tr><td>104</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.Contains(&quot;다른 Cell은 유지&quot;)</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_button_and_summary_describe_explicit_scope&quot;,bulk.Content.ToString()!.Contains(&quot;선택 2 Cell&quot;)&amp;&amp;((TextBlock)view.FindName(&quot;BulkSummaryText&quot;)).Text.Contains(&quot;새 OK 7&quot;))</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bulk.Content.ToString()!.Contains(&quot;선택 2 Cell&quot;)</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bulk.Content.ToString()</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName(&quot;BulkSummaryText&quot;)).Text.Contains(&quot;새 OK 7&quot;)</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;BulkSummaryText&quot;)</td></tr>
+<tr><td>106</td><td>assignment</td><td>값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=&gt;{Choose(points[81].Key);return true;}</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[81].Key)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>106</td><td>local-declaration</td><td>지역 변수를 선언합니다: var before=fake.Calls.Count;</td></tr>
+<tr><td>106</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>106</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: before=fake.Calls.Count</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_selection_cell_change_in_modal_blocks_dispatch&quot;,fake.Calls.Count==before)</td></tr>
+<tr><td>108</td><td>assignment</td><td>값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=&gt;{Choose(points[3].Key);return true;}</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[1].Key,points[2].Key)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[3].Key)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>108</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_same_cell_point_change_does_not_change_scope&quot;,fake.Calls.Count==before+1&amp;&amp;fake.Calls[^1].Request.CellNos.SequenceEqual([1]))</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Calls[^1].Request.CellNos.SequenceEqual([1])</td></tr>
+<tr><td>110</td><td>assignment</td><td>값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=&gt;true</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;SetMapCellScope&quot;,2)</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[1].Key)</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;single_cell_bulk_ignores_other_cell_point_selection&quot;,fake.Calls[^1].Request.CurrentCellNo==2&amp;&amp;fake.Calls[^1].Request.CellNos.SequenceEqual([2]))</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Calls[^1].Request.CellNos.SequenceEqual([2])</td></tr>
+<tr><td>112</td><td>assignment</td><td>값을 대상에 대입합니다: Version=301</td></tr>
+<tr><td>112</td><td>assignment</td><td>값을 대상에 대입합니다: IsOffsetEditPending=true</td></tr>
+<tr><td>112</td><td>assignment</td><td>값을 대상에 대입합니다: PendingOffsetCellNo=1</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=301,IsOffsetEditPending=true,PendingOffsetCellNo=1})</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;SetMapCellScope&quot;,0)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[1].Key,points[81].Key)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_pending_cell_cannot_mix_other_cells&quot;,!bulk.IsEnabled)</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[1].Key)</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_pending_exact_single_cell_allowed&quot;,bulk.IsEnabled)</td></tr>
+<tr><td>115</td><td>assignment</td><td>값을 대상에 대입합니다: before=fake.Calls.Count</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_pending_request_is_explicit_singleton&quot;,fake.Calls.Count==before+1&amp;&amp;fake.Calls[^1].Request.CellNos.SequenceEqual([1]))</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Calls[^1].Request.CellNos.SequenceEqual([1])</td></tr>
+<tr><td>116</td><td>assignment</td><td>값을 대상에 대입합니다: Version=302</td></tr>
+<tr><td>116</td><td>assignment</td><td>값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary&lt;int,int&gt;{{1,5},{2,0},{3,2}}</td></tr>
+<tr><td>116</td><td>assignment</td><td>값을 대상에 대입합니다: before=fake.Calls.Count</td></tr>
+<tr><td>116</td><td>assignment</td><td>값을 대상에 대입합니다: confirmations=0</td></tr>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=302,CellBulkEligibleCounts=new Dictionary&lt;int,int&gt;{{1,5},{2,0},{3,2}}})</td></tr>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;int,int&gt;{{1,5},{2,0},{3,2}}</td></tr>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[81].Key)</td></tr>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>117</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_zero_eligible_does_not_use_other_cells&quot;,fake.Calls.Count==before&amp;&amp;confirmations==0)</td></tr>
+<tr><td>118</td><td>assignment</td><td>값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=&gt;false</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Choose(points[1].Key,points[161].Key)</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Save()</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test(&quot;overview_bulk_cancel_never_dispatches&quot;,fake.Calls.Count==before)</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close()</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>121</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunOverviewBulkChecks&quot;]
+ N0[&quot;L91 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L121 finally&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L95">LocalFunctionStatement <code>Choose</code> · L95–95</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L95-L95">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:95–95</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Choose(params string[])</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:225:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>keys</td><td>string[]</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>95</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>95</td><td>new CManualInspectionSelectionEventArgs</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList&lt;string&gt;, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12</td></tr>
+<tr><td>95</td><td>keys.FirstOrDefault</td><td>resolved</td><td>string? System.Collections.Generic.IEnumerable&lt;string&gt;.FirstOrDefault&lt;string&gt;()</td></tr>
+<tr><td>95</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;ChangeSelection&quot;,new CManualInspectionSelectionEventArgs(keys,keys.FirstOrDefault()))</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs(keys,keys.FirstOrDefault())</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: keys.FirstOrDefault()</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L96">LocalFunctionStatement <code>Save</code> · L96–96</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L96-L96">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:96–96</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Save()</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:225:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>96</td><td>bulk.RaiseEvent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>96</td><td>new RoutedEventArgs</td><td>unresolved</td><td>None</td></tr>
+<tr><td>96</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: bulk.RaiseEvent(new RoutedEventArgs(Button.ClickEvent))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent)</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L124">MethodDeclaration <code>RunSavedFinalReadoutChecks</code> · L124–164</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L124-L164">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:124–164</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.RunSavedFinalReadoutChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:225:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>128</td><td>LoadResources</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>128</td><td>Snapshot</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>136</td><td>new Dictionary&lt;string,CManualInspectionUiOffset&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.UI.Views.CManualInspectionUiOffset&gt;.Dictionary()</td></tr>
+<tr><td>136</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:28</td></tr>
+<tr><td>137</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet()</td></tr>
+<tr><td>137</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet()</td></tr>
+<tr><td>138</td><td>new FakeController</td><td>resolved</td><td>FakeController.FakeController(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:15</td></tr>
+<tr><td>138</td><td>new CManualInspectionView</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionView.CManualInspectionView() · Drilling.UI/Views/CManualInspectionView.xaml.cs:137</td></tr>
+<tr><td>138</td><td>HostRepresentativeView</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>141</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>142</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>142</td><td>new CManualInspectionSelectionEventArgs</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList&lt;string&gt;, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12</td></tr>
+<tr><td>142</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>143</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>143</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
+<tr><td>144</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>144</td><td>measured.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>144</td><td>measured.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>144</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>144</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>144</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>144</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>145</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>146</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>146</td><td>CManualInspectionDrawing.Level</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827</td></tr>
+<tr><td>146</td><td>((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,target,&quot;level&quot;,state)).Color.ToString</td><td>unresolved</td><td>None</td></tr>
+<tr><td>146</td><td>CManualInspectionDrawing.PointBrush</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>147</td><td>Render</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>147</td><td>theme.ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>148</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>148</td><td>new Dictionary&lt;string,CManualInspectionUiOffset&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.UI.Views.CManualInspectionUiOffset&gt;.Dictionary()</td></tr>
+<tr><td>148</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:28</td></tr>
+<tr><td>148</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>149</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>149</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>149</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>149</td><td>measured.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>150</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>150</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>151</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>151</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>151</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>151</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>151</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>152</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>152</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet()</td></tr>
+<tr><td>152</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>153</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>153</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>153</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>153</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>154</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>154</td><td>new HashSet&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt;.HashSet()</td></tr>
+<tr><td>154</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>155</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>155</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>155</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>156</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
+<tr><td>156</td><td>new Dictionary&lt;string,CManualInspectionUiOffset&gt;</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.UI.Views.CManualInspectionUiOffset&gt;.Dictionary()</td></tr>
+<tr><td>156</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:28</td></tr>
+<tr><td>156</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>157</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>157</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>157</td><td>final.Text.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>159</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>159</td><td>((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,ng,&quot;level&quot;,state)).Color.ToString</td><td>unresolved</td><td>None</td></tr>
+<tr><td>159</td><td>CManualInspectionDrawing.PointBrush</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>160</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>160</td><td>fake.Snapshot.Points.Single</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Single&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
+<tr><td>160</td><td>fake.Snapshot.Points.Single</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Single&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;()</td></tr>
+<tr><td>162</td><td>window.Close</td><td>unresolved</td><td>None</td></tr>
+<tr><td>162</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>126</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var theme in new[]{&quot;Dark&quot;,&quot;Light&quot;})</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme)</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(80)</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first=Snapshot(80);</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first=Snapshot(80)</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var target=first.Points[2] with { WorkingJudge=&quot;OK&quot;,OriginalJudge=&quot;OK&quot;,WorkingXUm=2,WorkingYUm=-3,OriginalXUm=2,OriginalYUm=-3, IsMasked=false,IsProxy=false,IsMeasurementOffsetInitialized=false,IsMeasurementStateCleared=false, Bas</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: target=first.Points[2] with { WorkingJudge=&quot;OK&quot;,OriginalJudge=&quot;OK&quot;,WorkingXUm=2,WorkingYUm=-3,OriginalXUm=2,OriginalYUm=-3, IsMasked=false,IsProxy=false,IsMeasurementOffsetInitialized=false,IsMeasurementStateCleared=false, BaseXUm</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingJudge=&quot;OK&quot;</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: OriginalJudge=&quot;OK&quot;</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingXUm=2</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingYUm=-3</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: OriginalXUm=2</td></tr>
+<tr><td>130</td><td>assignment</td><td>값을 대상에 대입합니다: OriginalYUm=-3</td></tr>
+<tr><td>131</td><td>assignment</td><td>값을 대상에 대입합니다: IsMasked=false</td></tr>
+<tr><td>131</td><td>assignment</td><td>값을 대상에 대입합니다: IsProxy=false</td></tr>
+<tr><td>131</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementOffsetInitialized=false</td></tr>
+<tr><td>131</td><td>assignment</td><td>값을 대상에 대입합니다: IsMeasurementStateCleared=false</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: BaseXUm=100</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: BaseYUm=200</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: CandidateXUm=999</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: CandidateYUm=-999</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: ReferenceFinalXUm=90</td></tr>
+<tr><td>132</td><td>assignment</td><td>값을 대상에 대입합니다: ReferenceFinalYUm=80</td></tr>
+<tr><td>134</td><td>assignment</td><td>값을 대상에 대입합니다: Version=900</td></tr>
+<tr><td>134</td><td>assignment</td><td>값을 대상에 대입합니다: Points=[target]</td></tr>
+<tr><td>134</td><td>assignment</td><td>값을 대상에 대입합니다: HasFinalOffsetSnapshot=true</td></tr>
+<tr><td>134</td><td>local-declaration</td><td>지역 변수를 선언합니다: var state=first with{Version=900,Points=[target],HasFinalOffsetSnapshot=true, FinalOffsetFileName=&quot;QA_ONLY_reviewoffset.csv&quot;,FinalOffsetFilePath=@&quot;C:\SyntheticOnly\QA_ONLY_reviewoffset.csv&quot;,FinalOffsetRowCount=1, FinalOffsetPoints</td></tr>
+<tr><td>134</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: state=first with{Version=900,Points=[target],HasFinalOffsetSnapshot=true, FinalOffsetFileName=&quot;QA_ONLY_reviewoffset.csv&quot;,FinalOffsetFilePath=@&quot;C:\SyntheticOnly\QA_ONLY_reviewoffset.csv&quot;,FinalOffsetRowCount=1, FinalOffsetPoints=new</td></tr>
+<tr><td>135</td><td>assignment</td><td>값을 대상에 대입합니다: FinalOffsetFileName=&quot;QA_ONLY_reviewoffset.csv&quot;</td></tr>
+<tr><td>135</td><td>assignment</td><td>값을 대상에 대입합니다: FinalOffsetFilePath=@&quot;C:\SyntheticOnly\QA_ONLY_reviewoffset.csv&quot;</td></tr>
+<tr><td>135</td><td>assignment</td><td>값을 대상에 대입합니다: FinalOffsetRowCount=1</td></tr>
+<tr><td>136</td><td>assignment</td><td>값을 대상에 대입합니다: FinalOffsetPoints=new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(-12,34)}}</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(-12,34)}}</td></tr>
+<tr><td>136</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(-12,34)</td></tr>
+<tr><td>137</td><td>assignment</td><td>값을 대상에 대입합니다: FinalAppliedPointKeys=new HashSet&lt;string&gt;{target.Key}</td></tr>
+<tr><td>137</td><td>assignment</td><td>값을 대상에 대입합니다: FinalInitializedPointKeys=new HashSet&lt;string&gt;()</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;{target.Key}</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;()</td></tr>
+<tr><td>138</td><td>assignment</td><td>값을 대상에 대입합니다: DataContext=fake</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state)</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake}</td></tr>
+<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view,theme==&quot;Dark&quot;?1120:1490,theme==&quot;Dark&quot;?560:900)</td></tr>
+<tr><td>138</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: theme==&quot;Dark&quot;?1120:1490</td></tr>
+<tr><td>138</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: theme==&quot;Dark&quot;?560:900</td></tr>
+<tr><td>138</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fake=new FakeController(state);</td></tr>
+<tr><td>138</td><td>local-declaration</td><td>지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake};</td></tr>
+<tr><td>138</td><td>local-declaration</td><td>지역 변수를 선언합니다: var window=HostRepresentativeView(view,theme==&quot;Dark&quot;?1120:1490,theme==&quot;Dark&quot;?560:900);</td></tr>
+<tr><td>138</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fake=new FakeController(state)</td></tr>
+<tr><td>138</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: view=new CManualInspectionView{DataContext=fake}</td></tr>
+<tr><td>138</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: window=HostRepresentativeView(view,theme==&quot;Dark&quot;?1120:1490,theme==&quot;Dark&quot;?560:900)</td></tr>
+<tr><td>139</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>141</td><td>assignment</td><td>값을 대상에 대입합니다: ((Expander)view.FindName(&quot;InspectorSection&quot;)).IsExpanded=true</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;InspectorSection&quot;)</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,&quot;ChangeSelection&quot;,new CManualInspectionSelectionEventArgs([target.Key],target.Key))</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([target.Key],target.Key)</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;PointErrorText&quot;)</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(&quot;PointFinalOffsetText&quot;)</td></tr>
+<tr><td>143</td><td>local-declaration</td><td>지역 변수를 선언합니다: var measured=(TextBlock)view.FindName(&quot;PointErrorText&quot;);</td></tr>
+<tr><td>143</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=(TextBlock)view.FindName(&quot;PointFinalOffsetText&quot;);</td></tr>
+<tr><td>143</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: measured=(TextBlock)view.FindName(&quot;PointErrorText&quot;)</td></tr>
+<tr><td>143</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=(TextBlock)view.FindName(&quot;PointFinalOffsetText&quot;)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_separate_deviation_and_canonical_saved_final&quot;,measured.Text.Contains(&quot;ΔX/Y&quot;)&amp;&amp;measured.Text.Contains(&quot;+2.000 / -3.000&quot;)&amp;&amp;final.Text.Contains(&quot;F X/Y -12.000 / +34.000&quot;)&amp;&amp;final.Text.Contains(&quot;µ…</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Text.Contains(&quot;ΔX/Y&quot;)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Text.Contains(&quot;+2.000 / -3.000&quot;)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;F X/Y -12.000 / +34.000&quot;)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;µm&quot;)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;999&quot;)</td></tr>
+<tr><td>144</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;100.000&quot;)</td></tr>
+<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_both_lines_visible_full_width&quot;,measured.IsVisible&amp;&amp;final.IsVisible&amp;&amp;measured.ActualWidth&gt;180&amp;&amp;final.ActualWidth&gt;180&amp;&amp;final.ActualHeight&gt;=final.FontSize)</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_map_level_keeps_actual_deviation_not_large_saved_F&quot;,CManualInspectionDrawing.Level(target,state)==0&amp;&amp;((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,target,&quot;level&quot;,state)).Color.To…</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.Level(target,state)</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,target,&quot;level&quot;,state)).Color.ToString()</td></tr>
+<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.PointBrush(view,target,&quot;level&quot;,state)</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,$&quot;dual-readout-{theme.ToLowerInvariant()}.png&quot;)</td></tr>
+<tr><td>147</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant()</td></tr>
+<tr><td>148</td><td>assignment</td><td>값을 대상에 대입합니다: Version=901</td></tr>
+<tr><td>148</td><td>assignment</td><td>값을 대상에 대입합니다: FinalOffsetPoints=new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(-50,-60)}}</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=901,FinalOffsetPoints=new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(-50,-60)}}})</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(-50,-60)}}</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(-50,-60)</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_latest_saved_map_updates_without_point_array_change&quot;,ReferenceEquals(fake.Snapshot.Points,state.Points)&amp;&amp;final.Text.Contains(&quot;-50.000 / -60.000&quot;)&amp;&amp;measured.Text.Contains(&quot;+2.000 / -3.000&quot;))</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(fake.Snapshot.Points,state.Points)</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;-50.000 / -60.000&quot;)</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Text.Contains(&quot;+2.000 / -3.000&quot;)</td></tr>
+<tr><td>150</td><td>assignment</td><td>값을 대상에 대입합니다: Version=902</td></tr>
+<tr><td>150</td><td>assignment</td><td>값을 대상에 대입합니다: HasFinalOffsetSnapshot=false</td></tr>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=902,HasFinalOffsetSnapshot=false})</td></tr>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_unknown_final_never_falls_back_to_Base_candidate_or_raw&quot;,final.Text.Contains(&quot;확인 불가&quot;)&amp;&amp;!final.Text.Contains(&quot;100.000&quot;)&amp;&amp;!final.Text.Contains(&quot;2.000&quot;)&amp;&amp;!final.Text.Contains(&quot;999&quot;))</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;확인 불가&quot;)</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;100.000&quot;)</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;2.000&quot;)</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;999&quot;)</td></tr>
+<tr><td>152</td><td>assignment</td><td>값을 대상에 대입합니다: Version=903</td></tr>
+<tr><td>152</td><td>assignment</td><td>값을 대상에 대입합니다: FinalInitializedPointKeys=new HashSet&lt;string&gt;{target.Key}</td></tr>
+<tr><td>152</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=903,FinalInitializedPointKeys=new HashSet&lt;string&gt;{target.Key}})</td></tr>
+<tr><td>152</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;{target.Key}</td></tr>
+<tr><td>152</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_initialized_saved_row_is_absence_not_numeric_zero&quot;,final.Text.Contains(&quot;값 없음&quot;)&amp;&amp;final.Text.Contains(&quot;초기화&quot;)&amp;&amp;!final.Text.Contains(&quot;0.000&quot;))</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;값 없음&quot;)</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;초기화&quot;)</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;0.000&quot;)</td></tr>
+<tr><td>154</td><td>assignment</td><td>값을 대상에 대입합니다: Version=904</td></tr>
+<tr><td>154</td><td>assignment</td><td>값을 대상에 대입합니다: FinalAppliedPointKeys=new HashSet&lt;string&gt;()</td></tr>
+<tr><td>154</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=904,FinalAppliedPointKeys=new HashSet&lt;string&gt;()})</td></tr>
+<tr><td>154</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet&lt;string&gt;()</td></tr>
+<tr><td>154</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>155</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_saved_value_requires_applied_row_evidence&quot;,final.Text.Contains(&quot;저장값 없음&quot;)&amp;&amp;!final.Text.Contains(&quot;12.000&quot;))</td></tr>
+<tr><td>155</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;저장값 없음&quot;)</td></tr>
+<tr><td>155</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;12.000&quot;)</td></tr>
+<tr><td>156</td><td>assignment</td><td>값을 대상에 대입합니다: Version=905</td></tr>
+<tr><td>156</td><td>assignment</td><td>값을 대상에 대입합니다: FinalOffsetPoints=new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(0,0)}}</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=905,FinalOffsetPoints=new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(0,0)}}})</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary&lt;string,CManualInspectionUiOffset&gt;{{target.Key,new(0,0)}}</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(0,0)</td></tr>
+<tr><td>156</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_actual_saved_zero_remains_numeric_zero&quot;,final.Text.Contains(&quot;0.000 / 0.000&quot;)&amp;&amp;!final.Text.Contains(&quot;없음&quot;))</td></tr>
+<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;0.000 / 0.000&quot;)</td></tr>
+<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Text.Contains(&quot;없음&quot;)</td></tr>
+<tr><td>158</td><td>assignment</td><td>값을 대상에 대입합니다: WorkingJudge=&quot;NG&quot;</td></tr>
+<tr><td>158</td><td>local-declaration</td><td>지역 변수를 선언합니다: var ng=target with{WorkingJudge=&quot;NG&quot;};</td></tr>
+<tr><td>158</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: ng=target with{WorkingJudge=&quot;NG&quot;}</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_NG_stays_red_independent_of_saved_F&quot;,((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,ng,&quot;level&quot;,state)).Color.ToString()==&quot;#FFD16776&quot;)</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,ng,&quot;level&quot;,state)).Color.ToString()</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.PointBrush(view,ng,&quot;level&quot;,state)</td></tr>
+<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Test($&quot;saved_readout_{theme}_readout_never_dispatches_controller_or_mutates_raw&quot;,fake.Calls.Count==0&amp;&amp;fake.Snapshot.Points.Single().OriginalXUm==2&amp;&amp;fake.Snapshot.Points.Single().WorkingYUm==-3)</td></tr>
+<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.Single()</td></tr>
+<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Snapshot.Points.Single()</td></tr>
+<tr><td>162</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close()</td></tr>
+<tr><td>162</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()</td></tr>
+<tr><td>162</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunSavedFinalReadoutChecks&quot;]
+ N0[&quot;L126 foreach&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L139 try&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L162 finally&quot;]
+ N1 --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

@@ -1,0 +1,242 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000002 | using System.Reflection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Runtime.CompilerServices;
+L000003 | using System.Runtime.CompilerServices; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000004 | using Drilling.Common.Managers; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000005 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000006 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000010 |     private static async Task RunMonitorDisplayChecks() ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 비동기 완료를 기다립니다: await Check("monitor_saved_review_change_refreshes_once_then_keeps_same_version", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () => { builds++; retu / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_saved_review_change_refreshes_once_then_keeps_same_version", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () => { builds++; …
+L000012 |         await Check("monitor_saved_review_change_refreshes_once_then_keeps_same_version", async () => ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000013 |         { ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 지역 변수를 선언합니다: var f = new Fixture(); / 지역 변수를 선언합니다: var store = new DisplayOffsets(); / 지역 변수를 선언합니다: var builds = 0; / 변수의 초기값을 지정합니다: f = new Fixture() / 변수의 초기값을 지정합니다: store = new DisplayOffsets() / 변수의 초기값을 지정합니다: builds = 0
+L000014 |             var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }) / 지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; })
+L000015 |             var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)
+L000016 |             await monitor.RefreshLiveData(); True(builds == 1); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_coordinateReviewOffsetVersion", DisplayVersion("QA", store.Saved)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion("QA", store.Saved)
+L000017 |             SetDisplay(monitor, "_coordinateReviewOffsetVersion", DisplayVersion("QA", store.Saved)); ⟦EOL⟧
+// 해설 L18: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)
+L000018 |             await monitor.RefreshLiveData(); True(builds == 1); ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: store.Saved = store.Saved with { ContentSha256 = "changed-same-path-same-time" } / 값을 대상에 대입합니다: ContentSha256 = "changed-same-path-same-time"
+L000019 |             store.Saved = store.Saved with { ContentSha256 = "changed-same-path-same-time" }; ⟦EOL⟧
+// 해설 L20: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 2)
+L000020 |             await monitor.RefreshLiveData(); True(builds == 2); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_coordinateReviewOffsetVersion", DisplayVersion("QA", store.Saved)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion("QA", store.Saved)
+L000021 |             SetDisplay(monitor, "_coordinateReviewOffsetVersion", DisplayVersion("QA", store.Saved)); ⟦EOL⟧
+// 해설 L22: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 2)
+L000022 |             await monitor.RefreshLiveData(); True(builds == 2); ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000023 |         }); ⟦EOL⟧
+// 해설 L24: 비동기 완료를 기다립니다: await Check("monitor_empty_selection_fallback_model_refreshes_and_recipe_versions_are_distinct", async () => { var f = new Fixture { Selected = "" }; var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_empty_selection_fallback_model_refreshes_and_recipe_versions_are_distinct", async () => { var f = new Fixture { Selected = "" }; var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonit…
+L000024 |         await Check("monitor_empty_selection_fallback_model_refreshes_and_recipe_versions_are_distinct", async () => ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000025 |         { ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: Selected = "" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture { Selected = "" } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 지역 변수를 선언합니다: var f = new Fixture { Selected = "" }; / 지역 변수를 선언합니다: var store = new DisplayOffsets(); / 지역 변수를 선언합니다: var builds = 0; / 변수의 초기값을 지정합니다: f = new Fixture { Selected = "" } / 변수의 초기값을 지정합니다: store = new DisplayOffsets() / 변수의 초기값을 지정합니다: builds = 0
+L000026 |             var f = new Fixture { Selected = "" }; var store = new DisplayOffsets(); var builds = 0; ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }) / 지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; })
+L000027 |             var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)
+L000028 |             await monitor.RefreshLiveData(); True(builds == 1); ⟦EOL⟧
+// 해설 L29: 값을 대상에 대입합니다: RecipeId = "OTHER" / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(DisplayVersion("QA", store.Saved) != DisplayVersion("OTHER", store.Saved with { RecipeId = "OTHER" })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion("QA", store.Saved) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion("OTHER", store.Saved with { RecipeId = "OTHER" })
+L000029 |             True(DisplayVersion("QA", store.Saved) != DisplayVersion("OTHER", store.Saved with { RecipeId = "OTHER" })); ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000030 |         }); ⟦EOL⟧
+// 해설 L31: 비동기 완료를 기다립니다: await Check("monitor_inflight_model_switch_and_tab_switch_do_not_publish_stale_offsets", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () => { builds+ / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_inflight_model_switch_and_tab_switch_do_not_publish_stale_offsets", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () => { bui…
+L000031 |         await Check("monitor_inflight_model_switch_and_tab_switch_do_not_publish_stale_offsets", async () => ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 지역 변수를 선언합니다: var f = new Fixture(); / 지역 변수를 선언합니다: var store = new DisplayOffsets(); / 지역 변수를 선언합니다: var builds = 0; / 변수의 초기값을 지정합니다: f = new Fixture() / 변수의 초기값을 지정합니다: store = new DisplayOffsets() / 변수의 초기값을 지정합니다: builds = 0
+L000033 |             var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }) / 지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; })
+L000034 |             var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: store.OnRead = () => { f.Selected = "OTHER"; return Task.CompletedTask; } / 값을 대상에 대입합니다: f.Selected = "OTHER" / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
+L000035 |             store.OnRead = () => { f.Selected = "OTHER"; return Task.CompletedTask; }; ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 0)
+L000036 |             await monitor.RefreshLiveData(); True(builds == 0); ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: f.Selected = "QA"
+L000037 |             f.Selected = "QA"; ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: store.OnRead = () => { SetDisplay(monitor, "_selectedTabAccessor", (Func<string>)(() => "PRODUCT")); return Task.CompletedTask; } / 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_selectedTabAccessor", (Func<string>)(() => "PRODUCT")) / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
+L000038 |             store.OnRead = () => { SetDisplay(monitor, "_selectedTabAccessor", (Func<string>)(() => "PRODUCT")); return Task.CompletedTask; }; ⟦EOL⟧
+// 해설 L39: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 0)
+L000039 |             await monitor.RefreshLiveData(); True(builds == 0); ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000040 |         }); ⟦EOL⟧
+// 해설 L41: 비동기 완료를 기다립니다: await Check("monitor_concurrent_refresh_is_coalesced_without_device_calls", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var entered = new TaskCompletionSource(TaskCreationOptions.RunConti / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_concurrent_refresh_is_coalesced_without_device_calls", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var entered = new TaskCompletionSource(TaskCreationOptions.RunC…
+L000041 |         await Check("monitor_concurrent_refresh_is_coalesced_without_device_calls", async () => ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000042 |         { ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 지역 변수를 선언합니다: var f = new Fixture(); / 지역 변수를 선언합니다: var store = new DisplayOffsets(); / 지역 변수를 선언합니다: var builds = 0; / 변수의 초기값을 지정합니다: f = new Fixture() / 변수의 초기값을 지정합니다: store = new DisplayOffsets() / 변수의 초기값을 지정합니다: builds = 0
+L000043 |             var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: entered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000044 |             var entered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var release = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: release = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000045 |             var release = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: store.OnRead = async () => { entered.SetResult(); await release.Task; } / 비동기 완료를 기다립니다: await release.Task / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.SetResult()
+L000046 |             store.OnRead = async () => { entered.SetResult(); await release.Task; }; ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }) / 지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; })
+L000047 |             var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L48: 비동기 완료를 기다립니다: await entered.Task / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 지역 변수를 선언합니다: var first = monitor.RefreshLiveData(); / 변수의 초기값을 지정합니다: first = monitor.RefreshLiveData()
+L000048 |             var first = monitor.RefreshLiveData(); await entered.Task; ⟦EOL⟧
+// 해설 L49: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(store.Reads == 1 && builds == 0)
+L000049 |             await monitor.RefreshLiveData(); True(store.Reads == 1 && builds == 0); ⟦EOL⟧
+// 해설 L50: 비동기 완료를 기다립니다: await first / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.SetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)
+L000050 |             release.SetResult(); await first; True(builds == 1); ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000051 |         }); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await Check("monitor_read_failure_retains_display_reports_once_and_recovers", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var messages = new List<string>(); var monitor = DisplayMonitor(f / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_read_failure_retains_display_reports_once_and_recovers", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var messages = new List<string>(); var monitor = DisplayMonit…
+L000052 |         await Check("monitor_read_failure_retains_display_reports_once_and_recovers", async () => ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000053 |         { ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var f = new Fixture(); / 지역 변수를 선언합니다: var store = new DisplayOffsets(); / 지역 변수를 선언합니다: var builds = 0; / 지역 변수를 선언합니다: var messages = new List<string>(); / 변수의 초기값을 지정합니다: f = new Fixture() / 변수의 초기값을 지정합니다: store = new DisplayOffsets() / 변수의 초기값을 지정합니다: builds = 0 / 변수의 초기값을 지정합니다: messages = new List<string>()
+L000054 |             var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var messages = new List<string>(); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }) / 지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; })
+L000055 |             var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_setStatusMessage", (Action<string>)messages.Add)
+L000056 |             SetDisplay(monitor, "_setStatusMessage", (Action<string>)messages.Add); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_coordinateReviewOffsetVersion", prior) / 지역 변수를 선언합니다: var prior = "last-good"; / 변수의 초기값을 지정합니다: prior = "last-good"
+L000057 |             var prior = "last-good"; SetDisplay(monitor, "_coordinateReviewOffsetVersion", prior); ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: store.OnRead = () => throw new IOException("synthetic file read error") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("synthetic file read error") / 예외를 발생/전달합니다: throw new IOException("synthetic file read error")
+L000058 |             store.OnRead = () => throw new IOException("synthetic file read error"); ⟦EOL⟧
+// 해설 L59: 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()
+L000059 |             await monitor.RefreshLiveData(); await monitor.RefreshLiveData(); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 0 && messages.Count == 1 && (string)GetDisplay(monitor, "_coordinateReviewOffsetVersion") == prior) / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor, "_coordinateReviewOffsetVersion")
+L000060 |             True(builds == 0 && messages.Count == 1 && (string)GetDisplay(monitor, "_coordinateReviewOffsetVersion") == prior); ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: store.OnRead = null / 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)
+L000061 |             store.OnRead = null; await monitor.RefreshLiveData(); True(builds == 1); ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000062 |         }); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await Check("monitor_cancelled_read_never_rebuilds_and_releases_refresh_guard", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; using var cancel = new CancellationTokenSource(); var monitor = / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_cancelled_read_never_rebuilds_and_releases_refresh_guard", async () => { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; using var cancel = new CancellationTokenSource(); var monit…
+L000063 |         await Check("monitor_cancelled_read_never_rebuilds_and_releases_refresh_guard", async () => ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 지역 변수를 선언합니다: var f = new Fixture(); / 지역 변수를 선언합니다: var store = new DisplayOffsets(); / 지역 변수를 선언합니다: var builds = 0; / 변수의 초기값을 지정합니다: f = new Fixture() / 변수의 초기값을 지정합니다: store = new DisplayOffsets() / 변수의 초기값을 지정합니다: builds = 0
+L000065 |             var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 정리할 자원을 선언합니다: using var cancel = new CancellationTokenSource(); / 변수의 초기값을 지정합니다: cancel = new CancellationTokenSource()
+L000066 |             using var cancel = new CancellationTokenSource(); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }) / 지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; })
+L000067 |             var monitor = DisplayMonitor(f, store, () => { builds++; return Task.CompletedTask; }); ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: store.OnRead = () => { cancel.Cancel(); return Task.CompletedTask; } / 함수·델리게이트 또는 객체 생성자를 호출합니다: cancel.Cancel() / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;
+L000068 |             store.OnRead = () => { cancel.Cancel(); return Task.CompletedTask; }; ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: cancelled=true / 비동기 완료를 기다립니다: await monitor.RefreshLiveData(cancel.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData(cancel.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(cancelled && builds == 0) / 지정 예외를 처리합니다: catch (OperationCanceledException) / 지역 변수를 선언합니다: bool cancelled=false; / 예외 처리 범위입니다: try / 변수의 초기값을 지정합니다: cancelled=false
+L000069 |             bool cancelled=false;try { await monitor.RefreshLiveData(cancel.Token); } catch(OperationCanceledException) { cancelled=true; } True(cancelled && builds == 0); ⟦EOL⟧
+// 해설 L70: 값을 대상에 대입합니다: store.OnRead = null / 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)
+L000070 |             store.OnRead = null; await monitor.RefreshLiveData(); True(builds == 1); ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000071 |         }); ⟦EOL⟧
+// 해설 L72: 비동기 완료를 기다립니다: await Check("monitor_unchanged_success_clears_error_episode_so_repeated_failure_is_reported", async () => { var f=new Fixture();var store=new DisplayOffsets();var messages=new List<string>();var builds=0; var monitor=DisplayMonito / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("monitor_unchanged_success_clears_error_episode_so_repeated_failure_is_reported", async () => { var f=new Fixture();var store=new DisplayOffsets();var messages=new List<string>();var builds=0; var monitor=DisplayMo…
+L000072 |         await Check("monitor_unchanged_success_clears_error_episode_so_repeated_failure_is_reported", async () => ⟦EOL⟧
+// 해설 L73: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000073 |         { ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var f=new Fixture(); / 지역 변수를 선언합니다: var store=new DisplayOffsets(); / 지역 변수를 선언합니다: var messages=new List<string>(); / 지역 변수를 선언합니다: var builds=0; / 변수의 초기값을 지정합니다: f=new Fixture() / 변수의 초기값을 지정합니다: store=new DisplayOffsets() / 변수의 초기값을 지정합니다: messages=new List<string>() / 변수의 초기값을 지정합니다: builds=0
+L000074 |             var f=new Fixture();var store=new DisplayOffsets();var messages=new List<string>();var builds=0; ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f,store,()=>{builds++;return Task.CompletedTask;}) / 지역 변수를 선언합니다: var monitor=DisplayMonitor(f,store,()=>{builds++;return Task.CompletedTask;}); / 호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask; / 변수의 초기값을 지정합니다: monitor=DisplayMonitor(f,store,()=>{builds++;return Task.CompletedTask;})
+L000075 |             var monitor=DisplayMonitor(f,store,()=>{builds++;return Task.CompletedTask;}); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_setStatusMessage",(Action<string>)messages.Add)
+L000076 |             SetDisplay(monitor,"_setStatusMessage",(Action<string>)messages.Add); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,"_coordinateReviewOffsetVersion",DisplayVersion("QA",store.Saved)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion("QA",store.Saved)
+L000077 |             SetDisplay(monitor,"_coordinateReviewOffsetVersion",DisplayVersion("QA",store.Saved)); ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: store.OnRead=()=>throw new IOException("temporary read") / 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("temporary read") / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(messages.Count==1) / 예외를 발생/전달합니다: throw new IOException("temporary read")
+L000078 |             store.OnRead=()=>throw new IOException("temporary read");await monitor.RefreshLiveData();True(messages.Count==1); ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: store.OnRead=null / 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds==0&&(string)GetDisplay(monitor,"_coordinateReviewOffsetError")=="") / 함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,"_coordinateReviewOffsetError")
+L000079 |             store.OnRead=null;await monitor.RefreshLiveData();True(builds==0&&(string)GetDisplay(monitor,"_coordinateReviewOffsetError")==""); ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: store.OnRead=()=>throw new IOException("temporary read") / 비동기 완료를 기다립니다: await monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("temporary read") / 함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(messages.Count==2&&builds==0) / 예외를 발생/전달합니다: throw new IOException("temporary read")
+L000080 |             store.OnRead=()=>throw new IOException("temporary read");await monitor.RefreshLiveData();True(messages.Count==2&&builds==0); ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()
+L000081 |         }); ⟦EOL⟧
+// 해설 L82: 구문 블록 경계입니다 · 소속 RunMonitorDisplayChecks.
+L000082 |     } ⟦EOL⟧
+L000083 |  ⟦EOL⟧
+// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CMenuMonitor Program.DisplayMonitor(Program.Fixture, Program.DisplayOffsets, System.Func<System.Threading.Tasks.Task>)
+L000084 |     private static CMenuMonitor DisplayMonitor(Fixture f, DisplayOffsets store, Func<Task> rebuild) ⟦EOL⟧
+// 해설 L85: 구문 블록 경계입니다 · 소속 DisplayMonitor.
+L000085 |     { ⟦EOL⟧
+// 해설 L86: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000086 |         // Only the real display refresh method is exercised. Never construct hardware managers, ⟦EOL⟧
+// 해설 L87: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000087 |         // polling services, the application Root, or equipment view model constructors. ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor)) / 지역 변수를 선언합니다: var monitor = (CMenuMonitor)RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor)); / 변수의 초기값을 지정합니다: monitor = (CMenuMonitor)RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor))
+L000088 |         var monitor = (CMenuMonitor)RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor)); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_recipeManager", new CRecipeManager(new RecipesFile(f))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeManager(new RecipesFile(f)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RecipesFile(f)
+L000089 |         SetDisplay(monitor, "_recipeManager", new CRecipeManager(new RecipesFile(f))); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_reviewOffsetFile", store)
+L000090 |         SetDisplay(monitor, "_reviewOffsetFile", store); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_selectedRecipeIdProvider", (Func<string>)(() => f.Selected))
+L000091 |         SetDisplay(monitor, "_selectedRecipeIdProvider", (Func<string>)(() => f.Selected)); ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_selectedTabAccessor", (Func<string>)(() => "COORDINATE VIEWER"))
+L000092 |         SetDisplay(monitor, "_selectedTabAccessor", (Func<string>)(() => "COORDINATE VIEWER")); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "<SelectedTab>k__BackingField", "COORDINATE VIEWER")
+L000093 |         SetDisplay(monitor, "<SelectedTab>k__BackingField", "COORDINATE VIEWER"); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_setStatusMessage", (Action<string>)(_ => { }))
+L000094 |         SetDisplay(monitor, "_setStatusMessage", (Action<string>)(_ => { })); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_refreshCurrentScreen", rebuild)
+L000095 |         SetDisplay(monitor, "_refreshCurrentScreen", rebuild); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_coordinateReviewOffsetVersion", "")
+L000096 |         SetDisplay(monitor, "_coordinateReviewOffsetVersion", ""); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, "_coordinateReviewOffsetError", "")
+L000097 |         SetDisplay(monitor, "_coordinateReviewOffsetError", ""); ⟦EOL⟧
+// 해설 L98: 호출자에게 값 또는 제어를 반환합니다: return monitor;
+L000098 |         return monitor; ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다 · 소속 DisplayMonitor.
+L000099 |     } ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · void Program.SetDisplay(object, string, object)
+L000100 |     private static void SetDisplay(object owner, string name, object value) => ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(owner, value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic) / 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType()
+L000101 |         owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(owner, value); ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · object Program.GetDisplay(object, string)
+L000102 |     private static object GetDisplay(object owner, string name) => ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(owner) / 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic) / 함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType()
+L000103 |         owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(owner)!; ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · string Program.DisplayVersion(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
+L000104 |     private static string DisplayVersion(string recipe, ST_REVIEW_OFFSET_FILE_DATA file) => ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod("CoordinateReviewOffsetVersion", BindingFlags.Static | BindingFlags.NonPublic)!.Invoke(null, [recipe, file]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod("CoordinateReviewOffsetVersion", BindingFlags.Static | BindingFlags.NonPublic)
+L000105 |         (string)typeof(CMenuMonitor).GetMethod("CoordinateReviewOffsetVersion", BindingFlags.Static | BindingFlags.NonPublic)!.Invoke(null, [recipe, file])!; ⟦EOL⟧
+L000106 |  ⟦EOL⟧
+// 해설 L107: 타입의 구조/상속 선언입니다: private sealed class DisplayOffsets : CReviewOffsetFileBase
+L000107 |     private sealed class DisplayOffsets : CReviewOffsetFileBase ⟦EOL⟧
+// 해설 L108: 구문 블록 경계입니다.
+L000108 |     { ⟦EOL⟧
+// 해설 L109: 값을 대상에 대입합니다: ContentSha256 = "v1" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new("QA", "synthetic/offset.csv", "offset.csv", DateTimeOffset.UnixEpoch, []) { ContentSha256 = "v1" } / 변수의 초기값을 지정합니다: Saved = new("QA", "synthetic/offset.csv", "offset.csv", DateTimeOffset.UnixEpoch, []) { ContentSha256 = "v1" }
+L000109 |         public ST_REVIEW_OFFSET_FILE_DATA Saved = new("QA", "synthetic/offset.csv", "offset.csv", DateTimeOffset.UnixEpoch, []) { ContentSha256 = "v1" }; ⟦EOL⟧
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · System.Func<System.Threading.Tasks.Task>? Program.DisplayOffsets.OnRead
+L000110 |         public Func<Task>? OnRead; ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · int Program.DisplayOffsets.Reads
+L000111 |         public int Reads; ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · string Program.DisplayOffsets.RootPath
+L000112 |         public override string RootPath => "synthetic"; ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Program.DisplayOffsets.LoadLatest(string, System.Threading.CancellationToken)
+L000113 |         public override async Task<ST_REVIEW_OFFSET_FILE_DATA> LoadLatest(string id, CancellationToken token = default) ⟦EOL⟧
+// 해설 L114: 값을 대상에 대입합니다: RecipeId = id / 비동기 완료를 기다립니다: await OnRead() / 함수·델리게이트 또는 객체 생성자를 호출합니다: OnRead() / 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 조건에 따라 분기합니다: if (OnRead is not null) / 호출자에게 값 또는 제어를 반환합니다: return Saved with { RecipeId = id };
+L000114 |         { Reads++; if (OnRead is not null) await OnRead(); token.ThrowIfCancellationRequested(); return Saved with { RecipeId = id }; } ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException()
+L000115 |         public override Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNew(string id, IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, CancellationToken token = default) => throw new NotSupportedException(); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException()
+L000116 |         public override Task<ST_REVIEW_OFFSET_SOURCE_APPLICATION?> FindSourceApplication(string id, string path, CancellationToken token = default) => throw new NotSupportedException(); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException()
+L000117 |         public override Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNewFromSource(string id, IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, string path, bool duplicate, CancellationToken token = default) => throw new NotSupportedException(); ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException()
+L000118 |         public override Task<ST_REVIEW_OFFSET_ROLLBACK_RESULT> RollbackLatest(string id, string path, CancellationToken token = default) => throw new NotSupportedException(); ⟦EOL⟧
+// 해설 L119: 구문 블록 경계입니다.
+L000119 |     } ⟦EOL⟧
+// 해설 L120: 구문 블록 경계입니다.
+L000120 | } ⟦EOL⟧

@@ -1,0 +1,689 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs">Git 원본</a></p><h1>tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>7655e96355fd798d75480819d8050ce057076fbf24cea4bb411b7fba1e8caf95</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>8,950 bytes / 120 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/587bd8e4f0421c86b0c3.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>8–120</td><td>Program</td></tr>
+<tr><td>DisplayOffsets</td><td>ClassDeclaration</td><td>107–119</td><td>DisplayOffsets: CReviewOffsetFileBase</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunMonitorDisplayChecks</td><td>MethodDeclaration</td><td>L10–82</td><td>System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()</td></tr>
+<tr><td>DisplayMonitor</td><td>MethodDeclaration</td><td>L84–99</td><td>Drilling.UI.Menu.Menus.CMenuMonitor Program.DisplayMonitor(Program.Fixture, Program.DisplayOffsets, System.Func&lt;System.Threading.Tasks.Task&gt;)</td></tr>
+<tr><td>SetDisplay</td><td>MethodDeclaration</td><td>L100–101</td><td>void Program.SetDisplay(object, string, object)</td></tr>
+<tr><td>GetDisplay</td><td>MethodDeclaration</td><td>L102–103</td><td>object Program.GetDisplay(object, string)</td></tr>
+<tr><td>DisplayVersion</td><td>MethodDeclaration</td><td>L104–105</td><td>string Program.DisplayVersion(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)</td></tr>
+<tr><td>Saved</td><td>FieldDeclaration</td><td>L109–109</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Program.DisplayOffsets.Saved</td></tr>
+<tr><td>OnRead</td><td>FieldDeclaration</td><td>L110–110</td><td>System.Func&lt;System.Threading.Tasks.Task&gt;? Program.DisplayOffsets.OnRead</td></tr>
+<tr><td>Reads</td><td>FieldDeclaration</td><td>L111–111</td><td>int Program.DisplayOffsets.Reads</td></tr>
+<tr><td>RootPath</td><td>PropertyDeclaration</td><td>L112–112</td><td>string Program.DisplayOffsets.RootPath</td></tr>
+<tr><td>LoadLatest</td><td>MethodDeclaration</td><td>L113–114</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Program.DisplayOffsets.LoadLatest(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveNew</td><td>MethodDeclaration</td><td>L115–115</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Program.DisplayOffsets.SaveNew(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>FindSourceApplication</td><td>MethodDeclaration</td><td>L116–116</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt; Program.DisplayOffsets.FindSourceApplication(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveNewFromSource</td><td>MethodDeclaration</td><td>L117–117</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Program.DisplayOffsets.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, bool, System.Threading.CancellationToken)</td></tr>
+<tr><td>RollbackLatest</td><td>MethodDeclaration</td><td>L118–118</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT&gt; Program.DisplayOffsets.RollbackLatest(string, string, System.Threading.CancellationToken)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L10">MethodDeclaration <code>RunMonitorDisplayChecks</code> · L10–82</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L10-L82">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:10–82</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.RunMonitorDisplayChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:181:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>12</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>14</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>14</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>15</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>16</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>16</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>17</td><td>DisplayVersion</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>18</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>18</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>20</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>20</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>21</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>21</td><td>DisplayVersion</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>22</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>24</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>26</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>27</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>28</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>28</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>29</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>29</td><td>DisplayVersion</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>29</td><td>DisplayVersion</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>33</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>34</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>38</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>39</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>43</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>44</td><td>new TaskCompletionSource</td><td>resolved</td><td>System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions)</td></tr>
+<tr><td>45</td><td>new TaskCompletionSource</td><td>resolved</td><td>System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions)</td></tr>
+<tr><td>46</td><td>entered.SetResult</td><td>resolved</td><td>void System.Threading.Tasks.TaskCompletionSource.SetResult()</td></tr>
+<tr><td>47</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>48</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>49</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>49</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>50</td><td>release.SetResult</td><td>resolved</td><td>void System.Threading.Tasks.TaskCompletionSource.SetResult()</td></tr>
+<tr><td>50</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>52</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>new List&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt;.List()</td></tr>
+<tr><td>55</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>56</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>57</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>58</td><td>new IOException</td><td>resolved</td><td>System.IO.IOException.IOException(string?)</td></tr>
+<tr><td>59</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>59</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>60</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>GetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>61</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>61</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>65</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>66</td><td>new CancellationTokenSource</td><td>resolved</td><td>System.Threading.CancellationTokenSource.CancellationTokenSource()</td></tr>
+<tr><td>67</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>cancel.Cancel</td><td>resolved</td><td>void System.Threading.CancellationTokenSource.Cancel()</td></tr>
+<tr><td>69</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>69</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>70</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>70</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>72</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>74</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>74</td><td>new DisplayOffsets</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>74</td><td>new List&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt;.List()</td></tr>
+<tr><td>75</td><td>DisplayMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>76</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>DisplayVersion</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>78</td><td>new IOException</td><td>resolved</td><td>System.IO.IOException.IOException(string?)</td></tr>
+<tr><td>78</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>78</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>79</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>79</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>79</td><td>GetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>80</td><td>new IOException</td><td>resolved</td><td>System.IO.IOException.IOException(string?)</td></tr>
+<tr><td>80</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>80</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>12</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_saved_review_change_refreshes_once_then_keeps_same_version&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () =&gt; { builds++; retu</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_saved_review_change_refreshes_once_then_keeps_same_version&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () =&gt; { builds++; …</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>14</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = new Fixture();</td></tr>
+<tr><td>14</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new DisplayOffsets();</td></tr>
+<tr><td>14</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds = 0;</td></tr>
+<tr><td>14</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = new Fixture()</td></tr>
+<tr><td>14</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new DisplayOffsets()</td></tr>
+<tr><td>14</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds = 0</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>15</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; });</td></tr>
+<tr><td>15</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>16</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_coordinateReviewOffsetVersion&quot;, DisplayVersion(&quot;QA&quot;, store.Saved))</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion(&quot;QA&quot;, store.Saved)</td></tr>
+<tr><td>18</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)</td></tr>
+<tr><td>19</td><td>assignment</td><td>값을 대상에 대입합니다: store.Saved = store.Saved with { ContentSha256 = &quot;changed-same-path-same-time&quot; }</td></tr>
+<tr><td>19</td><td>assignment</td><td>값을 대상에 대입합니다: ContentSha256 = &quot;changed-same-path-same-time&quot;</td></tr>
+<tr><td>20</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 2)</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_coordinateReviewOffsetVersion&quot;, DisplayVersion(&quot;QA&quot;, store.Saved))</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion(&quot;QA&quot;, store.Saved)</td></tr>
+<tr><td>22</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 2)</td></tr>
+<tr><td>24</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_empty_selection_fallback_model_refreshes_and_recipe_versions_are_distinct&quot;, async () =&gt; { var f = new Fixture { Selected = &quot;&quot; }; var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_empty_selection_fallback_model_refreshes_and_recipe_versions_are_distinct&quot;, async () =&gt; { var f = new Fixture { Selected = &quot;&quot; }; var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonit…</td></tr>
+<tr><td>26</td><td>assignment</td><td>값을 대상에 대입합니다: Selected = &quot;&quot;</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture { Selected = &quot;&quot; }</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = new Fixture { Selected = &quot;&quot; };</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new DisplayOffsets();</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds = 0;</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = new Fixture { Selected = &quot;&quot; }</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new DisplayOffsets()</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds = 0</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>27</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; });</td></tr>
+<tr><td>27</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>27</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>28</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)</td></tr>
+<tr><td>29</td><td>assignment</td><td>값을 대상에 대입합니다: RecipeId = &quot;OTHER&quot;</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(DisplayVersion(&quot;QA&quot;, store.Saved) != DisplayVersion(&quot;OTHER&quot;, store.Saved with { RecipeId = &quot;OTHER&quot; }))</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion(&quot;QA&quot;, store.Saved)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion(&quot;OTHER&quot;, store.Saved with { RecipeId = &quot;OTHER&quot; })</td></tr>
+<tr><td>31</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_inflight_model_switch_and_tab_switch_do_not_publish_stale_offsets&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () =&gt; { builds+</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_inflight_model_switch_and_tab_switch_do_not_publish_stale_offsets&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var monitor = DisplayMonitor(f, store, () =&gt; { bui…</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = new Fixture();</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new DisplayOffsets();</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds = 0;</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = new Fixture()</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new DisplayOffsets()</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds = 0</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>34</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; });</td></tr>
+<tr><td>34</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>34</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = () =&gt; { f.Selected = &quot;OTHER&quot;; return Task.CompletedTask; }</td></tr>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: f.Selected = &quot;OTHER&quot;</td></tr>
+<tr><td>35</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>36</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 0)</td></tr>
+<tr><td>37</td><td>assignment</td><td>값을 대상에 대입합니다: f.Selected = &quot;QA&quot;</td></tr>
+<tr><td>38</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = () =&gt; { SetDisplay(monitor, &quot;_selectedTabAccessor&quot;, (Func&lt;string&gt;)(() =&gt; &quot;PRODUCT&quot;)); return Task.CompletedTask; }</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_selectedTabAccessor&quot;, (Func&lt;string&gt;)(() =&gt; &quot;PRODUCT&quot;))</td></tr>
+<tr><td>38</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>39</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 0)</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_concurrent_refresh_is_coalesced_without_device_calls&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var entered = new TaskCompletionSource(TaskCreationOptions.RunConti</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_concurrent_refresh_is_coalesced_without_device_calls&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var entered = new TaskCompletionSource(TaskCreationOptions.RunC…</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = new Fixture();</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new DisplayOffsets();</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds = 0;</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = new Fixture()</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new DisplayOffsets()</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds = 0</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)</td></tr>
+<tr><td>44</td><td>local-declaration</td><td>지역 변수를 선언합니다: var entered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);</td></tr>
+<tr><td>44</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: entered = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)</td></tr>
+<tr><td>45</td><td>local-declaration</td><td>지역 변수를 선언합니다: var release = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);</td></tr>
+<tr><td>45</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: release = new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)</td></tr>
+<tr><td>46</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = async () =&gt; { entered.SetResult(); await release.Task; }</td></tr>
+<tr><td>46</td><td>await</td><td>비동기 완료를 기다립니다: await release.Task</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: entered.SetResult()</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>47</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; });</td></tr>
+<tr><td>47</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>47</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>48</td><td>await</td><td>비동기 완료를 기다립니다: await entered.Task</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>48</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = monitor.RefreshLiveData();</td></tr>
+<tr><td>48</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = monitor.RefreshLiveData()</td></tr>
+<tr><td>49</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(store.Reads == 1 &amp;&amp; builds == 0)</td></tr>
+<tr><td>50</td><td>await</td><td>비동기 완료를 기다립니다: await first</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: release.SetResult()</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)</td></tr>
+<tr><td>52</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_read_failure_retains_display_reports_once_and_recovers&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var messages = new List&lt;string&gt;(); var monitor = DisplayMonitor(f</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_read_failure_retains_display_reports_once_and_recovers&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; var messages = new List&lt;string&gt;(); var monitor = DisplayMonit…</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string&gt;()</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = new Fixture();</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new DisplayOffsets();</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds = 0;</td></tr>
+<tr><td>54</td><td>local-declaration</td><td>지역 변수를 선언합니다: var messages = new List&lt;string&gt;();</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = new Fixture()</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new DisplayOffsets()</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds = 0</td></tr>
+<tr><td>54</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: messages = new List&lt;string&gt;()</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; });</td></tr>
+<tr><td>55</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_setStatusMessage&quot;, (Action&lt;string&gt;)messages.Add)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_coordinateReviewOffsetVersion&quot;, prior)</td></tr>
+<tr><td>57</td><td>local-declaration</td><td>지역 변수를 선언합니다: var prior = &quot;last-good&quot;;</td></tr>
+<tr><td>57</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: prior = &quot;last-good&quot;</td></tr>
+<tr><td>58</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = () =&gt; throw new IOException(&quot;synthetic file read error&quot;)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException(&quot;synthetic file read error&quot;)</td></tr>
+<tr><td>58</td><td>throw</td><td>예외를 발생/전달합니다: throw new IOException(&quot;synthetic file read error&quot;)</td></tr>
+<tr><td>59</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>59</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 0 &amp;&amp; messages.Count == 1 &amp;&amp; (string)GetDisplay(monitor, &quot;_coordinateReviewOffsetVersion&quot;) == prior)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor, &quot;_coordinateReviewOffsetVersion&quot;)</td></tr>
+<tr><td>61</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = null</td></tr>
+<tr><td>61</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)</td></tr>
+<tr><td>63</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_cancelled_read_never_rebuilds_and_releases_refresh_guard&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; using var cancel = new CancellationTokenSource(); var monitor =</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_cancelled_read_never_rebuilds_and_releases_refresh_guard&quot;, async () =&gt; { var f = new Fixture(); var store = new DisplayOffsets(); var builds = 0; using var cancel = new CancellationTokenSource(); var monit…</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = new Fixture();</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new DisplayOffsets();</td></tr>
+<tr><td>65</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds = 0;</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = new Fixture()</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new DisplayOffsets()</td></tr>
+<tr><td>65</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds = 0</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource()</td></tr>
+<tr><td>66</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var cancel = new CancellationTokenSource();</td></tr>
+<tr><td>66</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: cancel = new CancellationTokenSource()</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>67</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; });</td></tr>
+<tr><td>67</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>67</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = DisplayMonitor(f, store, () =&gt; { builds++; return Task.CompletedTask; })</td></tr>
+<tr><td>68</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = () =&gt; { cancel.Cancel(); return Task.CompletedTask; }</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: cancel.Cancel()</td></tr>
+<tr><td>68</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>69</td><td>assignment</td><td>값을 대상에 대입합니다: cancelled=true</td></tr>
+<tr><td>69</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData(cancel.Token)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData(cancel.Token)</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(cancelled &amp;&amp; builds == 0)</td></tr>
+<tr><td>69</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException)</td></tr>
+<tr><td>69</td><td>local-declaration</td><td>지역 변수를 선언합니다: bool cancelled=false;</td></tr>
+<tr><td>69</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: cancelled=false</td></tr>
+<tr><td>70</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead = null</td></tr>
+<tr><td>70</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds == 1)</td></tr>
+<tr><td>72</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;monitor_unchanged_success_clears_error_episode_so_repeated_failure_is_reported&quot;, async () =&gt; { var f=new Fixture();var store=new DisplayOffsets();var messages=new List&lt;string&gt;();var builds=0; var monitor=DisplayMonito</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;monitor_unchanged_success_clears_error_episode_so_repeated_failure_is_reported&quot;, async () =&gt; { var f=new Fixture();var store=new DisplayOffsets();var messages=new List&lt;string&gt;();var builds=0; var monitor=DisplayMo…</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture()</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DisplayOffsets()</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string&gt;()</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture();</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store=new DisplayOffsets();</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var messages=new List&lt;string&gt;();</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var builds=0;</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture()</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store=new DisplayOffsets()</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: messages=new List&lt;string&gt;()</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: builds=0</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayMonitor(f,store,()=&gt;{builds++;return Task.CompletedTask;})</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor=DisplayMonitor(f,store,()=&gt;{builds++;return Task.CompletedTask;});</td></tr>
+<tr><td>75</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Task.CompletedTask;</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor=DisplayMonitor(f,store,()=&gt;{builds++;return Task.CompletedTask;})</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,&quot;_setStatusMessage&quot;,(Action&lt;string&gt;)messages.Add)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,&quot;_coordinateReviewOffsetVersion&quot;,DisplayVersion(&quot;QA&quot;,store.Saved))</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DisplayVersion(&quot;QA&quot;,store.Saved)</td></tr>
+<tr><td>78</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead=()=&gt;throw new IOException(&quot;temporary read&quot;)</td></tr>
+<tr><td>78</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException(&quot;temporary read&quot;)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(messages.Count==1)</td></tr>
+<tr><td>78</td><td>throw</td><td>예외를 발생/전달합니다: throw new IOException(&quot;temporary read&quot;)</td></tr>
+<tr><td>79</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead=null</td></tr>
+<tr><td>79</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(builds==0&amp;&amp;(string)GetDisplay(monitor,&quot;_coordinateReviewOffsetError&quot;)==&quot;&quot;)</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,&quot;_coordinateReviewOffsetError&quot;)</td></tr>
+<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: store.OnRead=()=&gt;throw new IOException(&quot;temporary read&quot;)</td></tr>
+<tr><td>80</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException(&quot;temporary read&quot;)</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(messages.Count==2&amp;&amp;builds==0)</td></tr>
+<tr><td>80</td><td>throw</td><td>예외를 발생/전달합니다: throw new IOException(&quot;temporary read&quot;)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunMonitorDisplayChecks&quot;]
+ N0[&quot;L69 catch&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L69 try&quot;]
+ M --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L84">MethodDeclaration <code>DisplayMonitor</code> · L84–99</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L84-L99">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:84–99</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Menu.Menus.CMenuMonitor Program.DisplayMonitor(Program.Fixture, Program.DisplayOffsets, System.Func&lt;System.Threading.Tasks.Task&gt;)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Menu.Menus.CMenuMonitor</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:181:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>f</td><td>Program.Fixture</td><td>None</td><td>False /</td></tr>
+<tr><td>store</td><td>Program.DisplayOffsets</td><td>None</td><td>False /</td></tr>
+<tr><td>rebuild</td><td>System.Func&lt;System.Threading.Tasks.Task&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>88</td><td>RuntimeHelpers.GetUninitializedObject</td><td>resolved</td><td>object System.Runtime.CompilerServices.RuntimeHelpers.GetUninitializedObject(System.Type)</td></tr>
+<tr><td>89</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>89</td><td>new CRecipeManager</td><td>resolved</td><td>Drilling.Common.Managers.CRecipeManager.CRecipeManager(Drilling.Common.Managers.CRecipeFileBase) · Drilling.Common/Managers/CRecipeManager.cs:11</td></tr>
+<tr><td>89</td><td>new RecipesFile</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>90</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>91</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>92</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>93</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>94</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>95</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>96</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>97</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor))</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor = (CMenuMonitor)RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor));</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor = (CMenuMonitor)RuntimeHelpers.GetUninitializedObject(typeof(CMenuMonitor))</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_recipeManager&quot;, new CRecipeManager(new RecipesFile(f)))</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CRecipeManager(new RecipesFile(f))</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new RecipesFile(f)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_reviewOffsetFile&quot;, store)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_selectedRecipeIdProvider&quot;, (Func&lt;string&gt;)(() =&gt; f.Selected))</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_selectedTabAccessor&quot;, (Func&lt;string&gt;)(() =&gt; &quot;COORDINATE VIEWER&quot;))</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;&lt;SelectedTab&gt;k__BackingField&quot;, &quot;COORDINATE VIEWER&quot;)</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_setStatusMessage&quot;, (Action&lt;string&gt;)(_ =&gt; { }))</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_refreshCurrentScreen&quot;, rebuild)</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_coordinateReviewOffsetVersion&quot;, &quot;&quot;)</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor, &quot;_coordinateReviewOffsetError&quot;, &quot;&quot;)</td></tr>
+<tr><td>98</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return monitor;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L100">MethodDeclaration <code>SetDisplay</code> · L100–101</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L100-L101">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:100–101</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Program.SetDisplay(object, string, object)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:181:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>owner</td><td>object</td><td>None</td><td>False /</td></tr>
+<tr><td>name</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>value</td><td>object</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>101</td><td>owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue</td><td>resolved</td><td>void System.Reflection.FieldInfo.SetValue(object?, object?)</td></tr>
+<tr><td>101</td><td>owner.GetType().GetField</td><td>resolved</td><td>System.Reflection.FieldInfo? System.Type.GetField(string, System.Reflection.BindingFlags)</td></tr>
+<tr><td>101</td><td>owner.GetType</td><td>resolved</td><td>System.Type object.GetType()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.SetValue(owner, value)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L102">MethodDeclaration <code>GetDisplay</code> · L102–103</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L102-L103">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:102–103</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>object Program.GetDisplay(object, string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>object</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:181:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>owner</td><td>object</td><td>None</td><td>False /</td></tr>
+<tr><td>name</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>103</td><td>owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue</td><td>resolved</td><td>object? System.Reflection.FieldInfo.GetValue(object?)</td></tr>
+<tr><td>103</td><td>owner.GetType().GetField</td><td>resolved</td><td>System.Reflection.FieldInfo? System.Type.GetField(string, System.Reflection.BindingFlags)</td></tr>
+<tr><td>103</td><td>owner.GetType</td><td>resolved</td><td>System.Type object.GetType()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)!.GetValue(owner)</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType().GetField(name, BindingFlags.Instance | BindingFlags.NonPublic)</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: owner.GetType()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L104">MethodDeclaration <code>DisplayVersion</code> · L104–105</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L104-L105">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:104–105</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Program.DisplayVersion(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:181:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipe</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>file</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>105</td><td>typeof(CMenuMonitor).GetMethod(&quot;CoordinateReviewOffsetVersion&quot;, BindingFlags.Static | BindingFlags.NonPublic)!.Invoke</td><td>resolved</td><td>object? System.Reflection.MethodBase.Invoke(object?, object?[]?)</td></tr>
+<tr><td>105</td><td>typeof(CMenuMonitor).GetMethod</td><td>resolved</td><td>System.Reflection.MethodInfo? System.Type.GetMethod(string, System.Reflection.BindingFlags)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod(&quot;CoordinateReviewOffsetVersion&quot;, BindingFlags.Static | BindingFlags.NonPublic)!.Invoke(null, [recipe, file])</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CMenuMonitor).GetMethod(&quot;CoordinateReviewOffsetVersion&quot;, BindingFlags.Static | BindingFlags.NonPublic)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L109">FieldDeclaration <code>Saved</code> · L109–109</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L109-L109">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:109–109</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Program.DisplayOffsets.Saved</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>109</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>109</td><td>assignment</td><td>값을 대상에 대입합니다: ContentSha256 = &quot;v1&quot;</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(&quot;QA&quot;, &quot;synthetic/offset.csv&quot;, &quot;offset.csv&quot;, DateTimeOffset.UnixEpoch, []) { ContentSha256 = &quot;v1&quot; }</td></tr>
+<tr><td>109</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: Saved = new(&quot;QA&quot;, &quot;synthetic/offset.csv&quot;, &quot;offset.csv&quot;, DateTimeOffset.UnixEpoch, []) { ContentSha256 = &quot;v1&quot; }</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L110">FieldDeclaration <code>OnRead</code> · L110–110</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L110-L110">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:110–110</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Func&lt;System.Threading.Tasks.Task&gt;? Program.DisplayOffsets.OnRead</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Func&lt;System.Threading.Tasks.Task&gt;?</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L111">FieldDeclaration <code>Reads</code> · L111–111</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L111-L111">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:111–111</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Program.DisplayOffsets.Reads</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L112">PropertyDeclaration <code>RootPath</code> · L112–112</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L112-L112">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:112–112</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Program.DisplayOffsets.RootPath</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L113">MethodDeclaration <code>LoadLatest</code> · L113–114</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L113-L114">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:113–114</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Program.DisplayOffsets.LoadLatest(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>id</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>114</td><td>OnRead</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task System.Func&lt;System.Threading.Tasks.Task&gt;.Invoke()</td></tr>
+<tr><td>114</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>114</td><td>assignment</td><td>값을 대상에 대입합니다: RecipeId = id</td></tr>
+<tr><td>114</td><td>await</td><td>비동기 완료를 기다립니다: await OnRead()</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: OnRead()</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>114</td><td>if</td><td>조건에 따라 분기합니다: if (OnRead is not null)</td></tr>
+<tr><td>114</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Saved with { RecipeId = id };</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;LoadLatest&quot;]
+ N0[&quot;L114 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L115">MethodDeclaration <code>SaveNew</code> · L115–115</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L115-L115">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:115–115</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Program.DisplayOffsets.SaveNew(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>id</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>115</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>115</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L116">MethodDeclaration <code>FindSourceApplication</code> · L116–116</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L116-L116">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:116–116</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt; Program.DisplayOffsets.FindSourceApplication(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>id</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>116</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>116</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>116</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L117">MethodDeclaration <code>SaveNewFromSource</code> · L117–117</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L117-L117">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:117–117</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Program.DisplayOffsets.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, bool, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>id</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>duplicate</td><td>bool</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>117</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>117</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>117</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L118">MethodDeclaration <code>RollbackLatest</code> · L118–118</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L118-L118">tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:118–118</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT&gt; Program.DisplayOffsets.RollbackLatest(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, override</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:7553:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>id</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>118</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>118</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

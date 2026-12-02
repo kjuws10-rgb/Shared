@@ -1,0 +1,354 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/MapFirstCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections;
+L000001 | using System.Collections; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Diagnostics;
+L000002 | using System.Diagnostics; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000003 | using System.IO; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000004 | using System.Text.Json; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000005 | using System.Windows; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000006 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
+L000007 | using System.Windows.Media; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media.Imaging;
+L000008 | using System.Windows.Media.Imaging; ⟦EOL⟧
+// 해설 L9: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000009 | using Drilling.UI.Views; ⟦EOL⟧
+L000010 |  ⟦EOL⟧
+// 해설 L11: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000011 | internal static partial class Program ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다.
+L000012 | { ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000013 |     private static int MapFirst() ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 MapFirst.
+L000014 |     { ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<object>() / 지역 변수를 선언합니다: var observations = new List<object>(); / 변수의 초기값을 지정합니다: observations = new List<object>()
+L000015 |         var observations = new List<object>(); ⟦EOL⟧
+// 해설 L16: 예외 처리 범위입니다: try
+L000016 |         try ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다 · 소속 MapFirst.
+L000017 |         { ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark")
+L000018 |             LoadResources("Dark"); ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: Version = 701 / 값을 대상에 대입합니다: IsSimulation = true / 값을 대상에 대입합니다: RecipeId = "A3 6GH · 2D 측정 결과 중심" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(240) / 지역 변수를 선언합니다: var snapshot = Snapshot(240) with { Version = 701, IsSimulation = true, RecipeId = "A3 6GH · 2D 측정 결과 중심", RunId = "QA-G001 · 설비 연결 없는 화면 검사", Message = "", StatusText = "좌표 선택 · 우클릭 동작 · 좌측 더블클릭 맞춤" }; / 변수의 초기값을 지정합니다: snapshot = Snapshot(240) with { Version = 701, IsSimulation = true, RecipeId = "A3 6GH · 2D 측정 결과 중심", RunId = "QA-G001 · 설비 연결 없는 화면 검사", Message
+L000019 |             var snapshot = Snapshot(240) with { Version = 701, IsSimulation = true, RecipeId = "A3 6GH · 2D 측정 결과 중심", ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: RunId = "QA-G001 · 설비 연결 없는 화면 검사" / 값을 대상에 대입합니다: Message = "" / 값을 대상에 대입합니다: StatusText = "좌표 선택 · 우클릭 동작 · 좌측 더블클릭 맞춤"
+L000020 |                 RunId = "QA-G001 · 설비 연결 없는 화면 검사", Message = "", StatusText = "좌표 선택 · 우클릭 동작 · 좌측 더블클릭 맞춤" }; ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(snapshot) / 지역 변수를 선언합니다: var fake = new FakeController(snapshot); / 변수의 초기값을 지정합니다: fake = new FakeController(snapshot)
+L000021 |             var fake = new FakeController(snapshot); ⟦EOL⟧
+// 해설 L22: 값을 대상에 대입합니다: DataContext = fake / 값을 대상에 대입합니다: ConfirmationForTesting = (_, _, _) => false / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => false } / 지역 변수를 선언합니다: var view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => false }; / 변수의 초기값을 지정합니다: view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => false }
+L000022 |             var view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => false }; ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_scatterScope", "CELL")
+L000023 |             Set(view, "_scatterScope", "CELL"); // Explicit legacy working-data scope. ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: Width = 1120 / 값을 대상에 대입합니다: Height = 560 / 값을 대상에 대입합니다: Content = view / 값을 대상에 대입합니다: Left = -20000 / 값을 대상에 대입합니다: Top = -20000 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Window { Width = 1120, Height = 560, Content = view, Left = -20000, Top = -20000, ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None } / 지역 변수를 선언합니다: var window = new Window { Width = 1120, Height = 560, Content = view, Left = -20000, Top = -20000, ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None }; / 변수의
+L000024 |             var window = new Window { Width = 1120, Height = 560, Content = view, Left = -20000, Top = -20000, ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: ShowInTaskbar = false / 값을 대상에 대입합니다: ShowActivated = false / 값을 대상에 대입합니다: WindowStyle = WindowStyle.None
+L000025 |                 ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None }; ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectMeasurementView(view)
+L000026 |             window.Show(); Pump(); SelectMeasurementView(view); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("PositionMap") / 지역 변수를 선언합니다: var map = (CManualInspectionMapControl)view.FindName("PositionMap"); / 변수의 초기값을 지정합니다: map = (CManualInspectionMapControl)view.FindName("PositionMap")
+L000027 |             var map = (CManualInspectionMapControl)view.FindName("PositionMap"); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("InspectorSection") / 지역 변수를 선언합니다: var inspector = (Expander)view.FindName("InspectorSection"); / 변수의 초기값을 지정합니다: inspector = (Expander)view.FindName("InspectorSection")
+L000028 |             var inspector = (Expander)view.FindName("InspectorSection"); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("WorkInfoSection") / 지역 변수를 선언합니다: var workInfo = (Expander)view.FindName("WorkInfoSection"); / 변수의 초기값을 지정합니다: workInfo = (Expander)view.FindName("WorkInfoSection")
+L000029 |             var workInfo = (Expander)view.FindName("WorkInfoSection"); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("WorkspaceScroll") / 지역 변수를 선언합니다: var workspace = (ScrollViewer)view.FindName("WorkspaceScroll"); / 변수의 초기값을 지정합니다: workspace = (ScrollViewer)view.FindName("WorkspaceScroll")
+L000030 |             var workspace = (ScrollViewer)view.FindName("WorkspaceScroll"); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Points.First(p => !p.IsMasked) / 지역 변수를 선언합니다: var first = snapshot.Points.First(p => !p.IsMasked); / 변수의 초기값을 지정합니다: first = snapshot.Points.First(p => !p.IsMasked)
+L000031 |             var first = snapshot.Points.First(p => !p.IsMasked); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([first.Key], first.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([first.Key], first.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000032 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([first.Key], first.Key)); Pump(); ⟦EOL⟧
+L000033 |  ⟦EOL⟧
+// 해설 L34: 지역 변수를 선언합니다: (double Width, double Height, double Scale, string Name)[] layouts = [(1120, 560, 1, "compact"), (1480, 900, 1, "wide"), (1400d / 1.25, 900d / 1.25, 1.25, "dpi125"), (1400d / 1.5, 900d / 1.5, 1.5, "dpi150")]; / 변수의 초기값을 지정합니다: layouts = [(1120, 560, 1, "compact"), (1480, 900, 1, "wide"), (1400d / 1.25, 900d / 1.25, 1.25, "dpi125"), (1400d / 1.5, 900d / 1.5, 1.5, "dpi150")]
+L000034 |             (double Width, double Height, double Scale, string Name)[] layouts = [(1120, 560, 1, "compact"), (1480, 900, 1, "wide"), ⟦EOL⟧
+// 해설 L35: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000035 |                 (1400d / 1.25, 900d / 1.25, 1.25, "dpi125"), (1400d / 1.5, 900d / 1.5, 1.5, "dpi150")]; ⟦EOL⟧
+// 해설 L36: 컬렉션 요소를 순회합니다: foreach (var theme in new[] { "Light", "Dark" })
+L000036 |             foreach (var theme in new[] { "Light", "Dark" }) ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 MapFirst.
+L000037 |             { ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme)
+L000038 |                 LoadResources(theme); ⟦EOL⟧
+// 해설 L39: 컬렉션 요소를 순회합니다: foreach (var layout in layouts)
+L000039 |                 foreach (var layout in layouts) ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 MapFirst.
+L000040 |                 { ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: window.Width = layout.Width / 값을 대상에 대입합니다: window.Height = layout.Height
+L000041 |                     window.Width = layout.Width; window.Height = layout.Height; ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: inspector.IsExpanded = workInfo.IsExpanded = false / 값을 대상에 대입합니다: workInfo.IsExpanded = false
+L000042 |                     inspector.IsExpanded = workInfo.IsExpanded = false; ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: ((Expander)view.FindName("ResultsSection")).IsExpanded = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultsSection")
+L000043 |                     ((Expander)view.FindName("ResultsSection")).IsExpanded = false; ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: ((Expander)view.FindName("ScatterSection")).IsExpanded = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterSection")
+L000044 |                     ((Expander)view.FindName("ScatterSection")).IsExpanded = false; ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_cell", 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_head", 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_query", "") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_judge", "ALL")
+L000045 |                     Set(view, "_cell", 1); Set(view, "_head", 0); Set(view, "_query", ""); Set(view, "_judge", "ALL"); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ResetView()
+L000046 |                     Invoke(view, "Refresh"); Pump(); map.ResetView(); Pump(); ⟦EOL⟧
+// 해설 L47: 지역 변수를 선언합니다: var suffix = theme + "_" + layout.Name; / 변수의 초기값을 지정합니다: suffix = theme + "_" + layout.Name
+L000047 |                     var suffix = theme + "_" + layout.Name; ⟦EOL⟧
+// 해설 L48: 지역 변수를 선언합니다: var mapFrame = (Border)map.Parent; / 변수의 초기값을 지정합니다: mapFrame = (Border)map.Parent
+L000048 |                     var mapFrame = (Border)map.Parent; ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: map.TransformToAncestor(view).TransformBounds(new Rect(map.RenderSize)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.TransformToAncestor(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(map.RenderSize) / 지역 변수를 선언합니다: var mapBounds = map.TransformToAncestor(view).TransformBounds(new Rect(map.RenderSize)); / 변수의 초기값을 지정합니다: mapBounds = map.TransformToAncestor(view).TransformBounds(new Rect(map.RenderSize))
+L000049 |                     var mapBounds = map.TransformToAncestor(view).TransformBounds(new Rect(map.RenderSize)); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_inspector_and_secondary_sections_closed_" + suffix, !inspector.IsExpanded && !workInfo.IsExpanded && !((Expander)view.FindName("ResultsSection")).IsExpanded && !((Expander)view.FindName("ScatterSection")).…
+L000050 |                     Test("mapfirst_inspector_and_secondary_sections_closed_" + suffix, !inspector.IsExpanded && !workInfo.IsExpanded ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultsSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterSection")
+L000051 |                         && !((Expander)view.FindName("ResultsSection")).IsExpanded && !((Expander)view.FindName("ScatterSection")).IsExpanded); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_map_uses_almost_full_width_" + suffix, map.ActualWidth >= view.ActualWidth * .89, new { map.ActualWidth, viewWidth = view.ActualWidth })
+L000052 |                     Test("mapfirst_map_uses_almost_full_width_" + suffix, map.ActualWidth >= view.ActualWidth * .89, ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000053 |                         new { map.ActualWidth, viewWidth = view.ActualWidth }); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_map_uses_main_vertical_area_" + suffix, map.ActualHeight >= view.ActualHeight * .64, new { map.ActualHeight, viewHeight = view.ActualHeight })
+L000054 |                     Test("mapfirst_map_uses_main_vertical_area_" + suffix, map.ActualHeight >= view.ActualHeight * .64, ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000055 |                         new { map.ActualHeight, viewHeight = view.ActualHeight }); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_compact_at_least_1000x360_" + theme, map.ActualWidth >= 1000 && map.ActualHeight >= 360, new { map.ActualWidth, map.ActualHeight }) / 조건에 따라 분기합니다: if (layout.Name == "compact")
+L000056 |                     if (layout.Name == "compact") Test("mapfirst_compact_at_least_1000x360_" + theme, map.ActualWidth >= 1000 && map.ActualHeight >= 360, ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000057 |                         new { map.ActualWidth, map.ActualHeight }); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_default_no_scroll_or_parent_clip_" + suffix, workspace.ScrollableHeight <= 1 && workspace.ScrollableWidth <= 1 && mapFrame.ActualHeight - mapFrame.BorderThickness.Top - mapFrame.BorderThickness.Bottom - ma…
+L000058 |                     Test("mapfirst_default_no_scroll_or_parent_clip_" + suffix, workspace.ScrollableHeight <= 1 && workspace.ScrollableWidth <= 1 ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000059 |                         && mapFrame.ActualHeight - mapFrame.BorderThickness.Top - mapFrame.BorderThickness.Bottom - mapFrame.Padding.Top - mapFrame.Padding.Bottom + 1 >= map.ActualHeight ⟦EOL⟧
+// 해설 L60: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000060 |                         && mapBounds.Bottom <= view.ActualHeight + 1); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(map) / 지역 변수를 선언합니다: var slots = Slots(map); / 변수의 초기값을 지정합니다: slots = Slots(map)
+L000061 |                     var slots = Slots(map); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_every_current_cell_slot_fits_" + suffix, slots.Count == snapshot.Points.Count(p => p.CellNo == 1) && slots.Values.All(rect => rect.Left >= -.1 && rect.Top >= -.1 && rect.Right <= map.ActualWidth + .1 && re… / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Points.Count(p => p.CellNo == 1)
+L000062 |                     Test("mapfirst_every_current_cell_slot_fits_" + suffix, slots.Count == snapshot.Points.Count(p => p.CellNo == 1) ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: slots.Values.All(rect => rect.Left >= -.1 && rect.Top >= -.1 && rect.Right <= map.ActualWidth + .1 && rect.Bottom <= map.ActualHeight + .1)
+L000063 |                         && slots.Values.All(rect => rect.Left >= -.1 && rect.Top >= -.1 && rect.Right <= map.ActualWidth + .1 && rect.Bottom <= map.ActualHeight + .1)); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_information_remains_reachable_without_overlay_" + suffix, view.FindName("PointDetailsText") is TextBlock && view.FindName("ResultGrid") is DataGrid && view.FindName("ScatterPlot") is CManualInspectionScatt… / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("PointDetailsText")
+L000064 |                     Test("mapfirst_information_remains_reachable_without_overlay_" + suffix, view.FindName("PointDetailsText") is TextBlock ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultGrid") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot")
+L000065 |                         && view.FindName("ResultGrid") is DataGrid && view.FindName("ScatterPlot") is CManualInspectionScatterControl && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: RenderAtScale(view, "map-first-" + theme.ToLowerInvariant() + "-" + layout.Name + ".png", layout.Scale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant()
+L000066 |                     RenderAtScale(view, "map-first-" + theme.ToLowerInvariant() + "-" + layout.Name + ".png", layout.Scale); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new { theme, layout.Name, layout.Scale, viewWidth = view.ActualWidth, viewHeight = view.ActualHeight, mapWidth = map.ActualWidth, mapHeight = map.ActualHeight, workspace.ScrollableHeight, workspace.Scrol…
+L000067 |                     observations.Add(new { theme, layout.Name, layout.Scale, viewWidth = view.ActualWidth, viewHeight = view.ActualHeight, ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000068 |                         mapWidth = map.ActualWidth, mapHeight = map.ActualHeight, workspace.ScrollableHeight, workspace.ScrollableWidth }); ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 MapFirst.
+L000069 |                 } ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다 · 소속 MapFirst.
+L000070 |             } ⟦EOL⟧
+// 해설 L71: 값을 대상에 대입합니다: window.Width = 1480 / 값을 대상에 대입합니다: window.Height = 900 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000071 |             window.Width = 1480; window.Height = 900; Pump(); ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: inspector.IsExpanded = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000072 |             inspector.IsExpanded = true; Pump(); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_inspector_opens_only_on_demand", ((ScrollViewer)view.FindName("InspectorScroll")).IsVisible && map.ActualWidth > 800 && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("InspectorScroll")
+L000073 |             Test("mapfirst_inspector_opens_only_on_demand", ((ScrollViewer)view.FindName("InspectorScroll")).IsVisible && map.ActualWidth > 800 && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: ((Expander)view.FindName("CorrectionSection")).IsExpanded = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("CorrectionSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000074 |             ((Expander)view.FindName("CorrectionSection")).IsExpanded = true; Pump(); ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view, "map-first-dark-inspector.png")
+L000075 |             Render(view, "map-first-dark-inspector.png"); ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: ((Expander)view.FindName("CorrectionSection")).IsExpanded = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("CorrectionSection")
+L000076 |             ((Expander)view.FindName("CorrectionSection")).IsExpanded = false; ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected") / 지역 변수를 선언합니다: var selected = Field<HashSet<string>>(view, "_selected").ToHashSet(); / 변수의 초기값을 지정합니다: selected = Field<HashSet<string>>(view, "_selected").ToHashSet()
+L000077 |             var selected = Field<HashSet<string>>(view, "_selected").ToHashSet(); ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: inspector.IsExpanded = false / 값을 대상에 대입합니다: workInfo.IsExpanded = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000078 |             inspector.IsExpanded = false; workInfo.IsExpanded = true; Pump(); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_work_info_expands_without_changing_selection_or_source", workInfo.IsExpanded && Field<HashSet<string>>(view, "_selected").SetEquals(selected) && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals(selected) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000079 |             Test("mapfirst_work_info_expands_without_changing_selection_or_source", workInfo.IsExpanded && Field<HashSet<string>>(view, "_selected").SetEquals(selected) && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view, "map-first-dark-work-info.png")
+L000080 |             Render(view, "map-first-dark-work-info.png"); ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: workInfo.IsExpanded = false / 값을 대상에 대입합니다: ((Expander)view.FindName("ResultsSection")).IsExpanded = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultsSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000081 |             workInfo.IsExpanded = false; ((Expander)view.FindName("ResultsSection")).IsExpanded = true; Pump(); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_result_table_still_available", ((DataGrid)view.FindName("ResultGrid")).IsVisible && ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>().Any()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultGrid") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>().Any() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>()
+L000082 |             Test("mapfirst_result_table_still_available", ((DataGrid)view.FindName("ResultGrid")).IsVisible && ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>().Any()); ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: ((Expander)view.FindName("ResultsSection")).IsExpanded = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ResultsSection")
+L000083 |             ((Expander)view.FindName("ResultsSection")).IsExpanded = false; ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: ((Expander)view.FindName("ScatterSection")).IsExpanded = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000084 |             ((Expander)view.FindName("ScatterSection")).IsExpanded = true; Pump(); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_scatter_still_available", ((CManualInspectionScatterControl)view.FindName("ScatterPlot")).IsVisible && ((CManualInspectionScatterControl)view.FindName("ScatterPlot")).Metrics.Count > 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot")
+L000085 |             Test("mapfirst_scatter_still_available", ((CManualInspectionScatterControl)view.FindName("ScatterPlot")).IsVisible && ((CManualInspectionScatterControl)view.FindName("ScatterPlot")).Metrics.Count > 0); ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: ((Expander)view.FindName("ScatterSection")).IsExpanded = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000086 |             ((Expander)view.FindName("ScatterSection")).IsExpanded = false; Pump(); ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: ((Expander)view.FindName("LeftInspectorSection")).IsExpanded = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("LeftInspectorSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000087 |             ((Expander)view.FindName("LeftInspectorSection")).IsExpanded = false; Pump(); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_closing_secondary_panels_restores_large_map", map.ActualWidth >= view.ActualWidth * .89 && map.ActualHeight >= view.ActualHeight * .64 && workspace.ScrollableHeight <= 1)
+L000088 |             Test("mapfirst_closing_secondary_panels_restores_large_map", map.ActualWidth >= view.ActualWidth * .89 && map.ActualHeight >= view.ActualHeight * .64 && workspace.ScrollableHeight <= 1); ⟦EOL⟧
+L000089 |  ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(map) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected") / 지역 변수를 선언합니다: var geometryBefore = Slots(map); / 지역 변수를 선언합니다: var selectionBefore = Field<HashSet<string>>(view, "_selected").ToHashSet(); / 변수의 초기값을 지정합니다: geometryBefore = Slots(map) / 변수의 초기값을 지정합니다: selectionBefore = Field<HashSet<string>>(view, "_selected").ToHashSet()
+L000090 |             var geometryBefore = Slots(map); var selectionBefore = Field<HashSet<string>>(view, "_selected").ToHashSet(); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ZoomAt(2.2, new Point(120, 90)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(120, 90) / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.PanBy(new Vector(81, -23)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Vector(81, -23) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000091 |             map.ZoomAt(2.2, new Point(120, 90)); map.PanBy(new Vector(81, -23)); Pump(); ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_single_click_does_not_reset_zoom", !(bool)Invoke(map, "TryResetOnDoubleClick", 1)! && Math.Abs(map.Zoom - 2.2) < 1e-10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(map.Zoom - 2.2)
+L000092 |             Test("mapfirst_single_click_does_not_reset_zoom", !(bool)Invoke(map, "TryResetOnDoubleClick", 1)! && Math.Abs(map.Zoom - 2.2) < 1e-10); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: PrimeGesture(map)
+L000093 |             PrimeGesture(map); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_doubleclick_resets_zoom_pan_and_cleans_gesture", (bool)Invoke(map, "TryResetOnDoubleClick", 2)! && map.Zoom == 1 && Field<Vector>(map, "_pan") == default && !Field<bool>(map, "_gesture") && !map.IsMouseCap… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 2)
+L000094 |             Test("mapfirst_doubleclick_resets_zoom_pan_and_cleans_gesture", (bool)Invoke(map, "TryResetOnDoubleClick", 2)! ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<Vector>(map, "_pan") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<bool>(map, "_gesture")
+L000095 |                 && map.Zoom == 1 && Field<Vector>(map, "_pan") == default && !Field<bool>(map, "_gesture") && !map.IsMouseCaptured); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000096 |             Pump(); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_doubleclick_preserves_selection_and_geometry", Field<HashSet<string>>(view, "_selected").SetEquals(selectionBefore) && Slots(map).All(entry => geometryBefore[entry.Key] == entry.Value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals(selectionBefore) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000097 |             Test("mapfirst_doubleclick_preserves_selection_and_geometry", Field<HashSet<string>>(view, "_selected").SetEquals(selectionBefore) ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(map).All(entry => geometryBefore[entry.Key] == entry.Value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(map)
+L000098 |                 && Slots(map).All(entry => geometryBefore[entry.Key] == entry.Value)); ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_doubleclick_never_dispatches_motion_measurement_or_correction", fake.Calls.Count == 0)
+L000099 |             Test("mapfirst_doubleclick_never_dispatches_motion_measurement_or_correction", fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L100: 값을 대상에 대입합니다: Version = 702 / 값을 대상에 대입합니다: IsBusy = true / 값을 대상에 대입합니다: IsReadOnly = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = 702, IsBusy = true, IsReadOnly = true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000100 |             fake.Replace(fake.Snapshot with { Version = 702, IsBusy = true, IsReadOnly = true }); Pump(); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ZoomAt(1.8, new Point(100, 100)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(100, 100) / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.PanBy(new Vector(-40, 30)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Vector(-40, 30)
+L000101 |             map.ZoomAt(1.8, new Point(100, 100)); map.PanBy(new Vector(-40, 30)); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000102 |             Invoke(map, "TryResetOnDoubleClick", 2); Pump(); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_doubleclick_remains_visual_in_busy_readonly_state", map.Zoom == 1 && Field<Vector>(map, "_pan") == default && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<Vector>(map, "_pan")
+L000103 |             Test("mapfirst_doubleclick_remains_visual_in_busy_readonly_state", map.Zoom == 1 && Field<Vector>(map, "_pan") == default && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L104: 값을 대상에 대입합니다: Version = 703 / 값을 대상에 대입합니다: IsBusy = false / 값을 대상에 대입합니다: IsReadOnly = false / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = 703, IsBusy = false, IsReadOnly = false }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000104 |             fake.Replace(fake.Snapshot with { Version = 703, IsBusy = false, IsReadOnly = false }); Pump(); ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Points.Take(2).Select(point => point.Key).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Points.Take(2).Select(point => point.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: snapshot.Points.Take(2) / 지역 변수를 선언합니다: var pair = snapshot.Points.Take(2).Select(point => point.Key).ToArray(); / 지역 변수를 선언합니다: var clicked = snapshot.Points[2].Key; / 변수의 초기값을 지정합니다: pair = snapshot.Points.Take(2).Select(point => point.Key).ToArray() / 변수의 초기값을 지정합니다: clicked = snapshot.Points[2].Key
+L000105 |             var pair = snapshot.Points.Take(2).Select(point => point.Key).ToArray(); var clicked = snapshot.Points[2].Key; ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs(pair, pair[1])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs(pair, pair[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000106 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs(pair, pair[1])); Pump(); ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "RememberSelectionBeforeClick")
+L000107 |             Invoke(map, "RememberSelectionBeforeClick"); ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([clicked], clicked)
+L000108 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)); ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "CompleteClickSelectionTracking", false, false)
+L000109 |             Invoke(map, "CompleteClickSelectionTracking", false, false); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000110 |             Invoke(map, "TryResetOnDoubleClick", 2); Pump(); ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_two_click_sequence_restores_preclick_multiselection_and_focus", Field<HashSet<string>>(view, "_selected").SetEquals(pair) && Field<string?>(view, "_focusKey") == pair[1] && map.Zoom == 1 && fake.Calls.Coun… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals(pair) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000111 |             Test("mapfirst_two_click_sequence_restores_preclick_multiselection_and_focus", Field<HashSet<string>>(view, "_selected").SetEquals(pair) ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view, "_focusKey")
+L000112 |                 && Field<string?>(view, "_focusKey") == pair[1] && map.Zoom == 1 && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").Clear() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_focusKey", null!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000113 |             Field<HashSet<string>>(view, "_selected").Clear(); Set(view, "_focusKey", null!); Invoke(view, "Refresh"); Pump(); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "RememberSelectionBeforeClick")
+L000114 |             Invoke(map, "RememberSelectionBeforeClick"); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([clicked], clicked)
+L000115 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "CompleteClickSelectionTracking", false, false)
+L000116 |             Invoke(map, "CompleteClickSelectionTracking", false, false); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000117 |             Invoke(map, "TryResetOnDoubleClick", 2); Pump(); ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_two_click_sequence_restores_empty_selection_and_null_focus", Field<HashSet<string>>(view, "_selected").Count == 0 && Field<string?>(view, "_focusKey") is null && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000118 |             Test("mapfirst_two_click_sequence_restores_empty_selection_and_null_focus", Field<HashSet<string>>(view, "_selected").Count == 0 ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string?>(view, "_focusKey")
+L000119 |                 && Field<string?>(view, "_focusKey") is null && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs(pair, pair[1])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs(pair, pair[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000120 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs(pair, pair[1])); Pump(); ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "RememberSelectionBeforeClick")
+L000121 |             Invoke(map, "RememberSelectionBeforeClick"); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([clicked], clicked)
+L000122 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)); ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "CompleteClickSelectionTracking", false, false)
+L000123 |             Invoke(map, "CompleteClickSelectionTracking", false, false); ⟦EOL⟧
+// 해설 L124: 값을 대상에 대입합니다: Version = 704 / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with { Version = 704 }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 2)
+L000124 |             fake.Replace(fake.Snapshot with { Version = 704 }); Pump(); Invoke(map, "TryResetOnDoubleClick", 2); Pump(); ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_snapshot_change_prevents_old_click_selection_restore", Field<HashSet<string>>(view, "_selected").SetEquals([clicked]) && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals([clicked]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000125 |             Test("mapfirst_snapshot_change_prevents_old_click_selection_restore", Field<HashSet<string>>(view, "_selected").SetEquals([clicked]) && fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs(pair, pair[1])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs(pair, pair[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000126 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs(pair, pair[1])); Pump(); ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "RememberSelectionBeforeClick")
+L000127 |             Invoke(map, "RememberSelectionBeforeClick"); ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([clicked], clicked)
+L000128 |             Invoke(view, "ChangeSelection", new CManualInspectionSelectionEventArgs([clicked], clicked)); ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "CompleteClickSelectionTracking", false, true)
+L000129 |             Invoke(map, "CompleteClickSelectionTracking", false, true); ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(map, "TryResetOnDoubleClick", 2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000130 |             Invoke(map, "TryResetOnDoubleClick", 2); Pump(); ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_drag_result_is_not_replaced_by_prior_click_selection", Field<HashSet<string>>(view, "_selected").SetEquals([clicked]) && fake.Calls.Count == 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected").SetEquals([clicked]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<HashSet<string>>(view, "_selected")
+L000131 |             Test("mapfirst_drag_result_is_not_replaced_by_prior_click_selection", Field<HashSet<string>>(view, "_selected").SetEquals([clicked]) && fake.Calls.Count == 0); ⟦EOL⟧
+L000132 |  ⟦EOL⟧
+// 해설 L133: 값을 대상에 대입합니다: Version = 710 / 값을 대상에 대입합니다: Points = Snapshot(4).Points.Select((point, index) => point with { CellNo = 1, HeadNo = 1, Row = 0, Column = index, HasAppliedOffset = true, BaseXUm = new[] { 1d, 7d, 14d, 25d }[index], BaseYUm = 0, IsMasked = false, IsProxy = fals / 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(4).Points.Select((point, index) => point with { CellNo = 1, HeadNo = 1, Row = 0, Column = index, HasAppliedOffset = true, BaseXUm = new[] { 1d, 7d, 14d, 25d }[index], BaseYUm = 0, IsMask
+L000133 |             var tileSnapshot = Snapshot(4) with { Version = 710, Points = Snapshot(4).Points.Select((point, index) => point with ⟦EOL⟧
+// 해설 L134: 값을 대상에 대입합니다: CellNo = 1 / 값을 대상에 대입합니다: HeadNo = 1 / 값을 대상에 대입합니다: Row = 0 / 값을 대상에 대입합니다: Column = index / 값을 대상에 대입합니다: HasAppliedOffset = true / 값을 대상에 대입합니다: BaseXUm = new[] { 1d, 7d, 14d, 25d }[index] / 값을 대상에 대입합니다: BaseYUm = 0
+L000134 |                 { CellNo = 1, HeadNo = 1, Row = 0, Column = index, HasAppliedOffset = true, BaseXUm = new[] { 1d, 7d, 14d, 25d }[index], BaseYUm = 0, ⟦EOL⟧
+// 해설 L135: 값을 대상에 대입합니다: IsMasked = false / 값을 대상에 대입합니다: IsProxy = false / 값을 대상에 대입합니다: Source = "MEASURED"
+L000135 |                     IsMasked = false, IsProxy = false, Source = "MEASURED" }).ToArray() }; ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionMapControl() / 지역 변수를 선언합니다: var tileMap = new CManualInspectionMapControl(); / 변수의 초기값을 지정합니다: tileMap = new CManualInspectionMapControl()
+L000136 |             var tileMap = new CManualInspectionMapControl(); ⟦EOL⟧
+// 해설 L137: 값을 대상에 대입합니다: Width = 1100 / 값을 대상에 대입합니다: Height = 420 / 값을 대상에 대입합니다: Content = tileMap / 값을 대상에 대입합니다: Left = -20000 / 값을 대상에 대입합니다: Top = -20000 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Window { Width = 1100, Height = 420, Content = tileMap, Left = -20000, Top = -20000, ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None } / 지역 변수를 선언합니다: var tileWindow = new Window { Width = 1100, Height = 420, Content = tileMap, Left = -20000, Top = -20000, ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.
+L000137 |             var tileWindow = new Window { Width = 1100, Height = 420, Content = tileMap, Left = -20000, Top = -20000, ⟦EOL⟧
+// 해설 L138: 값을 대상에 대입합니다: ShowInTaskbar = false / 값을 대상에 대입합니다: ShowActivated = false / 값을 대상에 대입합니다: WindowStyle = WindowStyle.None
+L000138 |                 ShowInTaskbar = false, ShowActivated = false, WindowStyle = WindowStyle.None }; ⟦EOL⟧
+// 해설 L139: 함수·델리게이트 또는 객체 생성자를 호출합니다: tileMap.Configure(tileSnapshot, tileSnapshot.Points, tileSnapshot.Points, [], null, null, "applied", "tile-qa") / 함수·델리게이트 또는 객체 생성자를 호출합니다: tileWindow.Show() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000139 |             tileMap.Configure(tileSnapshot, tileSnapshot.Points, tileSnapshot.Points, [], null, null, "applied", "tile-qa"); tileWindow.Show(); Pump(); ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<List<(Rect Bounds, Rect Grid, string Title, string Extents)>>(tileMap, "_frames") / 지역 변수를 선언합니다: var frameData = Field<List<(Rect Bounds, Rect Grid, string Title, string Extents)>>(tileMap, "_frames"); / 변수의 초기값을 지정합니다: frameData = Field<List<(Rect Bounds, Rect Grid, string Title, string Extents)>>(tileMap, "_frames")
+L000140 |             var frameData = Field<List<(Rect Bounds, Rect Grid, string Title, string Extents)>>(tileMap, "_frames"); ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_dense_group_grid_uses_full_group_width", frameData.Count == 1 && frameData.All(frame => frame.Grid.Width >= frame.Bounds.Width * .95)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frameData.All(frame => frame.Grid.Width >= frame.Bounds.Width * .95)
+L000141 |             Test("mapfirst_dense_group_grid_uses_full_group_width", frameData.Count == 1 && frameData.All(frame => frame.Grid.Width >= frame.Bounds.Width * .95)); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(tileMap) / 지역 변수를 선언합니다: var tileSlots = Slots(tileMap); / 변수의 초기값을 지정합니다: tileSlots = Slots(tileMap)
+L000142 |             var tileSlots = Slots(tileMap); ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_dense_group_slots_cover_grid_area", Math.Abs(tileSlots.Values.Sum(rect => rect.Width * rect.Height) / frameData.Sum(frame => frame.Grid.Width * frame.Grid.Height) - 1) < 1e-8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(tileSlots.Values.Sum(rect => rect.Width * rect.Height) / frameData.Sum(frame => frame.Grid.Width * frame.Grid.Height) - 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: tileSlots.Values.Sum(rect => rect.Width * rect.Height) / 함수·델리게이트 또는 객체 생성자를 호출합니다: frameData.Sum(frame => frame.Grid.Width * frame.
+L000143 |             Test("mapfirst_dense_group_slots_cover_grid_area", Math.Abs(tileSlots.Values.Sum(rect => rect.Width * rect.Height) / frameData.Sum(frame => frame.Grid.Width * frame.Grid.Height) - 1) < 1e-8); ⟦EOL⟧
+// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: new RenderTargetBitmap((int)Math.Ceiling(tileMap.ActualWidth), (int)Math.Ceiling(tileMap.ActualHeight), 96, 96, PixelFormats.Pbgra32) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(tileMap.ActualWidth) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(tileMap.ActualHeight) / 함수·델리게이트 또는 객체 생성자를 호출합니다: bitmap.Render(tileMap) / 지역 변수를 선언합니다: var bitmap = new RenderTargetBitmap((int)Math.Ceiling(tileMap.ActualWidth), (int)Math.Ceiling(tileMap.ActualHeight), 96, 96, PixelFormats.Pbgra32); / 변수의 초기값을 지정합니다: bitmap = new Rende
+L000144 |             var bitmap = new RenderTargetBitmap((int)Math.Ceiling(tileMap.ActualWidth), (int)Math.Ceiling(tileMap.ActualHeight), 96, 96, PixelFormats.Pbgra32); bitmap.Render(tileMap); ⟦EOL⟧
+// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: bitmap.CopyPixels(pixels, bitmap.PixelWidth * 4, 0) / 지역 변수를 선언합니다: var pixels = new byte[bitmap.PixelWidth * bitmap.PixelHeight * 4]; / 변수의 초기값을 지정합니다: pixels = new byte[bitmap.PixelWidth * bitmap.PixelHeight * 4]
+L000145 |             var pixels = new byte[bitmap.PixelWidth * bitmap.PixelHeight * 4]; bitmap.CopyPixels(pixels, bitmap.PixelWidth * 4, 0); ⟦EOL⟧
+// 해설 L146: 컬렉션 요소를 순회합니다: foreach (var point in tileSnapshot.Points)
+L000146 |             foreach (var point in tileSnapshot.Points) ⟦EOL⟧
+// 해설 L147: 구문 블록 경계입니다 · 소속 MapFirst.
+L000147 |             { ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.PointBrush(tileMap, point, "applied", tileSnapshot) / 지역 변수를 선언합니다: var expected = ((SolidColorBrush)CManualInspectionDrawing.PointBrush(tileMap, point, "applied", tileSnapshot)).Color; / 변수의 초기값을 지정합니다: expected = ((SolidColorBrush)CManualInspectionDrawing.PointBrush(tileMap, point, "applied", tileSnapshot)).Color
+L000148 |                 var expected = ((SolidColorBrush)CManualInspectionDrawing.PointBrush(tileMap, point, "applied", tileSnapshot)).Color; ⟦EOL⟧
+// 해설 L149: 지역 변수를 선언합니다: var bounds = tileSlots[point.Key]; / 지역 변수를 선언합니다: var same = 0; / 지역 변수를 선언합니다: var samples = 0; / 변수의 초기값을 지정합니다: bounds = tileSlots[point.Key] / 변수의 초기값을 지정합니다: same = 0 / 변수의 초기값을 지정합니다: samples = 0
+L000149 |                 var bounds = tileSlots[point.Key]; var same = 0; var samples = 0; ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(bounds.Top) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Floor(bounds.Bottom) / 복합 대입 또는 이벤트 구독/해지 표현입니다: y += 2 / 초기화·조건·증감이 있는 반복입니다: for (var y = (int)Math.Ceiling(bounds.Top); y < (int)Math.Floor(bounds.Bottom); y += 2) / 변수의 초기값을 지정합니다: y = (int)Math.Ceiling(bounds.Top)
+L000150 |                 for (var y = (int)Math.Ceiling(bounds.Top); y < (int)Math.Floor(bounds.Bottom); y += 2) ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Ceiling(bounds.Left) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Floor(bounds.Right) / 복합 대입 또는 이벤트 구독/해지 표현입니다: x += 2 / 초기화·조건·증감이 있는 반복입니다: for (var x = (int)Math.Ceiling(bounds.Left); x < (int)Math.Floor(bounds.Right); x += 2) / 변수의 초기값을 지정합니다: x = (int)Math.Ceiling(bounds.Left)
+L000151 |                     for (var x = (int)Math.Ceiling(bounds.Left); x < (int)Math.Floor(bounds.Right); x += 2) ⟦EOL⟧
+// 해설 L152: 구문 블록 경계입니다 · 소속 MapFirst.
+L000152 |                     { ⟦EOL⟧
+// 해설 L153: 지역 변수를 선언합니다: var pixel = (y * bitmap.PixelWidth + x) * 4; / 변수의 초기값을 지정합니다: pixel = (y * bitmap.PixelWidth + x) * 4
+L000153 |                         var pixel = (y * bitmap.PixelWidth + x) * 4; samples++; ⟦EOL⟧
+// 해설 L154: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(pixels[pixel] - expected.B) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(pixels[pixel + 1] - expected.G) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(pixels[pixel + 2] - expected.R) / 조건에 따라 분기합니다: if (Math.Abs(pixels[pixel] - expected.B) <= 2 && Math.Abs(pixels[pixel + 1] - expected.G) <= 2 && Math.Abs(pixels[pixel + 2] - expected.R) <= 2)
+L000154 |                         if (Math.Abs(pixels[pixel] - expected.B) <= 2 && Math.Abs(pixels[pixel + 1] - expected.G) <= 2 && Math.Abs(pixels[pixel + 2] - expected.R) <= 2) same++; ⟦EOL⟧
+// 해설 L155: 구문 블록 경계입니다 · 소속 MapFirst.
+L000155 |                     } ⟦EOL⟧
+// 해설 L156: 지역 변수를 선언합니다: var ratio = (double)same / samples; / 변수의 초기값을 지정합니다: ratio = (double)same / samples
+L000156 |                 var ratio = (double)same / samples; ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_actual_level_fill_covers_ninety_percent_" + point.Key, ratio >= .9, new { ratio, samples })
+L000157 |                 Test("mapfirst_actual_level_fill_covers_ninety_percent_" + point.Key, ratio >= .9, new { ratio, samples }); ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new { kind = "measured-color-fill", point.Key, ratio, samples })
+L000158 |                 observations.Add(new { kind = "measured-color-fill", point.Key, ratio, samples }); ⟦EOL⟧
+// 해설 L159: 구문 블록 경계입니다 · 소속 MapFirst.
+L000159 |             } ⟦EOL⟧
+// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(tileMap, "map-first-four-level-tiles.png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: tileWindow.Close()
+L000160 |             Render(tileMap, "map-first-four-level-tiles.png"); tileWindow.Close(); ⟦EOL⟧
+L000161 |  ⟦EOL⟧
+// 해설 L162: 값을 대상에 대입합니다: Version = 720 / 값을 대상에 대입합니다: RunId = "mapfirst-32000" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Snapshot(32000) / 지역 변수를 선언합니다: var large = Snapshot(32000) with { Version = 720, RunId = "mapfirst-32000" }; / 변수의 초기값을 지정합니다: large = Snapshot(32000) with { Version = 720, RunId = "mapfirst-32000" }
+L000162 |             var large = Snapshot(32000) with { Version = 720, RunId = "mapfirst-32000" }; ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: Stopwatch.StartNew() / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(large) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_cell", 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(view, "_head", 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view, "Refresh") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ResetView() / 함수·델리게이트 또는 객체 생성자를 호출합니다: watch.Stop() / 지역 변수를 선언합니다: var watch = Stopwatch.StartNew(); / 변수의 초기값을 지정합니다: watch = Stopwatch.StartNew()
+L000163 |             var watch = Stopwatch.StartNew(); fake.Replace(large); Set(view, "_cell", 0); Set(view, "_head", 0); Invoke(view, "Refresh"); Pump(); map.ResetView(); Pump(); watch.Stop(); ⟦EOL⟧
+// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: Slots(map) / 지역 변수를 선언합니다: var largeSlots = Slots(map); / 변수의 초기값을 지정합니다: largeSlots = Slots(map)
+L000164 |             var largeSlots = Slots(map); ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_32000_points_are_not_dropped", largeSlots.Count == large.Points.Count)
+L000165 |             Test("mapfirst_32000_points_are_not_dropped", largeSlots.Count == large.Points.Count); ⟦EOL⟧
+// 해설 L166: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_32000_fit_keeps_all_slots_inside_map", largeSlots.Values.All(rect => rect.Left >= -.1 && rect.Top >= -.1 && rect.Right <= map.ActualWidth + .1 && rect.Bottom <= map.ActualHeight + .1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: largeSlots.Values.All(rect => rect.Left >= -.1 && rect.Top >= -.1 && rect.Right <= map.ActualWidth + .1 && rect.Bottom <= map.ActualHeight + .1)
+L000166 |             Test("mapfirst_32000_fit_keeps_all_slots_inside_map", largeSlots.Values.All(rect => rect.Left >= -.1 && rect.Top >= -.1 && rect.Right <= map.ActualWidth + .1 && rect.Bottom <= map.ActualHeight + .1)); ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_32000_render_does_not_dispatch_equipment_work", fake.Calls.Count == 0)
+L000167 |             Test("mapfirst_32000_render_does_not_dispatch_equipment_work", fake.Calls.Count == 0); ⟦EOL⟧
+// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new { kind = "synthetic-large-layout", points = large.Points.Count, milliseconds = watch.Elapsed.TotalMilliseconds })
+L000168 |             observations.Add(new { kind = "synthetic-large-layout", points = large.Points.Count, milliseconds = watch.Elapsed.TotalMilliseconds }); ⟦EOL⟧
+// 해설 L169: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view, "map-first-dark-32000.png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _application.Shutdown()
+L000169 |             Render(view, "map-first-dark-32000.png"); window.Close(); _application.Shutdown(); ⟦EOL⟧
+// 해설 L170: 구문 블록 경계입니다 · 소속 MapFirst.
+L000170 |         } ⟦EOL⟧
+// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("mapfirst_unhandled", false, error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000171 |         catch (Exception error) { Test("mapfirst_unhandled", false, error.ToString()); } ⟦EOL⟧
+// 해설 L172: 지역 변수를 선언합니다: var report = new { schemaVersion = "a3-manual-inspection-map-first-ui/1", passed = _failures == 0, tests = Checks.Count, failures = _failures, scope = "Source-linked WPF and current app themes, immutable synthetic points/fake cont / 변수의 초기값을 지정합니다: report = new { schemaVersion = "a3-manual-inspection-map-first-ui/1", passed = _failures == 0, tests = Checks.Count, failures = _failures, scope = "Source-linked WPF and current app themes, immutable synthetic points/fake controll
+L000172 |         var report = new { schemaVersion = "a3-manual-inspection-map-first-ui/1", passed = _failures == 0, tests = Checks.Count, failures = _failures, ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · int Program.MapFirst()
+L000173 |             scope = "Source-linked WPF and current app themes, immutable synthetic points/fake controller. DPI is equivalent DIP/render emulation. Double-click helper is called by the real mouse-down handler; no physical input injection or equipment App/SDK/Vision/motion.", checks = Checks, observations }; ⟦EOL⟧
+// 해설 L174: 값을 대상에 대입합니다: WriteIndented = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output, "ui-map-first-results.json"), JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output, "ui-map-first-results.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions { WriteIndented = true }
+L000174 |         File.WriteAllText(Path.Combine(_output, "ui-map-first-results.json"), JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true })); ⟦EOL⟧
+// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine(JsonSerializer.Serialize(new { report.passed, report.tests, report.failures })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { report.passed, report.tests, report.failures }) / 조건에 따라 결과식을 선택합니다: _failures == 0 ? 0 : 1 / 호출자에게 값 또는 제어를 반환합니다: return _failures == 0 ? 0 : 1;
+L000175 |         Console.WriteLine(JsonSerializer.Serialize(new { report.passed, report.tests, report.failures })); return _failures == 0 ? 0 : 1; ⟦EOL⟧
+// 해설 L176: 구문 블록 경계입니다 · 소속 MapFirst.
+L000176 |     } ⟦EOL⟧
+// 해설 L177: 구문 블록 경계입니다.
+L000177 | } ⟦EOL⟧

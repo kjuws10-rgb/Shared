@@ -1,0 +1,842 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs">Git 원본</a></p><h1>Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>a3e3a7a295205869a86c8c43a42481b62a7ed8a8b073434b5bc46cd4797e8d01</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>5,083 bytes / 116 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/7ee84f6cb4fa3840077e.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>CManualInspectionReviewViewerWindow</td><td>ClassDeclaration</td><td>12–116</td><td>CManualInspectionReviewViewerWindow: Window, INotifyPropertyChanged</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>_provider</td><td>FieldDeclaration</td><td>L14–14</td><td>Drilling.UI.Views.ISampleInspectionPreviewProvider Drilling.UI.Popup.CManualInspectionReviewViewerWindow._provider</td></tr>
+<tr><td>_cameraTimer</td><td>FieldDeclaration</td><td>L15–18</td><td>DispatcherTimer Drilling.UI.Popup.CManualInspectionReviewViewerWindow._cameraTimer</td></tr>
+<tr><td>_request</td><td>FieldDeclaration</td><td>L19–19</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest Drilling.UI.Popup.CManualInspectionReviewViewerWindow._request</td></tr>
+<tr><td>_lastMotion</td><td>FieldDeclaration</td><td>L20–20</td><td>Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._lastMotion</td></tr>
+<tr><td>_selectedCellNo</td><td>FieldDeclaration</td><td>L21–21</td><td>int Drilling.UI.Popup.CManualInspectionReviewViewerWindow._selectedCellNo</td></tr>
+<tr><td>_glassImage</td><td>FieldDeclaration</td><td>L22–22</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._glassImage</td></tr>
+<tr><td>_overlayImage</td><td>FieldDeclaration</td><td>L23–23</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._overlayImage</td></tr>
+<tr><td>_cellLabels</td><td>FieldDeclaration</td><td>L24–24</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow._cellLabels</td></tr>
+<tr><td>_shotRows</td><td>FieldDeclaration</td><td>L25–25</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow._shotRows</td></tr>
+<tr><td>_summary</td><td>FieldDeclaration</td><td>L26–26</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow._summary</td></tr>
+<tr><td>_shotViewTitle</td><td>FieldDeclaration</td><td>L27–27</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow._shotViewTitle</td></tr>
+<tr><td>_hasShotRows</td><td>FieldDeclaration</td><td>L28–28</td><td>bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow._hasShotRows</td></tr>
+<tr><td>.ctor</td><td>ConstructorDeclaration</td><td>L30–53</td><td>Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CManualInspectionReviewViewerWindow(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleInspectionPreviewRequest, int)</td></tr>
+<tr><td>PropertyChanged</td><td>EventFieldDeclaration</td><td>L55–55</td><td>System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.PropertyChanged</td></tr>
+<tr><td>ReviewViewerCamera</td><td>PropertyDeclaration</td><td>L56–56</td><td>object Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ReviewViewerCamera</td></tr>
+<tr><td>GlassImage</td><td>PropertyDeclaration</td><td>L57–57</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassImage</td></tr>
+<tr><td>get_GlassImage</td><td>GetAccessorDeclaration</td><td>L57–57</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassImage.get</td></tr>
+<tr><td>set_GlassImage</td><td>SetAccessorDeclaration</td><td>L57–57</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassImage.set</td></tr>
+<tr><td>OverlayImage</td><td>PropertyDeclaration</td><td>L58–58</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.OverlayImage</td></tr>
+<tr><td>get_OverlayImage</td><td>GetAccessorDeclaration</td><td>L58–58</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.OverlayImage.get</td></tr>
+<tr><td>set_OverlayImage</td><td>SetAccessorDeclaration</td><td>L58–58</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.OverlayImage.set</td></tr>
+<tr><td>CellLabels</td><td>PropertyDeclaration</td><td>L59–59</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellLabels</td></tr>
+<tr><td>get_CellLabels</td><td>GetAccessorDeclaration</td><td>L59–59</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellLabels.get</td></tr>
+<tr><td>set_CellLabels</td><td>SetAccessorDeclaration</td><td>L59–59</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellLabels.set</td></tr>
+<tr><td>ShotRows</td><td>PropertyDeclaration</td><td>L60–60</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotRows</td></tr>
+<tr><td>get_ShotRows</td><td>GetAccessorDeclaration</td><td>L60–60</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotRows.get</td></tr>
+<tr><td>set_ShotRows</td><td>SetAccessorDeclaration</td><td>L60–60</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotRows.set</td></tr>
+<tr><td>Summary</td><td>PropertyDeclaration</td><td>L61–61</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Summary</td></tr>
+<tr><td>get_Summary</td><td>GetAccessorDeclaration</td><td>L61–61</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Summary.get</td></tr>
+<tr><td>set_Summary</td><td>SetAccessorDeclaration</td><td>L61–61</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Summary.set</td></tr>
+<tr><td>ShotViewTitle</td><td>PropertyDeclaration</td><td>L62–62</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotViewTitle</td></tr>
+<tr><td>get_ShotViewTitle</td><td>GetAccessorDeclaration</td><td>L62–62</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotViewTitle.get</td></tr>
+<tr><td>set_ShotViewTitle</td><td>SetAccessorDeclaration</td><td>L62–62</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotViewTitle.set</td></tr>
+<tr><td>HasShotRows</td><td>PropertyDeclaration</td><td>L63–63</td><td>bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow.HasShotRows</td></tr>
+<tr><td>get_HasShotRows</td><td>GetAccessorDeclaration</td><td>L63–63</td><td>bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow.HasShotRows.get</td></tr>
+<tr><td>set_HasShotRows</td><td>SetAccessorDeclaration</td><td>L63–63</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.HasShotRows.set</td></tr>
+<tr><td>UpdateRequest</td><td>MethodDeclaration</td><td>L65–71</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.UpdateRequest(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)</td></tr>
+<tr><td>RefreshSnapshot</td><td>MethodDeclaration</td><td>L73–88</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool)</td></tr>
+<tr><td>CellButton_Click</td><td>MethodDeclaration</td><td>L90–96</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellButton_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>GlassPreviewViewport_SizeChanged</td><td>MethodDeclaration</td><td>L98–98</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassPreviewViewport_SizeChanged(object, SizeChangedEventArgs)</td></tr>
+<tr><td>RefreshCamera</td><td>MethodDeclaration</td><td>L100–106</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera()</td></tr>
+<tr><td>CloseButton_Click</td><td>MethodDeclaration</td><td>L108–108</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CloseButton_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>Set</td><td>MethodDeclaration</td><td>L110–115</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;T&gt;(ref T, T, string?)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L14">FieldDeclaration <code>_provider</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L14-L14">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:14–14</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.ISampleInspectionPreviewProvider Drilling.UI.Popup.CManualInspectionReviewViewerWindow._provider</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.ISampleInspectionPreviewProvider</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L15">FieldDeclaration <code>_cameraTimer</code> · L15–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L15-L18">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:15–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>DispatcherTimer Drilling.UI.Popup.CManualInspectionReviewViewerWindow._cameraTimer</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>DispatcherTimer</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>15</td><td>new</td><td>unresolved</td><td>None</td></tr>
+<tr><td>17</td><td>TimeSpan.FromMilliseconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromMilliseconds(long)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(200) }</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _cameraTimer = new(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(200) }</td></tr>
+<tr><td>17</td><td>assignment</td><td>값을 대상에 대입합니다: Interval = TimeSpan.FromMilliseconds(200)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(200)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">FieldDeclaration <code>_request</code> · L19–19</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L19-L19">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:19–19</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest Drilling.UI.Popup.CManualInspectionReviewViewerWindow._request</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L20">FieldDeclaration <code>_lastMotion</code> · L20–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L20-L20">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:20–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._lastMotion</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.CSampleResultMotionProgress?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">FieldDeclaration <code>_selectedCellNo</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L21-L21">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>int Drilling.UI.Popup.CManualInspectionReviewViewerWindow._selectedCellNo</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>int</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">FieldDeclaration <code>_glassImage</code> · L22–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L22-L22">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:22–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._glassImage</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L23">FieldDeclaration <code>_overlayImage</code> · L23–23</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L23-L23">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:23–23</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._overlayImage</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">FieldDeclaration <code>_cellLabels</code> · L24–24</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L24-L24">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:24–24</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow._cellLabels</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>24</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _cellLabels = []</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L25">FieldDeclaration <code>_shotRows</code> · L25–25</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L25-L25">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:25–25</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow._shotRows</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _shotRows = []</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L26">FieldDeclaration <code>_summary</code> · L26–26</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L26-L26">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:26–26</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow._summary</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _summary = &quot;&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L27">FieldDeclaration <code>_shotViewTitle</code> · L27–27</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L27-L27">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:27–27</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow._shotViewTitle</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>27</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: _shotViewTitle = &quot;SHOT VIEW&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L28">FieldDeclaration <code>_hasShotRows</code> · L28–28</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L28-L28">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:28–28</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow._hasShotRows</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L30">ConstructorDeclaration <code>.ctor</code> · L30–53</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L30-L53">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:30–53</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CManualInspectionReviewViewerWindow(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleInspectionPreviewRequest, int)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>provider</td><td>Drilling.UI.Views.ISampleInspectionPreviewProvider</td><td>None</td><td>False /</td></tr>
+<tr><td>request</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest</td><td>None</td><td>False /</td></tr>
+<tr><td>selectedCellNo</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1084-L1087">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1084–1087</a></td><td>new CManualInspectionReviewViewerWindow</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>35</td><td>new ArgumentNullException</td><td>resolved</td><td>System.ArgumentNullException.ArgumentNullException(string?)</td></tr>
+<tr><td>35</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>36</td><td>new ArgumentNullException</td><td>resolved</td><td>System.ArgumentNullException.ArgumentNullException(string?)</td></tr>
+<tr><td>36</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>38</td><td>InitializeComponent</td><td>unresolved</td><td>None</td></tr>
+<tr><td>42</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>43</td><td>RefreshSnapshot</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:73</td></tr>
+<tr><td>44</td><td>RefreshCamera</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera() · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:100</td></tr>
+<tr><td>48</td><td>RefreshSnapshot</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:73</td></tr>
+<tr><td>49</td><td>RefreshCamera</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera() · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:100</td></tr>
+<tr><td>50</td><td>_cameraTimer.Start</td><td>unresolved</td><td>None</td></tr>
+<tr><td>52</td><td>_cameraTimer.Stop</td><td>unresolved</td><td>None</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>35</td><td>assignment</td><td>값을 대상에 대입합니다: _provider = provider ?? throw new ArgumentNullException(nameof(provider))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentNullException(nameof(provider))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(provider)</td></tr>
+<tr><td>35</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentNullException(nameof(provider))</td></tr>
+<tr><td>36</td><td>assignment</td><td>값을 대상에 대입합니다: _request = request ?? throw new ArgumentNullException(nameof(request))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentNullException(nameof(request))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request)</td></tr>
+<tr><td>36</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentNullException(nameof(request))</td></tr>
+<tr><td>37</td><td>assignment</td><td>값을 대상에 대입합니다: _selectedCellNo = selectedCellNo</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()</td></tr>
+<tr><td>39</td><td>assignment</td><td>값을 대상에 대입합니다: DataContext = this</td></tr>
+<tr><td>40</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: _cameraTimer.Tick += (_, _) =&gt; { if (_request.Mode == &quot;RESULT EDIT&quot; &amp;&amp; !ReferenceEquals(_lastMotion, _provider.SampleResultMotion)) RefreshSnapshot(followActiveShot: true); RefreshCamera(); }</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_lastMotion, _provider.SampleResultMotion)</td></tr>
+<tr><td>42</td><td>if</td><td>조건에 따라 분기합니다: if (_request.Mode == &quot;RESULT EDIT&quot; &amp;&amp; !ReferenceEquals(_lastMotion, _provider.SampleResultMotion))</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot(followActiveShot: true)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()</td></tr>
+<tr><td>46</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) =&gt; { RefreshSnapshot(followActiveShot: true); RefreshCamera(); _cameraTimer.Start(); }</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot(followActiveShot: true)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()</td></tr>
+<tr><td>50</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _cameraTimer.Start()</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _cameraTimer.Stop()</td></tr>
+<tr><td>52</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: Closed += (_, _) =&gt; _cameraTimer.Stop()</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;.ctor&quot;]
+ N0[&quot;L42 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L55">EventFieldDeclaration <code>PropertyChanged</code> · L55–55</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L55-L55">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:55–55</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.PropertyChanged</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, event</td></tr>
+<tr><td>반환/값 타입</td><td>System.ComponentModel.PropertyChangedEventHandler?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L56">PropertyDeclaration <code>ReviewViewerCamera</code> · L56–56</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L56-L56">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:56–56</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>object Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ReviewViewerCamera</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>object</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L57">PropertyDeclaration <code>GlassImage</code> · L57–57</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L57-L57">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:57–57</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassImage</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L57">GetAccessorDeclaration <code>get_GlassImage</code> · L57–57</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L57-L57">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:57–57</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassImage.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L57">SetAccessorDeclaration <code>set_GlassImage</code> · L57–57</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L57-L57">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:57–57</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassImage.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>ImageSource?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>57</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;ImageSource?&gt;(ref ImageSource?, ImageSource?, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _glassImage, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L58">PropertyDeclaration <code>OverlayImage</code> · L58–58</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L58-L58">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:58–58</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.OverlayImage</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L58">GetAccessorDeclaration <code>get_OverlayImage</code> · L58–58</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L58-L58">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:58–58</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.OverlayImage.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L58">SetAccessorDeclaration <code>set_OverlayImage</code> · L58–58</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L58-L58">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:58–58</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.OverlayImage.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>ImageSource?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>58</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;ImageSource?&gt;(ref ImageSource?, ImageSource?, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _overlayImage, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L59">PropertyDeclaration <code>CellLabels</code> · L59–59</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L59-L59">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:59–59</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellLabels</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L59">GetAccessorDeclaration <code>get_CellLabels</code> · L59–59</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L59-L59">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:59–59</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellLabels.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L59">SetAccessorDeclaration <code>set_CellLabels</code> · L59–59</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L59-L59">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:59–59</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellLabels.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>59</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;&gt;(ref System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;, System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleCellPreviewLabel&gt;, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _cellLabels, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L60">PropertyDeclaration <code>ShotRows</code> · L60–60</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L60-L60">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:60–60</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotRows</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L60">GetAccessorDeclaration <code>get_ShotRows</code> · L60–60</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L60-L60">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:60–60</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotRows.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L60">SetAccessorDeclaration <code>set_ShotRows</code> · L60–60</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L60-L60">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:60–60</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotRows.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>60</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;&gt;(ref System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;, System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt;, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _shotRows, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L61">PropertyDeclaration <code>Summary</code> · L61–61</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L61-L61">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:61–61</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Summary</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L61">GetAccessorDeclaration <code>get_Summary</code> · L61–61</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L61-L61">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:61–61</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Summary.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L61">SetAccessorDeclaration <code>set_Summary</code> · L61–61</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L61-L61">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:61–61</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Summary.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>61</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;string&gt;(ref string, string, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _summary, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L62">PropertyDeclaration <code>ShotViewTitle</code> · L62–62</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L62-L62">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:62–62</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotViewTitle</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L62">GetAccessorDeclaration <code>get_ShotViewTitle</code> · L62–62</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L62-L62">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:62–62</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotViewTitle.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L62">SetAccessorDeclaration <code>set_ShotViewTitle</code> · L62–62</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L62-L62">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:62–62</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ShotViewTitle.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>62</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;string&gt;(ref string, string, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _shotViewTitle, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L63">PropertyDeclaration <code>HasShotRows</code> · L63–63</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L63-L63">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:63–63</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow.HasShotRows</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L63">GetAccessorDeclaration <code>get_HasShotRows</code> · L63–63</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L63-L63">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:63–63</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow.HasShotRows.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L63">SetAccessorDeclaration <code>set_HasShotRows</code> · L63–63</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L63-L63">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:63–63</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.HasShotRows.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>63</td><td>Set</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;bool&gt;(ref bool, bool, string?) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _hasShotRows, value)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L65">MethodDeclaration <code>UpdateRequest</code> · L65–71</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L65-L71">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:65–71</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.UpdateRequest(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>request</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest</td><td>None</td><td>False /</td></tr>
+<tr><td>selectedCellNo</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1077-L1077">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1077–1077</a></td><td>_reviewViewerWindow.UpdateRequest</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1115-L1115">Drilling.UI/Views/CManualInspectionSampleView.xaml.cs:1115–1115</a></td><td>viewer.UpdateRequest</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>67</td><td>new ArgumentNullException</td><td>resolved</td><td>System.ArgumentNullException.ArgumentNullException(string?)</td></tr>
+<tr><td>67</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>69</td><td>RefreshSnapshot</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:73</td></tr>
+<tr><td>70</td><td>RefreshCamera</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera() · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:100</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>67</td><td>assignment</td><td>값을 대상에 대입합니다: _request = request ?? throw new ArgumentNullException(nameof(request))</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentNullException(nameof(request))</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request)</td></tr>
+<tr><td>67</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentNullException(nameof(request))</td></tr>
+<tr><td>68</td><td>assignment</td><td>값을 대상에 대입합니다: _selectedCellNo = selectedCellNo</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot(followActiveShot: true)</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L73">MethodDeclaration <code>RefreshSnapshot</code> · L73–88</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L73-L88">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:73–88</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>followActiveShot</td><td>bool</td><td>None</td><td>True / false</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L43-L43">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:43–43</a></td><td>RefreshSnapshot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L48-L48">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:48–48</a></td><td>RefreshSnapshot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L69-L69">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:69–69</a></td><td>RefreshSnapshot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L94-L94">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:94–94</a></td><td>RefreshSnapshot</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>79</td><td>_provider.BuildSampleReviewViewer</td><td>resolved · 동적 구현 선택 가능</td><td>Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:102</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>75</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: _request.Mode == &quot;RESULT EDIT&quot; ? _provider.SampleResultMotion : null</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var motion = _request.Mode == &quot;RESULT EDIT&quot; ? _provider.SampleResultMotion : null;</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: motion = _request.Mode == &quot;RESULT EDIT&quot; ? _provider.SampleResultMotion : null</td></tr>
+<tr><td>76</td><td>if</td><td>조건에 따라 분기합니다: if (followActiveShot &amp;&amp; motion?.ActiveShot is { } shot &amp;&amp; shot != _lastMotion?.ActiveShot)</td></tr>
+<tr><td>77</td><td>assignment</td><td>값을 대상에 대입합니다: _selectedCellNo = shot.CellNo</td></tr>
+<tr><td>78</td><td>assignment</td><td>값을 대상에 대입합니다: _lastMotion = motion</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _provider.BuildSampleReviewViewer(_request, _selectedCellNo)</td></tr>
+<tr><td>79</td><td>local-declaration</td><td>지역 변수를 선언합니다: var snapshot = _provider.BuildSampleReviewViewer(_request, _selectedCellNo);</td></tr>
+<tr><td>79</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: snapshot = _provider.BuildSampleReviewViewer(_request, _selectedCellNo)</td></tr>
+<tr><td>80</td><td>assignment</td><td>값을 대상에 대입합니다: _selectedCellNo = snapshot.SelectedCellNo</td></tr>
+<tr><td>81</td><td>assignment</td><td>값을 대상에 대입합니다: GlassImage = snapshot.GlassImage</td></tr>
+<tr><td>82</td><td>assignment</td><td>값을 대상에 대입합니다: OverlayImage = snapshot.OverlayImage</td></tr>
+<tr><td>83</td><td>assignment</td><td>값을 대상에 대입합니다: CellLabels = snapshot.CellLabels</td></tr>
+<tr><td>84</td><td>assignment</td><td>값을 대상에 대입합니다: ShotRows = snapshot.ShotRows as IReadOnlyList&lt;ST_REVIEW_RUN_SHOT_MATRIX_ROW&gt; ?? []</td></tr>
+<tr><td>85</td><td>assignment</td><td>값을 대상에 대입합니다: Summary = snapshot.Summary</td></tr>
+<tr><td>86</td><td>assignment</td><td>값을 대상에 대입합니다: ShotViewTitle = snapshot.ShotViewTitle</td></tr>
+<tr><td>87</td><td>assignment</td><td>값을 대상에 대입합니다: HasShotRows = snapshot.HasShotRows</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RefreshSnapshot&quot;]
+ N0[&quot;L76 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L90">MethodDeclaration <code>CellButton_Click</code> · L90–96</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L90-L96">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:90–96</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellButton_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>sender</td><td>object</td><td>None</td><td>False /</td></tr>
+<tr><td>e</td><td>RoutedEventArgs</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>94</td><td>RefreshSnapshot</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool) · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:73</td></tr>
+<tr><td>95</td><td>RefreshCamera</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera() · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:100</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>92</td><td>if</td><td>조건에 따라 분기합니다: if (sender is not Button { Tag: int cellNo } || cellNo &lt;= 0 || cellNo == _selectedCellNo)</td></tr>
+<tr><td>92</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>93</td><td>assignment</td><td>값을 대상에 대입합니다: _selectedCellNo = cellNo</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot()</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;CellButton_Click&quot;]
+ N0[&quot;L92 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L98">MethodDeclaration <code>GlassPreviewViewport_SizeChanged</code> · L98–98</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L98-L98">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:98–98</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.GlassPreviewViewport_SizeChanged(object, SizeChangedEventArgs)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>sender</td><td>object</td><td>None</td><td>False /</td></tr>
+<tr><td>e</td><td>SizeChangedEventArgs</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>98</td><td>RefreshCamera</td><td>resolved</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera() · Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:100</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>98</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L100">MethodDeclaration <code>RefreshCamera</code> · L100–106</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L100-L106">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:100–106</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L44-L44">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:44–44</a></td><td>RefreshCamera</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L49-L49">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:49–49</a></td><td>RefreshCamera</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L70-L70">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:70–70</a></td><td>RefreshCamera</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L95-L95">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:95–95</a></td><td>RefreshCamera</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L98-L98">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:98–98</a></td><td>RefreshCamera</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>103</td><td>_provider.RefreshSampleReviewViewerCamera</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>102</td><td>if</td><td>조건에 따라 분기합니다: if (!IsLoaded)</td></tr>
+<tr><td>102</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _provider.RefreshSampleReviewViewerCamera( GlassPreviewViewport.ActualWidth, GlassPreviewViewport.ActualHeight)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RefreshCamera&quot;]
+ N0[&quot;L102 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L108">MethodDeclaration <code>CloseButton_Click</code> · L108–108</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L108-L108">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:108–108</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CloseButton_Click(object, RoutedEventArgs)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>sender</td><td>object</td><td>None</td><td>False /</td></tr>
+<tr><td>e</td><td>RoutedEventArgs</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>108</td><td>Close</td><td>unresolved</td><td>None</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Close()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L110">MethodDeclaration <code>Set</code> · L110–115</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L110-L115">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:110–115</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set&lt;T&gt;(ref T, T, string?)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:278:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>field</td><td>T</td><td>Ref</td><td>False /</td></tr>
+<tr><td>value</td><td>T</td><td>None</td><td>False /</td></tr>
+<tr><td>propertyName</td><td>string?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L57-L57">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:57–57</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L58-L58">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:58–58</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L59-L59">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:59–59</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L60-L60">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:60–60</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L61-L61">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:61–61</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L62-L62">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:62–62</a></td><td>Set</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs#L63-L63">Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs:63–63</a></td><td>Set</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>112</td><td>EqualityComparer&lt;T&gt;.Default.Equals</td><td>resolved</td><td>bool System.Collections.Generic.EqualityComparer&lt;T&gt;.Equals(T?, T?)</td></tr>
+<tr><td>114</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.ComponentModel.PropertyChangedEventHandler.Invoke(object?, System.ComponentModel.PropertyChangedEventArgs)</td></tr>
+<tr><td>114</td><td>new PropertyChangedEventArgs</td><td>resolved</td><td>System.ComponentModel.PropertyChangedEventArgs.PropertyChangedEventArgs(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EqualityComparer&lt;T&gt;.Default.Equals(field, value)</td></tr>
+<tr><td>112</td><td>if</td><td>조건에 따라 분기합니다: if (EqualityComparer&lt;T&gt;.Default.Equals(field, value))</td></tr>
+<tr><td>112</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>113</td><td>assignment</td><td>값을 대상에 대입합니다: field = value</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, new PropertyChangedEventArgs(propertyName))</td></tr>
+<tr><td>114</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new PropertyChangedEventArgs(propertyName)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Set&quot;]
+ N0[&quot;L112 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

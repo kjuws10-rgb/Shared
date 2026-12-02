@@ -1,0 +1,329 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs">Git 원본</a></p><h1>tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>e4c462555620f38aee98b06eb3c7408c92397f27a4df6d2f8799c3f046ba8466</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>5,961 bytes / 53 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/29cbbcb0a77e59174ab4.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>7–53</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunInitMeasureMonitorChecks</td><td>MethodDeclaration</td><td>L9–52</td><td>System.Threading.Tasks.Task Program.RunInitMeasureMonitorChecks()</td></tr>
+<tr><td>Matrix</td><td>LocalFunctionStatement</td><td>L21–22</td><td>string Matrix(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT)</td></tr>
+<tr><td>Send</td><td>LocalFunctionStatement</td><td>L34–34</td><td>System.Threading.Tasks.Task Send(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, System.Collections.Generic.IReadOnlyList&lt;string&gt;?)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L9">MethodDeclaration <code>RunInitMeasureMonitorChecks</code> · L9–52</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L9-L52">tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:9–52</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.RunInitMeasureMonitorChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:150:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>14</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>14</td><td>MonitorSta</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>18</td><td>new Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>18</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;.Dictionary()</td></tr>
+<tr><td>19</td><td>new</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt;.Dictionary()</td></tr>
+<tr><td>19</td><td>scale.ToString</td><td>resolved</td><td>string int.ToString(System.IFormatProvider?)</td></tr>
+<tr><td>20</td><td>f.Backend.LoadAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>20</td><td>first.Points.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>20</td><td>first.Points.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>23</td><td>f.Offsets.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>23</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>23</td><td>Matrix</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>23</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>23</td><td>Matrix</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>24</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>24</td><td>old.Rows.Single</td><td>unresolved</td><td>None</td></tr>
+<tr><td>25</td><td>new CsvWriterSeam</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>new ReplacementCsvSeam</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>new CManualInspectionController</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CManualInspectionController.CManualInspectionController(Drilling.UI.Menu.Menus.IManualInspectionBackend, System.Action&lt;string&gt;?, System.TimeProvider?, System.Func&lt;Drilling.Common.Review.ST_REVIEW_RESULT_LEVEL_SETTINGS&gt;?) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:96</td></tr>
+<tr><td>26</td><td>c.EnsureLoaded</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.EnsureLoaded(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:107</td></tr>
+<tr><td>27</td><td>ShotDetailMonitor</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>27</td><td>f.Recipe.Parameters.ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_RECIPE_PARAMETER&gt;.ToDictionary&lt;Drilling.Common.Managers.ST_RECIPE_PARAMETER, string, string&gt;(System.Func&lt;Drilling.Common.Managers.ST_RECIPE_PARAMETER, string&gt;, System.Func&lt;Drilling.Common.Managers.ST_RECIPE_PARAMETER, string&gt;, System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>29</td><td>CShotCoordinatePlanBuilder.BuildDesignShots(parameters).Single</td><td>resolved</td><td>Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT&gt;.Single&lt;Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT&gt;(System.Func&lt;Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT, bool&gt;)</td></tr>
+<tr><td>29</td><td>CShotCoordinatePlanBuilder.BuildDesignShots</td><td>resolved</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT&gt; Drilling.Common.Recipe.CShotCoordinatePlanBuilder.BuildDesignShots(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:215</td></tr>
+<tr><td>30</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>BuildMonitorConsistencyData</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>NearReview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>initial.CalculationRows.Single</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;.Single&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool&gt;)</td></tr>
+<tr><td>32</td><td>GetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>SetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>33</td><td>BuildMonitorConsistencyData</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>Send</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>initialized.Rows.Where(row=&gt;row.CellId==1).All</td><td>unresolved</td><td>None</td></tr>
+<tr><td>36</td><td>initialized.Rows.Where</td><td>unresolved</td><td>None</td></tr>
+<tr><td>37</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>37</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>37</td><td>monitor.CoordinateCalculationRows.Single</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;.Single&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool&gt;)</td></tr>
+<tr><td>38</td><td>monitor.CoordinateReviewSavedInfoToolTip.Contains</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>38</td><td>Equals</td><td>resolved</td><td>bool object.Equals(object?, object?)</td></tr>
+<tr><td>38</td><td>GetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>Send</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>39</td><td>c.Snapshot.Points.Single</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Single&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, bool&gt;)</td></tr>
+<tr><td>40</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>monitor.CoordinateCalculationRows.Single</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;.Single&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool&gt;)</td></tr>
+<tr><td>42</td><td>Send</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>42</td><td>f.Offsets.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>42</td><td>final.Rows.Single</td><td>unresolved</td><td>None</td></tr>
+<tr><td>42</td><td>Matrix</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>c.Snapshot.Points.Single</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Single&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, bool&gt;)</td></tr>
+<tr><td>43</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>44</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>new CManualInspectionUiOffset</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiOffset.CManualInspectionUiOffset(double, double) · Drilling.UI/Views/CManualInspectionUiContract.cs:28</td></tr>
+<tr><td>46</td><td>monitor.RefreshLiveData</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898</td></tr>
+<tr><td>46</td><td>monitor.CoordinateCalculationRows.Single</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;.Single&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW&gt;(System.Func&lt;Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool&gt;)</td></tr>
+<tr><td>46</td><td>NearReview</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>review.Description.Contains</td><td>resolved</td><td>bool string.Contains(string)</td></tr>
+<tr><td>47</td><td>monitor.CoordinateReviewSavedInfoToolTip.Contains</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>monitor.CoordinateReviewSavedInfoToolTip.Contains</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>48</td><td>Equals</td><td>resolved</td><td>bool object.Equals(object?, object?)</td></tr>
+<tr><td>48</td><td>GetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>48</td><td>GetDisplay</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>49</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>final.Rows.Single</td><td>unresolved</td><td>None</td></tr>
+<tr><td>49</td><td>System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;byte&gt;.SequenceEqual&lt;byte&gt;(System.ReadOnlySpan&lt;byte&gt;)</td></tr>
+<tr><td>49</td><td>System.IO.File.ReadAllBytes</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>14</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;manual_init_fresh_fractional_measure_bulk_refreshes_existing_monitor_same_shot_and_csv_sha&quot;,()=&gt;MonitorSta(async()=&gt; { foreach(var scale in new[]{100,50}) { var f=new Fixture(recipeOverrides:new(){[&quot;MAX_CELL_NUMBER&quot;]=</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;manual_init_fresh_fractional_measure_bulk_refreshes_existing_monitor_same_shot_and_csv_sha&quot;,()=&gt;MonitorSta(async()=&gt; { foreach(var scale in new[]{100,50}) { var f=new Fixture(recipeOverrides:new(){[&quot;MAX_CELL_NUMBE…</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: MonitorSta(async()=&gt; { foreach(var scale in new[]{100,50}) { var f=new Fixture(recipeOverrides:new(){[&quot;MAX_CELL_NUMBER&quot;]=&quot;2&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_X&quot;]=&quot;15&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_Y&quot;]=&quot;1&quot;}, settingOverrides:new()…</td></tr>
+<tr><td>16</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var scale in new[]{100,50})</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;MAX_CELL_NUMBER&quot;]=&quot;2&quot;</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;CELL2_ALIGN_TO_1ST_PIXEL_X&quot;]=&quot;15&quot;</td></tr>
+<tr><td>18</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;CELL2_ALIGN_TO_1ST_PIXEL_Y&quot;]=&quot;1&quot;</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[&quot;MAX_CELL_NUMBER&quot;]=&quot;2&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_X&quot;]=&quot;15&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_Y&quot;]=&quot;1&quot;}</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Fixture(recipeOverrides:new(){[&quot;MAX_CELL_NUMBER&quot;]=&quot;2&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_X&quot;]=&quot;15&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_Y&quot;]=&quot;1&quot;}, settingOverrides:new(){[&quot;REVIEW_OFFSET_SCALE&quot;]=scale.ToString(CultureInfo.InvariantCultur…</td></tr>
+<tr><td>18</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f=new Fixture(recipeOverrides:new(){[&quot;MAX_CELL_NUMBER&quot;]=&quot;2&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_X&quot;]=&quot;15&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_Y&quot;]=&quot;1&quot;}, settingOverrides:new(){[&quot;REVIEW_OFFSET_SCALE&quot;]=scale.ToString(CultureInfo.InvariantCulture)})</td></tr>
+<tr><td>18</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f=new Fixture(recipeOverrides:new(){[&quot;MAX_CELL_NUMBER&quot;]=&quot;2&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_X&quot;]=&quot;15&quot;,[&quot;CELL2_ALIGN_TO_1ST_PIXEL_Y&quot;]=&quot;1&quot;}, settingOverrides:new(){[&quot;REVIEW_OFFSET_SCALE&quot;]=scale.ToString(CultureInfo.InvariantCulture)})</td></tr>
+<tr><td>19</td><td>assignment</td><td>값을 대상에 대입합니다: [&quot;REVIEW_OFFSET_SCALE&quot;]=scale.ToString(CultureInfo.InvariantCulture)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[&quot;REVIEW_OFFSET_SCALE&quot;]=scale.ToString(CultureInfo.InvariantCulture)}</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: scale.ToString(CultureInfo.InvariantCulture)</td></tr>
+<tr><td>20</td><td>await</td><td>비동기 완료를 기다립니다: await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: first.Points.First(p=&gt;p.CellNo==1&amp;&amp;!p.Masked)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: first.Points.First(p=&gt;p.CellNo==2&amp;&amp;!p.Masked)</td></tr>
+<tr><td>20</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first=await f.Backend.LoadAsync(null,default);</td></tr>
+<tr><td>20</td><td>local-declaration</td><td>지역 변수를 선언합니다: var p=first.Points.First(p=&gt;p.CellNo==1&amp;&amp;!p.Masked);</td></tr>
+<tr><td>20</td><td>local-declaration</td><td>지역 변수를 선언합니다: var other=first.Points.First(p=&gt;p.CellNo==2&amp;&amp;!p.Masked);</td></tr>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first=await f.Backend.LoadAsync(null,default)</td></tr>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: p=first.Points.First(p=&gt;p.CellNo==1&amp;&amp;!p.Masked)</td></tr>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: other=first.Points.First(p=&gt;p.CellNo==2&amp;&amp;!p.Masked)</td></tr>
+<tr><td>23</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>23</td><td>assignment</td><td>값을 대상에 대입합니다: IsDesignCoordinate=true</td></tr>
+<tr><td>23</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,Matrix(p),.088001,-.055999){IsDesignCoordinate=true},new(2,Matrix(other),.037123,-.008456){IsDesignCoordinate=true}])</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.SaveNew(&quot;QA&quot;,[new(1,Matrix(p),.088001,-.055999){IsDesignCoordinate=true},new(2,Matrix(other),.037123,-.008456){IsDesignCoordinate=true}])</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(1,Matrix(p),.088001,-.055999){IsDesignCoordinate=true}</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(p)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(2,Matrix(other),.037123,-.008456){IsDesignCoordinate=true}</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(other)</td></tr>
+<tr><td>23</td><td>local-declaration</td><td>지역 변수를 선언합니다: var old=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,Matrix(p),.088001,-.055999){IsDesignCoordinate=true},new(2,Matrix(other),.037123,-.008456){IsDesignCoordinate=true}]);</td></tr>
+<tr><td>23</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: old=await f.Offsets.SaveNew(&quot;QA&quot;,[new(1,Matrix(p),.088001,-.055999){IsDesignCoordinate=true},new(2,Matrix(other),.037123,-.008456){IsDesignCoordinate=true}])</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: old.Rows.Single(row=&gt;row.CellId==2)</td></tr>
+<tr><td>24</td><td>local-declaration</td><td>지역 변수를 선언합니다: var oldBytes=System.IO.File.ReadAllBytes(old.FilePath);</td></tr>
+<tr><td>24</td><td>local-declaration</td><td>지역 변수를 선언합니다: var outside=old.Rows.Single(row=&gt;row.CellId==2);</td></tr>
+<tr><td>24</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: oldBytes=System.IO.File.ReadAllBytes(old.FilePath)</td></tr>
+<tr><td>24</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: outside=old.Rows.Single(row=&gt;row.CellId==2)</td></tr>
+<tr><td>25</td><td>assignment</td><td>값을 대상에 대입합니다: backend.Responses[p.Key]=(&quot;OK&quot;,1.234,-2.346)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CsvWriterSeam(f)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ReplacementCsvSeam(f,writer)</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var writer=new CsvWriterSeam(f);</td></tr>
+<tr><td>25</td><td>local-declaration</td><td>지역 변수를 선언합니다: var backend=new ReplacementCsvSeam(f,writer);</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: writer=new CsvWriterSeam(f)</td></tr>
+<tr><td>25</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: backend=new ReplacementCsvSeam(f,writer)</td></tr>
+<tr><td>26</td><td>await</td><td>비동기 완료를 기다립니다: await c.EnsureLoaded()</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(backend)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.EnsureLoaded()</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var c=new CManualInspectionController(backend);</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: c=new CManualInspectionController(backend)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ShotDetailMonitor(f)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Recipe.Parameters.ToDictionary(row=&gt;row.Key,row=&gt;row.Value,StringComparer.OrdinalIgnoreCase)</td></tr>
+<tr><td>27</td><td>local-declaration</td><td>지역 변수를 선언합니다: var monitor=ShotDetailMonitor(f);</td></tr>
+<tr><td>27</td><td>local-declaration</td><td>지역 변수를 선언합니다: var parameters=f.Recipe.Parameters.ToDictionary(row=&gt;row.Key,row=&gt;row.Value,StringComparer.OrdinalIgnoreCase);</td></tr>
+<tr><td>27</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: monitor=ShotDetailMonitor(f)</td></tr>
+<tr><td>27</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parameters=f.Recipe.Parameters.ToDictionary(row=&gt;row.Key,row=&gt;row.Value,StringComparer.OrdinalIgnoreCase)</td></tr>
+<tr><td>28</td><td>assignment</td><td>값을 대상에 대입합니다: parameters[setting.Key]=setting.Value</td></tr>
+<tr><td>28</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var setting in f.SettingRows)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.BuildDesignShots(parameters).Single(shot=&gt;shot.CellNo==1&amp;&amp;shot.CellShotNo==p.ShotNo)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.BuildDesignShots(parameters)</td></tr>
+<tr><td>29</td><td>local-declaration</td><td>지역 변수를 선언합니다: var shot=CShotCoordinatePlanBuilder.BuildDesignShots(parameters).Single(shot=&gt;shot.CellNo==1&amp;&amp;shot.CellShotNo==p.ShotNo);</td></tr>
+<tr><td>29</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: shot=CShotCoordinatePlanBuilder.BuildDesignShots(parameters).Single(shot=&gt;shot.CellNo==1&amp;&amp;shot.CellShotNo==p.ShotNo)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;,shot.ShotKey)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,&quot;_coordinateSelectedCellNo&quot;,1)</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,&quot;_coordinateBasis&quot;,&quot;DESIGN&quot;)</td></tr>
+<tr><td>31</td><td>await</td><td>비동기 완료를 기다립니다: await BuildMonitorConsistencyData(monitor)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: BuildMonitorConsistencyData(monitor)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(initial.CalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;),.088001*scale/100,-.055999*scale/100)</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: initial.CalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;)</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var initial=await BuildMonitorConsistencyData(monitor);</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: initial=await BuildMonitorConsistencyData(monitor)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;)</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var chosen=GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;);</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var refreshes=0;</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: chosen=GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;)</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: refreshes=0</td></tr>
+<tr><td>33</td><td>await</td><td>비동기 완료를 기다립니다: await BuildMonitorConsistencyData(monitor)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SetDisplay(monitor,&quot;_refreshCurrentScreen&quot;,(Func&lt;Task&gt;)(async()=&gt;{refreshes++;await BuildMonitorConsistencyData(monitor);}))</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: BuildMonitorConsistencyData(monitor)</td></tr>
+<tr><td>35</td><td>await</td><td>비동기 완료를 기다립니다: await Send(EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets)</td></tr>
+<tr><td>35</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Send(EN_MANUAL_INSPECTION_UI_ACTION.InitializeOffsets)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>35</td><td>local-declaration</td><td>지역 변수를 선언합니다: var initialized=await f.Offsets.LoadLatest(&quot;QA&quot;);</td></tr>
+<tr><td>35</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: initialized=await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(writer.SuccessfulSaves==1&amp;&amp;initialized.FilePath!=old.FilePath&amp;&amp;initialized.Rows.Where(row=&gt;row.CellId==1).All(row=&gt;row.IsMeasurementOffsetInitialized&amp;&amp;row.ReviewOffsetX==0&amp;&amp;row.ReviewOffsetY==0))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: initialized.Rows.Where(row=&gt;row.CellId==1).All(row=&gt;row.IsMeasurementOffsetInitialized&amp;&amp;row.ReviewOffsetX==0&amp;&amp;row.ReviewOffsetY==0)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: initialized.Rows.Where(row=&gt;row.CellId==1)</td></tr>
+<tr><td>37</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(refreshes==1&amp;&amp;monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;).X==&quot;—&quot; &amp;&amp;monitor.CoordinateReviewSavedInfoToolTip.Contains(initialized.ContentSha256)&amp;&amp;Equals(chosen,GetDisplay(monitor,&quot;_coordinateSele…</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateReviewSavedInfoToolTip.Contains(initialized.ContentSha256)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(chosen,GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;))</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;)</td></tr>
+<tr><td>39</td><td>await</td><td>비동기 완료를 기다립니다: await Send(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[p.Key])</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Send(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[p.Key])</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(point=&gt;point.Key==p.Key)</td></tr>
+<tr><td>39</td><td>local-declaration</td><td>지역 변수를 선언합니다: var measured=c.Snapshot.Points.Single(point=&gt;point.Key==p.Key);</td></tr>
+<tr><td>39</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: measured=c.Snapshot.Points.Single(point=&gt;point.Key==p.Key)</td></tr>
+<tr><td>40</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(measured.BaseXUm==0&amp;&amp;measured.BaseYUm==0&amp;&amp;measured.MeasurementXUm==1.234&amp;&amp;measured.MeasurementYUm==-2.346&amp;&amp;measured.OriginalXUm==1.234&amp;&amp;!measured.IsMeasurementOffsetInitialized&amp;&amp;writer.SuccessfulSaves==1)</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Offsets.LoadLatest(&quot;QA&quot;)).FilePath==initialized.FilePath&amp;&amp;monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;).X==&quot;—&quot;)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;)</td></tr>
+<tr><td>42</td><td>await</td><td>비동기 완료를 기다립니다: await Send(EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)</td></tr>
+<tr><td>42</td><td>await</td><td>비동기 완료를 기다립니다: await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Send(EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Rows.Single(row=&gt;row.CellId==1&amp;&amp;row.ShotId==Matrix(p))</td></tr>
+<tr><td>42</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Matrix(p)</td></tr>
+<tr><td>42</td><td>local-declaration</td><td>지역 변수를 선언합니다: var final=await f.Offsets.LoadLatest(&quot;QA&quot;);</td></tr>
+<tr><td>42</td><td>local-declaration</td><td>지역 변수를 선언합니다: var stored=final.Rows.Single(row=&gt;row.CellId==1&amp;&amp;row.ShotId==Matrix(p));</td></tr>
+<tr><td>42</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: final=await f.Offsets.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>42</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: stored=final.Rows.Single(row=&gt;row.CellId==1&amp;&amp;row.ShotId==Matrix(p))</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(point=&gt;point.Key==p.Key)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(writer.SuccessfulSaves==2&amp;&amp;final.FilePath!=initialized.FilePath&amp;&amp;stored.IsDesignCoordinate&amp;&amp;!stored.IsMeasurementOffsetInitialized)</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var after=c.Snapshot.Points.Single(point=&gt;point.Key==p.Key);</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: after=c.Snapshot.Points.Single(point=&gt;point.Key==p.Key)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(stored.ReviewOffsetX==.001234&amp;&amp;stored.ReviewOffsetY==-.002346&amp;&amp;after.BaseXUm==1.234&amp;&amp;after.BaseYUm==-2.346&amp;&amp;after.MeasurementXUm==1.234&amp;&amp;after.OriginalXUm==1.234)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.LastSaveVerificationCode==&quot;VERIFIED&quot;&amp;&amp;c.Snapshot.FinalOffsetContentSha256==final.ContentSha256&amp;&amp;c.Snapshot.FinalOffsetPoints[p.Key]==new CManualInspectionUiOffset(1.234,-2.346))</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionUiOffset(1.234,-2.346)</td></tr>
+<tr><td>46</td><td>await</td><td>비동기 완료를 기다립니다: await monitor.RefreshLiveData()</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.RefreshLiveData()</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NearReview(review,.001234*scale/100,-.002346*scale/100)</td></tr>
+<tr><td>46</td><td>local-declaration</td><td>지역 변수를 선언합니다: var review=monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;);</td></tr>
+<tr><td>46</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: review=monitor.CoordinateCalculationRows.Single(row=&gt;row.Key==&quot;REVIEW&quot;)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: review.Description.Contains(scale+&quot;%&quot;)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateReviewSavedInfoToolTip.Contains(final.ContentSha256)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(refreshes==2&amp;&amp;review.Unit==&quot;mm&quot;&amp;&amp;review.Description.Contains(scale+&quot;%&quot;)&amp;&amp;monitor.CoordinateReviewSavedInfoToolTip.Contains(final.ContentSha256) &amp;&amp;monitor.CoordinateReviewSavedInfoToolTip.Contains(final.FilePath)&amp;&amp;Eq…</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: monitor.CoordinateReviewSavedInfoToolTip.Contains(final.FilePath)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(chosen,GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;))</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,&quot;_coordinateSelectedShotKey&quot;)</td></tr>
+<tr><td>48</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetDisplay(monitor,&quot;_coordinateSelectedCellNo&quot;)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(final.Rows.Single(row=&gt;row.CellId==2)==outside&amp;&amp;System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes)&amp;&amp;writer.DeviceCalls==0)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: final.Rows.Single(row=&gt;row.CellId==2)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath).SequenceEqual(oldBytes)</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.ReadAllBytes(old.FilePath)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunInitMeasureMonitorChecks&quot;]
+ N0[&quot;L16 foreach&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L28 foreach&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">LocalFunctionStatement <code>Matrix</code> · L21–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L21-L22">tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:21–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Matrix(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:150:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>point</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>22</td><td>f.Review.CreateAllPlan(f.Recipe,point.BeamNo).Points.Single</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.Single&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool&gt;)</td></tr>
+<tr><td>22</td><td>f.Review.CreateAllPlan</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>CReviewShotNameFormatter.ToMatrixName</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,point.BeamNo).Points.Single(q=&gt;q.CellNo==point.CellNo&amp;&amp;q.ShotNo==point.ShotNo)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Review.CreateAllPlan(f.Recipe,point.BeamNo)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(point.ShotNo,q.PixelCountX)</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var q=f.Review.CreateAllPlan(f.Recipe,point.BeamNo).Points.Single(q=&gt;q.CellNo==point.CellNo&amp;&amp;q.ShotNo==point.ShotNo);</td></tr>
+<tr><td>22</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return CReviewShotNameFormatter.ToMatrixName(point.ShotNo,q.PixelCountX);</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: q=f.Review.CreateAllPlan(f.Recipe,point.BeamNo).Points.Single(q=&gt;q.CellNo==point.CellNo&amp;&amp;q.ShotNo==point.ShotNo)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L34">LocalFunctionStatement <code>Send</code> · L34–34</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs#L34-L34">tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:34–34</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Send(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, System.Collections.Generic.IReadOnlyList&lt;string&gt;?)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs:150:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>action</td><td>Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION</td><td>None</td><td>False /</td></tr>
+<tr><td>keys</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt;?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>34</td><td>c.ExecuteAsync</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionController.cs:375</td></tr>
+<tr><td>34</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>34</td><td>assignment</td><td>값을 대상에 대입합니다: ExpectedVersion=c.Snapshot.Version</td></tr>
+<tr><td>34</td><td>assignment</td><td>값을 대상에 대입합니다: Keys=keys??[]</td></tr>
+<tr><td>34</td><td>assignment</td><td>값을 대상에 대입합니다: CurrentCellNo=1</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.ExecuteAsync(action,new(){ExpectedVersion=c.Snapshot.Version,Keys=keys??[],CurrentCellNo=1})</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){ExpectedVersion=c.Snapshot.Version,Keys=keys??[],CurrentCellNo=1}</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BackendReadHarness/InitMeasureMonitorCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

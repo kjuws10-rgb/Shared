@@ -1,0 +1,120 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/PerformanceCorrectnessCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000002 | using System.Reflection; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000003 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000004 | using Drilling.UI.Views; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000006 | internal static partial class Program ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPerformanceCorrectnessChecks()
+L000008 |     private static async Task RunPerformanceCorrectnessChecks() ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 비동기 완료를 기다립니다: await Check("performance_idle_stop_does_not_leave_stopping_stage_on_the_next_measurement",async()=> { var(f,c)=await Loaded();c.RequestStop();True(!c.IsBusy&&c.Snapshot.ProgressStage=="IDLE"); var stages=new List<string>();c.Chang / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("performance_idle_stop_does_not_leave_stopping_stage_on_the_next_measurement",async()=> { var(f,c)=await Loaded();c.RequestStop();True(!c.IsBusy&&c.Snapshot.ProgressStage=="IDLE"); var stages=new List<string>();c.C…
+L000010 |         await Check("performance_idle_stop_does_not_leave_stopping_stage_on_the_next_measurement",async()=> ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000011 |         { ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&c.Snapshot.ProgressStage=="IDLE")
+L000012 |             var(f,c)=await Loaded();c.RequestStop();True(!c.IsBusy&&c.Snapshot.ProgressStage=="IDLE"); ⟦EOL⟧
+// 해설 L13: 값을 대상에 대입합니다: f.Hold=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: stages.Add(c.Snapshot.ProgressStage) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>stages.Add(c.Snapshot.ProgressStage) / 지역 변수를 선언합니다: var stages=new List<string>(); / 변수의 초기값을 지정합니다: stages=new List<string>()
+L000013 |             var stages=new List<string>();c.Changed+=(_,_)=>stages.Add(c.Snapshot.ProgressStage);f.Hold=true; ⟦EOL⟧
+// 해설 L14: 비동기 완료를 기다립니다: await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 지역 변수를 선언합니다: var measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); / 변수의 초기값을 지정합니다: measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])
+L000014 |             var measuring=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]);await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(5)); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&stages.Contains("PREPARING")&&stages.Contains("MEASURING")&&!stages.Contains("STOPPING")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: stages.Contains("PREPARING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: stages.Contains("MEASURING") / 함수·델리게이트 또는 객체 생성자를 호출합니다: stages.Contains("STOPPING")
+L000015 |             True(c.IsBusy&&stages.Contains("PREPARING")&&stages.Contains("MEASURING")&&!stages.Contains("STOPPING")); ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 비동기 완료를 기다립니다: await measuring / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult()
+L000016 |             c.RequestStop();await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(5));f.Release.TrySetResult();await measuring; ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&c.Snapshot.ProgressStage=="IDLE"&&f.Saves==0)
+L000017 |             True(!c.IsBusy&&c.Snapshot.ProgressStage=="IDLE"&&f.Saves==0); ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPerformanceCorrectnessChecks()
+L000018 |         }); ⟦EOL⟧
+// 해설 L19: 비동기 완료를 기다립니다: await Check("performance_measure_reuses_unchanged_point_records_without_implicit_offset_save",async()=> { var(f,c)=await Loaded();var before=c.Snapshot.Points.Single(p=>p.Key=="P2");var beforeRaw=c.Snapshot.Points.Single(p=>p.Key= / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("performance_measure_reuses_unchanged_point_records_without_implicit_offset_save",async()=> { var(f,c)=await Loaded();var before=c.Snapshot.Points.Single(p=>p.Key=="P2");var beforeRaw=c.Snapshot.Points.Single(p=>p.…
+L000019 |         await Check("performance_measure_reuses_unchanged_point_records_without_implicit_offset_save",async()=> ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000020 |         { ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1") / 지역 변수를 선언합니다: var before=c.Snapshot.Points.Single(p=>p.Key=="P2"); / 지역 변수를 선언합니다: var beforeRaw=c.Snapshot.Points.Single(p=>p.Key=="P1").OriginalXUm; / 변수의 초기값을 지정합니다: before=c.Snapshot.Points.Single(p=>p.Key=="P2") / 변수의 초기값을 지정합니다: beforeRaw=c.Snapshot.Points.Single(p=>p.Key=="P1").Orig
+L000021 |             var(f,c)=await Loaded();var before=c.Snapshot.Points.Single(p=>p.Key=="P2");var beforeRaw=c.Snapshot.Points.Single(p=>p.Key=="P1").OriginalXUm; ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<IReadOnlyList<CManualInspectionUiPoint>>() / 지역 변수를 선언합니다: var progressOnlyLists=new List<IReadOnlyList<CManualInspectionUiPoint>>(); / 지역 변수를 선언합니다: var starting=c.Snapshot.Points; / 변수의 초기값을 지정합니다: progressOnlyLists=new List<IReadOnlyList<CManualInspectionUiPoint>>() / 변수의 초기값을 지정합니다: starting=c.Snapshot.Points
+L000022 |             var progressOnlyLists=new List<IReadOnlyList<CManualInspectionUiPoint>>();var starting=c.Snapshot.Points; ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: progressOnlyLists.Add(c.Snapshot.Points) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>{if(c.Snapshot.IsBusy&&c.Snapshot.MeasurementSequence==0)progressOnlyLists.Add(c.Snapshot.Points);} / 조건에 따라 분기합니다: if (c.Snapshot.IsBusy&&c.Snapshot.MeasurementSequence==0)
+L000023 |             c.Changed+=(_,_)=>{if(c.Snapshot.IsBusy&&c.Snapshot.MeasurementSequence==0)progressOnlyLists.Add(c.Snapshot.Points);}; ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: f.NewX=7 / 값을 대상에 대입합니다: f.NewY=-2 / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"])
+L000024 |             f.NewX=7;f.NewY=-2;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Measure,["P1"]); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P1") / 지역 변수를 선언합니다: var point=c.Snapshot.Points.Single(p=>p.Key=="P1"); / 변수의 초기값을 지정합니다: point=c.Snapshot.Points.Single(p=>p.Key=="P1")
+L000025 |             var point=c.Snapshot.Points.Single(p=>p.Key=="P1"); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: progressOnlyLists.All(p=>ReferenceEquals(p,starting)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(p,starting) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(before,c.Snapshot.Points.Single(p=>p.Key=="P2")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p=>p.Key=="P2") / 조건에 따라 분기합니다: if (!(progressOnlyLists.Count>0&&progressOnlyLists.All(p=>ReferenceEquals(p,starting))&&ReferenceEquals(before,c.Snapshot.Points.Single(p=>p.Key=="P2"))))
+L000026 |             if(!(progressOnlyLists.Count>0&&progressOnlyLists.All(p=>ReferenceEquals(p,starting))&&ReferenceEquals(before,c.Snapshot.Points.Single(p=>p.Key=="P2")))) ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"point publication identity: progress={progressOnlyLists.Count}, initial-list-matches={progressOnlyLists.Count(p=>ReferenceEquals(p,starting))}, unchanged-P2-record={ReferenceEquals(before,… / 함수·델리게이트 또는 객체 생성자를 호출합니다: progressOnlyLists.Count(p=>ReferenceEquals(p,starting)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(p,starting) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(before,c.Snapshot.Points.Single(p=>p.Key=="P2")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Single(p
+L000027 |                 throw new InvalidOperationException($"point publication identity: progress={progressOnlyLists.Count}, initial-list-matches={progressOnlyLists.Count(p=>ReferenceEquals(p,starting))}, unchanged-P2-record={ReferenceEquals(before,c.Snapshot.Points.Single(p=>p.Key=="P2"))}"); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(point.OriginalXUm==7&&point.OriginalYUm==-2&&point.WorkingXUm==7&&point.OriginalXUm!=beforeRaw&&point.BaseXUm==0&&f.Saves==0&&f.Executed.SequenceEqual(["P1"])&&!c.IsBusy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1"])
+L000028 |             True(point.OriginalXUm==7&&point.OriginalYUm==-2&&point.WorkingXUm==7&&point.OriginalXUm!=beforeRaw&&point.BaseXUm==0&&f.Saves==0&&f.Executed.SequenceEqual(["P1"])&&!c.IsBusy); ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPerformanceCorrectnessChecks()
+L000029 |         }); ⟦EOL⟧
+// 해설 L30: 비동기 완료를 기다립니다: await Check("performance_due_flying_checkpoint_error_preserves_received_raw_and_stops_before_next_line",async()=> { var(f,c)=await Loaded();var checkpoint=Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Sing / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("performance_due_flying_checkpoint_error_preserves_received_raw_and_stops_before_next_line",async()=> { var(f,c)=await Loaded();var checkpoint=Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").…
+L000030 |         await Check("performance_due_flying_checkpoint_error_preserves_received_raw_and_stops_before_next_line",async()=> ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000031 |         { ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,"Sessions") / 지역 변수를 선언합니다: var checkpoint=Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Single(); / 지역 변수를 선언합니다: var changed=false; / 변수의
+L000032 |             var(f,c)=await Loaded();var checkpoint=Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Single();var changed=false; ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: f.PointHook=key=> { if(changed)return;changed=true; typeof(CManualInspectionController).GetField("_lastCheckpoint",BindingFlags.Instance|BindingFlags.NonPublic)!.SetValue(c,DateTimeOffset.UtcNow.AddSeconds(-3)); File.Delete(checkp
+L000033 |             f.PointHook=key=> ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000034 |             { ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: changed=true / 조건에 따라 분기합니다: if (changed) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000035 |                 if(changed)return;changed=true; ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionController).GetField("_lastCheckpoint",BindingFlags.Instance|BindingFlags.NonPublic)!.SetValue(c,DateTimeOffset.UtcNow.AddSeconds(-3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionController).GetField("_lastCheckpoint",BindingFlags.Instance|BindingFlags.NonPublic) / 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.UtcNow.AddSeconds(-3)
+L000036 |                 typeof(CManualInspectionController).GetField("_lastCheckpoint",BindingFlags.Instance|BindingFlags.NonPublic)!.SetValue(c,DateTimeOffset.UtcNow.AddSeconds(-3)); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.Delete(checkpoint) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(checkpoint)
+L000037 |                 File.Delete(checkpoint);Directory.CreateDirectory(checkpoint); ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000038 |             }; ⟦EOL⟧
+// 해설 L39: 예외 처리 범위입니다: try
+L000039 |             try ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000040 |             { ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})
+L000041 |                 await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual(["P1","P2"])&&c.Snapshot.Points.Take(2).All(p=>p.OriginalXUm==f.NewX)&&c.Snapshot.CompletedCount==2&&c.Snapshot.RemainingCount==1&&c.Snapshot.HasIncomplete&&!c.IsBusy&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(2).All(p=>p.OriginalXUm==f.NewX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(2)
+L000042 |                 True(f.Executed.SequenceEqual(["P1","P2"])&&c.Snapshot.Points.Take(2).All(p=>p.OriginalXUm==f.NewX)&&c.Snapshot.CompletedCount==2&&c.Snapshot.RemainingCount==1&&c.Snapshot.HasIncomplete&&!c.IsBusy&&f.Saves==0); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000043 |             } ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.Exists(checkpoint) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.Delete(checkpoint) / 종료 정리 구간입니다: finally / 조건에 따라 분기합니다: if (Directory.Exists(checkpoint))
+L000044 |             finally {if(Directory.Exists(checkpoint))Directory.Delete(checkpoint);} ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: f.PointHook=null / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual(["P1","P2","P3"])&&!c.Snapshot.HasIncomplete&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2","P3"])
+L000045 |             f.PointHook=null;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]);True(f.Executed.SequenceEqual(["P1","P2","P3"])&&!c.Snapshot.HasIncomplete&&f.Saves==0); ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPerformanceCorrectnessChecks()
+L000046 |         }); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Check("performance_stop_waits_for_line_fence_cleanup_and_does_not_start_another_line",async()=> { var(f,c)=await Loaded();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var release=n / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("performance_stop_waits_for_line_fence_cleanup_and_does_not_start_another_line",async()=> { var(f,c)=await Loaded();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var relea…
+L000047 |         await Check("performance_stop_waits_for_line_fence_cleanup_and_does_not_start_another_line",async()=> ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 변수의 초기값을
+L000049 |             var(f,c)=await Loaded();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L50: 값을 대상에 대입합니다: f.AfterLineHook=async token=>{entered.TrySetResult();await release.Task;token.ThrowIfCancellationRequested();} / 비동기 완료를 기다립니다: await release.Task / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000050 |             f.AfterLineHook=async token=>{entered.TrySetResult();await release.Task;token.ThrowIfCancellationRequested();}; ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Task.WaitAsync(TimeSpan.FromSeconds(5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5) / 지역 변수를 선언합니다: var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"}); / 변수의 초기값을 지정합니다: run=Do(c,EN_MANUAL_INSPECTION_UI_A
+L000051 |             var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"});await entered.Task.WaitAsync(TimeSpan.FromSeconds(5)); ⟦EOL⟧
+// 해설 L52: 비동기 완료를 기다립니다: await Task.Yield() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&f.Executed.SequenceEqual(["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.StopAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Yield() / 지역 변수를 선언합니다: var stopping=c.StopAsync(); / 변수의 초기값을 지정합니다: stopping=c.StopAsync()
+L000052 |             True(c.IsBusy&&f.Executed.SequenceEqual(["P1","P2"]));var stopping=c.StopAsync();await Task.Yield(); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!stopping.IsCompleted&&!run.IsCompleted&&c.IsBusy&&f.Executed.SequenceEqual(["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2"])
+L000053 |             True(!stopping.IsCompleted&&!run.IsCompleted&&c.IsBusy&&f.Executed.SequenceEqual(["P1","P2"])); ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await stopping / 비동기 완료를 기다립니다: await run / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult()
+L000054 |             release.TrySetResult();await stopping;await run; ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&f.Executed.SequenceEqual(["P1","P2"])&&c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&c.Snapshot.Points.Take(2).All(p=>p.OriginalXUm==f.NewX)&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(2).All(p=>p.OriginalXUm==f.NewX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.Take(2)
+L000055 |             True(!c.IsBusy&&f.Executed.SequenceEqual(["P1","P2"])&&c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&c.Snapshot.Points.Take(2).All(p=>p.OriginalXUm==f.NewX)&&f.Saves==0); ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunPerformanceCorrectnessChecks()
+L000056 |         }); ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 RunPerformanceCorrectnessChecks.
+L000057 |     } ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다.
+L000058 | } ⟦EOL⟧

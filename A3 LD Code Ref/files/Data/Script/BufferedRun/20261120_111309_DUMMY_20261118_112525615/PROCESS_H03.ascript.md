@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 76a1c2aff9daf9babd0f7e8b8b48223391d7904f3bbd5edb337d35fff6b13362 |
 | 파일 분류 | code |
 | 원본 크기/행 | 682,577 bytes / 17,399 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Data/Script/BufferedRun/20261120_111309_DUMMY_20261118_112525615/PROCESS_H03.ascript) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Data/Script/BufferedRun/20261120_111309_DUMMY_20261118_112525615/PROCESS_H03.ascript) |
 
 ## 파일의 역할과 읽는 순서
 

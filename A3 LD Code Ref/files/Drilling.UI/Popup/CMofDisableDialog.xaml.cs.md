@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 5ca1c0079a53dde13cdc4bbc7d920d0d3d82d1f9d6842fadfa64c389ecd93db6 |
 | 파일 분류 | code |
 | 원본 크기/행 | 1,733 bytes / 55 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -46,14 +46,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_axes` · L8–8
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L8-L8)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.CMofAxisSelection> Drilling.UI.Popup.CMofDisableDialog._axes |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Popup.CMofAxisSelection> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofDisableDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:87:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -61,14 +61,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `SelectedAxes` · L9–9
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L9-L9)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.UI.Popup.CMofDisableDialog.SelectedAxes |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofDisableDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:87:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -92,14 +92,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L11–17
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:11–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L11-L17)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:11–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L11-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CMofDisableDialog.CMofDisableDialog(string, System.Collections.Generic.IReadOnlyList<string>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofDisableDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:87:ClassDeclaration |
 
 입력 계약:
 
@@ -112,7 +112,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:1994–1997](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L1994-L1997) | new CMofDisableDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:1994–1997](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L1994-L1997) | new CMofDisableDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -139,14 +139,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `SelectAll` · L19–22
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:19–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L19-L22)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:19–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L19-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMofDisableDialog.SelectAll(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofDisableDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:87:ClassDeclaration |
 
 입력 계약:
 
@@ -177,14 +177,14 @@ flowchart TD
 
 ### MethodDeclaration `ClearAll` · L24–27
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L24-L27)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:24–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L24-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMofDisableDialog.ClearAll(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofDisableDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:87:ClassDeclaration |
 
 입력 계약:
 
@@ -215,14 +215,14 @@ flowchart TD
 
 ### MethodDeclaration `Confirm` · L29–37
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:29–37](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L29-L37)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:29–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L29-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMofDisableDialog.Confirm(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofDisableDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:87:ClassDeclaration |
 
 입력 계약:
 
@@ -237,7 +237,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 33 | CRecipeConfirmDialog.ShowWarning | resolved | void Drilling.UI.Popup.CRecipeConfirmDialog.ShowWarning(string, string, Window?) · Drilling.UI/Popup/CRecipeConfirmDialog.xaml.cs:110 |
+| 33 | CRecipeConfirmDialog.ShowWarning | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -261,14 +261,14 @@ flowchart TD
 
 ### PropertyDeclaration `Name` · L42–42
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L42-L42)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMofAxisSelection.Name |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -276,14 +276,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Name` · L42–42
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L42-L42)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.UI.Popup.CMofAxisSelection.Name.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -291,14 +291,14 @@ flowchart TD
 
 ### FieldDeclaration `_isSelected` · L43–43
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L43-L43)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMofAxisSelection._isSelected |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -306,14 +306,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsSelected` · L44–53
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:44–53](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L44-L53)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:44–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L44-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMofAxisSelection.IsSelected |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -321,14 +321,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSelected` · L46–46
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L46-L46)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Popup.CMofAxisSelection.IsSelected.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -336,14 +336,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsSelected` · L47–52
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:47–52](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L47-L52)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:47–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L47-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CMofAxisSelection.IsSelected.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 입력 계약:
 
@@ -385,14 +385,14 @@ flowchart TD
 
 ### EventFieldDeclaration `PropertyChanged` · L54–54
 
-[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L54-L54)
+[Drilling.UI/Popup/CMofDisableDialog.xaml.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMofDisableDialog.xaml.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CMofAxisSelection.PropertyChanged |
 | 접근/수식자 | Public / public, event |
 | 반환/값 타입 | System.ComponentModel.PropertyChangedEventHandler? |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CMofAxisSelection |
+| 소속 타입 | source:Drilling.UI/Popup/CMofDisableDialog.xaml.cs:1200:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

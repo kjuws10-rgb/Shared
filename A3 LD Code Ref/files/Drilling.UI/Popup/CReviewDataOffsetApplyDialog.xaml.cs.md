@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 3742c6502d2bb6239b48667075e9888516f95b2effce223b8cd48e4130a40303 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,204 bytes / 73 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -39,14 +39,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L10–14
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:10–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L10-L14)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:10–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L10-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CReviewDataOffsetApplyDialog.CReviewDataOffsetApplyDialog(Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.CReviewDataOffsetApplyPanel) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 
@@ -58,7 +58,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:104–107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L104-L107) | new CReviewDataOffsetApplyDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:104–107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L104-L107) | new CReviewDataOffsetApplyDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -77,14 +77,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `ShotMap_MouseLeftButtonDown` · L16–28
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:16–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L16-L28)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:16–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L16-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CReviewDataOffsetApplyDialog.ShotMap_MouseLeftButtonDown(object, MouseButtonEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 
@@ -129,14 +129,14 @@ flowchart TD
 
 ### MethodDeclaration `OffsetPreviewGrid_SelectionChanged` · L30–39
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:30–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L30-L39)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:30–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L30-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CReviewDataOffsetApplyDialog.OffsetPreviewGrid_SelectionChanged(object, SelectionChangedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 
@@ -151,7 +151,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 38 | panel.SelectRow | resolved | void Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.CReviewDataOffsetApplyPanel.SelectRow(Drilling.UI.Menu.Menus.CMenuCorrection.ST_REVIEW_OFFSET_APPLY_GRID_ROW) · Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:637 |
+| 38 | panel.SelectRow | resolved | void Drilling.UI.Menu.Menus.CMenuCorrection.CReviewDataPanel.CReviewDataOffsetApplyPanel.SelectRow(Drilling.UI.Menu.Menus.CMenuCorrection.ST_REVIEW_OFFSET_APPLY_GRID_ROW) · Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:645 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -174,14 +174,14 @@ flowchart TD
 
 ### MethodDeclaration `ScrollSelectedRow` · L41–51
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:41–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L41-L51)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:41–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L41-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CReviewDataOffsetApplyDialog.ScrollSelectedRow(Drilling.UI.Menu.Menus.CMenuCorrection.ST_REVIEW_OFFSET_APPLY_GRID_ROW?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 
@@ -193,7 +193,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L26-L26) | ScrollSelectedRow | False |
+| [Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L26-L26) | ScrollSelectedRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -225,14 +225,14 @@ flowchart TD
 
 ### MethodDeclaration `SaveClicked` · L53–59
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:53–59](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L53-L59)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:53–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L53-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CReviewDataOffsetApplyDialog.SaveClicked(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 
@@ -263,14 +263,14 @@ flowchart TD
 
 ### MethodDeclaration `CancelClicked` · L61–64
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:61–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L61-L64)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:61–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L61-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CReviewDataOffsetApplyDialog.CancelClicked(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 
@@ -291,14 +291,14 @@ flowchart TD
 
 ### MethodDeclaration `OnKeyDown` · L66–72
 
-[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:66–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L66-L72)
+[Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:66–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs#L66-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CReviewDataOffsetApplyDialog.OnKeyDown(object, KeyEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CReviewDataOffsetApplyDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CReviewDataOffsetApplyDialog.xaml.cs:149:ClassDeclaration |
 
 입력 계약:
 

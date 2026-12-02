@@ -1,0 +1,616 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BridgeWriterHarness/Contracts.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Managers {
+L000001 | namespace Drilling.Common.Managers { ⟦EOL⟧
+// 해설 L2: 타입의 구조/상속 선언입니다: public enum EN_RECIPE_DATA_TYPE
+L000002 |     public enum EN_RECIPE_DATA_TYPE ⟦EOL⟧
+// 해설 L3: 구문 블록 경계입니다.
+L000003 |     { ⟦EOL⟧
+// 해설 L4: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.String
+L000004 |         String, ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Int
+L000005 |         Int, ⟦EOL⟧
+// 해설 L6: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Double
+L000006 |         Double, ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Bool
+L000007 |         Bool ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 |     } ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public sealed record ST_RECIPE_PARAMETER(
+L000010 |     public sealed record ST_RECIPE_PARAMETER( ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |         string Name, ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |         string Value, ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |         string Unit, ⟦EOL⟧
+// 해설 L14: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000014 |         string Range, ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |         string DefaultValue, ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |         string Tab = "", ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 |         string Group = "", ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 |         string Key = "", ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 |         string Description = "", ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |         bool Show = true, ⟦EOL⟧
+// 해설 L21: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000021 |         bool Use = true, ⟦EOL⟧
+// 해설 L22: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000022 |         int DisplayOrder = 0, ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 |         EN_RECIPE_DATA_TYPE DataType = EN_RECIPE_DATA_TYPE.String, ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |         double ChangeLimit = 0.0, ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |         double Min = 0.0, ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 |         double Max = 0.0, ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |         IReadOnlyDictionary<string, string>? Extra = null ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |     ); ⟦EOL⟧
+// 해설 L29: 타입의 구조/상속 선언입니다: public sealed record ST_RECIPE_HISTORY(
+L000029 |     public sealed record ST_RECIPE_HISTORY( ⟦EOL⟧
+// 해설 L30: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000030 |         DateTimeOffset ChangedAt, ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |         string ItemName, ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |         string OldValue, ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 |         string NewValue, ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 |         string OperatorId, ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |         string RecipeName = "", ⟦EOL⟧
+// 해설 L36: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000036 |         string Action = "", ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 |         string Tab = "", ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |         string Group = "" ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |     ); ⟦EOL⟧
+// 해설 L40: 타입의 구조/상속 선언입니다: public sealed record ST_RECIPE_DEFINITION(string Id, string Name, IReadOnlyList<ST_RECIPE_PARAMETER> Parameters, IReadOnlyList<ST_RECIPE_HISTORY> History);
+L000040 |     public sealed record ST_RECIPE_DEFINITION(string Id, string Name, IReadOnlyList<ST_RECIPE_PARAMETER> Parameters, IReadOnlyList<ST_RECIPE_HISTORY> History); ⟦EOL⟧
+// 해설 L41: 타입의 구조/상속 선언입니다: public enum EN_SETTING_TAB
+L000041 |     public enum EN_SETTING_TAB ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다.
+L000042 |     { ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Option
+L000043 |         Option, ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Interface
+L000044 |         Interface, ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Io
+L000045 |         Io, ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Motor
+L000046 |         Motor, ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Managers.EN_SETTING_TAB.Alarm
+L000047 |         Alarm ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다.
+L000048 |     } ⟦EOL⟧
+L000049 |  ⟦EOL⟧
+// 해설 L50: 타입의 구조/상속 선언입니다: public sealed record ST_SYSTEM_PARAMETER(
+L000050 |     public sealed record ST_SYSTEM_PARAMETER( ⟦EOL⟧
+// 해설 L51: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000051 |         EN_SETTING_TAB Section, ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |         string Name, ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |         string Value, ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |         string Unit, ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |         string Description, ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |         string Group = "", ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |         string Key = "", ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |         string DefaultValue = "", ⟦EOL⟧
+// 해설 L59: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000059 |         EN_RECIPE_DATA_TYPE DataType = EN_RECIPE_DATA_TYPE.String, ⟦EOL⟧
+// 해설 L60: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000060 |         double Min = 0.0, ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |         double Max = 0.0, ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |         bool Show = true, ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |         bool Use = true, ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |         int DisplayOrder = 0, ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |         IReadOnlyDictionary<string, string>? Extra = null ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |     ); ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다.
+L000067 | } ⟦EOL⟧
+// 해설 L68: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review {
+L000068 | namespace Drilling.Common.Review { ⟦EOL⟧
+// 해설 L69: 타입의 구조/상속 선언입니다: public static class CReviewShotNameFormatter
+L000069 |     public static class CReviewShotNameFormatter ⟦EOL⟧
+// 해설 L70: 구문 블록 경계입니다.
+L000070 |     { ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.CReviewShotNameFormatter.ToMatrixName(int, int)
+L000071 |         public static string ToMatrixName(int shotNo, int columnCount) ⟦EOL⟧
+// 해설 L72: 구문 블록 경계입니다 · 소속 ToMatrixName.
+L000072 |         { ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, columnCount) / 지역 변수를 선언합니다: var safeColumnCount = Math.Max(1, columnCount); / 변수의 초기값을 지정합니다: safeColumnCount = Math.Max(1, columnCount)
+L000073 |             var safeColumnCount = Math.Max(1, columnCount); ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, shotNo - 1) / 지역 변수를 선언합니다: var zeroBasedShotNo = Math.Max(0, shotNo - 1); / 변수의 초기값을 지정합니다: zeroBasedShotNo = Math.Max(0, shotNo - 1)
+L000074 |             var zeroBasedShotNo = Math.Max(0, shotNo - 1); ⟦EOL⟧
+// 해설 L75: 지역 변수를 선언합니다: var column = (zeroBasedShotNo % safeColumnCount) + 1; / 변수의 초기값을 지정합니다: column = (zeroBasedShotNo % safeColumnCount) + 1
+L000075 |             var column = (zeroBasedShotNo % safeColumnCount) + 1; ⟦EOL⟧
+// 해설 L76: 지역 변수를 선언합니다: var row = (zeroBasedShotNo / safeColumnCount) + 1; / 변수의 초기값을 지정합니다: row = (zeroBasedShotNo / safeColumnCount) + 1
+L000076 |             var row = (zeroBasedShotNo / safeColumnCount) + 1; ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: ToColumnLetters(column) / 호출자에게 값 또는 제어를 반환합니다: return $"{ToColumnLetters(column)}{row}";
+L000077 |             return $"{ToColumnLetters(column)}{row}"; ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 ToMatrixName.
+L000078 |         } ⟦EOL⟧
+L000079 |  ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.CReviewShotNameFormatter.ToColumnLetters(int)
+L000080 |         private static string ToColumnLetters(int oneBasedColumn) ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 ToColumnLetters.
+L000081 |         { ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, oneBasedColumn) / 지역 변수를 선언합니다: var value = Math.Max(1, oneBasedColumn); / 변수의 초기값을 지정합니다: value = Math.Max(1, oneBasedColumn)
+L000082 |             var value = Math.Max(1, oneBasedColumn); ⟦EOL⟧
+// 해설 L83: 지역 변수를 선언합니다: var text = ""; / 변수의 초기값을 지정합니다: text = ""
+L000083 |             var text = ""; ⟦EOL⟧
+// 해설 L84: 조건을 먼저 확인하며 반복합니다: while (value > 0)
+L000084 |             while (value > 0) ⟦EOL⟧
+// 해설 L85: 구문 블록 경계입니다 · 소속 ToColumnLetters.
+L000085 |             { ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.CReviewShotNameFormatter.ToColumnLetters(int)
+L000086 |                 value--; ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: text = (char)('A' + (value % 26)) + text
+L000087 |                 text = (char)('A' + (value % 26)) + text; ⟦EOL⟧
+// 해설 L88: 값을 대상에 대입합니다: value /= 26
+L000088 |                 value /= 26; ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 ToColumnLetters.
+L000089 |             } ⟦EOL⟧
+L000090 |  ⟦EOL⟧
+// 해설 L91: 호출자에게 값 또는 제어를 반환합니다: return text;
+L000091 |             return text; ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 ToColumnLetters.
+L000092 |         } ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다.
+L000093 |     } ⟦EOL⟧
+L000094 |  ⟦EOL⟧
+// 해설 L95: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_OFFSET_ROW(int CellId, string ShotId, double ReviewOffsetX, double ReviewOffsetY)
+L000095 |     public sealed record ST_REVIEW_OFFSET_ROW(int CellId, string ShotId, double ReviewOffsetX, double ReviewOffsetY) ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다.
+L000096 |     { ⟦EOL⟧
+// 해설 L97: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000097 |         // Files without coordinate metadata contain legacy scanner-coordinate offsets. ⟦EOL⟧
+// 해설 L98: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate
+L000098 |         public bool IsDesignCoordinate { get; init; } ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized
+L000099 |         public bool IsMeasurementOffsetInitialized { get; init; } ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt
+L000100 |         public DateTimeOffset? MeasurementInitializedAt { get; init; } ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다.
+L000101 |     } ⟦EOL⟧
+L000102 |  ⟦EOL⟧
+// 해설 L103: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_OFFSET_FILE_DATA(string RecipeId, string FilePath, string FileName, DateTimeOffset SavedAt, IReadOnlyList<ST_REVIEW_OFFSET_ROW> Rows)
+L000103 |     public sealed record ST_REVIEW_OFFSET_FILE_DATA(string RecipeId, string FilePath, string FileName, DateTimeOffset SavedAt, IReadOnlyList<ST_REVIEW_OFFSET_ROW> Rows) ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다.
+L000104 |     { ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256
+L000105 |         public string ContentSha256 { get; init; } = ""; ⟦EOL⟧
+// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata
+L000106 |         public bool HasMeasurementStateMetadata { get; init; } ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.Empty(string)
+L000107 |         public static ST_REVIEW_OFFSET_FILE_DATA Empty(string recipeId) ⟦EOL⟧
+// 해설 L108: 구문 블록 경계입니다 · 소속 Empty.
+L000108 |         { ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_FILE_DATA(recipeId, "", "", DateTimeOffset.MinValue, []) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_FILE_DATA(recipeId, "", "", DateTimeOffset.MinValue, []);
+L000109 |             return new ST_REVIEW_OFFSET_FILE_DATA(recipeId, "", "", DateTimeOffset.MinValue, []); ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 Empty.
+L000110 |         } ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다.
+L000111 |     } ⟦EOL⟧
+L000112 |  ⟦EOL⟧
+// 해설 L113: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_OFFSET_ROLLBACK_RESULT(
+L000113 |     public sealed record ST_REVIEW_OFFSET_ROLLBACK_RESULT( ⟦EOL⟧
+// 해설 L114: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000114 |         string RecipeId, ⟦EOL⟧
+// 해설 L115: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000115 |         string RemovedFileName, ⟦EOL⟧
+// 해설 L116: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000116 |         DateTimeOffset RemovedSavedAt, ⟦EOL⟧
+// 해설 L117: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000117 |         string ArchivedFilePath, ⟦EOL⟧
+// 해설 L118: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000118 |         ST_REVIEW_OFFSET_FILE_DATA Current); ⟦EOL⟧
+L000119 |  ⟦EOL⟧
+// 해설 L120: 타입의 구조/상속 선언입니다: public sealed record ST_REVIEW_OFFSET_SOURCE_APPLICATION(
+L000120 |     public sealed record ST_REVIEW_OFFSET_SOURCE_APPLICATION( ⟦EOL⟧
+// 해설 L121: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000121 |         string SourceResultFile, ⟦EOL⟧
+// 해설 L122: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000122 |         string OffsetFile, ⟦EOL⟧
+// 해설 L123: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000123 |         DateTimeOffset AppliedAt, ⟦EOL⟧
+// 해설 L124: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000124 |         string HistoryFilePath); ⟦EOL⟧
+L000125 |  ⟦EOL⟧
+// 해설 L126: 타입의 구조/상속 선언입니다: public sealed class CReviewOffsetDuplicateSourceException(
+L000126 |     public sealed class CReviewOffsetDuplicateSourceException( ⟦EOL⟧
+// 해설 L127: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000127 |         ST_REVIEW_OFFSET_SOURCE_APPLICATION existingApplication) ⟦EOL⟧
+// 해설 L128: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000128 |         : InvalidOperationException( ⟦EOL⟧
+// 해설 L129: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000129 |             $"{existingApplication.AppliedAt:yyyy-MM-dd} 적용 이력에 동일한 Review Result가 있습니다: " ⟦EOL⟧
+// 해설 L130: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000130 |             + existingApplication.SourceResultFile) ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다.
+L000131 |     { ⟦EOL⟧
+// 해설 L132: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION Drilling.Common.Review.CReviewOffsetDuplicateSourceException.ExistingApplication
+L000132 |         public ST_REVIEW_OFFSET_SOURCE_APPLICATION ExistingApplication { get; } = existingApplication; ⟦EOL⟧
+// 해설 L133: 구문 블록 경계입니다.
+L000133 |     } ⟦EOL⟧
+L000134 |  ⟦EOL⟧
+// 해설 L135: 타입의 구조/상속 선언입니다: public abstract class CReviewOffsetFileBase
+L000135 |     public abstract class CReviewOffsetFileBase ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다.
+L000136 |     { ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList<Drilling.C
+L000137 |         public virtual Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNewIfUnchanged( ⟦EOL⟧
+// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList<Drilling.C
+L000138 |             string recipeId, string expectedLatestFilePath, IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList<Drilling.C
+L000139 |             string sourceResultFile, CancellationToken cancellationToken = default, ⟦EOL⟧
+// 해설 L140: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList<Drilling.C
+L000140 |             string? expectedLatestContentSha256 = null) ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("이 저장소는 Manual Inspection의 활성 Revision 확인 저장을 지원하지 않습니다.") / 예외를 발생/전달합니다: throw new NotSupportedException("이 저장소는 Manual Inspection의 활성 Revision 확인 저장을 지원하지 않습니다.")
+L000141 |             => throw new NotSupportedException("이 저장소는 Manual Inspection의 활성 Revision 확인 저장을 지원하지 않습니다."); ⟦EOL⟧
+L000142 |  ⟦EOL⟧
+// 해설 L143: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.CReviewOffsetFileBase.RootPath
+L000143 |         public abstract string RootPath { get; } ⟦EOL⟧
+L000144 |  ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.LoadLatest(string, System.Threading.CancellationToken)
+L000145 |         public abstract Task<ST_REVIEW_OFFSET_FILE_DATA> LoadLatest(string recipeId, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L146: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNew(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REV
+L000146 |         public abstract Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNew(string recipeId, IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfLatestUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, Sy
+L000147 |         public virtual Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNewIfLatestUnchanged(string recipeId,ST_REVIEW_OFFSET_FILE_DATA expected,IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows,CancellationToken token=default) ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException()
+L000148 |             => throw new NotSupportedException(); ⟦EOL⟧
+// 해설 L149: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSourceIfUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA
+L000149 |         public virtual Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNewFromSourceIfUnchanged(string recipeId,ST_REVIEW_OFFSET_FILE_DATA expected,IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows,string source,bool allowDuplicate,CancellationToken token=default) ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException() / 예외를 발생/전달합니다: throw new NotSupportedException()
+L000150 |             => throw new NotSupportedException(); ⟦EOL⟧
+// 해설 L151: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken)
+L000151 |         public abstract Task<ST_REVIEW_OFFSET_SOURCE_APPLICATION?> FindSourceApplication( ⟦EOL⟧
+// 해설 L152: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken)
+L000152 |             string recipeId, ⟦EOL⟧
+// 해설 L153: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken)
+L000153 |             string sourceResultFile, ⟦EOL⟧
+// 해설 L154: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken)
+L000154 |             CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L155: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindCommittedSourceApplication(string, string, System.Threading.Cancellation
+L000155 |         public virtual Task<ST_REVIEW_OFFSET_SOURCE_APPLICATION?> FindCommittedSourceApplication( ⟦EOL⟧
+// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindCommittedSourceApplication(string, string, System.Threading.Cancellation
+L000156 |             string recipeId, string sourceResultFile, CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindSourceApplication(recipeId, sourceResultFile, cancellationToken)
+L000157 |             => FindSourceApplication(recipeId, sourceResultFile, cancellationToken); ⟦EOL⟧
+// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Rev
+L000158 |         public abstract Task<ST_REVIEW_OFFSET_FILE_DATA> SaveNewFromSource( ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Rev
+L000159 |             string recipeId, ⟦EOL⟧
+// 해설 L160: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Rev
+L000160 |             IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, ⟦EOL⟧
+// 해설 L161: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Rev
+L000161 |             string sourceResultFile, ⟦EOL⟧
+// 해설 L162: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Rev
+L000162 |             bool allowDuplicate, ⟦EOL⟧
+// 해설 L163: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Rev
+L000163 |             CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT> Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken)
+L000164 |         public abstract Task<ST_REVIEW_OFFSET_ROLLBACK_RESULT> RollbackLatest( ⟦EOL⟧
+// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT> Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken)
+L000165 |             string recipeId, ⟦EOL⟧
+// 해설 L166: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT> Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken)
+L000166 |             string expectedLatestFilePath, ⟦EOL⟧
+// 해설 L167: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT> Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken)
+L000167 |             CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다.
+L000168 |     } ⟦EOL⟧
+L000169 |  ⟦EOL⟧
+// 해설 L170: 구문 블록 경계입니다.
+L000170 | } ⟦EOL⟧
+// 해설 L171: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Correction {
+L000171 | namespace Drilling.Common.Correction { ⟦EOL⟧
+// 해설 L172: 타입의 구조/상속 선언입니다: public sealed class CAlignInterpolation
+L000172 |     public sealed class CAlignInterpolation ⟦EOL⟧
+// 해설 L173: 구문 블록 경계입니다.
+L000173 |     { ⟦EOL⟧
+// 해설 L174: 변수의 초기값을 지정합니다: AlgorithmName = "Lagrange"
+L000174 |         public const string AlgorithmName = "Lagrange"; ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · double[] Drilling.Common.Correction.CAlignInterpolation._normalizedY
+L000175 |         private readonly double[] _normalizedY; ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · double[] Drilling.Common.Correction.CAlignInterpolation._weights
+L000176 |         private readonly double[] _weights; ⟦EOL⟧
+// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW> Drilling.Common.Correction.CAlignInterpolation.Rows
+L000177 |         public IReadOnlyList<ST_ALIGN_INTERPOLATION_ROW> Rows { get; } ⟦EOL⟧
+L000178 |  ⟦EOL⟧
+// 해설 L179: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Correction.CAlignInterpolation.CAlignInterpolation(System.Collections.Generic.IReadOnlyList<Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY>, System.Collections.Generic.IReadOnlyCollection
+L000179 |         public CAlignInterpolation(IReadOnlyList<ST_ALIGN_INTERPOLATION_KEY> keys, IReadOnlyCollection<string> selectedDkNames) ⟦EOL⟧
+// 해설 L180: 구문 블록 경계입니다 · 소속 .ctor.
+L000180 |         { ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.ToDictionary(key => key.Name, StringComparer.Ordinal) / 지역 변수를 선언합니다: var byName = keys.ToDictionary(key => key.Name, StringComparer.Ordinal); / 변수의 초기값을 지정합니다: byName = keys.ToDictionary(key => key.Name, StringComparer.Ordinal)
+L000181 |             var byName = keys.ToDictionary(key => key.Name, StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L182: 함수·델리게이트 또는 객체 생성자를 호출합니다: byName.TryGetValue(name, out var key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{name} 키 위치가 없습니다.") / 조건에 따라 결과식을 선택합니다: byName.TryGetValue(name, out var key) ? key : throw new InvalidOperationException($"{name} 키 위치가 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{name} 키 위치가 없습니다.")
+L000182 |             ST_ALIGN_INTERPOLATION_KEY Find(string name) => byName.TryGetValue(name, out var key) ? key : throw new InvalidOperationException($"{name} 키 위치가 없습니다."); ⟦EOL⟧
+// 해설 L183: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_INTERPOLATION_ROW(Find("AK1"), Find("AK3")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find("AK1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find("AK3") / 지역 변수를 선언합니다: var top = new ST_ALIGN_INTERPOLATION_ROW(Find("AK1"), Find("AK3")); / 변수의 초기값을 지정합니다: top = new ST_ALIGN_INTERPOLATION_ROW(Find("AK1"), Find("AK3"))
+L000183 |             var top = new ST_ALIGN_INTERPOLATION_ROW(Find("AK1"), Find("AK3")); ⟦EOL⟧
+// 해설 L184: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_INTERPOLATION_ROW(Find("AK2"), Find("AK4")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find("AK2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find("AK4") / 지역 변수를 선언합니다: var bottom = new ST_ALIGN_INTERPOLATION_ROW(Find("AK2"), Find("AK4")); / 변수의 초기값을 지정합니다: bottom = new ST_ALIGN_INTERPOLATION_ROW(Find("AK2"), Find("AK4"))
+L000184 |             var bottom = new ST_ALIGN_INTERPOLATION_ROW(Find("AK2"), Find("AK4")); ⟦EOL⟧
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRow(top)
+L000185 |             ValidateRow(top); ⟦EOL⟧
+// 해설 L186: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRow(bottom)
+L000186 |             ValidateRow(bottom); ⟦EOL⟧
+// 해설 L187: 조건에 따라 분기합니다: if (bottom.Y - top.Y <= 1e-9)
+L000187 |             if (bottom.Y - top.Y <= 1e-9) ⟦EOL⟧
+// 해설 L188: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("위쪽 AK와 아래쪽 AK의 Y 위치가 서로 달라야 합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("위쪽 AK와 아래쪽 AK의 Y 위치가 서로 달라야 합니다.");
+L000188 |                 throw new InvalidOperationException("위쪽 AK와 아래쪽 AK의 Y 위치가 서로 달라야 합니다."); ⟦EOL⟧
+// 해설 L189: 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedDkNames.Distinct(StringComparer.Ordinal) / 지역 변수를 선언합니다: var selected = selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray(); / 변수의 초기값을 지정합니다: selected = selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray()
+L000189 |             var selected = selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray(); ⟦EOL⟧
+// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<ST_ALIGN_INTERPOLATION_ROW> { top } / 지역 변수를 선언합니다: var rows = new List<ST_ALIGN_INTERPOLATION_ROW> { top }; / 변수의 초기값을 지정합니다: rows = new List<ST_ALIGN_INTERPOLATION_ROW> { top }
+L000190 |             var rows = new List<ST_ALIGN_INTERPOLATION_ROW> ⟦EOL⟧
+// 해설 L191: 구문 블록 경계입니다 · 소속 .ctor.
+L000191 |             { ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Correction.CAlignInterpolation.CAlignInterpolation(System.Collections.Generic.IReadOnlyList<Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY>, System.Collections.Generic.IReadOnlyCollection
+L000192 |                 top ⟦EOL⟧
+// 해설 L193: 구문 블록 경계입니다 · 소속 .ctor.
+L000193 |             }; ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.GroupBy(key => key.Y).OrderBy(group => group.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.GroupBy(key => key.Y) / 컬렉션 요소를 순회합니다: foreach (var group in selected.GroupBy(key => key.Y).OrderBy(group => group.Key))
+L000194 |             foreach (var group in selected.GroupBy(key => key.Y).OrderBy(group => group.Key)) ⟦EOL⟧
+// 해설 L195: 구문 블록 경계입니다 · 소속 .ctor.
+L000195 |             { ⟦EOL⟧
+// 해설 L196: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(key => key.X).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(key => key.X) / 지역 변수를 선언합니다: var pair = group.OrderBy(key => key.X).ToArray(); / 변수의 초기값을 지정합니다: pair = group.OrderBy(key => key.X).ToArray()
+L000196 |                 var pair = group.OrderBy(key => key.X).ToArray(); ⟦EOL⟧
+// 해설 L197: 조건에 따라 분기합니다: if (pair.Length != 2)
+L000197 |                 if (pair.Length != 2) ⟦EOL⟧
+// 해설 L198: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Y={group.Key:0.###} 행에는 DK가 {pair.Length}개 있습니다. 좌우 DK 두 개로 구성된 행을 선택해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Y={group.Key:0.###} 행에는 DK가 {pair.Length}개 있습니다. 좌우 DK 두 개로 구성된 행을 선택해 주세요.");
+L000198 |                     throw new InvalidOperationException($"Y={group.Key:0.###} 행에는 DK가 {pair.Length}개 있습니다. 좌우 DK 두 개로 구성된 행을 선택해 주세요."); ⟦EOL⟧
+// 해설 L199: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1]) / 지역 변수를 선언합니다: var row = new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1]); / 변수의 초기값을 지정합니다: row = new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1])
+L000199 |                 var row = new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1]); ⟦EOL⟧
+// 해설 L200: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRow(row)
+L000200 |                 ValidateRow(row); ⟦EOL⟧
+// 해설 L201: 조건에 따라 분기합니다: if (row.Y <= top.Y || row.Y >= bottom.Y)
+L000201 |                 if (row.Y <= top.Y || row.Y >= bottom.Y) ⟦EOL⟧
+// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{pair[0].Name} / {pair[1].Name}의 Y 위치가 위·아래 AK 사이에 있어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{pair[0].Name} / {pair[1].Name}의 Y 위치가 위·아래 AK 사이에 있어야 합니다.");
+L000202 |                     throw new InvalidOperationException($"{pair[0].Name} / {pair[1].Name}의 Y 위치가 위·아래 AK 사이에 있어야 합니다."); ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Add(row)
+L000203 |                 rows.Add(row); ⟦EOL⟧
+// 해설 L204: 구문 블록 경계입니다 · 소속 .ctor.
+L000204 |             } ⟦EOL⟧
+L000205 |  ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Add(bottom)
+L000206 |             rows.Add(bottom); ⟦EOL⟧
+// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Zip(rows.Skip(1), (first, second) => second.Y - first.Y).Any(span => span <= 1e-9) / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Zip(rows.Skip(1), (first, second) => second.Y - first.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Skip(1) / 조건에 따라 분기합니다: if (rows.Zip(rows.Skip(1), (first, second) => second.Y - first.Y).Any(span => span <= 1e-9))
+L000207 |             if (rows.Zip(rows.Skip(1), (first, second) => second.Y - first.Y).Any(span => span <= 1e-9)) ⟦EOL⟧
+// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("선택한 키 행의 Y 간격이 너무 작습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("선택한 키 행의 Y 간격이 너무 작습니다.");
+L000208 |                 throw new InvalidOperationException("선택한 키 행의 Y 간격이 너무 작습니다."); ⟦EOL⟧
+// 해설 L209: 값을 대상에 대입합니다: Rows = rows.ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.ToArray()
+L000209 |             Rows = rows.ToArray(); ⟦EOL⟧
+// 해설 L210: 값을 대상에 대입합니다: _normalizedY = rows.Select(row => (row.Y - top.Y) / (bottom.Y - top.Y)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => (row.Y - top.Y) / (bottom.Y - top.Y)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row => (row.Y - top.Y) / (bottom.Y - top.Y))
+L000210 |             _normalizedY = rows.Select(row => (row.Y - top.Y) / (bottom.Y - top.Y)).ToArray(); ⟦EOL⟧
+// 해설 L211: 값을 대상에 대입합니다: _weights = _normalizedY.Select((value, index) => 1.0 / _normalizedY.Where((_, other) => other != index).Aggregate(1.0, (product, other) => product * (value - other))).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _normalizedY.Select((value, index) => 1.0 / _normalizedY.Where((_, other) => other != index).Aggregate(1.0, (product, other) => product * (value - other))).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _normalizedY.Select((value, index) => 1.0 / _normalizedY.Where((_, other) => other != index).Aggregate(1.0, (product, other)
+L000211 |             _weights = _normalizedY.Select((value, index) => 1.0 / _normalizedY.Where((_, other) => other != index).Aggregate(1.0, (product, other) => product * (value - other))).ToArray(); ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: _weights.Any(weight => !double.IsFinite(weight)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(weight) / 조건에 따라 분기합니다: if (_weights.Any(weight => !double.IsFinite(weight)))
+L000212 |             if (_weights.Any(weight => !double.IsFinite(weight))) ⟦EOL⟧
+// 해설 L213: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("선택한 키의 Y 간격으로 라그랑쥬 보간을 계산할 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("선택한 키의 Y 간격으로 라그랑쥬 보간을 계산할 수 없습니다.");
+L000213 |                 throw new InvalidOperationException("선택한 키의 Y 간격으로 라그랑쥬 보간을 계산할 수 없습니다."); ⟦EOL⟧
+// 해설 L214: 구문 블록 경계입니다 · 소속 .ctor.
+L000214 |         } ⟦EOL⟧
+L000215 |  ⟦EOL⟧
+// 해설 L216: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Correction.CAlignInterpolation.Contains(double, double)
+L000216 |         public bool Contains(double x, double y) ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다 · 소속 Contains.
+L000217 |         { ⟦EOL⟧
+// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y) / 조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y) || y < Rows[0].Y || y > Rows[^1].Y)
+L000218 |             if (!double.IsFinite(x) || !double.IsFinite(y) || y < Rows[0].Y || y > Rows[^1].Y) ⟦EOL⟧
+// 해설 L219: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000219 |                 return false; ⟦EOL⟧
+// 해설 L220: 값을 대상에 대입합니다: var(first, second, fraction) = FindInterval(y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FindInterval(y)
+L000220 |             var(first, second, fraction) = FindInterval(y); ⟦EOL⟧
+// 해설 L221: 지역 변수를 선언합니다: var left = first.Left.X + fraction * (second.Left.X - first.Left.X); / 변수의 초기값을 지정합니다: left = first.Left.X + fraction * (second.Left.X - first.Left.X)
+L000221 |             var left = first.Left.X + fraction * (second.Left.X - first.Left.X); ⟦EOL⟧
+// 해설 L222: 지역 변수를 선언합니다: var right = first.Right.X + fraction * (second.Right.X - first.Right.X); / 변수의 초기값을 지정합니다: right = first.Right.X + fraction * (second.Right.X - first.Right.X)
+L000222 |             var right = first.Right.X + fraction * (second.Right.X - first.Right.X); ⟦EOL⟧
+// 해설 L223: 호출자에게 값 또는 제어를 반환합니다: return x >= left - 1e-9 && x <= right + 1e-9;
+L000223 |             return x >= left - 1e-9 && x <= right + 1e-9; ⟦EOL⟧
+// 해설 L224: 구문 블록 경계입니다 · 소속 Contains.
+L000224 |         } ⟦EOL⟧
+L000225 |  ⟦EOL⟧
+// 해설 L226: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Correction.CAlignInterpolation.ValidateMeasurements()
+L000226 |         public void ValidateMeasurements() ⟦EOL⟧
+// 해설 L227: 구문 블록 경계입니다 · 소속 ValidateMeasurements.
+L000227 |         { ⟦EOL⟧
+// 해설 L228: 컬렉션 요소를 순회합니다: foreach (var row in Rows)
+L000228 |             foreach (var row in Rows) ⟦EOL⟧
+// 해설 L229: 구문 블록 경계입니다 · 소속 ValidateMeasurements.
+L000229 |             { ⟦EOL⟧
+// 해설 L230: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Left)
+L000230 |                 ReadCorrection(row.Left); ⟦EOL⟧
+// 해설 L231: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Right)
+L000231 |                 ReadCorrection(row.Right); ⟦EOL⟧
+// 해설 L232: 구문 블록 경계입니다 · 소속 ValidateMeasurements.
+L000232 |             } ⟦EOL⟧
+// 해설 L233: 구문 블록 경계입니다 · 소속 ValidateMeasurements.
+L000233 |         } ⟦EOL⟧
+L000234 |  ⟦EOL⟧
+// 해설 L235: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Evaluate(double, double)
+L000235 |         public ST_ALIGN_CORRECTION Evaluate(double x, double y) ⟦EOL⟧
+// 해설 L236: 구문 블록 경계입니다 · 소속 Evaluate.
+L000236 |         { ⟦EOL⟧
+// 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: Contains(x, y) / 조건에 따라 분기합니다: if (!Contains(x, y))
+L000237 |             if (!Contains(x, y)) ⟦EOL⟧
+// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검증 위치가 선택한 키로 구성된 보간 범위를 벗어납니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("검증 위치가 선택한 키로 구성된 보간 범위를 벗어납니다.");
+L000238 |                 throw new InvalidOperationException("검증 위치가 선택한 키로 구성된 보간 범위를 벗어납니다."); ⟦EOL⟧
+// 해설 L239: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateMeasurements()
+L000239 |             ValidateMeasurements(); ⟦EOL⟧
+// 해설 L240: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < Rows.Count; index++) / 변수의 초기값을 지정합니다: index = 0
+L000240 |             for (var index = 0; index < Rows.Count; index++) ⟦EOL⟧
+// 해설 L241: 조건에 따라 분기합니다: if (y == Rows[index].Y)
+L000241 |                 if (y == Rows[index].Y) ⟦EOL⟧
+// 해설 L242: 함수·델리게이트 또는 객체 생성자를 호출합니다: EvaluateRow(Rows[index], x) / 호출자에게 값 또는 제어를 반환합니다: return EvaluateRow(Rows[index], x);
+L000242 |                     return EvaluateRow(Rows[index], x); ⟦EOL⟧
+// 해설 L243: 지역 변수를 선언합니다: var normalized = (y - Rows[0].Y) / (Rows[^1].Y - Rows[0].Y); / 변수의 초기값을 지정합니다: normalized = (y - Rows[0].Y) / (Rows[^1].Y - Rows[0].Y)
+L000243 |             var normalized = (y - Rows[0].Y) / (Rows[^1].Y - Rows[0].Y); ⟦EOL⟧
+// 해설 L244: 지역 변수를 선언합니다: double denominator = 0, numeratorX = 0, numeratorY = 0; / 변수의 초기값을 지정합니다: denominator = 0 / 변수의 초기값을 지정합니다: numeratorX = 0 / 변수의 초기값을 지정합니다: numeratorY = 0
+L000244 |             double denominator = 0, numeratorX = 0, numeratorY = 0; ⟦EOL⟧
+// 해설 L245: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < Rows.Count; index++) / 변수의 초기값을 지정합니다: index = 0
+L000245 |             for (var index = 0; index < Rows.Count; index++) ⟦EOL⟧
+// 해설 L246: 구문 블록 경계입니다 · 소속 Evaluate.
+L000246 |             { ⟦EOL⟧
+// 해설 L247: 지역 변수를 선언합니다: var term = _weights[index] / (normalized - _normalizedY[index]); / 변수의 초기값을 지정합니다: term = _weights[index] / (normalized - _normalizedY[index])
+L000247 |                 var term = _weights[index] / (normalized - _normalizedY[index]); ⟦EOL⟧
+// 해설 L248: 함수·델리게이트 또는 객체 생성자를 호출합니다: EvaluateRow(Rows[index], x) / 지역 변수를 선언합니다: var value = EvaluateRow(Rows[index], x); / 변수의 초기값을 지정합니다: value = EvaluateRow(Rows[index], x)
+L000248 |                 var value = EvaluateRow(Rows[index], x); ⟦EOL⟧
+// 해설 L249: 복합 대입 또는 이벤트 구독/해지 표현입니다: denominator += term
+L000249 |                 denominator += term; ⟦EOL⟧
+// 해설 L250: 복합 대입 또는 이벤트 구독/해지 표현입니다: numeratorX += term * value.X
+L000250 |                 numeratorX += term * value.X; ⟦EOL⟧
+// 해설 L251: 복합 대입 또는 이벤트 구독/해지 표현입니다: numeratorY += term * value.Y
+L000251 |                 numeratorY += term * value.Y; ⟦EOL⟧
+// 해설 L252: 구문 블록 경계입니다 · 소속 Evaluate.
+L000252 |             } ⟦EOL⟧
+L000253 |  ⟦EOL⟧
+// 해설 L254: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator) / 호출자에게 값 또는 제어를 반환합니다: return Finite(new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator));
+L000254 |             return Finite(new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator)); ⟦EOL⟧
+// 해설 L255: 구문 블록 경계입니다 · 소속 Evaluate.
+L000255 |         } ⟦EOL⟧
+L000256 |  ⟦EOL⟧
+// 해설 L257: 선언·서명/매개변수·접근 조건입니다 · (Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW First, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW Second, double Fraction) Drilling.Common.Correction.CAlignInterpolation.FindInterval(double)
+L000257 |         private (ST_ALIGN_INTERPOLATION_ROW First, ST_ALIGN_INTERPOLATION_ROW Second, double Fraction) FindInterval(double y) ⟦EOL⟧
+// 해설 L258: 구문 블록 경계입니다 · 소속 FindInterval.
+L000258 |         { ⟦EOL⟧
+// 해설 L259: 초기화·조건·증감이 있는 반복입니다: for (var index = 1; index < Rows.Count; index++) / 변수의 초기값을 지정합니다: index = 1
+L000259 |             for (var index = 1; index < Rows.Count; index++) ⟦EOL⟧
+// 해설 L260: 조건에 따라 분기합니다: if (y <= Rows[index].Y)
+L000260 |                 if (y <= Rows[index].Y) ⟦EOL⟧
+// 해설 L261: 호출자에게 값 또는 제어를 반환합니다: return (Rows[index - 1], Rows[index], (y - Rows[index - 1].Y) / (Rows[index].Y - Rows[index - 1].Y));
+L000261 |                     return (Rows[index - 1], Rows[index], (y - Rows[index - 1].Y) / (Rows[index].Y - Rows[index - 1].Y)); ⟦EOL⟧
+// 해설 L262: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검증 위치의 Y 구간을 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("검증 위치의 Y 구간을 찾을 수 없습니다.");
+L000262 |             throw new InvalidOperationException("검증 위치의 Y 구간을 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L263: 구문 블록 경계입니다 · 소속 FindInterval.
+L000263 |         } ⟦EOL⟧
+L000264 |  ⟦EOL⟧
+// 해설 L265: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Correction.CAlignInterpolation.ValidateRow(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW)
+L000265 |         private static void ValidateRow(ST_ALIGN_INTERPOLATION_ROW row) ⟦EOL⟧
+// 해설 L266: 구문 블록 경계입니다 · 소속 ValidateRow.
+L000266 |         { ⟦EOL⟧
+// 해설 L267: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Right.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Left.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Right.X) / 조건에 따라 분기합니다: if (!double.IsFinite(row.Y) || !double.IsFinite(row.Right.Y) || row.Y != row.Right.Y || !double.IsFinite(row.Left.X) || !double.IsFinite(row.Right.X) || row.Right.X - row.Left.X <= 1e-9)
+L000267 |             if (!double.IsFinite(row.Y) || !double.IsFinite(row.Right.Y) || row.Y != row.Right.Y || !double.IsFinite(row.Left.X) || !double.IsFinite(row.Right.X) || row.Right.X - row.Left.X <= 1e-9) ⟦EOL⟧
+// 해설 L268: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{row.Left.Name} / {row.Right.Name}는 같은 Y에서 서로 다른 X 위치에 있어야 합니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException($"{row.Left.Name} / {row.Right.Name}는 같은 Y에서 서로 다른 X 위치에 있어야 합니다.");
+L000268 |                 throw new InvalidOperationException($"{row.Left.Name} / {row.Right.Name}는 같은 Y에서 서로 다른 X 위치에 있어야 합니다."); ⟦EOL⟧
+// 해설 L269: 구문 블록 경계입니다 · 소속 ValidateRow.
+L000269 |         } ⟦EOL⟧
+L000270 |  ⟦EOL⟧
+// 해설 L271: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(x, y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"{key.Name}의 Base / LastLoad X/Y 값이 없습니다. Load 후 다시 확인해 주세요.") / 조건에 따라 결과식을 선택합니다: key.CorrectionX is { } x && key.CorrectionY is { } y && double.IsFinite(x) && double.IsFinite(y) ? new(x, y) : throw new InvalidOperationException($"{key.Name}의 Base / LastLoad X/Y 값이 없습니다. Load 후 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException(
+L000271 |         private static ST_ALIGN_CORRECTION ReadCorrection(ST_ALIGN_INTERPOLATION_KEY key) => key.CorrectionX is { } x && key.CorrectionY is { } y && double.IsFinite(x) && double.IsFinite(y) ? new(x, y) : throw new InvalidOperationException($"{key.Name}의 Base / LastLoad X/Y 값이 없습니다. Load 후 다시 확인해 주세요."); ⟦EOL⟧
+// 해설 L272: 함수·델리게이트 또는 객체 생성자를 호출합니다: Blend(ReadCorrection(row.Left), ReadCorrection(row.Right), (x - row.Left.X) / (row.Right.X - row.Left.X)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Left) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Right)
+L000272 |         private static ST_ALIGN_CORRECTION EvaluateRow(ST_ALIGN_INTERPOLATION_ROW row, double x) => Blend(ReadCorrection(row.Left), ReadCorrection(row.Right), (x - row.Left.X) / (row.Right.X - row.Left.X)); ⟦EOL⟧
+// 해설 L273: 함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(new(first.X + fraction * (second.X - first.X), first.Y + fraction * (second.Y - first.Y))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(first.X + fraction * (second.X - first.X), first.Y + fraction * (second.Y - first.Y))
+L000273 |         private static ST_ALIGN_CORRECTION Blend(ST_ALIGN_CORRECTION first, ST_ALIGN_CORRECTION second, double fraction) => Finite(new(first.X + fraction * (second.X - first.X), first.Y + fraction * (second.Y - first.Y))); ⟦EOL⟧
+// 해설 L274: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.X) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("보간 계산 결과가 유한한 값이 아닙니다.") / 조건에 따라 결과식을 선택합니다: double.IsFinite(value.X) && double.IsFinite(value.Y) ? value : throw new InvalidOperationException("보간 계산 결과가 유한한 값이 아닙니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("보간 계산 결과가 유한한 값이 아닙니다.")
+L000274 |         private static ST_ALIGN_CORRECTION Finite(ST_ALIGN_CORRECTION value) => double.IsFinite(value.X) && double.IsFinite(value.Y) ? value : throw new InvalidOperationException("보간 계산 결과가 유한한 값이 아닙니다."); ⟦EOL⟧
+// 해설 L275: 구문 블록 경계입니다.
+L000275 |     } ⟦EOL⟧
+L000276 |  ⟦EOL⟧
+// 해설 L277: 타입의 구조/상속 선언입니다: public sealed record ST_ALIGN_INTERPOLATION_KEY(string Name, double X, double Y, double? CorrectionX = null, double? CorrectionY = null);
+L000277 |     public sealed record ST_ALIGN_INTERPOLATION_KEY(string Name, double X, double Y, double? CorrectionX = null, double? CorrectionY = null); ⟦EOL⟧
+// 해설 L278: 타입의 구조/상속 선언입니다: public sealed record ST_ALIGN_INTERPOLATION_ROW(ST_ALIGN_INTERPOLATION_KEY Left, ST_ALIGN_INTERPOLATION_KEY Right)
+L000278 |     public sealed record ST_ALIGN_INTERPOLATION_ROW(ST_ALIGN_INTERPOLATION_KEY Left, ST_ALIGN_INTERPOLATION_KEY Right) ⟦EOL⟧
+// 해설 L279: 구문 블록 경계입니다.
+L000279 |     { ⟦EOL⟧
+// 해설 L280: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW.Y
+L000280 |         public double Y => Left.Y; ⟦EOL⟧
+// 해설 L281: 구문 블록 경계입니다.
+L000281 |     } ⟦EOL⟧
+L000282 |  ⟦EOL⟧
+// 해설 L283: 타입의 구조/상속 선언입니다: public readonly record struct ST_ALIGN_CORRECTION(double X, double Y);
+L000283 |     public readonly record struct ST_ALIGN_CORRECTION(double X, double Y); ⟦EOL⟧
+// 해설 L284: 구문 블록 경계입니다.
+L000284 | } ⟦EOL⟧
+L000285 |  ⟦EOL⟧
+// 해설 L286: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review {
+L000286 | namespace Drilling.Common.Review { ⟦EOL⟧
+// 해설 L287: 타입의 구조/상속 선언입니다: public enum EN_VISION_FLIP_TYPE
+L000287 |     public enum EN_VISION_FLIP_TYPE ⟦EOL⟧
+// 해설 L288: 구문 블록 경계입니다.
+L000288 |     { ⟦EOL⟧
+// 해설 L289: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.EN_VISION_FLIP_TYPE.Normal
+L000289 |         Normal = 0, ⟦EOL⟧
+// 해설 L290: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.EN_VISION_FLIP_TYPE.XFlip
+L000290 |         XFlip = 1, ⟦EOL⟧
+// 해설 L291: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.EN_VISION_FLIP_TYPE.YFlip
+L000291 |         YFlip = 2, ⟦EOL⟧
+// 해설 L292: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.EN_VISION_FLIP_TYPE.XyFlip
+L000292 |         XyFlip = 4 ⟦EOL⟧
+// 해설 L293: 구문 블록 경계입니다.
+L000293 |     } ⟦EOL⟧
+L000294 |  ⟦EOL⟧
+// 해설 L295: 타입의 구조/상속 선언입니다: public readonly record struct ST_REVIEW_COORDINATE_OFFSET(double X, double Y);
+L000295 |     public readonly record struct ST_REVIEW_COORDINATE_OFFSET(double X, double Y); ⟦EOL⟧
+// 해설 L296: 타입의 구조/상속 선언입니다: public static class CReviewManager {
+L000296 |     public static class CReviewManager { ⟦EOL⟧
+// 해설 L297: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_COORDINATE_OFFSET Drilling.Common.Review.CReviewManager.VisionErrorToStageOffset(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE)
+L000297 |         public static ST_REVIEW_COORDINATE_OFFSET VisionErrorToStageOffset(double visionErrorX, double visionErrorY, EN_VISION_FLIP_TYPE flipType) ⟦EOL⟧
+// 해설 L298: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000298 |         { ⟦EOL⟧
+// 해설 L299: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000299 |             // @좌표 [옵셋적용] Vision→Stage - XY 교환을 먼저 수행한 뒤 X/Y Flip을 순서대로 적용한다. ⟦EOL⟧
+// 해설 L300: 지역 변수를 선언합니다: var transformedX = visionErrorX; / 변수의 초기값을 지정합니다: transformedX = visionErrorX
+L000300 |             var transformedX = visionErrorX; ⟦EOL⟧
+// 해설 L301: 지역 변수를 선언합니다: var transformedY = visionErrorY; / 변수의 초기값을 지정합니다: transformedY = visionErrorY
+L000301 |             var transformedY = visionErrorY; ⟦EOL⟧
+// 해설 L302: 함수·델리게이트 또는 객체 생성자를 호출합니다: flipType.HasFlag(EN_VISION_FLIP_TYPE.XyFlip) / 조건에 따라 분기합니다: if (flipType.HasFlag(EN_VISION_FLIP_TYPE.XyFlip))
+L000302 |             if (flipType.HasFlag(EN_VISION_FLIP_TYPE.XyFlip)) ⟦EOL⟧
+// 해설 L303: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000303 |             { ⟦EOL⟧
+// 해설 L304: 값을 대상에 대입합니다: (transformedX, transformedY) = (transformedY, transformedX)
+L000304 |                 (transformedX, transformedY) = (transformedY, transformedX); ⟦EOL⟧
+// 해설 L305: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000305 |             } ⟦EOL⟧
+L000306 |  ⟦EOL⟧
+// 해설 L307: 함수·델리게이트 또는 객체 생성자를 호출합니다: flipType.HasFlag(EN_VISION_FLIP_TYPE.XFlip) / 조건에 따라 분기합니다: if (flipType.HasFlag(EN_VISION_FLIP_TYPE.XFlip))
+L000307 |             if (flipType.HasFlag(EN_VISION_FLIP_TYPE.XFlip)) ⟦EOL⟧
+// 해설 L308: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000308 |             { ⟦EOL⟧
+// 해설 L309: 값을 대상에 대입합니다: transformedX = -transformedX
+L000309 |                 transformedX = -transformedX; ⟦EOL⟧
+// 해설 L310: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000310 |             } ⟦EOL⟧
+L000311 |  ⟦EOL⟧
+// 해설 L312: 함수·델리게이트 또는 객체 생성자를 호출합니다: flipType.HasFlag(EN_VISION_FLIP_TYPE.YFlip) / 조건에 따라 분기합니다: if (flipType.HasFlag(EN_VISION_FLIP_TYPE.YFlip))
+L000312 |             if (flipType.HasFlag(EN_VISION_FLIP_TYPE.YFlip)) ⟦EOL⟧
+// 해설 L313: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000313 |             { ⟦EOL⟧
+// 해설 L314: 값을 대상에 대입합니다: transformedY = -transformedY
+L000314 |                 transformedY = -transformedY; ⟦EOL⟧
+// 해설 L315: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000315 |             } ⟦EOL⟧
+L000316 |  ⟦EOL⟧
+// 해설 L317: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_COORDINATE_OFFSET(transformedX, transformedY) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_COORDINATE_OFFSET(transformedX, transformedY);
+L000317 |             return new ST_REVIEW_COORDINATE_OFFSET(transformedX, transformedY); ⟦EOL⟧
+// 해설 L318: 구문 블록 경계입니다 · 소속 VisionErrorToStageOffset.
+L000318 |         } ⟦EOL⟧
+// 해설 L319: 구문 블록 경계입니다.
+L000319 |     } ⟦EOL⟧
+// 해설 L320: 구문 블록 경계입니다.
+L000320 | } ⟦EOL⟧

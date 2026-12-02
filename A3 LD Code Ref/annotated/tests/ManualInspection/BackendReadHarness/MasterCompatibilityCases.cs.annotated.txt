@@ -1,0 +1,164 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Reflection;
+L000003 | using System.Reflection; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Interface;
+L000004 | using Drilling.Common.Interface; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Product;
+L000005 | using Drilling.Common.Product; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.File.Product;
+L000006 | using Drilling.File.Product; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000007 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000008 |  ⟦EOL⟧
+// 해설 L9: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000009 | internal static partial class Program ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | { ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MasterCompatibilityCases()
+L000011 |     private static async Task MasterCompatibilityCases() ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000012 |     { ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.ProductFieldNames.Select((name,index)=>(name,index)) .ToDictionary(pair=>pair.name,pair=>pair.name switch { "H_GLASSID"=>"SYNTHETIC-GLASS", "LOTID"=>"SYNTHETIC-LOT", "PPID"=>"QA", "PRODUCTID"=>"PRODUCT… / 함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.ProductFieldNames.Select((name,index)=>(name,index))
+L000013 |         static Dictionary<string,string> StageFields() => CStageGlassDataMap.ProductFieldNames.Select((name,index)=>(name,index)) ⟦EOL⟧
+// 해설 L14: 값별 결과식을 선택합니다: pair.name switch { "H_GLASSID"=>"SYNTHETIC-GLASS", "LOTID"=>"SYNTHETIC-LOT", "PPID"=>"QA", "PRODUCTID"=>"PRODUCT-1", "JUDGEMENT"=>"NG", _=>"V"+pair.index.ToString(CultureInfo.InvariantCulture) }
+L000014 |             .ToDictionary(pair=>pair.name,pair=>pair.name switch ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다 · 소속 StageFields.
+L000015 |             { ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<string, string> StageFields()
+L000016 |                 "H_GLASSID"=>"SYNTHETIC-GLASS", "LOTID"=>"SYNTHETIC-LOT", "PPID"=>"QA", "PRODUCTID"=>"PRODUCT-1", ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: pair.index.ToString(CultureInfo.InvariantCulture)
+L000017 |                 "JUDGEMENT"=>"NG", _=>"V"+pair.index.ToString(CultureInfo.InvariantCulture) ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<string, string> StageFields()
+L000018 |             },StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L19: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000019 |         // Invoke only the existing pure static mapper. No ProductManager, CMelsec, equipment ⟦EOL⟧
+// 해설 L20: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000020 |         // Manager, Root, App or device object is constructed by these compatibility checks. ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Product.ST_PRODUCT_INFO Info(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.DateTimeOffset, string)
+L000021 |         static ST_PRODUCT_INFO Info(IReadOnlyDictionary<string,string> fields,DateTimeOffset created,string ppid="") ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CProductManager).GetMethod("CreateProductInfo",BindingFlags.NonPublic|BindingFlags.Static)! .Invoke(null,[fields["H_GLASSID"],fields["LOTID"],"SYNTHETIC-PROCESS",ppid,fields,created]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CProductManager).GetMethod("CreateProductInfo",BindingFlags.NonPublic|BindingFlags.Static)
+L000022 |             => (ST_PRODUCT_INFO)typeof(CProductManager).GetMethod("CreateProductInfo",BindingFlags.NonPublic|BindingFlags.Static)! ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Product.ST_PRODUCT_INFO Info(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.DateTimeOffset, string)
+L000023 |                 .Invoke(null,[fields["H_GLASSID"],fields["LOTID"],"SYNTHETIC-PROCESS",ppid,fields,created])!; ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(info, new(new Dictionary<string,string>{{"CUSTOM_PROCESS_FACTOR","1.25"}}), new(EN_PRODUCT_PROCESS_STATE.NotStarted,"PENDING",null,null,null), new(EN_PRODUCT_PROCESS_STATE.NotStarted,"PENDING",null), new(EN_PRODUCT_P…
+L000024 |         static ST_PRODUCT_DATA Product(ST_PRODUCT_INFO info) => new(info, ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(new Dictionary<string,string>{{"CUSTOM_PROCESS_FACTOR","1.25"}}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,string>{{"CUSTOM_PROCESS_FACTOR","1.25"}}
+L000025 |             new(new Dictionary<string,string>{{"CUSTOM_PROCESS_FACTOR","1.25"}}), ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_PRODUCT_PROCESS_STATE.NotStarted,"PENDING",null,null,null)
+L000026 |             new(EN_PRODUCT_PROCESS_STATE.NotStarted,"PENDING",null,null,null), ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_PRODUCT_PROCESS_STATE.NotStarted,"PENDING",null)
+L000027 |             new(EN_PRODUCT_PROCESS_STATE.NotStarted,"PENDING",null), ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: RecipeId="QA" / 값을 대상에 대입합니다: BeamNo=11 / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(EN_PRODUCT_PROCESS_STATE.NotStarted,null,[]){RecipeId="QA",BeamNo=11} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new([])
+L000028 |             new(EN_PRODUCT_PROCESS_STATE.NotStarted,null,[]){RecipeId="QA",BeamNo=11},new([])); ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · (Drilling.File.Product.CProductFile File, string Root) Store()
+L000029 |         static (CProductFile File,string Root) Store() ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 Store.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetTempPath(),"A3MasterCompatibilityTests",Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetTempPath() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var root=Path.Combine(Path.GetTempPath(),"A3MasterCompatibilityTests",Guid.NewGuid().ToString("N")); / 변수의 초기값을 지정합니다: root=Path.Combine(Path.GetTempPath(),"A3MasterCompatibilityTests",Guid.NewGuid().ToString("N"))
+L000031 |             var root=Path.Combine(Path.GetTempPath(),"A3MasterCompatibilityTests",Guid.NewGuid().ToString("N")); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CProductFile(Path.Combine(root,"Config")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,"Config") / 호출자에게 값 또는 제어를 반환합니다: return(new CProductFile(Path.Combine(root,"Config")),root);
+L000032 |             return(new CProductFile(Path.Combine(root,"Config")),root); ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 Store.
+L000033 |         } ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: DateTimeOffset.Parse("2026-11-24T10:20:30+09:00",CultureInfo.InvariantCulture) / 지역 변수를 선언합니다: var created=DateTimeOffset.Parse("2026-11-24T10:20:30+09:00",CultureInfo.InvariantCulture); / 변수의 초기값을 지정합니다: created=DateTimeOffset.Parse("2026-11-24T10:20:30+09:00",CultureInfo.InvariantCulture)
+L000034 |         var created=DateTimeOffset.Parse("2026-11-24T10:20:30+09:00",CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L35: 비동기 완료를 기다립니다: await Check("master_stage_product_fields_roundtrip_preserves_ppid_and_separate_recipe_parameters",async()=> { var stage=StageFields();stage["UNTRUSTED_EXTRA"]="not-a-host-field";stage["PRODUCT_RESULT"]="OK"; var snapshot=new ST_ST / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("master_stage_product_fields_roundtrip_preserves_ppid_and_separate_recipe_parameters",async()=> { var stage=StageFields();stage["UNTRUSTED_EXTRA"]="not-a-host-field";stage["PRODUCT_RESULT"]="OK"; var snapshot=new S…
+L000035 |         await Check("master_stage_product_fields_roundtrip_preserves_ppid_and_separate_recipe_parameters",async()=> ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000036 |         { ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: stage["UNTRUSTED_EXTRA"]="not-a-host-field" / 값을 대상에 대입합니다: stage["PRODUCT_RESULT"]="OK" / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields() / 지역 변수를 선언합니다: var stage=StageFields(); / 변수의 초기값을 지정합니다: stage=StageFields()
+L000037 |             var stage=StageFields();stage["UNTRUSTED_EXTRA"]="not-a-host-field";stage["PRODUCT_RESULT"]="OK"; ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(snapshot.Values,created) / 지역 변수를 선언합니다: var snapshot=new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created); / 지역 변수를 선언합니다: var info=Info(snapshot.Values,created); / 변수의 초기값을 지정합니다: snapshot=new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created) / 변수의 초기값을 지정합니다: info=Info(snapshot.Values,created)
+L000038 |             var snapshot=new ST_STAGE_GLASS_DATA_SNAPSHOT(stage,created);var info=Info(snapshot.Values,created); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(snapshot.GlassId=="SYNTHETIC-GLASS"&&snapshot.LotId=="SYNTHETIC-LOT"&&snapshot.Ppid=="QA")
+L000039 |             True(snapshot.GlassId=="SYNTHETIC-GLASS"&&snapshot.LotId=="SYNTHETIC-LOT"&&snapshot.Ppid=="QA"); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(info.Get("PPID")==snapshot.Ppid&&info.Get("PRODUCT_RESULT")=="PENDING"&&info.Get("UNTRUSTED_EXTRA")=="") / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.Get("PPID") / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.Get("PRODUCT_RESULT") / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.Get("UNTRUSTED_EXTRA")
+L000040 |             True(info.Get("PPID")==snapshot.Ppid&&info.Get("PRODUCT_RESULT")=="PENDING"&&info.Get("UNTRUSTED_EXTRA")==""); ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: var(store,_)=Store() / 비동기 완료를 기다립니다: await store.SaveActive(Product(info)) / 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Store() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(Product(info)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Product(info) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive() / 지역 변수를 선언합니다: var loaded=(await store.LoadActive())!; / 변수의 초기값을 지정합니다: loaded=(await store.LoadActive())!
+L000041 |             var(store,_)=Store();await store.SaveActive(Product(info));var loaded=(await store.LoadActive())!; ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(CStageGlassDataMap.ProductFieldNames.All(name=>loaded.Product.Get(name)==stage[name])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CStageGlassDataMap.ProductFieldNames.All(name=>loaded.Product.Get(name)==stage[name]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get(name)
+L000042 |             True(CStageGlassDataMap.ProductFieldNames.All(name=>loaded.Product.Get(name)==stage[name])); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.GlassId==snapshot.GlassId&&loaded.RecipeId==snapshot.Ppid&&loaded.CreatedAt==created &&loaded.Parameters["CUSTOM_PROCESS_FACTOR"]=="1.25"&&!loaded.Parameters.ContainsKey("JUDGEMENT")&&!loaded.Parameters.Conta…
+L000043 |             True(loaded.GlassId==snapshot.GlassId&&loaded.RecipeId==snapshot.Ppid&&loaded.CreatedAt==created ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Parameters.ContainsKey("JUDGEMENT") / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Parameters.ContainsKey("PPID")
+L000044 |                 &&loaded.Parameters["CUSTOM_PROCESS_FACTOR"]=="1.25"&&!loaded.Parameters.ContainsKey("JUDGEMENT")&&!loaded.Parameters.ContainsKey("PPID")); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Info(snapshot.Values,created,"SELECTED-OVERRIDE").Get("PPID")=="SELECTED-OVERRIDE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(snapshot.Values,created,"SELECTED-OVERRIDE").Get("PPID") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(snapshot.Values,created,"SELECTED-OVERRIDE")
+L000045 |             True(Info(snapshot.Values,created,"SELECTED-OVERRIDE").Get("PPID")=="SELECTED-OVERRIDE"); ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MasterCompatibilityCases()
+L000046 |         }); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Check("master_product_result_and_stage_judgement_remain_distinct_after_actual_file_roundtrip",async()=> { foreach(var values in new[]{(Stage:"NG",Process:"OK",Expected:EN_PRODUCT_RESULT.OK),(Stage:"OK",Process:"NG",Expected: / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("master_product_result_and_stage_judgement_remain_distinct_after_actual_file_roundtrip",async()=> { foreach(var values in new[]{(Stage:"NG",Process:"OK",Expected:EN_PRODUCT_RESULT.OK),(Stage:"OK",Process:"NG",Expec…
+L000047 |         await Check("master_product_result_and_stage_judgement_remain_distinct_after_actual_file_roundtrip",async()=> ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 컬렉션 요소를 순회합니다: foreach (var values in new[]{(Stage:"NG",Process:"OK",Expected:EN_PRODUCT_RESULT.OK),(Stage:"OK",Process:"NG",Expected:EN_PRODUCT_RESULT.NG)})
+L000049 |             foreach(var values in new[]{(Stage:"NG",Process:"OK",Expected:EN_PRODUCT_RESULT.OK),(Stage:"OK",Process:"NG",Expected:EN_PRODUCT_RESULT.NG)}) ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000050 |             { ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: stage["JUDGEMENT"]=values.Stage / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields() / 지역 변수를 선언합니다: var stage=StageFields(); / 변수의 초기값을 지정합니다: stage=StageFields()
+L000051 |                 var stage=StageFields();stage["JUDGEMENT"]=values.Stage; ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: Product(Info(stage,created).Set("PRODUCT_RESULT",values.Process).Set("PRODUCT_STATE","COMPLETED")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(stage,created).Set("PRODUCT_RESULT",values.Process).Set("PRODUCT_STATE","COMPLETED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(stage,created).Set("PRODUCT_RESULT",values.Process) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(stage,created) / 지역 변수를 선언합니다: var product=Product(Info(stage,created).Set("PRODUCT_RESULT",values.Process).Set("PRODUCT_STATE","COMPLETED")); / 변수의 초기값을 지정합니다: product=Produc
+L000052 |                 var product=Product(Info(stage,created).Set("PRODUCT_RESULT",values.Process).Set("PRODUCT_STATE","COMPLETED")); ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: var(store,_)=Store() / 비동기 완료를 기다립니다: await store.SaveActive(product) / 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Store() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(product) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive() / 지역 변수를 선언합니다: var loaded=(await store.LoadActive())!; / 변수의 초기값을 지정합니다: loaded=(await store.LoadActive())!
+L000053 |                 var(store,_)=Store();await store.SaveActive(product);var loaded=(await store.LoadActive())!; ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.Result==values.Expected&&loaded.Product.Get("JUDGEMENT")==values.Stage&&loaded.Product.Get("PRODUCT_RESULT")==values.Process&&loaded.State==EN_PRODUCT_STATE.Completed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get("JUDGEMENT") / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get("PRODUCT_RESULT")
+L000054 |                 True(loaded.Result==values.Expected&&loaded.Product.Get("JUDGEMENT")==values.Stage&&loaded.Product.Get("PRODUCT_RESULT")==values.Process&&loaded.State==EN_PRODUCT_STATE.Completed); ⟦EOL⟧
+// 해설 L55: 비동기 완료를 기다립니다: await store.SaveActive(loaded) / 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(loaded) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True((await store.LoadActive())!.Result==values.Expected) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive()
+L000055 |                 await store.SaveActive(loaded);True((await store.LoadActive())!.Result==values.Expected); ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000056 |             } ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MasterCompatibilityCases()
+L000057 |         }); ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await Check("master_legacy_judgement_only_active_product_fallback_survives_new_writer",async()=> { var(store,root)=Store();var directory=Path.Combine(root,"Data","Product");Directory.CreateDirectory(directory); await System.IO.Fil / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("master_legacy_judgement_only_active_product_fallback_survives_new_writer",async()=> { var(store,root)=Store();var directory=Path.Combine(root,"Data","Product");Directory.CreateDirectory(directory); await System.IO…
+L000058 |         await Check("master_legacy_judgement_only_active_product_fallback_survives_new_writer",async()=> ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000059 |         { ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: var(store,root)=Store() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Store() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(root,"Data","Product") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(directory) / 지역 변수를 선언합니다: var directory=Path.Combine(root,"Data","Product"); / 변수의 초기값을 지정합니다: directory=Path.Combine(root,"Data","Product")
+L000060 |             var(store,root)=Store();var directory=Path.Combine(root,"Data","Product");Directory.CreateDirectory(directory); ⟦EOL⟧
+// 해설 L61: 비동기 완료를 기다립니다: await System.IO.File.WriteAllTextAsync(Path.Combine(directory,"ActiveProduct.csv"), "TYPE,NAME,VALUE\r\nPRODUCT,H_GLASSID,LEGACY-SYNTHETIC\r\nPRODUCT,PPID,QA\r\nPRODUCT,JUDGEMENT,NG\r\nPRODUCT,PRODUCT_STATE,COMPLETED\r\nRECIPE,CUS / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.IO.File.WriteAllTextAsync(Path.Combine(directory,"ActiveProduct.csv"), "TYPE,NAME,VALUE\r\nPRODUCT,H_GLASSID,LEGACY-SYNTHETIC\r\nPRODUCT,PPID,QA\r\nPRODUCT,JUDGEMENT,NG\r\nPRODUCT,PRODUCT_STATE,COMPLETED\r\nRECIPE… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(d
+L000061 |             await System.IO.File.WriteAllTextAsync(Path.Combine(directory,"ActiveProduct.csv"), ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MasterCompatibilityCases()
+L000062 |                 "TYPE,NAME,VALUE\r\nPRODUCT,H_GLASSID,LEGACY-SYNTHETIC\r\nPRODUCT,PPID,QA\r\nPRODUCT,JUDGEMENT,NG\r\nPRODUCT,PRODUCT_STATE,COMPLETED\r\nRECIPE,CUSTOM_PROCESS_FACTOR,1.25\r\n"); ⟦EOL⟧
+// 해설 L63: 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(old.Result==EN_PRODUCT_RESULT.NG&&old.Product.Get("PRODUCT_RESULT")==""&&old.RecipeId=="QA") / 함수·델리게이트 또는 객체 생성자를 호출합니다: old.Product.Get("PRODUCT_RESULT") / 지역 변수를 선언합니다: var old=(await store.LoadActive())!; / 변수의 초기값을 지정합니다: old=(await store.LoadActive())!
+L000063 |             var old=(await store.LoadActive())!;True(old.Result==EN_PRODUCT_RESULT.NG&&old.Product.Get("PRODUCT_RESULT")==""&&old.RecipeId=="QA"); ⟦EOL⟧
+// 해설 L64: 비동기 완료를 기다립니다: await store.SaveActive(old) / 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(old) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive() / 지역 변수를 선언합니다: var loaded=(await store.LoadActive())!; / 변수의 초기값을 지정합니다: loaded=(await store.LoadActive())!
+L000064 |             await store.SaveActive(old);var loaded=(await store.LoadActive())!; ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(loaded.Result==EN_PRODUCT_RESULT.NG&&loaded.Product.Get("JUDGEMENT")=="NG"&&loaded.Parameters["CUSTOM_PROCESS_FACTOR"]=="1.25") / 함수·델리게이트 또는 객체 생성자를 호출합니다: loaded.Product.Get("JUDGEMENT")
+L000065 |             True(loaded.Result==EN_PRODUCT_RESULT.NG&&loaded.Product.Get("JUDGEMENT")=="NG"&&loaded.Parameters["CUSTOM_PROCESS_FACTOR"]=="1.25"); ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MasterCompatibilityCases()
+L000066 |         }); ⟦EOL⟧
+// 해설 L67: 비동기 완료를 기다립니다: await Check("master_stage_product_roundtrip_retains_review_run_identity_and_separates_repeated_glass_runs",async()=> { var mapper=typeof(CManualInspectionBackend).GetMethod("CreateRunIdentity",BindingFlags.NonPublic|BindingFlags.S / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("master_stage_product_roundtrip_retains_review_run_identity_and_separates_repeated_glass_runs",async()=> { var mapper=typeof(CManualInspectionBackend).GetMethod("CreateRunIdentity",BindingFlags.NonPublic|BindingFla…
+L000067 |         await Check("master_stage_product_roundtrip_retains_review_run_identity_and_separates_repeated_glass_runs",async()=> ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000068 |         { ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: typeof(CManualInspectionBackend).GetMethod("CreateRunIdentity",BindingFlags.NonPublic|BindingFlags.Static) / 지역 변수를 선언합니다: var mapper=typeof(CManualInspectionBackend).GetMethod("CreateRunIdentity",BindingFlags.NonPublic|BindingFlags.Static)!; / 변수의 초기값을 지정합니다: mapper=typeof(CManualInspectionBackend).GetMethod("CreateRunIdentity",BindingFlags.NonPublic|BindingFlags.Static)!
+L000069 |             var mapper=typeof(CManualInspectionBackend).GetMethod("CreateRunIdentity",BindingFlags.NonPublic|BindingFlags.Static)!; ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: mapper.Invoke(null, [selected,p.ProductId,p.GlassId,p.RecipeId,p.CreatedAt,null,0d,0d])
+L000070 |             string Run(ST_PRODUCT_DATA p,string selected="QA") => (string)mapper.Invoke(null, ⟦EOL⟧
+// 해설 L71: 선언·서명/매개변수·접근 조건입니다 · string Run(Drilling.Common.Product.ST_PRODUCT_DATA, string)
+L000071 |                 [selected,p.ProductId,p.GlassId,p.RecipeId,p.CreatedAt,null,0d,0d])!; ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: Product(Info(StageFields(),created)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(StageFields(),created) / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageFields() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Product(Info(StageFields(),created.AddSeconds(1))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Info(StageFields(),created.AddSeconds(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: created.AddSeconds(1) / 지역 변수를 선언합니다: var first=Product(Info(StageFields(),created)); / 지역 변수를 선언합니다: var second=Product(Info(StageFields(),created.AddSeconds(1))); / 변수의 초기값을 지정합니다: first=Product
+L000072 |             var first=Product(Info(StageFields(),created));var second=Product(Info(StageFields(),created.AddSeconds(1))); ⟦EOL⟧
+// 해설 L73: 값을 대상에 대입합니다: var(store,_)=Store() / 비동기 완료를 기다립니다: await store.SaveActive(first) / 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Store() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(first) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive() / 지역 변수를 선언합니다: var loadedFirst=(await store.LoadActive())!; / 변수의 초기값을 지정합니다: loadedFirst=(await store.LoadActive())!
+L000073 |             var(store,_)=Store();await store.SaveActive(first);var loadedFirst=(await store.LoadActive())!; ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Run(first)==Run(loadedFirst)&&loadedFirst.ProductId=="PRODUCT-1"&&loadedFirst.CreatedAt==created) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(first) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedFirst)
+L000074 |             True(Run(first)==Run(loadedFirst)&&loadedFirst.ProductId=="PRODUCT-1"&&loadedFirst.CreatedAt==created); ⟦EOL⟧
+// 해설 L75: 비동기 완료를 기다립니다: await store.SaveActive(second) / 비동기 완료를 기다립니다: await store.LoadActive() / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveActive(second) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadActive() / 지역 변수를 선언합니다: var loadedSecond=(await store.LoadActive())!; / 변수의 초기값을 지정합니다: loadedSecond=(await store.LoadActive())!
+L000075 |             await store.SaveActive(second);var loadedSecond=(await store.LoadActive())!; ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(loadedFirst.GlassId==loadedSecond.GlassId&&loadedFirst.ProductId==loadedSecond.ProductId&&Run(loadedFirst)!=Run(loadedSecond)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedFirst) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedSecond)
+L000076 |             True(loadedFirst.GlassId==loadedSecond.GlassId&&loadedFirst.ProductId==loadedSecond.ProductId&&Run(loadedFirst)!=Run(loadedSecond)); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(Run(loadedSecond,"OTHER-SELECTED-RECIPE")!=Run(loadedSecond)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedSecond,"OTHER-SELECTED-RECIPE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Run(loadedSecond)
+L000077 |             True(Run(loadedSecond,"OTHER-SELECTED-RECIPE")!=Run(loadedSecond)); ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.MasterCompatibilityCases()
+L000078 |         }); ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 MasterCompatibilityCases.
+L000079 |     } ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다.
+L000080 | } ⟦EOL⟧

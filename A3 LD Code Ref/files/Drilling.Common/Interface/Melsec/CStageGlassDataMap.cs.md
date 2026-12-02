@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | ae42e0681f9e8510476ad367eb29714feae95abc2dc1b4fb9e1af2129fc01eb3 |
 | 파일 분류 | code |
 | 원본 크기/행 | 7,456 bytes / 157 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -52,14 +52,14 @@
 
 ### PropertyDeclaration `Address` · L14–14
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L14-L14)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD.Address |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:71:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -79,14 +79,14 @@
 
 ### PropertyDeclaration `GlassId` · L21–21
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L21-L21)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT.GlassId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:392:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -106,14 +106,14 @@
 
 ### PropertyDeclaration `LotId` · L22–22
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L22-L22)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT.LotId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:392:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -133,14 +133,14 @@
 
 ### PropertyDeclaration `Ppid` · L23–23
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L23-L23)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT.Ppid |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:392:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -160,14 +160,14 @@
 
 ### FieldDeclaration `BaseWordAddress` · L29–29
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L29-L29)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CStageGlassDataMap.BaseWordAddress |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -181,14 +181,14 @@
 
 ### FieldDeclaration `MapIdPrefix` · L30–30
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L30-L30)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CStageGlassDataMap.MapIdPrefix |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -202,14 +202,14 @@
 
 ### FieldDeclaration `Specs` · L34–79
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:34–79](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L34-L79)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:34–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L34-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CStageGlassDataMap.ST_FIELD_SPEC> Drilling.Common.Interface.CStageGlassDataMap.Specs |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.CStageGlassDataMap.ST_FIELD_SPEC> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -314,14 +314,14 @@
 
 ### PropertyDeclaration `ProductFieldNames` · L81–81
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L81-L81)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CStageGlassDataMap.ProductFieldNames |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -345,14 +345,14 @@
 
 ### GetAccessorDeclaration `get_ProductFieldNames` · L81–81
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L81-L81)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CStageGlassDataMap.ProductFieldNames.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -360,14 +360,14 @@
 
 ### PropertyDeclaration `Fields` · L82–82
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L82-L82)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD> Drilling.Common.Interface.CStageGlassDataMap.Fields |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -387,14 +387,14 @@
 
 ### GetAccessorDeclaration `get_Fields` · L82–82
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L82-L82)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD> Drilling.Common.Interface.CStageGlassDataMap.Fields.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -402,14 +402,14 @@
 
 ### PropertyDeclaration `MapIds` · L83–83
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L83-L83)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CStageGlassDataMap.MapIds |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -433,14 +433,14 @@
 
 ### GetAccessorDeclaration `get_MapIds` · L83–83
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L83-L83)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L83-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Interface.CStageGlassDataMap.MapIds.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -448,14 +448,14 @@
 
 ### MethodDeclaration `IsMapRow` · L85–85
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L85-L85)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L85-L85)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CStageGlassDataMap.IsMapRow(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 입력 계약:
 
@@ -467,7 +467,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3061–3061](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3061-L3061) | CStageGlassDataMap.IsMapRow | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3061–3061](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3061-L3061) | CStageGlassDataMap.IsMapRow | False |
 
 호출하는 대상과 해석 범위:
 
@@ -485,14 +485,14 @@
 
 ### MethodDeclaration `ReadAsync` · L87–123
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:87–123](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L87-L123)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:87–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L87-L123)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT> Drilling.Common.Interface.CStageGlassDataMap.ReadAsync(Drilling.Common.Interface.CMelsec, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, static, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_SNAPSHOT> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 입력 계약:
 
@@ -505,7 +505,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4462–4462](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4462-L4462) | CStageGlassDataMap.ReadAsync | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4593–4593](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4593-L4593) | CStageGlassDataMap.ReadAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -620,20 +620,20 @@ flowchart TD
 
 ### MethodDeclaration `CreateFields` · L125–148
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:125–148](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L125-L148)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:125–148](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L125-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD> Drilling.Common.Interface.CStageGlassDataMap.CreateFields() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_STAGE_GLASS_DATA_MAP_FIELD> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L82-L82) | CreateFields | False |
+| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L82-L82) | CreateFields | False |
 
 호출하는 대상과 해석 범위:
 
@@ -689,14 +689,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatValue` · L150–156
 
-[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:150–156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L150-L156)
+[Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:150–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L150-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CStageGlassDataMap.FormatValue(object?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CStageGlassDataMap |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:814:ClassDeclaration |
 
 입력 계약:
 
@@ -708,7 +708,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L113-L113) | FormatValue | False |
+| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L113-L113) | FormatValue | False |
 
 호출하는 대상과 해석 범위:
 

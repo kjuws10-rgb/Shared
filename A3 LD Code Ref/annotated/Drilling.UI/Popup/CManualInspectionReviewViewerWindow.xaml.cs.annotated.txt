@@ -1,0 +1,226 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Popup/CManualInspectionReviewViewerWindow.xaml.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Popup;
+L000001 | namespace Drilling.UI.Popup; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000003 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000004 | using Drilling.UI.Views; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.ComponentModel;
+L000005 | using System.ComponentModel; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Runtime.CompilerServices;
+L000006 | using System.Runtime.CompilerServices; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000007 | using System.Windows; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000008 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L9: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
+L000009 | using System.Windows.Media; ⟦EOL⟧
+// 해설 L10: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000010 | using System.Windows.Threading; ⟦EOL⟧
+L000011 |  ⟦EOL⟧
+// 해설 L12: 타입의 구조/상속 선언입니다: public partial class CManualInspectionReviewViewerWindow : Window, INotifyPropertyChanged
+L000012 | public partial class CManualInspectionReviewViewerWindow : Window, INotifyPropertyChanged ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다.
+L000013 | { ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ISampleInspectionPreviewProvider Drilling.UI.Popup.CManualInspectionReviewViewerWindow._provider
+L000014 |     private readonly ISampleInspectionPreviewProvider _provider; ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(200) } / 변수의 초기값을 지정합니다: _cameraTimer = new(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(200) }
+L000015 |     private readonly DispatcherTimer _cameraTimer = new(DispatcherPriority.Background) ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 _cameraTimer.
+L000016 |     { ⟦EOL⟧
+// 해설 L17: 값을 대상에 대입합니다: Interval = TimeSpan.FromMilliseconds(200) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(200)
+L000017 |         Interval = TimeSpan.FromMilliseconds(200) ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 _cameraTimer.
+L000018 |     }; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreviewRequest Drilling.UI.Popup.CManualInspectionReviewViewerWindow._request
+L000019 |     private CSampleInspectionPreviewRequest _request; ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._lastMotion
+L000020 |     private CSampleResultMotionProgress? _lastMotion; ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Popup.CManualInspectionReviewViewerWindow._selectedCellNo
+L000021 |     private int _selectedCellNo; ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._glassImage
+L000022 |     private ImageSource? _glassImage; ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · ImageSource? Drilling.UI.Popup.CManualInspectionReviewViewerWindow._overlayImage
+L000023 |     private ImageSource? _overlayImage; ⟦EOL⟧
+// 해설 L24: 변수의 초기값을 지정합니다: _cellLabels = []
+L000024 |     private IReadOnlyList<CSampleCellPreviewLabel> _cellLabels = []; ⟦EOL⟧
+// 해설 L25: 변수의 초기값을 지정합니다: _shotRows = []
+L000025 |     private IReadOnlyList<ST_REVIEW_RUN_SHOT_MATRIX_ROW> _shotRows = []; ⟦EOL⟧
+// 해설 L26: 변수의 초기값을 지정합니다: _summary = ""
+L000026 |     private string _summary = ""; ⟦EOL⟧
+// 해설 L27: 변수의 초기값을 지정합니다: _shotViewTitle = "SHOT VIEW"
+L000027 |     private string _shotViewTitle = "SHOT VIEW"; ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Popup.CManualInspectionReviewViewerWindow._hasShotRows
+L000028 |     private bool _hasShotRows; ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CManualInspectionReviewViewerWindow(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000030 |     public CManualInspectionReviewViewerWindow( ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CManualInspectionReviewViewerWindow(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000031 |         ISampleInspectionPreviewProvider provider, ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CManualInspectionReviewViewerWindow(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000032 |         CSampleInspectionPreviewRequest request, ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CManualInspectionReviewViewerWindow(Drilling.UI.Views.ISampleInspectionPreviewProvider, Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000033 |         int selectedCellNo) ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다 · 소속 .ctor.
+L000034 |     { ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: _provider = provider ?? throw new ArgumentNullException(nameof(provider)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentNullException(nameof(provider)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(provider) / 예외를 발생/전달합니다: throw new ArgumentNullException(nameof(provider))
+L000035 |         _provider = provider ?? throw new ArgumentNullException(nameof(provider)); ⟦EOL⟧
+// 해설 L36: 값을 대상에 대입합니다: _request = request ?? throw new ArgumentNullException(nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentNullException(nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request) / 예외를 발생/전달합니다: throw new ArgumentNullException(nameof(request))
+L000036 |         _request = request ?? throw new ArgumentNullException(nameof(request)); ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: _selectedCellNo = selectedCellNo
+L000037 |         _selectedCellNo = selectedCellNo; ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: InitializeComponent()
+L000038 |         InitializeComponent(); ⟦EOL⟧
+// 해설 L39: 값을 대상에 대입합니다: DataContext = this
+L000039 |         DataContext = this; ⟦EOL⟧
+// 해설 L40: 복합 대입 또는 이벤트 구독/해지 표현입니다: _cameraTimer.Tick += (_, _) => { if (_request.Mode == "RESULT EDIT" && !ReferenceEquals(_lastMotion, _provider.SampleResultMotion)) RefreshSnapshot(followActiveShot: true); RefreshCamera(); }
+L000040 |         _cameraTimer.Tick += (_, _) => ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 .ctor.
+L000041 |         { ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_lastMotion, _provider.SampleResultMotion) / 조건에 따라 분기합니다: if (_request.Mode == "RESULT EDIT" && !ReferenceEquals(_lastMotion, _provider.SampleResultMotion))
+L000042 |             if (_request.Mode == "RESULT EDIT" && !ReferenceEquals(_lastMotion, _provider.SampleResultMotion)) ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot(followActiveShot: true)
+L000043 |                 RefreshSnapshot(followActiveShot: true); ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()
+L000044 |             RefreshCamera(); ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 .ctor.
+L000045 |         }; ⟦EOL⟧
+// 해설 L46: 복합 대입 또는 이벤트 구독/해지 표현입니다: Loaded += (_, _) => { RefreshSnapshot(followActiveShot: true); RefreshCamera(); _cameraTimer.Start(); }
+L000046 |         Loaded += (_, _) => ⟦EOL⟧
+// 해설 L47: 구문 블록 경계입니다 · 소속 .ctor.
+L000047 |         { ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot(followActiveShot: true)
+L000048 |             RefreshSnapshot(followActiveShot: true); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()
+L000049 |             RefreshCamera(); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: _cameraTimer.Start()
+L000050 |             _cameraTimer.Start(); ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 .ctor.
+L000051 |         }; ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: _cameraTimer.Stop() / 복합 대입 또는 이벤트 구독/해지 표현입니다: Closed += (_, _) => _cameraTimer.Stop()
+L000052 |         Closed += (_, _) => _cameraTimer.Stop(); ⟦EOL⟧
+// 해설 L53: 구문 블록 경계입니다 · 소속 .ctor.
+L000053 |     } ⟦EOL⟧
+L000054 |  ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · System.ComponentModel.PropertyChangedEventHandler? Drilling.UI.Popup.CManualInspectionReviewViewerWindow.PropertyChanged
+L000055 |     public event PropertyChangedEventHandler? PropertyChanged; ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · object Drilling.UI.Popup.CManualInspectionReviewViewerWindow.ReviewViewerCamera
+L000056 |     public object ReviewViewerCamera => _provider.ReviewViewerCamera; ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _glassImage, value)
+L000057 |     public ImageSource? GlassImage { get => _glassImage; private set => Set(ref _glassImage, value); } ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _overlayImage, value)
+L000058 |     public ImageSource? OverlayImage { get => _overlayImage; private set => Set(ref _overlayImage, value); } ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _cellLabels, value)
+L000059 |     public IReadOnlyList<CSampleCellPreviewLabel> CellLabels { get => _cellLabels; private set => Set(ref _cellLabels, value); } ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _shotRows, value)
+L000060 |     public IReadOnlyList<ST_REVIEW_RUN_SHOT_MATRIX_ROW> ShotRows { get => _shotRows; private set => Set(ref _shotRows, value); } ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _summary, value)
+L000061 |     public string Summary { get => _summary; private set => Set(ref _summary, value); } ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _shotViewTitle, value)
+L000062 |     public string ShotViewTitle { get => _shotViewTitle; private set => Set(ref _shotViewTitle, value); } ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: Set(ref _hasShotRows, value)
+L000063 |     public bool HasShotRows { get => _hasShotRows; private set => Set(ref _hasShotRows, value); } ⟦EOL⟧
+L000064 |  ⟦EOL⟧
+// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.UpdateRequest(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000065 |     public void UpdateRequest(CSampleInspectionPreviewRequest request, int selectedCellNo) ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 UpdateRequest.
+L000066 |     { ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: _request = request ?? throw new ArgumentNullException(nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentNullException(nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request) / 예외를 발생/전달합니다: throw new ArgumentNullException(nameof(request))
+L000067 |         _request = request ?? throw new ArgumentNullException(nameof(request)); ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: _selectedCellNo = selectedCellNo
+L000068 |         _selectedCellNo = selectedCellNo; ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot(followActiveShot: true)
+L000069 |         RefreshSnapshot(followActiveShot: true); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()
+L000070 |         RefreshCamera(); ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 UpdateRequest.
+L000071 |     } ⟦EOL⟧
+L000072 |  ⟦EOL⟧
+// 해설 L73: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshSnapshot(bool)
+L000073 |     private void RefreshSnapshot(bool followActiveShot = false) ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RefreshSnapshot.
+L000074 |     { ⟦EOL⟧
+// 해설 L75: 조건에 따라 결과식을 선택합니다: _request.Mode == "RESULT EDIT" ? _provider.SampleResultMotion : null / 지역 변수를 선언합니다: var motion = _request.Mode == "RESULT EDIT" ? _provider.SampleResultMotion : null; / 변수의 초기값을 지정합니다: motion = _request.Mode == "RESULT EDIT" ? _provider.SampleResultMotion : null
+L000075 |         var motion = _request.Mode == "RESULT EDIT" ? _provider.SampleResultMotion : null; ⟦EOL⟧
+// 해설 L76: 조건에 따라 분기합니다: if (followActiveShot && motion?.ActiveShot is { } shot && shot != _lastMotion?.ActiveShot)
+L000076 |         if (followActiveShot && motion?.ActiveShot is { } shot && shot != _lastMotion?.ActiveShot) ⟦EOL⟧
+// 해설 L77: 값을 대상에 대입합니다: _selectedCellNo = shot.CellNo
+L000077 |             _selectedCellNo = shot.CellNo; ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: _lastMotion = motion
+L000078 |         _lastMotion = motion; ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: _provider.BuildSampleReviewViewer(_request, _selectedCellNo) / 지역 변수를 선언합니다: var snapshot = _provider.BuildSampleReviewViewer(_request, _selectedCellNo); / 변수의 초기값을 지정합니다: snapshot = _provider.BuildSampleReviewViewer(_request, _selectedCellNo)
+L000079 |         var snapshot = _provider.BuildSampleReviewViewer(_request, _selectedCellNo); ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: _selectedCellNo = snapshot.SelectedCellNo
+L000080 |         _selectedCellNo = snapshot.SelectedCellNo; ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: GlassImage = snapshot.GlassImage
+L000081 |         GlassImage = snapshot.GlassImage; ⟦EOL⟧
+// 해설 L82: 값을 대상에 대입합니다: OverlayImage = snapshot.OverlayImage
+L000082 |         OverlayImage = snapshot.OverlayImage; ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: CellLabels = snapshot.CellLabels
+L000083 |         CellLabels = snapshot.CellLabels; ⟦EOL⟧
+// 해설 L84: 값을 대상에 대입합니다: ShotRows = snapshot.ShotRows as IReadOnlyList<ST_REVIEW_RUN_SHOT_MATRIX_ROW> ?? []
+L000084 |         ShotRows = snapshot.ShotRows as IReadOnlyList<ST_REVIEW_RUN_SHOT_MATRIX_ROW> ?? []; ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: Summary = snapshot.Summary
+L000085 |         Summary = snapshot.Summary; ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: ShotViewTitle = snapshot.ShotViewTitle
+L000086 |         ShotViewTitle = snapshot.ShotViewTitle; ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: HasShotRows = snapshot.HasShotRows
+L000087 |         HasShotRows = snapshot.HasShotRows; ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RefreshSnapshot.
+L000088 |     } ⟦EOL⟧
+L000089 |  ⟦EOL⟧
+// 해설 L90: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.CellButton_Click(object, RoutedEventArgs)
+L000090 |     private void CellButton_Click(object sender, RoutedEventArgs e) ⟦EOL⟧
+// 해설 L91: 구문 블록 경계입니다 · 소속 CellButton_Click.
+L000091 |     { ⟦EOL⟧
+// 해설 L92: 조건에 따라 분기합니다: if (sender is not Button { Tag: int cellNo } || cellNo <= 0 || cellNo == _selectedCellNo) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000092 |         if (sender is not Button { Tag: int cellNo } || cellNo <= 0 || cellNo == _selectedCellNo) return; ⟦EOL⟧
+// 해설 L93: 값을 대상에 대입합니다: _selectedCellNo = cellNo
+L000093 |         _selectedCellNo = cellNo; ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshSnapshot()
+L000094 |         RefreshSnapshot(); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()
+L000095 |         RefreshCamera(); ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 CellButton_Click.
+L000096 |     } ⟦EOL⟧
+L000097 |  ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCamera()
+L000098 |     private void GlassPreviewViewport_SizeChanged(object sender, SizeChangedEventArgs e) => RefreshCamera(); ⟦EOL⟧
+L000099 |  ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera()
+L000100 |     private void RefreshCamera() ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다 · 소속 RefreshCamera.
+L000101 |     { ⟦EOL⟧
+// 해설 L102: 조건에 따라 분기합니다: if (!IsLoaded) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000102 |         if (!IsLoaded) return; ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: _provider.RefreshSampleReviewViewerCamera( GlassPreviewViewport.ActualWidth, GlassPreviewViewport.ActualHeight)
+L000103 |         _provider.RefreshSampleReviewViewerCamera( ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera()
+L000104 |             GlassPreviewViewport.ActualWidth, ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.RefreshCamera()
+L000105 |             GlassPreviewViewport.ActualHeight); ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RefreshCamera.
+L000106 |     } ⟦EOL⟧
+L000107 |  ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: Close()
+L000108 |     private void CloseButton_Click(object sender, RoutedEventArgs e) => Close(); ⟦EOL⟧
+L000109 |  ⟦EOL⟧
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Popup.CManualInspectionReviewViewerWindow.Set<T>(ref T, T, string?)
+L000110 |     private void Set<T>(ref T field, T value, [CallerMemberName] string? propertyName = null) ⟦EOL⟧
+// 해설 L111: 구문 블록 경계입니다 · 소속 Set.
+L000111 |     { ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: EqualityComparer<T>.Default.Equals(field, value) / 조건에 따라 분기합니다: if (EqualityComparer<T>.Default.Equals(field, value)) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000112 |         if (EqualityComparer<T>.Default.Equals(field, value)) return; ⟦EOL⟧
+// 해설 L113: 값을 대상에 대입합니다: field = value
+L000113 |         field = value; ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, new PropertyChangedEventArgs(propertyName)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new PropertyChangedEventArgs(propertyName)
+L000114 |         PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName)); ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 Set.
+L000115 |     } ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다.
+L000116 | } ⟦EOL⟧

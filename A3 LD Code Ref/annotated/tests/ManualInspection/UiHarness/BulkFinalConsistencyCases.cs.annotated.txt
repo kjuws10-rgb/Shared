@@ -1,0 +1,333 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections;
+L000001 | using System.Collections; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000002 | using System.IO; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000004 | using System.Windows; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000005 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · int Program.BulkFinalConsistency()
+L000010 |     private static int BulkFinalConsistency() ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 BulkFinalConsistency.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<object>() / 지역 변수를 선언합니다: var observations = new List<object>(); / 변수의 초기값을 지정합니다: observations = new List<object>()
+L000012 |         var observations = new List<object>(); ⟦EOL⟧
+// 해설 L13: 예외 처리 범위입니다: try
+L000013 |         try ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 BulkFinalConsistency.
+L000014 |         { ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBulkFinalConfirmationCases(observations)
+L000015 |             RunBulkFinalConfirmationCases(observations); ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBulkFinalOutcomeCases(observations)
+L000016 |             RunBulkFinalOutcomeCases(observations); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: RunBulkFinalLayoutCases(observations)
+L000017 |             RunBulkFinalLayoutCases(observations); ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 BulkFinalConsistency.
+L000018 |         } ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_unexpected_exception", false, error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000019 |         catch (Exception error) { Test("bulk_final_unexpected_exception", false, error.ToString()); } ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: new[] { "Views/CManualInspectionView.xaml", "Views/CManualInspectionView.xaml.cs", "Views/CManualInspectionUiContract.cs", "Views/CManualInspectionMapControl.cs", "Views/CManualInspectionScatterControl.cs" } .ToDictionar… / 지역 변수를 선언합니다: var sourceHashes = new[] { "Views/CManualInspectionView.xaml", "Views/CManualInspectionView.xaml.cs", "Views/CManualInspectionUiContract.cs", "Views/CManualInspectionMapControl.cs", "Views/CManualInspectionScatterControl.cs" } .To / 변수의 초기값을 지정합니다: sourceHashes = new[] { "Vi
+L000020 |         var sourceHashes = new[] { "Views/CManualInspectionView.xaml", "Views/CManualInspectionView.xaml.cs", "Views/CManualInspectionUiContract.cs", "Views/CManualInspectionMapControl.cs", "Views/CManualInspectionScatterControl.cs" } ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource, path)))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource, path)))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource, path))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(Path.Combine(_uiSource, path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pa
+L000021 |             .ToDictionary(path => path, path => Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource, path)))).ToLowerInvariant()); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output, "ui-bulk-final-consistency-results.json"), JsonSerializer.Serialize(new { passed = _failures == 0, tests = Checks.Count, failures = _failures, checks = Checks, observations, source… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output, "ui-bulk-final-consistency-results.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(new { passed = _failures == 0, tests = Checks.Count, failures = _failures, checks = Checks, observations, sourceHashes, scope = "Actual source-l
+L000022 |         File.WriteAllText(Path.Combine(_output, "ui-bulk-final-consistency-results.json"), JsonSerializer.Serialize(new ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 BulkFinalConsistency.
+L000023 |         { ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · int Program.BulkFinalConsistency()
+L000024 |             passed = _failures == 0, tests = Checks.Count, failures = _failures, checks = Checks, observations, sourceHashes, ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · int Program.BulkFinalConsistency()
+L000025 |             scope = "Actual source-linked WPF controls/themes and immutable synthetic state transitions through a fake Controller. No production Controller/Manager, real CSV write/readback, monitor transform, motion, Vision, vendor or equipment executes. Persisted readback is independently covered by the Controller/Backend tests." ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: WriteIndented = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions { WriteIndented = true }
+L000026 |         }, new JsonSerializerOptions { WriteIndented = true })); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Bulk final consistency UI: {Checks.Count - _failures}/{Checks.Count}")
+L000027 |         Console.WriteLine($"Bulk final consistency UI: {Checks.Count - _failures}/{Checks.Count}"); ⟦EOL⟧
+// 해설 L28: 조건에 따라 결과식을 선택합니다: _failures == 0 ? 0 : 1 / 호출자에게 값 또는 제어를 반환합니다: return _failures == 0 ? 0 : 1;
+L000028 |         return _failures == 0 ? 0 : 1; ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 BulkFinalConsistency.
+L000029 |     } ⟦EOL⟧
+L000030 |  ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiSnapshot Program.BulkFinalState()
+L000031 |     private static CManualInspectionUiSnapshot BulkFinalState() ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 BulkFinalState.
+L000032 |     { ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: FinalOffsetFixture() / 지역 변수를 선언합니다: var initial = FinalOffsetFixture(); / 변수의 초기값을 지정합니다: initial = FinalOffsetFixture()
+L000033 |         var initial = FinalOffsetFixture(); ⟦EOL⟧
+// 해설 L34: 값을 대상에 대입합니다: WorkingJudge = "OK" / 값을 대상에 대입합니다: OriginalJudge = "OK" / 값을 대상에 대입합니다: WorkingXUm = 2 / 값을 대상에 대입합니다: WorkingYUm = -3 / 값을 대상에 대입합니다: OriginalXUm = 2 / 값을 대상에 대입합니다: OriginalYUm = -3 / 값을 대상에 대입합니다: BaseXUm = 4 / 값을 대상에 대입합니다: BaseYUm = 6 / 지역 변수를 선언합니다: var first = initial.Points[0] with { WorkingJudge = "OK", OriginalJudge = "OK", WorkingXUm = 2, WorkingYUm = -3, OriginalXUm = 2, OriginalYUm = -3, BaseXUm = 4, BaseYUm = 6, HasAppliedOffset = true, IsMasked = false, IsOperatorRes / 변수의 초기값을 지정합니다: first = initial.Poin
+L000034 |         var first = initial.Points[0] with { WorkingJudge = "OK", OriginalJudge = "OK", WorkingXUm = 2, WorkingYUm = -3, OriginalXUm = 2, OriginalYUm = -3, BaseXUm = 4, BaseYUm = 6, ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: HasAppliedOffset = true / 값을 대상에 대입합니다: IsMasked = false / 값을 대상에 대입합니다: IsOperatorResult = false / 값을 대상에 대입합니다: IsProxy = false / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false / 값을 대상에 대입합니다: IsMeasurementStateCleared = false / 값을 대상에 대입합니다: Source = "MEASURED" / 값을 대상에 대입합니다: ReferenceFinalXUm = 2 / 값을 대상에 대입합니다: ReferenceFinalYUm = -3 / 값을 대상에 대입합니다: CandidateXUm = null / 값을 대상에 대입합니다: CandidateYUm = null
+L000035 |             HasAppliedOffset = true, IsMasked = false, IsOperatorResult = false, IsProxy = false, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, Source = "MEASURED", ReferenceFinalXUm = 2, ReferenceFinalYUm = -3, CandidateXUm = null, CandidateYUm = null }; ⟦EOL⟧
+// 해설 L36: 값을 대상에 대입합니다: WorkingJudge = "NG" / 값을 대상에 대입합니다: OriginalJudge = "NG" / 값을 대상에 대입합니다: WorkingXUm = 9 / 값을 대상에 대입합니다: WorkingYUm = 9 / 값을 대상에 대입합니다: OriginalXUm = 9 / 값을 대상에 대입합니다: OriginalYUm = 9 / 값을 대상에 대입합니다: BaseXUm = 8 / 값을 대상에 대입합니다: BaseYUm = -4 / 지역 변수를 선언합니다: var second = initial.Points[1] with { WorkingJudge = "NG", OriginalJudge = "NG", WorkingXUm = 9, WorkingYUm = 9, OriginalXUm = 9, OriginalYUm = 9, BaseXUm = 8, BaseYUm = -4, HasAppliedOffset = true, IsMasked = false, IsOperatorRes / 변수의 초기값을 지정합니다: second = initial.Poin
+L000036 |         var second = initial.Points[1] with { WorkingJudge = "NG", OriginalJudge = "NG", WorkingXUm = 9, WorkingYUm = 9, OriginalXUm = 9, OriginalYUm = 9, BaseXUm = 8, BaseYUm = -4, ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: HasAppliedOffset = true / 값을 대상에 대입합니다: IsMasked = false / 값을 대상에 대입합니다: IsOperatorResult = false / 값을 대상에 대입합니다: IsProxy = false / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized = false / 값을 대상에 대입합니다: IsMeasurementStateCleared = false / 값을 대상에 대입합니다: Source = "MEASURED" / 값을 대상에 대입합니다: CandidateXUm = null / 값을 대상에 대입합니다: CandidateYUm = null
+L000037 |             HasAppliedOffset = true, IsMasked = false, IsOperatorResult = false, IsProxy = false, IsMeasurementOffsetInitialized = false, IsMeasurementStateCleared = false, Source = "MEASURED", CandidateXUm = null, CandidateYUm = null }; ⟦EOL⟧
+// 해설 L38: 호출자에게 값 또는 제어를 반환합니다: return initial with { Version = 600, RecipeId = "UI_BULK_MODEL", RunId = "UI_BULK_RUN", Points = [first, second], ActiveRevisionId = "B-BEFORE", CandidateRows = [], CandidateStatus = "후보 없음", HasFinalOffsetSnapshot = true, FinalOf
+L000038 |         return initial with ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 BulkFinalState.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 값을 대상에 대입합니다: Version = 600 / 값을 대상에 대입합니다: RecipeId = "UI_BULK_MODEL" / 값을 대상에 대입합니다: RunId = "UI_BULK_RUN" / 값을 대상에 대입합니다: Points = [first, second] / 값을 대상에 대입합니다: ActiveRevisionId = "B-BEFORE" / 값을 대상에 대입합니다: CandidateRows = [] / 값을 대상에 대입합니다: CandidateStatus = "후보 없음"
+L000040 |             Version = 600, RecipeId = "UI_BULK_MODEL", RunId = "UI_BULK_RUN", Points = [first, second], ActiveRevisionId = "B-BEFORE", CandidateRows = [], CandidateStatus = "후보 없음", ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: HasFinalOffsetSnapshot = true / 값을 대상에 대입합니다: FinalOffsetPoints = new Dictionary<string, CManualInspectionUiOffset> { [first.Key] = new(4, 6), [second.Key] = new(8, -4) } / 값을 대상에 대입합니다: [first.Key] = new(4, 6) / 값을 대상에 대입합니다: [second.Key] = new(8, -4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, CManualInspectionUiOffset> { [first.Key] = new(4, 6), [second.Key] = new(8, -4) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(4, 6) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(8, -4)
+L000041 |             HasFinalOffsetSnapshot = true, FinalOffsetPoints = new Dictionary<string, CManualInspectionUiOffset> { [first.Key] = new(4, 6), [second.Key] = new(8, -4) }, ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: FinalAppliedPointKeys = new HashSet<string>([first.Key, second.Key], StringComparer.Ordinal) / 값을 대상에 대입합니다: FinalInitializedPointKeys = new HashSet<string>() / 값을 대상에 대입합니다: FinalInitializedOffsetKeys = new HashSet<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>([first.Key, second.Key], StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>()
+L000042 |             FinalAppliedPointKeys = new HashSet<string>([first.Key, second.Key], StringComparer.Ordinal), FinalInitializedPointKeys = new HashSet<string>(), FinalInitializedOffsetKeys = new HashSet<string>(), ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: FinalOffsetRevisionId = "SAVED-BEFORE" / 값을 대상에 대입합니다: FinalOffsetFileName = "20261124_before_reviewoffset.csv" / 값을 대상에 대입합니다: FinalOffsetFilePath = @"C:\SyntheticOnly\Config\RECIPE\UI_BULK_MODEL_reviewoffset\20261124_before_reviewoffset.csv"
+L000043 |             FinalOffsetRevisionId = "SAVED-BEFORE", FinalOffsetFileName = "20261124_before_reviewoffset.csv", FinalOffsetFilePath = @"C:\SyntheticOnly\Config\RECIPE\UI_BULK_MODEL_reviewoffset\20261124_before_reviewoffset.csv", ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: FinalOffsetContentSha256 = new string('a', 64) / 값을 대상에 대입합니다: FinalOffsetRowCount = 2 / 값을 대상에 대입합니다: FinalOffsetInitializedRowCount = 0 / 값을 대상에 대입합니다: LastSaveVerificationCode = "NONE" / 값을 대상에 대입합니다: LastSaveVerificationText = "" / 값을 대상에 대입합니다: LastSavedRevisionId = "" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new string('a', 64)
+L000044 |             FinalOffsetContentSha256 = new string('a', 64), FinalOffsetRowCount = 2, FinalOffsetInitializedRowCount = 0, LastSaveVerificationCode = "NONE", LastSaveVerificationText = "", LastSavedRevisionId = "", ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: CanBulkApply = true / 값을 대상에 대입합니다: BulkEligibleCount = 1 / 값을 대상에 대입합니다: BulkSummaryText = "모델 전체 · 보정 대상 1 · NG 1" / 값을 대상에 대입합니다: DeltaLimitUm = 31 / 값을 대상에 대입합니다: TotalLimitUm = 402
+L000045 |             CanBulkApply = true, BulkEligibleCount = 1, BulkSummaryText = "모델 전체 · 보정 대상 1 · NG 1", DeltaLimitUm = 31, TotalLimitUm = 402, ⟦EOL⟧
+// 해설 L46: 값을 대상에 대입합니다: CellBulkEligibleCounts = new Dictionary<int,int>{{1,1}} / 값을 대상에 대입합니다: CellBulkSummaryTexts = new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 1 · NG 1"}} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,int>{{1,1}} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 1 · NG 1"}}
+L000046 |             CellBulkEligibleCounts = new Dictionary<int,int>{{1,1}}, CellBulkSummaryTexts = new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 1 · NG 1"}}, ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: IsOffsetEditPending = false / 값을 대상에 대입합니다: OffsetInitPending = false / 값을 대상에 대입합니다: IsBusy = false
+L000047 |             IsOffsetEditPending = false, OffsetInitPending = false, IsBusy = false ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 BulkFinalState.
+L000048 |         }; ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다 · 소속 BulkFinalState.
+L000049 |     } ⟦EOL⟧
+L000050 |  ⟦EOL⟧
+// 해설 L51: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CManualInspectionUiSnapshot Program.BulkFinalVerified(Drilling.UI.Views.CManualInspectionUiSnapshot)
+L000051 |     private static CManualInspectionUiSnapshot BulkFinalVerified(CManualInspectionUiSnapshot before) => before with ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다 · 소속 BulkFinalVerified.
+L000052 |     { ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: Version = before.Version + 1 / 값을 대상에 대입합니다: ActiveRevisionId = "B-AFTER" / 값을 대상에 대입합니다: CanBulkApply = false / 값을 대상에 대입합니다: BulkEligibleCount = 0 / 값을 대상에 대입합니다: CellBulkEligibleCounts = new Dictionary<int,int>() / 값을 대상에 대입합니다: CellBulkSummaryTexts = new Dictionary<int,string>() / 값을 대상에 대입합니다: CandidateStatus = "APPLIED" / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,int>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,string>()
+L000053 |         Version = before.Version + 1, ActiveRevisionId = "B-AFTER", CanBulkApply = false, BulkEligibleCount = 0, CellBulkEligibleCounts = new Dictionary<int,int>(), CellBulkSummaryTexts = new Dictionary<int,string>(), CandidateStatus = "APPLIED", ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: Points = before.Points.Select((point, i) => i == 0 ? point with { BaseXUm = 2, BaseYUm = -3 } : point).ToArray() / 값을 대상에 대입합니다: BaseXUm = 2 / 값을 대상에 대입합니다: BaseYUm = -3 / 함수·델리게이트 또는 객체 생성자를 호출합니다: before.Points.Select((point, i) => i == 0 ? point with { BaseXUm = 2, BaseYUm = -3 } : point).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: before.Points.Select((point, i) => i == 0 ? point with { BaseXUm = 2, BaseYUm = -3 } : point) / 조건에 따라 결과식을 선택합니다: i == 0 ? point with { BaseXUm = 2, BaseYUm = -3 } : point
+L000054 |         Points = before.Points.Select((point, i) => i == 0 ? point with { BaseXUm = 2, BaseYUm = -3 } : point).ToArray(), ⟦EOL⟧
+// 해설 L55: 값을 대상에 대입합니다: FinalOffsetPoints = new Dictionary<string, CManualInspectionUiOffset>(before.FinalOffsetPoints) { [before.Points[0].Key] = new(2, -3) } / 값을 대상에 대입합니다: [before.Points[0].Key] = new(2, -3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, CManualInspectionUiOffset>(before.FinalOffsetPoints) { [before.Points[0].Key] = new(2, -3) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(2, -3)
+L000055 |         FinalOffsetPoints = new Dictionary<string, CManualInspectionUiOffset>(before.FinalOffsetPoints) { [before.Points[0].Key] = new(2, -3) }, ⟦EOL⟧
+// 해설 L56: 값을 대상에 대입합니다: FinalOffsetRevisionId = "SAVED-AFTER" / 값을 대상에 대입합니다: LastSavedRevisionId = "SAVED-AFTER" / 값을 대상에 대입합니다: LastSaveVerificationCode = "VERIFIED"
+L000056 |         FinalOffsetRevisionId = "SAVED-AFTER", LastSavedRevisionId = "SAVED-AFTER", LastSaveVerificationCode = "VERIFIED", ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: LastSaveVerificationText = "저장·CSV 확인 완료" / 값을 대상에 대입합니다: FinalOffsetStatusText = "저장된 최종 Review 보정 · DESIGN µm"
+L000057 |         LastSaveVerificationText = "저장·CSV 확인 완료", FinalOffsetStatusText = "저장된 최종 Review 보정 · DESIGN µm", ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: FinalOffsetFileName = "20261124_after_reviewoffset.csv" / 값을 대상에 대입합니다: FinalOffsetFilePath = @"C:\SyntheticOnly\Config\RECIPE\UI_BULK_MODEL_reviewoffset\20261124_after_reviewoffset.csv" / 값을 대상에 대입합니다: FinalOffsetContentSha256 = new string('b', 64) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new string('b', 64)
+L000058 |         FinalOffsetFileName = "20261124_after_reviewoffset.csv", FinalOffsetFilePath = @"C:\SyntheticOnly\Config\RECIPE\UI_BULK_MODEL_reviewoffset\20261124_after_reviewoffset.csv", FinalOffsetContentSha256 = new string('b', 64) ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 BulkFinalVerified.
+L000059 |     }; ⟦EOL⟧
+L000060 |  ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(state.Points.Select(point => new { point.Key, point.WorkingJudge, point.WorkingXUm, point.WorkingYUm, point.OriginalJudge, point.OriginalXUm, point.OriginalYUm })) / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Select(point => new { point.Key, point.WorkingJudge, point.WorkingXUm, point.WorkingYUm, point.OriginalJudge, point.OriginalXUm, point.OriginalYUm })
+L000061 |     private static string BulkFinalRaw(CManualInspectionUiSnapshot state) => JsonSerializer.Serialize(state.Points.Select(point => new { point.Key, point.WorkingJudge, point.WorkingXUm, point.WorkingYUm, point.OriginalJudge, point.OriginalXUm, point.OriginalYUm })); ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · void Program.BulkFinalMeasurementMode(Drilling.UI.Views.CManualInspectionView)
+L000062 |     private static void BulkFinalMeasurementMode(CManualInspectionView view) ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 BulkFinalMeasurementMode.
+L000063 |     { ⟦EOL⟧
+L000064 |  ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view, "ScatterDataCombo", "WORKING")
+L000065 |         SelectViewChoice(view, "ScatterDataCombo", "WORKING"); ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 BulkFinalMeasurementMode.
+L000066 |     } ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · void Program.RunBulkFinalConfirmationCases(System.Collections.Generic.List<object>)
+L000067 |     private static void RunBulkFinalConfirmationCases(List<object> observations) ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 RunBulkFinalConfirmationCases.
+L000068 |     { ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: DataContext = fake / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark") / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalState() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView { DataContext = fake } / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view) / 지역 변수를 선언합니다: var state = BulkFinalState(); / 지역 변수를 선언합니다: var fake = new FakeController(state); / 지역 변수를 선언합니다: var view = new CManualInspectionView { DataContext = fake }; / 지역 변수를 선언합니다: var window = HostRepresent
+L000069 |         LoadResources("Dark"); var state = BulkFinalState(); var fake = new FakeController(state); var view = new CManualInspectionView { DataContext = fake }; var window = HostRepresentativeView(view); ⟦EOL⟧
+// 해설 L70: 예외 처리 범위입니다: try
+L000070 |         try ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 RunBulkFinalConfirmationCases.
+L000071 |         { ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalMeasurementMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view, "JudgeFilter", "NG")
+L000072 |             BulkFinalMeasurementMode(view); SelectViewChoice(view, "JudgeFilter", "NG"); ⟦EOL⟧
+// 해설 L73: 지역 변수를 선언합니다: string seen = ""; / 지역 변수를 선언합니다: var confirms = 0; / 변수의 초기값을 지정합니다: seen = "" / 변수의 초기값을 지정합니다: confirms = 0
+L000073 |             string seen = ""; var confirms = 0; ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: view.ConfirmationForTesting = (title, text, button) => { confirms++; seen = title + "\n" + text + "\n" + button; return false; } / 값을 대상에 대입합니다: seen = title + "\n" + text + "\n" + button / 호출자에게 값 또는 제어를 반환합니다: return false;
+L000074 |             view.ConfirmationForTesting = (title, text, button) => { confirms++; seen = title + "\n" + text + "\n" + button; return false; }; ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Button)view.FindName("BulkApplyButton")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("BulkApplyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000075 |             ((Button)view.FindName("BulkApplyButton")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent)); Pump(); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_cancel_preserves_user_mode_and_does_not_dispatch", confirms == 1 && fake.Calls.Count == 0 && MeasurementMapMode(view) == "level" && !(((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataK… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot")
+L000076 |             Test("bulk_final_cancel_preserves_user_mode_and_does_not_dispatch", confirms == 1 && fake.Calls.Count == 0 && MeasurementMapMode(view) == "level" && !(((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataKind=="OFFSETS")); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_confirmation_identifies_actual_model_and_current_cell_scope", seen.Contains(state.RecipeId) && seen.Contains("Cell 1") && seen.Contains("표시한 Cell 전체") && seen.Contains("다른 Cell")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains(state.RecipeId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("Cell 1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("표시한 Cell 전체") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("다른 Cell")
+L000077 |             Test("bulk_final_confirmation_identifies_actual_model_and_current_cell_scope", seen.Contains(state.RecipeId) && seen.Contains("Cell 1") && seen.Contains("표시한 Cell 전체") && seen.Contains("다른 Cell")); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_confirmation_explains_target_base_plus_measured_or_copied_error",seen.Contains("F = B + Δ")&&seen.Contains("실측·대표 복사")&&seen.Contains("편차 Δ")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("F = B + Δ") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("실측·대표 복사") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("편차 Δ")
+L000078 |             Test("bulk_final_confirmation_explains_target_base_plus_measured_or_copied_error",seen.Contains("F = B + Δ")&&seen.Contains("실측·대표 복사")&&seen.Contains("편차 Δ")); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_confirmation_lists_numeric_limits_and_storage_readback", seen.Contains("31") && seen.Contains("402") && seen.Contains("µm") && seen.Contains("CSV") && seen.Contains("다시 읽")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("31") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("402") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("µm") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("CSV") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("다시 읽")
+L000079 |             Test("bulk_final_confirmation_lists_numeric_limits_and_storage_readback", seen.Contains("31") && seen.Contains("402") && seen.Contains("µm") && seen.Contains("CSV") && seen.Contains("다시 읽")); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_confirmation_retains_ng_unmeasured_and_protected_offsets", seen.Contains("NG") && seen.Contains("미측정") && seen.Contains("보호 Offset")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("미측정") / 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.Contains("보호 Offset")
+L000080 |             Test("bulk_final_confirmation_retains_ng_unmeasured_and_protected_offsets", seen.Contains("NG") && seen.Contains("미측정") && seen.Contains("보호 Offset")); ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalRaw(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalVerified(state) / 지역 변수를 선언합니다: var rawBefore = BulkFinalRaw(state); / 지역 변수를 선언합니다: var verified = BulkFinalVerified(state); / 변수의 초기값을 지정합니다: rawBefore = BulkFinalRaw(state) / 변수의 초기값을 지정합니다: verified = BulkFinalVerified(state)
+L000081 |             var rawBefore = BulkFinalRaw(state); var verified = BulkFinalVerified(state); ⟦EOL⟧
+// 해설 L82: 값을 대상에 대입합니다: view.ConfirmationForTesting = (_, _, _) => true
+L000082 |             view.ConfirmationForTesting = (_, _, _) => true; ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: fake.OnExecute = (action, _) => { if (action == EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) fake.Replace(verified); } / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(verified) / 조건에 따라 분기합니다: if (action == EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)
+L000083 |             fake.OnExecute = (action, _) => { if (action == EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) fake.Replace(verified); }; ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Button)view.FindName("BulkApplyButton")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("BulkApplyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000084 |             ((Button)view.FindName("BulkApplyButton")).RaiseEvent(new RoutedEventArgs(Button.ClickEvent)); Pump(); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_accepted_request_uses_frozen_version_and_cell_without_motion", fake.Calls.Count == 1 && fake.Calls[0].Action == EN_MANUAL_INSPECTION_UI_ACTION.BulkApply && fake.Calls[0].Request.ExpectedVersion == 600 &&…
+L000085 |             Test("bulk_final_accepted_request_uses_frozen_version_and_cell_without_motion", fake.Calls.Count == 1 && fake.Calls[0].Action == EN_MANUAL_INSPECTION_UI_ACTION.BulkApply && fake.Calls[0].Request.ExpectedVersion == 600 && fake.Calls[0].Request.CurrentCellNo == 1); ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_verified_csv_does_not_replace_measurement_display_mode",MeasurementMapMode(view)=="level"&&!Field<bool>(view,"_scatterOriginal")&&((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataKind=… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<bool>(view,"_scatterOriginal") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot")
+L000086 |             Test("bulk_final_verified_csv_does_not_replace_measurement_display_mode",MeasurementMapMode(view)=="level"&&!Field<bool>(view,"_scatterOriginal")&&((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataKind=="WORKING"); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_cell_apply_does_not_drop_user_ng_filter", Field<string>(view, "_judge") == "NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<string>(view, "_judge")
+L000087 |             Test("bulk_final_cell_apply_does_not_drop_user_ng_filter", Field<string>(view, "_judge") == "NG"); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"), "_all") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("PositionMap") / 지역 변수를 선언합니다: var projected = Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"), "_all"); / 변수의 초기값을 지정합니다: projected = Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"), "_all")
+L000088 |             var projected = Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"), "_all"); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_map_keeps_current_delta_not_old_B",projected.Single(point=>point.Key==state.Points[0].Key).WorkingXUm==2&&projected.Single(point=>point.Key==state.Points[0].Key).WorkingYUm==-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: projected.Single(point=>point.Key==state.Points[0].Key)
+L000089 |             Test("bulk_final_map_keeps_current_delta_not_old_B",projected.Single(point=>point.Key==state.Points[0].Key).WorkingXUm==2&&projected.Single(point=>point.Key==state.Points[0].Key).WorkingYUm==-3); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectViewChoice(view, "JudgeFilter", "ALL")
+L000090 |             SelectViewChoice(view, "JudgeFilter", "ALL"); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>().Select(row => (CManualInspectionUiPoint)row.GetType().GetProperty("Point")!.GetValue(row)!).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>().Select(row => (CManualInspectionUiPoint)row.GetType().GetProperty("Point")!.GetValue(row)!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>() / 함수·델리게이트 또는 객
+L000091 |             var rows = ((IEnumerable)((DataGrid)view.FindName("ResultGrid")).ItemsSource).Cast<object>().Select(row => (CManualInspectionUiPoint)row.GetType().GetProperty("Point")!.GetValue(row)!).ToArray(); ⟦EOL⟧
+// 해설 L92: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_table_keeps_measurement_delta",rows.Single(point=>point.Key==state.Points[0].Key).MeasurementXUm==2&&rows.Single(point=>point.Key==state.Points[0].Key).MeasurementYUm==-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Single(point=>point.Key==state.Points[0].Key)
+L000092 |             Test("bulk_final_table_keeps_measurement_delta",rows.Single(point=>point.Key==state.Points[0].Key).MeasurementXUm==2&&rows.Single(point=>point.Key==state.Points[0].Key).MeasurementYUm==-3); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot") / 지역 변수를 선언합니다: var plot = (CManualInspectionScatterControl)view.FindName("ScatterPlot"); / 변수의 초기값을 지정합니다: plot = (CManualInspectionScatterControl)view.FindName("ScatterPlot")
+L000093 |             var plot = (CManualInspectionScatterControl)view.FindName("ScatterPlot"); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_scatter_uses_current_measurement_population_including_NG",plot.DataKind=="WORKING"&&plot.Metrics.Count==2&&plot.Metrics.MeanX==5.5&&plot.Metrics.MeanY==3)
+L000094 |             Test("bulk_final_scatter_uses_current_measurement_population_including_NG",plot.DataKind=="WORKING"&&plot.Metrics.Count==2&&plot.Metrics.MeanX==5.5&&plot.Metrics.MeanY==3); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_verified_file_and_readback_status_are_current", ((TextBlock)view.FindName("FinalOffsetFileText")).Text == verified.FinalOffsetFileName && ((TextBlock)view.FindName("FinalOffsetInfoText")).Text.Contains(v… / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalOffsetFileText") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("FinalOffsetInfoText")).Text.Contains(verified.LastSaveVerificationText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalOffsetInfoText")
+L000095 |             Test("bulk_final_verified_file_and_readback_status_are_current", ((TextBlock)view.FindName("FinalOffsetFileText")).Text == verified.FinalOffsetFileName && ((TextBlock)view.FindName("FinalOffsetInfoText")).Text.Contains(verified.LastSaveVerificationText)); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_map_explains_measured_and_copied_error_accumulation",((TextBlock)view.FindName("ColorDescriptionText")).ToolTip.ToString()!.Contains("기존 Review Offset에 이번 편차를 반영")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("ColorDescriptionText")).ToolTip.ToString()!.Contains("기존 Review Offset에 이번 편차를 반영") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((TextBlock)view.FindName("ColorDescriptionText")).ToolTip.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ColorDescriptionText")
+L000096 |             Test("bulk_final_map_explains_measured_and_copied_error_accumulation",((TextBlock)view.FindName("ColorDescriptionText")).ToolTip.ToString()!.Contains("기존 Review Offset에 이번 편차를 반영")); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_apply_changes_display_basis_without_rewriting_raw_measurement", BulkFinalRaw(fake.Snapshot) == rawBefore && state.Points[0].BaseXUm == 4 && state.FinalOffsetPoints[state.Points[0].Key].XUm == 4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalRaw(fake.Snapshot)
+L000097 |             Test("bulk_final_apply_changes_display_basis_without_rewriting_raw_measurement", BulkFinalRaw(fake.Snapshot) == rawBefore && state.Points[0].BaseXUm == 4 && state.FinalOffsetPoints[state.Points[0].Key].XUm == 4); ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new { verifiedModel = fake.Snapshot.RecipeId, fake.Snapshot.LastSaveVerificationCode, fake.Snapshot.LastSavedRevisionId, plot.Metrics.MeanX, plot.Metrics.MeanY })
+L000098 |             observations.Add(new { verifiedModel = fake.Snapshot.RecipeId, fake.Snapshot.LastSaveVerificationCode, fake.Snapshot.LastSavedRevisionId, plot.Metrics.MeanX, plot.Metrics.MeanY }); ⟦EOL⟧
+// 해설 L99: 구문 블록 경계입니다 · 소속 RunBulkFinalConfirmationCases.
+L000099 |         } ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000100 |         finally { window.Close(); Pump(); } ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다 · 소속 RunBulkFinalConfirmationCases.
+L000101 |     } ⟦EOL⟧
+L000102 |  ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · void Program.RunBulkFinalOutcomeCases(System.Collections.Generic.List<object>)
+L000103 |     private static void RunBulkFinalOutcomeCases(List<object> observations) ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000104 |     { ⟦EOL⟧
+// 해설 L105: 컬렉션 요소를 순회합니다: foreach (var outcome in new[] { "PENDING", "UNSUPPORTED", "READ_FAILED", "SUPERSEDED", "MISMATCH", "NOT_APPLIED", "NOOP_PRIOR_VERIFIED", "SAME_SAVE", "WRONG_REVISION", "NO_FINAL", "THROW", "FORCE" })
+L000105 |         foreach (var outcome in new[] { "PENDING", "UNSUPPORTED", "READ_FAILED", "SUPERSEDED", "MISMATCH", "NOT_APPLIED", "NOOP_PRIOR_VERIFIED", "SAME_SAVE", "WRONG_REVISION", "NO_FINAL", "THROW", "FORCE" }) ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000106 |         { ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Light") / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalState() / 지역 변수를 선언합니다: var state = BulkFinalState(); / 변수의 초기값을 지정합니다: state = BulkFinalState()
+L000107 |             LoadResources("Light"); var state = BulkFinalState(); ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: state = BulkFinalVerified(state) with { Version = 600, CanBulkApply = true, BulkEligibleCount = 1, CellBulkEligibleCounts = new Dictionary<int,int>{{1,1}}, CellBulkSummaryTexts = new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 1"}}  / 값을 대상에 대입합니다: Version = 600 / 값을 대상에 대입합니다: CanBulkApply = true / 값을 대상에 대입합니다: BulkEligibleCount = 1 / 값을 대상에 대입합니다: CellBulkEligibleCounts = new Dictionary<int,int>{{1,1}} / 값을 대상에 대입합니다: CellBulkSummaryTexts = new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 1"}} / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000108 |             if (outcome == "SAME_SAVE") state = BulkFinalVerified(state) with { Version = 600, CanBulkApply = true, BulkEligibleCount = 1, CellBulkEligibleCounts = new Dictionary<int,int>{{1,1}}, CellBulkSummaryTexts = new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 1"}} }; ⟦EOL⟧
+// 해설 L109: 값을 대상에 대입합니다: state = state with { LastSavedRevisionId = "SAVED-BEFORE", LastSaveVerificationCode = "VERIFIED" } / 값을 대상에 대입합니다: LastSavedRevisionId = "SAVED-BEFORE" / 값을 대상에 대입합니다: LastSaveVerificationCode = "VERIFIED" / 조건에 따라 분기합니다: if (outcome == "NOOP_PRIOR_VERIFIED")
+L000109 |             if (outcome == "NOOP_PRIOR_VERIFIED") state = state with { LastSavedRevisionId = "SAVED-BEFORE", LastSaveVerificationCode = "VERIFIED" }; ⟦EOL⟧
+// 해설 L110: 값을 대상에 대입합니다: DataContext = fake / 값을 대상에 대입합니다: ConfirmationForTesting = (_, _, _) => true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true } / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view) / 지역 변수를 선언합니다: var fake = new FakeController(state); / 지역 변수를 선언합니다: var view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true }; / 지역 변수를 선언합니다: var window = HostRepre
+L000110 |             var fake = new FakeController(state); var view = new CManualInspectionView { DataContext = fake, ConfirmationForTesting = (_, _, _) => true }; var window = HostRepresentativeView(view); ⟦EOL⟧
+// 해설 L111: 예외 처리 범위입니다: try
+L000111 |             try ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000112 |             { ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalMeasurementMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalVerified(state) / 지역 변수를 선언합니다: var verified = BulkFinalVerified(state); / 변수의 초기값을 지정합니다: verified = BulkFinalVerified(state)
+L000113 |                 BulkFinalMeasurementMode(view); var verified = BulkFinalVerified(state); ⟦EOL⟧
+// 해설 L114: 지역 변수를 선언합니다: var reply = outcome switch { "PENDING" or "UNSUPPORTED" or "READ_FAILED" or "SUPERSEDED" or "MISMATCH" => verified with { HasFinalOffsetSnapshot = false, LastSaveVerificationCode = outcome, LastSaveVerificationText = outcome switc / 값별 결과식을 선택합니다: outcome switch { "PENDING" or "UNSUPPORTED" or "READ_FAILED" or "SUPERSEDED" or "MISMATCH" => verified with { HasFinalOffsetSnapshot = false, LastSaveVerificationCode = outcome, LastSaveVerificationText = outcome switch { "PENDING / 변수의 초기값을 지정합니다: reply = outcome switch { "PEN
+L000114 |                 var reply = outcome switch ⟦EOL⟧
+// 해설 L115: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000115 |                 { ⟦EOL⟧
+// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · void Program.RunBulkFinalOutcomeCases(System.Collections.Generic.List<object>)
+L000116 |                     "PENDING" or "UNSUPPORTED" or "READ_FAILED" or "SUPERSEDED" or "MISMATCH" => verified with ⟦EOL⟧
+// 해설 L117: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000117 |                     { ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: HasFinalOffsetSnapshot = false / 값을 대상에 대입합니다: LastSaveVerificationCode = outcome
+L000118 |                         HasFinalOffsetSnapshot = false, LastSaveVerificationCode = outcome, ⟦EOL⟧
+// 해설 L119: 값을 대상에 대입합니다: LastSaveVerificationText = outcome switch { "PENDING" => "CSV 저장됨 · 재확인 중", "UNSUPPORTED" => "CSV 저장됨 · 조회 미지원", "SUPERSEDED" => "CSV 저장됨 · 최신값 변경", "MISMATCH" => "CSV 저장됨 · 내용 불일치", _ => "CSV 저장됨 · 재확인 실패" } / 값별 결과식을 선택합니다: outcome switch { "PENDING" => "CSV 저장됨 · 재확인 중", "UNSUPPORTED" => "CSV 저장됨 · 조회 미지원", "SUPERSEDED" => "CSV 저장됨 · 최신값 변경", "MISMATCH" => "CSV 저장됨 · 내용 불일치", _ => "CSV 저장됨 · 재확인 실패" }
+L000119 |                         LastSaveVerificationText = outcome switch { "PENDING" => "CSV 저장됨 · 재확인 중", "UNSUPPORTED" => "CSV 저장됨 · 조회 미지원", "SUPERSEDED" => "CSV 저장됨 · 최신값 변경", "MISMATCH" => "CSV 저장됨 · 내용 불일치", _ => "CSV 저장됨 · 재확인 실패" }, ⟦EOL⟧
+// 해설 L120: 값을 대상에 대입합니다: FinalOffsetStatusText = "최종 저장값 확인 실패 · 재확인 필요"
+L000120 |                         FinalOffsetStatusText = "최종 저장값 확인 실패 · 재확인 필요" ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · void Program.RunBulkFinalOutcomeCases(System.Collections.Generic.List<object>)
+L000121 |                     }, ⟦EOL⟧
+// 해설 L122: 값을 대상에 대입합니다: Version = 601 / 값을 대상에 대입합니다: LastSaveVerificationCode = "NONE" / 값을 대상에 대입합니다: LastSaveVerificationText = "새로운 적용 결과 없음"
+L000122 |                     "NOT_APPLIED" => state with { Version = 601, LastSaveVerificationCode = "NONE", LastSaveVerificationText = "새로운 적용 결과 없음" }, ⟦EOL⟧
+// 해설 L123: 값을 대상에 대입합니다: Version = 601
+L000123 |                     "NOOP_PRIOR_VERIFIED" => state with { Version = 601 }, ⟦EOL⟧
+// 해설 L124: 값을 대상에 대입합니다: FinalOffsetRevisionId = "OTHER-EXTERNAL-REVISION"
+L000124 |                     "WRONG_REVISION" => verified with { FinalOffsetRevisionId = "OTHER-EXTERNAL-REVISION" }, ⟦EOL⟧
+// 해설 L125: 값을 대상에 대입합니다: HasFinalOffsetSnapshot = false
+L000125 |                     "NO_FINAL" => verified with { HasFinalOffsetSnapshot = false }, ⟦EOL⟧
+// 해설 L126: 선언·서명/매개변수·접근 조건입니다 · void Program.RunBulkFinalOutcomeCases(System.Collections.Generic.List<object>)
+L000126 |                     _ => verified ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000127 |                 }; ⟦EOL⟧
+// 해설 L128: 값을 대상에 대입합니다: fake.OnExecute = (_, _) => { if (outcome == "THROW") throw new InvalidOperationException("synthetic CSV operation rejected before save"); fake.Replace(reply); } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("synthetic CSV operation rejected before save") / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(reply) / 조건에 따라 분기합니다: if (outcome == "THROW") / 예외를 발생/전달합니다: throw new InvalidOperationException("synthetic CSV operation rejected before save");
+L000128 |                 fake.OnExecute = (_, _) => { if (outcome == "THROW") throw new InvalidOperationException("synthetic CSV operation rejected before save"); fake.Replace(reply); }; ⟦EOL⟧
+// 해설 L129: 조건에 따라 결과식을 선택합니다: outcome == "FORCE" ? EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement : EN_MANUAL_INSPECTION_UI_ACTION.BulkApply / 지역 변수를 선언합니다: var action = outcome == "FORCE" ? EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement : EN_MANUAL_INSPECTION_UI_ACTION.BulkApply; / 변수의 초기값을 지정합니다: action = outcome == "FORCE" ? EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement : EN_MANUAL_INSPECTION_UI_ACTION.BulkApply
+L000129 |                 var action = outcome == "FORCE" ? EN_MANUAL_INSPECTION_UI_ACTION.ForceMeasurement : EN_MANUAL_INSPECTION_UI_ACTION.BulkApply; ⟦EOL⟧
+// 해설 L130: 값을 대상에 대입합니다: ExpectedVersion = state.Version / 값을 대상에 대입합니다: Keys = [state.Points[0].Key] / 값을 대상에 대입합니다: CurrentCellNo = 1 / 값을 대상에 대입합니다: CellNos = [1] / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view, "Execute", action, new CManualInspectionUiRequest { ExpectedVersion = state.Version, Keys = [state.Points[0].Key], CurrentCellNo = 1, CellNos = [1] })!).GetAwaiter().GetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view, "Execute", action, new CManualInspectionUiRequest { ExpectedVersion = state.Version, Keys = [state.Points[0].
+L000130 |                 ((Task)Invoke(view, "Execute", action, new CManualInspectionUiRequest { ExpectedVersion = state.Version, Keys = [state.Points[0].Key], CurrentCellNo = 1, CellNos = [1] })!).GetAwaiter().GetResult(); Pump(); ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_does_not_switch_without_this_verified_save_" + outcome, MeasurementMapMode(view) == "level" && !(((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataKind=="OFFSETS") && !(((CManualInspect… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("ScatterPlot") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<bool>(view, "_scatterOriginal")
+L000131 |                 Test("bulk_final_does_not_switch_without_this_verified_save_" + outcome, MeasurementMapMode(view) == "level" && !(((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataKind=="OFFSETS") && !(((CManualInspectionScatterControl)view.FindName("ScatterPlot")).DataKind=="OFFSETS") && !Field<bool>(view, "_scatterOriginal")); ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_outcome_dispatches_only_requested_non_motion_action_" + outcome, fake.Calls.Count == 1 && fake.Calls[0].Action == action)
+L000132 |                 Test("bulk_final_outcome_dispatches_only_requested_non_motion_action_" + outcome, fake.Calls.Count == 1 && fake.Calls[0].Action == action); ⟦EOL⟧
+// 해설 L133: 조건에 따라 분기합니다: if (outcome == "READ_FAILED")
+L000133 |                 if (outcome == "READ_FAILED") ⟦EOL⟧
+// 해설 L134: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000134 |                 { ⟦EOL⟧
+// 해설 L135: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalOffsetInfoText") / 지역 변수를 선언합니다: var info = ((TextBlock)view.FindName("FinalOffsetInfoText")).Text; / 변수의 초기값을 지정합니다: info = ((TextBlock)view.FindName("FinalOffsetInfoText")).Text
+L000135 |                     var info = ((TextBlock)view.FindName("FinalOffsetInfoText")).Text; ⟦EOL⟧
+// 해설 L136: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_unverified_distinguishes_committed_csv_from_readback_failure", info.Contains("CSV 저장됨") && info.Contains("재확인 실패")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.Contains("CSV 저장됨") / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.Contains("재확인 실패")
+L000136 |                     Test("bulk_final_unverified_distinguishes_committed_csv_from_readback_failure", info.Contains("CSV 저장됨") && info.Contains("재확인 실패")); ⟦EOL⟧
+L000137 |  ⟦EOL⟧
+// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_failed_readback_keeps_measurement_values",MeasurementMapMode(view)=="level"&&Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"),"_all").All(point=>po… / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"),"_all").All(point=>point.MeasurementXUm==point.WorkingXUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<IReadOnly
+L000138 |                     Test("bulk_final_failed_readback_keeps_measurement_values",MeasurementMapMode(view)=="level"&&Field<IReadOnlyList<CManualInspectionUiPoint>>((CManualInspectionMapControl)view.FindName("PositionMap"),"_all").All(point=>point.MeasurementXUm==point.WorkingXUm)); ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000139 |                 } ⟦EOL⟧
+// 해설 L140: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_operation_failure_unlocks_confirmation_and_preserves_old_csv", !Field<bool>(view, "_actionConfirmationPending") && fake.Snapshot.FinalOffsetRevisionId == state.FinalOffsetRevisionId) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Field<bool>(view, "_actionConfirmationPending") / 조건에 따라 분기합니다: if (outcome == "THROW")
+L000140 |                 if (outcome == "THROW") Test("bulk_final_operation_failure_unlocks_confirmation_and_preserves_old_csv", !Field<bool>(view, "_actionConfirmationPending") && fake.Snapshot.FinalOffsetRevisionId == state.FinalOffsetRevisionId); ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new { outcome, fake.Snapshot.LastSaveVerificationCode, currentMode = MeasurementMapMode(view) }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: MeasurementMapMode(view)
+L000141 |                 observations.Add(new { outcome, fake.Snapshot.LastSaveVerificationCode, currentMode = MeasurementMapMode(view) }); ⟦EOL⟧
+// 해설 L142: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000142 |             } ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000143 |             finally { window.Close(); Pump(); } ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000144 |         } ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 RunBulkFinalOutcomeCases.
+L000145 |     } ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · void Program.RunBulkFinalLayoutCases(System.Collections.Generic.List<object>)
+L000147 |     private static void RunBulkFinalLayoutCases(List<object> observations) ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 RunBulkFinalLayoutCases.
+L000148 |     { ⟦EOL⟧
+// 해설 L149: 컬렉션 요소를 순회합니다: foreach (var theme in new[] { "Dark", "Light" })
+L000149 |         foreach (var theme in new[] { "Dark", "Light" }) ⟦EOL⟧
+// 해설 L150: 컬렉션 요소를 순회합니다: foreach (var size in new[] { (W: 1120d, H: 560d, Name: "notebook"), (W: 1490d, H: 900d, Name: "wide") })
+L000150 |         foreach (var size in new[] { (W: 1120d, H: 560d, Name: "notebook"), (W: 1490d, H: 900d, Name: "wide") }) ⟦EOL⟧
+// 해설 L151: 구문 블록 경계입니다 · 소속 RunBulkFinalLayoutCases.
+L000151 |         { ⟦EOL⟧
+// 해설 L152: 값을 대상에 대입합니다: DataContext = new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalVerified(BulkFinalState()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: BulkFinalState() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView { DataContext = new FakeController(state) } / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: HostRepresentativeView(view, size.W, size.H) / 지역 변수를 선언합니다: var state = BulkFinalVerified(BulkFinalState()); / 지역 변수를 선언합니다: var view = new C
+L000152 |             LoadResources(theme); var state = BulkFinalVerified(BulkFinalState()); var view = new CManualInspectionView { DataContext = new FakeController(state) }; var window = HostRepresentativeView(view, size.W, size.H); ⟦EOL⟧
+// 해설 L153: 예외 처리 범위입니다: try
+L000153 |             try ⟦EOL⟧
+// 해설 L154: 구문 블록 경계입니다 · 소속 RunBulkFinalLayoutCases.
+L000154 |             { ⟦EOL⟧
+// 해설 L155: 값을 대상에 대입합니다: ((Expander)view.FindName("LeftInspectorSection")).IsExpanded = true / 값을 대상에 대입합니다: ((TabControl)view.FindName("LeftPaneTabs")).SelectedIndex = 2 / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("LeftInspectorSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("LeftPaneTabs") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000155 |                 ((Expander)view.FindName("LeftInspectorSection")).IsExpanded = true; ((TabControl)view.FindName("LeftPaneTabs")).SelectedIndex = 2; Pump(); ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("PositionMap") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("WorkspaceScroll") / 지역 변수를 선언합니다: var map = (CManualInspectionMapControl)view.FindName("PositionMap"); / 지역 변수를 선언합니다: var scroll = (ScrollViewer)view.FindName("WorkspaceScroll"); / 변수의 초기값을 지정합니다: map = (CManualInspectionMapControl)view.FindName("PositionMap") / 변수의 초기값을 지정합니다: scroll = (ScrollViewer)view.FindName("WorkspaceScroll")
+L000156 |                 var map = (CManualInspectionMapControl)view.FindName("PositionMap"); var scroll = (ScrollViewer)view.FindName("WorkspaceScroll"); ⟦EOL⟧
+// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("FinalOffsetInfoText") / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName("LeftInspectorScroll") / 지역 변수를 선언합니다: var info = (TextBlock)view.FindName("FinalOffsetInfoText"); / 지역 변수를 선언합니다: var pane = (ScrollViewer)view.FindName("LeftInspectorScroll"); / 변수의 초기값을 지정합니다: info = (TextBlock)view.FindName("FinalOffsetInfoText") / 변수의 초기값을 지정합니다: pane = (ScrollViewer)view.FindName("LeftInspectorScroll")
+L000157 |                 var info = (TextBlock)view.FindName("FinalOffsetInfoText"); var pane = (ScrollViewer)view.FindName("LeftInspectorScroll"); ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: info.TransformToAncestor(pane).TransformBounds(new Rect(0, 0, info.ActualWidth, info.ActualHeight)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.TransformToAncestor(pane) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(0, 0, info.ActualWidth, info.ActualHeight) / 지역 변수를 선언합니다: var bounds = info.TransformToAncestor(pane).TransformBounds(new Rect(0, 0, info.ActualWidth, info.ActualHeight)); / 변수의 초기값을 지정합니다: bounds = info.TransformToAncestor(pane).TransformBounds(new Rect(0, 0, info.ActualWidth, info.ActualHeight))
+L000158 |                 var bounds = info.TransformToAncestor(pane).TransformBounds(new Rect(0, 0, info.ActualWidth, info.ActualHeight)); ⟦EOL⟧
+// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_verified_status_fits_without_displacing_map_" + theme + "_" + size.Name, info.IsVisible && bounds.Top >= -1 && bounds.Bottom <= pane.ViewportHeight + 1 && map.ActualWidth >= 350 && map.ActualHeight >= 15…
+L000159 |                 Test("bulk_final_verified_status_fits_without_displacing_map_" + theme + "_" + size.Name, info.IsVisible && bounds.Top >= -1 && bounds.Bottom <= pane.ViewportHeight + 1 && map.ActualWidth >= 350 && map.ActualHeight >= 150 && scroll.ComputedVerticalScrollBarVisibility == Visibility.Collapsed); ⟦EOL⟧
+// 해설 L160: 값을 대상에 대입합니다: Text = info.Text / 값을 대상에 대입합니다: FontFamily = info.FontFamily / 값을 대상에 대입합니다: FontSize = info.FontSize / 값을 대상에 대입합니다: FontWeight = info.FontWeight / 값을 대상에 대입합니다: FontStyle = info.FontStyle / 값을 대상에 대입합니다: FontStretch = info.FontStretch / 값을 대상에 대입합니다: TextWrapping = info.TextWrapping / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TextBlock { Text = info.Text, FontFamily = info.FontFamily, FontSize = info.FontSize, FontWeight = info.FontWeight, FontStyle = info.FontStyle, FontStretch = info.FontStretch, TextWrapping = info.TextWrappi
+L000160 |                 var probe = new TextBlock { Text = info.Text, FontFamily = info.FontFamily, FontSize = info.FontSize, FontWeight = info.FontWeight, FontStyle = info.FontStyle, FontStretch = info.FontStretch, TextWrapping = info.TextWrapping }; ⟦EOL⟧
+// 해설 L161: 함수·델리게이트 또는 객체 생성자를 호출합니다: probe.Measure(new Size(info.ActualWidth, double.PositiveInfinity)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(info.ActualWidth, double.PositiveInfinity)
+L000161 |                 probe.Measure(new Size(info.ActualWidth, double.PositiveInfinity)); ⟦EOL⟧
+// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_final_status_glyphs_are_not_clipped_inside_height_limit_" + theme + "_" + size.Name, info.Text.Split('\n').Length == 2 && probe.DesiredSize.Height <= info.ActualHeight + 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: info.Text.Split('\n')
+L000162 |                 Test("bulk_final_status_glyphs_are_not_clipped_inside_height_limit_" + theme + "_" + size.Name, info.Text.Split('\n').Length == 2 && probe.DesiredSize.Height <= info.ActualHeight + 1); ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view, "bulk-final-" + size.Name + "-" + theme.ToLowerInvariant() + ".png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: observations.Add(new { theme, size.Name, map.ActualWidth, map.ActualHeight, statusHeight = info.ActualHeight })
+L000163 |                 Render(view, "bulk-final-" + size.Name + "-" + theme.ToLowerInvariant() + ".png"); observations.Add(new { theme, size.Name, map.ActualWidth, map.ActualHeight, statusHeight = info.ActualHeight }); ⟦EOL⟧
+// 해설 L164: 구문 블록 경계입니다 · 소속 RunBulkFinalLayoutCases.
+L000164 |             } ⟦EOL⟧
+// 해설 L165: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 종료 정리 구간입니다: finally
+L000165 |             finally { window.Close(); Pump(); } ⟦EOL⟧
+// 해설 L166: 구문 블록 경계입니다 · 소속 RunBulkFinalLayoutCases.
+L000166 |         } ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 RunBulkFinalLayoutCases.
+L000167 |     } ⟦EOL⟧
+// 해설 L168: 구문 블록 경계입니다.
+L000168 | } ⟦EOL⟧

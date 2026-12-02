@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 4b948d74cec87fc29244a8bbec94452a92aa3b70e04a1f1ea6b59876d3bd1223 |
 | 파일 분류 | code |
 | 원본 크기/행 | 13,031 bytes / 364 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -80,14 +80,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellSize` · L15–15
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L15-L15)
+[Drilling.UI/Views/CReviewShotMapControl.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Views.CReviewShotMapControl.CellSize |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -101,14 +101,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellMargin` · L16–16
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L16-L16)
+[Drilling.UI/Views/CReviewShotMapControl.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Views.CReviewShotMapControl.CellMargin |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -122,14 +122,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CellPitch` · L17–17
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L17-L17)
+[Drilling.UI/Views/CReviewShotMapControl.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.UI.Views.CReviewShotMapControl.CellPitch |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -143,14 +143,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `BeamSelectionBackground` · L19–19
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L19-L19)
+[Drilling.UI/Views/CReviewShotMapControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.BeamSelectionBackground |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -171,14 +171,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `BeamSelectionBorder` · L20–20
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L20-L20)
+[Drilling.UI/Views/CReviewShotMapControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.BeamSelectionBorder |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -199,14 +199,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CurrentBackground` · L21–21
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L21-L21)
+[Drilling.UI/Views/CReviewShotMapControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.CurrentBackground |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -227,14 +227,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `CurrentBorder` · L22–22
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L22-L22)
+[Drilling.UI/Views/CReviewShotMapControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.CurrentBorder |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -255,14 +255,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MaskingBackground` · L23–23
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L23-L23)
+[Drilling.UI/Views/CReviewShotMapControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.MaskingBackground |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -283,14 +283,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MaskingBorder` · L24–24
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L24-L24)
+[Drilling.UI/Views/CReviewShotMapControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.MaskingBorder |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -311,14 +311,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `ActiveSelectionBorder` · L25–25
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L25-L25)
+[Drilling.UI/Views/CReviewShotMapControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.ActiveSelectionBorder |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -339,14 +339,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `SelectionMarkerBackground` · L26–26
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L26-L26)
+[Drilling.UI/Views/CReviewShotMapControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.SelectionMarkerBackground |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -367,14 +367,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `SelectionMarkerForeground` · L27–27
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L27-L27)
+[Drilling.UI/Views/CReviewShotMapControl.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.SelectionMarkerForeground |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -395,14 +395,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `White` · L28–28
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L28-L28)
+[Drilling.UI/Views/CReviewShotMapControl.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.White |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -416,14 +416,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_pens` · L30–30
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L30-L30)
+[Drilling.UI/Views/CReviewShotMapControl.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<Brush, System.Collections.Generic.Dictionary<double, Pen>> Drilling.UI.Views.CReviewShotMapControl._pens |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<Brush, System.Collections.Generic.Dictionary<double, Pen>> |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -437,14 +437,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_blinkTimer` · L31–34
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:31–34](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L31-L34)
+[Drilling.UI/Views/CReviewShotMapControl.cs:31–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L31-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DispatcherTimer Drilling.UI.Views.CReviewShotMapControl._blinkTimer |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | DispatcherTimer |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -468,14 +468,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_toolTip` · L35–35
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L35-L35)
+[Drilling.UI/Views/CReviewShotMapControl.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | ToolTip Drilling.UI.Views.CReviewShotMapControl._toolTip |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | ToolTip |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -483,14 +483,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_toolTipTitle` · L36–36
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L36-L36)
+[Drilling.UI/Views/CReviewShotMapControl.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | TextBlock Drilling.UI.Views.CReviewShotMapControl._toolTipTitle |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | TextBlock |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -498,14 +498,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_toolTipDetail` · L37–37
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L37-L37)
+[Drilling.UI/Views/CReviewShotMapControl.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | TextBlock Drilling.UI.Views.CReviewShotMapControl._toolTipDetail |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | TextBlock |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -513,14 +513,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_blinkVisible` · L38–38
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L38-L38)
+[Drilling.UI/Views/CReviewShotMapControl.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CReviewShotMapControl._blinkVisible |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -534,14 +534,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_rowsAttached` · L39–39
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L39-L39)
+[Drilling.UI/Views/CReviewShotMapControl.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CReviewShotMapControl._rowsAttached |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -549,14 +549,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_hoveredShot` · L40–40
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L40-L40)
+[Drilling.UI/Views/CReviewShotMapControl.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_ROW? Drilling.UI.Views.CReviewShotMapControl._hoveredShot |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_ROW? |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -564,14 +564,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `RowsProperty` · L42–49
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:42–49](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L42-L49)
+[Drilling.UI/Views/CReviewShotMapControl.cs:42–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L42-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DependencyProperty Drilling.UI.Views.CReviewShotMapControl.RowsProperty |
 | 접근/수식자 | Public / public, static, readonly |
 | 반환/값 타입 | DependencyProperty |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -598,14 +598,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `IsBeamInspectionModeProperty` · L51–55
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:51–55](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L51-L55)
+[Drilling.UI/Views/CReviewShotMapControl.cs:51–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L51-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DependencyProperty Drilling.UI.Views.CReviewShotMapControl.IsBeamInspectionModeProperty |
 | 접근/수식자 | Public / public, static, readonly |
 | 반환/값 타입 | DependencyProperty |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -630,14 +630,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L57–100
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:57–100](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L57-L100)
+[Drilling.UI/Views/CReviewShotMapControl.cs:57–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L57-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CReviewShotMapControl.CReviewShotMapControl() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -706,14 +706,14 @@ flowchart TD
 
 ### PropertyDeclaration `Rows` · L102–106
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:102–106](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L102-L106)
+[Drilling.UI/Views/CReviewShotMapControl.cs:102–106](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L102-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Views.CReviewShotMapControl.Rows |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -721,14 +721,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Rows` · L104–104
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L104-L104)
+[Drilling.UI/Views/CReviewShotMapControl.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Views.CReviewShotMapControl.Rows.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -748,14 +748,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Rows` · L105–105
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L105-L105)
+[Drilling.UI/Views/CReviewShotMapControl.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.Rows.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -781,14 +781,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsBeamInspectionMode` · L108–112
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:108–112](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L108-L112)
+[Drilling.UI/Views/CReviewShotMapControl.cs:108–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L108-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CReviewShotMapControl.IsBeamInspectionMode |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -796,14 +796,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsBeamInspectionMode` · L110–110
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L110-L110)
+[Drilling.UI/Views/CReviewShotMapControl.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.Views.CReviewShotMapControl.IsBeamInspectionMode.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -823,14 +823,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsBeamInspectionMode` · L111–111
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L111-L111)
+[Drilling.UI/Views/CReviewShotMapControl.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.IsBeamInspectionMode.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -856,14 +856,14 @@ flowchart TD
 
 ### MethodDeclaration `MeasureOverride` · L114–119
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:114–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L114-L119)
+[Drilling.UI/Views/CReviewShotMapControl.cs:114–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L114-L119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Size Drilling.UI.Views.CReviewShotMapControl.MeasureOverride(Size) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | Size |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -897,14 +897,14 @@ flowchart TD
 
 ### MethodDeclaration `OnRender` · L121–133
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:121–133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L121-L133)
+[Drilling.UI/Views/CReviewShotMapControl.cs:121–133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L121-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.OnRender(DrawingContext) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -949,14 +949,14 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseMove` · L135–147
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:135–147](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L135-L147)
+[Drilling.UI/Views/CReviewShotMapControl.cs:135–147](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L135-L147)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.OnMouseMove(MouseEventArgs) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1008,14 +1008,14 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseLeave` · L149–154
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:149–154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L149-L154)
+[Drilling.UI/Views/CReviewShotMapControl.cs:149–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L149-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.OnMouseLeave(MouseEventArgs) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1043,14 +1043,14 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseLeftButtonDown` · L156–165
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:156–165](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L156-L165)
+[Drilling.UI/Views/CReviewShotMapControl.cs:156–165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L156-L165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.OnMouseLeftButtonDown(MouseButtonEventArgs) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1098,14 +1098,14 @@ flowchart TD
 
 ### MethodDeclaration `OnMouseRightButtonDown` · L167–177
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:167–177](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L167-L177)
+[Drilling.UI/Views/CReviewShotMapControl.cs:167–177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L167-L177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.OnMouseRightButtonDown(MouseButtonEventArgs) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1155,14 +1155,14 @@ flowchart TD
 
 ### MethodDeclaration `OnRowsChanged` · L179–190
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:179–190](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L179-L190)
+[Drilling.UI/Views/CReviewShotMapControl.cs:179–190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L179-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.OnRowsChanged(DependencyObject, DependencyPropertyChangedEventArgs) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1208,14 +1208,14 @@ flowchart TD
 
 ### MethodDeclaration `AttachRows` · L192–203
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:192–203](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L192-L203)
+[Drilling.UI/Views/CReviewShotMapControl.cs:192–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L192-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.AttachRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW>?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1227,8 +1227,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L85-L85) | AttachRows | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L185-L185) | control.AttachRows | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L85-L85) | AttachRows | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L185-L185) | control.AttachRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1263,14 +1263,14 @@ flowchart TD
 
 ### MethodDeclaration `DetachRows` · L205–216
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:205–216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L205-L216)
+[Drilling.UI/Views/CReviewShotMapControl.cs:205–216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L205-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.DetachRows(System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW>?) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1282,8 +1282,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L96-L96) | DetachRows | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L184-L184) | control.DetachRows | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L96-L96) | DetachRows | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L184-L184) | control.DetachRows | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1318,14 +1318,14 @@ flowchart TD
 
 ### MethodDeclaration `Shot_VisualChanged` · L218–229
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:218–229](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L218-L229)
+[Drilling.UI/Views/CReviewShotMapControl.cs:218–229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L218-L229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.Shot_VisualChanged(object?, System.EventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1374,14 +1374,14 @@ flowchart TD
 
 ### MethodDeclaration `BlinkTimer_Tick` · L231–241
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:231–241](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L231-L241)
+[Drilling.UI/Views/CReviewShotMapControl.cs:231–241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L231-L241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.BlinkTimer_Tick(object?, System.EventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1425,14 +1425,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawShot` · L243–300
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:243–300](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L243-L300)
+[Drilling.UI/Views/CReviewShotMapControl.cs:243–300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L243-L300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.DrawShot(DrawingContext, Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_ROW, int, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1447,7 +1447,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L130-L130) | DrawShot | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:130–130](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L130-L130) | DrawShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1537,14 +1537,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawSelectionMarker` · L302–315
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:302–315](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L302-L315)
+[Drilling.UI/Views/CReviewShotMapControl.cs:302–315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L302-L315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.DrawSelectionMarker(DrawingContext, Rect) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1557,7 +1557,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L296-L296) | DrawSelectionMarker | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L296-L296) | DrawSelectionMarker | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1599,14 +1599,14 @@ flowchart TD
 
 ### MethodDeclaration `DrawCross` · L317–322
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:317–322](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L317-L322)
+[Drilling.UI/Views/CReviewShotMapControl.cs:317–322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L317-L322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CReviewShotMapControl.DrawCross(DrawingContext, Rect, Brush, double, double) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1622,7 +1622,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L293-L293) | DrawCross | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:293–293](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L293-L293) | DrawCross | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1654,14 +1654,14 @@ flowchart TD
 
 ### MethodDeclaration `HitTestShot` · L324–336
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:324–336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L324-L336)
+[Drilling.UI/Views/CReviewShotMapControl.cs:324–336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L324-L336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_ROW? Drilling.UI.Views.CReviewShotMapControl.HitTestShot(Point) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_ROW? |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1703,14 +1703,14 @@ flowchart TD
 
 ### MethodDeclaration `GetPen` · L338–354
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:338–354](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L338-L354)
+[Drilling.UI/Views/CReviewShotMapControl.cs:338–354](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L338-L354)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Pen Drilling.UI.Views.CReviewShotMapControl.GetPen(Brush, double) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Pen |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1723,10 +1723,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L290-L290) | GetPen | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L310-L310) | GetPen | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L312-L312) | GetPen | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L319-L319) | GetPen | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:290–290](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L290-L290) | GetPen | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:310–310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L310-L310) | GetPen | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:312–312](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L312-L312) | GetPen | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:319–319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L319-L319) | GetPen | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1774,14 +1774,14 @@ flowchart TD
 
 ### MethodDeclaration `FrozenBrush` · L356–356
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L356-L356)
+[Drilling.UI/Views/CReviewShotMapControl.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L356-L356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.FrozenBrush(byte, byte, byte) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1795,14 +1795,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L19-L19) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L20-L20) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L21-L21) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L22-L22) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L23-L23) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L24-L24) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L25-L25) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L27-L27) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L19-L19) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L20-L20) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L21-L21) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L22-L22) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L23-L23) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L24-L24) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L25-L25) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L27-L27) | FrozenBrush | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1820,14 +1820,14 @@ flowchart TD
 
 ### MethodDeclaration `FrozenBrush` · L358–363
 
-[Drilling.UI/Views/CReviewShotMapControl.cs:358–363](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L358-L363)
+[Drilling.UI/Views/CReviewShotMapControl.cs:358–363](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L358-L363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Brush Drilling.UI.Views.CReviewShotMapControl.FrozenBrush(byte, byte, byte, byte) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Brush |
-| 소속 타입 | NamedType:Drilling.UI.Views.CReviewShotMapControl |
+| 소속 타입 | source:Drilling.UI/Views/CReviewShotMapControl.cs:336:ClassDeclaration |
 
 입력 계약:
 
@@ -1842,8 +1842,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L26-L26) | FrozenBrush | False |
-| [Drilling.UI/Views/CReviewShotMapControl.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CReviewShotMapControl.cs#L356-L356) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L26-L26) | FrozenBrush | False |
+| [Drilling.UI/Views/CReviewShotMapControl.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CReviewShotMapControl.cs#L356-L356) | FrozenBrush | False |
 
 호출하는 대상과 해석 범위:
 

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 9690a272cdb61d231b85decbd9bfaf354e81d09c7bbab7671264d5fc3e11a7ee |
 | 파일 분류 | code |
 | 원본 크기/행 | 6,206 bytes / 180 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -57,14 +57,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `MonitorDefaultToNearest` · L11–11
 
-[Drilling.UI/CApp.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L11-L11)
+[Drilling.UI/CApp.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | uint Drilling.UI.CApp.MonitorDefaultToNearest |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | uint |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -78,14 +78,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_monitorFitTimer` · L12–12
 
-[Drilling.UI/CApp.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L12-L12)
+[Drilling.UI/CApp.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | DispatcherTimer Drilling.UI.CApp._monitorFitTimer |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | DispatcherTimer |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -93,14 +93,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_isFittingMainWindow` · L13–13
 
-[Drilling.UI/CApp.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L13-L13)
+[Drilling.UI/CApp.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.CApp._isFittingMainWindow |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -108,14 +108,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_rootView` · L14–14
 
-[Drilling.UI/CApp.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L14-L14)
+[Drilling.UI/CApp.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.CRootView? Drilling.UI.CApp._rootView |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.UI.CRootView? |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -123,14 +123,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L15–21
 
-[Drilling.UI/CApp.xaml.cs:15–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L15-L21)
+[Drilling.UI/CApp.xaml.cs:15–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L15-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.CApp.CApp() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -154,14 +154,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnStartup` · L23–45
 
-[Drilling.UI/CApp.xaml.cs:23–45](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L23-L45)
+[Drilling.UI/CApp.xaml.cs:23–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L23-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.CApp.OnStartup(StartupEventArgs) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -183,7 +183,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 31 | CAppStartup.CreateMainViewModel | resolved | Drilling.UI.CRootView Drilling.UI.CAppStartup.CreateMainViewModel() · Drilling.UI/CAppStartup.cs:14 |
 | 33 | ConfigureMainWindowBounds | resolved | void Drilling.UI.CApp.ConfigureMainWindowBounds(Window) · Drilling.UI/CApp.xaml.cs:74 |
 | 35 | window.Show | unresolved | None |
-| 36 | _rootView.StartProtectWindowRequestNotice | resolved | void Drilling.UI.CRootView.StartProtectWindowRequestNotice(Window) · Drilling.UI/CRootView.cs:3155 |
+| 36 | _rootView.StartProtectWindowRequestNotice | resolved | void Drilling.UI.CRootView.StartProtectWindowRequestNotice(Window) · Drilling.UI/CRootView.cs:3211 |
 | 37 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, string) · Drilling.Common/Log/CLogManager.cs:1533 |
 | 41 | CProgramOpenLog.Write | resolved | void Drilling.Common.Log.CProgramOpenLog.Write(string, System.Exception) · Drilling.Common/Log/CLogManager.cs:1528 |
 | 42 | MessageBox.Show | unresolved | None |
@@ -229,14 +229,14 @@ flowchart TD
 
 ### MethodDeclaration `OnExit` · L47–51
 
-[Drilling.UI/CApp.xaml.cs:47–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L47-L51)
+[Drilling.UI/CApp.xaml.cs:47–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L47-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.CApp.OnExit(ExitEventArgs) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -250,7 +250,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 49 | .StopAutomationStatusAcquisition | resolved | void Drilling.UI.CRootView.StopAutomationStatusAcquisition() · Drilling.UI/CRootView.cs:274 |
+| 49 | .StopAutomationStatusAcquisition | resolved | void Drilling.UI.CRootView.StopAutomationStatusAcquisition() · Drilling.UI/CRootView.cs:275 |
 | 50 | base.OnExit | unresolved | None |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -264,20 +264,20 @@ flowchart TD
 
 ### MethodDeclaration `RegisterExceptionHandlers` · L53–72
 
-[Drilling.UI/CApp.xaml.cs:53–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L53-L72)
+[Drilling.UI/CApp.xaml.cs:53–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L53-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.CApp.RegisterExceptionHandlers() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L25-L25) | RegisterExceptionHandlers | False |
+| [Drilling.UI/CApp.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L25-L25) | RegisterExceptionHandlers | False |
 
 호출하는 대상과 해석 범위:
 
@@ -298,14 +298,14 @@ flowchart TD
 
 ### LocalFunctionStatement `HandleUnhandledException` · L59–63
 
-[Drilling.UI/CApp.xaml.cs:59–63](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L59-L63)
+[Drilling.UI/CApp.xaml.cs:59–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L59-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void HandleUnhandledException(object, System.UnhandledExceptionEventArgs) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -338,14 +338,14 @@ flowchart TD
 
 ### LocalFunctionStatement `HandleUnobservedTaskException` · L66–69
 
-[Drilling.UI/CApp.xaml.cs:66–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L66-L69)
+[Drilling.UI/CApp.xaml.cs:66–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L66-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void HandleUnobservedTaskException(object?, System.Threading.Tasks.UnobservedTaskExceptionEventArgs) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -372,14 +372,14 @@ flowchart TD
 
 ### MethodDeclaration `ConfigureMainWindowBounds` · L74–93
 
-[Drilling.UI/CApp.xaml.cs:74–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L74-L93)
+[Drilling.UI/CApp.xaml.cs:74–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L74-L93)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.CApp.ConfigureMainWindowBounds(Window) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -391,7 +391,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L33-L33) | ConfigureMainWindowBounds | False |
+| [Drilling.UI/CApp.xaml.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L33-L33) | ConfigureMainWindowBounds | False |
 
 호출하는 대상과 해석 범위:
 
@@ -437,14 +437,14 @@ flowchart TD
 
 ### MethodDeclaration `ScheduleMainWindowFit` · L95–104
 
-[Drilling.UI/CApp.xaml.cs:95–104](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L95-L104)
+[Drilling.UI/CApp.xaml.cs:95–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L95-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.CApp.ScheduleMainWindowFit(Window) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -456,9 +456,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L84-L84) | ScheduleMainWindowFit | False |
-| [Drilling.UI/CApp.xaml.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L91-L91) | ScheduleMainWindowFit | False |
-| [Drilling.UI/CApp.xaml.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L92-L92) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L84-L84) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L91-L91) | ScheduleMainWindowFit | False |
+| [Drilling.UI/CApp.xaml.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L92-L92) | ScheduleMainWindowFit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -489,14 +489,14 @@ flowchart TD
 
 ### MethodDeclaration `FitMainWindowToCurrentMonitor` · L106–157
 
-[Drilling.UI/CApp.xaml.cs:106–157](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L106-L157)
+[Drilling.UI/CApp.xaml.cs:106–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L106-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.CApp.FitMainWindowToCurrentMonitor(Window) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -508,8 +508,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L88-L88) | FitMainWindowToCurrentMonitor | False |
-| [Drilling.UI/CApp.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L90-L90) | FitMainWindowToCurrentMonitor | False |
+| [Drilling.UI/CApp.xaml.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L88-L88) | FitMainWindowToCurrentMonitor | False |
+| [Drilling.UI/CApp.xaml.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L90-L90) | FitMainWindowToCurrentMonitor | False |
 
 호출하는 대상과 해석 범위:
 
@@ -519,7 +519,7 @@ flowchart TD
 | 119 | MonitorFromWindow | candidate | OverloadResolutionFailure |
 | 125 | new MONITORINFO | resolved | Drilling.UI.CApp.MONITORINFO.MONITORINFO() · Drilling.UI/CApp.xaml.cs:164 |
 | 127 | Marshal.SizeOf<MONITORINFO> | resolved | int System.Runtime.InteropServices.Marshal.SizeOf<Drilling.UI.CApp.MONITORINFO>() |
-| 129 | GetMonitorInfo | resolved | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) · Drilling.UI/CApp.xaml.cs:162 |
+| 129 | GetMonitorInfo | resolved | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) · Drilling.UI/CApp.xaml.cs:161 |
 | 134 | PresentationSource.FromVisual | unresolved | None |
 | 141 | transform.Value.Transform | unresolved | None |
 | 141 | new Point | unresolved | None |
@@ -605,14 +605,14 @@ flowchart TD
 
 ### MethodDeclaration `MonitorFromWindow` · L159–160
 
-[Drilling.UI/CApp.xaml.cs:159–160](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L159-L160)
+[Drilling.UI/CApp.xaml.cs:159–160](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L159-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | nint Drilling.UI.CApp.MonitorFromWindow(nint, uint) |
 | 접근/수식자 | Private / private, static, extern |
 | 반환/값 타입 | nint |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -627,14 +627,14 @@ flowchart TD
 
 ### MethodDeclaration `GetMonitorInfo` · L161–162
 
-[Drilling.UI/CApp.xaml.cs:161–162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L161-L162)
+[Drilling.UI/CApp.xaml.cs:161–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L161-L162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.UI.CApp.GetMonitorInfo(nint, ref Drilling.UI.CApp.MONITORINFO) |
 | 접근/수식자 | Private / private, static, extern |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.UI.CApp |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:209:ClassDeclaration |
 
 입력 계약:
 
@@ -647,20 +647,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/CApp.xaml.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L129-L129) | GetMonitorInfo | False |
+| [Drilling.UI/CApp.xaml.cs:129–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L129-L129) | GetMonitorInfo | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### FieldDeclaration `cbSize` · L166–166
 
-[Drilling.UI/CApp.xaml.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L166-L166)
+[Drilling.UI/CApp.xaml.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L166-L166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.MONITORINFO.cbSize |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.CApp.MONITORINFO |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5774:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -668,14 +668,14 @@ flowchart TD
 
 ### FieldDeclaration `rcMonitor` · L167–167
 
-[Drilling.UI/CApp.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L167-L167)
+[Drilling.UI/CApp.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L167-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcMonitor |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.CApp.RECT |
-| 소속 타입 | NamedType:Drilling.UI.CApp.MONITORINFO |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5774:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -683,14 +683,14 @@ flowchart TD
 
 ### FieldDeclaration `rcWork` · L168–168
 
-[Drilling.UI/CApp.xaml.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L168-L168)
+[Drilling.UI/CApp.xaml.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L168-L168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.CApp.RECT Drilling.UI.CApp.MONITORINFO.rcWork |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.UI.CApp.RECT |
-| 소속 타입 | NamedType:Drilling.UI.CApp.MONITORINFO |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5774:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -698,14 +698,14 @@ flowchart TD
 
 ### FieldDeclaration `dwFlags` · L169–169
 
-[Drilling.UI/CApp.xaml.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L169-L169)
+[Drilling.UI/CApp.xaml.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L169-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | uint Drilling.UI.CApp.MONITORINFO.dwFlags |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | uint |
-| 소속 타입 | NamedType:Drilling.UI.CApp.MONITORINFO |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5774:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -713,14 +713,14 @@ flowchart TD
 
 ### FieldDeclaration `Left` · L175–175
 
-[Drilling.UI/CApp.xaml.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L175-L175)
+[Drilling.UI/CApp.xaml.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Left |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.CApp.RECT |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5984:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -728,14 +728,14 @@ flowchart TD
 
 ### FieldDeclaration `Top` · L176–176
 
-[Drilling.UI/CApp.xaml.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L176-L176)
+[Drilling.UI/CApp.xaml.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L176-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Top |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.CApp.RECT |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5984:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -743,14 +743,14 @@ flowchart TD
 
 ### FieldDeclaration `Right` · L177–177
 
-[Drilling.UI/CApp.xaml.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L177-L177)
+[Drilling.UI/CApp.xaml.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L177-L177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Right |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.CApp.RECT |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5984:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -758,14 +758,14 @@ flowchart TD
 
 ### FieldDeclaration `Bottom` · L178–178
 
-[Drilling.UI/CApp.xaml.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CApp.xaml.cs#L178-L178)
+[Drilling.UI/CApp.xaml.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CApp.xaml.cs#L178-L178)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.UI.CApp.RECT.Bottom |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.UI.CApp.RECT |
+| 소속 타입 | source:Drilling.UI/CApp.xaml.cs:5984:StructDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 

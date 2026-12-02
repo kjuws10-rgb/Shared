@@ -1,0 +1,130 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/IncrementalLoopHarness/Program.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000001 | using System.Text.Json; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000002 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000003 |  ⟦EOL⟧
+// 해설 L4: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<object>() / 지역 변수를 선언합니다: var checks=new List<object>(); / 지역 변수를 선언합니다: var failures=0; / 변수의 초기값을 지정합니다: checks=new List<object>() / 변수의 초기값을 지정합니다: failures=0
+L000004 | var checks=new List<object>();var failures=0; ⟦EOL⟧
+// 해설 L5: 함수·델리게이트 또는 객체 생성자를 호출합니다: checks.Add(new{name,passed=ok}) / 조건에 따라 분기합니다: if (!ok)
+L000005 | void Check(string name,bool ok){checks.Add(new{name,passed=ok});if(!ok)failures++;} ⟦EOL⟧
+// 해설 L6: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(a.XUm-b.XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(a.YUm-b.YUm)
+L000006 | bool Same(ST_MANUAL_OFFSET a,ST_MANUAL_OFFSET b)=>Math.Abs(a.XUm-b.XUm)<1e-8&&Math.Abs(a.YUm-b.YUm)<1e-8; ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT Point(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, int, double, double, string, string)
+L000007 | ST_MANUAL_POINT Point(ST_MANUAL_CONTEXT c,int shot,double x,double y,string raw,string judge="OK") ⟦EOL⟧
+// 해설 L8: 함수·델리게이트 또는 객체 생성자를 호출합니다: new($"C1/H1/S{shot}/B11",1,1,shot,11,shot*.01,0) {Source="MEASURED",Judge=judge,ErrorXUm=x,ErrorYUm=y, OriginalMeasurement=new(judge,x,y,raw,c.RecipeId,c.RunId,c.CoordinateSignature)}
+L000008 |  =>new($"C1/H1/S{shot}/B11",1,1,shot,11,shot*.01,0) ⟦EOL⟧
+// 해설 L9: 값을 대상에 대입합니다: Source="MEASURED" / 값을 대상에 대입합니다: Judge=judge / 값을 대상에 대입합니다: ErrorXUm=x / 값을 대상에 대입합니다: ErrorYUm=y
+L000009 |  {Source="MEASURED",Judge=judge,ErrorXUm=x,ErrorYUm=y, ⟦EOL⟧
+// 해설 L10: 값을 대상에 대입합니다: OriginalMeasurement=new(judge,x,y,raw,c.RecipeId,c.RunId,c.CoordinateSignature) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(judge,x,y,raw,c.RecipeId,c.RunId,c.CoordinateSignature)
+L000010 |   OriginalMeasurement=new(judge,x,y,raw,c.RecipeId,c.RunId,c.CoordinateSignature)}; ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace Load(Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT[], System.Collections.G
+L000011 | CManualInspectionWorkspace Load(ST_MANUAL_CONTEXT c,ST_MANUAL_POINT[] p,Dictionary<string,ST_MANUAL_OFFSET> b) ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Load(c,p,b,new(30,200,5),(_,_,_)=>new(true,"synthetic field only")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(30,200,5) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(true,"synthetic field only") / 지역 변수를 선언합니다: var w=new CManualInspectionWorkspace(); / 호출자에게 값 또는 제어를 반환합니다: return w; / 변수의 초기값을 지정합니다: w=new CManualInspectionWorkspace()
+L000012 |  {var w=new CManualInspectionWorkspace();w.Load(c,p,b,new(30,200,5),(_,_,_)=>new(true,"synthetic field only"));return w;} ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · void Commit(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, string, bool)
+L000013 | void Commit(CManualInspectionWorkspace w,string revision,bool allowManual=false) ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(allowManual) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Exception(string.Join(";",v.Errors)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(";",v.Errors) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(allowManual) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(s,revision,"synthetic core-only write") / 조건에 따라 분기합니다: if (!v.Ok) / 지역 변수를 선언합니다: var v=w.ValidateCandidate(allowManual); / 지역 변수를 선언합니다: var s=w.CreateApplySnapshot(allowManual); / 예외를 발생/전달합니다: throw new Exception(string.Join(";",v.Errors)); /
+L000014 |  {var v=w.ValidateCandidate(allowManual);if(!v.Ok)throw new Exception(string.Join(";",v.Errors));var s=w.CreateApplySnapshot(allowManual);w.CommitApplied(s,revision,"synthetic core-only write");} ⟦EOL⟧
+L000015 |  ⟦EOL⟧
+// 해설 L16: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000016 | // Each cycle represents NEW machining under the current B, not repeated measurement of one hole. ⟦EOL⟧
+// 해설 L17: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000017 | // Unit response and Scale100% are assumptions. This does not prove real device sign or precision. ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(12,-4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(10,-2) / 지역 변수를 선언합니다: var needed=new ST_MANUAL_OFFSET(12,-4); / 지역 변수를 선언합니다: var baseline=new ST_MANUAL_OFFSET(10,-2); / 변수의 초기값을 지정합니다: needed=new ST_MANUAL_OFFSET(12,-4) / 변수의 초기값을 지정합니다: baseline=new ST_MANUAL_OFFSET(10,-2)
+L000018 | var needed=new ST_MANUAL_OFFSET(12,-4);var baseline=new ST_MANUAL_OFFSET(10,-2); ⟦EOL⟧
+// 해설 L19: 초기화·조건·증감이 있는 반복입니다: for (var cycle=1; cycle<=4; cycle++) / 변수의 초기값을 지정합니다: cycle=1
+L000019 | for(var cycle=1;cycle<=4;cycle++) ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다.
+L000020 | { ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","FRESH_MACHINING_"+cycle,"BASE_"+cycle,"SYNTHETIC_COORDS") / 지역 변수를 선언합니다: var c=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","FRESH_MACHINING_"+cycle,"BASE_"+cycle,"SYNTHETIC_COORDS"); / 변수의 초기값을 지정합니다: c=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","FRESH_MACHINING_"+cycle,"BASE_"+cycle,"SYNTHETIC_COORDS")
+L000021 |  var c=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","FRESH_MACHINING_"+cycle,"BASE_"+cycle,"SYNTHETIC_COORDS"); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(c,1,needed.XUm-baseline.XUm,needed.YUm-baseline.YUm,"FRESH_RAW_"+cycle) / 지역 변수를 선언합니다: var p=Point(c,1,needed.XUm-baseline.XUm,needed.YUm-baseline.YUm,"FRESH_RAW_"+cycle); / 변수의 초기값을 지정합니다: p=Point(c,1,needed.XUm-baseline.XUm,needed.YUm-baseline.YUm,"FRESH_RAW_"+cycle)
+L000022 |  var p=Point(c,1,needed.XUm-baseline.XUm,needed.YUm-baseline.YUm,"FRESH_RAW_"+cycle); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: Load(c,[p],new(){{p.Key,baseline}}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){{p.Key,baseline}} / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildMeasurementReplacementCandidate([p.Key]) / 지역 변수를 선언합니다: var w=Load(c,[p],new(){{p.Key,baseline}}); / 변수의 초기값을 지정합니다: w=Load(c,[p],new(){{p.Key,baseline}})
+L000023 |  var w=Load(c,[p],new(){{p.Key,baseline}});w.BuildMeasurementReplacementCandidate([p.Key]); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check($"cycle{cycle}_actual_core_candidate_valid",w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000024 |  Check($"cycle{cycle}_actual_core_candidate_valid",w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L25: 값을 대상에 대입합니다: baseline=w.ActiveOffsets[p.Key] / 함수·델리게이트 또는 객체 생성자를 호출합니다: Commit(w,"SAVED_"+cycle)
+L000025 |  Commit(w,"SAVED_"+cycle);baseline=w.ActiveOffsets[p.Key]; ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check($"cycle{cycle}_unit_plant_next_run_residual_zero",Same(baseline,needed)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(baseline,needed)
+L000026 |  Check($"cycle{cycle}_unit_plant_next_run_residual_zero",Same(baseline,needed)); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check($"cycle{cycle}_same_raw_not_added_twice",w.PreviewMeasurementReplacement().Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewMeasurementReplacement()
+L000027 |  Check($"cycle{cycle}_same_raw_not_added_twice",w.PreviewMeasurementReplacement().Keys.Count==0); ⟦EOL⟧
+// 해설 L28: 구문 블록 경계입니다.
+L000028 | } ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","COPY_RUN","BASE_COPY","SYNTHETIC_COORDS") / 지역 변수를 선언합니다: var context=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","COPY_RUN","BASE_COPY","SYNTHETIC_COORDS"); / 변수의 초기값을 지정합니다: context=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","COPY_RUN","BASE_COPY","SYNTHETIC_COORDS")
+L000030 | var context=new ST_MANUAL_CONTEXT("SYNTHETIC_RECIPE","COPY_RUN","BASE_COPY","SYNTHETIC_COORDS"); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(context,1,3,1,"SOURCE_RAW") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(context,2,0,0,"TARGET_OLD_RAW","NG") / 지역 변수를 선언합니다: var source=Point(context,1,3,1,"SOURCE_RAW"); / 지역 변수를 선언합니다: var target=Point(context,2,0,0,"TARGET_OLD_RAW","NG"); / 변수의 초기값을 지정합니다: source=Point(context,1,3,1,"SOURCE_RAW") / 변수의 초기값을 지정합니다: target=Point(context,2,0,0,"TARGET_OLD_RAW","NG")
+L000031 | var source=Point(context,1,3,1,"SOURCE_RAW");var target=Point(context,2,0,0,"TARGET_OLD_RAW","NG"); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: Load(context,[source,target],new(){{source.Key,new(10,-2)},{target.Key,new(20,5)}}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){{source.Key,new(10,-2)},{target.Key,new(20,5)}} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(10,-2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,5) / 지역 변수를 선언합니다: var workspace=Load(context,[source,target],new(){{source.Key,new(10,-2)},{target.Key,new(20,5)}}); / 변수의 초기값을 지정합니다: workspace=Load(context,[source,target],new(){{source.Key,new(10,-2)},{target.Key,new(20,5)}})
+L000032 | var workspace=Load(context,[source,target],new(){{source.Key,new(10,-2)},{target.Key,new(20,5)}}); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key]) / 지역 변수를 선언합니다: var preview=workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key]); / 변수의 초기값을 지정합니다: preview=workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key])
+L000033 | var preview=workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key]); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.ConfirmMeasurementReferenceCopy(preview,[target.Key],"same residual to different target base")
+L000034 | workspace.ConfirmMeasurementReferenceCopy(preview,[target.Key],"same residual to different target base"); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("copy_only_stages_no_active_change",Same(workspace.ActiveOffsets[target.Key],new(20,5))&&workspace.Candidate is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(workspace.ActiveOffsets[target.Key],new(20,5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,5)
+L000035 | Check("copy_only_stages_no_active_change",Same(workspace.ActiveOffsets[target.Key],new(20,5))&&workspace.Candidate is null); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.BuildMeasurementReplacementCandidate([target.Key])
+L000036 | workspace.BuildMeasurementReplacementCandidate([target.Key]); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("copied_residual_3_1_adds_to_target_20_5",Same(workspace.Candidate!.Rows.Single().Final,new(23,6))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(workspace.Candidate!.Rows.Single().Final,new(23,6)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.Candidate!.Rows.Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(23,6)
+L000037 | Check("copied_residual_3_1_adds_to_target_20_5",Same(workspace.Candidate!.Rows.Single().Final,new(23,6))); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: Commit(workspace,"COPY_SAVED",true)
+L000038 | Commit(workspace,"COPY_SAVED",true); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("copy_neither_replaces_with_source_final_nor_adds_source_base",Same(workspace.ActiveOffsets[target.Key],new(23,6))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(workspace.ActiveOffsets[target.Key],new(23,6)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(23,6)
+L000039 | Check("copy_neither_replaces_with_source_final_nor_adds_source_base",Same(workspace.ActiveOffsets[target.Key],new(23,6))); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("copy_preserves_original_target_ng_raw",workspace.GetPoint(target.Key).OriginalMeasurement==target.OriginalMeasurement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.GetPoint(target.Key)
+L000040 | Check("copy_preserves_original_target_ng_raw",workspace.GetPoint(target.Key).OriginalMeasurement==target.OriginalMeasurement); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("copy_does_not_save_source_implicitly",Same(workspace.ActiveOffsets[source.Key],new(10,-2))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(workspace.ActiveOffsets[source.Key],new(10,-2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(10,-2)
+L000041 | Check("copy_does_not_save_source_implicitly",Same(workspace.ActiveOffsets[source.Key],new(10,-2))); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("saved_copy_not_new_increment",workspace.PreviewMeasurementReplacement([target.Key]).Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.PreviewMeasurementReplacement([target.Key])
+L000042 | Check("saved_copy_not_new_increment",workspace.PreviewMeasurementReplacement([target.Key]).Keys.Count==0); ⟦EOL⟧
+// 해설 L43: 예외 처리 범위입니다: try
+L000043 | try ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다.
+L000044 | { ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key]) / 지역 변수를 선언합니다: var again=workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key]); / 변수의 초기값을 지정합니다: again=workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key])
+L000045 |  var again=workspace.PreviewMeasurementReferenceCopy(source.Key,[target.Key]); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.ConfirmMeasurementReferenceCopy(again,[target.Key],"repeated same raw")
+L000046 |  workspace.ConfirmMeasurementReferenceCopy(again,[target.Key],"repeated same raw"); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.PreviewMeasurementReplacement([target.Key]) / 지역 변수를 선언합니다: var eligible=workspace.PreviewMeasurementReplacement([target.Key]); / 변수의 초기값을 지정합니다: eligible=workspace.PreviewMeasurementReplacement([target.Key])
+L000047 |  var eligible=workspace.PreviewMeasurementReplacement([target.Key]); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.BuildMeasurementReplacementCandidate(eligible.Keys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("recopy_same_source_raw_cannot_accumulate",!workspace.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: workspace.ValidateCandidate(true) / 조건에 따라 분기합니다: if (eligible.Keys.Count>0)
+L000048 |  if(eligible.Keys.Count>0){workspace.BuildMeasurementReplacementCandidate(eligible.Keys);Check("recopy_same_source_raw_cannot_accumulate",!workspace.ValidateCandidate(true).Ok);} ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("recopy_same_source_raw_cannot_accumulate",true) / 앞 조건이 거짓인 경로입니다: else
+L000049 |  else Check("recopy_same_source_raw_cannot_accumulate",true); ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다.
+L000050 | } ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("recopy_same_source_raw_cannot_accumulate",true) / 지정 예외를 처리합니다: catch (InvalidOperationException)
+L000051 | catch(InvalidOperationException){Check("recopy_same_source_raw_cannot_accumulate",true);} ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("duplicate_attempt_leaves_saved_23_6",Same(workspace.ActiveOffsets[target.Key],new(23,6))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(workspace.ActiveOffsets[target.Key],new(23,6)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(23,6)
+L000052 | Check("duplicate_attempt_leaves_saved_23_6",Same(workspace.ActiveOffsets[target.Key],new(23,6))); ⟦EOL⟧
+L000053 |  ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: RunId="COPY_NEW_MACHINING" / 값을 대상에 대입합니다: RevisionId="COPY_NEW_BASE" / 지역 변수를 선언합니다: var fresh=context with{RunId="COPY_NEW_MACHINING",RevisionId="COPY_NEW_BASE"}; / 변수의 초기값을 지정합니다: fresh=context with{RunId="COPY_NEW_MACHINING",RevisionId="COPY_NEW_BASE"}
+L000054 | var fresh=context with{RunId="COPY_NEW_MACHINING",RevisionId="COPY_NEW_BASE"}; ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(fresh,1,2,-1,"NEW_SOURCE_RAW") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(fresh,2,0,0,"NEW_TARGET_RAW") / 지역 변수를 선언합니다: var nextSource=Point(fresh,1,2,-1,"NEW_SOURCE_RAW"); / 지역 변수를 선언합니다: var nextTarget=Point(fresh,2,0,0,"NEW_TARGET_RAW"); / 변수의 초기값을 지정합니다: nextSource=Point(fresh,1,2,-1,"NEW_SOURCE_RAW") / 변수의 초기값을 지정합니다: nextTarget=Point(fresh,2,0,0,"NEW_TARGET_RAW")
+L000055 | var nextSource=Point(fresh,1,2,-1,"NEW_SOURCE_RAW");var nextTarget=Point(fresh,2,0,0,"NEW_TARGET_RAW"); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Load(fresh,[nextSource,nextTarget],new(){{nextSource.Key,new(13,-1)},{nextTarget.Key,new(23,6)}}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){{nextSource.Key,new(13,-1)},{nextTarget.Key,new(23,6)}} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(13,-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(23,6) / 지역 변수를 선언합니다: var next=Load(fresh,[nextSource,nextTarget],new(){{nextSource.Key,new(13,-1)},{nextTarget.Key,new(23,6)}}); / 변수의 초기값을 지정합니다: next=Load(fresh,[nextSource,nextTarget],new(){{nextSource.Key,new(13,-1)},{nextTarget.Key,new(23,6)}})
+L000056 | var next=Load(fresh,[nextSource,nextTarget],new(){{nextSource.Key,new(13,-1)},{nextTarget.Key,new(23,6)}}); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: next.PreviewMeasurementReferenceCopy(nextSource.Key,[nextTarget.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: next.ConfirmMeasurementReferenceCopy(nextCopy,[nextTarget.Key],"fresh run residual") / 지역 변수를 선언합니다: var nextCopy=next.PreviewMeasurementReferenceCopy(nextSource.Key,[nextTarget.Key]); / 변수의 초기값을 지정합니다: nextCopy=next.PreviewMeasurementReferenceCopy(nextSource.Key,[nextTarget.Key])
+L000057 | var nextCopy=next.PreviewMeasurementReferenceCopy(nextSource.Key,[nextTarget.Key]);next.ConfirmMeasurementReferenceCopy(nextCopy,[nextTarget.Key],"fresh run residual"); ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: next.BuildMeasurementReplacementCandidate([nextTarget.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Commit(next,"NEW_COPY_SAVED",true)
+L000058 | next.BuildMeasurementReplacementCandidate([nextTarget.Key]);Commit(next,"NEW_COPY_SAVED",true); ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("new_raw_can_add_new_residual_to_current_target",Same(next.ActiveOffsets[nextTarget.Key],new(25,5))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Same(next.ActiveOffsets[nextTarget.Key],new(25,5)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(25,5)
+L000059 | Check("new_raw_can_add_new_residual_to_current_target",Same(next.ActiveOffsets[nextTarget.Key],new(25,5))); ⟦EOL⟧
+L000060 |  ⟦EOL⟧
+// 해설 L61: 지역 변수를 선언합니다: var result=new{passed=failures==0,count=checks.Count,failed=failures, assumptions=new[]{"current B equals offset used for each synthetic machining","Scale100 percent","unit linear plant","synthetic field evaluator, no actual CSV o / 변수의 초기값을 지정합니다: result=new{passed=failures==0,count=checks.Count,failed=failures, assumptions=new[]{"current B equals offset used for each synthetic machining","Scale100 percent","unit linear plant","synthetic field evaluator, no actual CSV or eq
+L000061 | var result=new{passed=failures==0,count=checks.Count,failed=failures, ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |  assumptions=new[]{"current B equals offset used for each synthetic machining","Scale100 percent","unit linear plant","synthetic field evaluator, no actual CSV or equipment"},tests=checks}; ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: args.SkipWhile(a=>a!="--report").Skip(1).FirstOrDefault() / 함수·델리게이트 또는 객체 생성자를 호출합니다: args.SkipWhile(a=>a!="--report").Skip(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: args.SkipWhile(a=>a!="--report") / 지역 변수를 선언합니다: var report=args.SkipWhile(a=>a!="--report").Skip(1).FirstOrDefault()??"incremental-loop.json"; / 변수의 초기값을 지정합니다: report=args.SkipWhile(a=>a!="--report").Skip(1).FirstOrDefault()??"incremental-loop.json"
+L000063 | var report=args.SkipWhile(a=>a!="--report").Skip(1).FirstOrDefault()??"incremental-loop.json"; ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: WriteIndented=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(report))!) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(Path.GetFullPath(report)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetFullPath(report) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(report,JsonSerializer.Serialize(result,new JsonSerializerOptions{WriteIndented=true})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(result,new JsonSerializerOptions{WriteIndented=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000064 | Directory.CreateDirectory(Path.GetDirectoryName(Path.GetFullPath(report))!);File.WriteAllText(report,JsonSerializer.Serialize(result,new JsonSerializerOptions{WriteIndented=true})); ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Incremental loop: {checks.Count-failures}/{checks.Count} PASS") / 조건에 따라 결과식을 선택합니다: failures==0?0:1 / 호출자에게 값 또는 제어를 반환합니다: return failures==0?0:1;
+L000065 | Console.WriteLine($"Incremental loop: {checks.Count-failures}/{checks.Count} PASS");return failures==0?0:1; ⟦EOL⟧

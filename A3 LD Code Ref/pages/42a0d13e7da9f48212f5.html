@@ -1,0 +1,1330 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BridgeWriterHarness/Contracts.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BridgeWriterHarness/Contracts.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs">Git 원본</a></p><h1>tests/ManualInspection/BridgeWriterHarness/Contracts.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>fa53fda84986c158ddaeb19d6d6362d8a060fb5bfeee798fe3d6d298c3f120e4</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>15,327 bytes / 320 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/42a0d13e7da9f48212f5.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>EN_RECIPE_DATA_TYPE</td><td>EnumDeclaration</td><td>2–8</td><td>EN_RECIPE_DATA_TYPE</td></tr>
+<tr><td>ST_RECIPE_PARAMETER</td><td>RecordDeclaration</td><td>10–28</td><td>ST_RECIPE_PARAMETER</td></tr>
+<tr><td>ST_RECIPE_HISTORY</td><td>RecordDeclaration</td><td>29–39</td><td>ST_RECIPE_HISTORY</td></tr>
+<tr><td>ST_RECIPE_DEFINITION</td><td>RecordDeclaration</td><td>40–40</td><td>ST_RECIPE_DEFINITION</td></tr>
+<tr><td>EN_SETTING_TAB</td><td>EnumDeclaration</td><td>41–48</td><td>EN_SETTING_TAB</td></tr>
+<tr><td>ST_SYSTEM_PARAMETER</td><td>RecordDeclaration</td><td>50–66</td><td>ST_SYSTEM_PARAMETER</td></tr>
+<tr><td>CReviewShotNameFormatter</td><td>ClassDeclaration</td><td>69–93</td><td>CReviewShotNameFormatter</td></tr>
+<tr><td>ST_REVIEW_OFFSET_ROW</td><td>RecordDeclaration</td><td>95–101</td><td>ST_REVIEW_OFFSET_ROW</td></tr>
+<tr><td>ST_REVIEW_OFFSET_FILE_DATA</td><td>RecordDeclaration</td><td>103–111</td><td>ST_REVIEW_OFFSET_FILE_DATA</td></tr>
+<tr><td>ST_REVIEW_OFFSET_ROLLBACK_RESULT</td><td>RecordDeclaration</td><td>113–118</td><td>ST_REVIEW_OFFSET_ROLLBACK_RESULT</td></tr>
+<tr><td>ST_REVIEW_OFFSET_SOURCE_APPLICATION</td><td>RecordDeclaration</td><td>120–124</td><td>ST_REVIEW_OFFSET_SOURCE_APPLICATION</td></tr>
+<tr><td>CReviewOffsetDuplicateSourceException</td><td>ClassDeclaration</td><td>126–133</td><td>CReviewOffsetDuplicateSourceException: InvalidOperationException( $&quot;{existingApplication.AppliedAt:yyyy-MM-dd} 적용 이력에 동일한 Review Result가 있습니다: &quot; + existingApplication.SourceResultFile)</td></tr>
+<tr><td>CReviewOffsetFileBase</td><td>ClassDeclaration</td><td>135–168</td><td>CReviewOffsetFileBase</td></tr>
+<tr><td>CAlignInterpolation</td><td>ClassDeclaration</td><td>172–275</td><td>CAlignInterpolation</td></tr>
+<tr><td>ST_ALIGN_INTERPOLATION_KEY</td><td>RecordDeclaration</td><td>277–277</td><td>ST_ALIGN_INTERPOLATION_KEY</td></tr>
+<tr><td>ST_ALIGN_INTERPOLATION_ROW</td><td>RecordDeclaration</td><td>278–281</td><td>ST_ALIGN_INTERPOLATION_ROW</td></tr>
+<tr><td>ST_ALIGN_CORRECTION</td><td>RecordStructDeclaration</td><td>283–283</td><td>ST_ALIGN_CORRECTION</td></tr>
+<tr><td>EN_VISION_FLIP_TYPE</td><td>EnumDeclaration</td><td>287–293</td><td>EN_VISION_FLIP_TYPE</td></tr>
+<tr><td>ST_REVIEW_COORDINATE_OFFSET</td><td>RecordStructDeclaration</td><td>295–295</td><td>ST_REVIEW_COORDINATE_OFFSET</td></tr>
+<tr><td>CReviewManager</td><td>ClassDeclaration</td><td>296–319</td><td>CReviewManager</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>String</td><td>EnumMemberDeclaration</td><td>L4–4</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.String</td></tr>
+<tr><td>Int</td><td>EnumMemberDeclaration</td><td>L5–5</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Int</td></tr>
+<tr><td>Double</td><td>EnumMemberDeclaration</td><td>L6–6</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Double</td></tr>
+<tr><td>Bool</td><td>EnumMemberDeclaration</td><td>L7–7</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Bool</td></tr>
+<tr><td>Option</td><td>EnumMemberDeclaration</td><td>L43–43</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Option</td></tr>
+<tr><td>Interface</td><td>EnumMemberDeclaration</td><td>L44–44</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Interface</td></tr>
+<tr><td>Io</td><td>EnumMemberDeclaration</td><td>L45–45</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Io</td></tr>
+<tr><td>Motor</td><td>EnumMemberDeclaration</td><td>L46–46</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Motor</td></tr>
+<tr><td>Alarm</td><td>EnumMemberDeclaration</td><td>L47–47</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Alarm</td></tr>
+<tr><td>ToMatrixName</td><td>MethodDeclaration</td><td>L71–78</td><td>string Drilling.Common.Review.CReviewShotNameFormatter.ToMatrixName(int, int)</td></tr>
+<tr><td>ToColumnLetters</td><td>MethodDeclaration</td><td>L80–92</td><td>string Drilling.Common.Review.CReviewShotNameFormatter.ToColumnLetters(int)</td></tr>
+<tr><td>IsDesignCoordinate</td><td>PropertyDeclaration</td><td>L98–98</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate</td></tr>
+<tr><td>get_IsDesignCoordinate</td><td>GetAccessorDeclaration</td><td>L98–98</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate.get</td></tr>
+<tr><td>set_IsDesignCoordinate</td><td>InitAccessorDeclaration</td><td>L98–98</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate.init</td></tr>
+<tr><td>IsMeasurementOffsetInitialized</td><td>PropertyDeclaration</td><td>L99–99</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized</td></tr>
+<tr><td>get_IsMeasurementOffsetInitialized</td><td>GetAccessorDeclaration</td><td>L99–99</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized.get</td></tr>
+<tr><td>set_IsMeasurementOffsetInitialized</td><td>InitAccessorDeclaration</td><td>L99–99</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized.init</td></tr>
+<tr><td>MeasurementInitializedAt</td><td>PropertyDeclaration</td><td>L100–100</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt</td></tr>
+<tr><td>get_MeasurementInitializedAt</td><td>GetAccessorDeclaration</td><td>L100–100</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt.get</td></tr>
+<tr><td>set_MeasurementInitializedAt</td><td>InitAccessorDeclaration</td><td>L100–100</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt.init</td></tr>
+<tr><td>ContentSha256</td><td>PropertyDeclaration</td><td>L105–105</td><td>string Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256</td></tr>
+<tr><td>get_ContentSha256</td><td>GetAccessorDeclaration</td><td>L105–105</td><td>string Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256.get</td></tr>
+<tr><td>set_ContentSha256</td><td>InitAccessorDeclaration</td><td>L105–105</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256.init</td></tr>
+<tr><td>HasMeasurementStateMetadata</td><td>PropertyDeclaration</td><td>L106–106</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata</td></tr>
+<tr><td>get_HasMeasurementStateMetadata</td><td>GetAccessorDeclaration</td><td>L106–106</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata.get</td></tr>
+<tr><td>set_HasMeasurementStateMetadata</td><td>InitAccessorDeclaration</td><td>L106–106</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata.init</td></tr>
+<tr><td>Empty</td><td>MethodDeclaration</td><td>L107–110</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.Empty(string)</td></tr>
+<tr><td>ExistingApplication</td><td>PropertyDeclaration</td><td>L132–132</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION Drilling.Common.Review.CReviewOffsetDuplicateSourceException.ExistingApplication</td></tr>
+<tr><td>get_ExistingApplication</td><td>GetAccessorDeclaration</td><td>L132–132</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION Drilling.Common.Review.CReviewOffsetDuplicateSourceException.ExistingApplication.get</td></tr>
+<tr><td>SaveNewIfUnchanged</td><td>MethodDeclaration</td><td>L137–141</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, System.Threading.CancellationToken, string?)</td></tr>
+<tr><td>RootPath</td><td>PropertyDeclaration</td><td>L143–143</td><td>string Drilling.Common.Review.CReviewOffsetFileBase.RootPath</td></tr>
+<tr><td>get_RootPath</td><td>GetAccessorDeclaration</td><td>L143–143</td><td>string Drilling.Common.Review.CReviewOffsetFileBase.RootPath.get</td></tr>
+<tr><td>LoadLatest</td><td>MethodDeclaration</td><td>L145–145</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.LoadLatest(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveNew</td><td>MethodDeclaration</td><td>L146–146</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNew(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveNewIfLatestUnchanged</td><td>MethodDeclaration</td><td>L147–148</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfLatestUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveNewFromSourceIfUnchanged</td><td>MethodDeclaration</td><td>L149–150</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSourceIfUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, bool, System.Threading.CancellationToken)</td></tr>
+<tr><td>FindSourceApplication</td><td>MethodDeclaration</td><td>L151–154</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt; Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>FindCommittedSourceApplication</td><td>MethodDeclaration</td><td>L155–157</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt; Drilling.Common.Review.CReviewOffsetFileBase.FindCommittedSourceApplication(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>SaveNewFromSource</td><td>MethodDeclaration</td><td>L158–163</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, bool, System.Threading.CancellationToken)</td></tr>
+<tr><td>RollbackLatest</td><td>MethodDeclaration</td><td>L164–167</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT&gt; Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>AlgorithmName</td><td>FieldDeclaration</td><td>L174–174</td><td>string Drilling.Common.Correction.CAlignInterpolation.AlgorithmName</td></tr>
+<tr><td>_normalizedY</td><td>FieldDeclaration</td><td>L175–175</td><td>double[] Drilling.Common.Correction.CAlignInterpolation._normalizedY</td></tr>
+<tr><td>_weights</td><td>FieldDeclaration</td><td>L176–176</td><td>double[] Drilling.Common.Correction.CAlignInterpolation._weights</td></tr>
+<tr><td>Rows</td><td>PropertyDeclaration</td><td>L177–177</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt; Drilling.Common.Correction.CAlignInterpolation.Rows</td></tr>
+<tr><td>get_Rows</td><td>GetAccessorDeclaration</td><td>L177–177</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt; Drilling.Common.Correction.CAlignInterpolation.Rows.get</td></tr>
+<tr><td>.ctor</td><td>ConstructorDeclaration</td><td>L179–214</td><td>Drilling.Common.Correction.CAlignInterpolation.CAlignInterpolation(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;, System.Collections.Generic.IReadOnlyCollection&lt;string&gt;)</td></tr>
+<tr><td>Find</td><td>LocalFunctionStatement</td><td>L182–182</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY Find(string)</td></tr>
+<tr><td>Contains</td><td>MethodDeclaration</td><td>L216–224</td><td>bool Drilling.Common.Correction.CAlignInterpolation.Contains(double, double)</td></tr>
+<tr><td>ValidateMeasurements</td><td>MethodDeclaration</td><td>L226–233</td><td>void Drilling.Common.Correction.CAlignInterpolation.ValidateMeasurements()</td></tr>
+<tr><td>Evaluate</td><td>MethodDeclaration</td><td>L235–255</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Evaluate(double, double)</td></tr>
+<tr><td>FindInterval</td><td>MethodDeclaration</td><td>L257–263</td><td>(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW First, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW Second, double Fraction) Drilling.Common.Correction.CAlignInterpolation.FindInterval(double)</td></tr>
+<tr><td>ValidateRow</td><td>MethodDeclaration</td><td>L265–269</td><td>void Drilling.Common.Correction.CAlignInterpolation.ValidateRow(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW)</td></tr>
+<tr><td>ReadCorrection</td><td>MethodDeclaration</td><td>L271–271</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.ReadCorrection(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY)</td></tr>
+<tr><td>EvaluateRow</td><td>MethodDeclaration</td><td>L272–272</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.EvaluateRow(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW, double)</td></tr>
+<tr><td>Blend</td><td>MethodDeclaration</td><td>L273–273</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Blend(Drilling.Common.Correction.ST_ALIGN_CORRECTION, Drilling.Common.Correction.ST_ALIGN_CORRECTION, double)</td></tr>
+<tr><td>Finite</td><td>MethodDeclaration</td><td>L274–274</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Finite(Drilling.Common.Correction.ST_ALIGN_CORRECTION)</td></tr>
+<tr><td>Y</td><td>PropertyDeclaration</td><td>L280–280</td><td>double Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW.Y</td></tr>
+<tr><td>Normal</td><td>EnumMemberDeclaration</td><td>L289–289</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.Normal</td></tr>
+<tr><td>XFlip</td><td>EnumMemberDeclaration</td><td>L290–290</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.XFlip</td></tr>
+<tr><td>YFlip</td><td>EnumMemberDeclaration</td><td>L291–291</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.YFlip</td></tr>
+<tr><td>XyFlip</td><td>EnumMemberDeclaration</td><td>L292–292</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.XyFlip</td></tr>
+<tr><td>VisionErrorToStageOffset</td><td>MethodDeclaration</td><td>L297–318</td><td>Drilling.Common.Review.ST_REVIEW_COORDINATE_OFFSET Drilling.Common.Review.CReviewManager.VisionErrorToStageOffset(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L4">EnumMemberDeclaration <code>String</code> · L4–4</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L4-L4">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4–4</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.String</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:42:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L5">EnumMemberDeclaration <code>Int</code> · L5–5</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L5-L5">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:5–5</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Int</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:42:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L6">EnumMemberDeclaration <code>Double</code> · L6–6</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L6-L6">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:6–6</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Double</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:42:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L7">EnumMemberDeclaration <code>Bool</code> · L7–7</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L7-L7">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7–7</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE.Bool</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_RECIPE_DATA_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:42:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L43">EnumMemberDeclaration <code>Option</code> · L43–43</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L43-L43">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:43–43</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Option</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_SETTING_TAB</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1216:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L44">EnumMemberDeclaration <code>Interface</code> · L44–44</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L44-L44">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:44–44</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Interface</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_SETTING_TAB</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1216:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L45">EnumMemberDeclaration <code>Io</code> · L45–45</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L45-L45">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:45–45</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Io</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_SETTING_TAB</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1216:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L46">EnumMemberDeclaration <code>Motor</code> · L46–46</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L46-L46">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:46–46</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Motor</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_SETTING_TAB</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1216:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L47">EnumMemberDeclaration <code>Alarm</code> · L47–47</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L47-L47">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:47–47</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Managers.EN_SETTING_TAB.Alarm</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Managers.EN_SETTING_TAB</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1216:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L71">MethodDeclaration <code>ToMatrixName</code> · L71–78</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L71-L78">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:71–78</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.CReviewShotNameFormatter.ToMatrixName(int, int)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1922:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>shotNo</td><td>int</td><td>None</td><td>False /</td></tr>
+<tr><td>columnCount</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>73</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+<tr><td>74</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+<tr><td>77</td><td>ToColumnLetters</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, columnCount)</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var safeColumnCount = Math.Max(1, columnCount);</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: safeColumnCount = Math.Max(1, columnCount)</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0, shotNo - 1)</td></tr>
+<tr><td>74</td><td>local-declaration</td><td>지역 변수를 선언합니다: var zeroBasedShotNo = Math.Max(0, shotNo - 1);</td></tr>
+<tr><td>74</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: zeroBasedShotNo = Math.Max(0, shotNo - 1)</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var column = (zeroBasedShotNo % safeColumnCount) + 1;</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: column = (zeroBasedShotNo % safeColumnCount) + 1</td></tr>
+<tr><td>76</td><td>local-declaration</td><td>지역 변수를 선언합니다: var row = (zeroBasedShotNo / safeColumnCount) + 1;</td></tr>
+<tr><td>76</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: row = (zeroBasedShotNo / safeColumnCount) + 1</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ToColumnLetters(column)</td></tr>
+<tr><td>77</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return $&quot;{ToColumnLetters(column)}{row}&quot;;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L80">MethodDeclaration <code>ToColumnLetters</code> · L80–92</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L80-L92">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:80–92</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.CReviewShotNameFormatter.ToColumnLetters(int)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:1922:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>oneBasedColumn</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>82</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, oneBasedColumn)</td></tr>
+<tr><td>82</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = Math.Max(1, oneBasedColumn);</td></tr>
+<tr><td>82</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = Math.Max(1, oneBasedColumn)</td></tr>
+<tr><td>83</td><td>local-declaration</td><td>지역 변수를 선언합니다: var text = &quot;&quot;;</td></tr>
+<tr><td>83</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: text = &quot;&quot;</td></tr>
+<tr><td>84</td><td>while</td><td>조건을 먼저 확인하며 반복합니다: while (value &gt; 0)</td></tr>
+<tr><td>87</td><td>assignment</td><td>값을 대상에 대입합니다: text = (char)(&#x27;A&#x27; + (value % 26)) + text</td></tr>
+<tr><td>88</td><td>assignment</td><td>값을 대상에 대입합니다: value /= 26</td></tr>
+<tr><td>91</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return text;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ToColumnLetters&quot;]
+ N0[&quot;L84 while&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L98">PropertyDeclaration <code>IsDesignCoordinate</code> · L98–98</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L98">GetAccessorDeclaration <code>get_IsDesignCoordinate</code> · L98–98</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L98">InitAccessorDeclaration <code>set_IsDesignCoordinate</code> · L98–98</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L98-L98">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:98–98</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsDesignCoordinate.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L99">PropertyDeclaration <code>IsMeasurementOffsetInitialized</code> · L99–99</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L99">GetAccessorDeclaration <code>get_IsMeasurementOffsetInitialized</code> · L99–99</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L99">InitAccessorDeclaration <code>set_IsMeasurementOffsetInitialized</code> · L99–99</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L99-L99">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:99–99</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.IsMeasurementOffsetInitialized.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L100">PropertyDeclaration <code>MeasurementInitializedAt</code> · L100–100</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset?</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L100">GetAccessorDeclaration <code>get_MeasurementInitializedAt</code> · L100–100</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.DateTimeOffset?</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L100">InitAccessorDeclaration <code>set_MeasurementInitializedAt</code> · L100–100</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L100-L100">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:100–100</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_ROW.MeasurementInitializedAt.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:2766:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.DateTimeOffset?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L105">PropertyDeclaration <code>ContentSha256</code> · L105–105</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L105">GetAccessorDeclaration <code>get_ContentSha256</code> · L105–105</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L105">InitAccessorDeclaration <code>set_ContentSha256</code> · L105–105</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L105-L105">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:105–105</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.ContentSha256.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L106">PropertyDeclaration <code>HasMeasurementStateMetadata</code> · L106–106</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L106">GetAccessorDeclaration <code>get_HasMeasurementStateMetadata</code> · L106–106</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L106">InitAccessorDeclaration <code>set_HasMeasurementStateMetadata</code> · L106–106</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L106-L106">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:106–106</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.HasMeasurementStateMetadata.init</td></tr>
+<tr><td>접근/수식자</td><td>Public / init</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>bool</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L107">MethodDeclaration <code>Empty</code> · L107–110</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L107-L110">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:107–110</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA.Empty(string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:3183:RecordDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>109</td><td>new ST_REVIEW_OFFSET_FILE_DATA</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_OFFSET_FILE_DATA(recipeId, &quot;&quot;, &quot;&quot;, DateTimeOffset.MinValue, [])</td></tr>
+<tr><td>109</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_OFFSET_FILE_DATA(recipeId, &quot;&quot;, &quot;&quot;, DateTimeOffset.MinValue, []);</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L132">PropertyDeclaration <code>ExistingApplication</code> · L132–132</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L132-L132">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:132–132</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION Drilling.Common.Review.CReviewOffsetDuplicateSourceException.ExistingApplication</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4122:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L132">GetAccessorDeclaration <code>get_ExistingApplication</code> · L132–132</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L132-L132">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:132–132</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION Drilling.Common.Review.CReviewOffsetDuplicateSourceException.ExistingApplication.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4122:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L137">MethodDeclaration <code>SaveNewIfUnchanged</code> · L137–141</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L137-L141">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:137–141</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, System.Threading.CancellationToken, string?)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, virtual</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>expectedLatestFilePath</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>sourceResultFile</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+<tr><td>expectedLatestContentSha256</td><td>string?</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>141</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException(&quot;이 저장소는 Manual Inspection의 활성 Revision 확인 저장을 지원하지 않습니다.&quot;)</td></tr>
+<tr><td>141</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException(&quot;이 저장소는 Manual Inspection의 활성 Revision 확인 저장을 지원하지 않습니다.&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L143">PropertyDeclaration <code>RootPath</code> · L143–143</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L143-L143">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:143–143</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.CReviewOffsetFileBase.RootPath</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, abstract</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L143">GetAccessorDeclaration <code>get_RootPath</code> · L143–143</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L143-L143">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:143–143</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Review.CReviewOffsetFileBase.RootPath.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L145">MethodDeclaration <code>LoadLatest</code> · L145–145</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L145-L145">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:145–145</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.LoadLatest(string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, abstract</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L146">MethodDeclaration <code>SaveNew</code> · L146–146</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L146-L146">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:146–146</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNew(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, abstract</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L147">MethodDeclaration <code>SaveNewIfLatestUnchanged</code> · L147–148</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L147-L148">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:147–148</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfLatestUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, virtual</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>expected</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>148</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>148</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L149">MethodDeclaration <code>SaveNewFromSourceIfUnchanged</code> · L149–150</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L149-L150">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:149–150</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSourceIfUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, bool, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, virtual</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>expected</td><td>Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>source</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>allowDuplicate</td><td>bool</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>150</td><td>new NotSupportedException</td><td>resolved</td><td>System.NotSupportedException.NotSupportedException()</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException()</td></tr>
+<tr><td>150</td><td>throw</td><td>예외를 발생/전달합니다: throw new NotSupportedException()</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L151">MethodDeclaration <code>FindSourceApplication</code> · L151–154</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L151-L154">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:151–154</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt; Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, abstract</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>sourceResultFile</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L155">MethodDeclaration <code>FindCommittedSourceApplication</code> · L155–157</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L155-L157">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:155–157</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt; Drilling.Common.Review.CReviewOffsetFileBase.FindCommittedSourceApplication(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, virtual</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>sourceResultFile</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>157</td><td>FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FindSourceApplication(recipeId, sourceResultFile, cancellationToken)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L158">MethodDeclaration <code>SaveNewFromSource</code> · L158–163</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L158-L163">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:158–163</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt; Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;, string, bool, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, abstract</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>rows</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROW&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>sourceResultFile</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>allowDuplicate</td><td>bool</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L164">MethodDeclaration <code>RollbackLatest</code> · L164–167</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L164-L167">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:164–167</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT&gt; Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, abstract</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:4555:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>expectedLatestFilePath</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>cancellationToken</td><td>System.Threading.CancellationToken</td><td>None</td><td>True / null</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L174">FieldDeclaration <code>AlgorithmName</code> · L174–174</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L174-L174">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:174–174</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Drilling.Common.Correction.CAlignInterpolation.AlgorithmName</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, const</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>174</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: AlgorithmName = &quot;Lagrange&quot;</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L175">FieldDeclaration <code>_normalizedY</code> · L175–175</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L175-L175">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:175–175</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double[] Drilling.Common.Correction.CAlignInterpolation._normalizedY</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>double[]</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L176">FieldDeclaration <code>_weights</code> · L176–176</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L176-L176">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:176–176</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double[] Drilling.Common.Correction.CAlignInterpolation._weights</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
+<tr><td>반환/값 타입</td><td>double[]</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L177">PropertyDeclaration <code>Rows</code> · L177–177</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L177-L177">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:177–177</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt; Drilling.Common.Correction.CAlignInterpolation.Rows</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L177">GetAccessorDeclaration <code>get_Rows</code> · L177–177</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L177-L177">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:177–177</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt; Drilling.Common.Correction.CAlignInterpolation.Rows.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L179">ConstructorDeclaration <code>.ctor</code> · L179–214</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L179-L214">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:179–214</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.CAlignInterpolation.CAlignInterpolation(System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;, System.Collections.Generic.IReadOnlyCollection&lt;string&gt;)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>keys</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;</td><td>None</td><td>False /</td></tr>
+<tr><td>selectedDkNames</td><td>System.Collections.Generic.IReadOnlyCollection&lt;string&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>181</td><td>keys.ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;.ToDictionary&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY, string&gt;(System.Func&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY, string&gt;, System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>183</td><td>new ST_ALIGN_INTERPOLATION_ROW</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>183</td><td>Find</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>183</td><td>Find</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>184</td><td>new ST_ALIGN_INTERPOLATION_ROW</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>184</td><td>Find</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>184</td><td>Find</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>185</td><td>ValidateRow</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>186</td><td>ValidateRow</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>188</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>189</td><td>selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray</td><td>resolved</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;.ToArray&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;()</td></tr>
+<tr><td>189</td><td>selectedDkNames.Distinct(StringComparer.Ordinal).Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Select&lt;string, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;(System.Func&lt;string, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;)</td></tr>
+<tr><td>189</td><td>selectedDkNames.Distinct</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.Distinct&lt;string&gt;(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>190</td><td>new List&lt;ST_ALIGN_INTERPOLATION_ROW&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;.List()</td></tr>
+<tr><td>194</td><td>selected.GroupBy(key =&gt; key.Y).OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;System.Linq.IGrouping&lt;double, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;double, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;&gt;.OrderBy&lt;System.Linq.IGrouping&lt;double, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;, double&gt;(System.Func&lt;System.Linq.IGrouping&lt;double, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;, double&gt;)</td></tr>
+<tr><td>194</td><td>selected.GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;double, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;.GroupBy&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY, double&gt;(System.Func&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY, double&gt;)</td></tr>
+<tr><td>196</td><td>group.OrderBy(key =&gt; key.X).ToArray</td><td>resolved</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;.ToArray&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;()</td></tr>
+<tr><td>196</td><td>group.OrderBy</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;.OrderBy&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY, double&gt;(System.Func&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY, double&gt;)</td></tr>
+<tr><td>198</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>199</td><td>new ST_ALIGN_INTERPOLATION_ROW</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>200</td><td>ValidateRow</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>202</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>203</td><td>rows.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;.Add(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW)</td></tr>
+<tr><td>206</td><td>rows.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;.Add(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW)</td></tr>
+<tr><td>207</td><td>rows.Zip(rows.Skip(1), (first, second) =&gt; second.Y - first.Y).Any</td><td>unresolved</td><td>None</td></tr>
+<tr><td>207</td><td>rows.Zip</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>207</td><td>rows.Skip</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;.Skip&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;(int)</td></tr>
+<tr><td>208</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>209</td><td>rows.ToArray</td><td>resolved</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW[] System.Collections.Generic.List&lt;Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW&gt;.ToArray()</td></tr>
+<tr><td>210</td><td>rows.Select(row =&gt; (row.Y - top.Y) / (bottom.Y - top.Y)).ToArray</td><td>unresolved</td><td>None</td></tr>
+<tr><td>210</td><td>rows.Select</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>211</td><td>_normalizedY.Select((value, index) =&gt; 1.0 / _normalizedY.Where((_, other) =&gt; other != index).Aggregate(1.0, (product, other) =&gt; product * (value - other))).ToArray</td><td>unresolved</td><td>None</td></tr>
+<tr><td>211</td><td>_normalizedY.Select</td><td>unresolved</td><td>None</td></tr>
+<tr><td>211</td><td>_normalizedY.Where((_, other) =&gt; other != index).Aggregate</td><td>unresolved</td><td>None</td></tr>
+<tr><td>211</td><td>_normalizedY.Where</td><td>unresolved</td><td>None</td></tr>
+<tr><td>212</td><td>_weights.Any</td><td>unresolved</td><td>None</td></tr>
+<tr><td>212</td><td>double.IsFinite</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>213</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: keys.ToDictionary(key =&gt; key.Name, StringComparer.Ordinal)</td></tr>
+<tr><td>181</td><td>local-declaration</td><td>지역 변수를 선언합니다: var byName = keys.ToDictionary(key =&gt; key.Name, StringComparer.Ordinal);</td></tr>
+<tr><td>181</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: byName = keys.ToDictionary(key =&gt; key.Name, StringComparer.Ordinal)</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_INTERPOLATION_ROW(Find(&quot;AK1&quot;), Find(&quot;AK3&quot;))</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Find(&quot;AK1&quot;)</td></tr>
+<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Find(&quot;AK3&quot;)</td></tr>
+<tr><td>183</td><td>local-declaration</td><td>지역 변수를 선언합니다: var top = new ST_ALIGN_INTERPOLATION_ROW(Find(&quot;AK1&quot;), Find(&quot;AK3&quot;));</td></tr>
+<tr><td>183</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: top = new ST_ALIGN_INTERPOLATION_ROW(Find(&quot;AK1&quot;), Find(&quot;AK3&quot;))</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_INTERPOLATION_ROW(Find(&quot;AK2&quot;), Find(&quot;AK4&quot;))</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Find(&quot;AK2&quot;)</td></tr>
+<tr><td>184</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Find(&quot;AK4&quot;)</td></tr>
+<tr><td>184</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bottom = new ST_ALIGN_INTERPOLATION_ROW(Find(&quot;AK2&quot;), Find(&quot;AK4&quot;));</td></tr>
+<tr><td>184</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bottom = new ST_ALIGN_INTERPOLATION_ROW(Find(&quot;AK2&quot;), Find(&quot;AK4&quot;))</td></tr>
+<tr><td>185</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRow(top)</td></tr>
+<tr><td>186</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRow(bottom)</td></tr>
+<tr><td>187</td><td>if</td><td>조건에 따라 분기합니다: if (bottom.Y - top.Y &lt;= 1e-9)</td></tr>
+<tr><td>188</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;위쪽 AK와 아래쪽 AK의 Y 위치가 서로 달라야 합니다.&quot;)</td></tr>
+<tr><td>188</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;위쪽 AK와 아래쪽 AK의 Y 위치가 서로 달라야 합니다.&quot;);</td></tr>
+<tr><td>189</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray()</td></tr>
+<tr><td>189</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find)</td></tr>
+<tr><td>189</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selectedDkNames.Distinct(StringComparer.Ordinal)</td></tr>
+<tr><td>189</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selected = selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray();</td></tr>
+<tr><td>189</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selected = selectedDkNames.Distinct(StringComparer.Ordinal).Select(Find).ToArray()</td></tr>
+<tr><td>190</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;ST_ALIGN_INTERPOLATION_ROW&gt; { top }</td></tr>
+<tr><td>190</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rows = new List&lt;ST_ALIGN_INTERPOLATION_ROW&gt; { top };</td></tr>
+<tr><td>190</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rows = new List&lt;ST_ALIGN_INTERPOLATION_ROW&gt; { top }</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selected.GroupBy(key =&gt; key.Y).OrderBy(group =&gt; group.Key)</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selected.GroupBy(key =&gt; key.Y)</td></tr>
+<tr><td>194</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var group in selected.GroupBy(key =&gt; key.Y).OrderBy(group =&gt; group.Key))</td></tr>
+<tr><td>196</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(key =&gt; key.X).ToArray()</td></tr>
+<tr><td>196</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: group.OrderBy(key =&gt; key.X)</td></tr>
+<tr><td>196</td><td>local-declaration</td><td>지역 변수를 선언합니다: var pair = group.OrderBy(key =&gt; key.X).ToArray();</td></tr>
+<tr><td>196</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: pair = group.OrderBy(key =&gt; key.X).ToArray()</td></tr>
+<tr><td>197</td><td>if</td><td>조건에 따라 분기합니다: if (pair.Length != 2)</td></tr>
+<tr><td>198</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;Y={group.Key:0.###} 행에는 DK가 {pair.Length}개 있습니다. 좌우 DK 두 개로 구성된 행을 선택해 주세요.&quot;)</td></tr>
+<tr><td>198</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;Y={group.Key:0.###} 행에는 DK가 {pair.Length}개 있습니다. 좌우 DK 두 개로 구성된 행을 선택해 주세요.&quot;);</td></tr>
+<tr><td>199</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1])</td></tr>
+<tr><td>199</td><td>local-declaration</td><td>지역 변수를 선언합니다: var row = new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1]);</td></tr>
+<tr><td>199</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: row = new ST_ALIGN_INTERPOLATION_ROW(pair[0], pair[1])</td></tr>
+<tr><td>200</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRow(row)</td></tr>
+<tr><td>201</td><td>if</td><td>조건에 따라 분기합니다: if (row.Y &lt;= top.Y || row.Y &gt;= bottom.Y)</td></tr>
+<tr><td>202</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;{pair[0].Name} / {pair[1].Name}의 Y 위치가 위·아래 AK 사이에 있어야 합니다.&quot;)</td></tr>
+<tr><td>202</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;{pair[0].Name} / {pair[1].Name}의 Y 위치가 위·아래 AK 사이에 있어야 합니다.&quot;);</td></tr>
+<tr><td>203</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Add(row)</td></tr>
+<tr><td>206</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Add(bottom)</td></tr>
+<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Zip(rows.Skip(1), (first, second) =&gt; second.Y - first.Y).Any(span =&gt; span &lt;= 1e-9)</td></tr>
+<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Zip(rows.Skip(1), (first, second) =&gt; second.Y - first.Y)</td></tr>
+<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Skip(1)</td></tr>
+<tr><td>207</td><td>if</td><td>조건에 따라 분기합니다: if (rows.Zip(rows.Skip(1), (first, second) =&gt; second.Y - first.Y).Any(span =&gt; span &lt;= 1e-9))</td></tr>
+<tr><td>208</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;선택한 키 행의 Y 간격이 너무 작습니다.&quot;)</td></tr>
+<tr><td>208</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;선택한 키 행의 Y 간격이 너무 작습니다.&quot;);</td></tr>
+<tr><td>209</td><td>assignment</td><td>값을 대상에 대입합니다: Rows = rows.ToArray()</td></tr>
+<tr><td>209</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.ToArray()</td></tr>
+<tr><td>210</td><td>assignment</td><td>값을 대상에 대입합니다: _normalizedY = rows.Select(row =&gt; (row.Y - top.Y) / (bottom.Y - top.Y)).ToArray()</td></tr>
+<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row =&gt; (row.Y - top.Y) / (bottom.Y - top.Y)).ToArray()</td></tr>
+<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Select(row =&gt; (row.Y - top.Y) / (bottom.Y - top.Y))</td></tr>
+<tr><td>211</td><td>assignment</td><td>값을 대상에 대입합니다: _weights = _normalizedY.Select((value, index) =&gt; 1.0 / _normalizedY.Where((_, other) =&gt; other != index).Aggregate(1.0, (product, other) =&gt; product * (value - other))).ToArray()</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _normalizedY.Select((value, index) =&gt; 1.0 / _normalizedY.Where((_, other) =&gt; other != index).Aggregate(1.0, (product, other) =&gt; product * (value - other))).ToArray()</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _normalizedY.Select((value, index) =&gt; 1.0 / _normalizedY.Where((_, other) =&gt; other != index).Aggregate(1.0, (product, other) =&gt; product * (value - other)))</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _normalizedY.Where((_, other) =&gt; other != index).Aggregate(1.0, (product, other) =&gt; product * (value - other))</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _normalizedY.Where((_, other) =&gt; other != index)</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _weights.Any(weight =&gt; !double.IsFinite(weight))</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(weight)</td></tr>
+<tr><td>212</td><td>if</td><td>조건에 따라 분기합니다: if (_weights.Any(weight =&gt; !double.IsFinite(weight)))</td></tr>
+<tr><td>213</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;선택한 키의 Y 간격으로 라그랑쥬 보간을 계산할 수 없습니다.&quot;)</td></tr>
+<tr><td>213</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;선택한 키의 Y 간격으로 라그랑쥬 보간을 계산할 수 없습니다.&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;.ctor&quot;]
+ N0[&quot;L187 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L194 foreach&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L197 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L201 if&quot;]
+ N1 --&gt;|포함| N3
+ N4[&quot;L207 if&quot;]
+ M --&gt;|포함| N4
+ N5[&quot;L212 if&quot;]
+ M --&gt;|포함| N5</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L182">LocalFunctionStatement <code>Find</code> · L182–182</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L182-L182">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:182–182</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY Find(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>name</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>182</td><td>byName.TryGetValue</td><td>resolved</td><td>bool System.Collections.Generic.Dictionary&lt;string, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY&gt;.TryGetValue(string, out Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY)</td></tr>
+<tr><td>182</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>182</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: byName.TryGetValue(name, out var key)</td></tr>
+<tr><td>182</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;{name} 키 위치가 없습니다.&quot;)</td></tr>
+<tr><td>182</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: byName.TryGetValue(name, out var key) ? key : throw new InvalidOperationException($&quot;{name} 키 위치가 없습니다.&quot;)</td></tr>
+<tr><td>182</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;{name} 키 위치가 없습니다.&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L216">MethodDeclaration <code>Contains</code> · L216–224</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L216-L224">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:216–224</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.Common.Correction.CAlignInterpolation.Contains(double, double)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>x</td><td>double</td><td>None</td><td>False /</td></tr>
+<tr><td>y</td><td>double</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>218</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>218</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>220</td><td>FindInterval</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>218</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x)</td></tr>
+<tr><td>218</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)</td></tr>
+<tr><td>218</td><td>if</td><td>조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y) || y &lt; Rows[0].Y || y &gt; Rows[^1].Y)</td></tr>
+<tr><td>219</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>220</td><td>assignment</td><td>값을 대상에 대입합니다: var(first, second, fraction) = FindInterval(y)</td></tr>
+<tr><td>220</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FindInterval(y)</td></tr>
+<tr><td>221</td><td>local-declaration</td><td>지역 변수를 선언합니다: var left = first.Left.X + fraction * (second.Left.X - first.Left.X);</td></tr>
+<tr><td>221</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: left = first.Left.X + fraction * (second.Left.X - first.Left.X)</td></tr>
+<tr><td>222</td><td>local-declaration</td><td>지역 변수를 선언합니다: var right = first.Right.X + fraction * (second.Right.X - first.Right.X);</td></tr>
+<tr><td>222</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: right = first.Right.X + fraction * (second.Right.X - first.Right.X)</td></tr>
+<tr><td>223</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return x &gt;= left - 1e-9 &amp;&amp; x &lt;= right + 1e-9;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Contains&quot;]
+ N0[&quot;L218 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L226">MethodDeclaration <code>ValidateMeasurements</code> · L226–233</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L226-L233">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:226–233</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Correction.CAlignInterpolation.ValidateMeasurements()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>230</td><td>ReadCorrection</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>231</td><td>ReadCorrection</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>228</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var row in Rows)</td></tr>
+<tr><td>230</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Left)</td></tr>
+<tr><td>231</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Right)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ValidateMeasurements&quot;]
+ N0[&quot;L228 foreach&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L235">MethodDeclaration <code>Evaluate</code> · L235–255</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L235-L255">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:235–255</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Evaluate(double, double)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>x</td><td>double</td><td>None</td><td>False /</td></tr>
+<tr><td>y</td><td>double</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>237</td><td>Contains</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>238</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>239</td><td>ValidateMeasurements</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>242</td><td>EvaluateRow</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>248</td><td>EvaluateRow</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>254</td><td>Finite</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>254</td><td>new ST_ALIGN_CORRECTION</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>237</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Contains(x, y)</td></tr>
+<tr><td>237</td><td>if</td><td>조건에 따라 분기합니다: if (!Contains(x, y))</td></tr>
+<tr><td>238</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;검증 위치가 선택한 키로 구성된 보간 범위를 벗어납니다.&quot;)</td></tr>
+<tr><td>238</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;검증 위치가 선택한 키로 구성된 보간 범위를 벗어납니다.&quot;);</td></tr>
+<tr><td>239</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateMeasurements()</td></tr>
+<tr><td>240</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 0</td></tr>
+<tr><td>240</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 0; index &lt; Rows.Count; index++)</td></tr>
+<tr><td>241</td><td>if</td><td>조건에 따라 분기합니다: if (y == Rows[index].Y)</td></tr>
+<tr><td>242</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EvaluateRow(Rows[index], x)</td></tr>
+<tr><td>242</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return EvaluateRow(Rows[index], x);</td></tr>
+<tr><td>243</td><td>local-declaration</td><td>지역 변수를 선언합니다: var normalized = (y - Rows[0].Y) / (Rows[^1].Y - Rows[0].Y);</td></tr>
+<tr><td>243</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: normalized = (y - Rows[0].Y) / (Rows[^1].Y - Rows[0].Y)</td></tr>
+<tr><td>244</td><td>local-declaration</td><td>지역 변수를 선언합니다: double denominator = 0, numeratorX = 0, numeratorY = 0;</td></tr>
+<tr><td>244</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: denominator = 0</td></tr>
+<tr><td>244</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: numeratorX = 0</td></tr>
+<tr><td>244</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: numeratorY = 0</td></tr>
+<tr><td>245</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 0</td></tr>
+<tr><td>245</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 0; index &lt; Rows.Count; index++)</td></tr>
+<tr><td>247</td><td>local-declaration</td><td>지역 변수를 선언합니다: var term = _weights[index] / (normalized - _normalizedY[index]);</td></tr>
+<tr><td>247</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: term = _weights[index] / (normalized - _normalizedY[index])</td></tr>
+<tr><td>248</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: EvaluateRow(Rows[index], x)</td></tr>
+<tr><td>248</td><td>local-declaration</td><td>지역 변수를 선언합니다: var value = EvaluateRow(Rows[index], x);</td></tr>
+<tr><td>248</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: value = EvaluateRow(Rows[index], x)</td></tr>
+<tr><td>249</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: denominator += term</td></tr>
+<tr><td>250</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: numeratorX += term * value.X</td></tr>
+<tr><td>251</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: numeratorY += term * value.Y</td></tr>
+<tr><td>254</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator))</td></tr>
+<tr><td>254</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator)</td></tr>
+<tr><td>254</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return Finite(new ST_ALIGN_CORRECTION(numeratorX / denominator, numeratorY / denominator));</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Evaluate&quot;]
+ N0[&quot;L237 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L240 for&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L241 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L245 for&quot;]
+ M --&gt;|포함| N3</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L257">MethodDeclaration <code>FindInterval</code> · L257–263</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L257-L263">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:257–263</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW First, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW Second, double Fraction) Drilling.Common.Correction.CAlignInterpolation.FindInterval(double)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW First, Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW Second, double Fraction)</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>y</td><td>double</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>262</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>259</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 1</td></tr>
+<tr><td>259</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 1; index &lt; Rows.Count; index++)</td></tr>
+<tr><td>260</td><td>if</td><td>조건에 따라 분기합니다: if (y &lt;= Rows[index].Y)</td></tr>
+<tr><td>261</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return (Rows[index - 1], Rows[index], (y - Rows[index - 1].Y) / (Rows[index].Y - Rows[index - 1].Y));</td></tr>
+<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;검증 위치의 Y 구간을 찾을 수 없습니다.&quot;)</td></tr>
+<tr><td>262</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;검증 위치의 Y 구간을 찾을 수 없습니다.&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;FindInterval&quot;]
+ N0[&quot;L259 for&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L260 if&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L265">MethodDeclaration <code>ValidateRow</code> · L265–269</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L265-L269">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:265–269</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.Common.Correction.CAlignInterpolation.ValidateRow(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>row</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>267</td><td>double.IsFinite</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>267</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>267</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>267</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>268</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>267</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Y)</td></tr>
+<tr><td>267</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Right.Y)</td></tr>
+<tr><td>267</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Left.X)</td></tr>
+<tr><td>267</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.Right.X)</td></tr>
+<tr><td>267</td><td>if</td><td>조건에 따라 분기합니다: if (!double.IsFinite(row.Y) || !double.IsFinite(row.Right.Y) || row.Y != row.Right.Y || !double.IsFinite(row.Left.X) || !double.IsFinite(row.Right.X) || row.Right.X - row.Left.X &lt;= 1e-9)</td></tr>
+<tr><td>268</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;{row.Left.Name} / {row.Right.Name}는 같은 Y에서 서로 다른 X 위치에 있어야 합니다.&quot;)</td></tr>
+<tr><td>268</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;{row.Left.Name} / {row.Right.Name}는 같은 Y에서 서로 다른 X 위치에 있어야 합니다.&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;ValidateRow&quot;]
+ N0[&quot;L267 if&quot;]
+ M --&gt;|포함| N0</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L271">MethodDeclaration <code>ReadCorrection</code> · L271–271</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L271-L271">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:271–271</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.ReadCorrection(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>key</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_KEY</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>271</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>271</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>271</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>271</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>271</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x)</td></tr>
+<tr><td>271</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)</td></tr>
+<tr><td>271</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(x, y)</td></tr>
+<tr><td>271</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($&quot;{key.Name}의 Base / LastLoad X/Y 값이 없습니다. Load 후 다시 확인해 주세요.&quot;)</td></tr>
+<tr><td>271</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: key.CorrectionX is { } x &amp;&amp; key.CorrectionY is { } y &amp;&amp; double.IsFinite(x) &amp;&amp; double.IsFinite(y) ? new(x, y) : throw new InvalidOperationException($&quot;{key.Name}의 Base / LastLoad X/Y 값이 없습니다. Load 후 다시 확인해 주세요.&quot;)</td></tr>
+<tr><td>271</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException($&quot;{key.Name}의 Base / LastLoad X/Y 값이 없습니다. Load 후 다시 확인해 주세요.&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L272">MethodDeclaration <code>EvaluateRow</code> · L272–272</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L272-L272">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:272–272</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.EvaluateRow(Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW, double)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>row</td><td>Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW</td><td>None</td><td>False /</td></tr>
+<tr><td>x</td><td>double</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>272</td><td>Blend</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>272</td><td>ReadCorrection</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>272</td><td>ReadCorrection</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>272</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Blend(ReadCorrection(row.Left), ReadCorrection(row.Right), (x - row.Left.X) / (row.Right.X - row.Left.X))</td></tr>
+<tr><td>272</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Left)</td></tr>
+<tr><td>272</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReadCorrection(row.Right)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L273">MethodDeclaration <code>Blend</code> · L273–273</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L273-L273">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:273–273</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Blend(Drilling.Common.Correction.ST_ALIGN_CORRECTION, Drilling.Common.Correction.ST_ALIGN_CORRECTION, double)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>first</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td><td>None</td><td>False /</td></tr>
+<tr><td>second</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td><td>None</td><td>False /</td></tr>
+<tr><td>fraction</td><td>double</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>273</td><td>Finite</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>273</td><td>new</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>273</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Finite(new(first.X + fraction * (second.X - first.X), first.Y + fraction * (second.Y - first.Y)))</td></tr>
+<tr><td>273</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(first.X + fraction * (second.X - first.X), first.Y + fraction * (second.Y - first.Y))</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L274">MethodDeclaration <code>Finite</code> · L274–274</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L274-L274">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:274–274</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION Drilling.Common.Correction.CAlignInterpolation.Finite(Drilling.Common.Correction.ST_ALIGN_CORRECTION)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:7027:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.Common.Correction.ST_ALIGN_CORRECTION</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>274</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>274</td><td>double.IsFinite</td><td>resolved</td><td>bool double.IsFinite(double)</td></tr>
+<tr><td>274</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>274</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.X)</td></tr>
+<tr><td>274</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value.Y)</td></tr>
+<tr><td>274</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;보간 계산 결과가 유한한 값이 아닙니다.&quot;)</td></tr>
+<tr><td>274</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: double.IsFinite(value.X) &amp;&amp; double.IsFinite(value.Y) ? value : throw new InvalidOperationException(&quot;보간 계산 결과가 유한한 값이 아닙니다.&quot;)</td></tr>
+<tr><td>274</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;보간 계산 결과가 유한한 값이 아닙니다.&quot;)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L280">PropertyDeclaration <code>Y</code> · L280–280</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L280-L280">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:280–280</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>double Drilling.Common.Correction.ST_ALIGN_INTERPOLATION_ROW.Y</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>double</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:13388:RecordDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L289">EnumMemberDeclaration <code>Normal</code> · L289–289</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L289-L289">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:289–289</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.Normal</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:13677:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L290">EnumMemberDeclaration <code>XFlip</code> · L290–290</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L290-L290">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:290–290</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.XFlip</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:13677:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L291">EnumMemberDeclaration <code>YFlip</code> · L291–291</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L291-L291">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:291–291</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.YFlip</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:13677:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L292">EnumMemberDeclaration <code>XyFlip</code> · L292–292</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L292-L292">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:292–292</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE.XyFlip</td></tr>
+<tr><td>접근/수식자</td><td>Public /</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:13677:EnumDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L297">MethodDeclaration <code>VisionErrorToStageOffset</code> · L297–318</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Contracts.cs#L297-L318">tests/ManualInspection/BridgeWriterHarness/Contracts.cs:297–318</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_COORDINATE_OFFSET Drilling.Common.Review.CReviewManager.VisionErrorToStageOffset(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_COORDINATE_OFFSET</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/Contracts.cs:13895:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>visionErrorX</td><td>double</td><td>None</td><td>False /</td></tr>
+<tr><td>visionErrorY</td><td>double</td><td>None</td><td>False /</td></tr>
+<tr><td>flipType</td><td>Drilling.Common.Review.EN_VISION_FLIP_TYPE</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>302</td><td>flipType.HasFlag</td><td>unresolved</td><td>None</td></tr>
+<tr><td>307</td><td>flipType.HasFlag</td><td>unresolved</td><td>None</td></tr>
+<tr><td>312</td><td>flipType.HasFlag</td><td>unresolved</td><td>None</td></tr>
+<tr><td>317</td><td>new ST_REVIEW_COORDINATE_OFFSET</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>300</td><td>local-declaration</td><td>지역 변수를 선언합니다: var transformedX = visionErrorX;</td></tr>
+<tr><td>300</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: transformedX = visionErrorX</td></tr>
+<tr><td>301</td><td>local-declaration</td><td>지역 변수를 선언합니다: var transformedY = visionErrorY;</td></tr>
+<tr><td>301</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: transformedY = visionErrorY</td></tr>
+<tr><td>302</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: flipType.HasFlag(EN_VISION_FLIP_TYPE.XyFlip)</td></tr>
+<tr><td>302</td><td>if</td><td>조건에 따라 분기합니다: if (flipType.HasFlag(EN_VISION_FLIP_TYPE.XyFlip))</td></tr>
+<tr><td>304</td><td>assignment</td><td>값을 대상에 대입합니다: (transformedX, transformedY) = (transformedY, transformedX)</td></tr>
+<tr><td>307</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: flipType.HasFlag(EN_VISION_FLIP_TYPE.XFlip)</td></tr>
+<tr><td>307</td><td>if</td><td>조건에 따라 분기합니다: if (flipType.HasFlag(EN_VISION_FLIP_TYPE.XFlip))</td></tr>
+<tr><td>309</td><td>assignment</td><td>값을 대상에 대입합니다: transformedX = -transformedX</td></tr>
+<tr><td>312</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: flipType.HasFlag(EN_VISION_FLIP_TYPE.YFlip)</td></tr>
+<tr><td>312</td><td>if</td><td>조건에 따라 분기합니다: if (flipType.HasFlag(EN_VISION_FLIP_TYPE.YFlip))</td></tr>
+<tr><td>314</td><td>assignment</td><td>값을 대상에 대입합니다: transformedY = -transformedY</td></tr>
+<tr><td>317</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_COORDINATE_OFFSET(transformedX, transformedY)</td></tr>
+<tr><td>317</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_COORDINATE_OFFSET(transformedX, transformedY);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;VisionErrorToStageOffset&quot;]
+ N0[&quot;L302 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L307 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L312 if&quot;]
+ M --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BridgeWriterHarness/Contracts.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

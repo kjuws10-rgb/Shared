@@ -1,0 +1,847 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>c2f90b9a70e8534a7b3d7d8e3e771bcd9c89064b3af11dd1df8906ef5af96fcb</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>12,737 bytes / 265 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/818c4ebd76dcda754a20.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>CMenuReview</td><td>ClassDeclaration</td><td>10–265</td><td>CMenuReview</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>_sampleReviewCancellation</td><td>FieldDeclaration</td><td>L12–12</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CMenuReview._sampleReviewCancellation</td></tr>
+<tr><td>_sampleReviewSubmitted</td><td>FieldDeclaration</td><td>L13–13</td><td>bool Drilling.UI.Menu.Menus.CMenuReview._sampleReviewSubmitted</td></tr>
+<tr><td>_sampleReviewFinishing</td><td>FieldDeclaration</td><td>L14–14</td><td>bool Drilling.UI.Menu.Menus.CMenuReview._sampleReviewFinishing</td></tr>
+<tr><td>_sampleReviewPreviousPlan</td><td>FieldDeclaration</td><td>L15–15</td><td>Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.UI.Menu.Menus.CMenuReview._sampleReviewPreviousPlan</td></tr>
+<tr><td>SampleReviewBlockReason</td><td>PropertyDeclaration</td><td>L17–17</td><td>System.Func&lt;string?&gt; Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason</td></tr>
+<tr><td>get_SampleReviewBlockReason</td><td>GetAccessorDeclaration</td><td>L17–17</td><td>System.Func&lt;string?&gt; Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason.get</td></tr>
+<tr><td>set_SampleReviewBlockReason</td><td>SetAccessorDeclaration</td><td>L17–17</td><td>void Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason.set</td></tr>
+<tr><td>IsSampleReviewActive</td><td>PropertyDeclaration</td><td>L18–18</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewActive</td></tr>
+<tr><td>CanStopSampleReview</td><td>PropertyDeclaration</td><td>L19–20</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.CanStopSampleReview</td></tr>
+<tr><td>SampleReviewResults</td><td>PropertyDeclaration</td><td>L21–21</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults</td></tr>
+<tr><td>get_SampleReviewResults</td><td>GetAccessorDeclaration</td><td>L21–21</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults.get</td></tr>
+<tr><td>set_SampleReviewResults</td><td>SetAccessorDeclaration</td><td>L21–21</td><td>void Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults.set</td></tr>
+<tr><td>SampleReviewResultsChanged</td><td>EventFieldDeclaration</td><td>L22–22</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResultsChanged</td></tr>
+<tr><td>StartSampleReviewAsync</td><td>MethodDeclaration</td><td>L24–122</td><td>System.Threading.Tasks.Task&lt;string?&gt; Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)</td></tr>
+<tr><td>StopSampleReview</td><td>MethodDeclaration</td><td>L124–145</td><td>void Drilling.UI.Menu.Menus.CMenuReview.StopSampleReview()</td></tr>
+<tr><td>CanStartSampleReview</td><td>MethodDeclaration</td><td>L147–154</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.CanStartSampleReview()</td></tr>
+<tr><td>NotifySampleReviewStateChanged</td><td>MethodDeclaration</td><td>L156–161</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged()</td></tr>
+<tr><td>RunSampleReview</td><td>MethodDeclaration</td><td>L163–229</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt; Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE_DEFINITION, string, Drilling.UI.Views.CSampleInspectionPreviewRequest, System.Threading.CancellationToken)</td></tr>
+<tr><td>PointId</td><td>LocalFunctionStatement</td><td>L169–170</td><td>Drilling.UI.Views.CSampleReviewPointId PointId(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)</td></tr>
+<tr><td>Publish</td><td>LocalFunctionStatement</td><td>L173–196</td><td>void Publish(Drilling.Common.Review.ST_REVIEW_PLAN)</td></tr>
+<tr><td>FlushMeasurements</td><td>LocalFunctionStatement</td><td>L197–208</td><td>void FlushMeasurements()</td></tr>
+<tr><td>CreateSampleReviewRunPlan</td><td>MethodDeclaration</td><td>L231–264</td><td>Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L12">FieldDeclaration <code>_sampleReviewCancellation</code> · L12–12</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L12-L12">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:12–12</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CMenuReview._sampleReviewCancellation</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.CancellationTokenSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L13">FieldDeclaration <code>_sampleReviewSubmitted</code> · L13–13</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L13-L13">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:13–13</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuReview._sampleReviewSubmitted</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L14">FieldDeclaration <code>_sampleReviewFinishing</code> · L14–14</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L14-L14">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:14–14</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuReview._sampleReviewFinishing</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L15">FieldDeclaration <code>_sampleReviewPreviousPlan</code> · L15–15</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L15-L15">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:15–15</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.UI.Menu.Menus.CMenuReview._sampleReviewPreviousPlan</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_PLAN?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">PropertyDeclaration <code>SampleReviewBlockReason</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Func&lt;string?&gt; Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal</td></tr>
+<tr><td>반환/값 타입</td><td>System.Func&lt;string?&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">GetAccessorDeclaration <code>get_SampleReviewBlockReason</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Func&lt;string?&gt; Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason.get</td></tr>
+<tr><td>접근/수식자</td><td>Internal / get</td></tr>
+<tr><td>반환/값 타입</td><td>System.Func&lt;string?&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L17">SetAccessorDeclaration <code>set_SampleReviewBlockReason</code> · L17–17</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L17-L17">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:17–17</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason.set</td></tr>
+<tr><td>접근/수식자</td><td>Internal / set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>System.Func&lt;string?&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L18">PropertyDeclaration <code>IsSampleReviewActive</code> · L18–18</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L18-L18">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:18–18</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewActive</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L19">PropertyDeclaration <code>CanStopSampleReview</code> · L19–20</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L19-L20">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:19–20</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.CanStopSampleReview</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">PropertyDeclaration <code>SampleReviewResults</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.CSampleReviewResultFrame?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">GetAccessorDeclaration <code>get_SampleReviewResults</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults.get</td></tr>
+<tr><td>접근/수식자</td><td>Public / get</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.CSampleReviewResultFrame?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L21">SetAccessorDeclaration <code>set_SampleReviewResults</code> · L21–21</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L21-L21">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:21–21</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults.set</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, set</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>value</td><td>Drilling.UI.Views.CSampleReviewResultFrame?</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L22">EventFieldDeclaration <code>SampleReviewResultsChanged</code> · L22–22</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L22-L22">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:22–22</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.EventHandler? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResultsChanged</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, event</td></tr>
+<tr><td>반환/값 타입</td><td>System.EventHandler?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L24">MethodDeclaration <code>StartSampleReviewAsync</code> · L24–122</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L24-L122">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:24–122</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;string?&gt; Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;string?&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>request</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest</td><td>None</td><td>False /</td></tr>
+<tr><td>recipeId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>runId</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>26</td><td>CanStartSampleReview</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.CanStartSampleReview() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:147</td></tr>
+<tr><td>27</td><td>recipeId.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>27</td><td>_selectedRecipeIdProvider</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Func&lt;string&gt;.Invoke()</td></tr>
+<tr><td>28</td><td>recipeId.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>29</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>31</td><td>BuildSampleInspectionPreview</td><td>resolved</td><td>Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:53</td></tr>
+<tr><td>33</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>39</td><td>CReviewShiftOffsetDialog.Show</td><td>resolved</td><td>Drilling.UI.Popup.EN_REVIEW_SHIFT_OFFSET_CHOICE Drilling.UI.Popup.CReviewShiftOffsetDialog.Show(Drilling.Common.Station.ST_MANUAL_MOF_COMPLETION, string) · Drilling.UI/Popup/CReviewShiftOffsetDialog.xaml.cs:27</td></tr>
+<tr><td>44</td><td>CRecipeConfirmDialog.ShowConfirmation</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>CanStartSampleReview</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.CanStartSampleReview() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:147</td></tr>
+<tr><td>53</td><td>new CancellationTokenSource</td><td>resolved</td><td>System.Threading.CancellationTokenSource.CancellationTokenSource()</td></tr>
+<tr><td>58</td><td>NotifySampleReviewStateChanged</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156</td></tr>
+<tr><td>59</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>60</td><td>Dispatcher.Yield</td><td>unresolved</td><td>None</td></tr>
+<tr><td>61</td><td>_recipeManager.LoadRecipes</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION&gt;&gt; Drilling.Common.Managers.CRecipeManager.LoadRecipes(System.Threading.CancellationToken) · Drilling.Common/Managers/CRecipeManager.cs:40</td></tr>
+<tr><td>62</td><td>recipes.FirstOrDefault</td><td>resolved</td><td>Drilling.Common.Managers.ST_RECIPE_DEFINITION? System.Collections.Generic.IEnumerable&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION&gt;.FirstOrDefault&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION&gt;(System.Func&lt;Drilling.Common.Managers.ST_RECIPE_DEFINITION, bool&gt;)</td></tr>
+<tr><td>62</td><td>item.Id.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>63</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>64</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_PLAN&gt; System.Threading.Tasks.Task.Run&lt;Drilling.Common.Review.ST_REVIEW_PLAN&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>66</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>67</td><td>_reviewManager.CreateAllPlan</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>CreateSampleReviewRunPlan</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:231</td></tr>
+<tr><td>71</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>72</td><td>recipeId.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
+<tr><td>72</td><td>_selectedRecipeIdProvider</td><td>resolved · 동적 구현 선택 가능</td><td>string System.Func&lt;string&gt;.Invoke()</td></tr>
+<tr><td>73</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>74</td><td>CheckOperationAlarm</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuBase.CheckOperationAlarm(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:15</td></tr>
+<tr><td>76</td><td>ResolveReviewProduct</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;(string? ProductId, string Message)&gt; Drilling.UI.Menu.Menus.CMenuReview.ResolveReviewProduct(Drilling.Common.Review.ST_REVIEW_PLAN, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuReview.cs:4373</td></tr>
+<tr><td>77</td><td>token.ThrowIfCancellationRequested</td><td>resolved</td><td>void System.Threading.CancellationToken.ThrowIfCancellationRequested()</td></tr>
+<tr><td>78</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>79</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>81</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>82</td><td>RunSampleReview</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt; Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE_DEFINITION, string, Drilling.UI.Views.CSampleInspectionPreviewRequest, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:163</td></tr>
+<tr><td>84</td><td>NotifySampleReviewStateChanged</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156</td></tr>
+<tr><td>87</td><td>ReportAndShowReviewFailure</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuReview.ReportAndShowReviewFailure(string) · Drilling.UI/Menu/Menus/CMenuReview.cs:4521</td></tr>
+<tr><td>93</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>93</td><td>string.IsNullOrWhiteSpace</td><td>resolved</td><td>bool string.IsNullOrWhiteSpace(string?)</td></tr>
+<tr><td>96</td><td>refresh</td><td>resolved · 동적 구현 선택 가능</td><td>System.Threading.Tasks.Task System.Func&lt;System.Threading.Tasks.Task&gt;.Invoke()</td></tr>
+<tr><td>99</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>106</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>111</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+<tr><td>119</td><td>NotifySampleReviewStateChanged</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview()</td></tr>
+<tr><td>26</td><td>if</td><td>조건에 따라 분기합니다: if (!CanStartSampleReview())</td></tr>
+<tr><td>26</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()</td></tr>
+<tr><td>27</td><td>if</td><td>조건에 따라 분기합니다: if (!recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) || !recipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>29</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;현재 Recipe의 도면을 불러온 후 다시 시도해 주세요.&quot;)</td></tr>
+<tr><td>29</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;현재 Recipe의 도면을 불러온 후 다시 시도해 주세요.&quot;);</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request)</td></tr>
+<tr><td>31</td><td>local-declaration</td><td>지역 변수를 선언합니다: var preview = BuildSampleInspectionPreview(request);</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: preview = BuildSampleInspectionPreview(request)</td></tr>
+<tr><td>32</td><td>if</td><td>조건에 따라 분기합니다: if (preview.Targets.Count == 0)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.&quot;)</td></tr>
+<tr><td>33</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.&quot;);</td></tr>
+<tr><td>35</td><td>local-declaration</td><td>지역 변수를 선언합니다: var detail = $&quot;Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}&quot;;</td></tr>
+<tr><td>35</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: detail = $&quot;Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}&quot;</td></tr>
+<tr><td>36</td><td>local-declaration</td><td>지역 변수를 선언합니다: var shift = (X: 0.0, Y: 0.0);</td></tr>
+<tr><td>36</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: shift = (X: 0.0, Y: 0.0)</td></tr>
+<tr><td>37</td><td>if</td><td>조건에 따라 분기합니다: if (_stationManager.LastCompletedManualMof is { } completion)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShiftOffsetDialog.Show(completion, detail)</td></tr>
+<tr><td>39</td><td>local-declaration</td><td>지역 변수를 선언합니다: var choice = CReviewShiftOffsetDialog.Show(completion, detail);</td></tr>
+<tr><td>39</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: choice = CReviewShiftOffsetDialog.Show(completion, detail)</td></tr>
+<tr><td>40</td><td>if</td><td>조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel)</td></tr>
+<tr><td>40</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+<tr><td>41</td><td>if</td><td>조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply)</td></tr>
+<tr><td>42</td><td>assignment</td><td>값을 대상에 대입합니다: shift = (completion.ShiftOffsetX, completion.ShiftOffsetY)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation( &quot;SAMPLE 검사 시작&quot;, $&quot;{detail}\n\n성공 완료한 Manual MOF 이력이 없습니다.\nShift Offset 0.000 / 0.000 mm로 검사를 시작하시겠습니까?&quot;, &quot;시작&quot;)</td></tr>
+<tr><td>44</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>44</td><td>if</td><td>조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation( &quot;SAMPLE 검사 시작&quot;, $&quot;{detail}\n\n성공 완료한 Manual MOF 이력이 없습니다.\nShift Offset 0.000 / 0.000 mm로 검사를 시작하시겠습니까?&quot;, &quot;시작&quot;))</td></tr>
+<tr><td>49</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview()</td></tr>
+<tr><td>52</td><td>if</td><td>조건에 따라 분기합니다: if (!CanStartSampleReview())</td></tr>
+<tr><td>52</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource()</td></tr>
+<tr><td>53</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var cancellation = new CancellationTokenSource();</td></tr>
+<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: cancellation = new CancellationTokenSource()</td></tr>
+<tr><td>54</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewCancellation = cancellation</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var token = cancellation.Token;</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: token = cancellation.Token</td></tr>
+<tr><td>56</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter(&quot;SAMPLE 검사 준비 중...&quot;)</td></tr>
+<tr><td>60</td><td>await</td><td>비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)</td></tr>
+<tr><td>61</td><td>await</td><td>비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token)</td></tr>
+<tr><td>61</td><td>local-declaration</td><td>지역 변수를 선언합니다: var recipes = await _recipeManager.LoadRecipes(token);</td></tr>
+<tr><td>61</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: recipes = await _recipeManager.LoadRecipes(token)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: recipes.FirstOrDefault(item =&gt; item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>62</td><td>local-declaration</td><td>지역 변수를 선언합니다: var recipe = recipes.FirstOrDefault(item =&gt; item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException(&quot;현재 Recipe를 찾을 수 없습니다.&quot;);</td></tr>
+<tr><td>62</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: recipe = recipes.FirstOrDefault(item =&gt; item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException(&quot;현재 Recipe를 찾을 수 없습니다.&quot;)</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;현재 Recipe를 찾을 수 없습니다.&quot;)</td></tr>
+<tr><td>63</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;현재 Recipe를 찾을 수 없습니다.&quot;)</td></tr>
+<tr><td>64</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Run(() =&gt; { token.ThrowIfCancellationRequested(); var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); }, token)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() =&gt; { token.ThrowIfCancellationRequested(); var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); }, token)</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var plan = await Task.Run(() =&gt; { token.ThrowIfCancellationRequested(); var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); },</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: plan = await Task.Run(() =&gt; { token.ThrowIfCancellationRequested(); var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); }, toke</td></tr>
+<tr><td>66</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y)</td></tr>
+<tr><td>67</td><td>local-declaration</td><td>지역 변수를 선언합니다: var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y);</td></tr>
+<tr><td>67</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSampleReviewRunPlan(request, allPlan, preview.Targets)</td></tr>
+<tr><td>68</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return CreateSampleReviewRunPlan(request, allPlan, preview.Targets);</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()</td></tr>
+<tr><td>72</td><td>if</td><td>조건에 따라 분기합니다: if (!recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Recipe가 변경되었습니다. 검사 대상을 다시 확인해 주세요.&quot;)</td></tr>
+<tr><td>73</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Recipe가 변경되었습니다. 검사 대상을 다시 확인해 주세요.&quot;);</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckOperationAlarm(&quot;SAMPLE REVIEW START&quot;)</td></tr>
+<tr><td>74</td><td>if</td><td>조건에 따라 분기합니다: if (!CheckOperationAlarm(&quot;SAMPLE REVIEW START&quot;))</td></tr>
+<tr><td>74</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+<tr><td>76</td><td>await</td><td>비동기 완료를 기다립니다: await ResolveReviewProduct(plan, token)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveReviewProduct(plan, token)</td></tr>
+<tr><td>76</td><td>local-declaration</td><td>지역 변수를 선언합니다: var product = await ResolveReviewProduct(plan, token);</td></tr>
+<tr><td>76</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: product = await ResolveReviewProduct(plan, token)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(product.ProductId)</td></tr>
+<tr><td>78</td><td>if</td><td>조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(product.ProductId))</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Review 가능한 Glass가 없습니다. 현재 Glass와 Recipe를 확인해 주세요.&quot;)</td></tr>
+<tr><td>79</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Review 가능한 Glass가 없습니다. 현재 Glass와 Recipe를 확인해 주세요.&quot;);</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($&quot;SAMPLE {request.Mode} 검사 시작 · {plan.ReviewPoints.Count:N0} Shot&quot;)</td></tr>
+<tr><td>82</td><td>await</td><td>비동기 완료를 기다립니다: await RunSampleReview(plan, product.ProductId, recipe, runId, request, token)</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleReview(plan, product.ProductId, recipe, runId, request, token)</td></tr>
+<tr><td>82</td><td>local-declaration</td><td>지역 변수를 선언합니다: var result = await RunSampleReview(plan, product.ProductId, recipe, runId, request, token);</td></tr>
+<tr><td>82</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: result = await RunSampleReview(plan, product.ProductId, recipe, runId, request, token)</td></tr>
+<tr><td>83</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewFinishing = true</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()</td></tr>
+<tr><td>85</td><td>if</td><td>조건에 따라 분기합니다: if (result.State == EN_REVIEW_SEQUENCE_STATE.Failed)</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReportAndShowReviewFailure(result.Message)</td></tr>
+<tr><td>89</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>89</td><td>if</td><td>조건에 따라 분기합니다: if (result.State == EN_REVIEW_SEQUENCE_STATE.Completed)</td></tr>
+<tr><td>91</td><td>local-declaration</td><td>지역 변수를 선언합니다: var message = $&quot;SAMPLE 검사 완료 · {result.CompletedCount:N0}/{result.TotalCount:N0} Shot · NG {result.NgCount:N0}&quot;;</td></tr>
+<tr><td>91</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: message = $&quot;SAMPLE 검사 완료 · {result.CompletedCount:N0}/{result.TotalCount:N0} Shot · NG {result.NgCount:N0}&quot;</td></tr>
+<tr><td>92</td><td>local-declaration</td><td>지역 변수를 선언합니다: var savedPath = _reviewManager.LastSavedResultPath;</td></tr>
+<tr><td>92</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: savedPath = _reviewManager.LastSavedResultPath</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter(string.IsNullOrWhiteSpace(savedPath) ? message : $&quot;{message} · {savedPath}&quot;)</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(savedPath)</td></tr>
+<tr><td>93</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(savedPath) ? message : $&quot;{message} · {savedPath}&quot;</td></tr>
+<tr><td>94</td><td>if</td><td>조건에 따라 분기합니다: if (RefreshInspectionResultsAsync is { } refresh)</td></tr>
+<tr><td>96</td><td>await</td><td>비동기 완료를 기다립니다: await refresh()</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: refresh()</td></tr>
+<tr><td>96</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>97</td><td>catch</td><td>지정 예외를 처리합니다: catch (Exception ex)</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($&quot;{message} · 결과는 저장됐지만 화면 갱신에 실패했습니다. {ex.Message}&quot;)</td></tr>
+<tr><td>102</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return savedPath;</td></tr>
+<tr><td>104</td><td>else</td><td>앞 조건이 거짓인 경로입니다: else</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($&quot;SAMPLE · {result.Message} ({result.CompletedCount:N0}/{result.TotalCount:N0} Shot)&quot;)</td></tr>
+<tr><td>109</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter(&quot;SAMPLE 검사를 중지했습니다.&quot;)</td></tr>
+<tr><td>113</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>115</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewSubmitted = false</td></tr>
+<tr><td>116</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewFinishing = false</td></tr>
+<tr><td>117</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewPreviousPlan = null</td></tr>
+<tr><td>118</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewCancellation = null</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()</td></tr>
+<tr><td>121</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return null;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;StartSampleReviewAsync&quot;]
+ N0[&quot;L26 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L27 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L32 if&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L37 if&quot;]
+ M --&gt;|포함| N3
+ N4[&quot;L40 if&quot;]
+ N3 --&gt;|포함| N4
+ N5[&quot;L41 if&quot;]
+ N3 --&gt;|포함| N5
+ N6[&quot;L44 else&quot;]
+ N3 --&gt;|포함| N6
+ N7[&quot;L44 if&quot;]
+ N3 --&gt;|포함| N7
+ N8[&quot;L52 if&quot;]
+ M --&gt;|포함| N8
+ N9[&quot;L56 try&quot;]
+ M --&gt;|포함| N9
+ N10[&quot;L72 if&quot;]
+ N9 --&gt;|포함| N10
+ N11[&quot;L74 if&quot;]
+ N9 --&gt;|포함| N11
+ N12[&quot;L78 if&quot;]
+ N9 --&gt;|포함| N12
+ N13[&quot;L85 if&quot;]
+ N9 --&gt;|포함| N13
+ N14[&quot;L89 else&quot;]
+ N13 --&gt;|포함| N14
+ N15[&quot;L89 if&quot;]
+ N13 --&gt;|포함| N15
+ N16[&quot;L94 if&quot;]
+ N14 --&gt;|포함| N16
+ N17[&quot;L96 try&quot;]
+ N16 --&gt;|포함| N17
+ N18[&quot;L97 catch&quot;]
+ N17 --&gt;|포함| N18
+ N19[&quot;L104 else&quot;]
+ N14 --&gt;|포함| N19
+ N20[&quot;L109 catch&quot;]
+ N9 --&gt;|포함| N20
+ N21[&quot;L113 finally&quot;]
+ N9 --&gt;|포함| N21</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L124">MethodDeclaration <code>StopSampleReview</code> · L124–145</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L124-L145">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:124–145</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuReview.StopSampleReview()</td></tr>
+<tr><td>접근/수식자</td><td>Public / public</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2494-L2494">Drilling.UI/Menu/Menus/CMenuReview.cs:2494–2494</a></td><td>StopSampleReview</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>131</td><td>ReferenceEquals</td><td>resolved</td><td>bool object.ReferenceEquals(object?, object?)</td></tr>
+<tr><td>137</td><td>_reviewManager.Stop</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>141</td><td>cancellation.Cancel</td><td>resolved</td><td>void System.Threading.CancellationTokenSource.Cancel()</td></tr>
+<tr><td>142</td><td>NotifySampleReviewStateChanged</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156</td></tr>
+<tr><td>143</td><td>_statusReporter</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;string&gt;.Invoke(string)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>126</td><td>if</td><td>조건에 따라 분기합니다: if (!CanStopSampleReview || _sampleReviewCancellation is not { } cancellation)</td></tr>
+<tr><td>126</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>129</td><td>local-declaration</td><td>지역 변수를 선언합니다: var state = _reviewManager.SequenceState;</td></tr>
+<tr><td>129</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: state = _reviewManager.SequenceState</td></tr>
+<tr><td>130</td><td>if</td><td>조건에 따라 분기합니다: if (_sampleReviewSubmitted &amp;&amp; state == EN_REVIEW_SEQUENCE_STATE.Completed &amp;&amp; !ReferenceEquals(_sampleReviewPreviousPlan, _reviewManager.CurrentPlan))</td></tr>
+<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_sampleReviewPreviousPlan, _reviewManager.CurrentPlan)</td></tr>
+<tr><td>132</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>134</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>136</td><td>if</td><td>조건에 따라 분기합니다: if (_sampleReviewSubmitted &amp;&amp; state is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping)</td></tr>
+<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.Stop()</td></tr>
+<tr><td>139</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>141</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Cancel()</td></tr>
+<tr><td>142</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()</td></tr>
+<tr><td>143</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter(&quot;SAMPLE 검사 정지 요청&quot;)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;StopSampleReview&quot;]
+ N0[&quot;L126 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L130 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L134 try&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L136 if&quot;]
+ N2 --&gt;|포함| N3
+ N4[&quot;L139 finally&quot;]
+ N2 --&gt;|포함| N4</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L147">MethodDeclaration <code>CanStartSampleReview</code> · L147–154</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L147-L154">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:147–154</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.CanStartSampleReview()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>bool</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L26-L26">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:26–26</a></td><td>CanStartSampleReview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L52-L52">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:52–52</a></td><td>CanStartSampleReview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L175-L175">Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:175–175</a></td><td>CanStartSampleReview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L188-L188">Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:188–188</a></td><td>CanStartSampleReview</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>150</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>151</td><td>SampleReviewBlockReason</td><td>resolved · 동적 구현 선택 가능</td><td>string? System.Func&lt;string?&gt;.Invoke()</td></tr>
+<tr><td>152</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>153</td><td>CheckOperationAlarm</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuBase.CheckOperationAlarm(string) · Drilling.UI/Menu/Menus/CMenuBase.cs:15</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>149</td><td>if</td><td>조건에 따라 분기합니다: if (IsInspectionNavigationLocked)</td></tr>
+<tr><td>150</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;다른 검사 또는 정지 처리가 진행 중입니다.&quot;)</td></tr>
+<tr><td>150</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;다른 검사 또는 정지 처리가 진행 중입니다.&quot;);</td></tr>
+<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SampleReviewBlockReason()</td></tr>
+<tr><td>151</td><td>if</td><td>조건에 따라 분기합니다: if (SampleReviewBlockReason() is { } reason)</td></tr>
+<tr><td>152</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(reason)</td></tr>
+<tr><td>152</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(reason);</td></tr>
+<tr><td>153</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckOperationAlarm(&quot;SAMPLE REVIEW START&quot;)</td></tr>
+<tr><td>153</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return CheckOperationAlarm(&quot;SAMPLE REVIEW START&quot;);</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;CanStartSampleReview&quot;]
+ N0[&quot;L149 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L151 if&quot;]
+ M --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L156">MethodDeclaration <code>NotifySampleReviewStateChanged</code> · L156–161</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L156-L161">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:156–161</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L58-L58">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:58–58</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L84-L84">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:84–84</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L119-L119">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:119–119</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L142-L142">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:142–142</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L198-L198">Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:198–198</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L275-L275">Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:275–275</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L292-L292">Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:292–292</a></td><td>NotifySampleReviewStateChanged</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>158</td><td>OnPropertyChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:792</td></tr>
+<tr><td>158</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>159</td><td>OnPropertyChanged</td><td>resolved</td><td>void Drilling.UI.Menu.CBindingBase.OnPropertyChanged(string?) · Drilling.UI/Menu/CBindingBase.cs:792</td></tr>
+<tr><td>159</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>160</td><td>NotifyReviewExecutionCommandStates</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CMenuReview.NotifyReviewExecutionCommandStates(bool) · Drilling.UI/Menu/Menus/CMenuReview.cs:4410</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>158</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsSampleReviewActive))</td></tr>
+<tr><td>158</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsSampleReviewActive)</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(CanStopSampleReview))</td></tr>
+<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(CanStopSampleReview)</td></tr>
+<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: NotifyReviewExecutionCommandStates(refreshBeamInspectionDisplay: false)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L163">MethodDeclaration <code>RunSampleReview</code> · L163–229</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L163-L229">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:163–229</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt; Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE_DEFINITION, string, Drilling.UI.Views.CSampleInspectionPreviewRequest, System.Threading.CancellationToken)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>plan</td><td>Drilling.Common.Review.ST_REVIEW_PLAN</td><td>None</td><td>False /</td></tr>
+<tr><td>productId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>recipe</td><td>Drilling.Common.Managers.ST_RECIPE_DEFINITION</td><td>None</td><td>False /</td></tr>
+<tr><td>runId</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>request</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest</td><td>None</td><td>False /</td></tr>
+<tr><td>token</td><td>System.Threading.CancellationToken</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L82-L82">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:82–82</a></td><td>RunSampleReview</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>167</td><td>SampleResultCoordinateParameters</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt; Drilling.UI.Menu.Menus.CMenuReview.SampleResultCoordinateParameters(Drilling.Common.Managers.ST_RECIPE_DEFINITION) · Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:416</td></tr>
+<tr><td>171</td><td>plan.ReviewPoints.ToDictionary</td><td>resolved</td><td>System.Collections.Generic.Dictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.ToDictionary&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleReviewPointId&gt;, System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.UI.Views.CSampleReviewMeasurement?&gt;)</td></tr>
+<tr><td>172</td><td>new ConcurrentQueue&lt;(CSampleReviewPointId Id, CSampleReviewMeasurement Value)&gt;</td><td>resolved</td><td>System.Collections.Concurrent.ConcurrentQueue&lt;(Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value)&gt;.ConcurrentQueue()</td></tr>
+<tr><td>210</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewResultFrame.CSampleReviewResultFrame(string, string, string, int, System.Collections.Generic.IReadOnlyDictionary&lt;Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CSampleReviewMeasurement?&gt;) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:32</td></tr>
+<tr><td>211</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.EventHandler.Invoke(object?, System.EventArgs)</td></tr>
+<tr><td>212</td><td>new DispatcherTimer</td><td>unresolved</td><td>None</td></tr>
+<tr><td>214</td><td>TimeSpan.FromMilliseconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromMilliseconds(long)</td></tr>
+<tr><td>216</td><td>FlushMeasurements</td><td>resolved</td><td>void FlushMeasurements() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:197</td></tr>
+<tr><td>219</td><td>timer.Start</td><td>unresolved</td><td>None</td></tr>
+<tr><td>222</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt; System.Threading.Tasks.Task.Run&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt;(System.Func&lt;System.Threading.Tasks.Task&lt;Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS&gt;?&gt;, System.Threading.CancellationToken)</td></tr>
+<tr><td>222</td><td>_reviewManager.Start</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>226</td><td>timer.Stop</td><td>unresolved</td><td>None</td></tr>
+<tr><td>227</td><td>FlushMeasurements</td><td>resolved</td><td>void FlushMeasurements() · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:197</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>167</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(recipe)</td></tr>
+<tr><td>167</td><td>local-declaration</td><td>지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(recipe);</td></tr>
+<tr><td>167</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(recipe)</td></tr>
+<tr><td>171</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: plan.ReviewPoints.ToDictionary(PointId, _ =&gt; (CSampleReviewMeasurement?)null)</td></tr>
+<tr><td>171</td><td>local-declaration</td><td>지역 변수를 선언합니다: var results = plan.ReviewPoints.ToDictionary(PointId, _ =&gt; (CSampleReviewMeasurement?)null);</td></tr>
+<tr><td>171</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: results = plan.ReviewPoints.ToDictionary(PointId, _ =&gt; (CSampleReviewMeasurement?)null)</td></tr>
+<tr><td>172</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ConcurrentQueue&lt;(CSampleReviewPointId Id, CSampleReviewMeasurement Value)&gt;()</td></tr>
+<tr><td>172</td><td>local-declaration</td><td>지역 변수를 선언합니다: var pending = new ConcurrentQueue&lt;(CSampleReviewPointId Id, CSampleReviewMeasurement Value)&gt;();</td></tr>
+<tr><td>172</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: pending = new ConcurrentQueue&lt;(CSampleReviewPointId Id, CSampleReviewMeasurement Value)&gt;()</td></tr>
+<tr><td>210</td><td>assignment</td><td>값을 대상에 대입합니다: SampleReviewResults = new(recipe.Id, runId, request.Mode, request.BeamNo, results)</td></tr>
+<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(recipe.Id, runId, request.Mode, request.BeamNo, results)</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DispatcherTimer(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(300) }</td></tr>
+<tr><td>212</td><td>local-declaration</td><td>지역 변수를 선언합니다: var timer = new DispatcherTimer(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(300) };</td></tr>
+<tr><td>212</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: timer = new DispatcherTimer(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(300) }</td></tr>
+<tr><td>214</td><td>assignment</td><td>값을 대상에 대입합니다: Interval = TimeSpan.FromMilliseconds(300)</td></tr>
+<tr><td>214</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(300)</td></tr>
+<tr><td>216</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FlushMeasurements()</td></tr>
+<tr><td>216</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: timer.Tick += (_, _) =&gt; FlushMeasurements()</td></tr>
+<tr><td>217</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewPreviousPlan = _reviewManager.CurrentPlan</td></tr>
+<tr><td>218</td><td>assignment</td><td>값을 대상에 대입합니다: _sampleReviewSubmitted = true</td></tr>
+<tr><td>219</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: timer.Start()</td></tr>
+<tr><td>220</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>222</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Run(() =&gt; _reviewManager.Start(plan, productId, Publish, token), token)</td></tr>
+<tr><td>222</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() =&gt; _reviewManager.Start(plan, productId, Publish, token), token)</td></tr>
+<tr><td>222</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.Start(plan, productId, Publish, token)</td></tr>
+<tr><td>222</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return await Task.Run(() =&gt; _reviewManager.Start(plan, productId, Publish, token), token);</td></tr>
+<tr><td>224</td><td>finally</td><td>종료 정리 구간입니다: finally</td></tr>
+<tr><td>226</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: timer.Stop()</td></tr>
+<tr><td>227</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FlushMeasurements()</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunSampleReview&quot;]
+ N0[&quot;L220 try&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L224 finally&quot;]
+ N0 --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L169">LocalFunctionStatement <code>PointId</code> · L169–170</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L169-L170">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:169–170</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.UI.Views.CSampleReviewPointId PointId(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)</td></tr>
+<tr><td>접근/수식자</td><td>Private / static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.UI.Views.CSampleReviewPointId</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>point</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L194-L194">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:194–194</a></td><td>PointId</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>170</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewPointId.CSampleReviewPointId(int, int, int) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:21</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, point.ShotNo, point.HeadNo)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L173">LocalFunctionStatement <code>Publish</code> · L173–196</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L173-L196">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:173–196</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void Publish(Drilling.Common.Review.ST_REVIEW_PLAN)</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>update</td><td>Drilling.Common.Review.ST_REVIEW_PLAN</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>181</td><td>HasReviewLevelResult</td><td>resolved</td><td>bool Drilling.UI.Menu.Menus.CMenuReview.HasReviewLevelResult(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.cs:5024</td></tr>
+<tr><td>185</td><td>CManualInspectionCoordinateBridge.FromVision</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromVision(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, int) · Drilling.Common/Review/CManualInspectionCoordinateBridge.cs:15</td></tr>
+<tr><td>191</td><td>System.Diagnostics.Trace.TraceWarning</td><td>resolved</td><td>void System.Diagnostics.Trace.TraceWarning(string?)</td></tr>
+<tr><td>194</td><td>pending.Enqueue</td><td>resolved</td><td>void System.Collections.Concurrent.ConcurrentQueue&lt;(Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value)&gt;.Enqueue((Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value))</td></tr>
+<tr><td>194</td><td>PointId</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewPointId PointId(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:169</td></tr>
+<tr><td>194</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CSampleReviewMeasurement.CSampleReviewMeasurement(string, double?, double?) · Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs:22</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>176</td><td>if</td><td>조건에 따라 분기합니다: if (update.PointUpdates is not { } points)</td></tr>
+<tr><td>176</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return;</td></tr>
+<tr><td>177</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var point in points)</td></tr>
+<tr><td>179</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>179</td><td>if</td><td>조건에 따라 분기합니다: if (point.State is not (EN_REVIEW_POINT_STATE.Ok or EN_REVIEW_POINT_STATE.Ng))</td></tr>
+<tr><td>180</td><td>local-declaration</td><td>지역 변수를 선언합니다: double? x = null, y = null;</td></tr>
+<tr><td>180</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = null</td></tr>
+<tr><td>180</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = null</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: HasReviewLevelResult(point)</td></tr>
+<tr><td>181</td><td>if</td><td>조건에 따라 분기합니다: if (HasReviewLevelResult(point))</td></tr>
+<tr><td>183</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>185</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromVision( point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo)</td></tr>
+<tr><td>185</td><td>local-declaration</td><td>지역 변수를 선언합니다: var offset = CManualInspectionCoordinateBridge.FromVision( point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo);</td></tr>
+<tr><td>185</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: offset = CManualInspectionCoordinateBridge.FromVision( point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo)</td></tr>
+<tr><td>187</td><td>assignment</td><td>값을 대상에 대입합니다: x = offset.XUm</td></tr>
+<tr><td>187</td><td>assignment</td><td>값을 대상에 대입합니다: y = offset.YUm</td></tr>
+<tr><td>187</td><td>if</td><td>조건에 따라 분기합니다: if (offset.IsFinite)</td></tr>
+<tr><td>189</td><td>catch</td><td>지정 예외를 처리합니다: catch (InvalidOperationException error)</td></tr>
+<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceWarning(&quot;SAMPLE Review display conversion: &quot; + error.Message)</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: pending.Enqueue((PointId(point), new(point.Judge, x, y)))</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: PointId(point)</td></tr>
+<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.Judge, x, y)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Publish&quot;]
+ N0[&quot;L176 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L177 foreach&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L179 if&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L181 if&quot;]
+ N1 --&gt;|포함| N3
+ N4[&quot;L183 try&quot;]
+ N3 --&gt;|포함| N4
+ N5[&quot;L187 if&quot;]
+ N4 --&gt;|포함| N5
+ N6[&quot;L189 catch&quot;]
+ N4 --&gt;|포함| N6</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L197">LocalFunctionStatement <code>FlushMeasurements</code> · L197–208</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L197-L208">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:197–208</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>void FlushMeasurements()</td></tr>
+<tr><td>접근/수식자</td><td>Private /</td></tr>
+<tr><td>반환/값 타입</td><td>void</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L216-L216">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:216–216</a></td><td>FlushMeasurements</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L227-L227">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:227–227</a></td><td>FlushMeasurements</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>201</td><td>pending.TryDequeue</td><td>resolved</td><td>bool System.Collections.Concurrent.ConcurrentQueue&lt;(Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value)&gt;.TryDequeue(out (Drilling.UI.Views.CSampleReviewPointId Id, Drilling.UI.Views.CSampleReviewMeasurement Value))</td></tr>
+<tr><td>203</td><td>Equals</td><td>resolved</td><td>bool object.Equals(object?, object?)</td></tr>
+<tr><td>207</td><td>.Invoke</td><td>resolved · 동적 구현 선택 가능</td><td>void System.EventHandler.Invoke(object?, System.EventArgs)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>199</td><td>local-declaration</td><td>지역 변수를 선언합니다: var dirty = false;</td></tr>
+<tr><td>199</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: dirty = false</td></tr>
+<tr><td>200</td><td>local-declaration</td><td>지역 변수를 선언합니다: var count = pending.Count;</td></tr>
+<tr><td>200</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: count = pending.Count</td></tr>
+<tr><td>201</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: pending.TryDequeue(out var measurement)</td></tr>
+<tr><td>201</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: index = 0</td></tr>
+<tr><td>201</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var index = 0; index &lt; count &amp;&amp; pending.TryDequeue(out var measurement); index++)</td></tr>
+<tr><td>203</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(results[measurement.Id], measurement.Value)</td></tr>
+<tr><td>203</td><td>continue</td><td>다음 반복으로 진행합니다: continue;</td></tr>
+<tr><td>203</td><td>if</td><td>조건에 따라 분기합니다: if (Equals(results[measurement.Id], measurement.Value))</td></tr>
+<tr><td>204</td><td>assignment</td><td>값을 대상에 대입합니다: results[measurement.Id] = measurement.Value</td></tr>
+<tr><td>205</td><td>assignment</td><td>값을 대상에 대입합니다: dirty = true</td></tr>
+<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)</td></tr>
+<tr><td>207</td><td>if</td><td>조건에 따라 분기합니다: if (dirty)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;FlushMeasurements&quot;]
+ N0[&quot;L201 for&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L203 if&quot;]
+ N0 --&gt;|포함| N1
+ N2[&quot;L207 if&quot;]
+ M --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L231">MethodDeclaration <code>CreateSampleReviewRunPlan</code> · L231–264</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L231-L264">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:231–264</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;)</td></tr>
+<tr><td>접근/수식자</td><td>Internal / internal, static</td></tr>
+<tr><td>반환/값 타입</td><td>Drilling.Common.Review.ST_REVIEW_PLAN</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:226:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>request</td><td>Drilling.UI.Views.CSampleInspectionPreviewRequest</td><td>None</td><td>False /</td></tr>
+<tr><td>allPlan</td><td>Drilling.Common.Review.ST_REVIEW_PLAN</td><td>None</td><td>False /</td></tr>
+<tr><td>confirmedTargets</td><td>System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs#L68-L68">Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs:68–68</a></td><td>CreateSampleReviewRunPlan</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>236</td><td>confirmedTargets.ToHashSet</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;Drilling.UI.Views.CSampleInspectionTarget&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;.ToHashSet&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;()</td></tr>
+<tr><td>237</td><td>BuildSampleInspectionPreview</td><td>resolved</td><td>Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN) · Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:69</td></tr>
+<tr><td>238</td><td>confirmed.SetEquals</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;.SetEquals(System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;)</td></tr>
+<tr><td>239</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
+<tr><td>241</td><td>targets.Select(target =&gt; target.ShotKey).ToHashSet</td><td>resolved</td><td>System.Collections.Generic.HashSet&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string&gt;.ToHashSet&lt;string&gt;(System.Collections.Generic.IEqualityComparer&lt;string&gt;?)</td></tr>
+<tr><td>241</td><td>targets.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CSampleInspectionTarget&gt;.Select&lt;Drilling.UI.Views.CSampleInspectionTarget, string&gt;(System.Func&lt;Drilling.UI.Views.CSampleInspectionTarget, string&gt;)</td></tr>
+<tr><td>242</td><td>allPlan.ReviewPoints.Where(point =&gt; keys.Contains(point.ShotKey)).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.ToArray&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;()</td></tr>
+<tr><td>242</td><td>allPlan.ReviewPoints.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.Where&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, bool&gt;)</td></tr>
+<tr><td>242</td><td>keys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Contains(string)</td></tr>
+<tr><td>245</td><td>new ST_REVIEW_CORRECTION_PLAN</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_CORRECTION_PLAN.ST_REVIEW_CORRECTION_PLAN(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewManager.cs:4217</td></tr>
+<tr><td>248</td><td>new ST_REVIEW_CORRECTION_PLAN</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_CORRECTION_PLAN.ST_REVIEW_CORRECTION_PLAN(Drilling.Common.Review.EN_REVIEW_CORRECTION_RULE, Drilling.Common.Review.EN_REVIEW_CORRECTION_SCOPE, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, Drilling.Common.Review.EN_REVIEW_REFERENCE_LINE, int) · Drilling.Common/Review/CReviewManager.cs:4217</td></tr>
+<tr><td>260</td><td>new ArgumentException</td><td>resolved</td><td>System.ArgumentException.ArgumentException(string?, string?)</td></tr>
+<tr><td>260</td><td>nameof</td><td>unresolved</td><td>None</td></tr>
+<tr><td>262</td><td>request.Mode.Replace</td><td>resolved</td><td>string string.Replace(char, char)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>236</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: confirmedTargets.ToHashSet()</td></tr>
+<tr><td>236</td><td>local-declaration</td><td>지역 변수를 선언합니다: var confirmed = confirmedTargets.ToHashSet();</td></tr>
+<tr><td>236</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: confirmed = confirmedTargets.ToHashSet()</td></tr>
+<tr><td>237</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request, allPlan)</td></tr>
+<tr><td>237</td><td>local-declaration</td><td>지역 변수를 선언합니다: var targets = BuildSampleInspectionPreview(request, allPlan).Targets;</td></tr>
+<tr><td>237</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: targets = BuildSampleInspectionPreview(request, allPlan).Targets</td></tr>
+<tr><td>238</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: confirmed.SetEquals(targets)</td></tr>
+<tr><td>238</td><td>if</td><td>조건에 따라 분기합니다: if (confirmed.Count == 0 || !confirmed.SetEquals(targets))</td></tr>
+<tr><td>239</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(&quot;Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.&quot;)</td></tr>
+<tr><td>239</td><td>throw</td><td>예외를 발생/전달합니다: throw new InvalidOperationException(&quot;Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.&quot;);</td></tr>
+<tr><td>241</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target =&gt; target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase)</td></tr>
+<tr><td>241</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target =&gt; target.ShotKey)</td></tr>
+<tr><td>241</td><td>local-declaration</td><td>지역 변수를 선언합니다: var keys = targets.Select(target =&gt; target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase);</td></tr>
+<tr><td>241</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: keys = targets.Select(target =&gt; target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase)</td></tr>
+<tr><td>242</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point =&gt; keys.Contains(point.ShotKey)).ToArray()</td></tr>
+<tr><td>242</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point =&gt; keys.Contains(point.ShotKey))</td></tr>
+<tr><td>242</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: keys.Contains(point.ShotKey)</td></tr>
+<tr><td>242</td><td>local-declaration</td><td>지역 변수를 선언합니다: var points = allPlan.ReviewPoints.Where(point =&gt; keys.Contains(point.ShotKey)).ToArray();</td></tr>
+<tr><td>242</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: points = allPlan.ReviewPoints.Where(point =&gt; keys.Contains(point.ShotKey)).ToArray()</td></tr>
+<tr><td>243</td><td>local-declaration</td><td>지역 변수를 선언합니다: var correction = request.Mode switch { &quot;ROUGH&quot; =&gt; new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), &quot;F</td></tr>
+<tr><td>243</td><td>switch-expression</td><td>값별 결과식을 선택합니다: request.Mode switch { &quot;ROUGH&quot; =&gt; new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), &quot;FINE&quot; =&gt; new ST_RE</td></tr>
+<tr><td>243</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: correction = request.Mode switch { &quot;ROUGH&quot; =&gt; new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), &quot;FINE&quot;</td></tr>
+<tr><td>245</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points)</td></tr>
+<tr><td>246</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head</td></tr>
+<tr><td>248</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount)</td></tr>
+<tr><td>252</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return allPlan with { Points = points, CorrectionPlan = correction, InspectionMethod = request.InspectionMethod switch { &quot;PtoP&quot; =&gt; PointToPointInspectionMethod, &quot;FLYING&quot; =&gt; InspectionOnFlyMethod, _ =&gt; throw new ArgumentException(&quot;</td></tr>
+<tr><td>254</td><td>assignment</td><td>값을 대상에 대입합니다: Points = points</td></tr>
+<tr><td>255</td><td>assignment</td><td>값을 대상에 대입합니다: CorrectionPlan = correction</td></tr>
+<tr><td>256</td><td>assignment</td><td>값을 대상에 대입합니다: InspectionMethod = request.InspectionMethod switch { &quot;PtoP&quot; =&gt; PointToPointInspectionMethod, &quot;FLYING&quot; =&gt; InspectionOnFlyMethod, _ =&gt; throw new ArgumentException(&quot;지원하지 않는 검사 방식입니다.&quot;, nameof(request)) }</td></tr>
+<tr><td>256</td><td>switch-expression</td><td>값별 결과식을 선택합니다: request.InspectionMethod switch { &quot;PtoP&quot; =&gt; PointToPointInspectionMethod, &quot;FLYING&quot; =&gt; InspectionOnFlyMethod, _ =&gt; throw new ArgumentException(&quot;지원하지 않는 검사 방식입니다.&quot;, nameof(request)) }</td></tr>
+<tr><td>260</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException(&quot;지원하지 않는 검사 방식입니다.&quot;, nameof(request))</td></tr>
+<tr><td>260</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request)</td></tr>
+<tr><td>260</td><td>throw</td><td>예외를 발생/전달합니다: throw new ArgumentException(&quot;지원하지 않는 검사 방식입니다.&quot;, nameof(request))</td></tr>
+<tr><td>262</td><td>assignment</td><td>값을 대상에 대입합니다: ResultType = request.Mode.Replace(&#x27; &#x27;, &#x27;_&#x27;)</td></tr>
+<tr><td>262</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: request.Mode.Replace(&#x27; &#x27;, &#x27;_&#x27;)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;CreateSampleReviewRunPlan&quot;]
+ N0[&quot;L238 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L243 switch-expression&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L256 switch-expression&quot;]
+ M --&gt;|포함| N2</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

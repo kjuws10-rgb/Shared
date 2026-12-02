@@ -4,16 +4,16 @@
 
 - [오프라인 HTML 목차](index.html) · [전체 파일 목차](FILE_INDEX.md)
 - [전체 구조 그림](diagrams/architecture.svg) · [Offline Studio 첨부 방법](offline-studio/README.md)
-- [원본 저장소](https://github.com/kjuws10-rgb/A3Drilling) · 기준 master Commit `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4`
+- [원본 저장소](https://github.com/kjuws10-rgb/A3Drilling) · 기준 master Commit `20f78e62955134bfb69f97bca39bf93ccfaaa30f`
 
 |범위|수량|
 |---|---:|
-|Git 추적 파일/개별 문서|2289 / 2289|
-|C#|159|
-|타입/멤버|946 / 16543|
-|호출 구문|43603|
-|전체 행 주석 해설본|1379파일|
-|RAG 근거 레코드|373996|
+|Git 추적 파일/개별 문서|3638 / 3638|
+|C#|273|
+|타입/멤버|1215 / 20222|
+|호출 구문|72714|
+|전체 행 주석 해설본|1939파일|
+|RAG 근거 레코드|384090|
 
 ## 읽는 순서
 
@@ -34,6 +34,7 @@
 - [08. 알람 원인 분석: 전후 로그에서 무엇을 알 수 있는가](manual/architecture/08-alarm-cause-analysis.md)
 - [09. 로그 서비스·PM 이력·Review 추적을 끝까지 읽기](manual/architecture/09_Log_PM_%ED%81%90%EC%99%80_%EC%9D%B4%EB%A0%A5%EC%B6%94%EC%A0%81.md)
 - [10. Stage Glass Data에서 Product까지: WF600·PPID·공정 판정의 분리](manual/architecture/10-stage-glass-data-and-product-fields.md)
+- [11. Manual Inspection 계층: 현행 INSPECTION 화면과 최종 Review Offset](manual/architecture/11-manual-inspection-ui-and-offset-flow.md)
 - [A3 전체 구조·데이터 흐름 상세 안내](manual/architecture/README.md)
 - [Review 계획과 좌표계: 설계 Shot이 카메라 측정점이 되는 과정](manual/review/01_Review_%EA%B3%84%ED%9A%8D%EA%B3%BC_%EC%A2%8C%ED%91%9C%EA%B3%84.md)
 - [Masking·Sampling·IOF: 검사점 제외와 실제 이동을 구별하기](manual/review/02_Masking_Sampling_IOF.md)
@@ -42,6 +43,7 @@
 - [ReviewResult·재검사 Revision·Product 이력의 결합](manual/review/05_%EA%B2%B0%EA%B3%BC_Revision_Product_%EC%97%B0%EA%B2%B0.md)
 - [Default Offset·Zero Order·First Beam: AK 중앙·DOE 슬롯·복원 범위](manual/review/06_DefaultOffset_ZeroOrder_FirstBeam.md)
 - [Align·Distortion·보호윈도우·복구: 자동 시퀀스의 데이터 경계](manual/review/07_Align_Distortion_%EC%9C%88%EB%8F%84%EC%9A%B0_%EB%B3%B5%EA%B5%AC.md)
+- [Manual Inspection: 최종 Review Offset의 생산·저장·공유](manual/review/08_ManualInspection_%EC%B5%9C%EC%A2%85%EB%B3%B4%EC%A0%95_%EC%97%B0%EA%B2%B0.md)
 
 ## 근거 수준과 범위
 

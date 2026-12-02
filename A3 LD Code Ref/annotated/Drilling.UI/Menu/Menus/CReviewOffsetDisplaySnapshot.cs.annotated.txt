@@ -1,0 +1,104 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000001 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000003 | using System.IO; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000004 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Text;
+L000005 | using System.Text; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000006 | using System.Text.Json; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000007 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000008 | using Drilling.Common.Review; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000010 | /// <summary> ⟦EOL⟧
+// 해설 L11: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000011 | /// Immutable, Recipe-scoped saved Review data for a coordinate preview. Applying it always creates ⟦EOL⟧
+// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000012 | /// a temporary map; editor rows and Recipe save input never become a second Review offset store. ⟦EOL⟧
+// 해설 L13: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000013 | /// </summary> ⟦EOL⟧
+// 해설 L14: 타입의 구조/상속 선언입니다: public sealed class CReviewOffsetDisplaySnapshot
+L000014 | public sealed class CReviewOffsetDisplaySnapshot ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다.
+L000015 | { ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot._file
+L000016 |     private readonly ST_REVIEW_OFFSET_FILE_DATA _file; ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.CReviewOffsetDisplaySnapshot(string, string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
+L000017 |     private CReviewOffsetDisplaySnapshot(string recipeId, string revision, ST_REVIEW_OFFSET_FILE_DATA file) ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 .ctor.
+L000018 |     { ⟦EOL⟧
+// 해설 L19: 값을 대상에 대입합니다: RecipeId = recipeId
+L000019 |         RecipeId = recipeId; ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: RevisionIdentity = revision
+L000020 |         RevisionIdentity = revision; ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: _file = file
+L000021 |         _file = file; ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 .ctor.
+L000022 |     } ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.RecipeId
+L000023 |     public string RecipeId { get; } ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.RevisionIdentity
+L000024 |     public string RevisionIdentity { get; } ⟦EOL⟧
+L000025 |  ⟦EOL⟧
+// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.GetRevisionIdentity(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
+L000026 |     public static string GetRevisionIdentity(string recipeId, ST_REVIEW_OFFSET_FILE_DATA file) ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 GetRevisionIdentity.
+L000027 |     { ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentException.ThrowIfNullOrWhiteSpace(recipeId)
+L000028 |         ArgumentException.ThrowIfNullOrWhiteSpace(recipeId); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(file)
+L000029 |         ArgumentNullException.ThrowIfNull(file); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Trim().Equals(file.RecipeId, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Trim() / 조건에 따라 분기합니다: if (!recipeId.Trim().Equals(file.RecipeId, StringComparison.OrdinalIgnoreCase))
+L000030 |         if (!recipeId.Trim().Equals(file.RecipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("표시할 Recipe와 저장된 Review Offset의 모델이 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("표시할 Recipe와 저장된 Review Offset의 모델이 다릅니다.");
+L000031 |             throw new InvalidDataException("표시할 Recipe와 저장된 Review Offset의 모델이 다릅니다."); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(file.ContentSha256) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(file.ContentSha256) ? Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(file.Rows)))) : file.ContentSha256 / 지역 변수를 선언합니다: var content = string.IsNullOrWhiteSpace(file.ContentSha256) ? Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(file.Rows)))) : file.ContentSha256; / 변수의 초기값을 지정합니다: content = string.IsNullOrWhiteSpace(file.ContentSha256) ? Conve
+L000032 |         var content = string.IsNullOrWhiteSpace(file.ContentSha256) ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(file.Rows)))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(file.Rows))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Encoding.UTF8.GetBytes(JsonSerializer.Serialize(file.Rows)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(file.Rows)
+L000033 |             ? Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(JsonSerializer.Serialize(file.Rows)))) ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.GetRevisionIdentity(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
+L000034 |             : file.ContentSha256; ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: file.SavedAt.ToString("O") / 호출자에게 값 또는 제어를 반환합니다: return recipeId.Trim().ToUpperInvariant() + "|" + file.FilePath + "|" + file.FileName + "|" + file.SavedAt.ToString("O") + "|" + content;
+L000035 |         return recipeId.Trim().ToUpperInvariant() + "|" + file.FilePath + "|" + file.FileName + "|" + file.SavedAt.ToString("O") + "|" + content; ⟦EOL⟧
+// 해설 L36: 구문 블록 경계입니다 · 소속 GetRevisionIdentity.
+L000036 |     } ⟦EOL⟧
+L000037 |  ⟦EOL⟧
+// 해설 L38: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.Create(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
+L000038 |     public static CReviewOffsetDisplaySnapshot Create(string recipeId, ST_REVIEW_OFFSET_FILE_DATA file) ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 Create.
+L000039 |     { ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetRevisionIdentity(recipeId, file) / 지역 변수를 선언합니다: var revision = GetRevisionIdentity(recipeId, file); / 변수의 초기값을 지정합니다: revision = GetRevisionIdentity(recipeId, file)
+L000040 |         var revision = GetRevisionIdentity(recipeId, file); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ValidateRows(file.Rows, string.IsNullOrEmpty(file.FilePath) ? file.FileName : file.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(file.FilePath) / 조건에 따라 결과식을 선택합니다: string.IsNullOrEmpty(file.FilePath) ? file.FileName : file.FilePath / 지역 변수를 선언합니다: var rows = CReviewOffsetData.ValidateRows(file.Rows, string.IsNullOrEmpty(file.FilePath) ? file.FileName : file.FilePath); / 변수의 초기값을 지정합니다: rows = CReviewOffsetData.ValidateRows(file.Rows, string.IsNullOrEmpty(file.FilePath) ? file
+L000041 |         var rows = CReviewOffsetData.ValidateRows(file.Rows, string.IsNullOrEmpty(file.FilePath) ? file.FileName : file.FilePath); ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: Rows = Array.AsReadOnly(rows) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(recipeId.Trim(), revision, file with { Rows = Array.AsReadOnly(rows) }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(rows) / 호출자에게 값 또는 제어를 반환합니다: return new(recipeId.Trim(), revision, file with { Rows = Array.AsReadOnly(rows) });
+L000042 |         return new(recipeId.Trim(), revision, file with { Rows = Array.AsReadOnly(rows) }); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 Create.
+L000043 |     } ⟦EOL⟧
+L000044 |  ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.Dictionary<string, string> Drilling.UI.Menu.Menus.CReviewOffsetDisplaySnapshot.ApplyToCopy(System.Collections.Generic.IReadOnlyDictionary<string, string>)
+L000045 |     public Dictionary<string, string> ApplyToCopy(IReadOnlyDictionary<string, string> parameters) ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 ApplyToCopy.
+L000046 |     { ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(parameters)
+L000047 |         ArgumentNullException.ThrowIfNull(parameters); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(parameters, StringComparer.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var copy = new Dictionary<string, string>(parameters, StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: copy = new Dictionary<string, string>(parameters, StringComparer.OrdinalIgnoreCase)
+L000048 |         var copy = new Dictionary<string, string>(parameters, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ApplyToParameters(copy, _file)
+L000049 |         CReviewOffsetData.ApplyToParameters(copy, _file); ⟦EOL⟧
+// 해설 L50: 호출자에게 값 또는 제어를 반환합니다: return copy;
+L000050 |         return copy; ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 ApplyToCopy.
+L000051 |     } ⟦EOL⟧
+// 해설 L52: 구문 블록 경계입니다.
+L000052 | } ⟦EOL⟧

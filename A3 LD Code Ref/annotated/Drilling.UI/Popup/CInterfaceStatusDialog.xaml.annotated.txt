@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Popup/CInterfaceStatusDialog.xaml
-Commit: 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: XAML UI 구조·속성·리소스 선언입니다: <Window x:Class="Drilling.UI.Popup.CInterfaceStatusDialog"
@@ -191,106 +191,140 @@ L000094 |                         <Setter Property="Foreground" Value="{DynamicR
 L000095 |                         <Setter Property="FontSize" Value="12" /> ⟦EOL⟧
 // 해설 L96: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="FontWeight" Value="SemiBold" />
 L000096 |                         <Setter Property="FontWeight" Value="SemiBold" /> ⟦EOL⟧
-// 해설 L97: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="10,0" />
-L000097 |                         <Setter Property="Padding" Value="10,0" /> ⟦EOL⟧
-// 해설 L98: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
-L000098 |                         <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
-// 해설 L99: XAML 요소 범위를 닫습니다.
-L000099 |                     </Style> ⟦EOL⟧
-// 해설 L100: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridCell">
-L000100 |                     <Style TargetType="DataGridCell"> ⟦EOL⟧
-// 해설 L101: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelBackgroundBrush}" />
-L000101 |                         <Setter Property="Background" Value="{DynamicResource PanelBackgroundBrush}" /> ⟦EOL⟧
-// 해설 L102: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
-L000102 |                         <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
-// 해설 L103: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
-L000103 |                         <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
-// 해설 L104: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="8,0" />
-L000104 |                         <Setter Property="Padding" Value="8,0" /> ⟦EOL⟧
-// 해설 L105: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalContentAlignment" Value="Center" />
-L000105 |                         <Setter Property="VerticalContentAlignment" Value="Center" /> ⟦EOL⟧
-// 해설 L106: XAML 요소 범위를 닫습니다.
-L000106 |                     </Style> ⟦EOL⟧
-// 해설 L107: XAML 요소 범위를 닫습니다.
-L000107 |                 </DataGrid.Resources> ⟦EOL⟧
-// 해설 L108: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
-L000108 |                 <DataGrid.Columns> ⟦EOL⟧
-// 해설 L109: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="No."
-L000109 |                     <DataGridTextColumn Header="No." ⟦EOL⟧
-// 해설 L110: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding No}"
-L000110 |                                         Binding="{Binding No}" ⟦EOL⟧
-// 해설 L111: XAML UI 구조·속성·리소스 선언입니다: Width="64" />
-L000111 |                                         Width="64" /> ⟦EOL⟧
-// 해설 L112: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Nick Name"
-L000112 |                     <DataGridTextColumn Header="Nick Name" ⟦EOL⟧
-// 해설 L113: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding NickName}"
-L000113 |                                         Binding="{Binding NickName}" ⟦EOL⟧
-// 해설 L114: XAML UI 구조·속성·리소스 선언입니다: Width="150" />
-L000114 |                                         Width="150" /> ⟦EOL⟧
-// 해설 L115: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Type"
-L000115 |                     <DataGridTextColumn Header="Type" ⟦EOL⟧
-// 해설 L116: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding InterfaceType}"
-L000116 |                                         Binding="{Binding InterfaceType}" ⟦EOL⟧
-// 해설 L117: XAML UI 구조·속성·리소스 선언입니다: Width="120" />
-L000117 |                                         Width="120" /> ⟦EOL⟧
-// 해설 L118: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="State"
-L000118 |                     <DataGridTemplateColumn Header="State" ⟦EOL⟧
-// 해설 L119: XAML UI 구조·속성·리소스 선언입니다: Width="Auto"
-L000119 |                                             Width="Auto" ⟦EOL⟧
-// 해설 L120: XAML UI 구조·속성·리소스 선언입니다: MinWidth="130">
-L000120 |                                             MinWidth="130"> ⟦EOL⟧
-// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellTemplate>
-L000121 |                         <DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
-// 해설 L122: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
-L000122 |                             <DataTemplate> ⟦EOL⟧
-// 해설 L123: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding State}"
-L000123 |                                 <TextBlock Text="{Binding State}" ⟦EOL⟧
-// 해설 L124: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Foreground="{Binding StateBrush}"
-L000124 |                                            Foreground="{Binding StateBrush}" ⟦EOL⟧
-// 해설 L125: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold"
-L000125 |                                            FontWeight="SemiBold" ⟦EOL⟧
-// 해설 L126: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center" />
-L000126 |                                            VerticalAlignment="Center" /> ⟦EOL⟧
-// 해설 L127: XAML 요소 범위를 닫습니다.
-L000127 |                             </DataTemplate> ⟦EOL⟧
-// 해설 L128: XAML 요소 범위를 닫습니다.
-L000128 |                         </DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
-// 해설 L129: XAML 요소 범위를 닫습니다.
-L000129 |                     </DataGridTemplateColumn> ⟦EOL⟧
-// 해설 L130: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Endpoint"
-L000130 |                     <DataGridTextColumn Header="Endpoint" ⟦EOL⟧
-// 해설 L131: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding Endpoint}"
-L000131 |                                         Binding="{Binding Endpoint}" ⟦EOL⟧
-// 해설 L132: XAML UI 구조·속성·리소스 선언입니다: Width="*" />
-L000132 |                                         Width="*" /> ⟦EOL⟧
-// 해설 L133: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Last Changed"
-L000133 |                     <DataGridTextColumn Header="Last Changed" ⟦EOL⟧
-// 해설 L134: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding LastChangedText}"
-L000134 |                                         Binding="{Binding LastChangedText}" ⟦EOL⟧
-// 해설 L135: XAML UI 구조·속성·리소스 선언입니다: Width="150" />
-L000135 |                                         Width="150" /> ⟦EOL⟧
-// 해설 L136: XAML 요소 범위를 닫습니다.
-L000136 |                 </DataGrid.Columns> ⟦EOL⟧
-// 해설 L137: XAML 요소 범위를 닫습니다.
-L000137 |             </DataGrid> ⟦EOL⟧
-L000138 |  ⟦EOL⟧
-// 해설 L139: XAML UI 구조·속성·리소스 선언입니다: <Button Grid.Row="3"
-L000139 |             <Button Grid.Row="3" ⟦EOL⟧
-// 해설 L140: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource DialogButton}"
-L000140 |                     Style="{StaticResource DialogButton}" ⟦EOL⟧
-// 해설 L141: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Right"
-L000141 |                     HorizontalAlignment="Right" ⟦EOL⟧
-// 해설 L142: XAML UI 구조·속성·리소스 선언입니다: Margin="0,18,0,0"
-L000142 |                     Margin="0,18,0,0" ⟦EOL⟧
-// 해설 L143: XAML UI 구조·속성·리소스 선언입니다: Content="CLOSE"
-L000143 |                     Content="CLOSE" ⟦EOL⟧
-// 해설 L144: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Click="OnCloseClicked" />
-L000144 |                     Click="OnCloseClicked" /> ⟦EOL⟧
-// 해설 L145: XAML 요소 범위를 닫습니다.
-L000145 |         </Grid> ⟦EOL⟧
-// 해설 L146: XAML 요소 범위를 닫습니다.
-L000146 |     </Border> ⟦EOL⟧
-// 해설 L147: XAML 요소 범위를 닫습니다.
-L000147 | </Window> ⟦EOL⟧
-L000148 |  ⟦EOL⟧
-L000149 |  ⟦EOL⟧
+// 해설 L97: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="4,0" />
+L000097 |                         <Setter Property="Padding" Value="4,0" /> ⟦EOL⟧
+// 해설 L98: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Center" />
+L000098 |                         <Setter Property="HorizontalContentAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L99: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalContentAlignment" Value="Center" />
+L000099 |                         <Setter Property="VerticalContentAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L100: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
+L000100 |                         <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
+// 해설 L101: XAML 요소 범위를 닫습니다.
+L000101 |                     </Style> ⟦EOL⟧
+// 해설 L102: XAML UI 구조·속성·리소스 선언입니다: <Style TargetType="DataGridCell">
+L000102 |                     <Style TargetType="DataGridCell"> ⟦EOL⟧
+// 해설 L103: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Background" Value="{DynamicResource PanelBackgroundBrush}" />
+L000103 |                         <Setter Property="Background" Value="{DynamicResource PanelBackgroundBrush}" /> ⟦EOL⟧
+// 해설 L104: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" />
+L000104 |                         <Setter Property="Foreground" Value="{DynamicResource TextPrimaryBrush}" /> ⟦EOL⟧
+// 해설 L105: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" />
+L000105 |                         <Setter Property="BorderBrush" Value="{DynamicResource PanelBorderBrush}" /> ⟦EOL⟧
+// 해설 L106: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="Padding" Value="4,0" />
+L000106 |                         <Setter Property="Padding" Value="4,0" /> ⟦EOL⟧
+// 해설 L107: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+L000107 |                         <Setter Property="HorizontalContentAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L108: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalContentAlignment" Value="Center" />
+L000108 |                         <Setter Property="VerticalContentAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L109: XAML 요소 범위를 닫습니다.
+L000109 |                     </Style> ⟦EOL⟧
+// 해설 L110: XAML UI 구조·속성·리소스 선언입니다: <Style x:Key="CenteredStatusCellText" TargetType="TextBlock">
+L000110 |                     <Style x:Key="CenteredStatusCellText" TargetType="TextBlock"> ⟦EOL⟧
+// 해설 L111: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="HorizontalAlignment" Value="Stretch" />
+L000111 |                         <Setter Property="HorizontalAlignment" Value="Stretch" /> ⟦EOL⟧
+// 해설 L112: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="VerticalAlignment" Value="Center" />
+L000112 |                         <Setter Property="VerticalAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L113: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="TextAlignment" Value="Center" />
+L000113 |                         <Setter Property="TextAlignment" Value="Center" /> ⟦EOL⟧
+// 해설 L114: XAML UI 구조·속성·리소스 선언입니다: <Setter Property="TextTrimming" Value="CharacterEllipsis" />
+L000114 |                         <Setter Property="TextTrimming" Value="CharacterEllipsis" /> ⟦EOL⟧
+// 해설 L115: XAML 요소 범위를 닫습니다.
+L000115 |                     </Style> ⟦EOL⟧
+// 해설 L116: XAML 요소 범위를 닫습니다.
+L000116 |                 </DataGrid.Resources> ⟦EOL⟧
+// 해설 L117: XAML UI 구조·속성·리소스 선언입니다: <DataGrid.Columns>
+L000117 |                 <DataGrid.Columns> ⟦EOL⟧
+// 해설 L118: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="No."
+L000118 |                     <DataGridTextColumn Header="No." ⟦EOL⟧
+// 해설 L119: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding No}"
+L000119 |                                         Binding="{Binding No}" ⟦EOL⟧
+// 해설 L120: XAML UI 구조·속성·리소스 선언입니다: ElementStyle="{StaticResource CenteredStatusCellText}"
+L000120 |                                         ElementStyle="{StaticResource CenteredStatusCellText}" ⟦EOL⟧
+// 해설 L121: XAML UI 구조·속성·리소스 선언입니다: Width="50" />
+L000121 |                                         Width="50" /> ⟦EOL⟧
+// 해설 L122: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Nick Name"
+L000122 |                     <DataGridTextColumn Header="Nick Name" ⟦EOL⟧
+// 해설 L123: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding NickName}"
+L000123 |                                         Binding="{Binding NickName}" ⟦EOL⟧
+// 해설 L124: XAML UI 구조·속성·리소스 선언입니다: ElementStyle="{StaticResource CenteredStatusCellText}"
+L000124 |                                         ElementStyle="{StaticResource CenteredStatusCellText}" ⟦EOL⟧
+// 해설 L125: XAML UI 구조·속성·리소스 선언입니다: Width="130" />
+L000125 |                                         Width="130" /> ⟦EOL⟧
+// 해설 L126: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Type"
+L000126 |                     <DataGridTextColumn Header="Type" ⟦EOL⟧
+// 해설 L127: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding InterfaceType}"
+L000127 |                                         Binding="{Binding InterfaceType}" ⟦EOL⟧
+// 해설 L128: XAML UI 구조·속성·리소스 선언입니다: ElementStyle="{StaticResource CenteredStatusCellText}"
+L000128 |                                         ElementStyle="{StaticResource CenteredStatusCellText}" ⟦EOL⟧
+// 해설 L129: XAML UI 구조·속성·리소스 선언입니다: Width="95" />
+L000129 |                                         Width="95" /> ⟦EOL⟧
+// 해설 L130: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn Header="State"
+L000130 |                     <DataGridTemplateColumn Header="State" ⟦EOL⟧
+// 해설 L131: XAML UI 구조·속성·리소스 선언입니다: Width="116">
+L000131 |                                             Width="116"> ⟦EOL⟧
+// 해설 L132: XAML UI 구조·속성·리소스 선언입니다: <DataGridTemplateColumn.CellTemplate>
+L000132 |                         <DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L133: XAML UI 구조·속성·리소스 선언입니다: <DataTemplate>
+L000133 |                             <DataTemplate> ⟦EOL⟧
+// 해설 L134: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: <TextBlock Text="{Binding State}"
+L000134 |                                 <TextBlock Text="{Binding State}" ⟦EOL⟧
+// 해설 L135: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Foreground="{Binding StateBrush}"
+L000135 |                                            Foreground="{Binding StateBrush}" ⟦EOL⟧
+// 해설 L136: XAML UI 구조·속성·리소스 선언입니다: FontWeight="SemiBold"
+L000136 |                                            FontWeight="SemiBold" ⟦EOL⟧
+// 해설 L137: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Stretch"
+L000137 |                                            HorizontalAlignment="Stretch" ⟦EOL⟧
+// 해설 L138: XAML UI 구조·속성·리소스 선언입니다: VerticalAlignment="Center"
+L000138 |                                            VerticalAlignment="Center" ⟦EOL⟧
+// 해설 L139: XAML UI 구조·속성·리소스 선언입니다: TextAlignment="Center"
+L000139 |                                            TextAlignment="Center" ⟦EOL⟧
+// 해설 L140: XAML UI 구조·속성·리소스 선언입니다: TextTrimming="CharacterEllipsis" />
+L000140 |                                            TextTrimming="CharacterEllipsis" /> ⟦EOL⟧
+// 해설 L141: XAML 요소 범위를 닫습니다.
+L000141 |                             </DataTemplate> ⟦EOL⟧
+// 해설 L142: XAML 요소 범위를 닫습니다.
+L000142 |                         </DataGridTemplateColumn.CellTemplate> ⟦EOL⟧
+// 해설 L143: XAML 요소 범위를 닫습니다.
+L000143 |                     </DataGridTemplateColumn> ⟦EOL⟧
+// 해설 L144: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Endpoint"
+L000144 |                     <DataGridTextColumn Header="Endpoint" ⟦EOL⟧
+// 해설 L145: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding Endpoint}"
+L000145 |                                         Binding="{Binding Endpoint}" ⟦EOL⟧
+// 해설 L146: XAML UI 구조·속성·리소스 선언입니다: ElementStyle="{StaticResource CenteredStatusCellText}"
+L000146 |                                         ElementStyle="{StaticResource CenteredStatusCellText}" ⟦EOL⟧
+// 해설 L147: XAML UI 구조·속성·리소스 선언입니다: MinWidth="110"
+L000147 |                                         MinWidth="110" ⟦EOL⟧
+// 해설 L148: XAML UI 구조·속성·리소스 선언입니다: Width="*" />
+L000148 |                                         Width="*" /> ⟦EOL⟧
+// 해설 L149: XAML UI 구조·속성·리소스 선언입니다: <DataGridTextColumn Header="Last Changed"
+L000149 |                     <DataGridTextColumn Header="Last Changed" ⟦EOL⟧
+// 해설 L150: 바인딩 표현입니다. DataContext/속성 변경 알림과 연결을 확인합니다: Binding="{Binding LastChangedText}"
+L000150 |                                         Binding="{Binding LastChangedText}" ⟦EOL⟧
+// 해설 L151: XAML UI 구조·속성·리소스 선언입니다: ElementStyle="{StaticResource CenteredStatusCellText}"
+L000151 |                                         ElementStyle="{StaticResource CenteredStatusCellText}" ⟦EOL⟧
+// 해설 L152: XAML UI 구조·속성·리소스 선언입니다: Width="142" />
+L000152 |                                         Width="142" /> ⟦EOL⟧
+// 해설 L153: XAML 요소 범위를 닫습니다.
+L000153 |                 </DataGrid.Columns> ⟦EOL⟧
+// 해설 L154: XAML 요소 범위를 닫습니다.
+L000154 |             </DataGrid> ⟦EOL⟧
+L000155 |  ⟦EOL⟧
+// 해설 L156: XAML UI 구조·속성·리소스 선언입니다: <Button Grid.Row="3"
+L000156 |             <Button Grid.Row="3" ⟦EOL⟧
+// 해설 L157: XAML UI 구조·속성·리소스 선언입니다: Style="{StaticResource DialogButton}"
+L000157 |                     Style="{StaticResource DialogButton}" ⟦EOL⟧
+// 해설 L158: XAML UI 구조·속성·리소스 선언입니다: HorizontalAlignment="Right"
+L000158 |                     HorizontalAlignment="Right" ⟦EOL⟧
+// 해설 L159: XAML UI 구조·속성·리소스 선언입니다: Margin="0,18,0,0"
+L000159 |                     Margin="0,18,0,0" ⟦EOL⟧
+// 해설 L160: XAML UI 구조·속성·리소스 선언입니다: Content="CLOSE"
+L000160 |                     Content="CLOSE" ⟦EOL⟧
+// 해설 L161: 이벤트 연결 선언입니다. 동일 화면의 코드 비하인드 핸들러를 확인합니다: Click="OnCloseClicked" />
+L000161 |                     Click="OnCloseClicked" /> ⟦EOL⟧
+// 해설 L162: XAML 요소 범위를 닫습니다.
+L000162 |         </Grid> ⟦EOL⟧
+// 해설 L163: XAML 요소 범위를 닫습니다.
+L000163 |     </Border> ⟦EOL⟧
+// 해설 L164: XAML 요소 범위를 닫습니다.
+L000164 | </Window> ⟦EOL⟧
+L000165 |  ⟦EOL⟧
+L000166 |  ⟦EOL⟧

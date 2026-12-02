@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | f9444c37a4690ed735419e1ce74549d11d4bdac1b1b337ae1f51b20dd8783478 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | 462e4eb58f76bf8d1eb08d4ab6cb2a6971b0dd629c20fac8e8b19f73066e8b0b |
 | 파일 분류 | code |
-| 원본 크기/행 | 26,705 bytes / 442 physical lines |
+| 원본 크기/행 | 27,038 bytes / 456 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/CRootView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -22,73 +22,76 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | 항목 | 추출 값 |
 | --- | --- |
 | 코드 비하인드 후보 | Drilling.UI/CRootView.xaml.cs |
-| 이름 있는 요소 | HeaderStatusCard, HeaderStatusName, HeaderStatusValueBadge, HeaderStatusValue, HeaderStatusAccent, StageSimulationButton |
+| 이름 있는 요소 | HeaderContextCard, HeaderContextName, HeaderCommunicationCard, StageSimulationButton |
 | 이벤트 개수 | 0 |
-| Binding 표현 개수 | 47 |
+| Binding 표현 개수 | 52 |
 
 이름 있는 요소는 WPF가 필드를 생성할 수 있는 XAML 선언입니다. 문서 추출기는 WPF 생성 코드를 만들거나 로드하지 않으므로 C# 원문 멤버 수에 합산하지 않습니다.
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| HeaderStatusCard | L89–89 |
-| HeaderStatusName | L104–104 |
-| HeaderStatusValueBadge | L111–111 |
-| HeaderStatusValue | L116–116 |
-| HeaderStatusAccent | L150–150 |
-| StageSimulationButton | L274–274 |
+| HeaderContextCard | L89–89 |
+| HeaderContextName | L105–105 |
+| HeaderCommunicationCard | L147–147 |
+| StageSimulationButton | L302–302 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
 
 | Binding 표현 | 원본 범위 |
 | --- | --- |
-| {Binding CardBrush} | L93–93 |
-| {Binding Open} | L96–96 |
-| {Binding Name} | L105–105 |
-| {Binding CardTextBrush} | L107–107 |
+| {Binding CardBrush} | L94–94 |
+| {Binding Open} | L98–98 |
+| {Binding Name} | L106–106 |
+| {Binding CardTextBrush} | L108–108 |
+| {Binding CardTextBrush} | L114–114 |
 | {Binding DisplayValue} | L117–117 |
-| {Binding CardTextBrush} | L120–120 |
-| {Binding CanNavigate, Converter={StaticResource BooleanToVisibilityConverter}} | L128–128 |
-| {Binding Previous} | L136–136 |
-| {Binding PageText} | L139–139 |
-| {Binding CardTextBrush} | L142–142 |
-| {Binding Next} | L147–147 |
-| {Binding AccentBrush} | L152–152 |
-| {Binding Name} | L157–157 |
-| {Binding Name} | L160–160 |
-| {Binding Name} | L163–163 |
-| {Binding SoftwareVersion, Mode=OneTime} | L211–211 |
-| {Binding HeaderContextStatusItems} | L218–218 |
-| {Binding HeaderCommunicationStatusItems} | L230–230 |
-| {Binding ThemeToggleText} | L244–244 |
-| {Binding ToggleThemeCommand} | L245–245 |
-| {Binding ThemeModeText} | L249–249 |
-| {Binding CurrentDateText} | L250–250 |
-| {Binding CurrentTimeText} | L254–254 |
-| {Binding MelsecSimulatorVisibility} | L275–275 |
-| {Binding OpenMelsecStageSimulationCommand} | L280–280 |
-| {Binding Menus} | L290–290 |
-| {Binding NavigationSelectedMenu} | L291–291 |
-| {Binding IsEnabled} | L306–306 |
-| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=Background} | L320–320 |
-| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=IsSelected} | L326–326 |
-| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=IsSelected} | L343–343 |
-| {Binding IconGeometry} | L356–356 |
-| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=Foreground} | L357–357 |
-| {Binding Name} | L365–365 |
-| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=Foreground} | L368–368 |
-| {Binding CurrentScreen.IsMainLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L380–380 |
-| {Binding CurrentScreen.IsManualLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L381–381 |
-| {Binding CurrentScreen.IsRecipeLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L382–382 |
-| {Binding CurrentScreen.IsSettingLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L383–383 |
-| {Binding CurrentScreen.IsAlarmLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L384–384 |
-| {Binding CurrentScreen.IsMonitorLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L385–385 |
-| {Binding CurrentScreen.IsCorrectionLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L386–386 |
-| {Binding CurrentScreen.IsPmLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L387–387 |
-| {Binding CurrentScreen.IsGenericLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L388–388 |
-| {Binding FooterStatusItems} | L415–415 |
-| {Binding Value} | L425–425 |
-| {Binding AccentBrush} | L426–426 |
+| {Binding CardTextBrush} | L119–119 |
+| {Binding Name} | L127–127 |
+| {Binding Name} | L130–130 |
+| {Binding Name} | L137–137 |
+| {Binding IsMouseOver, ElementName=HeaderContextCard} | L138–138 |
+| {Binding CardBrush} | L152–152 |
+| {Binding Open} | L157–157 |
+| {Binding CanNavigate, Converter={StaticResource BooleanToVisibilityConverter}} | L166–166 |
+| {Binding Previous} | L167–167 |
+| {Binding Name} | L172–172 |
+| {Binding CardTextBrush} | L175–175 |
+| {Binding PageText} | L180–180 |
+| {Binding CardTextBrush} | L184–184 |
+| {Binding CanNavigate, Converter={StaticResource BooleanToVisibilityConverter}} | L187–187 |
+| {Binding CanNavigate, Converter={StaticResource BooleanToVisibilityConverter}} | L192–192 |
+| {Binding Next} | L193–193 |
+| {Binding SoftwareVersion, Mode=OneTime} | L237–237 |
+| {Binding HeaderContextStatusItems} | L244–244 |
+| {Binding HeaderCommunicationStatusItems} | L256–256 |
+| {Binding ThemeToggleText} | L271–271 |
+| {Binding ToggleThemeCommand} | L272–272 |
+| {Binding ThemeModeText} | L276–276 |
+| {Binding CurrentDateText} | L278–278 |
+| {Binding CurrentTimeText} | L281–281 |
+| {Binding MelsecSimulatorVisibility} | L303–303 |
+| {Binding OpenMelsecStageSimulationCommand} | L308–308 |
+| {Binding Menus} | L318–318 |
+| {Binding NavigationSelectedMenu} | L319–319 |
+| {Binding IsEnabled} | L334–334 |
+| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=Background} | L348–348 |
+| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=IsSelected} | L354–354 |
+| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=IsSelected} | L370–370 |
+| {Binding Name} | L379–379 |
+| {Binding RelativeSource={RelativeSource AncestorType=ListBoxItem}, Path=Foreground} | L382–382 |
+| {Binding CurrentScreen.IsMainLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L394–394 |
+| {Binding CurrentScreen.IsManualLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L395–395 |
+| {Binding CurrentScreen.IsRecipeLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L396–396 |
+| {Binding CurrentScreen.IsSettingLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L397–397 |
+| {Binding CurrentScreen.IsAlarmLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L398–398 |
+| {Binding CurrentScreen.IsMonitorLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L399–399 |
+| {Binding CurrentScreen.IsCorrectionLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L400–400 |
+| {Binding CurrentScreen.IsPmLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L401–401 |
+| {Binding CurrentScreen.IsGenericLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L402–402 |
+| {Binding FooterStatusItems} | L429–429 |
+| {Binding Value} | L439–439 |
+| {Binding AccentBrush} | L440–440 |
 
 ## 원문 전체 주석 해설본
 

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | e1096238698282a8761bea6faa05dce66d1728abe81ffbb1573c716730538094 |
 | 파일 분류 | code |
 | 원본 크기/행 | 1,489 bytes / 37 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -40,14 +40,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L9–9
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L9-L9)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Views.CMonitorLogViewerView.CMonitorLogViewerView() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -67,22 +67,22 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `InitializeIfVisible` · L11–14
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:11–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L11-L14)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:11–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L11-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.UI.Views.CMonitorLogViewerView.InitializeIfVisible() |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L16-L16) | InitializeIfVisible | False |
-| [Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L17-L17) | InitializeIfVisible | False |
-| [Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L18-L18) | InitializeIfVisible | False |
+| [Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L16-L16) | InitializeIfVisible | False |
+| [Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L17-L17) | InitializeIfVisible | False |
+| [Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L18-L18) | InitializeIfVisible | False |
 
 호출하는 대상과 해석 범위:
 
@@ -111,14 +111,14 @@ flowchart TD
 
 ### MethodDeclaration `ViewLoaded` · L16–16
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L16-L16)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CMonitorLogViewerView.ViewLoaded(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 입력 계약:
 
@@ -146,14 +146,14 @@ flowchart TD
 
 ### MethodDeclaration `ViewVisibilityChanged` · L17–17
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L17-L17)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CMonitorLogViewerView.ViewVisibilityChanged(object, DependencyPropertyChangedEventArgs) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 입력 계약:
 
@@ -181,14 +181,14 @@ flowchart TD
 
 ### MethodDeclaration `ViewDataContextChanged` · L18–18
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L18-L18)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CMonitorLogViewerView.ViewDataContextChanged(object, DependencyPropertyChangedEventArgs) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 입력 계약:
 
@@ -216,14 +216,14 @@ flowchart TD
 
 ### MethodDeclaration `FolderExpanded` · L20–24
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L20-L24)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:20–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L20-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CMonitorLogViewerView.FolderExpanded(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 입력 계약:
 
@@ -261,14 +261,14 @@ flowchart TD
 
 ### MethodDeclaration `LogSelectionChanged` · L26–29
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:26–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L26-L29)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:26–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L26-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CMonitorLogViewerView.LogSelectionChanged(object, RoutedPropertyChangedEventArgs<object>) |
 | 접근/수식자 | Private / private, async |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 입력 계약:
 
@@ -306,14 +306,14 @@ flowchart TD
 
 ### MethodDeclaration `LogTextChanged` · L31–36
 
-[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:31–36](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L31-L36)
+[Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:31–36](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CMonitorLogViewerView.xaml.cs#L31-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Views.CMonitorLogViewerView.LogTextChanged(object, TextChangedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Views.CMonitorLogViewerView |
+| 소속 타입 | source:Drilling.UI/Views/CMonitorLogViewerView.xaml.cs:120:ClassDeclaration |
 
 입력 계약:
 

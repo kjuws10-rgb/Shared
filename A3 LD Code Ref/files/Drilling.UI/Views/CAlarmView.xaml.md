@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
-| 원본 SHA256 | 13837ed24a1751d6cf813ac2dfd3dc1b8a5124fed885711e23c9ca0d5af8ff2f |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 SHA256 | fc2c79f4b3e504ec268426d9adf0807085310073582ed7f752fe94216b9e64bd |
 | 파일 분류 | code |
-| 원본 크기/행 | 26,637 bytes / 296 physical lines |
+| 원본 크기/행 | 26,516 bytes / 295 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Views/CAlarmView.xaml) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CAlarmView.xaml) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -30,21 +30,21 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 요소 이름 | 원본 범위 |
 | --- | --- |
-| AlarmTabs | L120–120 |
-| PART_SelectedContentHost | L128–128 |
-| CurrentAlarmGrid | L150–150 |
-| AlarmFromTime | L176–176 |
-| AlarmThroughTime | L181–181 |
-| AlarmLast24Hours | L185–185 |
-| AlarmHistoryGrid | L199–199 |
-| AlarmHourView | L224–224 |
-| AlarmCodeView | L225–225 |
-| AlarmTrend | L232–232 |
-| TrendRow | L234–234 |
-| CauseRow | L235–235 |
-| BarRow | L235–235 |
-| TrendLabelColumn | L236–236 |
-| AlarmListGrid | L279–279 |
+| AlarmTabs | L119–119 |
+| PART_SelectedContentHost | L127–127 |
+| CurrentAlarmGrid | L149–149 |
+| AlarmFromTime | L175–175 |
+| AlarmThroughTime | L180–180 |
+| AlarmLast24Hours | L184–184 |
+| AlarmHistoryGrid | L198–198 |
+| AlarmHourView | L223–223 |
+| AlarmCodeView | L224–224 |
+| AlarmTrend | L231–231 |
+| TrendRow | L233–233 |
+| CauseRow | L234–234 |
+| BarRow | L234–234 |
+| TrendLabelColumn | L235–235 |
+| AlarmListGrid | L278–278 |
 
 | 이벤트 | 핸들러 이름 | 원본 범위 | 해석 |
 | --- | --- | --- | --- |
@@ -59,68 +59,68 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 | {Binding Level} | L102–102 |
 | {Binding Level} | L103–103 |
 | {Binding CurrentScreen.IsAlarmLayout, Converter={StaticResource BooleanToVisibilityConverter}} | L117–117 |
-| {Binding CurrentScreen.Alarm.SelectedTabIndex, Mode=TwoWay} | L120–120 |
-| {Binding CurrentScreen.Alarm.AlarmResetCommand} | L139–139 |
-| {Binding CurrentScreen.Alarm.BuzzerOffCommand} | L141–141 |
-| {Binding CurrentScreen.Alarm.LogError} | L145–145 |
-| {Binding CurrentScreen.Alarm.LogError} | L147–147 |
-| {Binding CurrentScreen.Alarm.CurrentAlarmRows} | L150–150 |
-| {Binding No} | L152–152 |
-| {Binding Code} | L153–153 |
-| {Binding Level} | L154–154 |
-| {Binding Group} | L155–155 |
-| {Binding Cause} | L156–156 |
-| {Binding Action} | L157–157 |
-| {Binding Time} | L158–158 |
-| {Binding CurrentScreen.Alarm.CurrentAlarmRows.Count} | L164–164 |
-| {Binding CurrentScreen.Alarm.HistoryPanel} | L171–171 |
-| {Binding From} | L175–175 |
-| {Binding CanEdit} | L175–175 |
-| {Binding FromTime, UpdateSourceTrigger=PropertyChanged} | L176–176 |
-| {Binding CanEdit} | L177–177 |
-| {Binding Through} | L180–180 |
-| {Binding CanEdit} | L180–180 |
-| {Binding ThroughTime, UpdateSourceTrigger=PropertyChanged} | L181–181 |
-| {Binding CanEdit} | L182–182 |
-| {Binding SearchCommand} | L184–184 |
-| {Binding Last24HoursCommand} | L185–185 |
-| {Binding Status} | L188–188 |
-| {Binding CauseAnalysisCommand} | L195–195 |
-| {Binding Rows} | L199–199 |
-| {Binding SelectedRow, Mode=TwoWay} | L200–200 |
-| {Binding No} | L202–202 |
-| {Binding Time} | L203–203 |
-| {Binding Code} | L204–204 |
-| {Binding Level} | L205–205 |
-| {Binding Group} | L206–206 |
-| {Binding Cause} | L207–207 |
-| {Binding Solution} | L208–208 |
-| {Binding EmptyMessage} | L211–211 |
-| {Binding Rows.Count} | L214–214 |
-| {Binding HourViewCommand} | L224–224 |
-| {Binding CodeViewCommand} | L225–225 |
-| {Binding Bars} | L232–232 |
-| {Binding Detail} | L234–234 |
-| {Binding Label} | L237–237 |
-| {Binding Cause} | L238–238 |
-| {Binding FilledWidth} | L241–241 |
-| {Binding EmptyWidth} | L241–241 |
-| {Binding Count, StringFormat={}{0:N0}} | L244–244 |
-| {Binding IsHourly} | L246–246 |
-| {Binding Bars.Count} | L258–258 |
-| {Binding TrendCaption} | L263–263 |
-| {Binding CurrentScreen.Alarm.ListPanel} | L270–270 |
-| {Binding Status} | L274–274 |
-| {Binding Status} | L276–276 |
-| {Binding Rows} | L279–279 |
-| {Binding No} | L281–281 |
-| {Binding Code} | L282–282 |
-| {Binding Group} | L283–283 |
-| {Binding Id} | L284–284 |
-| {Binding Level} | L285–285 |
-| {Binding Cause} | L286–286 |
-| {Binding Solution} | L287–287 |
-| {Binding CimAddress} | L288–288 |
+| {Binding CurrentScreen.Alarm.SelectedTabIndex, Mode=TwoWay} | L119–119 |
+| {Binding CurrentScreen.Alarm.AlarmResetCommand} | L138–138 |
+| {Binding CurrentScreen.Alarm.BuzzerOffCommand} | L140–140 |
+| {Binding CurrentScreen.Alarm.LogError} | L144–144 |
+| {Binding CurrentScreen.Alarm.LogError} | L146–146 |
+| {Binding CurrentScreen.Alarm.CurrentAlarmRows} | L149–149 |
+| {Binding No} | L151–151 |
+| {Binding Code} | L152–152 |
+| {Binding Level} | L153–153 |
+| {Binding Group} | L154–154 |
+| {Binding Cause} | L155–155 |
+| {Binding Action} | L156–156 |
+| {Binding Time} | L157–157 |
+| {Binding CurrentScreen.Alarm.CurrentAlarmRows.Count} | L163–163 |
+| {Binding CurrentScreen.Alarm.HistoryPanel} | L170–170 |
+| {Binding From} | L174–174 |
+| {Binding CanEdit} | L174–174 |
+| {Binding FromTime, UpdateSourceTrigger=PropertyChanged} | L175–175 |
+| {Binding CanEdit} | L176–176 |
+| {Binding Through} | L179–179 |
+| {Binding CanEdit} | L179–179 |
+| {Binding ThroughTime, UpdateSourceTrigger=PropertyChanged} | L180–180 |
+| {Binding CanEdit} | L181–181 |
+| {Binding SearchCommand} | L183–183 |
+| {Binding Last24HoursCommand} | L184–184 |
+| {Binding Status} | L187–187 |
+| {Binding CauseAnalysisCommand} | L194–194 |
+| {Binding Rows} | L198–198 |
+| {Binding SelectedRow, Mode=TwoWay} | L199–199 |
+| {Binding No} | L201–201 |
+| {Binding Time} | L202–202 |
+| {Binding Code} | L203–203 |
+| {Binding Level} | L204–204 |
+| {Binding Group} | L205–205 |
+| {Binding Cause} | L206–206 |
+| {Binding Solution} | L207–207 |
+| {Binding EmptyMessage} | L210–210 |
+| {Binding Rows.Count} | L213–213 |
+| {Binding HourViewCommand} | L223–223 |
+| {Binding CodeViewCommand} | L224–224 |
+| {Binding Bars} | L231–231 |
+| {Binding Detail} | L233–233 |
+| {Binding Label} | L236–236 |
+| {Binding Cause} | L237–237 |
+| {Binding FilledWidth} | L240–240 |
+| {Binding EmptyWidth} | L240–240 |
+| {Binding Count, StringFormat={}{0:N0}} | L243–243 |
+| {Binding IsHourly} | L245–245 |
+| {Binding Bars.Count} | L257–257 |
+| {Binding TrendCaption} | L262–262 |
+| {Binding CurrentScreen.Alarm.ListPanel} | L269–269 |
+| {Binding Status} | L273–273 |
+| {Binding Status} | L275–275 |
+| {Binding Rows} | L278–278 |
+| {Binding No} | L280–280 |
+| {Binding Code} | L281–281 |
+| {Binding Group} | L282–282 |
+| {Binding Id} | L283–283 |
+| {Binding Level} | L284–284 |
+| {Binding Cause} | L285–285 |
+| {Binding Solution} | L286–286 |
+| {Binding CimAddress} | L287–287 |
 
 ## 원문 전체 주석 해설본
 

@@ -1,6 +1,6 @@
 {
   "schema": "a3-diagram-spec-v1",
-  "sourceCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
   "evidenceScope": "static_source_only",
   "runtimeValidated": false,
   "diagrams": [
@@ -99,64 +99,64 @@
     },
     {
       "id": "02-recipe",
-      "title": "AK Margin: 공통 Setting에서 실행까지",
+      "title": "Recipe 조건과 최종 Review Offset의 저장 경계",
       "nodes": [
         {
           "id": "n0",
-          "label": "JHMI_SETTING·Setting.csv · AK X/Y 공통값·옛 값 자동이관X",
+          "label": "JHMI·Recipe·Setting · 정의와값·캐시의소유자분리",
           "lines": [
-            "JHMI_SETTING·Setting.csv",
-            "AK X/Y 공통값·옛 값 자동이관X"
+            "JHMI·Recipe·Setting",
+            "정의와값·캐시의소유자분리"
           ],
           "x": 30,
           "y": 100
         },
         {
           "id": "n1",
-          "label": "필수 파싱·저장 검증 · 유한·0 이상·정의 범위",
+          "label": "실행용 Parameter 사본 · Recipe 위 공통 Setting 합성",
           "lines": [
-            "필수 파싱·저장 검증",
-            "유한·0 이상·정의 범위"
+            "실행용 Parameter 사본",
+            "Recipe 위 공통 Setting 합성"
           ],
           "x": 430,
           "y": 100
         },
         {
           "id": "n2",
-          "label": "Station·Review 합성 · Recipe 위 Setting 주입",
+          "label": "좌표 계획·ProcessModel · 다음 DoReady의최신조건",
           "lines": [
-            "Station·Review 합성",
-            "Recipe 위 Setting 주입"
+            "좌표 계획·ProcessModel",
+            "다음 DoReady의최신조건"
           ],
           "x": 830,
           "y": 100
         },
         {
           "id": "n3",
-          "label": "옛 Recipe CSV AK 행 · 현재 모델 제외·일반 저장 제외",
+          "label": "측정 Δ·작업 Draft · 결과·세션은최종값과별개",
           "lines": [
-            "옛 Recipe CSV AK 행",
-            "현재 모델 제외·일반 저장 제외"
+            "측정 Δ·작업 Draft",
+            "결과·세션은최종값과별개"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "Distortion Prepare · Margin·StageY 사본 고정",
+          "label": "최신 Review Offset CSV · F·mm·Init 상태·내용 SHA",
           "lines": [
-            "Distortion Prepare",
-            "Margin·StageY 사본 고정"
+            "최신 Review Offset CSV",
+            "F·mm·Init 상태·내용 SHA"
           ],
           "x": 430,
           "y": 315
         },
         {
           "id": "n5",
-          "label": "저장 보정의 기준 일치 · Recipe만 비교·Setting 버전X",
+          "label": "Monitor·Recipe 미리보기 · 편집행을바꾸지않는사본",
           "lines": [
-            "저장 보정의 기준 일치",
-            "Recipe만 비교·Setting 버전X"
+            "Monitor·Recipe 미리보기",
+            "편집행을바꾸지않는사본"
           ],
           "x": 830,
           "y": 315
@@ -166,90 +166,90 @@
         {
           "source": "n0",
           "target": "n1",
-          "label": "조회"
+          "label": "조건 합성"
         },
         {
           "source": "n1",
           "target": "n2",
-          "label": "실행"
+          "label": "계산"
         },
         {
-          "source": "n0",
-          "target": "n3",
-          "label": "소유권 이전"
-        },
-        {
-          "source": "n1",
+          "source": "n3",
           "target": "n4",
-          "label": "동결"
+          "label": "검증 후 저장"
+        },
+        {
+          "source": "n4",
+          "target": "n1",
+          "label": "최신 F"
         },
         {
           "source": "n4",
           "target": "n5",
-          "label": "저장 경계"
+          "label": "표시 overlay"
         }
       ]
     },
     {
       "id": "03-coordinate",
-      "title": "좌표 입력 변경과 Script 실행 경계",
+      "title": "최종 보정 저장에서 새 좌표·Script 준비까지",
       "nodes": [
         {
           "id": "n0",
-          "label": "공통 AK Margin mm · Cell 원점·Head 중심·목표",
+          "label": "검사 결과에서 계산한 Δ · Direct·Rough·Fine · DESIGN µm",
           "lines": [
-            "공통 AK Margin mm",
-            "Cell 원점·Head 중심·목표"
+            "검사 결과에서 계산한 Δ",
+            "Direct·Rough·Fine · DESIGN µm"
           ],
           "x": 30,
           "y": 100
         },
         {
           "id": "n1",
-          "label": "Shot 좌표 계획 · Head 배정·Axis·Offset 합성",
+          "label": "현행 SAMPLE 미리보기 · 갱신 F=Δ / 누적 F=B+Δ",
           "lines": [
-            "Shot 좌표 계획",
-            "Head 배정·Axis·Offset 합성"
+            "현행 SAMPLE 미리보기",
+            "갱신 F=Δ / 누적 F=B+Δ"
           ],
           "x": 430,
           "y": 100
         },
         {
           "id": "n2",
-          "label": "ProcessModel·Manifest · 회차 Script·좌표 CSV",
+          "label": "공통 writer·최종 CSV · 계산 basis·결과출처 확인",
           "lines": [
-            "ProcessModel·Manifest",
-            "회차 Script·좌표 CSV"
+            "공통 writer·최종 CSV",
+            "계산 basis·결과출처 확인"
           ],
           "x": 830,
           "y": 100
         },
         {
           "id": "n3",
-          "label": "Review·ZeroDefence · 공통 Margin 명시 인자",
+          "label": "Manual·Monitor·Recipe · 저장 F와측정 Δ를구분",
           "lines": [
-            "Review·ZeroDefence",
-            "공통 Margin 명시 인자"
+            "Manual·Monitor·Recipe",
+            "저장 F와측정 Δ를구분"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "Distortion Key 기하 · Margin clamp·Motor StageY",
+          "label": "다음 DoReady·좌표 계획 · 최신 CSV와 Setting 합성",
           "lines": [
-            "Distortion Key 기하",
-            "Margin clamp·Motor StageY"
+            "다음 DoReady·좌표 계획",
+            "최신 CSV와 Setting 합성"
           ],
           "x": 430,
           "y": 315
         },
         {
           "id": "n5",
-          "label": "Controller 준비·실행 · 파일 생성/실기 검증은 별도",
+          "label": "새 Head Script·가공 준비 · 옛준비값은재사용하지않음",
           "lines": [
-            "Controller 준비·실행",
-            "파일 생성/실기 검증은 별도"
+            "새 Head Script·가공 준비",
+            "옛준비값은재사용하지않음"
           ],
           "x": 830,
           "y": 315
@@ -259,27 +259,27 @@
         {
           "source": "n0",
           "target": "n1",
-          "label": "합성 맵"
+          "label": "후보"
         },
         {
           "source": "n1",
           "target": "n2",
-          "label": "고정 입력"
-        },
-        {
-          "source": "n0",
-          "target": "n3",
-          "label": "검사"
-        },
-        {
-          "source": "n0",
-          "target": "n4",
-          "label": "보간"
+          "label": "검증·쓰기"
         },
         {
           "source": "n2",
+          "target": "n4",
+          "label": "다음 DoReady"
+        },
+        {
+          "source": "n4",
           "target": "n5",
-          "label": "업로드·RUN"
+          "label": "새 Script"
+        },
+        {
+          "source": "n2",
+          "target": "n3",
+          "label": "저장 F 표시"
         }
       ]
     },
@@ -511,64 +511,64 @@
     },
     {
       "id": "06-thread",
-      "title": "취소·게시·공통값 트랜잭션의 경계",
+      "title": "Manual Inspection의 명령·응답·갱신 경계",
       "nodes": [
         {
           "id": "n0",
-          "label": "메뉴 변경 · 이전 Build CTS 취소",
+          "label": "UI Dispatcher·명령 gate · 선택 세대·확인창 후재검사",
           "lines": [
-            "메뉴 변경",
-            "이전 Build CTS 취소"
+            "UI Dispatcher·명령 gate",
+            "선택 세대·확인창 후재검사"
           ],
           "x": 30,
           "y": 100
         },
         {
           "id": "n1",
-          "label": "Render 양보·Build · token 전파·내부 동기계산 별도",
+          "label": "Backend·장비 소유 lease · 모델·정지feedback·cleanup",
           "lines": [
-            "Render 양보·Build",
-            "token 전파·내부 동기계산 별도"
+            "Backend·장비 소유 lease",
+            "모델·정지feedback·cleanup"
           ],
           "x": 430,
           "y": 100
         },
         {
           "id": "n2",
-          "label": "현재 메뉴만 게시 · 캐시는 실행 스냅샷 아님",
+          "label": "응답 raw는모두기록 · 표시 Publish만80ms묶음",
           "lines": [
-            "현재 메뉴만 게시",
-            "캐시는 실행 스냅샷 아님"
+            "응답 raw는모두기록",
+            "표시 Publish만80ms묶음"
           ],
           "x": 830,
           "y": 100
         },
         {
           "id": "n3",
-          "label": "속성 Changed switch · Margin/swatch 통지 후보",
+          "label": "Watcher 기본650ms · callback은변경표식만",
           "lines": [
-            "속성 Changed switch",
-            "Margin/swatch 통지 후보"
+            "Watcher 기본650ms",
+            "callback은변경표식만"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "INIT·Manual·Setting gate · 각기 다른 보호 범위",
+          "label": "필요할때결과전체갱신 · 초안·미완료작업은보존",
           "lines": [
-            "INIT·Manual·Setting gate",
-            "각기 다른 보호 범위"
+            "필요할때결과전체갱신",
+            "초안·미완료작업은보존"
           ],
           "x": 430,
           "y": 315
         },
         {
           "id": "n5",
-          "label": "보정 저장 시점 · Recipe 비교·Setting 버전X",
+          "label": "CSV commit·최종readback · JSON보관·파일I/O는worker",
           "lines": [
-            "보정 저장 시점",
-            "Recipe 비교·Setting 버전X"
+            "CSV commit·최종readback",
+            "JSON보관·파일I/O는worker"
           ],
           "x": 830,
           "y": 315
@@ -578,90 +578,90 @@
         {
           "source": "n0",
           "target": "n1",
-          "label": "선택"
+          "label": "동작"
         },
         {
           "source": "n1",
           "target": "n2",
-          "label": "재확인"
+          "label": "응답"
+        },
+        {
+          "source": "n3",
+          "target": "n4",
+          "label": "재진입·새로고침"
         },
         {
           "source": "n2",
-          "target": "n3",
-          "label": "표시 갱신"
-        },
-        {
-          "source": "n4",
           "target": "n5",
-          "label": "동일 트랜잭션X"
+          "label": "보정은별도"
         },
         {
-          "source": "n1",
+          "source": "n5",
           "target": "n4",
-          "label": "취소와 소유권 구분"
+          "label": "저장확인≠전체reload"
         }
       ]
     },
     {
       "id": "07-change",
-      "title": "새 diff·기존 잔건·정책을 나누는 검증",
+      "title": "변경 영향과 검증 근거를 구분하는 순서",
       "nodes": [
         {
           "id": "n0",
-          "label": "96e22cd → 28764c9 · 11.18/11.19 두 Commit",
+          "label": "0219666 → 20f78e6 · Manual UI와공유소비자",
           "lines": [
-            "96e22cd → 28764c9",
-            "11.18/11.19 두 Commit"
+            "0219666 → 20f78e6",
+            "Manual UI와공유소비자"
           ],
           "x": 30,
           "y": 100
         },
         {
           "id": "n1",
-          "label": "변경 코드·Config 정의 · 호출자·소비자·저장 추적",
+          "label": "원문·호출자·writer 추적 · Δ/B/F·단위·상태·회차",
           "lines": [
-            "변경 코드·Config 정의",
-            "호출자·소비자·저장 추적"
+            "원문·호출자·writer 추적",
+            "Δ/B/F·단위·상태·회차"
           ],
           "x": 430,
           "y": 100
         },
         {
           "id": "n2",
-          "label": "새 기능·정적 후보 · Margin·INIT·PM·화면",
+          "label": "Manual 상세장·파일RAG · 최신 Commit·줄·SHA고정",
           "lines": [
-            "새 기능·정적 후보",
-            "Margin·INIT·PM·화면"
+            "Manual 상세장·파일RAG",
+            "최신 Commit·줄·SHA고정"
           ],
           "x": 830,
           "y": 100
         },
         {
           "id": "n3",
-          "label": "기존 잔건 유지 · Product·Alarm·재시작 경계",
+          "label": "기존 Harness·검증보고서 · 과거실행과현재소스구분",
           "lines": [
-            "기존 잔건 유지",
-            "Product·Alarm·재시작 경계"
+            "기존 Harness·검증보고서",
+            "과거실행과현재소스구분"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "회의 방향·I/F 미확정 · RecipeSet·Job Change 별도",
+          "label": "이번 Core 회귀 300/300 · Controller stub빌드갭별도",
           "lines": [
-            "회의 방향·I/F 미확정",
-            "RecipeSet·Job Change 별도"
+            "이번 Core 회귀 300/300",
+            "Controller stub빌드갭별도"
           ],
           "x": 430,
           "y": 315
         },
         {
           "id": "n5",
-          "label": "증거 범위 명시 · 순수회귀 / 추출 / 정식 빌드",
+          "label": "설비·WPF·실응답 확인 · 정식빌드·실기가공과구분",
           "lines": [
-            "증거 범위 명시",
-            "순수회귀 / 추출 / 정식 빌드"
+            "설비·WPF·실응답 확인",
+            "정식빌드·실기가공과구분"
           ],
           "x": 830,
           "y": 315
@@ -676,22 +676,22 @@
         {
           "source": "n1",
           "target": "n2",
-          "label": "현재 구현"
+          "label": "문서화"
         },
         {
-          "source": "n2",
-          "target": "n3",
-          "label": "해결 승격 금지"
-        },
-        {
-          "source": "n2",
+          "source": "n1",
           "target": "n4",
-          "label": "정책 구분"
+          "label": "검증범위"
+        },
+        {
+          "source": "n3",
+          "target": "n4",
+          "label": "합산금지"
         },
         {
           "source": "n4",
           "target": "n5",
-          "label": "실제 검증만"
+          "label": "남은범위"
         }
       ]
     },
@@ -1066,6 +1066,99 @@
           "source": "product",
           "target": "job",
           "label": "자동 Recipe 전환 없음"
+        }
+      ]
+    },
+    {
+      "id": "11-manual-inspection",
+      "title": "현행 INSPECTION: Snapshot·검사·최종 Review Offset",
+      "nodes": [
+        {
+          "id": "n0",
+          "label": "Controller Snapshot · 실제좌표·모델·최종 F 공급",
+          "lines": [
+            "Controller Snapshot",
+            "실제좌표·모델·최종 F 공급"
+          ],
+          "x": 30,
+          "y": 100
+        },
+        {
+          "id": "n1",
+          "label": "현행 SampleView · CMenuReview provider로요청",
+          "lines": [
+            "현행 SampleView",
+            "CMenuReview provider로요청"
+          ],
+          "x": 430,
+          "y": 100
+        },
+        {
+          "id": "n2",
+          "label": "검사·결과파일 편집 · Direct/Rough/Fine으로 Δ계산",
+          "lines": [
+            "검사·결과파일 편집",
+            "Direct/Rough/Fine으로 Δ계산"
+          ],
+          "x": 830,
+          "y": 100
+        },
+        {
+          "id": "n3",
+          "label": "Monitor·Recipe·DoReady · 최신 F 조회·새 Script 준비",
+          "lines": [
+            "Monitor·Recipe·DoReady",
+            "최신 F 조회·새 Script 준비"
+          ],
+          "x": 30,
+          "y": 315
+        },
+        {
+          "id": "n4",
+          "label": "새 최종 Review Offset CSV · 공통 Correction writer 저장",
+          "lines": [
+            "새 최종 Review Offset CSV",
+            "공통 Correction writer 저장"
+          ],
+          "x": 430,
+          "y": 315
+        },
+        {
+          "id": "n5",
+          "label": "갱신 / 누적 미리보기 · F = Δ / F = B + Δ 선택",
+          "lines": [
+            "갱신 / 누적 미리보기",
+            "F = Δ / F = B + Δ 선택"
+          ],
+          "x": 830,
+          "y": 315
+        }
+      ],
+      "edges": [
+        {
+          "source": "n0",
+          "target": "n1",
+          "label": "상태·기하"
+        },
+        {
+          "source": "n1",
+          "target": "n2",
+          "label": "provider"
+        },
+        {
+          "source": "n2",
+          "target": "n5",
+          "label": "계산"
+        },
+        {
+          "source": "n5",
+          "target": "n4",
+          "label": "확인 후 적용"
+        },
+        {
+          "source": "n4",
+          "target": "n3",
+          "label": "최신 F 공유"
         }
       ]
     }

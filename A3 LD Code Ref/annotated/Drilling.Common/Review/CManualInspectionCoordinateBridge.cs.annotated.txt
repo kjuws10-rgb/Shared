@@ -1,0 +1,184 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Review/CManualInspectionCoordinateBridge.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000001 | using System.Globalization; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000002 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000003 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Correction;
+L000004 | using Drilling.Common.Correction; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review;
+L000006 | namespace Drilling.Common.Review; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000008 | /// <summary> ⟦EOL⟧
+// 해설 L9: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000009 | /// Explicit boundary for the new workspace. Vision reports mm, the working model uses DESIGN µm, ⟦EOL⟧
+// 해설 L10: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000010 | /// and existing Review Offset files store mm with an explicit coordinate-space column. ⟦EOL⟧
+// 해설 L11: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000011 | /// No device or file is opened by these functions. ⟦EOL⟧
+// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000012 | /// </summary> ⟦EOL⟧
+// 해설 L13: 타입의 구조/상속 선언입니다: public static class CManualInspectionCoordinateBridge
+L000013 | public static class CManualInspectionCoordinateBridge ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다.
+L000014 | { ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromVision(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE, System.Collections.Generi
+L000015 |     public static ST_MANUAL_OFFSET FromVision(double rawXmm, double rawYmm, EN_VISION_FLIP_TYPE visionFlip, ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromVision(double, double, Drilling.Common.Review.EN_VISION_FLIP_TYPE, System.Collections.Generi
+L000016 |         IReadOnlyDictionary<string, string> parameters, int headNo) ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다 · 소속 FromVision.
+L000017 |     { ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewManager.VisionErrorToStageOffset(rawXmm, rawYmm, visionFlip) / 지역 변수를 선언합니다: var stage = CReviewManager.VisionErrorToStageOffset(rawXmm, rawYmm, visionFlip); / 변수의 초기값을 지정합니다: stage = CReviewManager.VisionErrorToStageOffset(rawXmm, rawYmm, visionFlip)
+L000018 |         var stage = CReviewManager.VisionErrorToStageOffset(rawXmm, rawYmm, visionFlip); ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: FromStage(stage.X, stage.Y, parameters, headNo) / 호출자에게 값 또는 제어를 반환합니다: return FromStage(stage.X, stage.Y, parameters, headNo);
+L000019 |         return FromStage(stage.X, stage.Y, parameters, headNo); ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 FromVision.
+L000020 |     } ⟦EOL⟧
+L000021 |  ⟦EOL⟧
+// 해설 L22: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000022 |     /// <summary> ⟦EOL⟧
+// 해설 L23: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000023 |     /// Existing Result CSV's VISION_FLIP_CONVERT fields have already passed Vision Flip. ⟦EOL⟧
+// 해설 L24: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000024 |     /// Applying Vision Flip a second time would reverse some heads. Resolve the Scanner/Design ⟦EOL⟧
+// 해설 L25: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000025 |     /// direction through the same production converters used when machining consumes its offsets. ⟦EOL⟧
+// 해설 L26: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000026 |     /// </summary> ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromStage(double, double, System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
+L000027 |     public static ST_MANUAL_OFFSET FromStage(double xMm, double yMm, ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromStage(double, double, System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
+L000028 |         IReadOnlyDictionary<string, string> parameters, int headNo) ⟦EOL⟧
+// 해설 L29: 구문 블록 경계입니다 · 소속 FromStage.
+L000029 |     { ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(xMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(yMm) / 조건에 따라 분기합니다: if (!double.IsFinite(xMm) || !double.IsFinite(yMm))
+L000030 |         if (!double.IsFinite(xMm) || !double.IsFinite(yMm)) ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("측정 편차가 유효한 숫자가 아닙니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("측정 편차가 유효한 숫자가 아닙니다.");
+L000031 |             throw new InvalidOperationException("측정 편차가 유효한 숫자가 아닙니다."); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.Read(parameters, headNo).Apply(xMm, yMm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.Read(parameters, headNo) / 지역 변수를 선언합니다: var scanner = CScannerAxisTransform.Read(parameters, headNo).Apply(xMm, yMm); / 변수의 초기값을 지정합니다: scanner = CScannerAxisTransform.Read(parameters, headNo).Apply(xMm, yMm)
+L000032 |         var scanner = CScannerAxisTransform.Read(parameters, headNo).Apply(xMm, yMm); ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, scanner.X, scanner.Y) / 지역 변수를 선언합니다: var design = CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, scanner.X, scanner.Y); / 변수의 초기값을 지정합니다: design = CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, scanner.X, scanner.Y)
+L000033 |         var design = CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, scanner.X, scanner.Y); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(design.X * 1000.0, design.Y * 1000.0) / 호출자에게 값 또는 제어를 반환합니다: return new(design.X * 1000.0, design.Y * 1000.0);
+L000034 |         return new(design.X * 1000.0, design.Y * 1000.0); ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다 · 소속 FromStage.
+L000035 |     } ⟦EOL⟧
+L000036 |  ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromFile(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW, System.Collections.Generic.IReadOnlyDictio
+L000037 |     public static ST_MANUAL_OFFSET FromFile(ST_REVIEW_OFFSET_ROW row, ⟦EOL⟧
+// 해설 L38: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromFile(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW, System.Collections.Generic.IReadOnlyDictio
+L000038 |         IReadOnlyDictionary<string, string> parameters, int headNo) ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 FromFile.
+L000039 |     { ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewOffsetData.ToDesign(parameters, headNo, row.ReviewOffsetX, row.ReviewOffsetY, row.IsDesignCoordinate) / 지역 변수를 선언합니다: var design = CReviewOffsetData.ToDesign(parameters, headNo, row.ReviewOffsetX, row.ReviewOffsetY, row.IsDesignCoordinate); / 변수의 초기값을 지정합니다: design = CReviewOffsetData.ToDesign(parameters, headNo, row.ReviewOffsetX, row.ReviewOffsetY, row.IsDesignCoordinate)
+L000040 |         var design = CReviewOffsetData.ToDesign(parameters, headNo, ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OFFSET Drilling.Common.Review.CManualInspectionCoordinateBridge.FromFile(Drilling.Common.Review.ST_REVIEW_OFFSET_ROW, System.Collections.Generic.IReadOnlyDictio
+L000041 |             row.ReviewOffsetX, row.ReviewOffsetY, row.IsDesignCoordinate); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(design.X * 1000.0, design.Y * 1000.0) / 호출자에게 값 또는 제어를 반환합니다: return new(design.X * 1000.0, design.Y * 1000.0);
+L000042 |         return new(design.X * 1000.0, design.Y * 1000.0); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 FromFile.
+L000043 |     } ⟦EOL⟧
+L000044 |  ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW Drilling.Common.Review.CManualInspectionCoordinateBridge.ToFile(Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, int, Drilling.Common.Review.ManualInspection.
+L000045 |     public static ST_REVIEW_OFFSET_ROW ToFile(ST_MANUAL_POINT point, int columns, ST_MANUAL_OFFSET value) ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 ToFile.
+L000046 |     { ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("저장할 보정값이 유효하지 않습니다.") / 조건에 따라 분기합니다: if (!value.IsFinite) / 예외를 발생/전달합니다: throw new InvalidOperationException("저장할 보정값이 유효하지 않습니다.");
+L000047 |         if (!value.IsFinite) throw new InvalidOperationException("저장할 보정값이 유효하지 않습니다."); ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, CReviewShotNameFormatter.ToMatrixName(point.ShotNo, columns), value.XUm / 1000.0, value.YUm / 1000.0) { IsDesignCoordinate = true } / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(point.ShotNo, columns) / 호출자에게 값 또는 제어를 반환합니다: return new(point.CellNo, CReviewShotNameFormatter.ToMatrixName(point.ShotNo, columns), value.XUm / 1000.0, value.YUm / 1000.0) { IsDesignCoordinate = true };
+L000048 |         return new(point.CellNo, CReviewShotNameFormatter.ToMatrixName(point.ShotNo, columns), ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: IsDesignCoordinate = true
+L000049 |             value.XUm / 1000.0, value.YUm / 1000.0) { IsDesignCoordinate = true }; ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 ToFile.
+L000050 |     } ⟦EOL⟧
+L000051 |  ⟦EOL⟧
+// 해설 L52: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000052 |     /// <summary> ⟦EOL⟧
+// 해설 L53: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000053 |     /// ScannerGy in a MOF plan contains the stage-following trajectory, not a stationary field error. ⟦EOL⟧
+// 해설 L54: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000054 |     /// Remove that ideal moving-stage component before testing the stationary command contribution. ⟦EOL⟧
+// 해설 L55: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000055 |     /// Keep Recipe/Default/First/Align/Shift and apply only (F-B)*REVIEW_OFFSET_SCALE once. ⟦EOL⟧
+// 해설 L56: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000056 |     /// This is a point/recipe-field check; the controller's physical software limits remain authoritative. ⟦EOL⟧
+// 해설 L57: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000057 |     /// </summary> ⟦EOL⟧
+// 해설 L58: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Drilling.Common.Review.CManualInspectionCoordinateBridge.EvaluateField(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, Drilling.Common.Review.ManualInsp
+L000058 |     public static ST_MANUAL_FIELD_RESULT EvaluateField(ST_HEAD_SHOT_POINT shot, ST_MANUAL_OFFSET baseValue, ⟦EOL⟧
+// 해설 L59: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Drilling.Common.Review.CManualInspectionCoordinateBridge.EvaluateField(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, Drilling.Common.Review.ManualInsp
+L000059 |         ST_MANUAL_OFFSET finalValue, IReadOnlyDictionary<string, string> parameters, ST_MANUAL_LIMITS limits) ⟦EOL⟧
+// 해설 L60: 구문 블록 경계입니다 · 소속 EvaluateField.
+L000060 |     { ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(limits.FieldWidthMm) / 조건에 따라 분기합니다: if (!baseValue.IsFinite || !finalValue.IsFinite || !double.IsFinite(limits.FieldWidthMm) || limits.FieldWidthMm <= 0)
+L000061 |         if (!baseValue.IsFinite || !finalValue.IsFinite || !double.IsFinite(limits.FieldWidthMm) || limits.FieldWidthMm <= 0) ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, "Field 검사 입력이 유효하지 않습니다.") / 호출자에게 값 또는 제어를 반환합니다: return new(false, "Field 검사 입력이 유효하지 않습니다.");
+L000062 |             return new(false, "Field 검사 입력이 유효하지 않습니다."); ⟦EOL⟧
+// 해설 L63: 지역 변수를 선언합니다: var xKey = $"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"; / 변수의 초기값을 지정합니다: xKey = $"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"
+L000063 |         var xKey = $"H{shot.HeadNo:00}_SCAN_FIELD_WIDTH_X"; ⟦EOL⟧
+// 해설 L64: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000064 |         // Some definitions use SCANNER_FIELD_WIDTH_X; do not silently replace a missing field by a demo value. ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Number(parameters, xKey, $"H{shot.HeadNo:00}_HEAD_FIELD_WIDTH_X") / 지역 변수를 선언합니다: var actualWidth = Number(parameters, xKey, $"H{shot.HeadNo:00}_HEAD_FIELD_WIDTH_X"); / 변수의 초기값을 지정합니다: actualWidth = Number(parameters, xKey, $"H{shot.HeadNo:00}_HEAD_FIELD_WIDTH_X")
+L000065 |         var actualWidth = Number(parameters, xKey, $"H{shot.HeadNo:00}_HEAD_FIELD_WIDTH_X"); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, $"Head {shot.HeadNo}의 Scan Field X 설정을 확인해 주세요.") / 조건에 따라 분기합니다: if (!(actualWidth > 0)) / 호출자에게 값 또는 제어를 반환합니다: return new(false, $"Head {shot.HeadNo}의 Scan Field X 설정을 확인해 주세요.");
+L000066 |         if (!(actualWidth > 0)) return new(false, $"Head {shot.HeadNo}의 Scan Field X 설정을 확인해 주세요."); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.ScannerOffsetToDesign(parameters, shot.HeadNo, shot.ScannerGx - shot.FinalScannerOffsetX, shot.ScannerGy - shot.FinalScannerOffsetY) / 지역 변수를 선언합니다: var basis = CScannerAxisTransform.ScannerOffsetToDesign(parameters, shot.HeadNo, shot.ScannerGx - shot.FinalScannerOffsetX, shot.ScannerGy - shot.FinalScannerOffsetY); / 변수의 초기값을 지정합니다: basis = CScannerAxisTransform.ScannerOffsetToDesign(parameters, shot.HeadNo, shot.ScannerGx - shot.FinalScannerOffsetX, shot.ScannerGy - shot.FinalScannerOf
+L000067 |         var basis = CScannerAxisTransform.ScannerOffsetToDesign(parameters, shot.HeadNo, ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT Drilling.Common.Review.CManualInspectionCoordinateBridge.EvaluateField(Drilling.Common.Recipe.ST_HEAD_SHOT_POINT, Drilling.Common.Review.ManualInsp
+L000068 |             shot.ScannerGx - shot.FinalScannerOffsetX, shot.ScannerGy - shot.FinalScannerOffsetY); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, basis.X, 0) / 지역 변수를 선언합니다: var stationary = CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, basis.X, 0); / 변수의 초기값을 지정합니다: stationary = CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, basis.X, 0)
+L000069 |         var stationary = CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, basis.X, 0); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue("REVIEW_OFFSET_SCALE", out var text) / 조건에 따라 결과식을 선택합니다: parameters.TryGetValue("REVIEW_OFFSET_SCALE", out var text) ? double.Parse(text, NumberStyles.Float, CultureInfo.InvariantCulture) / 100.0 : 1.0 / 지역 변수를 선언합니다: var scale = parameters.TryGetValue("REVIEW_OFFSET_SCALE", out var text) ? double.Parse(text, NumberStyles.Float, CultureInfo.InvariantCulture) / 100.0 : 1.0; / 변수의 초기값을 지정합니다: scale = parameters.TryGetValue("REVIEW_OFFSET_SCALE", out var text) ? double.Parse(text, Number
+L000070 |         var scale = parameters.TryGetValue("REVIEW_OFFSET_SCALE", out var text) ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.Parse(text, NumberStyles.Float, CultureInfo.InvariantCulture)
+L000071 |             ? double.Parse(text, NumberStyles.Float, CultureInfo.InvariantCulture) / 100.0 : 1.0; ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(scale) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false, "REVIEW_OFFSET_SCALE이 유효하지 않습니다.") / 조건에 따라 분기합니다: if (!double.IsFinite(scale) || scale < 0) / 호출자에게 값 또는 제어를 반환합니다: return new(false, "REVIEW_OFFSET_SCALE이 유효하지 않습니다.");
+L000072 |         if (!double.IsFinite(scale) || scale < 0) return new(false, "REVIEW_OFFSET_SCALE이 유효하지 않습니다."); ⟦EOL⟧
+// 해설 L73: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000073 |         // The existing plan reader rounds Review Offset to 0.001 mm. File precision is finer, ⟦EOL⟧
+// 해설 L74: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000074 |         // so evaluate the actual consumed F, not the unrounded difference between file B and F. ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, CAlignShotOffsetData.RoundValue(finalValue.XUm / 1000.0), CAlignShotOffsetData.RoundValue(finalValue.YUm / 1000.0)) / 지역 변수를 선언합니다: var next = CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, CAlignShotOffsetData.RoundValue(finalValue.XUm / 1000.0), CAlignShotOffsetData.RoundValue(finalValue.YUm / 1000.0)); / 변수의 초기값을 지정합니다: next = CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, CAlignShotOffsetData.
+L000075 |         var next = CScannerAxisTransform.DesignOffsetToScanner(parameters, shot.HeadNo, ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: CAlignShotOffsetData.RoundValue(finalValue.XUm / 1000.0)
+L000076 |             CAlignShotOffsetData.RoundValue(finalValue.XUm / 1000.0), ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: CAlignShotOffsetData.RoundValue(finalValue.YUm / 1000.0)
+L000077 |             CAlignShotOffsetData.RoundValue(finalValue.YUm / 1000.0)); ⟦EOL⟧
+// 해설 L78: 지역 변수를 선언합니다: var gx = stationary.X + shot.FinalScannerOffsetX - shot.ReviewOffsetX + next.X * scale; / 변수의 초기값을 지정합니다: gx = stationary.X + shot.FinalScannerOffsetX - shot.ReviewOffsetX + next.X * scale
+L000078 |         var gx = stationary.X + shot.FinalScannerOffsetX - shot.ReviewOffsetX + next.X * scale; ⟦EOL⟧
+// 해설 L79: 지역 변수를 선언합니다: var gy = stationary.Y + shot.FinalScannerOffsetY - shot.ReviewOffsetY + next.Y * scale; / 변수의 초기값을 지정합니다: gy = stationary.Y + shot.FinalScannerOffsetY - shot.ReviewOffsetY + next.Y * scale
+L000079 |         var gy = stationary.Y + shot.FinalScannerOffsetY - shot.ReviewOffsetY + next.Y * scale; ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(actualWidth, limits.FieldWidthMm) / 지역 변수를 선언합니다: var half = Math.Min(actualWidth, limits.FieldWidthMm) / 2.0; / 변수의 초기값을 지정합니다: half = Math.Min(actualWidth, limits.FieldWidthMm) / 2.0
+L000080 |         var half = Math.Min(actualWidth, limits.FieldWidthMm) / 2.0; ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(gx) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(gy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(gx) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Abs(gy) / 지역 변수를 선언합니다: var ok = double.IsFinite(gx) && double.IsFinite(gy) && Math.Abs(gx) <= half && Math.Abs(gy) <= half; / 변수의 초기값을 지정합니다: ok = double.IsFinite(gx) && double.IsFinite(gy) && Math.Abs(gx) <= half && Math.Abs(gy) <= half
+L000081 |         var ok = double.IsFinite(gx) && double.IsFinite(gy) && Math.Abs(gx) <= half && Math.Abs(gy) <= half; ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(ok, ok ? "" : $"H{shot.HeadNo:00} Scanner {gx:0.######}/{gy:0.######} mm, 검증 범위 ±{half:0.###} mm") { ScannerXMm = gx, ScannerYMm = gy } / 조건에 따라 결과식을 선택합니다: ok ? "" : $"H{shot.HeadNo:00} Scanner {gx:0.######}/{gy:0.######} mm, 검증 범위 ±{half:0.###} mm" / 호출자에게 값 또는 제어를 반환합니다: return new(ok, ok ? "" : $"H{shot.HeadNo:00} Scanner {gx:0.######}/{gy:0.######} mm, 검증 범위 ±{half:0.###} mm") { ScannerXMm = gx, ScannerYMm = gy };
+L000082 |         return new(ok, ok ? "" : $"H{shot.HeadNo:00} Scanner {gx:0.######}/{gy:0.######} mm, 검증 범위 ±{half:0.###} mm") ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: ScannerXMm = gx / 값을 대상에 대입합니다: ScannerYMm = gy
+L000083 |         { ScannerXMm = gx, ScannerYMm = gy }; ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 EvaluateField.
+L000084 |     } ⟦EOL⟧
+L000085 |  ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Review.CManualInspectionCoordinateBridge.Number(System.Collections.Generic.IReadOnlyDictionary<string, string>, params string[])
+L000086 |     private static double Number(IReadOnlyDictionary<string, string> values, params string[] keys) ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 Number.
+L000087 |     { ⟦EOL⟧
+// 해설 L88: 컬렉션 요소를 순회합니다: foreach (var key in keys)
+L000088 |         foreach (var key in keys) ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) / 조건에 따라 분기합니다: if (values.TryGetValue(key, out var text) && double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) && double.IsFinite(value))
+L000089 |             if (values.TryGetValue(key, out var text) && double.TryParse(text, NumberStyles.Float, ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) / 호출자에게 값 또는 제어를 반환합니다: return value;
+L000090 |                 CultureInfo.InvariantCulture, out var value) && double.IsFinite(value)) return value; ⟦EOL⟧
+// 해설 L91: 호출자에게 값 또는 제어를 반환합니다: return double.NaN;
+L000091 |         return double.NaN; ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 Number.
+L000092 |     } ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다.
+L000093 | } ⟦EOL⟧

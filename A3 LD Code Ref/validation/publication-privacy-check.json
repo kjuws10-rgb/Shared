@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "scannedSourceFiles": 719,
+  "highConfidenceFindings": [],
+  "patternScope": [
+    "github_token",
+    "private_key",
+    "aws_access_key",
+    "secret_config_value"
+  ],
+  "valuesPrinted": false,
+  "operationalData": "schema-only by generator and full validator",
+  "privateWorkspacePathsInDocsJson": "separate docs-json-audit.json zero matches",
+  "scope": "bounded credential-pattern check, not exhaustive secret certification"
+}

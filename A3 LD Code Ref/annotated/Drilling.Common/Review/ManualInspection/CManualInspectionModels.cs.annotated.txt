@@ -1,0 +1,583 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections.ObjectModel;
+L000001 | using System.Collections.ObjectModel; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review.ManualInspection;
+L000003 | namespace Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000005 | /// <summary>Design-coordinate correction in micrometres. Existing Review Offset CSV uses millimetres.</summary> ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: public readonly record struct ST_MANUAL_OFFSET(double XUm, double YUm)
+L000006 | public readonly record struct ST_MANUAL_OFFSET(double XUm, double YUm) ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(0, 0)
+L000008 |     public static ST_MANUAL_OFFSET Zero => new(0, 0); ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(XUm) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(YUm)
+L000009 |     public bool IsFinite => double.IsFinite(XUm) && double.IsFinite(YUm); ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 | } ⟦EOL⟧
+L000011 |  ⟦EOL⟧
+// 해설 L12: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000012 | /// <summary>The host includes all coordinate-affecting recipe/setting inputs in CoordinateSignature.</summary> ⟦EOL⟧
+// 해설 L13: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_CONTEXT(string RecipeId, string RunId, string RevisionId, string CoordinateSignature)
+L000013 | public sealed record ST_MANUAL_CONTEXT(string RecipeId, string RunId, string RevisionId, string CoordinateSignature) ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다.
+L000014 | { ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT.LineageValid
+L000015 |     public bool LineageValid { get; init; } = true; ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_CONTEXT.SourceResultPath
+L000016 |     public string SourceResultPath { get; init; } = ""; ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다.
+L000017 | } ⟦EOL⟧
+L000018 |  ⟦EOL⟧
+// 해설 L19: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000019 | /// <summary>Actual limits must be supplied by the host. FieldWidthMm is not an equipment model.</summary> ⟦EOL⟧
+// 해설 L20: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_LIMITS(double MaxDeltaUm, double MaxTotalUm, double FieldWidthMm);
+L000020 | public sealed record ST_MANUAL_LIMITS(double MaxDeltaUm, double MaxTotalUm, double FieldWidthMm); ⟦EOL⟧
+L000021 |  ⟦EOL⟧
+// 해설 L22: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000022 | /// <summary> ⟦EOL⟧
+// 해설 L23: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000023 | /// Immutable last direct measurement. ErrorX/YUm are design-coordinate correction values supplied by ⟦EOL⟧
+// 해설 L24: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000024 | /// the production converter; ScannerErrorX/YUm retain the actual measurement for the original-data UI. ⟦EOL⟧
+// 해설 L25: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000025 | /// RawToken must be stable for the same raw packet, not an attempt number or timestamp. ⟦EOL⟧
+// 해설 L26: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000026 | /// </summary> ⟦EOL⟧
+// 해설 L27: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_MEASUREMENT(
+L000027 | public sealed record ST_MANUAL_MEASUREMENT( ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |     string Judge, double? ErrorXUm, double? ErrorYUm, ⟦EOL⟧
+// 해설 L29: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000029 |     string RawToken, string RecipeId, string RunId, string CoordinateSignature) ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다.
+L000030 | { ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.ScannerErrorXUm
+L000031 |     public double? ScannerErrorXUm { get; init; } ⟦EOL⟧
+// 해설 L32: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.ScannerErrorYUm
+L000032 |     public double? ScannerErrorYUm { get; init; } ⟦EOL⟧
+// 해설 L33: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.RawData
+L000033 |     public string RawData { get; init; } = ""; ⟦EOL⟧
+// 해설 L34: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT.MeasuredAt
+L000034 |     public DateTimeOffset MeasuredAt { get; init; } = DateTimeOffset.UtcNow; ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다.
+L000035 | } ⟦EOL⟧
+L000036 |  ⟦EOL⟧
+// 해설 L37: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_PROXY(
+L000037 | public sealed record ST_MANUAL_PROXY( ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 |     string ReferenceKey, string ReferenceJudge, double? ErrorXUm, double? ErrorYUm, ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |     ST_MANUAL_OFFSET FinalOffset, string Reason, string RunId, DateTimeOffset CopiedAt) ⟦EOL⟧
+// 해설 L40: 구문 블록 경계입니다.
+L000040 | { ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.CoordinateSignature
+L000041 |     public string CoordinateSignature { get; init; } = ""; ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.ReferenceMeasurementToken
+L000042 |     public string ReferenceMeasurementToken { get; init; } = ""; ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.OriginalSource
+L000043 |     public string OriginalSource { get; init; } = ""; ⟦EOL⟧
+// 해설 L44: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000044 |     /// <summary>Historical immediate copy source at CopiedAt; not a live value dependency.</summary> ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.CopiedFromKey
+L000045 |     public string CopiedFromKey { get; init; } = ""; ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.ReferenceValueKind
+L000046 |     public string ReferenceValueKind { get; init; } = ""; ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.ReferenceValueSource
+L000047 |     public string ReferenceValueSource { get; init; } = ""; ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.BasisRevisionId
+L000048 |     public string BasisRevisionId { get; init; } = ""; ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY.ReferenceValueProof
+L000049 |     public string ReferenceValueProof { get; init; } = ""; ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다.
+L000050 | } ⟦EOL⟧
+L000051 |  ⟦EOL⟧
+// 해설 L52: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000052 | /// <summary>A captured missing/error state only; contains no offset, precision value or raw packet.</summary> ⟦EOL⟧
+// 해설 L53: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_STATE_COPY(string ReferenceKey,string Judge,string Reason,string RunId,
+L000053 | public sealed record ST_MANUAL_STATE_COPY(string ReferenceKey,string Judge,string Reason,string RunId, ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |     string CoordinateSignature,DateTimeOffset CopiedAt) ⟦EOL⟧
+// 해설 L55: 구문 블록 경계입니다.
+L000055 | { ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY.RecipeId
+L000056 |     public string RecipeId { get; init; } = ""; ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY.OriginalSource
+L000057 |     public string OriginalSource { get; init; } = ""; ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다.
+L000058 | } ⟦EOL⟧
+L000059 |  ⟦EOL⟧
+// 해설 L60: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000060 | /// <summary>Explicit operator completion, never a camera packet. FinalOffset is a captured absolute DESIGN-µm value.</summary> ⟦EOL⟧
+// 해설 L61: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OPERATOR_RESULT(string OperatorId,string Judge,double? ErrorXUm,double? ErrorYUm,
+L000061 | public sealed record ST_MANUAL_OPERATOR_RESULT(string OperatorId,string Judge,double? ErrorXUm,double? ErrorYUm, ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |     ST_MANUAL_OFFSET BaseOffset,ST_MANUAL_OFFSET FinalOffset,string Reason,string RecipeId,string RunId, ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |     string CoordinateSignature,string BasisRevisionId,DateTimeOffset AcceptedAt) ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다.
+L000064 | { ⟦EOL⟧
+// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT.SubjectPointKey
+L000065 |     public string SubjectPointKey { get; init; } = ""; ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT.OriginalSource
+L000066 |     public string OriginalSource { get; init; } = ""; ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT.ObservedSource
+L000067 |     public string ObservedSource { get; init; } = ""; ⟦EOL⟧
+// 해설 L68: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT.ObservedCoordinateSignature
+L000068 |     public string ObservedCoordinateSignature { get; init; } = ""; ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT.ObservedValueProof
+L000069 |     public string ObservedValueProof { get; init; } = ""; ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT.ValueProof
+L000070 |     public string ValueProof { get; init; } = ""; ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다.
+L000071 | } ⟦EOL⟧
+L000072 |  ⟦EOL⟧
+// 해설 L73: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000073 | /// <summary> ⟦EOL⟧
+// 해설 L74: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000074 | /// A displayed location is beam-specific; OffsetKey deliberately is not. The production CSV stores one ⟦EOL⟧
+// 해설 L75: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000075 | /// correction per Cell/Shot. Applying a selected Beam therefore updates the displayed base of its siblings. ⟦EOL⟧
+// 해설 L76: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000076 | /// </summary> ⟦EOL⟧
+// 해설 L77: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_POINT(
+L000077 | public sealed record ST_MANUAL_POINT( ⟦EOL⟧
+// 해설 L78: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000078 |     string Key, int CellNo, int HeadNo, int ShotNo, int BeamNo, double XMm, double YMm) ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다.
+L000079 | { ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.Row
+L000080 |     public int Row { get; init; } ⟦EOL⟧
+// 해설 L81: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.Column
+L000081 |     public int Column { get; init; } ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.Masked
+L000082 |     public bool Masked { get; init; } ⟦EOL⟧
+// 해설 L83: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.IsMeasurementOffsetInitialized
+L000083 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.IsMeasurementOffsetInitialized.get
+L000084 |     public bool IsMeasurementOffsetInitialized { get; init; } ⟦EOL⟧
+// 해설 L85: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000085 |     /// <summary>True only when the host confirms a persisted, non-Init Review offset row.</summary> ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.HasAppliedOffsetEvidence
+L000086 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L87: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.HasAppliedOffsetEvidence.get
+L000087 |     public bool HasAppliedOffsetEvidence { get; init; } ⟦EOL⟧
+// 해설 L88: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000088 |     /// <summary>Captured absence in the working result only; active B and the physical Init state stay unchanged.</summary> ⟦EOL⟧
+// 해설 L89: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.IsMeasurementStateCleared
+L000089 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L90: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.IsMeasurementStateCleared.get
+L000090 |     public bool IsMeasurementStateCleared { get; init; } ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.StateCopySource
+L000091 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L92: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.StateCopySource.get
+L000092 |     public ST_MANUAL_STATE_COPY? StateCopySource { get; init; } ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.OperatorResult
+L000093 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.OperatorResult.get
+L000094 |     public ST_MANUAL_OPERATOR_RESULT? OperatorResult { get; init; } ⟦EOL⟧
+// 해설 L95: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000095 |     /// <summary>Informational previous acknowledgement after an external basis change; never correction authority.</summary> ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ArchivedOperatorResult
+L000096 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L97: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ArchivedOperatorResult.get
+L000097 |     public ST_MANUAL_OPERATOR_RESULT? ArchivedOperatorResult { get; init; } ⟦EOL⟧
+// 해설 L98: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000098 |     /// <summary>Logical working-state ordering boundary, not a camera measurement timestamp.</summary> ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.MeasurementStateChangedAt
+L000099 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.MeasurementStateChangedAt.get
+L000100 |     public DateTimeOffset? MeasurementStateChangedAt { get; init; } ⟦EOL⟧
+// 해설 L101: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.Judge
+L000101 |     public string Judge { get; init; } = "UNMEASURED"; ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.Source
+L000102 |     public string Source { get; init; } = "KEPT"; ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ErrorXUm
+L000103 |     public double? ErrorXUm { get; init; } ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ErrorYUm
+L000104 |     public double? ErrorYUm { get; init; } ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.OriginalMeasurement
+L000105 |     public ST_MANUAL_MEASUREMENT? OriginalMeasurement { get; init; } ⟦EOL⟧
+// 해설 L106: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000106 |     /// <summary> ⟦EOL⟧
+// 해설 L107: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000107 |     /// A file value explicitly adopted for this current workspace. This is a separate import receipt, ⟦EOL⟧
+// 해설 L108: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000108 |     /// never a fabricated camera-original packet; EDITED/MANUAL originals may remain unknown. ⟦EOL⟧
+// 해설 L109: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000109 |     /// Automatic external-file observations do not receive this receipt. ⟦EOL⟧
+// 해설 L110: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000110 |     /// </summary> ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.AdoptedFileMeasurement
+L000111 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.AdoptedFileMeasurement.get
+L000112 |     public ST_MANUAL_MEASUREMENT? AdoptedFileMeasurement { get; init; } ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_PROXY? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ProxySource
+L000113 |     public ST_MANUAL_PROXY? ProxySource { get; init; } ⟦EOL⟧
+// 해설 L114: 선언·서명/매개변수·접근 조건입니다 · long Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.MeasurementVersion
+L000114 |     public long MeasurementVersion { get; init; } ⟦EOL⟧
+// 해설 L115: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000115 |     /// <summary>External file observation time, including EDITED values whose original raw is unknown.</summary> ⟦EOL⟧
+// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · System.DateTimeOffset? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.ExternalObservedAt
+L000116 |     public DateTimeOffset? ExternalObservedAt { get; init; } ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.OffsetKey
+L000117 |     public string OffsetKey => $"C{CellNo}/S{ShotNo}"; ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y)
+L000118 |     public bool HasFiniteError => ErrorXUm is double x && ErrorYUm is double y && double.IsFinite(x) && double.IsFinite(y); ⟦EOL⟧
+// 해설 L119: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000119 |     /// <summary>Correction eligibility includes an explicit file receipt; this does not relabel camera originals.</summary> ⟦EOL⟧
+// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.IsDirectMeasurement
+L000120 |     public bool IsDirectMeasurement => !IsMeasurementOffsetInitialized && !IsMeasurementStateCleared && ProxySource is null && (Source == "MEASURED" || Source == "IMPORTED" && AdoptedFileMeasurement is not null); ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_MEASUREMENT? Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT.CorrectionMeasurement
+L000121 |     [System.Text.Json.Serialization.JsonIgnore] ⟦EOL⟧
+// 해설 L122: 조건에 따라 결과식을 선택합니다: Source == "IMPORTED" ? AdoptedFileMeasurement : OriginalMeasurement ?? AdoptedFileMeasurement
+L000122 |     public ST_MANUAL_MEASUREMENT? CorrectionMeasurement => Source == "IMPORTED" ? AdoptedFileMeasurement : OriginalMeasurement ?? AdoptedFileMeasurement; ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다.
+L000123 | } ⟦EOL⟧
+L000124 |  ⟦EOL⟧
+// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.EN_MANUAL_CANDIDATE_STATE.Draft
+L000125 | public enum EN_MANUAL_CANDIDATE_STATE { Draft, Validated, Invalid, Applying, Applied } ⟦EOL⟧
+// 해설 L126: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_KIND.Move
+L000126 | public enum EN_MANUAL_OPERATION_KIND { Move, Measure, MoveMeasure, Flying, MeasureAndCorrect } ⟦EOL⟧
+// 해설 L127: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.EN_MANUAL_OPERATION_STATE.Running
+L000127 | public enum EN_MANUAL_OPERATION_STATE { Running, Completed, Stopped, Error, CorrectionBlocked } ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.EN_MANUAL_RESULT_OFFSET_MODE.Replace
+L000128 | public enum EN_MANUAL_RESULT_OFFSET_MODE { Replace, Accumulate } ⟦EOL⟧
+L000129 |  ⟦EOL⟧
+// 해설 L130: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_CANDIDATE_ROW(
+L000130 | public sealed record ST_MANUAL_CANDIDATE_ROW( ⟦EOL⟧
+// 해설 L131: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000131 |     string Key, string OffsetKey, int CellNo, int HeadNo, int ShotNo, int BeamNo, ⟦EOL⟧
+// 해설 L132: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000132 |     ST_MANUAL_OFFSET Base, ST_MANUAL_OFFSET Delta, ST_MANUAL_OFFSET Final, ⟦EOL⟧
+// 해설 L133: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000133 |     string Source, string ReferenceKey, string Reason, string MeasurementToken); ⟦EOL⟧
+L000134 |  ⟦EOL⟧
+// 해설 L135: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_VALIDATION(
+L000135 | public sealed record ST_MANUAL_VALIDATION( ⟦EOL⟧
+// 해설 L136: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000136 |     bool Ok, IReadOnlyList<string> Errors, IReadOnlyList<string> Warnings, ⟦EOL⟧
+// 해설 L137: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000137 |     double MaxDeltaUm, double MaxTotalUm, bool AllowManual, string Fingerprint); ⟦EOL⟧
+L000138 |  ⟦EOL⟧
+// 해설 L139: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_CANDIDATE(
+L000139 | public sealed record ST_MANUAL_CANDIDATE( ⟦EOL⟧
+// 해설 L140: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000140 |     string Id, string RecipeId, string RunId, string BaseRevisionId, string SourceFingerprint, ⟦EOL⟧
+// 해설 L141: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000141 |     IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> Rows, EN_MANUAL_CANDIDATE_STATE State, ⟦EOL⟧
+// 해설 L142: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000142 |     ST_MANUAL_VALIDATION? Validation) ⟦EOL⟧
+// 해설 L143: 구문 블록 경계입니다.
+L000143 | { ⟦EOL⟧
+// 해설 L144: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.IsOffsetReplacement
+L000144 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.IsOffsetReplacement.get
+L000145 |     public bool IsOffsetReplacement { get; init; } ⟦EOL⟧
+// 해설 L146: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000146 |     /// <summary>Manual residual policy: F = current B + validated measurement XY. Historical serialized flag name is retained.</summary> ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.IsMeasurementReplacement
+L000147 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L148: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.IsMeasurementReplacement.get
+L000148 |     public bool IsMeasurementReplacement { get; init; } ⟦EOL⟧
+// 해설 L149: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000149 |     /// <summary>A staged file/Init edit affects this Cell only; every outside row is exact OFFSET_KEEP.</summary> ⟦EOL⟧
+// 해설 L150: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.ReplacementCellNo
+L000150 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L151: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.ReplacementCellNo.get
+L000151 |     public int? ReplacementCellNo { get; init; } ⟦EOL⟧
+// 해설 L152: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000152 |     /// <summary>Explicit zero initialization. Imported absolute maps are replacements but are not Init.</summary> ⟦EOL⟧
+// 해설 L153: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.InitializeAllReviewRows
+L000153 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L154: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.InitializeAllReviewRows.get
+L000154 |     public bool InitializeAllReviewRows { get; init; } ⟦EOL⟧
+// 해설 L155: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.InitializationOffsetKeys
+L000155 |     public IReadOnlyList<string> InitializationOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.InitializedOffsetKeys
+L000156 |     public IReadOnlyList<string> InitializedOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L157: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<int> Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.InitializationCellNos
+L000157 |     public IReadOnlyList<int> InitializationCellNos { get; init; } = []; ⟦EOL⟧
+// 해설 L158: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.IsMeasurementOffsetInitialization
+L000158 |     [System.Text.Json.Serialization.JsonIgnore] ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE.IsMeasurementOffsetInitialization
+L000159 |     public bool IsMeasurementOffsetInitialization => InitializeAllReviewRows || InitializationOffsetKeys.Count>0; ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다.
+L000160 | } ⟦EOL⟧
+L000161 |  ⟦EOL⟧
+// 해설 L162: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_COPY_TARGET(
+L000162 | public sealed record ST_MANUAL_COPY_TARGET( ⟦EOL⟧
+// 해설 L163: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000163 |     string Key, string PreviousJudge, ST_MANUAL_OFFSET Base, ST_MANUAL_OFFSET Delta); ⟦EOL⟧
+L000164 |  ⟦EOL⟧
+// 해설 L165: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_COPY_PREVIEW(
+L000165 | public sealed record ST_MANUAL_COPY_PREVIEW( ⟦EOL⟧
+// 해설 L166: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000166 |     string ReferenceKey, IReadOnlyList<string> SelectionKeys, IReadOnlyList<ST_MANUAL_COPY_TARGET> Targets, ⟦EOL⟧
+// 해설 L167: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000167 |     IReadOnlyList<string> ExcludedMaskedKeys, string Judge, double? ErrorXUm, double? ErrorYUm, ⟦EOL⟧
+// 해설 L168: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000168 |     ST_MANUAL_OFFSET Final, string Fingerprint) ⟦EOL⟧
+// 해설 L169: 구문 블록 경계입니다.
+L000169 | { ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW.IsMeasurementReplacement
+L000170 |     public bool IsMeasurementReplacement { get; init; } ⟦EOL⟧
+// 해설 L171: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW.OriginReferenceKey
+L000171 |     public string OriginReferenceKey { get; init; } = ""; ⟦EOL⟧
+// 해설 L172: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW.ReferenceValueToken
+L000172 |     public string ReferenceValueToken { get; init; } = ""; ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW.ReferenceValueKind
+L000173 |     public string ReferenceValueKind { get; init; } = ""; ⟦EOL⟧
+// 해설 L174: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW.ReferenceValueSource
+L000174 |     public string ReferenceValueSource { get; init; } = ""; ⟦EOL⟧
+// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.ManualInspection.ST_MANUAL_COPY_PREVIEW.BasisRevisionId
+L000175 |     public string BasisRevisionId { get; init; } = ""; ⟦EOL⟧
+// 해설 L176: 구문 블록 경계입니다.
+L000176 | } ⟦EOL⟧
+L000177 |  ⟦EOL⟧
+// 해설 L178: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_REFERENCE_VALUE(string OriginReferenceKey, string Judge,
+L000178 | public sealed record ST_MANUAL_REFERENCE_VALUE(string OriginReferenceKey, string Judge, ⟦EOL⟧
+// 해설 L179: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000179 |     double? ErrorXUm, double? ErrorYUm, ST_MANUAL_OFFSET Final, string Token, string Kind, ⟦EOL⟧
+// 해설 L180: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000180 |     string Source, string BasisRevisionId); ⟦EOL⟧
+L000181 |  ⟦EOL⟧
+// 해설 L182: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_STATE_COPY_PREVIEW(string ReferenceKey,IReadOnlyList<string> SelectionKeys,
+L000182 | public sealed record ST_MANUAL_STATE_COPY_PREVIEW(string ReferenceKey,IReadOnlyList<string> SelectionKeys, ⟦EOL⟧
+// 해설 L183: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000183 |     IReadOnlyList<string> Targets,IReadOnlyList<string> ExcludedMaskedKeys,string Judge,string Fingerprint) ⟦EOL⟧
+// 해설 L184: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_STATE_COPY_PREVIEW.IsMeasurementReplacement
+L000184 | { public bool IsMeasurementReplacement { get; init; } } ⟦EOL⟧
+L000185 |  ⟦EOL⟧
+// 해설 L186: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000186 | /// <summary>All values are immutable copies; the host writes its real offset file before CommitApplied.</summary> ⟦EOL⟧
+// 해설 L187: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_APPLY_SNAPSHOT(
+L000187 | public sealed record ST_MANUAL_APPLY_SNAPSHOT( ⟦EOL⟧
+// 해설 L188: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000188 |     string Token, string CandidateId, string RecipeId, string RunId, string BaseRevisionId, ⟦EOL⟧
+// 해설 L189: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000189 |     IReadOnlyDictionary<string, ST_MANUAL_OFFSET> ValuesByPointKey, ⟦EOL⟧
+// 해설 L190: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000190 |     IReadOnlyDictionary<string, ST_MANUAL_OFFSET> ValuesByOffsetKey, ⟦EOL⟧
+// 해설 L191: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000191 |     IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> Rows) ⟦EOL⟧
+// 해설 L192: 구문 블록 경계입니다.
+L000192 | { ⟦EOL⟧
+// 해설 L193: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.IsOffsetReplacement
+L000193 |     public bool IsOffsetReplacement { get; init; } ⟦EOL⟧
+// 해설 L194: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.IsMeasurementReplacement
+L000194 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingDefault)] ⟦EOL⟧
+// 해설 L195: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.IsMeasurementReplacement.get
+L000195 |     public bool IsMeasurementReplacement { get; init; } ⟦EOL⟧
+// 해설 L196: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.ReplacementCellNo
+L000196 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · int? Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.ReplacementCellNo.get
+L000197 |     public int? ReplacementCellNo { get; init; } ⟦EOL⟧
+// 해설 L198: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.InitializeAllReviewRows
+L000198 |     public bool InitializeAllReviewRows { get; init; } ⟦EOL⟧
+// 해설 L199: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.InitializationOffsetKeys
+L000199 |     public IReadOnlyList<string> InitializationOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L200: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.InitializedOffsetKeys
+L000200 |     public IReadOnlyList<string> InitializedOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L201: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<int> Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.InitializationCellNos
+L000201 |     public IReadOnlyList<int> InitializationCellNos { get; init; } = []; ⟦EOL⟧
+// 해설 L202: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.IsMeasurementOffsetInitialization
+L000202 |     public bool IsMeasurementOffsetInitialization => InitializeAllReviewRows || InitializationOffsetKeys.Count>0; ⟦EOL⟧
+// 해설 L203: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000203 |     /// <summary> ⟦EOL⟧
+// 해설 L204: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000204 |     /// Opaque native raw tokens whose Shot correction basis is consumed by this write, including Beam ⟦EOL⟧
+// 해설 L205: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000205 |     /// siblings. Durable storage also records nonempty driving row tokens for measured/copied residuals. ⟦EOL⟧
+// 해설 L206: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000206 |     /// A previously consumed companion token must not block a new driving measurement of its sibling. ⟦EOL⟧
+// 해설 L207: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000207 |     /// </summary> ⟦EOL⟧
+// 해설 L208: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.Common.Review.ManualInspection.ST_MANUAL_APPLY_SNAPSHOT.ConsumedMeasurements.get
+L000208 |     public IReadOnlyDictionary<string, string> ConsumedMeasurements { get; init; } ⟦EOL⟧
+// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(StringComparer.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.Ordinal)
+L000209 |         = new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(StringComparer.Ordinal)); ⟦EOL⟧
+// 해설 L210: 구문 블록 경계입니다.
+L000210 | } ⟦EOL⟧
+L000211 |  ⟦EOL⟧
+// 해설 L212: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_RESTORE_SNAPSHOT(
+L000212 | public sealed record ST_MANUAL_RESTORE_SNAPSHOT( ⟦EOL⟧
+// 해설 L213: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000213 |     string Token, string RecipeId, string RunId, string BaseRevisionId, string RestoreTargetRevisionId, ⟦EOL⟧
+// 해설 L214: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000214 |     IReadOnlyDictionary<string, ST_MANUAL_OFFSET> ValuesByPointKey) ⟦EOL⟧
+// 해설 L215: 구문 블록 경계입니다.
+L000215 | { ⟦EOL⟧
+// 해설 L216: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000216 |     /// <summary>Zero values alone cannot distinguish initialized rows from a real zero measurement.</summary> ⟦EOL⟧
+// 해설 L217: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT.InitializedOffsetKeys
+L000217 |     public IReadOnlyList<string> InitializedOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L218: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT.TargetHistoryIndex
+L000218 |     public int TargetHistoryIndex { get; init; } = -1; ⟦EOL⟧
+// 해설 L219: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT.IsRedo
+L000219 |     public bool IsRedo { get; init; } ⟦EOL⟧
+// 해설 L220: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000220 |     /// <summary>Only restored empty states whose basis changed need a renewed CSV reset boundary.</summary> ⟦EOL⟧
+// 해설 L221: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT.InitializationOffsetKeys
+L000221 |     public IReadOnlyList<string> InitializationOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L222: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000222 |     /// <summary>Old-basis observations invalidated by this restore, persisted before the in-memory commit.</summary> ⟦EOL⟧
+// 해설 L223: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyDictionary<string, string> Drilling.Common.Review.ManualInspection.ST_MANUAL_RESTORE_SNAPSHOT.ConsumedMeasurements.get
+L000223 |     public IReadOnlyDictionary<string, string> ConsumedMeasurements { get; init; } ⟦EOL⟧
+// 해설 L224: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(StringComparer.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, string>(StringComparer.Ordinal)
+L000224 |         = new ReadOnlyDictionary<string, string>(new Dictionary<string, string>(StringComparer.Ordinal)); ⟦EOL⟧
+// 해설 L225: 구문 블록 경계입니다.
+L000225 | } ⟦EOL⟧
+L000226 |  ⟦EOL⟧
+// 해설 L227: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000227 | /// <summary>Eligibility summary for an explicit population, independent of map filters and without mutation.</summary> ⟦EOL⟧
+// 해설 L228: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_BULK_PREVIEW(
+L000228 | public sealed record ST_MANUAL_BULK_PREVIEW( ⟦EOL⟧
+// 해설 L229: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000229 |     IReadOnlyList<string> Keys, int Total, int ExcludedMasked, int ExcludedNg, ⟦EOL⟧
+// 해설 L230: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000230 |     int ExcludedUnmeasured, int ExcludedConsumed, int ExcludedUnchanged, int ExcludedInvalid, int ManualCount) ⟦EOL⟧
+// 해설 L231: 구문 블록 경계입니다.
+L000231 | { ⟦EOL⟧
+// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Review.ManualInspection.ST_MANUAL_BULK_PREVIEW.ExcludedNumeric
+L000232 |     public int ExcludedNumeric { get; init; } ⟦EOL⟧
+// 해설 L233: 구문 블록 경계입니다.
+L000233 | } ⟦EOL⟧
+L000234 |  ⟦EOL⟧
+// 해설 L235: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_REVISION(
+L000235 | public sealed record ST_MANUAL_REVISION( ⟦EOL⟧
+// 해설 L236: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000236 |     string Id, string ParentId, string Kind, string Reason, DateTimeOffset CreatedAt, ⟦EOL⟧
+// 해설 L237: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000237 |     IReadOnlyDictionary<string, ST_MANUAL_OFFSET> ValuesByPointKey) ⟦EOL⟧
+// 해설 L238: 구문 블록 경계입니다.
+L000238 | { ⟦EOL⟧
+// 해설 L239: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000239 |     /// <summary>Saved initialization state for this revision, independent of later unsaved measurements.</summary> ⟦EOL⟧
+// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_REVISION.InitializedOffsetKeys
+L000240 |     public IReadOnlyList<string> InitializedOffsetKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L241: 구문 블록 경계입니다.
+L000241 | } ⟦EOL⟧
+L000242 |  ⟦EOL⟧
+// 해설 L243: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OPERATION_PREVIEW(
+L000243 | public sealed record ST_MANUAL_OPERATION_PREVIEW( ⟦EOL⟧
+// 해설 L244: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000244 |     EN_MANUAL_OPERATION_KIND Kind, IReadOnlyList<string> Keys, IReadOnlyList<string> ExcludedMaskedKeys, ⟦EOL⟧
+// 해설 L245: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000245 |     bool IsRetry, string Fingerprint); ⟦EOL⟧
+L000246 |  ⟦EOL⟧
+// 해설 L247: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OPERATION(
+L000247 | public sealed record ST_MANUAL_OPERATION( ⟦EOL⟧
+// 해설 L248: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000248 |     string Id, EN_MANUAL_OPERATION_KIND Kind, EN_MANUAL_OPERATION_STATE State, ⟦EOL⟧
+// 해설 L249: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000249 |     IReadOnlyList<string> Keys, IReadOnlyList<string> CompletedKeys, IReadOnlyList<string> RemainingKeys, ⟦EOL⟧
+// 해설 L250: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000250 |     string RecipeId, string RunId, string BaseRevisionId, string CoordinateSignature, ⟦EOL⟧
+// 해설 L251: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000251 |     IReadOnlyDictionary<string, long> MeasurementVersionsBefore, bool IsRetry, string Error); ⟦EOL⟧
+L000252 |  ⟦EOL⟧
+// 해설 L253: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_OPERATION_COMPLETION(
+L000253 | public sealed record ST_MANUAL_OPERATION_COMPLETION( ⟦EOL⟧
+// 해설 L254: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000254 |     ST_MANUAL_OPERATION Operation, bool AutoCorrectionAllowed, IReadOnlyList<string> Errors); ⟦EOL⟧
+L000255 |  ⟦EOL⟧
+// 해설 L256: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000256 | /// <summary>Production host must evaluate actual Head axis conversion and current scanner limits.</summary> ⟦EOL⟧
+// 해설 L257: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_FIELD_RESULT(bool Ok, string Message)
+L000257 | public sealed record ST_MANUAL_FIELD_RESULT(bool Ok, string Message) ⟦EOL⟧
+// 해설 L258: 구문 블록 경계입니다.
+L000258 | { ⟦EOL⟧
+// 해설 L259: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT.ScannerXMm
+L000259 |     public double? ScannerXMm { get; init; } ⟦EOL⟧
+// 해설 L260: 선언·서명/매개변수·접근 조건입니다 · double? Drilling.Common.Review.ManualInspection.ST_MANUAL_FIELD_RESULT.ScannerYMm
+L000260 |     public double? ScannerYMm { get; init; } ⟦EOL⟧
+// 해설 L261: 구문 블록 경계입니다.
+L000261 | } ⟦EOL⟧
+// 해설 L262: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ManualInspectionFieldEvaluator
+L000262 | public delegate ST_MANUAL_FIELD_RESULT ManualInspectionFieldEvaluator( ⟦EOL⟧
+// 해설 L263: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ManualInspectionFieldEvaluator
+L000263 |     ST_MANUAL_POINT point, ST_MANUAL_OFFSET finalDesignOffsetUm, ST_MANUAL_LIMITS limits); ⟦EOL⟧
+L000264 |  ⟦EOL⟧
+// 해설 L265: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_SCATTER(
+L000265 | public sealed record ST_MANUAL_SCATTER( ⟦EOL⟧
+// 해설 L266: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000266 |     int Total, int Count, int ProxyCount, int ExcludedMasked, int ExcludedUnmeasured, ⟦EOL⟧
+// 해설 L267: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000267 |     int ExcludedError, int ExcludedInvalid, double? MeanXUm, double? MeanYUm, ⟦EOL⟧
+// 해설 L268: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000268 |     double? SigmaXUm, double? SigmaYUm, double? MaxVectorUm, ⟦EOL⟧
+// 해설 L269: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000269 |     IReadOnlyList<string> ValidKeys); ⟦EOL⟧
+L000270 |  ⟦EOL⟧
+// 해설 L271: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_AUDIT(DateTimeOffset At, string Kind, string Message);
+L000271 | public sealed record ST_MANUAL_AUDIT(DateTimeOffset At, string Kind, string Message); ⟦EOL⟧
+// 해설 L272: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_WORKING_STATE(string Judge, double? ErrorXUm, double? ErrorYUm, string Source, ST_MANUAL_PROXY? ProxySource)
+L000272 | public sealed record ST_MANUAL_WORKING_STATE(string Judge, double? ErrorXUm, double? ErrorYUm, string Source, ST_MANUAL_PROXY? ProxySource) ⟦EOL⟧
+// 해설 L273: 구문 블록 경계입니다.
+L000273 | { ⟦EOL⟧
+// 해설 L274: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT? Drilling.Common.Review.ManualInspection.ST_MANUAL_WORKING_STATE.OperatorResult
+L000274 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L275: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATOR_RESULT? Drilling.Common.Review.ManualInspection.ST_MANUAL_WORKING_STATE.OperatorResult.get
+L000275 |     public ST_MANUAL_OPERATOR_RESULT? OperatorResult { get; init; } ⟦EOL⟧
+// 해설 L276: 구문 블록 경계입니다.
+L000276 | } ⟦EOL⟧
+// 해설 L277: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_HISTORY(
+L000277 | public sealed record ST_MANUAL_HISTORY( ⟦EOL⟧
+// 해설 L278: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000278 |     DateTimeOffset At, string Key, string Kind, ST_MANUAL_WORKING_STATE Before, ST_MANUAL_WORKING_STATE After, ⟦EOL⟧
+// 해설 L279: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000279 |     ST_MANUAL_MEASUREMENT? OriginalBefore, ST_MANUAL_MEASUREMENT? OriginalAfter, string Reason); ⟦EOL⟧
+// 해설 L280: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_CONSUMED_MEASUREMENT(string Key, string Token);
+L000280 | public sealed record ST_MANUAL_CONSUMED_MEASUREMENT(string Key, string Token); ⟦EOL⟧
+L000281 |  ⟦EOL⟧
+// 해설 L282: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000282 | /// <summary>Local session data only; reopening does not authorize equipment execution or automatic correction.</summary> ⟦EOL⟧
+// 해설 L283: 타입의 구조/상속 선언입니다: public sealed record ST_MANUAL_SESSION(
+L000283 | public sealed record ST_MANUAL_SESSION( ⟦EOL⟧
+// 해설 L284: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000284 |     int SchemaVersion, ST_MANUAL_CONTEXT Context, ST_MANUAL_LIMITS Limits, ⟦EOL⟧
+// 해설 L285: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000285 |     IReadOnlyList<ST_MANUAL_POINT> Points, ⟦EOL⟧
+// 해설 L286: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000286 |     IReadOnlyDictionary<string, ST_MANUAL_OFFSET> ActiveValuesByPointKey, ⟦EOL⟧
+// 해설 L287: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000287 |     IReadOnlyList<ST_MANUAL_REVISION> Revisions, ⟦EOL⟧
+// 해설 L288: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000288 |     IReadOnlyDictionary<string, string> AppliedMeasurements, ⟦EOL⟧
+// 해설 L289: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000289 |     IReadOnlyList<string> AppliedCandidates, ⟦EOL⟧
+// 해설 L290: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000290 |     ST_MANUAL_CANDIDATE? Candidate, ⟦EOL⟧
+// 해설 L291: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000291 |     ST_MANUAL_OPERATION? Operation, ⟦EOL⟧
+// 해설 L292: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000292 |     IReadOnlyList<ST_MANUAL_AUDIT> Audit) ⟦EOL⟧
+// 해설 L293: 구문 블록 경계입니다.
+L000293 | { ⟦EOL⟧
+// 해설 L294: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE? Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION.OffsetEditPreviousCandidate
+L000294 |     [System.Text.Json.Serialization.JsonIgnore(Condition=System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)] ⟦EOL⟧
+// 해설 L295: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.ST_MANUAL_CANDIDATE? Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION.OffsetEditPreviousCandidate.get
+L000295 |     public ST_MANUAL_CANDIDATE? OffsetEditPreviousCandidate { get; init; } ⟦EOL⟧
+// 해설 L296: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<ST_MANUAL_HISTORY>()
+L000296 |     public IReadOnlyList<ST_MANUAL_HISTORY> History { get; init; } = Array.Empty<ST_MANUAL_HISTORY>(); ⟦EOL⟧
+// 해설 L297: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<ST_MANUAL_CANDIDATE>()
+L000297 |     public IReadOnlyList<ST_MANUAL_CANDIDATE> CandidateBackups { get; init; } = Array.Empty<ST_MANUAL_CANDIDATE>(); ⟦EOL⟧
+// 해설 L298: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<ST_MANUAL_CONSUMED_MEASUREMENT>()
+L000298 |     public IReadOnlyList<ST_MANUAL_CONSUMED_MEASUREMENT> ConsumedMeasurementHistory { get; init; } = Array.Empty<ST_MANUAL_CONSUMED_MEASUREMENT>(); ⟦EOL⟧
+// 해설 L299: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000299 |     /// <summary>Up to eleven correction states: the current state and at most ten previous applies.</summary> ⟦EOL⟧
+// 해설 L300: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION.OffsetTimelineRevisionIds
+L000300 |     public IReadOnlyList<string> OffsetTimelineRevisionIds { get; init; } = []; ⟦EOL⟧
+// 해설 L301: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000301 |     /// <summary>-1 with an empty timeline denotes an older session, restored as a current-only baseline.</summary> ⟦EOL⟧
+// 해설 L302: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION.OffsetHistoryCursor
+L000302 |     public int OffsetHistoryCursor { get; init; } = -1; ⟦EOL⟧
+// 해설 L303: 구문 블록 경계입니다.
+L000303 | } ⟦EOL⟧

@@ -1,0 +1,264 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000002 | using System.Text.Json; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000003 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000004 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000005 | using Drilling.UI.Views; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000007 | internal static partial class Program ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000009 |     private static async Task RunRetryVisibilityChecks() ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000010 |     { ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task FailSecond(Program.FakeBackend, Drilling.UI.Menu.Menus.CManualInspectionController)
+L000011 |         static async Task FailSecond(FakeBackend f,CManualInspectionController c) ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: f.FailKey="P2" / 값을 대상에 대입합니다: f.FailKey=null / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])
+L000012 |         {f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]));f.FailKey=null;} ⟦EOL⟧
+// 해설 L13: 비동기 완료를 기다립니다: await Check("retry_failed_queue_does_not_force_old_remaining_when_new_point_is_explicitly_measured",async()=> { var(f,c)=await Loaded();await FailSecond(f,c);var original=c.Snapshot.Points[1].OriginalXUm;var completed=c.Snapshot.P / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("retry_failed_queue_does_not_force_old_remaining_when_new_point_is_explicitly_measured",async()=> { var(f,c)=await Loaded();await FailSecond(f,c);var original=c.Snapshot.Points[1].OriginalXUm;var completed=c.Snapsh…
+L000013 |         await Check("retry_failed_queue_does_not_force_old_remaining_when_new_point_is_explicitly_measured",async()=> ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000014 |         { ⟦EOL⟧
+// 해설 L15: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await FailSecond(f,c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c) / 지역 변수를 선언합니다: var original=c.Snapshot.Points[1].OriginalXUm; / 지역 변수를 선언합니다: var completed=c.Snapshot.Points[0].WorkingXUm; / 변수의 초기값을 지정합니다: original=c.Snapshot.Points[1].OriginalXUm / 변수의 초기값을 지정합니다: completed=c.Snapshot.Points[0].WorkingXUm
+L000015 |             var(f,c)=await Loaded();await FailSecond(f,c);var original=c.Snapshot.Points[1].OriginalXUm;var completed=c.Snapshot.Points[0].WorkingXUm; ⟦EOL⟧
+// 해설 L16: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])
+L000016 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual(["P1","P2","P3"])&&!c.Snapshot.HasIncomplete&&f.Saves==0&&c.Snapshot.Points[0].WorkingXUm==completed) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2","P3"])
+L000017 |             True(f.Executed.SequenceEqual(["P1","P2","P3"])&&!c.Snapshot.HasIncomplete&&f.Saves==0&&c.Snapshot.Points[0].WorkingXUm==completed); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[1].WorkingJudge=="UNMEASURED"&&c.Snapshot.Points[1].WorkingXUm is null&&c.Snapshot.Points[1].OriginalXUm==original)
+L000018 |             True(c.Snapshot.Points[1].WorkingJudge=="UNMEASURED"&&c.Snapshot.Points[1].WorkingXUm is null&&c.Snapshot.Points[1].OriginalXUm==original); ⟦EOL⟧
+// 해설 L19: 비동기 완료를 기다립니다: await File.ReadAllTextAsync(path) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,"Sessions") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Deserialize<CManualInspectionController.SessionBundle>(await File.ReadAllTextAsync(path)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllTextAsync(path) / 지역 변수를 선언합니다: var
+L000019 |             var path=Directory.GetFiles(Path.Combine(f.StateDirectory,"Sessions"),"*.json").Single();var saved=JsonSerializer.Deserialize<CManualInspectionController.SessionBundle>(await File.ReadAllTextAsync(path))!; ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Deserialize<ST_MANUAL_OPERATION>(saved.Session.Audit.Single(a=>a.Kind=="OP_SUPERSEDED").Message) / 함수·델리게이트 또는 객체 생성자를 호출합니다: saved.Session.Audit.Single(a=>a.Kind=="OP_SUPERSEDED") / 지역 변수를 선언합니다: var old=JsonSerializer.Deserialize<ST_MANUAL_OPERATION>(saved.Session.Audit.Single(a=>a.Kind=="OP_SUPERSEDED").Message)!; / 변수의 초기값을 지정합니다: old=JsonSerializer.Deserialize<ST_MANUAL_OPERATION>(saved.Session.Audit.Single(a=>a.Kind=="OP_SUPERSEDED").Message)!
+L000020 |             var old=JsonSerializer.Deserialize<ST_MANUAL_OPERATION>(saved.Session.Audit.Single(a=>a.Kind=="OP_SUPERSEDED").Message)!; ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(old.RemainingKeys.SequenceEqual(["P2"])&&old.CompletedKeys.SequenceEqual(["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: old.RemainingKeys.SequenceEqual(["P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: old.CompletedKeys.SequenceEqual(["P1"])
+L000021 |             True(old.RemainingKeys.SequenceEqual(["P2"])&&old.CompletedKeys.SequenceEqual(["P1"])); ⟦EOL⟧
+// 해설 L22: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&f.SavedConsumption.All(pair=>pair.Key!="P2")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.SavedConsumption.All(pair=>pair.Key!="P2")
+L000022 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(f.Saves==1&&f.SavedConsumption.All(pair=>pair.Key!="P2")); ⟦EOL⟧
+// 해설 L23: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000023 |         }); ⟦EOL⟧
+// 해설 L24: 비동기 완료를 기다립니다: await Check("retry_remaining_is_still_optional_and_unchanged_until_new_operation_begins",async()=> { var(f,c)=await Loaded();await FailSecond(f,c);var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys= / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("retry_remaining_is_still_optional_and_unchanged_until_new_operation_begins",async()=> { var(f,c)=await Loaded();await FailSecond(f,c);var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,K…
+L000024 |         await Check("retry_remaining_is_still_optional_and_unchanged_until_new_operation_begins",async()=> ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000025 |         { ⟦EOL⟧
+// 해설 L26: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: ExpectedVersion=c.Snapshot.Version / 값을 대상에 대입합니다: Keys=["P3"] / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await FailSecond(f,c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=["P3"]} / 지역 변수를 선언합니다: var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=["P3"]}; / 변수의 초기값을 지정합니다: request=new CManualInspectionUiRequ
+L000026 |             var(f,c)=await Loaded();await FailSecond(f,c);var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=["P3"]}; ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&f.Executed.Count==2&&request.Keys.SequenceEqual(["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.Keys.SequenceEqual(["P3"])
+L000027 |             True(c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&f.Executed.Count==2&&request.Keys.SequenceEqual(["P3"])); ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual(["P1","P2","P2"])&&!c.Snapshot.HasIncomplete&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2","P2"])
+L000028 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining);True(f.Executed.SequenceEqual(["P1","P2","P2"])&&!c.Snapshot.HasIncomplete&&f.Saves==0); ⟦EOL⟧
+// 해설 L29: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000029 |         }); ⟦EOL⟧
+// 해설 L30: 비동기 완료를 기다립니다: await Check("retry_stale_or_all_masked_new_request_does_not_erase_existing_queue",async()=> { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p).ToArray()}; await Do(c,EN_ / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("retry_stale_or_all_masked_new_request_does_not_erase_existing_queue",async()=> { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p).ToArray()}; await Do(c…
+L000030 |         await Check("retry_stale_or_all_masked_new_request_does_not_erase_existing_queue",async()=> ⟦EOL⟧
+// 해설 L31: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000031 |         { ⟦EOL⟧
+// 해설 L32: 값을 대상에 대입합니다: var(f,c)=Fixture() / 값을 대상에 대입합니다: f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p).ToArray()} / 값을 대상에 대입합니다: Points=f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p).ToArray() / 값을 대상에 대입합니다: Masked=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p) / 조건에 따라 결과식을 선택합니다: p.Key=="P3"?p wit
+L000032 |             var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=>p.Key=="P3"?p with{Masked=true}:p).ToArray()}; ⟦EOL⟧
+// 해설 L33: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 비동기 완료를 기다립니다: await FailSecond(f,c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c)
+L000033 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);await FailSecond(f,c); ⟦EOL⟧
+// 해설 L34: 값을 대상에 대입합니다: ExpectedVersion=c.Snapshot.Version-1 / 값을 대상에 대입합니다: Keys=["P1"] / 비동기 완료를 기다립니다: await Throws(()=>c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=["P1"]})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=["P1"]})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=["P1"]}) / 함수·델리게이트
+L000034 |             await Throws(()=>c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=["P1"]})); ⟦EOL⟧
+// 해설 L35: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&f.Executed.Count==2&&f.Saves==0)
+L000035 |             await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]));True(c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&f.Executed.Count==2&&f.Saves==0); ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.Last()=="P2"&&!c.Snapshot.HasIncomplete) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.Last()
+L000036 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining);True(f.Executed.Last()=="P2"&&!c.Snapshot.HasIncomplete); ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000037 |         }); ⟦EOL⟧
+// 해설 L38: 비동기 완료를 기다립니다: await Check("retry_new_current_measure_or_move_can_leave_stopped_queue_without_applying_old_residual",async()=> { foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move}) {var(f,c)=a / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("retry_new_current_measure_or_move_can_leave_stopped_queue_without_applying_old_residual",async()=> { foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move}) {var(f,…
+L000038 |         await Check("retry_new_current_measure_or_move_can_leave_stopped_queue_without_applying_old_residual",async()=> ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 컬렉션 요소를 순회합니다: foreach (var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move})
+L000040 |             foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move}) ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await FailSecond(f,c) / 비동기 완료를 기다립니다: await Do(c,action,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,action,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual(["P1","P2","P3"])&&!c.Snapshot.HasIncomplete&&c.Snapshot.Points[1].WorkingJudge=="UNMEASURED"&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2","P3"])
+L000041 |             {var(f,c)=await Loaded();await FailSecond(f,c);await Do(c,action,["P3"]);True(f.Executed.SequenceEqual(["P1","P2","P3"])&&!c.Snapshot.HasIncomplete&&c.Snapshot.Points[1].WorkingJudge=="UNMEASURED"&&f.Saves==0);} ⟦EOL⟧
+// 해설 L42: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000042 |         }); ⟦EOL⟧
+// 해설 L43: 비동기 완료를 기다립니다: await Check("retry_new_ng_response_stays_ng_and_selected_correction_is_rejected",async()=> { var(f,c)=await Loaded();await FailSecond(f,c);f.NewJudge="NG";await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]); True(c.Snaps / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("retry_new_ng_response_stays_ng_and_selected_correction_is_rejected",async()=> { var(f,c)=await Loaded();await FailSecond(f,c);f.NewJudge="NG";await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]); True(c.S…
+L000043 |         await Check("retry_new_ng_response_stays_ng_and_selected_correction_is_rejected",async()=> ⟦EOL⟧
+// 해설 L44: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000044 |         { ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.NewJudge="NG" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await FailSecond(f,c) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])
+L000045 |             var(f,c)=await Loaded();await FailSecond(f,c);f.NewJudge="NG";await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[2].WorkingJudge=="NG"&&!c.Snapshot.HasIncomplete)
+L000046 |             True(c.Snapshot.Points[2].WorkingJudge=="NG"&&!c.Snapshot.HasIncomplete); ⟦EOL⟧
+// 해설 L47: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&&c.Snapshot.Points[2].WorkingJudge=="NG"&&c.Snapshot.Points[2].BaseXUm==0)
+L000047 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,["P3"]);True(f.Saves==1&&c.Snapshot.Points[2].WorkingJudge=="NG"&&c.Snapshot.Points[2].BaseXUm==0); ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000048 |         }); ⟦EOL⟧
+// 해설 L49: 비동기 완료를 기다립니다: await Check("active_p2p_target_is_published_before_response_and_is_separate_from_last_measured",async()=> { var(f,c)=await Loaded();var observed=new List<(string Key,string? Active,string? Last,string[] Batch,bool Measuring)>(); f / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_p2p_target_is_published_before_response_and_is_separate_from_last_measured",async()=> { var(f,c)=await Loaded();var observed=new List<(string Key,string? Active,string? Last,string[] Batch,bool Measuring)>(…
+L000049 |         await Check("active_p2p_target_is_published_before_response_and_is_separate_from_last_measured",async()=> ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000050 |         { ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<(string Key,string? Active,string? Last,string[] Batch,bool Measuring)>() / 지역 변수를 선언합니다: var observed=new List<(string Key,string? Active,string? Last,string[] Batch,bool Measuring)>(); / 변수의 초기값을 지정합니다: observed=new List<(string Key,string? Active,string? Last,string[] Batch,bool Measuring)>()
+L000051 |             var(f,c)=await Loaded();var observed=new List<(string Key,string? Active,string? Last,string[] Batch,bool Measuring)>(); ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: f.PointHook=key=>observed.Add((key,c.Snapshot.ActiveMeasurementPointKey,c.Snapshot.LastMeasuredPointKey,c.Snapshot.ActiveMeasurementPointKeys.ToArray(),c.Snapshot.IsMeasurementInProgress)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: observed.Add((key,c.Snapshot.ActiveMeasurementPointKey,c.Snapshot.LastMeasuredPointKey,c.Snapshot.ActiveMeasurementPointKeys.ToArray(),c.Snapshot.IsMeasurementInProgress)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.ActiveMeasurementPointKeys.ToArray()
+L000052 |             f.PointHook=key=>observed.Add((key,c.Snapshot.ActiveMeasurementPointKey,c.Snapshot.LastMeasuredPointKey,c.Snapshot.ActiveMeasurementPointKeys.ToArray(),c.Snapshot.IsMeasurementInProgress)); ⟦EOL⟧
+// 해설 L53: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])
+L000053 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(observed.Count==2&&observed.All(o=>o.Measuring&&o.Active==o.Key&&o.Batch.SequenceEqual([o.Key]))&&observed[0].Last is null&&observed[1].Last=="P1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: observed.All(o=>o.Measuring&&o.Active==o.Key&&o.Batch.SequenceEqual([o.Key])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: o.Batch.SequenceEqual([o.Key])
+L000054 |             True(observed.Count==2&&observed.All(o=>o.Measuring&&o.Active==o.Key&&o.Batch.SequenceEqual([o.Key]))&&observed[0].Last is null&&observed[1].Last=="P1"); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count==0)
+L000055 |             True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count==0); ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000056 |         }); ⟦EOL⟧
+// 해설 L57: 비동기 완료를 기다립니다: await Check("active_target_stays_inflight_until_stop_cleanup_and_clears_after_stop_or_error",async()=> { var(f,c)=await Loaded();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await f.Entered.Task.Wait / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_target_stays_inflight_until_stop_cleanup_and_clears_after_stop_or_error",async()=> { var(f,c)=await Loaded();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await f.Entered.Task.…
+L000057 |         await Check("active_target_stays_inflight_until_stop_cleanup_and_clears_after_stop_or_error",async()=> ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000058 |         { ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.Hold=true / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 지역 변수를 선언합니다: var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]); / 변수의 초기값을 지정합니다: run=Do(c,EN_MAN
+L000059 |             var(f,c)=await Loaded();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey=="P1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])
+L000060 |             True(c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey=="P1");await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])); ⟦EOL⟧
+// 해설 L61: 비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey=="P1")
+L000061 |             c.RequestStop();await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3));True(c.IsBusy&&c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey=="P1"); ⟦EOL⟧
+// 해설 L62: 비동기 완료를 기다립니다: await run / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count==0)
+L000062 |             f.Release.TrySetResult();await run;True(!c.IsBusy&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count==0); ⟦EOL⟧
+// 해설 L63: 값을 대상에 대입합니다: f.Hold=false / 값을 대상에 대입합니다: f.FailKey="P3" / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&f.Saves==0)
+L000063 |             f.Hold=false;f.FailKey="P3";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]));True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&f.Saves==0); ⟦EOL⟧
+// 해설 L64: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000064 |         }); ⟦EOL⟧
+// 해설 L65: 비동기 완료를 기다립니다: await Check("active_target_is_never_reported_for_move_only_or_offset_file_write",async()=> { var(f,c)=await Loaded();var bad=false;c.Changed+=(_,_)=>bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is  / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_target_is_never_reported_for_move_only_or_offset_file_write",async()=> { var(f,c)=await Loaded();var bad=false;c.Changed+=(_,_)=>bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey…
+L000065 |         await Check("active_target_is_never_reported_for_move_only_or_offset_file_write",async()=> ⟦EOL⟧
+// 해설 L66: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000066 |         { ⟦EOL⟧
+// 해설 L67: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||c.Snapshot.ActiveMeasurementPointKeys.Count>0 / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||c.Snapshot.ActiveMeasurementPointKeys.Count>0 / 지역 변수를 선언합니다: var bad=false; / 변수의 초기값을 지정합니다: bad=false
+L000067 |             var(f,c)=await Loaded();var bad=false;c.Changed+=(_,_)=>bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||c.Snapshot.ActiveMeasurementPointKeys.Count>0; ⟦EOL⟧
+// 해설 L68: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!bad&&f.Saves==1&&f.Executed.SequenceEqual(["P1"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1"])
+L000068 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,["P1"]);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply);True(!bad&&f.Saves==1&&f.Executed.SequenceEqual(["P1"])); ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000069 |         }); ⟦EOL⟧
+// 해설 L70: 비동기 완료를 기다립니다: await Check("active_flying_batch_contains_only_current_typed_line_and_never_guesses_a_single_point",async()=> { var(f,c)=await Loaded();var batches=new List<string>();var bad=false;f.PointHook=key=>bad|=!c.Snapshot.IsMeasurementIn / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_flying_batch_contains_only_current_typed_line_and_never_guesses_a_single_point",async()=> { var(f,c)=await Loaded();var batches=new List<string>();var bad=false;f.PointHook=key=>bad|=!c.Snapshot.IsMeasureme…
+L000070 |         await Check("active_flying_batch_contains_only_current_typed_line_and_never_guesses_a_single_point",async()=> ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000071 |         { ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.PointHook=key=>bad|=!c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||!c.Snapshot.ActiveMeasurementPointKeys.Contains(key) / 값을 대상에 대입합니다: bad|=!c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||!c.Snapshot.ActiveMeasurementPointKeys.Contains(key) / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Activ
+L000072 |             var(f,c)=await Loaded();var batches=new List<string>();var bad=false;f.PointHook=key=>bad|=!c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||!c.Snapshot.ActiveMeasurementPointKeys.Contains(key); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(",",c.Snapshot.ActiveMeasurementPointKeys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: batches.LastOrDefault() / 함수·델리게이트 또는 객체 생성자를 호출합니다: batches.Add(current) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>{if(c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count>0){var current=string.Join(",",c.Snapshot.ActiveMeasurementPointKeys);if(batches.LastOrDefault()!=current)batches.Add(current);} / 조건에 따라 분기합니다: if (c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Co
+L000073 |             c.Changed+=(_,_)=>{if(c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count>0){var current=string.Join(",",c.Snapshot.ActiveMeasurementPointKeys);if(batches.LastOrDefault()!=current)batches.Add(current);}}; ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})
+L000074 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"}); ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!bad&&batches.SequenceEqual(["P1,P2","P3"])&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: batches.SequenceEqual(["P1,P2","P3"])
+L000075 |             True(!bad&&batches.SequenceEqual(["P1,P2","P3"])&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&f.Saves==0); ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000076 |         }); ⟦EOL⟧
+// 해설 L77: 비동기 완료를 기다립니다: await Check("active_flying_failure_clears_line_then_new_p2p_selection_is_not_blocked",async()=> { var(f,c)=await Loaded();f.FailKey="P3";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{Measur / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_flying_failure_clears_line_then_new_p2p_selection_is_not_blocked",async()=> { var(f,c)=await Loaded();f.FailKey="P3";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{Me…
+L000077 |         await Check("active_flying_failure_clears_line_then_new_p2p_selection_is_not_blocked",async()=> ⟦EOL⟧
+// 해설 L78: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000078 |         { ⟦EOL⟧
+// 해설 L79: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FailKey="P3" / 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r
+L000079 |             var(f,c)=await Loaded();f.FailKey="P3";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P3"],r=>r with{MeasurementMode="FLYING"})); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&c.Snapshot.RemainingCount==1)
+L000080 |             True(c.Snapshot.HasIncomplete&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&c.Snapshot.RemainingCount==1); ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: f.FailKey=null / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.HasIncomplete&&f.Executed.SequenceEqual(["P1","P2","P3","P1"])&&c.Snapshot.Points[2].WorkingJudge=="UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual(["P1","P2","P3","P1"])
+L000081 |             f.FailKey=null;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"]);True(!c.Snapshot.HasIncomplete&&f.Executed.SequenceEqual(["P1","P2","P3","P1"])&&c.Snapshot.Points[2].WorkingJudge=="UNMEASURED"); ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000082 |         }); ⟦EOL⟧
+// 해설 L83: 비동기 완료를 기다립니다: await Check("active_late_flying_callback_cannot_restart_or_clear_another_operations_marker",async()=> { var(f,c)=await Loaded();Action<IReadOnlyList<string>>? old=null;f.FlyingActiveHook=callback=>old=callback; await Do(c,EN_MANUA / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_late_flying_callback_cannot_restart_or_clear_another_operations_marker",async()=> { var(f,c)=await Loaded();Action<IReadOnlyList<string>>? old=null;f.FlyingActiveHook=callback=>old=callback; await Do(c,EN_M…
+L000083 |         await Check("active_late_flying_callback_cannot_restart_or_clear_another_operations_marker",async()=> ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000084 |         { ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FlyingActiveHook=callback=>old=callback / 값을 대상에 대입합니다: old=callback / 비동기 완료를 기다립니다: await Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 지역 변수를 선언합니다: Action<IReadOnlyList<string>>? old=null; / 변수의 초기값을 지정합니다: old=null
+L000085 |             var(f,c)=await Loaded();Action<IReadOnlyList<string>>? old=null;f.FlyingActiveHook=callback=>old=callback; ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: old!(["P1"])
+L000086 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"});old!(["P1"]); ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: f.Hold=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0)
+L000087 |             True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0);f.Hold=true; ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var active=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: active=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000088 |             var active=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: active.TrySetResult() / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>{if(c.Snapshot.ActiveMeasurementPointKey=="P3")active.TrySetResult();} / 조건에 따라 분기합니다: if (c.Snapshot.ActiveMeasurementPointKey=="P3")
+L000089 |             c.Changed+=(_,_)=>{if(c.Snapshot.ActiveMeasurementPointKey=="P3")active.TrySetResult();}; ⟦EOL⟧
+// 해설 L90: 비동기 완료를 기다립니다: await active.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 지역 변수를 선언합니다: var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]); / 변수의 초기값을 지정합니다: run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"])
+L000090 |             var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P3"]);await active.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.ActiveMeasurementPointKey=="P3") / 함수·델리게이트 또는 객체 생성자를 호출합니다: old([]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.ActiveMeasurementPointKey=="P3"&&c.Snapshot.IsMeasurementInProgress)
+L000091 |             True(c.Snapshot.ActiveMeasurementPointKey=="P3");old([]);True(c.Snapshot.ActiveMeasurementPointKey=="P3"&&c.Snapshot.IsMeasurementInProgress); ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 비동기 완료를 기다립니다: await run / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0)
+L000092 |             c.RequestStop();await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3));f.Release.TrySetResult();await run;True(!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0); ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000093 |         }); ⟦EOL⟧
+// 해설 L94: 비동기 완료를 기다립니다: await Check("active_invalid_flying_target_is_rejected_before_backend_measurement",async()=> { var(f,c)=await Loaded();f.FlyingActiveHook=callback=>callback(["OUTSIDE-OPERATION"]);await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTIO / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_invalid_flying_target_is_rejected_before_backend_measurement",async()=> { var(f,c)=await Loaded();f.FlyingActiveHook=callback=>callback(["OUTSIDE-OPERATION"]);await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_A…
+L000094 |         await Check("active_invalid_flying_target_is_rejected_before_backend_measurement",async()=> ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000095 |         { ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.FlyingActiveHook=callback=>callback(["OUTSIDE-OPERATION"]) / 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: callback(["OUTSIDE-OPERATION"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYI
+L000096 |             var(f,c)=await Loaded();f.FlyingActiveHook=callback=>callback(["OUTSIDE-OPERATION"]);await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1"],r=>r with{MeasurementMode="FLYING"})); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.Count==0&&f.Saves==0&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0)
+L000097 |             True(f.Executed.Count==0&&f.Saves==0&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0); ⟦EOL⟧
+// 해설 L98: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000098 |         }); ⟦EOL⟧
+// 해설 L99: 비동기 완료를 기다립니다: await Check("active_replay_backend_flying_remains_compatible_without_device_calls",async()=> { var(f,c)=await Loaded();f.Simulation=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=>r with{Scenario="good"}); var / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("active_replay_backend_flying_remains_compatible_without_device_calls",async()=> { var(f,c)=await Loaded();f.Simulation=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=>r with{Scenario="good"});…
+L000099 |         await Check("active_replay_backend_flying_remains_compatible_without_device_calls",async()=> ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000100 |         { ⟦EOL⟧
+// 해설 L101: 값을 대상에 대입합니다: var(f,c)=await Loaded() / 값을 대상에 대입합니다: f.Simulation=true / 값을 대상에 대입합니다: Scenario="good" / 비동기 완료를 기다립니다: await Loaded() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=>r with{Scenario="good"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=>r with{Scenario="good"})
+L000101 |             var(f,c)=await Loaded();f.Simulation=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=>r with{Scenario="good"}); ⟦EOL⟧
+// 해설 L102: 값을 대상에 대입합니다: seen|=c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count>0 / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.First(p=>!p.IsMasked) / 복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=>seen|=c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count>0 / 지역 변수를 선언합니다: var key=c.Snapshot.Points.First(p=>!p.IsMasked).Key; / 지역 변수를 선언합니다: var seen=false; / 변수의 초기값을 지정합니다: key=c.Snapshot.Points.Fi
+L000102 |             var key=c.Snapshot.Points.First(p=>!p.IsMasked).Key;var seen=false;c.Changed+=(_,_)=>seen|=c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKey is null&&c.Snapshot.ActiveMeasurementPointKeys.Count>0; ⟦EOL⟧
+// 해설 L103: 값을 대상에 대입합니다: MeasurementMode="FLYING" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[key],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[key],r=>r with{MeasurementMode="FLYING"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(seen&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&f.Executed.Count==0&&f.Saves==0)
+L000103 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[key],r=>r with{MeasurementMode="FLYING"});True(seen&&!c.Snapshot.IsMeasurementInProgress&&c.Snapshot.ActiveMeasurementPointKeys.Count==0&&f.Executed.Count==0&&f.Saves==0); ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000104 |         }); ⟦EOL⟧
+// 해설 L105: 비동기 완료를 기다립니다: await Check("actual_replay_flying_across_rows_publishes_only_the_current_synthetic_point",async()=> { var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))); var source=await replay.L / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("actual_replay_flying_across_rows_publishes_only_the_current_synthetic_point",async()=> { var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))); var source=await repl…
+L000105 |         await Check("actual_replay_flying_across_rows_publishes_only_the_current_synthetic_point",async()=> ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000106 |         { ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Root,Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))); / 변수의 초기값을 지정합니다: replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N")))
+L000107 |             var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))); ⟦EOL⟧
+// 해설 L108: 비동기 완료를 기다립니다: await replay.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: replay.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(2).Select(g=>g.First().Key).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(2).Select(g=>g.First().Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row) / 함수·델리게이트 또는 객체 생성자
+L000108 |             var source=await replay.LoadAsync(null,default);var keys=source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(2).Select(g=>g.First().Key).ToArray(); ⟦EOL⟧
+// 해설 L109: 값을 대상에 대입합니다: Keys=keys / 값을 대상에 대입합니다: Speed=16 / 값을 대상에 대입합니다: Fault="NONE" / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(keys.Length==2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: replay.Configure(new(){Keys=keys,Speed=16,Fault="NONE"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){Keys=keys,Speed=16,Fault="NONE"}
+L000109 |             True(keys.Length==2);replay.Configure(new(){Keys=keys,Speed=16,Fault="NONE"}); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string[]>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var active=new List<string[]>(); / 지역 변수를 선언합니다: var measured=new List<string>(); / 변수의 초기값을 지정합니다: active=new List<string[]>() / 변수의 초기값을 지정합니다: measured=new List<string>()
+L000110 |             var active=new List<string[]>();var measured=new List<string>(); ⟦EOL⟧
+// 해설 L111: 비동기 완료를 기다립니다: await replay.ExecuteFlyingAsync(source,keys,value=> {True(active.Last().SequenceEqual([value.Key]));measured.Add(value.Key);},_=>{},current=>active.Add(current.ToArray()),default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: replay.ExecuteFlyingAsync(source,keys,value=> {True(active.Last().SequenceEqual([value.Key]));measured.Add(value.Key);},_=>{},current=>active.Add(current.ToArray()),default)
+L000111 |             await replay.ExecuteFlyingAsync(source,keys,value=> ⟦EOL⟧
+// 해설 L112: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(active.Last().SequenceEqual([value.Key])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Last().SequenceEqual([value.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Last() / 함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Add(value.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Add(current.ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ToArray()
+L000112 |                 {True(active.Last().SequenceEqual([value.Key]));measured.Add(value.Key);},_=>{},current=>active.Add(current.ToArray()),default); ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(measured.SequenceEqual(keys)&&active.Count==3&&active[0].SequenceEqual([keys[0]])&&active[1].SequenceEqual([keys[1]])&&active[2].Length==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: measured.SequenceEqual(keys) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active[0].SequenceEqual([keys[0]]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active[1].SequenceEqual([keys[1]])
+L000113 |             True(measured.SequenceEqual(keys)&&active.Count==3&&active[0].SequenceEqual([keys[0]])&&active[1].SequenceEqual([keys[1]])&&active[2].Length==0); ⟦EOL⟧
+// 해설 L114: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000114 |         }); ⟦EOL⟧
+// 해설 L115: 비동기 완료를 기다립니다: await Check("actual_replay_flying_failure_and_cancellation_always_clear_the_current_target",async()=> { foreach(var cancel in new[]{false,true}) { var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("actual_replay_flying_failure_and_cancellation_always_clear_the_current_target",async()=> { foreach(var cancel in new[]{false,true}) { var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.New…
+L000115 |         await Check("actual_replay_flying_failure_and_cancellation_always_clear_the_current_target",async()=> ⟦EOL⟧
+// 해설 L116: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000116 |         { ⟦EOL⟧
+// 해설 L117: 컬렉션 요소를 순회합니다: foreach (var cancel in new[]{false,true})
+L000117 |             foreach(var cancel in new[]{false,true}) ⟦EOL⟧
+// 해설 L118: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000118 |             { ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Root,Guid.NewGuid().ToString("N")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString("N") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid() / 지역 변수를 선언합니다: var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))); / 변수의 초기값을 지정합니다: replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N")))
+L000119 |                 var replay=new CManualInspectionReplayBackend("good",Path.Combine(Root,Guid.NewGuid().ToString("N"))); ⟦EOL⟧
+// 해설 L120: 비동기 완료를 기다립니다: await replay.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: replay.LoadAsync(null,default) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(3).Select(g=>g.First().Key).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(3).Select(g=>g.First().Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row) / 함수·델리게이트 또는 객체 생성자
+L000120 |                 var source=await replay.LoadAsync(null,default);var keys=source.Points.Where(p=>!p.Masked).GroupBy(p=>p.Row).Take(3).Select(g=>g.First().Key).ToArray(); ⟦EOL⟧
+// 해설 L121: 값을 대상에 대입합니다: Keys=keys / 값을 대상에 대입합니다: Speed=16 / 값을 대상에 대입합니다: Fault=cancel?"NONE":"VISION_TIMEOUT" / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(keys.Length==3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: replay.Configure(new(){Keys=keys,Speed=16,Fault=cancel?"NONE":"VISION_TIMEOUT"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){Keys=keys,Speed=16,Fault=cancel?"NONE":"VISION_TIMEOUT"} / 조건에 따라 결과식을 선택합니다: cancel?"NONE":"VISION_TIMEOUT"
+L000121 |                 True(keys.Length==3);replay.Configure(new(){Keys=keys,Speed=16,Fault=cancel?"NONE":"VISION_TIMEOUT"}); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string[]>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<string>() / 지역 변수를 선언합니다: var active=new List<string[]>(); / 지역 변수를 선언합니다: var measured=new List<string>(); / 정리할 자원을 선언합니다: using var cancellation=new CancellationTokenSource(); / 변수의 초기값을 지정합니다: cancellation=new CancellationTokenSource() / 변수의 초기값을 지정합니다: active=new List<string[]>() / 변수의 초기값을 지정합니다: measured=new List<string>()
+L000122 |                 using var cancellation=new CancellationTokenSource();var active=new List<string[]>();var measured=new List<string>(); ⟦EOL⟧
+// 해설 L123: 비동기 완료를 기다립니다: await Throws(()=>replay.ExecuteFlyingAsync(source,keys,value=>measured.Add(value.Key),_=>{},current=> {active.Add(current.ToArray());if(cancel&&current.Count>0)cancellation.Cancel();},cancellation.Token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>replay.ExecuteFlyingAsync(source,keys,value=>measured.Add(value.Key),_=>{},current=> {active.Add(current.ToArray());if(cancel&&current.Count>0)cancellation.Cancel();},cancellation.Token)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: replay.ExecuteFlyingAsync(source,keys,value=>measured.Add(value
+L000123 |                 await Throws(()=>replay.ExecuteFlyingAsync(source,keys,value=>measured.Add(value.Key),_=>{},current=> ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Add(current.ToArray()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: current.ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Cancel() / 조건에 따라 분기합니다: if (cancel&&current.Count>0)
+L000124 |                     {active.Add(current.ToArray());if(cancel&&current.Count>0)cancellation.Cancel();},cancellation.Token)); ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(active.Count>=2&&active[^1].Length==0&&active.All(batch=>batch.Length<=1)&&measured.Count==(cancel?0:1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.All(batch=>batch.Length<=1) / 조건에 따라 결과식을 선택합니다: cancel?0:1
+L000125 |                 True(active.Count>=2&&active[^1].Length==0&&active.All(batch=>batch.Length<=1)&&measured.Count==(cancel?0:1)); ⟦EOL⟧
+// 해설 L126: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(active.Where(batch=>batch.Length>0).SelectMany(batch=>batch).All(key=>key!=keys[2])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Where(batch=>batch.Length>0).SelectMany(batch=>batch).All(key=>key!=keys[2]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Where(batch=>batch.Length>0).SelectMany(batch=>batch) / 함수·델리게이트 또는 객체 생성자를 호출합니다: active.Where(batch=>batch.Length>0)
+L000126 |                 True(active.Where(batch=>batch.Length>0).SelectMany(batch=>batch).All(key=>key!=keys[2])); ⟦EOL⟧
+// 해설 L127: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000127 |             } ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()
+L000128 |         }); ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 RunRetryVisibilityChecks.
+L000129 |     } ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다.
+L000130 | } ⟦EOL⟧

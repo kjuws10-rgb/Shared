@@ -3,7 +3,11 @@
   "passed": true,
   "checks": [
     {
-      "name": "stage-glass-offline.png_rendered",
+      "name": "manual-inspection-offline.png_rendered",
+      "passed": true
+    },
+    {
+      "name": "review-offset-offline.png_rendered",
       "passed": true
     },
     {
@@ -21,17 +25,22 @@
   ],
   "images": [
     {
-      "name": "stage-glass-offline.png",
-      "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\architecture\\diagrams\\10-stage-glass.svg",
-      "sourceSha256": "c65db53c9d5a6549e75bdbf146d8d4d40e1601b36900bf43aa29410f91ee7693"
+      "name": "manual-inspection-offline.png",
+      "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\architecture\\diagrams\\11-manual-inspection.svg",
+      "sourceSha256": "36893241ec07041e960db9d88f50d55acee78ea2cea4242964af43b5100fe55f"
+    },
+    {
+      "name": "review-offset-offline.png",
+      "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\review\\diagrams\\review-08.svg",
+      "sourceSha256": "dfe12b864c9ef6264ad3553e8f2382d8fa0c3dec13a5b71f091c06d08bd9e4d2"
     },
     {
       "name": "integrated-flow-offline.png",
       "sourceFile": "<private-run>\\report\\diagrams\\integrated.svg",
-      "sourceSha256": "fe0bcdfd3580172e2e84098bee4652866596ae4dcfca674566f06524cc84d4cd"
+      "sourceSha256": "5cd881bbb4712adc022db1689628b4f5e6a53fbaab3bf5fb2be41c4d79e20ce6"
     }
   ],
   "externalRequests": [],
   "javascriptErrors": [],
-  "scope": "Two actual frozen SVGs rendered through temporary offline HTML in headless Chromium. Equipment application/scripts/SDK not executed."
+  "scope": "Three actual frozen SVGs rendered through temporary offline HTML in headless Chromium. Equipment application/scripts/SDK not executed."
 }

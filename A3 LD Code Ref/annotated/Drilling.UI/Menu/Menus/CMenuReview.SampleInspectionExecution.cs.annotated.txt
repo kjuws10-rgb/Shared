@@ -1,0 +1,515 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionExecution.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000001 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Managers;
+L000003 | using Drilling.Common.Managers; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000004 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Popup;
+L000005 | using Drilling.UI.Popup; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+// 해설 L7: 네임스페이스 또는 자원 사용 선언입니다: using System.Collections.Concurrent;
+L000007 | using System.Collections.Concurrent; ⟦EOL⟧
+// 해설 L8: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Threading;
+L000008 | using System.Windows.Threading; ⟦EOL⟧
+L000009 |  ⟦EOL⟧
+// 해설 L10: 타입의 구조/상속 선언입니다: public sealed partial class CMenuReview
+L000010 | public sealed partial class CMenuReview ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · System.Threading.CancellationTokenSource? Drilling.UI.Menu.Menus.CMenuReview._sampleReviewCancellation
+L000012 |     private CancellationTokenSource? _sampleReviewCancellation; ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview._sampleReviewSubmitted
+L000013 |     private bool _sampleReviewSubmitted; ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview._sampleReviewFinishing
+L000014 |     private bool _sampleReviewFinishing; ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.UI.Menu.Menus.CMenuReview._sampleReviewPreviousPlan
+L000015 |     private ST_REVIEW_PLAN? _sampleReviewPreviousPlan; ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.Func<string?> Drilling.UI.Menu.Menus.CMenuReview.SampleReviewBlockReason
+L000017 |     internal Func<string?> SampleReviewBlockReason { get; set; } = () => "MANUAL/PM 운전 조건이 연결되지 않았습니다."; ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewActive
+L000018 |     public bool IsSampleReviewActive => _sampleReviewCancellation is not null; ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.CanStopSampleReview
+L000019 |     public bool CanStopSampleReview => ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.CanStopSampleReview
+L000020 |         _sampleReviewCancellation is { IsCancellationRequested: false } && !_sampleReviewFinishing; ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResults
+L000021 |     public CSampleReviewResultFrame? SampleReviewResults { get; private set; } ⟦EOL⟧
+// 해설 L22: 선언·서명/매개변수·접근 조건입니다 · System.EventHandler? Drilling.UI.Menu.Menus.CMenuReview.SampleReviewResultsChanged
+L000022 |     public event EventHandler? SampleReviewResultsChanged; ⟦EOL⟧
+L000023 |  ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)
+L000024 |     public async Task<string?> StartSampleReviewAsync(CSampleInspectionPreviewRequest request, string recipeId, string runId) ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000025 |     { ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview() / 조건에 따라 분기합니다: if (!CanStartSampleReview()) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000026 |         if (!CanStartSampleReview()) return null; ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 조건에 따라 분기합니다: if (!recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) || !recipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase))
+L000027 |         if (!recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase)
+L000028 |             || !recipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe의 도면을 불러온 후 다시 시도해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe의 도면을 불러온 후 다시 시도해 주세요.");
+L000029 |             throw new InvalidOperationException("현재 Recipe의 도면을 불러온 후 다시 시도해 주세요."); ⟦EOL⟧
+L000030 |  ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request) / 지역 변수를 선언합니다: var preview = BuildSampleInspectionPreview(request); / 변수의 초기값을 지정합니다: preview = BuildSampleInspectionPreview(request)
+L000031 |         var preview = BuildSampleInspectionPreview(request); ⟦EOL⟧
+// 해설 L32: 조건에 따라 분기합니다: if (preview.Targets.Count == 0)
+L000032 |         if (preview.Targets.Count == 0) ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요.");
+L000033 |             throw new InvalidOperationException("검사 대상 Shot이 없습니다. 검사 조건 또는 Shot 선택을 확인해 주세요."); ⟦EOL⟧
+L000034 |  ⟦EOL⟧
+// 해설 L35: 지역 변수를 선언합니다: var detail = $"Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}"; / 변수의 초기값을 지정합니다: detail = $"Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}"
+L000035 |         var detail = $"Recipe: {recipeId}\n{preview.Summary}\n{request.InspectionMethod} / Beam {request.BeamNo}"; ⟦EOL⟧
+// 해설 L36: 지역 변수를 선언합니다: var shift = (X: 0.0, Y: 0.0); / 변수의 초기값을 지정합니다: shift = (X: 0.0, Y: 0.0)
+L000036 |         var shift = (X: 0.0, Y: 0.0); ⟦EOL⟧
+// 해설 L37: 조건에 따라 분기합니다: if (_stationManager.LastCompletedManualMof is { } completion)
+L000037 |         if (_stationManager.LastCompletedManualMof is { } completion) ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000038 |         { ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShiftOffsetDialog.Show(completion, detail) / 지역 변수를 선언합니다: var choice = CReviewShiftOffsetDialog.Show(completion, detail); / 변수의 초기값을 지정합니다: choice = CReviewShiftOffsetDialog.Show(completion, detail)
+L000039 |             var choice = CReviewShiftOffsetDialog.Show(completion, detail); ⟦EOL⟧
+// 해설 L40: 조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000040 |             if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Cancel) return null; ⟦EOL⟧
+// 해설 L41: 조건에 따라 분기합니다: if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply)
+L000041 |             if (choice == EN_REVIEW_SHIFT_OFFSET_CHOICE.Apply) ⟦EOL⟧
+// 해설 L42: 값을 대상에 대입합니다: shift = (completion.ShiftOffsetX, completion.ShiftOffsetY)
+L000042 |                 shift = (completion.ShiftOffsetX, completion.ShiftOffsetY); ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000043 |         } ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: CRecipeConfirmDialog.ShowConfirmation( "SAMPLE 검사 시작", $"{detail}\n\n성공 완료한 Manual MOF 이력이 없습니다.\nShift Offset 0.000 / 0.000 mm로 검사를 시작하시겠습니까?", "시작") / 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (!CRecipeConfirmDialog.ShowConfirmation( "SAMPLE 검사 시작", $"{detail}\n\n성공 완료한 Manual MOF 이력이 없습니다.\nShift Offset 0.000 / 0.000 mm로 검사를 시작하시겠습니까?", "시작"))
+L000044 |         else if (!CRecipeConfirmDialog.ShowConfirmation( ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)
+L000045 |                      "SAMPLE 검사 시작", ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)
+L000046 |                      $"{detail}\n\n성공 완료한 Manual MOF 이력이 없습니다.\nShift Offset 0.000 / 0.000 mm로 검사를 시작하시겠습니까?", ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)
+L000047 |                      "시작")) ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000049 |             return null; ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000050 |         } ⟦EOL⟧
+L000051 |  ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: CanStartSampleReview() / 조건에 따라 분기합니다: if (!CanStartSampleReview()) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000052 |         if (!CanStartSampleReview()) return null; ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 정리할 자원을 선언합니다: using var cancellation = new CancellationTokenSource(); / 변수의 초기값을 지정합니다: cancellation = new CancellationTokenSource()
+L000053 |         using var cancellation = new CancellationTokenSource(); ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: _sampleReviewCancellation = cancellation
+L000054 |         _sampleReviewCancellation = cancellation; ⟦EOL⟧
+// 해설 L55: 지역 변수를 선언합니다: var token = cancellation.Token; / 변수의 초기값을 지정합니다: token = cancellation.Token
+L000055 |         var token = cancellation.Token; ⟦EOL⟧
+// 해설 L56: 예외 처리 범위입니다: try
+L000056 |         try ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000057 |         { ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000058 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter("SAMPLE 검사 준비 중...")
+L000059 |             _statusReporter("SAMPLE 검사 준비 중..."); ⟦EOL⟧
+// 해설 L60: 비동기 완료를 기다립니다: await Dispatcher.Yield(DispatcherPriority.Background) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Dispatcher.Yield(DispatcherPriority.Background)
+L000060 |             await Dispatcher.Yield(DispatcherPriority.Background); ⟦EOL⟧
+// 해설 L61: 비동기 완료를 기다립니다: await _recipeManager.LoadRecipes(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _recipeManager.LoadRecipes(token) / 지역 변수를 선언합니다: var recipes = await _recipeManager.LoadRecipes(token); / 변수의 초기값을 지정합니다: recipes = await _recipeManager.LoadRecipes(token)
+L000061 |             var recipes = await _recipeManager.LoadRecipes(token); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipes.FirstOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase) / 지역 변수를 선언합니다: var recipe = recipes.FirstOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다."); / 변수의 초기값을 지정합니다: recipe = recipes.FirstOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ?? throw new InvalidOpe
+L000062 |             var recipe = recipes.FirstOrDefault(item => item.Id.Equals(recipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe를 찾을 수 없습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다.")
+L000063 |                 ?? throw new InvalidOperationException("현재 Recipe를 찾을 수 없습니다."); ⟦EOL⟧
+// 해설 L64: 비동기 완료를 기다립니다: await Task.Run(() => { token.ThrowIfCancellationRequested(); var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); }, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => { token.ThrowIfCancellationRequested(); var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); }, token) / 지역 변수를 선언합니다: var plan = await Task.Run(() => {
+L000064 |             var plan = await Task.Run(() => ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000065 |             { ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000066 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y) / 지역 변수를 선언합니다: var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); / 변수의 초기값을 지정합니다: allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y)
+L000067 |                 var allPlan = _reviewManager.CreateAllPlan(recipe, request.BeamNo, shift.X, shift.Y); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSampleReviewRunPlan(request, allPlan, preview.Targets) / 호출자에게 값 또는 제어를 반환합니다: return CreateSampleReviewRunPlan(request, allPlan, preview.Targets);
+L000068 |                 return CreateSampleReviewRunPlan(request, allPlan, preview.Targets); ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuReview.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)
+L000069 |             }, token); ⟦EOL⟧
+L000070 |  ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000071 |             token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 조건에 따라 분기합니다: if (!recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase))
+L000072 |             if (!recipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Recipe가 변경되었습니다. 검사 대상을 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Recipe가 변경되었습니다. 검사 대상을 다시 확인해 주세요.");
+L000073 |                 throw new InvalidOperationException("Recipe가 변경되었습니다. 검사 대상을 다시 확인해 주세요."); ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckOperationAlarm("SAMPLE REVIEW START") / 조건에 따라 분기합니다: if (!CheckOperationAlarm("SAMPLE REVIEW START")) / 호출자에게 값 또는 제어를 반환합니다: return null;
+L000074 |             if (!CheckOperationAlarm("SAMPLE REVIEW START")) return null; ⟦EOL⟧
+L000075 |  ⟦EOL⟧
+// 해설 L76: 비동기 완료를 기다립니다: await ResolveReviewProduct(plan, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ResolveReviewProduct(plan, token) / 지역 변수를 선언합니다: var product = await ResolveReviewProduct(plan, token); / 변수의 초기값을 지정합니다: product = await ResolveReviewProduct(plan, token)
+L000076 |             var product = await ResolveReviewProduct(plan, token); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L000077 |             token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(product.ProductId) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(product.ProductId))
+L000078 |             if (string.IsNullOrWhiteSpace(product.ProductId)) ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Review 가능한 Glass가 없습니다. 현재 Glass와 Recipe를 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Review 가능한 Glass가 없습니다. 현재 Glass와 Recipe를 확인해 주세요.");
+L000079 |                 throw new InvalidOperationException("Review 가능한 Glass가 없습니다. 현재 Glass와 Recipe를 확인해 주세요."); ⟦EOL⟧
+L000080 |  ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE {request.Mode} 검사 시작 · {plan.ReviewPoints.Count:N0} Shot")
+L000081 |             _statusReporter($"SAMPLE {request.Mode} 검사 시작 · {plan.ReviewPoints.Count:N0} Shot"); ⟦EOL⟧
+// 해설 L82: 비동기 완료를 기다립니다: await RunSampleReview(plan, product.ProductId, recipe, runId, request, token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RunSampleReview(plan, product.ProductId, recipe, runId, request, token) / 지역 변수를 선언합니다: var result = await RunSampleReview(plan, product.ProductId, recipe, runId, request, token); / 변수의 초기값을 지정합니다: result = await RunSampleReview(plan, product.ProductId, recipe, runId, request, token)
+L000082 |             var result = await RunSampleReview(plan, product.ProductId, recipe, runId, request, token); ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: _sampleReviewFinishing = true
+L000083 |             _sampleReviewFinishing = true; ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000084 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L85: 조건에 따라 분기합니다: if (result.State == EN_REVIEW_SEQUENCE_STATE.Failed)
+L000085 |             if (result.State == EN_REVIEW_SEQUENCE_STATE.Failed) ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000086 |             { ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReportAndShowReviewFailure(result.Message)
+L000087 |                 ReportAndShowReviewFailure(result.Message); ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000088 |             } ⟦EOL⟧
+// 해설 L89: 앞 조건이 거짓인 경로입니다: else / 조건에 따라 분기합니다: if (result.State == EN_REVIEW_SEQUENCE_STATE.Completed)
+L000089 |             else if (result.State == EN_REVIEW_SEQUENCE_STATE.Completed) ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000090 |             { ⟦EOL⟧
+// 해설 L91: 지역 변수를 선언합니다: var message = $"SAMPLE 검사 완료 · {result.CompletedCount:N0}/{result.TotalCount:N0} Shot · NG {result.NgCount:N0}"; / 변수의 초기값을 지정합니다: message = $"SAMPLE 검사 완료 · {result.CompletedCount:N0}/{result.TotalCount:N0} Shot · NG {result.NgCount:N0}"
+L000091 |                 var message = $"SAMPLE 검사 완료 · {result.CompletedCount:N0}/{result.TotalCount:N0} Shot · NG {result.NgCount:N0}"; ⟦EOL⟧
+// 해설 L92: 지역 변수를 선언합니다: var savedPath = _reviewManager.LastSavedResultPath; / 변수의 초기값을 지정합니다: savedPath = _reviewManager.LastSavedResultPath
+L000092 |                 var savedPath = _reviewManager.LastSavedResultPath; ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter(string.IsNullOrWhiteSpace(savedPath) ? message : $"{message} · {savedPath}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(savedPath) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(savedPath) ? message : $"{message} · {savedPath}"
+L000093 |                 _statusReporter(string.IsNullOrWhiteSpace(savedPath) ? message : $"{message} · {savedPath}"); ⟦EOL⟧
+// 해설 L94: 조건에 따라 분기합니다: if (RefreshInspectionResultsAsync is { } refresh)
+L000094 |                 if (RefreshInspectionResultsAsync is { } refresh) ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000095 |                 { ⟦EOL⟧
+// 해설 L96: 비동기 완료를 기다립니다: await refresh() / 함수·델리게이트 또는 객체 생성자를 호출합니다: refresh() / 예외 처리 범위입니다: try
+L000096 |                     try { await refresh(); } ⟦EOL⟧
+// 해설 L97: 지정 예외를 처리합니다: catch (Exception ex)
+L000097 |                     catch (Exception ex) ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000098 |                     { ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"{message} · 결과는 저장됐지만 화면 갱신에 실패했습니다. {ex.Message}")
+L000099 |                         _statusReporter($"{message} · 결과는 저장됐지만 화면 갱신에 실패했습니다. {ex.Message}"); ⟦EOL⟧
+// 해설 L100: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000100 |                     } ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000101 |                 } ⟦EOL⟧
+// 해설 L102: 호출자에게 값 또는 제어를 반환합니다: return savedPath;
+L000102 |                 return savedPath; ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000103 |             } ⟦EOL⟧
+// 해설 L104: 앞 조건이 거짓인 경로입니다: else
+L000104 |             else ⟦EOL⟧
+// 해설 L105: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000105 |             { ⟦EOL⟧
+// 해설 L106: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE · {result.Message} ({result.CompletedCount:N0}/{result.TotalCount:N0} Shot)")
+L000106 |                 _statusReporter($"SAMPLE · {result.Message} ({result.CompletedCount:N0}/{result.TotalCount:N0} Shot)"); ⟦EOL⟧
+// 해설 L107: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000107 |             } ⟦EOL⟧
+// 해설 L108: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000108 |         } ⟦EOL⟧
+// 해설 L109: 지정 예외를 처리합니다: catch (OperationCanceledException) when (token.IsCancellationRequested)
+L000109 |         catch (OperationCanceledException) when (token.IsCancellationRequested) ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000110 |         { ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter("SAMPLE 검사를 중지했습니다.")
+L000111 |             _statusReporter("SAMPLE 검사를 중지했습니다."); ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000112 |         } ⟦EOL⟧
+// 해설 L113: 종료 정리 구간입니다: finally
+L000113 |         finally ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000114 |         { ⟦EOL⟧
+// 해설 L115: 값을 대상에 대입합니다: _sampleReviewSubmitted = false
+L000115 |             _sampleReviewSubmitted = false; ⟦EOL⟧
+// 해설 L116: 값을 대상에 대입합니다: _sampleReviewFinishing = false
+L000116 |             _sampleReviewFinishing = false; ⟦EOL⟧
+// 해설 L117: 값을 대상에 대입합니다: _sampleReviewPreviousPlan = null
+L000117 |             _sampleReviewPreviousPlan = null; ⟦EOL⟧
+// 해설 L118: 값을 대상에 대입합니다: _sampleReviewCancellation = null
+L000118 |             _sampleReviewCancellation = null; ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000119 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L120: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000120 |         } ⟦EOL⟧
+// 해설 L121: 호출자에게 값 또는 제어를 반환합니다: return null;
+L000121 |         return null; ⟦EOL⟧
+// 해설 L122: 구문 블록 경계입니다 · 소속 StartSampleReviewAsync.
+L000122 |     } ⟦EOL⟧
+L000123 |  ⟦EOL⟧
+// 해설 L124: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuReview.StopSampleReview()
+L000124 |     public void StopSampleReview() ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 StopSampleReview.
+L000125 |     { ⟦EOL⟧
+// 해설 L126: 조건에 따라 분기합니다: if (!CanStopSampleReview || _sampleReviewCancellation is not { } cancellation) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000126 |         if (!CanStopSampleReview || _sampleReviewCancellation is not { } cancellation) return; ⟦EOL⟧
+L000127 |  ⟦EOL⟧
+// 해설 L128: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000128 |         // 시퀀스 동작이 이미 끝났다면 완료 결과 저장은 중단하지 않는다. ⟦EOL⟧
+// 해설 L129: 지역 변수를 선언합니다: var state = _reviewManager.SequenceState; / 변수의 초기값을 지정합니다: state = _reviewManager.SequenceState
+L000129 |         var state = _reviewManager.SequenceState; ⟦EOL⟧
+// 해설 L130: 조건에 따라 분기합니다: if (_sampleReviewSubmitted && state == EN_REVIEW_SEQUENCE_STATE.Completed && !ReferenceEquals(_sampleReviewPreviousPlan, _reviewManager.CurrentPlan))
+L000130 |         if (_sampleReviewSubmitted && state == EN_REVIEW_SEQUENCE_STATE.Completed ⟦EOL⟧
+// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(_sampleReviewPreviousPlan, _reviewManager.CurrentPlan)
+L000131 |             && !ReferenceEquals(_sampleReviewPreviousPlan, _reviewManager.CurrentPlan)) ⟦EOL⟧
+// 해설 L132: 호출자에게 값 또는 제어를 반환합니다: return;
+L000132 |             return; ⟦EOL⟧
+L000133 |  ⟦EOL⟧
+// 해설 L134: 예외 처리 범위입니다: try
+L000134 |         try ⟦EOL⟧
+// 해설 L135: 구문 블록 경계입니다 · 소속 StopSampleReview.
+L000135 |         { ⟦EOL⟧
+// 해설 L136: 조건에 따라 분기합니다: if (_sampleReviewSubmitted && state is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping)
+L000136 |             if (_sampleReviewSubmitted && state is EN_REVIEW_SEQUENCE_STATE.Running or EN_REVIEW_SEQUENCE_STATE.Stopping) ⟦EOL⟧
+// 해설 L137: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.Stop()
+L000137 |                 _reviewManager.Stop(); ⟦EOL⟧
+// 해설 L138: 구문 블록 경계입니다 · 소속 StopSampleReview.
+L000138 |         } ⟦EOL⟧
+// 해설 L139: 종료 정리 구간입니다: finally
+L000139 |         finally ⟦EOL⟧
+// 해설 L140: 구문 블록 경계입니다 · 소속 StopSampleReview.
+L000140 |         { ⟦EOL⟧
+// 해설 L141: 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Cancel()
+L000141 |             cancellation.Cancel(); ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifySampleReviewStateChanged()
+L000142 |             NotifySampleReviewStateChanged(); ⟦EOL⟧
+// 해설 L143: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter("SAMPLE 검사 정지 요청")
+L000143 |             _statusReporter("SAMPLE 검사 정지 요청"); ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 StopSampleReview.
+L000144 |         } ⟦EOL⟧
+// 해설 L145: 구문 블록 경계입니다 · 소속 StopSampleReview.
+L000145 |     } ⟦EOL⟧
+L000146 |  ⟦EOL⟧
+// 해설 L147: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.CanStartSampleReview()
+L000147 |     private bool CanStartSampleReview() ⟦EOL⟧
+// 해설 L148: 구문 블록 경계입니다 · 소속 CanStartSampleReview.
+L000148 |     { ⟦EOL⟧
+// 해설 L149: 조건에 따라 분기합니다: if (IsInspectionNavigationLocked)
+L000149 |         if (IsInspectionNavigationLocked) ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다.");
+L000150 |             throw new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다."); ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleReviewBlockReason() / 조건에 따라 분기합니다: if (SampleReviewBlockReason() is { } reason)
+L000151 |         if (SampleReviewBlockReason() is { } reason) ⟦EOL⟧
+// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(reason) / 예외를 발생/전달합니다: throw new InvalidOperationException(reason);
+L000152 |             throw new InvalidOperationException(reason); ⟦EOL⟧
+// 해설 L153: 함수·델리게이트 또는 객체 생성자를 호출합니다: CheckOperationAlarm("SAMPLE REVIEW START") / 호출자에게 값 또는 제어를 반환합니다: return CheckOperationAlarm("SAMPLE REVIEW START");
+L000153 |         return CheckOperationAlarm("SAMPLE REVIEW START"); ⟦EOL⟧
+// 해설 L154: 구문 블록 경계입니다 · 소속 CanStartSampleReview.
+L000154 |     } ⟦EOL⟧
+L000155 |  ⟦EOL⟧
+// 해설 L156: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuReview.NotifySampleReviewStateChanged()
+L000156 |     private void NotifySampleReviewStateChanged() ⟦EOL⟧
+// 해설 L157: 구문 블록 경계입니다 · 소속 NotifySampleReviewStateChanged.
+L000157 |     { ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(IsSampleReviewActive)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(IsSampleReviewActive)
+L000158 |         OnPropertyChanged(nameof(IsSampleReviewActive)); ⟦EOL⟧
+// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: OnPropertyChanged(nameof(CanStopSampleReview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(CanStopSampleReview)
+L000159 |         OnPropertyChanged(nameof(CanStopSampleReview)); ⟦EOL⟧
+// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: NotifyReviewExecutionCommandStates(refreshBeamInspectionDisplay: false)
+L000160 |         NotifyReviewExecutionCommandStates(refreshBeamInspectionDisplay: false); ⟦EOL⟧
+// 해설 L161: 구문 블록 경계입니다 · 소속 NotifySampleReviewStateChanged.
+L000161 |     } ⟦EOL⟧
+L000162 |  ⟦EOL⟧
+// 해설 L163: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE
+L000163 |     private async Task<ST_REVIEW_SEQUENCE_STATUS> RunSampleReview( ⟦EOL⟧
+// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE
+L000164 |         ST_REVIEW_PLAN plan, string productId, ST_RECIPE_DEFINITION recipe, string runId, ⟦EOL⟧
+// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.UI.Menu.Menus.CMenuReview.RunSampleReview(Drilling.Common.Review.ST_REVIEW_PLAN, string, Drilling.Common.Managers.ST_RECIPE
+L000165 |         CSampleInspectionPreviewRequest request, CancellationToken token) ⟦EOL⟧
+// 해설 L166: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000166 |     { ⟦EOL⟧
+// 해설 L167: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(recipe) / 지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(recipe); / 변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(recipe)
+L000167 |         var parameters = SampleResultCoordinateParameters(recipe); ⟦EOL⟧
+L000168 |  ⟦EOL⟧
+// 해설 L169: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewPointId PointId(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000169 |         static CSampleReviewPointId PointId(ST_REVIEW_PLAN_POINT point) => ⟦EOL⟧
+// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, point.ShotNo, point.HeadNo)
+L000170 |             new(point.CellNo, point.ShotNo, point.HeadNo); ⟦EOL⟧
+// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.ReviewPoints.ToDictionary(PointId, _ => (CSampleReviewMeasurement?)null) / 지역 변수를 선언합니다: var results = plan.ReviewPoints.ToDictionary(PointId, _ => (CSampleReviewMeasurement?)null); / 변수의 초기값을 지정합니다: results = plan.ReviewPoints.ToDictionary(PointId, _ => (CSampleReviewMeasurement?)null)
+L000171 |         var results = plan.ReviewPoints.ToDictionary(PointId, _ => (CSampleReviewMeasurement?)null); ⟦EOL⟧
+// 해설 L172: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ConcurrentQueue<(CSampleReviewPointId Id, CSampleReviewMeasurement Value)>() / 지역 변수를 선언합니다: var pending = new ConcurrentQueue<(CSampleReviewPointId Id, CSampleReviewMeasurement Value)>(); / 변수의 초기값을 지정합니다: pending = new ConcurrentQueue<(CSampleReviewPointId Id, CSampleReviewMeasurement Value)>()
+L000172 |         var pending = new ConcurrentQueue<(CSampleReviewPointId Id, CSampleReviewMeasurement Value)>(); ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · void Publish(Drilling.Common.Review.ST_REVIEW_PLAN)
+L000173 |         void Publish(ST_REVIEW_PLAN update) ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 Publish.
+L000174 |         { ⟦EOL⟧
+// 해설 L175: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000175 |             // 새로 측정된 Shot만 큐에 넣고 도면과 화면은 UI 틱에서 한 번에 갱신한다. ⟦EOL⟧
+// 해설 L176: 조건에 따라 분기합니다: if (update.PointUpdates is not { } points) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000176 |             if (update.PointUpdates is not { } points) return; ⟦EOL⟧
+// 해설 L177: 컬렉션 요소를 순회합니다: foreach (var point in points)
+L000177 |             foreach (var point in points) ⟦EOL⟧
+// 해설 L178: 구문 블록 경계입니다 · 소속 Publish.
+L000178 |             { ⟦EOL⟧
+// 해설 L179: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (point.State is not (EN_REVIEW_POINT_STATE.Ok or EN_REVIEW_POINT_STATE.Ng))
+L000179 |                 if (point.State is not (EN_REVIEW_POINT_STATE.Ok or EN_REVIEW_POINT_STATE.Ng)) continue; ⟦EOL⟧
+// 해설 L180: 지역 변수를 선언합니다: double? x = null, y = null; / 변수의 초기값을 지정합니다: x = null / 변수의 초기값을 지정합니다: y = null
+L000180 |                 double? x = null, y = null; ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasReviewLevelResult(point) / 조건에 따라 분기합니다: if (HasReviewLevelResult(point))
+L000181 |                 if (HasReviewLevelResult(point)) ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 Publish.
+L000182 |                 { ⟦EOL⟧
+// 해설 L183: 예외 처리 범위입니다: try
+L000183 |                     try ⟦EOL⟧
+// 해설 L184: 구문 블록 경계입니다 · 소속 Publish.
+L000184 |                     { ⟦EOL⟧
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromVision( point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo) / 지역 변수를 선언합니다: var offset = CManualInspectionCoordinateBridge.FromVision( point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo); / 변수의 초기값을 지정합니다: offset = CManualInspectionCoordinateBridge.FromVision( point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo)
+L000185 |                         var offset = CManualInspectionCoordinateBridge.FromVision( ⟦EOL⟧
+// 해설 L186: 선언·서명/매개변수·접근 조건입니다 · void Publish(Drilling.Common.Review.ST_REVIEW_PLAN)
+L000186 |                             point.ErrorX, point.ErrorY, update.VisionFlipType, parameters, point.HeadNo); ⟦EOL⟧
+// 해설 L187: 값을 대상에 대입합니다: x = offset.XUm / 값을 대상에 대입합니다: y = offset.YUm / 조건에 따라 분기합니다: if (offset.IsFinite)
+L000187 |                         if (offset.IsFinite) { x = offset.XUm; y = offset.YUm; } ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 Publish.
+L000188 |                     } ⟦EOL⟧
+// 해설 L189: 지정 예외를 처리합니다: catch (InvalidOperationException error)
+L000189 |                     catch (InvalidOperationException error) ⟦EOL⟧
+// 해설 L190: 구문 블록 경계입니다 · 소속 Publish.
+L000190 |                     { ⟦EOL⟧
+// 해설 L191: 함수·델리게이트 또는 객체 생성자를 호출합니다: System.Diagnostics.Trace.TraceWarning("SAMPLE Review display conversion: " + error.Message)
+L000191 |                         System.Diagnostics.Trace.TraceWarning("SAMPLE Review display conversion: " + error.Message); ⟦EOL⟧
+// 해설 L192: 구문 블록 경계입니다 · 소속 Publish.
+L000192 |                     } ⟦EOL⟧
+// 해설 L193: 구문 블록 경계입니다 · 소속 Publish.
+L000193 |                 } ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: pending.Enqueue((PointId(point), new(point.Judge, x, y))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: PointId(point) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.Judge, x, y)
+L000194 |                 pending.Enqueue((PointId(point), new(point.Judge, x, y))); ⟦EOL⟧
+// 해설 L195: 구문 블록 경계입니다 · 소속 Publish.
+L000195 |             } ⟦EOL⟧
+// 해설 L196: 구문 블록 경계입니다 · 소속 Publish.
+L000196 |         } ⟦EOL⟧
+// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · void FlushMeasurements()
+L000197 |         void FlushMeasurements() ⟦EOL⟧
+// 해설 L198: 구문 블록 경계입니다 · 소속 FlushMeasurements.
+L000198 |         { ⟦EOL⟧
+// 해설 L199: 지역 변수를 선언합니다: var dirty = false; / 변수의 초기값을 지정합니다: dirty = false
+L000199 |             var dirty = false; ⟦EOL⟧
+// 해설 L200: 지역 변수를 선언합니다: var count = pending.Count; / 변수의 초기값을 지정합니다: count = pending.Count
+L000200 |             var count = pending.Count; ⟦EOL⟧
+// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: pending.TryDequeue(out var measurement) / 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < count && pending.TryDequeue(out var measurement); index++) / 변수의 초기값을 지정합니다: index = 0
+L000201 |             for (var index = 0; index < count && pending.TryDequeue(out var measurement); index++) ⟦EOL⟧
+// 해설 L202: 구문 블록 경계입니다 · 소속 FlushMeasurements.
+L000202 |             { ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: Equals(results[measurement.Id], measurement.Value) / 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (Equals(results[measurement.Id], measurement.Value))
+L000203 |                 if (Equals(results[measurement.Id], measurement.Value)) continue; ⟦EOL⟧
+// 해설 L204: 값을 대상에 대입합니다: results[measurement.Id] = measurement.Value
+L000204 |                 results[measurement.Id] = measurement.Value; ⟦EOL⟧
+// 해설 L205: 값을 대상에 대입합니다: dirty = true
+L000205 |                 dirty = true; ⟦EOL⟧
+// 해설 L206: 구문 블록 경계입니다 · 소속 FlushMeasurements.
+L000206 |             } ⟦EOL⟧
+// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty) / 조건에 따라 분기합니다: if (dirty)
+L000207 |             if (dirty) SampleReviewResultsChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L208: 구문 블록 경계입니다 · 소속 FlushMeasurements.
+L000208 |         } ⟦EOL⟧
+L000209 |  ⟦EOL⟧
+// 해설 L210: 값을 대상에 대입합니다: SampleReviewResults = new(recipe.Id, runId, request.Mode, request.BeamNo, results) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(recipe.Id, runId, request.Mode, request.BeamNo, results)
+L000210 |         SampleReviewResults = new(recipe.Id, runId, request.Mode, request.BeamNo, results); ⟦EOL⟧
+// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: .Invoke(this, EventArgs.Empty)
+L000211 |         SampleReviewResultsChanged?.Invoke(this, EventArgs.Empty); ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: new DispatcherTimer(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(300) } / 지역 변수를 선언합니다: var timer = new DispatcherTimer(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(300) }; / 변수의 초기값을 지정합니다: timer = new DispatcherTimer(DispatcherPriority.Background) { Interval = TimeSpan.FromMilliseconds(300) }
+L000212 |         var timer = new DispatcherTimer(DispatcherPriority.Background) ⟦EOL⟧
+// 해설 L213: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000213 |         { ⟦EOL⟧
+// 해설 L214: 값을 대상에 대입합니다: Interval = TimeSpan.FromMilliseconds(300) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromMilliseconds(300)
+L000214 |             Interval = TimeSpan.FromMilliseconds(300) ⟦EOL⟧
+// 해설 L215: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000215 |         }; ⟦EOL⟧
+// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: FlushMeasurements() / 복합 대입 또는 이벤트 구독/해지 표현입니다: timer.Tick += (_, _) => FlushMeasurements()
+L000216 |         timer.Tick += (_, _) => FlushMeasurements(); ⟦EOL⟧
+// 해설 L217: 값을 대상에 대입합니다: _sampleReviewPreviousPlan = _reviewManager.CurrentPlan
+L000217 |         _sampleReviewPreviousPlan = _reviewManager.CurrentPlan; ⟦EOL⟧
+// 해설 L218: 값을 대상에 대입합니다: _sampleReviewSubmitted = true
+L000218 |         _sampleReviewSubmitted = true; ⟦EOL⟧
+// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: timer.Start()
+L000219 |         timer.Start(); ⟦EOL⟧
+// 해설 L220: 예외 처리 범위입니다: try
+L000220 |         try ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000221 |         { ⟦EOL⟧
+// 해설 L222: 비동기 완료를 기다립니다: await Task.Run(() => _reviewManager.Start(plan, productId, Publish, token), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() => _reviewManager.Start(plan, productId, Publish, token), token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.Start(plan, productId, Publish, token) / 호출자에게 값 또는 제어를 반환합니다: return await Task.Run(() => _reviewManager.Start(plan, productId, Publish, token), token);
+L000222 |             return await Task.Run(() => _reviewManager.Start(plan, productId, Publish, token), token); ⟦EOL⟧
+// 해설 L223: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000223 |         } ⟦EOL⟧
+// 해설 L224: 종료 정리 구간입니다: finally
+L000224 |         finally ⟦EOL⟧
+// 해설 L225: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000225 |         { ⟦EOL⟧
+// 해설 L226: 함수·델리게이트 또는 객체 생성자를 호출합니다: timer.Stop()
+L000226 |             timer.Stop(); ⟦EOL⟧
+// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: FlushMeasurements()
+L000227 |             FlushMeasurements(); ⟦EOL⟧
+// 해설 L228: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000228 |         } ⟦EOL⟧
+// 해설 L229: 구문 블록 경계입니다 · 소속 RunSampleReview.
+L000229 |     } ⟦EOL⟧
+L000230 |  ⟦EOL⟧
+// 해설 L231: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000231 |     internal static ST_REVIEW_PLAN CreateSampleReviewRunPlan( ⟦EOL⟧
+// 해설 L232: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000232 |         CSampleInspectionPreviewRequest request, ⟦EOL⟧
+// 해설 L233: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000233 |         ST_REVIEW_PLAN allPlan, ⟦EOL⟧
+// 해설 L234: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000234 |         IReadOnlyList<CSampleInspectionTarget> confirmedTargets) ⟦EOL⟧
+// 해설 L235: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000235 |     { ⟦EOL⟧
+// 해설 L236: 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmedTargets.ToHashSet() / 지역 변수를 선언합니다: var confirmed = confirmedTargets.ToHashSet(); / 변수의 초기값을 지정합니다: confirmed = confirmedTargets.ToHashSet()
+L000236 |         var confirmed = confirmedTargets.ToHashSet(); ⟦EOL⟧
+// 해설 L237: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request, allPlan) / 지역 변수를 선언합니다: var targets = BuildSampleInspectionPreview(request, allPlan).Targets; / 변수의 초기값을 지정합니다: targets = BuildSampleInspectionPreview(request, allPlan).Targets
+L000237 |         var targets = BuildSampleInspectionPreview(request, allPlan).Targets; ⟦EOL⟧
+// 해설 L238: 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmed.SetEquals(targets) / 조건에 따라 분기합니다: if (confirmed.Count == 0 || !confirmed.SetEquals(targets))
+L000238 |         if (confirmed.Count == 0 || !confirmed.SetEquals(targets)) ⟦EOL⟧
+// 해설 L239: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요.");
+L000239 |             throw new InvalidOperationException("Recipe 또는 Setting 변경으로 검사 대상이 달라졌습니다. 도면을 다시 확인해 주세요."); ⟦EOL⟧
+L000240 |  ⟦EOL⟧
+// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targets.Select(target => target.ShotKey) / 지역 변수를 선언합니다: var keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase)
+L000241 |         var keys = targets.Select(target => target.ShotKey).ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L242: 함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: keys.Contains(point.ShotKey) / 지역 변수를 선언합니다: var points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray(); / 변수의 초기값을 지정합니다: points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray()
+L000242 |         var points = allPlan.ReviewPoints.Where(point => keys.Contains(point.ShotKey)).ToArray(); ⟦EOL⟧
+// 해설 L243: 지역 변수를 선언합니다: var correction = request.Mode switch { "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), "F / 값별 결과식을 선택합니다: request.Mode switch { "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points), "FINE" => new ST_RE / 변수의 초기값을 지정합니다: correction = request.Mode swi
+L000243 |         var correction = request.Mode switch ⟦EOL⟧
+// 해설 L244: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000244 |         { ⟦EOL⟧
+// 해설 L245: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, allPlan.Points)
+L000245 |             "ROUGH" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Rough, ⟦EOL⟧
+// 해설 L246: 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head
+L000246 |                 request.UseHeadCellScope ? EN_REVIEW_CORRECTION_SCOPE.HeadCell : EN_REVIEW_CORRECTION_SCOPE.Head, ⟦EOL⟧
+// 해설 L247: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000247 |                 allPlan.Points), ⟦EOL⟧
+// 해설 L248: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount)
+L000248 |             "FINE" => new ST_REVIEW_CORRECTION_PLAN(EN_REVIEW_CORRECTION_RULE.Fine, ⟦EOL⟧
+// 해설 L249: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000249 |                 EN_REVIEW_CORRECTION_SCOPE.HeadCell, allPlan.Points, FineLineCount: request.FineLineCount), ⟦EOL⟧
+// 해설 L250: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000250 |             _ => null ⟦EOL⟧
+// 해설 L251: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000251 |         }; ⟦EOL⟧
+// 해설 L252: 호출자에게 값 또는 제어를 반환합니다: return allPlan with { Points = points, CorrectionPlan = correction, InspectionMethod = request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("
+L000252 |         return allPlan with ⟦EOL⟧
+// 해설 L253: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000253 |         { ⟦EOL⟧
+// 해설 L254: 값을 대상에 대입합니다: Points = points
+L000254 |             Points = points, ⟦EOL⟧
+// 해설 L255: 값을 대상에 대입합니다: CorrectionPlan = correction
+L000255 |             CorrectionPlan = correction, ⟦EOL⟧
+// 해설 L256: 값을 대상에 대입합니다: InspectionMethod = request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) } / 값별 결과식을 선택합니다: request.InspectionMethod switch { "PtoP" => PointToPointInspectionMethod, "FLYING" => InspectionOnFlyMethod, _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) }
+L000256 |             InspectionMethod = request.InspectionMethod switch ⟦EOL⟧
+// 해설 L257: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000257 |             { ⟦EOL⟧
+// 해설 L258: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000258 |                 "PtoP" => PointToPointInspectionMethod, ⟦EOL⟧
+// 해설 L259: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000259 |                 "FLYING" => InspectionOnFlyMethod, ⟦EOL⟧
+// 해설 L260: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request) / 예외를 발생/전달합니다: throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request))
+L000260 |                 _ => throw new ArgumentException("지원하지 않는 검사 방식입니다.", nameof(request)) ⟦EOL⟧
+// 해설 L261: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_PLAN Drilling.UI.Menu.Menus.CMenuReview.CreateSampleReviewRunPlan(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Ge
+L000261 |             }, ⟦EOL⟧
+// 해설 L262: 값을 대상에 대입합니다: ResultType = request.Mode.Replace(' ', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.Mode.Replace(' ', '_')
+L000262 |             ResultType = request.Mode.Replace(' ', '_') ⟦EOL⟧
+// 해설 L263: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000263 |         }; ⟦EOL⟧
+// 해설 L264: 구문 블록 경계입니다 · 소속 CreateSampleReviewRunPlan.
+L000264 |     } ⟦EOL⟧
+// 해설 L265: 구문 블록 경계입니다.
+L000265 | } ⟦EOL⟧

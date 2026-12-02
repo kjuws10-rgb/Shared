@@ -1,0 +1,272 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/StateSequenceCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000003 | internal static partial class Program ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000005 |     // This is a composition regression: a single workspace survives 6 different measurement, ⟦EOL⟧
+// 해설 L6: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000006 |     // cancellation, persistence and rollback cycles. It does not create device APIs or raw packets. ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · void Program.RunStateSequenceChecks()
+L000007 |     private static void RunStateSequenceChecks() ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000008 |     { ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("seeded_state_sequences_preserve_shared_shot_values_and_consumed_raw_32x6", () => { for (var seed = 0; seed < 32; seed++) { var random = new Random(0x3A001 + seed); var w = Workspace([Point(1), Point(1, beam: 1), P…
+L000009 |         Check("seeded_state_sequences_preserve_shared_shot_values_and_consumed_raw_32x6", () => ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000010 |         { ⟦EOL⟧
+// 해설 L11: 초기화·조건·증감이 있는 반복입니다: for (var seed = 0; seed < 32; seed++) / 변수의 초기값을 지정합니다: seed = 0
+L000011 |             for (var seed = 0; seed < 32; seed++) ⟦EOL⟧
+// 해설 L12: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000012 |             { ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Random(0x3A001 + seed) / 지역 변수를 선언합니다: var random = new Random(0x3A001 + seed); / 변수의 초기값을 지정합니다: random = new Random(0x3A001 + seed)
+L000013 |                 var random = new Random(0x3A001 + seed); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([Point(1), Point(1, beam: 1), Point(2), Point(3)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1, beam: 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3) / 지역 변수를 선언합니다: var w = Workspace([Point(1), Point(1, beam: 1), Point(2), Point(3)]); / 변수의 초기값을 지정합니다: w = Workspace([Point(1), Point(1, beam: 1), Point(2), Point(3)])
+L000014 |                 var w = Workspace([Point(1), Point(1, beam: 1), Point(2), Point(3)]); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<KeyValuePair<string, string>>() / 지역 변수를 선언합니다: var consumed = new List<KeyValuePair<string, string>>(); / 변수의 초기값을 지정합니다: consumed = new List<KeyValuePair<string, string>>()
+L000015 |                 var consumed = new List<KeyValuePair<string, string>>(); ⟦EOL⟧
+// 해설 L16: 초기화·조건·증감이 있는 반복입니다: for (var cycle = 0; cycle < 6; cycle++) / 변수의 초기값을 지정합니다: cycle = 0
+L000016 |                 for (var cycle = 0; cycle < 6; cycle++) ⟦EOL⟧
+// 해설 L17: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000017 |                 { ⟦EOL⟧
+// 해설 L18: 지역 변수를 선언합니다: var prefix = $"S{seed}/C{cycle}"; / 변수의 초기값을 지정합니다: prefix = $"S{seed}/C{cycle}"
+L000018 |                     var prefix = $"S{seed}/C{cycle}"; ⟦EOL⟧
+// 해설 L19: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000019 |                     // Undo invalidates the old residual on the restored coordinate basis. A later ⟦EOL⟧
+// 해설 L20: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000020 |                     // cycle must obtain a genuinely new representative before exercising copy. ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 조건에 따라 분기합니다: if (!w.GetPoint(Key(2)).IsDirectMeasurement)
+L000021 |                     if(!w.GetPoint(Key(2)).IsDirectMeasurement) ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(2),Measurement(NextError(random),-NextError(random),raw:prefix+"/COPY-REFERENCE")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(NextError(random),-NextError(random),raw:prefix+"/COPY-REFERENCE") / 함수·델리게이트 또는 객체 생성자를 호출합니다: NextError(random)
+L000022 |                         w.RecordMeasurement(Key(2),Measurement(NextError(random),-NextError(random),raw:prefix+"/COPY-REFERENCE")); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3) / 지역 변수를 선언합니다: var previousTarget = w.GetPoint(Key(3)); / 변수의 초기값을 지정합니다: previousTarget = w.GetPoint(Key(3))
+L000023 |                     var previousTarget = w.GetPoint(Key(3)); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w) / 지역 변수를 선언합니다: var beforeCopy = OffsetState(w); / 변수의 초기값을 지정합니다: beforeCopy = OffsetState(w)
+L000024 |                     var beforeCopy = OffsetState(w); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(Key(2), [Key(3)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3) / 지역 변수를 선언합니다: var copy = w.PreviewReferenceCopy(Key(2), [Key(3)]); / 변수의 초기값을 지정합니다: copy = w.PreviewReferenceCopy(Key(2), [Key(3)])
+L000025 |                     var copy = w.PreviewReferenceCopy(Key(2), [Key(3)]); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(copy, [Key(3)], prefix + " temporary representative") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3)
+L000026 |                     w.ConfirmReferenceCopy(copy, [Key(3)], prefix + " temporary representative"); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(3)).ProxySource is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3)
+L000027 |                     True(w.GetPoint(Key(3)).ProxySource is not null); ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.UndoReferenceCopy()
+L000028 |                     w.UndoReferenceCopy(); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(3)) == previousTarget && OffsetState(w) == beforeCopy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w)
+L000029 |                     True(w.GetPoint(Key(3)) == previousTarget && OffsetState(w) == beforeCopy); ⟦EOL⟧
+L000030 |  ⟦EOL⟧
+// 해설 L31: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000031 |                     // Stop after one point, persist that incomplete state and complete only the ⟦EOL⟧
+// 해설 L32: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000032 |                     // residual point. A retry never grants the original automatic-correction right. ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MeasureAndCorrect, [Key(1), Key(2)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MeasureAndCorrect, [Key(1), Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 지역 변수를 선언합니다: var operation = w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MeasureAndCorrect, [Key(1), Key(2)])); / 변수의 초기값을 지정합니다: operation = w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MeasureAn
+L000033 |                     var operation = w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MeasureAndCorrect, [Key(1), Key(2)])); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1), Measurement(NextError(random), -NextError(random), raw: prefix + "/RAW1"), operation.Id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(NextError(random), -NextError(random), raw: prefix + "/RAW1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: NextError(random)
+L000034 |                     w.RecordMeasurement(Key(1), Measurement(NextError(random), -NextError(random), raw: prefix + "/RAW1"), operation.Id); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.MarkOperationPointCompleted(operation.Id, Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1)
+L000035 |                     w.MarkOperationPointCompleted(operation.Id, Key(1)); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CompleteOperation(operation.Id, EN_MANUAL_OPERATION_STATE.Stopped) / 지역 변수를 선언합니다: var stopped = w.CompleteOperation(operation.Id, EN_MANUAL_OPERATION_STATE.Stopped); / 변수의 초기값을 지정합니다: stopped = w.CompleteOperation(operation.Id, EN_MANUAL_OPERATION_STATE.Stopped)
+L000036 |                     var stopped = w.CompleteOperation(operation.Id, EN_MANUAL_OPERATION_STATE.Stopped); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!stopped.AutoCorrectionAllowed && w.HasIncompleteMeasurements)
+L000037 |                     True(!stopped.AutoCorrectionAllowed && w.HasIncompleteMeasurements); ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: w = RoundTripState(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundTripState(w)
+L000038 |                     w = RoundTripState(w); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.HasIncompleteMeasurements && w.Operation!.RemainingKeys.SequenceEqual([Key(2)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Operation!.RemainingKeys.SequenceEqual([Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000039 |                     True(w.HasIncompleteMeasurements && w.Operation!.RemainingKeys.SequenceEqual([Key(2)])); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure, w.Operation!.RemainingKeys, isRetry: true)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure, w.Operation!.RemainingKeys, isRetry: true) / 지역 변수를 선언합니다: var retry = w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure, w.Operation!.RemainingKeys, isRetry: true)); / 변수의 초기값을 지정합니다: retry = w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure, w.Operation!.Remain
+L000040 |                     var retry = w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure, w.Operation!.RemainingKeys, isRetry: true)); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(2), Measurement(-NextError(random), NextError(random), raw: prefix + "/RAW2"), retry.Id) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(-NextError(random), NextError(random), raw: prefix + "/RAW2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: NextError(random)
+L000041 |                     w.RecordMeasurement(Key(2), Measurement(-NextError(random), NextError(random), raw: prefix + "/RAW2"), retry.Id); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.MarkOperationPointCompleted(retry.Id, Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000042 |                     w.MarkOperationPointCompleted(retry.Id, Key(2)); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.CompleteOperation(retry.Id).AutoCorrectionAllowed && !w.HasIncompleteMeasurements) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CompleteOperation(retry.Id)
+L000043 |                     True(!w.CompleteOperation(retry.Id).AutoCorrectionAllowed && !w.HasIncompleteMeasurements); ⟦EOL⟧
+L000044 |  ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1)
+L000045 |                     w.BuildDirectCandidate([Key(1)]); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000046 |                     True(w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: random.Next(2) / 조건에 따라 분기합니다: if (random.Next(2) == 0)
+L000047 |                     if (random.Next(2) == 0) ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000048 |                     { ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w) / 지역 변수를 선언합니다: var beforeAbort = OffsetState(w); / 변수의 초기값을 지정합니다: beforeAbort = OffsetState(w)
+L000049 |                         var beforeAbort = OffsetState(w); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 지역 변수를 선언합니다: var reserved = w.CreateApplySnapshot(false); / 변수의 초기값을 지정합니다: reserved = w.CreateApplySnapshot(false)
+L000050 |                         var reserved = w.CreateApplySnapshot(false); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.IsBusy && reserved.ConsumedMeasurements.ContainsKey(Key(1, beam: 1))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: reserved.ConsumedMeasurements.ContainsKey(Key(1, beam: 1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1, beam: 1)
+L000051 |                         True(w.IsBusy && reserved.ConsumedMeasurements.ContainsKey(Key(1, beam: 1))); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.AbortApply(reserved)
+L000052 |                         w.AbortApply(reserved); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.IsBusy && OffsetState(w) == beforeAbort) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w)
+L000053 |                         True(!w.IsBusy && OffsetState(w) == beforeAbort); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: reserved.ConsumedMeasurements.Where(pair => pair.Key == Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 컬렉션 요소를 순회합니다: foreach (var token in reserved.ConsumedMeasurements.Where(pair => pair.Key == Key(1)))
+L000054 |                         foreach (var token in reserved.ConsumedMeasurements.Where(pair => pair.Key == Key(1))) ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.WasConsumed(token.Key, token.Value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.WasConsumed(token.Key, token.Value)
+L000055 |                             True(!w.WasConsumed(token.Key, token.Value)); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000056 |                         w.BuildDirectCandidate([Key(1)]); True(w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000057 |                     } ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 지역 변수를 선언합니다: var first = w.CreateApplySnapshot(false); / 변수의 초기값을 지정합니다: first = w.CreateApplySnapshot(false)
+L000058 |                     var first = w.CreateApplySnapshot(false); ⟦EOL⟧
+// 해설 L59: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(first, prefix + "/APPLY1", "synthetic state-sequence writer")
+L000059 |                     w.CommitApplied(first, prefix + "/APPLY1", "synthetic state-sequence writer"); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: consumed.AddRange(first.ConsumedMeasurements)
+L000060 |                     consumed.AddRange(first.ConsumedMeasurements); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w) / 지역 변수를 선언합니다: var expectedRestored = OffsetState(w); / 변수의 초기값을 지정합니다: expectedRestored = OffsetState(w)
+L000061 |                     var expectedRestored = OffsetState(w); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveOffsets[Key(1)] == w.ActiveOffsets[Key(1, beam: 1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1, beam: 1)
+L000062 |                     True(w.ActiveOffsets[Key(1)] == w.ActiveOffsets[Key(1, beam: 1)]); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000063 |                     w.BuildDirectCandidate([Key(1)]); True(!w.ValidateCandidate(false).Ok); ⟦EOL⟧
+L000064 |  ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000065 |                     w.BuildDirectCandidate([Key(2)]); True(w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 지역 변수를 선언합니다: var second = w.CreateApplySnapshot(false); / 변수의 초기값을 지정합니다: second = w.CreateApplySnapshot(false)
+L000066 |                     var second = w.CreateApplySnapshot(false); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(second, prefix + "/APPLY2", "synthetic state-sequence writer")
+L000067 |                     w.CommitApplied(second, prefix + "/APPLY2", "synthetic state-sequence writer"); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: consumed.AddRange(second.ConsumedMeasurements)
+L000068 |                     consumed.AddRange(second.ConsumedMeasurements); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot() / 지역 변수를 선언합니다: var restore = w.CreateRestorePreviousSnapshot(); / 변수의 초기값을 지정합니다: restore = w.CreateRestorePreviousSnapshot()
+L000069 |                     var restore = w.CreateRestorePreviousSnapshot(); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: random.Next(2) / 조건에 따라 분기합니다: if (random.Next(2) == 0)
+L000070 |                     if (random.Next(2) == 0) ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000071 |                     { ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.AbortRestore(restore) / 지역 변수를 선언합니다: var beforeAbort = OffsetState(w); / 변수의 초기값을 지정합니다: beforeAbort = OffsetState(w)
+L000072 |                         var beforeAbort = OffsetState(w); w.AbortRestore(restore); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(OffsetState(w) == beforeAbort && !w.IsBusy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w)
+L000073 |                         True(OffsetState(w) == beforeAbort && !w.IsBusy); ⟦EOL⟧
+// 해설 L74: 값을 대상에 대입합니다: restore = w.CreateRestorePreviousSnapshot() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot()
+L000074 |                         restore = w.CreateRestorePreviousSnapshot(); ⟦EOL⟧
+// 해설 L75: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000075 |                     } ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(restore, prefix + "/RESTORE", "synthetic rollback after independent Shot apply")
+L000076 |                     w.CommitRestored(restore, prefix + "/RESTORE", "synthetic rollback after independent Shot apply"); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(OffsetState(w) == expectedRestored) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w)
+L000077 |                     True(OffsetState(w) == expectedRestored); ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: w = RoundTripState(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundTripState(w)
+L000078 |                     w = RoundTripState(w); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.WasConsumed(token.Key, token.Value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.WasConsumed(token.Key, token.Value) / 컬렉션 요소를 순회합니다: foreach (var token in consumed)
+L000079 |                     foreach (var token in consumed) True(w.WasConsumed(token.Key, token.Value)); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BuildDirectCandidate([Key(2)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.GetPoint(Key(2)).HasFiniteError) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2))
+L000080 |                     Throws(()=>w.BuildDirectCandidate([Key(2)]));True(!w.GetPoint(Key(2)).HasFiniteError); ⟦EOL⟧
+L000081 |  ⟦EOL⟧
+// 해설 L82: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000082 |                     // An external result can replace the displayed observation after the real ⟦EOL⟧
+// 해설 L83: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000083 |                     // revision is reconciled. Its presence must not change B or authorize raw reuse. ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w) / 지역 변수를 선언합니다: var beforeImport = OffsetState(w); / 변수의 초기값을 지정합니다: beforeImport = OffsetState(w)
+L000084 |                     var beforeImport = OffsetState(w); ⟦EOL⟧
+// 해설 L85: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 지역 변수를 선언합니다: var beforeHistory = w.CaptureSession().History.Count; / 변수의 초기값을 지정합니다: beforeHistory = w.CaptureSession().History.Count
+L000085 |                     var beforeHistory = w.CaptureSession().History.Count; ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: new DateTimeOffset(2030, 1, 1, 0, 0, 0, TimeSpan.Zero).AddMinutes(cycle + seed * 10) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new DateTimeOffset(2030, 1, 1, 0, 0, 0, TimeSpan.Zero) / 지역 변수를 선언합니다: var observed = new DateTimeOffset(2030, 1, 1, 0, 0, 0, TimeSpan.Zero).AddMinutes(cycle + seed * 10); / 변수의 초기값을 지정합니다: observed = new DateTimeOffset(2030, 1, 1, 0, 0, 0, TimeSpan.Zero).AddMinutes(cycle + seed * 10)
+L000086 |                     var observed = new DateTimeOffset(2030, 1, 1, 0, 0, 0, TimeSpan.Zero).AddMinutes(cycle + seed * 10); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3) / 지역 변수를 선언합니다: var imported = w.GetPoint(Key(3)) with { Source = "IMPORTED", Judge = cycle % 2 == 0 ? "OK" : "NG", ErrorXUm = NextError(random), ErrorYUm = -NextError(random), OriginalMeasurement = null, ProxySource = null }; / 변수의 초기값을 지정합니다: imported = w.GetPoint(Key(3)) with { Source = "IMPORTED", Judge = cycle % 2 == 0 ? "OK" : "NG", ErrorXUm = NextError(random), ErrorYUm = -NextError(random), OriginalMeasurement = null, ProxySource = null }
+L000087 |                     var imported = w.GetPoint(Key(3)) with ⟦EOL⟧
+// 해설 L88: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000088 |                     { ⟦EOL⟧
+// 해설 L89: 값을 대상에 대입합니다: Source = "IMPORTED" / 값을 대상에 대입합니다: Judge = cycle % 2 == 0 ? "OK" : "NG" / 조건에 따라 결과식을 선택합니다: cycle % 2 == 0 ? "OK" : "NG"
+L000089 |                         Source = "IMPORTED", Judge = cycle % 2 == 0 ? "OK" : "NG", ⟦EOL⟧
+// 해설 L90: 값을 대상에 대입합니다: ErrorXUm = NextError(random) / 값을 대상에 대입합니다: ErrorYUm = -NextError(random) / 함수·델리게이트 또는 객체 생성자를 호출합니다: NextError(random)
+L000090 |                         ErrorXUm = NextError(random), ErrorYUm = -NextError(random), ⟦EOL⟧
+// 해설 L91: 값을 대상에 대입합니다: OriginalMeasurement = null / 값을 대상에 대입합니다: ProxySource = null
+L000091 |                         OriginalMeasurement = null, ProxySource = null ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000092 |                     }; ⟦EOL⟧
+// 해설 L93: 값을 대상에 대입합니다: [Key(3)] = observed / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.MergeImportedObservations([imported], new Dictionary<string, DateTimeOffset> { [Key(3)] = observed }) == 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.MergeImportedObservations([imported], new Dictionary<string, DateTimeOffset> { [Key(3)] = observed }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, DateTimeOffset> { [Key(3)] = observed } / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3)
+L000093 |                     True(w.MergeImportedObservations([imported], new Dictionary<string, DateTimeOffset> { [Key(3)] = observed }) == 1); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(OffsetState(w) == beforeImport && !w.GetPoint(Key(3)).IsDirectMeasurement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3)
+L000094 |                     True(OffsetState(w) == beforeImport && !w.GetPoint(Key(3)).IsDirectMeasurement); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(() => w.BuildDirectCandidate([Key(3)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(3)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(3)
+L000095 |                     Throws(() => w.BuildDirectCandidate([Key(3)])); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.CaptureSession().History.Count > beforeHistory) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession()
+L000096 |                     True(w.CaptureSession().History.Count > beforeHistory); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.WasConsumed(token.Key, token.Value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.WasConsumed(token.Key, token.Value) / 컬렉션 요소를 순회합니다: foreach (var token in consumed)
+L000097 |                     foreach (var token in consumed) True(w.WasConsumed(token.Key, token.Value)); ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveOffsets[Key(1)] == w.ActiveOffsets[Key(1, beam: 1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1, beam: 1)
+L000098 |                     True(w.ActiveOffsets[Key(1)] == w.ActiveOffsets[Key(1, beam: 1)]); ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ActiveOffsets.Values.All(value => value.IsFinite)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveOffsets.Values.All(value => value.IsFinite)
+L000099 |                     True(w.ActiveOffsets.Values.All(value => value.IsFinite)); ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.Revisions[i].ParentId == w.Revisions[i - 1].Id) / 초기화·조건·증감이 있는 반복입니다: for (var i = 1; i < w.Revisions.Count; i++) / 변수의 초기값을 지정합니다: i = 1
+L000100 |                     for (var i = 1; i < w.Revisions.Count; i++) True(w.Revisions[i].ParentId == w.Revisions[i - 1].Id); ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000101 |                 } ⟦EOL⟧
+// 해설 L102: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000102 |             } ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · void Program.RunStateSequenceChecks()
+L000103 |         }); ⟦EOL⟧
+L000104 |  ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("ng_proxy_session_remeasure_reference_preserves_copy_snapshot_until_explicit_recopy", () => { var w = Workspace([Point(1, 4, -3, "NG"), Point(2, judge: "ERROR"), Point(3)]); var preview = w.PreviewReferenceCopy(Key…
+L000105 |         Check("ng_proxy_session_remeasure_reference_preserves_copy_snapshot_until_explicit_recopy", () => ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000106 |         { ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([Point(1, 4, -3, "NG"), Point(2, judge: "ERROR"), Point(3)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1, 4, -3, "NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2, judge: "ERROR") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3) / 지역 변수를 선언합니다: var w = Workspace([Point(1, 4, -3, "NG"), Point(2, judge: "ERROR"), Point(3)]); / 변수의 초기값을 지정합니다: w = Workspace([Point(1, 4, -3, "NG"), Point(2, judge: "ERROR"), Point(3)])
+L000107 |             var w = Workspace([Point(1, 4, -3, "NG"), Point(2, judge: "ERROR"), Point(3)]); ⟦EOL⟧
+// 해설 L108: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(Key(1), [Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 지역 변수를 선언합니다: var preview = w.PreviewReferenceCopy(Key(1), [Key(2)]); / 변수의 초기값을 지정합니다: preview = w.PreviewReferenceCopy(Key(1), [Key(2)])
+L000108 |             var preview = w.PreviewReferenceCopy(Key(1), [Key(2)]); ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(preview, [Key(2)], "synthetic NG representative") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000109 |             w.ConfirmReferenceCopy(preview, [Key(2)], "synthetic NG representative"); ⟦EOL⟧
+// 해설 L110: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(2)).Judge == "NG" && !w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true)
+L000110 |             True(w.GetPoint(Key(2)).Judge == "NG" && !w.ValidateCandidate(true).Ok); ⟦EOL⟧
+// 해설 L111: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 지역 변수를 선언합니다: var oldProxy = w.GetPoint(Key(2)).ProxySource; / 변수의 초기값을 지정합니다: oldProxy = w.GetPoint(Key(2)).ProxySource
+L000111 |             var oldProxy = w.GetPoint(Key(2)).ProxySource; ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: w = RoundTripState(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundTripState(w)
+L000112 |             w = RoundTripState(w); ⟦EOL⟧
+// 해설 L113: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1), Measurement(2, -1, raw: "NEW_OK_REFERENCE")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(2, -1, raw: "NEW_OK_REFERENCE")
+L000113 |             w.RecordMeasurement(Key(1), Measurement(2, -1, raw: "NEW_OK_REFERENCE")); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(2)).ProxySource == oldProxy && w.GetPoint(Key(2)).Judge == "NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000114 |             True(w.GetPoint(Key(2)).ProxySource == oldProxy && w.GetPoint(Key(2)).Judge == "NG"); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(Key(1), [Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 지역 변수를 선언합니다: var freshCopy = w.PreviewReferenceCopy(Key(1), [Key(2)]); / 변수의 초기값을 지정합니다: freshCopy = w.PreviewReferenceCopy(Key(1), [Key(2)])
+L000115 |             var freshCopy = w.PreviewReferenceCopy(Key(1), [Key(2)]); ⟦EOL⟧
+// 해설 L116: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(freshCopy, [Key(2)], "explicit current representative") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000116 |             w.ConfirmReferenceCopy(freshCopy, [Key(2)], "explicit current representative"); ⟦EOL⟧
+// 해설 L117: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(2)).Judge == "OK" && w.GetPoint(Key(2)).ProxySource!.ReferenceMeasurementToken != oldProxy!.ReferenceMeasurementToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000117 |             True(w.GetPoint(Key(2)).Judge == "OK" && w.GetPoint(Key(2)).ProxySource!.ReferenceMeasurementToken != oldProxy!.ReferenceMeasurementToken); ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true)
+L000118 |             True(w.ValidateCandidate(true).Ok); ⟦EOL⟧
+// 해설 L119: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(snapshot, "NG_COPY_THEN_OK", "synthetic proxy writer") / 지역 변수를 선언합니다: var snapshot = w.CreateApplySnapshot(true); / 변수의 초기값을 지정합니다: snapshot = w.CreateApplySnapshot(true)
+L000119 |             var snapshot = w.CreateApplySnapshot(true); w.CommitApplied(snapshot, "NG_COPY_THEN_OK", "synthetic proxy writer"); ⟦EOL⟧
+// 해설 L120: 값을 대상에 대입합니다: w = RoundTripState(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: RoundTripState(w)
+L000120 |             w = RoundTripState(w); ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(restore, "NG_COPY_ROLLBACK", "synthetic proxy rollback") / 지역 변수를 선언합니다: var restore = w.CreateRestorePreviousSnapshot(); / 변수의 초기값을 지정합니다: restore = w.CreateRestorePreviousSnapshot()
+L000121 |             var restore = w.CreateRestorePreviousSnapshot(); w.CommitRestored(restore, "NG_COPY_ROLLBACK", "synthetic proxy rollback"); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(2)], 0, 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000122 |             Offset(w.ActiveOffsets[Key(2)], 0, 0); ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(2)).Judge == "UNMEASURED" && w.GetPoint(Key(2)).ProxySource is null && w.GetPoint(Key(2)).OriginalMeasurement is not null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000123 |             True(w.GetPoint(Key(2)).Judge == "UNMEASURED" && w.GetPoint(Key(2)).ProxySource is null && w.GetPoint(Key(2)).OriginalMeasurement is not null); ⟦EOL⟧
+// 해설 L124: 선언·서명/매개변수·접근 조건입니다 · void Program.RunStateSequenceChecks()
+L000124 |         }); ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 RunStateSequenceChecks.
+L000125 |     } ⟦EOL⟧
+L000126 |  ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: random.Next(10, 1500)
+L000127 |     private static double NextError(Random random) => random.Next(10, 1500) / 1000d; ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("|", w.ActiveOffsets.OrderBy(pair => pair.Key) .Select(pair => $"{pair.Key}:{pair.Value.XUm:R},{pair.Value.YUm:R}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveOffsets.OrderBy(pair => pair.Key) .Select(pair => $"{pair.Key}:{pair.Value.XUm:R},{pair.Value.YUm:R}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveOffsets.OrderBy(pair => pair.Key)
+L000128 |     private static string OffsetState(CManualInspectionWorkspace w) => string.Join("|", w.ActiveOffsets.OrderBy(pair => pair.Key) ⟦EOL⟧
+// 해설 L129: 선언·서명/매개변수·접근 조건입니다 · string Program.OffsetState(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace)
+L000129 |         .Select(pair => $"{pair.Key}:{pair.Value.XUm:R},{pair.Value.YUm:R}")); ⟦EOL⟧
+// 해설 L130: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace Program.RoundTripState(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace)
+L000130 |     private static CManualInspectionWorkspace RoundTripState(CManualInspectionWorkspace w) ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 RoundTripState.
+L000131 |     { ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 지역 변수를 선언합니다: var fresh = new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: fresh = new CManualInspectionWorkspace()
+L000132 |         var fresh = new CManualInspectionWorkspace(); ⟦EOL⟧
+// 해설 L133: 함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.RestoreSessionJson(w.ExportSessionJson(), w.Context!, w.Points, w.ActiveOffsets, InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ExportSessionJson()
+L000133 |         fresh.RestoreSessionJson(w.ExportSessionJson(), w.Context!, w.Points, w.ActiveOffsets, InsideField); ⟦EOL⟧
+// 해설 L134: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(OffsetState(fresh) == OffsetState(w) && !fresh.IsBusy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(fresh) / 함수·델리게이트 또는 객체 생성자를 호출합니다: OffsetState(w)
+L000134 |         True(OffsetState(fresh) == OffsetState(w) && !fresh.IsBusy); ⟦EOL⟧
+// 해설 L135: 호출자에게 값 또는 제어를 반환합니다: return fresh;
+L000135 |         return fresh; ⟦EOL⟧
+// 해설 L136: 구문 블록 경계입니다 · 소속 RoundTripState.
+L000136 |     } ⟦EOL⟧
+// 해설 L137: 구문 블록 경계입니다.
+L000137 | } ⟦EOL⟧

@@ -1,0 +1,256 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Views/CManualInspectionSamplePreviewContract.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Views;
+L000001 | namespace Drilling.UI.Views; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Media;
+L000003 | using System.Windows.Media; ⟦EOL⟧
+L000004 |  ⟦EOL⟧
+// 해설 L5: 타입의 구조/상속 선언입니다: public sealed record CSampleCellPreviewLabel(
+L000005 | public sealed record CSampleCellPreviewLabel( ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 |     int CellNo, ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 |     double CanvasCenterX, ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 |     double CanvasCenterY, ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |     double DesignWidth, ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 |     double DesignHeight) ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다.
+L000011 | { ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · double Drilling.UI.Views.CSampleCellPreviewLabel.Height
+L000012 |     public double Height => 16.0; ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CSampleCellPreviewLabel.IsSelected
+L000013 |     public bool IsSelected { get; init; } ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CSampleCellPreviewLabel.HasSelectedShots
+L000014 |     public bool HasSelectedShots { get; init; } ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다.
+L000015 | } ⟦EOL⟧
+L000016 |  ⟦EOL⟧
+// 해설 L17: 타입의 구조/상속 선언입니다: public sealed record CSampleInspectionShot(int CellNo, int ShotNo);
+L000017 | public sealed record CSampleInspectionShot(int CellNo, int ShotNo); ⟦EOL⟧
+// 해설 L18: 타입의 구조/상속 선언입니다: public sealed record CSampleResultMotionProgress(
+L000018 | public sealed record CSampleResultMotionProgress( ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 |     string Operation, string Step, IReadOnlyList<CSampleInspectionShot> Targets, ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |     CSampleInspectionShot? ActiveShot = null, int? BeamNo = null); ⟦EOL⟧
+// 해설 L21: 타입의 구조/상속 선언입니다: public readonly record struct CSampleReviewPointId(int CellNo, int ShotNo, int HeadNo);
+L000021 | public readonly record struct CSampleReviewPointId(int CellNo, int ShotNo, int HeadNo); ⟦EOL⟧
+// 해설 L22: 타입의 구조/상속 선언입니다: public sealed record CSampleReviewMeasurement(string Judge, double? XUm, double? YUm)
+L000022 | public sealed record CSampleReviewMeasurement(string Judge, double? XUm, double? YUm) ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다.
+L000023 | { ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CSampleReviewMeasurement.BeamNo
+L000024 |     public int BeamNo { get; init; } ⟦EOL⟧
+// 해설 L25: 구문 블록 경계입니다.
+L000025 | } ⟦EOL⟧
+// 해설 L26: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleResultCopyAxes.X
+L000026 | public enum ENSampleResultCopyAxes { X, Y, XY } ⟦EOL⟧
+// 해설 L27: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetMethod.Direct
+L000027 | public enum ENSampleOffsetMethod { Direct, Rough, Fine } ⟦EOL⟧
+// 해설 L28: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetApplyMode.Replace
+L000028 | public enum ENSampleOffsetApplyMode { Replace, Accumulate } ⟦EOL⟧
+// 해설 L29: 타입의 구조/상속 선언입니다: public sealed record CSampleOffsetDisplayValue(double XUm, double YUm, bool IsInitialized);
+L000029 | public sealed record CSampleOffsetDisplayValue(double XUm, double YUm, bool IsInitialized); ⟦EOL⟧
+// 해설 L30: 타입의 구조/상속 선언입니다: public record CSampleOffsetApplyPreview(ENSampleOffsetApplyMode Mode, string BasisFileName,
+L000030 | public record CSampleOffsetApplyPreview(ENSampleOffsetApplyMode Mode, string BasisFileName, ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |     IReadOnlyDictionary<CSampleReviewPointId, CSampleOffsetDisplayValue> Offsets, int UpdatedShotCount); ⟦EOL⟧
+// 해설 L32: 타입의 구조/상속 선언입니다: public sealed record CSampleReviewResultFrame(
+L000032 | public sealed record CSampleReviewResultFrame( ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 |     string RecipeId, string RunId, string Mode, int BeamNo, ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 |     IReadOnlyDictionary<CSampleReviewPointId, CSampleReviewMeasurement?> Shots) ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다.
+L000035 | { ⟦EOL⟧
+// 해설 L36: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CSampleReviewResultFrame.FilePath
+L000036 |     public string FilePath { get; init; } = ""; ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CSampleReviewResultFrame.InspectionSummary
+L000037 |     public string InspectionSummary { get; init; } = ""; ⟦EOL⟧
+// 해설 L38: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetMethod? Drilling.UI.Views.CSampleReviewResultFrame.FileOffsetMethod
+L000038 |     public ENSampleOffsetMethod? FileOffsetMethod { get; init; } ⟦EOL⟧
+// 해설 L39: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CSampleReviewResultFrame.RoughScope
+L000039 |     public string RoughScope { get; init; } = ""; ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.CSampleReviewResultFrame.ResultStatus
+L000040 |     public string ResultStatus { get; init; } = ""; ⟦EOL⟧
+// 해설 L41: 값별 결과식을 선택합니다: Mode switch { "ROUGH" => ENSampleOffsetMethod.Rough, "FINE" => ENSampleOffsetMethod.Fine, _ => ENSampleOffsetMethod.Direct }
+L000041 |     internal ENSampleOffsetMethod NativeOffsetMethod => FileOffsetMethod ?? (Mode switch ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다 · 소속 NativeOffsetMethod.
+L000042 |     { ⟦EOL⟧
+// 해설 L43: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetMethod Drilling.UI.Views.CSampleReviewResultFrame.NativeOffsetMethod
+L000043 |         "ROUGH" => ENSampleOffsetMethod.Rough, ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetMethod Drilling.UI.Views.CSampleReviewResultFrame.NativeOffsetMethod
+L000044 |         "FINE" => ENSampleOffsetMethod.Fine, ⟦EOL⟧
+// 해설 L45: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetMethod Drilling.UI.Views.CSampleReviewResultFrame.NativeOffsetMethod
+L000045 |         _ => ENSampleOffsetMethod.Direct ⟦EOL⟧
+// 해설 L46: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.ENSampleOffsetMethod Drilling.UI.Views.CSampleReviewResultFrame.NativeOffsetMethod
+L000046 |     }); ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · int Drilling.UI.Views.CSampleReviewResultFrame.GetShotBeam(Drilling.UI.Views.CSampleReviewPointId)
+L000047 |     public int GetShotBeam(CSampleReviewPointId point) => ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: Shots.GetValueOrDefault(point) / 조건에 따라 결과식을 선택합니다: Shots.GetValueOrDefault(point) is { BeamNo: > 0 } measurement ? measurement.BeamNo : BeamNo
+L000048 |         Shots.GetValueOrDefault(point) is { BeamNo: > 0 } measurement ? measurement.BeamNo : BeamNo; ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다.
+L000049 | } ⟦EOL⟧
+L000050 |  ⟦EOL⟧
+// 해설 L51: 타입의 구조/상속 선언입니다: public sealed record CSampleInspectionTarget(
+L000051 | public sealed record CSampleInspectionTarget( ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |     string ShotKey, ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |     int HeadNo, ⟦EOL⟧
+// 해설 L54: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000054 |     int CellNo, ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |     string ShotName); ⟦EOL⟧
+L000056 |  ⟦EOL⟧
+// 해설 L57: 타입의 구조/상속 선언입니다: public sealed record CSampleInspectionPreviewRequest(
+L000057 | public sealed record CSampleInspectionPreviewRequest( ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |     string Mode, ⟦EOL⟧
+// 해설 L59: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000059 |     IReadOnlyCollection<int> HeadNos, ⟦EOL⟧
+// 해설 L60: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000060 |     bool UseHeadCellScope, ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |     int FineLineCount, ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |     string InspectionMethod, ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |     int BeamNo, ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |     IReadOnlyCollection<CSampleInspectionShot> SelectedShots) ⟦EOL⟧
+// 해설 L65: 구문 블록 경계입니다.
+L000065 | { ⟦EOL⟧
+// 해설 L66: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyCollection<string> Drilling.UI.Views.CSampleInspectionPreviewRequest.RoughRepresentativeShotKeys
+L000066 |     public IReadOnlyCollection<string> RoughRepresentativeShotKeys { get; init; } = []; ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다.
+L000067 | } ⟦EOL⟧
+L000068 |  ⟦EOL⟧
+// 해설 L69: 타입의 구조/상속 선언입니다: public sealed record CSampleInspectionPreview(
+L000069 | public sealed record CSampleInspectionPreview( ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |     ImageSource? Image, ⟦EOL⟧
+// 해설 L71: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000071 |     ImageSource? OverlayImage, ⟦EOL⟧
+// 해설 L72: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000072 |     IReadOnlyList<CSampleCellPreviewLabel> CellLabels, ⟦EOL⟧
+// 해설 L73: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000073 |     string Summary) ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다.
+L000074 | { ⟦EOL⟧
+// 해설 L75: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleInspectionTarget> Drilling.UI.Views.CSampleInspectionPreview.Targets
+L000075 |     public IReadOnlyList<CSampleInspectionTarget> Targets { get; init; } = []; ⟦EOL⟧
+// 해설 L76: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleInspectionTarget> Drilling.UI.Views.CSampleInspectionPreview.DisplayShots
+L000076 |     public IReadOnlyList<CSampleInspectionTarget> DisplayShots { get; init; } = []; ⟦EOL⟧
+// 해설 L77: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CSampleInspectionTarget> Drilling.UI.Views.CSampleInspectionPreview.SelectableShots
+L000077 |     public IReadOnlyList<CSampleInspectionTarget> SelectableShots { get; init; } = []; ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary)
+L000078 |     public static CSampleInspectionPreview Empty(string summary) => new(null, null, [], summary); ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다.
+L000079 | } ⟦EOL⟧
+L000080 |  ⟦EOL⟧
+// 해설 L81: 타입의 구조/상속 선언입니다: public sealed record CSampleReviewViewerSnapshot(
+L000081 | public sealed record CSampleReviewViewerSnapshot( ⟦EOL⟧
+// 해설 L82: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000082 |     ImageSource? GlassImage, ⟦EOL⟧
+// 해설 L83: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000083 |     ImageSource? OverlayImage, ⟦EOL⟧
+// 해설 L84: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000084 |     IReadOnlyList<CSampleCellPreviewLabel> CellLabels, ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 |     string Summary, ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |     int SelectedCellNo, ⟦EOL⟧
+// 해설 L87: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000087 |     string ShotViewTitle, ⟦EOL⟧
+// 해설 L88: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000088 |     object ShotRows, ⟦EOL⟧
+// 해설 L89: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000089 |     int ShotRowCount) ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다.
+L000090 | { ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.CSampleReviewViewerSnapshot.HasShotRows
+L000091 |     public bool HasShotRows => ShotRowCount > 0; ⟦EOL⟧
+L000092 |  ⟦EOL⟧
+// 해설 L93: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.CSampleReviewViewerSnapshot.Empty(string)
+L000093 |     public static CSampleReviewViewerSnapshot Empty(string summary) => ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary, 0, "SHOT VIEW", Array.Empty<object>(), 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.Empty<object>()
+L000094 |         new(null, null, [], summary, 0, "SHOT VIEW", Array.Empty<object>(), 0); ⟦EOL⟧
+// 해설 L95: 구문 블록 경계입니다.
+L000095 | } ⟦EOL⟧
+L000096 |  ⟦EOL⟧
+// 해설 L97: 타입의 구조/상속 선언입니다: public interface ISampleInspectionPreviewProvider
+L000097 | public interface ISampleInspectionPreviewProvider ⟦EOL⟧
+// 해설 L98: 구문 블록 경계입니다.
+L000098 | { ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · object Drilling.UI.Views.ISampleInspectionPreviewProvider.ReviewViewerCamera
+L000099 |     object ReviewViewerCamera { get; } ⟦EOL⟧
+// 해설 L100: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken)
+L000100 |     Task PrepareSampleInspectionPreviewAsync(CancellationToken cancellationToken = default); ⟦EOL⟧
+// 해설 L101: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000101 |     CSampleInspectionPreview BuildSampleInspectionPreview(CSampleInspectionPreviewRequest request); ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000102 |     CSampleReviewViewerSnapshot BuildSampleReviewViewer( ⟦EOL⟧
+// 해설 L103: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000103 |         CSampleInspectionPreviewRequest request, ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000104 |         int selectedCellNo); ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.ISampleInspectionPreviewProvider.RefreshSampleReviewViewerCamera(double, double)
+L000105 |     void RefreshSampleReviewViewerCamera(double viewportWidth, double viewportHeight); ⟦EOL⟧
+// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.ISampleInspectionPreviewProvider.IsSampleReviewActive
+L000106 |     bool IsSampleReviewActive { get; } ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Views.ISampleInspectionPreviewProvider.CanStopSampleReview
+L000107 |     bool CanStopSampleReview { get; } ⟦EOL⟧
+// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleResultMotionProgress? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultMotion
+L000108 |     CSampleResultMotionProgress? SampleResultMotion { get; } ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewResultFrame? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResults
+L000109 |     CSampleReviewResultFrame? SampleReviewResults { get; } ⟦EOL⟧
+// 해설 L110: 선언·서명/매개변수·접근 조건입니다 · System.EventHandler? Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleReviewResultsChanged
+L000110 |     event EventHandler? SampleReviewResultsChanged; ⟦EOL⟧
+// 해설 L111: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Views.ISampleInspectionPreviewProvider.SampleResultDirectory
+L000111 |     string SampleResultDirectory { get; } ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.StartSampleReviewAsync(Drilling.UI.Views.CSampleInspectionPreviewRequest, string, string)
+L000112 |     Task<string?> StartSampleReviewAsync(CSampleInspectionPreviewRequest request, string recipeId, string runId); ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Views.ISampleInspectionPreviewProvider.StopSampleReview()
+L000113 |     void StopSampleReview(); ⟦EOL⟧
+// 해설 L114: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.OpenSampleResultAsync(string?, string, string)
+L000114 |     Task<CSampleReviewResultFrame> OpenSampleResultAsync(string? path, string recipeId, string runId); ⟦EOL⟧
+// 해설 L115: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>> Drilling.UI.Views.ISampleInspectionPreviewProvide
+L000115 |     Task<IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset>> CalculateSampleOffsetPreviewAsync( ⟦EOL⟧
+// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyDictionary<Drilling.UI.Views.CSampleReviewPointId, Drilling.UI.Views.CManualInspectionUiOffset>> Drilling.UI.Views.ISampleInspectionPreviewProvide
+L000116 |         CSampleReviewResultFrame frame, ENSampleOffsetMethod method, CancellationToken token); ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.
+L000117 |     Task<CSampleOffsetApplyPreview> BuildSampleOffsetApplyPreviewAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Views.ISampleInspectionPreviewProvider.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.
+L000118 |         IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset> calculated, ENSampleOffsetApplyMode mode); ⟦EOL⟧
+// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Views.ISampleInspectionPreviewProvider.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview)
+L000119 |     Task<string?> SaveSampleOffsetApplyPreviewAsync(CSampleReviewResultFrame frame, CSampleOffsetApplyPreview preview); ⟦EOL⟧
+// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<bool> Drilling.UI.Views.ISampleInspectionPreviewProvider.RunSampleOffsetHistoryActionAsync(bool)
+L000120 |     Task<bool> RunSampleOffsetHistoryActionAsync(bool initialize); ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Ge
+L000121 |     Task<CSampleReviewResultFrame> EditSampleResultAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L122: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.EditSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Ge
+L000122 |         IReadOnlyCollection<CSampleReviewPointId> points, double xMm, double yMm); ⟦EOL⟧
+// 해설 L123: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collection
+L000123 |     Task<CSampleReviewResultFrame> SetSampleResultJudgeAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L124: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.SetSampleResultJudgeAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collection
+L000124 |         IReadOnlyCollection<CSampleReviewPointId> points, string judge); ⟦EOL⟧
+// 해설 L125: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSa
+L000125 |     Task<CSampleReviewResultFrame> CopySampleResultAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L126: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame> Drilling.UI.Views.ISampleInspectionPreviewProvider.CopySampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSa
+L000126 |         CSampleReviewPointId reference, IReadOnlyCollection<CSampleReviewPointId> targets, ENSampleResultCopyAxes axes); ⟦EOL⟧
+// 해설 L127: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Views.ISampleInspectionPreviewProvider.MoveSampleResultShotAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleReviewPointId)
+L000127 |     Task MoveSampleResultShotAsync(CSampleReviewResultFrame frame, CSampleReviewPointId point); ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.ISampleInspectionPreviewProvider.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collecti
+L000128 |     Task<CSampleReviewResultFrame?> ReinspectSampleResultAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L129: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleReviewResultFrame?> Drilling.UI.Views.ISampleInspectionPreviewProvider.ReinspectSampleResultAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collecti
+L000129 |         IReadOnlyCollection<CSampleReviewPointId> points); ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다.
+L000130 | } ⟦EOL⟧

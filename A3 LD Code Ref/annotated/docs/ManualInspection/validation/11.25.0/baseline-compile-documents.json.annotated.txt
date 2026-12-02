@@ -1,0 +1,105 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: docs/ManualInspection/validation/11.25.0/baseline-compile-documents.json
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000001 | [ ⟦EOL⟧
+// 해설 L2: 구문 블록 경계입니다.
+L000002 |   { ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261120\\repository\\tests\\ManualInspection\\PerformanceHarness\\Program.cs", ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 |     "sha256": "d4dd7151e1ad7bc23aa6a6406c7b62583850d992eb3d64f8a252fb4683a16283" ⟦EOL⟧
+// 해설 L5: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000005 |   }, ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다.
+L000006 |   { ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\tests\\ManualInspection\\ControllerHarness\\Contracts.cs", ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 |     "sha256": "d1049774e843915eb7394d108315fa7920fd6de4206a546538e6d18094bfdb1c" ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 |   }, ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다.
+L000010 |   { ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.Common\\Review\\ManualInspection\\CManualInspectionModels.cs", ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 |     "sha256": "5cb5a0cdca1ea9a528c57d38a783bc60934af9fd960c621bdd017528cd9588de" ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 |   }, ⟦EOL⟧
+// 해설 L14: 구문 블록 경계입니다.
+L000014 |   { ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.Common\\Review\\ManualInspection\\CManualInspectionOffsetBundle.cs", ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |     "sha256": "bfc6826a45e01af83fcfdaa66a5016a70b385bde2a1d08a616a87c2c7516ec32" ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 |   }, ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다.
+L000018 |   { ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.Common\\Review\\ManualInspection\\CManualInspectionWorkspace.cs", ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |     "sha256": "ab8c1d28e431d7ad42d8160ca91ea7196019ef61524740bdf6de98020f513bde" ⟦EOL⟧
+// 해설 L21: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000021 |   }, ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다.
+L000022 |   { ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.UI\\Menu\\Menus\\CManualInspectionController.cs", ⟦EOL⟧
+// 해설 L24: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000024 |     "sha256": "64c2a6c7fe8acb186588b77f6c8ce09661482dbe8bf34bf30a436ef2a601f781" ⟦EOL⟧
+// 해설 L25: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000025 |   }, ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다.
+L000026 |   { ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.UI\\Menu\\Menus\\CManualInspectionReplayBackend.cs", ⟦EOL⟧
+// 해설 L28: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000028 |     "sha256": "a7e6849d10bf5baebbe56d56084f74bdfb852289b30c571d9908f0a244855228" ⟦EOL⟧
+// 해설 L29: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000029 |   }, ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다.
+L000030 |   { ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.UI\\Menu\\Menus\\CManualInspectionUpdateMonitor.cs", ⟦EOL⟧
+// 해설 L32: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000032 |     "sha256": "a5d8854aea32ae9eb9cf4cfa05c99cf6ab0548dddcebd7fa32a94335ab94a1e0" ⟦EOL⟧
+// 해설 L33: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000033 |   }, ⟦EOL⟧
+// 해설 L34: 구문 블록 경계입니다.
+L000034 |   { ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-source\\Drilling.UI\\Views\\CManualInspectionUiContract.cs", ⟦EOL⟧
+// 해설 L36: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000036 |     "sha256": "422f30502a1d904f47df7a864d87f98527217f30a9359f82f75962303a6102cd" ⟦EOL⟧
+// 해설 L37: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000037 |   }, ⟦EOL⟧
+// 해설 L38: 구문 블록 경계입니다.
+L000038 |   { ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-bench-build\\obj\\Release\\net8.0-windows\\PerformanceHarness.GlobalUsings.g.cs", ⟦EOL⟧
+// 해설 L40: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000040 |     "sha256": "fe45ea572aadfd1a9b54cf7251405cfa11b748ca88b034f06a724d49758ced2d" ⟦EOL⟧
+// 해설 L41: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000041 |   }, ⟦EOL⟧
+// 해설 L42: 구문 블록 경계입니다.
+L000042 |   { ⟦EOL⟧
+// 해설 L43: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000043 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-bench-build\\obj\\Release\\net8.0-windows\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs", ⟦EOL⟧
+// 해설 L44: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000044 |     "sha256": "f7a5d9789c863625e139ff99e1113a503830f6b85a88f6129916df83ac76b49e" ⟦EOL⟧
+// 해설 L45: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000045 |   }, ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다.
+L000046 |   { ⟦EOL⟧
+// 해설 L47: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000047 |     "path": "D:\\CodexWork\\A3_Manual_Inspection_20261125_0_Performance\\baseline-bench-build\\obj\\Release\\net8.0-windows\\PerformanceHarness.AssemblyInfo.cs", ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |     "sha256": "1dac5aee9e5d4133ee5e6880d34403d7b33c16967e4a5b0a244b12d99accd8df" ⟦EOL⟧
+// 해설 L49: 구문 블록 경계입니다.
+L000049 |   } ⟦EOL⟧
+// 해설 L50: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000050 | ] ⟦EOL⟧

@@ -1,0 +1,42 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.Common/Review/CReviewResultCategory.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Review;
+L000001 | namespace Drilling.Common.Review; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: public static class CReviewResultCategory
+L000003 | public static class CReviewResultCategory ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Drilling.Common.Review.CReviewResultCategory.ManualTypes.get
+L000005 |     public static IReadOnlyList<string> ManualTypes { get; } = ⟦EOL⟧
+// 해설 L6: 함수·델리게이트 또는 객체 생성자를 호출합니다: Array.AsReadOnly(new[] { "ALL_SHOT", "SELECT", "BEAM_INSPECTION", "ROUGH", "FINE" })
+L000006 |         Array.AsReadOnly(new[] { "ALL_SHOT", "SELECT", "BEAM_INSPECTION", "ROUGH", "FINE" }); ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 함수·델리게이트 또는 객체 생성자를 호출합니다: Normalize(type) / 값별 결과식을 선택합니다: Normalize(type) switch { "SELECT" or "SELECT_SHOT" or "SELECT_LINE" or "ONE_SHOT" or "ONE_LINE" => "SELECT", "ALL_SHOT" => "ALL_SHOT", "BEAM_INSPECTION" => "BEAM_INSPECTION", "ROUGH" => "ROUGH", "FINE" => "FINE", _ => null }
+L000008 |     public static string? Manual(string? type) => Normalize(type) switch ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 Manual.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Review.CReviewResultCategory.Manual(string?)
+L000010 |         "SELECT" or "SELECT_SHOT" or "SELECT_LINE" or "ONE_SHOT" or "ONE_LINE" => "SELECT", ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Review.CReviewResultCategory.Manual(string?)
+L000011 |         "ALL_SHOT" => "ALL_SHOT", ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Review.CReviewResultCategory.Manual(string?)
+L000012 |         "BEAM_INSPECTION" => "BEAM_INSPECTION", ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Review.CReviewResultCategory.Manual(string?)
+L000013 |         "ROUGH" => "ROUGH", ⟦EOL⟧
+// 해설 L14: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Review.CReviewResultCategory.Manual(string?)
+L000014 |         "FINE" => "FINE", ⟦EOL⟧
+// 해설 L15: 선언·서명/매개변수·접근 조건입니다 · string? Drilling.Common.Review.CReviewResultCategory.Manual(string?)
+L000015 |         _ => null ⟦EOL⟧
+// 해설 L16: 구문 블록 경계입니다 · 소속 Manual.
+L000016 |     }; ⟦EOL⟧
+L000017 |  ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Review.CReviewResultCategory.Normalize(string?)
+L000018 |     public static string Normalize(string? type) => ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: (type ?? "").Trim().Replace('-', '_').Replace(' ', '_').ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: (type ?? "").Trim().Replace('-', '_').Replace(' ', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: (type ?? "").Trim().Replace('-', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: (type ?? "").Trim()
+L000019 |         (type ?? "").Trim().Replace('-', '_').Replace(' ', '_').ToUpperInvariant(); ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다.
+L000020 | } ⟦EOL⟧

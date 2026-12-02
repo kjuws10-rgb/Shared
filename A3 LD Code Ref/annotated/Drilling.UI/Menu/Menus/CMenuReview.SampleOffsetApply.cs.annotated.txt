@@ -1,0 +1,185 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000001 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Recipe;
+L000003 | using Drilling.Common.Recipe; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000004 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000005 | using Drilling.UI.Views; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000006 | using System.IO; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: public sealed partial class CMenuReview
+L000008 | public sealed partial class CMenuReview ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.CReviewOffsetFileBase? Drilling.UI.Menu.Menus.CMenuReview.SampleOffsetFile
+L000010 |     internal CReviewOffsetFileBase? SampleOffsetFile { get; set; } ⟦EOL⟧
+// 해설 L11: 선언·서명/매개변수·접근 조건입니다 · System.Func<string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Threading.Tasks.Task<Drilling.Common.
+L000011 |     internal Func<string, IReadOnlyList<ST_REVIEW_OFFSET_ROW>, string, ST_REVIEW_OFFSET_FILE_DATA, ⟦EOL⟧
+// 해설 L12: 선언·서명/매개변수·접근 조건입니다 · System.Func<string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Threading.Tasks.Task<Drilling.Common.
+L000012 |         Task<ST_REVIEW_OFFSET_FILE_DATA?>>? SaveSampleOffsetFromResultAsync { get; set; } ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · System.Func<bool, System.Threading.Tasks.Task<bool>>? Drilling.UI.Menu.Menus.CMenuReview.ChangeSampleOffsetHistoryAsync
+L000013 |     internal Func<bool, Task<bool>>? ChangeSampleOffsetHistoryAsync { get; set; } ⟦EOL⟧
+L000014 |  ⟦EOL⟧
+// 해설 L15: 타입의 구조/상속 선언입니다: private sealed record SampleOffsetWritePlan(CSampleReviewResultFrame Frame, ENSampleOffsetApplyMode ApplyMode,
+L000015 |     private sealed record SampleOffsetWritePlan(CSampleReviewResultFrame Frame, ENSampleOffsetApplyMode ApplyMode, ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 |         ST_REVIEW_OFFSET_FILE_DATA Basis, IReadOnlyList<ST_REVIEW_OFFSET_ROW> Rows, ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 |         IReadOnlyDictionary<CSampleReviewPointId, CSampleOffsetDisplayValue> Display, int UpdatedCount) ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 |         : CSampleOffsetApplyPreview(ApplyMode, Basis.FileName, Display, UpdatedCount); ⟦EOL⟧
+L000019 |  ⟦EOL⟧
+// 해설 L20: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Gene
+L000020 |     public Task<CSampleOffsetApplyPreview> BuildSampleOffsetApplyPreviewAsync(CSampleReviewResultFrame frame, ⟦EOL⟧
+// 해설 L21: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Gene
+L000021 |         IReadOnlyDictionary<CSampleReviewPointId, CManualInspectionUiOffset> calculated, ENSampleOffsetApplyMode mode) ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000022 |     { ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enum.IsDefined(mode) / 조건에 따라 분기합니다: if (calculated.Count == 0 || !Enum.IsDefined(mode))
+L000023 |         if (calculated.Count == 0 || !Enum.IsDefined(mode)) ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Offset 계산 결과가 없습니다. 다시 계산해 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("Offset 계산 결과가 없습니다. 다시 계산해 주세요.");
+L000024 |             throw new InvalidOperationException("Offset 계산 결과가 없습니다. 다시 계산해 주세요."); ⟦EOL⟧
+// 해설 L25: 조건에 따라 분기합니다: if (_lastRecipe is not { } recipe || _lastAllPlan is not { } plan || !frame.RecipeId.Equals(plan.RecipeId, StringComparison.OrdinalIgnoreCase) || !frame.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) || !fram…)
+L000025 |         if (_lastRecipe is not { } recipe || _lastAllPlan is not { } plan ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(plan.RecipeId, StringComparison.OrdinalIgnoreCase)
+L000026 |             || !frame.RecipeId.Equals(plan.RecipeId, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase)
+L000027 |             || !frame.RecipeId.Equals(recipe.Id, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L28: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()
+L000028 |             || !frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe의 검사 결과를 다시 열어 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe의 검사 결과를 다시 열어 주세요.");
+L000029 |             throw new InvalidOperationException("현재 Recipe의 검사 결과를 다시 열어 주세요."); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Review Offset 저장소가 연결되지 않았습니다.") / 지역 변수를 선언합니다: var store = SampleOffsetFile ?? throw new InvalidOperationException("Review Offset 저장소가 연결되지 않았습니다."); / 예외를 발생/전달합니다: throw new InvalidOperationException("Review Offset 저장소가 연결되지 않았습니다.") / 변수의 초기값을 지정합니다: store = SampleOffsetFile ?? throw new InvalidOperationException("Review Offset 저장소가 연결되지 않았습니다.")
+L000030 |         var store = SampleOffsetFile ?? throw new InvalidOperationException("Review Offset 저장소가 연결되지 않았습니다."); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleResultCoordinateParameters(recipe) / 지역 변수를 선언합니다: var parameters = SampleResultCoordinateParameters(recipe); / 변수의 초기값을 지정합니다: parameters = SampleResultCoordinateParameters(recipe)
+L000031 |         var parameters = SampleResultCoordinateParameters(recipe); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run<CSampleOffsetApplyPreview>(async () => { var basis = await store.LoadLatest(frame.RecipeId).ConfigureAwait(false); if (!basis.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) throw new Invali… / 호출자에게 값 또는 제어를 반환합니다: return Task.Run<CSampleOffsetApplyPreview>(async () => { var basis = await store.LoadLatest(frame.RecipeId).ConfigureAwait(false); if (!basis.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) throw new InvalidDa
+L000032 |         return Task.Run<CSampleOffsetApplyPreview>(async () => ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000033 |         { ⟦EOL⟧
+// 해설 L34: 비동기 완료를 기다립니다: await store.LoadLatest(frame.RecipeId).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadLatest(frame.RecipeId).ConfigureAwait(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: store.LoadLatest(frame.RecipeId) / 지역 변수를 선언합니다: var basis = await store.LoadLatest(frame.RecipeId).ConfigureAwait(false); / 변수의 초기값을 지정합니다: basis = await store.LoadLatest(frame.RecipeId).ConfigureAwait(false)
+L000034 |             var basis = await store.LoadLatest(frame.RecipeId).ConfigureAwait(false); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!basis.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase))
+L000035 |             if (!basis.RecipeId.Equals(frame.RecipeId, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("현재 Review Offset의 Recipe가 다릅니다.") / 예외를 발생/전달합니다: throw new InvalidDataException("현재 Review Offset의 Recipe가 다릅니다.");
+L000036 |                 throw new InvalidDataException("현재 Review Offset의 Recipe가 다릅니다."); ⟦EOL⟧
+// 해설 L37: 함수·델리게이트 또는 객체 생성자를 호출합니다: basis.Rows.ToDictionary(row => (row.CellId, row.ShotId)) / 지역 변수를 선언합니다: var rows = basis.Rows.ToDictionary(row => (row.CellId, row.ShotId)); / 변수의 초기값을 지정합니다: rows = basis.Rows.ToDictionary(row => (row.CellId, row.ShotId))
+L000037 |             var rows = basis.Rows.ToDictionary(row => (row.CellId, row.ShotId)); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<CSampleReviewPointId, CSampleOffsetDisplayValue>() / 지역 변수를 선언합니다: var display = new Dictionary<CSampleReviewPointId, CSampleOffsetDisplayValue>(); / 변수의 초기값을 지정합니다: display = new Dictionary<CSampleReviewPointId, CSampleOffsetDisplayValue>()
+L000038 |             var display = new Dictionary<CSampleReviewPointId, CSampleOffsetDisplayValue>(); ⟦EOL⟧
+// 해설 L39: 지역 변수를 선언합니다: var updated = 0; / 변수의 초기값을 지정합니다: updated = 0
+L000039 |             var updated = 0; ⟦EOL⟧
+// 해설 L40: 컬렉션 요소를 순회합니다: foreach (var point in plan.Points)
+L000040 |             foreach (var point in plan.Points) ⟦EOL⟧
+// 해설 L41: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000041 |             { ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo) / 지역 변수를 선언합니다: var id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo); / 변수의 초기값을 지정합니다: id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo)
+L000042 |                 var id = new CSampleReviewPointId(point.CellNo, point.ShotNo, point.HeadNo); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: ToMatrixShotName(point) / 지역 변수를 선언합니다: var rowKey = (point.CellNo, ToMatrixShotName(point)); / 변수의 초기값을 지정합니다: rowKey = (point.CellNo, ToMatrixShotName(point))
+L000043 |                 var rowKey = (point.CellNo, ToMatrixShotName(point)); ⟦EOL⟧
+// 해설 L44: 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.GetValueOrDefault(rowKey) / 지역 변수를 선언합니다: var row = rows.GetValueOrDefault(rowKey); / 변수의 초기값을 지정합니다: row = rows.GetValueOrDefault(rowKey)
+L000044 |                 var row = rows.GetValueOrDefault(rowKey); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: calculated.TryGetValue(id, out var delta) / 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSampleReviewTarget(point) / 조건에 따라 분기합니다: if (calculated.TryGetValue(id, out var delta) && IsSampleReviewTarget(point))
+L000045 |                 if (calculated.TryGetValue(id, out var delta) && IsSampleReviewTarget(point)) ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000046 |                 { ⟦EOL⟧
+// 해설 L47: 조건에 따라 결과식을 선택합니다: mode == ENSampleOffsetApplyMode.Accumulate && row is { IsMeasurementOffsetInitialized: false } ? CManualInspectionCoordinateBridge.FromFile(row, parameters, point.HeadNo) : default / 지역 변수를 선언합니다: var previous = mode == ENSampleOffsetApplyMode.Accumulate && row is { IsMeasurementOffsetInitialized: false } ? CManualInspectionCoordinateBridge.FromFile(row, parameters, point.HeadNo) : default; / 변수의 초기값을 지정합니다: previous = mode == ENSampleOffsetApplyMode.Accumulate && row is { IsMeasurementOffsetInitialized: false } ? C
+L000047 |                     var previous = mode == ENSampleOffsetApplyMode.Accumulate && row is { IsMeasurementOffsetInitialized: false } ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromFile(row, parameters, point.HeadNo)
+L000048 |                         ? CManualInspectionCoordinateBridge.FromFile(row, parameters, point.HeadNo) : default; ⟦EOL⟧
+// 해설 L49: 지역 변수를 선언합니다: var x = (previous.XUm + delta.XUm) / 1000; / 변수의 초기값을 지정합니다: x = (previous.XUm + delta.XUm) / 1000
+L000049 |                     var x = (previous.XUm + delta.XUm) / 1000; ⟦EOL⟧
+// 해설 L50: 지역 변수를 선언합니다: var y = (previous.YUm + delta.YUm) / 1000; / 변수의 초기값을 지정합니다: y = (previous.YUm + delta.YUm) / 1000
+L000050 |                     var y = (previous.YUm + delta.YUm) / 1000; ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(x) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("Offset X/Y 값이 유효하지 않습니다.") / 조건에 따라 분기합니다: if (!double.IsFinite(x) || !double.IsFinite(y)) / 예외를 발생/전달합니다: throw new InvalidDataException("Offset X/Y 값이 유효하지 않습니다.");
+L000051 |                     if (!double.IsFinite(x) || !double.IsFinite(y)) throw new InvalidDataException("Offset X/Y 값이 유효하지 않습니다."); ⟦EOL⟧
+// 해설 L52: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L000052 |                     // Show the same precision that will be written to the new Review Offset file. ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: row = new(point.CellNo, rowKey.Item2, Math.Round(x, 6), Math.Round(y, 6)) { IsDesignCoordinate = true } / 값을 대상에 대입합니다: IsDesignCoordinate = true / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(point.CellNo, rowKey.Item2, Math.Round(x, 6), Math.Round(y, 6)) { IsDesignCoordinate = true } / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(x, 6) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(y, 6)
+L000053 |                     row = new(point.CellNo, rowKey.Item2, Math.Round(x, 6), Math.Round(y, 6)) { IsDesignCoordinate = true }; ⟦EOL⟧
+// 해설 L54: 값을 대상에 대입합니다: rows[rowKey] = row
+L000054 |                     rows[rowKey] = row; ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Gene
+L000055 |                     updated++; ⟦EOL⟧
+// 해설 L56: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000056 |                 } ⟦EOL⟧
+// 해설 L57: 조건에 따라 분기합니다: if (row is not null)
+L000057 |                 if (row is not null) ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000058 |                 { ⟦EOL⟧
+// 해설 L59: 다음 반복으로 진행합니다: continue; / 조건에 따라 분기합니다: if (!row.IsDesignCoordinate && !row.IsMeasurementOffsetInitialized && point.HeadNo is < 1 or > 8)
+L000059 |                     if (!row.IsDesignCoordinate && !row.IsMeasurementOffsetInitialized && point.HeadNo is < 1 or > 8) continue; ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionCoordinateBridge.FromFile(row, parameters, Math.Max(1, point.HeadNo)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, point.HeadNo) / 지역 변수를 선언합니다: var value = CManualInspectionCoordinateBridge.FromFile(row, parameters, Math.Max(1, point.HeadNo)); / 변수의 초기값을 지정합니다: value = CManualInspectionCoordinateBridge.FromFile(row, parameters, Math.Max(1, point.HeadNo))
+L000060 |                     var value = CManualInspectionCoordinateBridge.FromFile(row, parameters, Math.Max(1, point.HeadNo)); ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: display[id] = new(value.XUm, value.YUm, row.IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(value.XUm, value.YUm, row.IsMeasurementOffsetInitialized)
+L000061 |                     display[id] = new(value.XUm, value.YUm, row.IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L62: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000062 |                 } ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000063 |             } ⟦EOL⟧
+// 해설 L64: 조건에 따라 분기합니다: if (updated != calculated.Count)
+L000064 |             if (updated != calculated.Count) ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidDataException("계산 대상 SHOT과 현재 Recipe 배치가 일치하지 않습니다. 다시 계산해 주세요.") / 예외를 발생/전달합니다: throw new InvalidDataException("계산 대상 SHOT과 현재 Recipe 배치가 일치하지 않습니다. 다시 계산해 주세요.");
+L000065 |                 throw new InvalidDataException("계산 대상 SHOT과 현재 Recipe 배치가 일치하지 않습니다. 다시 계산해 주세요."); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: new SampleOffsetWritePlan(frame, mode, basis, rows.Values.ToArray(), display, updated) / 함수·델리게이트 또는 객체 생성자를 호출합니다: rows.Values.ToArray() / 호출자에게 값 또는 제어를 반환합니다: return new SampleOffsetWritePlan(frame, mode, basis, rows.Values.ToArray(), display, updated);
+L000066 |             return new SampleOffsetWritePlan(frame, mode, basis, rows.Values.ToArray(), display, updated); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Views.CSampleOffsetApplyPreview> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, System.Collections.Gene
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 구문 블록 경계입니다 · 소속 BuildSampleOffsetApplyPreviewAsync.
+L000068 |     } ⟦EOL⟧
+L000069 |  ⟦EOL⟧
+// 해설 L70: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string?> Drilling.UI.Menu.Menus.CMenuReview.SaveSampleOffsetApplyPreviewAsync(Drilling.UI.Views.CSampleReviewResultFrame, Drilling.UI.Views.CSampleOffsetApplyPreview)
+L000070 |     public async Task<string?> SaveSampleOffsetApplyPreviewAsync(CSampleReviewResultFrame frame, CSampleOffsetApplyPreview preview) ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 SaveSampleOffsetApplyPreviewAsync.
+L000071 |     { ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: ReferenceEquals(frame, plan.Frame) / 조건에 따라 분기합니다: if (preview is not SampleOffsetWritePlan plan || !ReferenceEquals(frame, plan.Frame) || !frame.RecipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase) || !frame.RecipeId.Equals(_selectedRecipeIdProvider(), Strin…)
+L000072 |         if (preview is not SampleOffsetWritePlan plan || !ReferenceEquals(frame, plan.Frame) ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase)
+L000073 |             || !frame.RecipeId.Equals(_lastRecipe?.Id, StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()
+L000074 |             || !frame.RecipeId.Equals(_selectedRecipeIdProvider(), StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("현재 Recipe에서 Offset 미리보기를 다시 열어 주세요.") / 예외를 발생/전달합니다: throw new InvalidOperationException("현재 Recipe에서 Offset 미리보기를 다시 열어 주세요.");
+L000075 |             throw new InvalidOperationException("현재 Recipe에서 Offset 미리보기를 다시 열어 주세요."); ⟦EOL⟧
+// 해설 L76: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다.") / 조건에 따라 분기합니다: if (IsInspectionNavigationLocked) / 예외를 발생/전달합니다: throw new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다.");
+L000076 |         if (IsInspectionNavigationLocked) throw new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다."); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleReviewBlockReason() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(reason) / 조건에 따라 분기합니다: if (SampleReviewBlockReason() is { } reason) / 예외를 발생/전달합니다: throw new InvalidOperationException(reason);
+L000077 |         if (SampleReviewBlockReason() is { } reason) throw new InvalidOperationException(reason); ⟦EOL⟧
+// 해설 L78: 함수·델리게이트 또는 객체 생성자를 호출합니다: frame.ResultStatus.Equals("COMPLETED", StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (!frame.ResultStatus.Equals("COMPLETED", StringComparison.OrdinalIgnoreCase))
+L000078 |         if (!frame.ResultStatus.Equals("COMPLETED", StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("완료된 검사 결과만 Review Offset에 적용할 수 있습니다.") / 예외를 발생/전달합니다: throw new InvalidOperationException("완료된 검사 결과만 Review Offset에 적용할 수 있습니다.");
+L000079 |             throw new InvalidOperationException("완료된 검사 결과만 Review Offset에 적용할 수 있습니다."); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Review Offset 저장 기능이 연결되지 않았습니다.") / 지역 변수를 선언합니다: var save = SaveSampleOffsetFromResultAsync ?? throw new InvalidOperationException("Review Offset 저장 기능이 연결되지 않았습니다."); / 예외를 발생/전달합니다: throw new InvalidOperationException("Review Offset 저장 기능이 연결되지 않았습니다.") / 변수의 초기값을 지정합니다: save = SaveSampleOffsetFromResultAsync ?? throw new InvalidOperationException("Review Offset 저장 기능이 연결되지 않았습니다.")
+L000080 |         var save = SaveSampleOffsetFromResultAsync ?? throw new InvalidOperationException("Review Offset 저장 기능이 연결되지 않았습니다."); ⟦EOL⟧
+// 해설 L81: 비동기 완료를 기다립니다: await save(frame.RecipeId, plan.Rows, frame.FilePath, plan.Basis) / 함수·델리게이트 또는 객체 생성자를 호출합니다: save(frame.RecipeId, plan.Rows, frame.FilePath, plan.Basis) / 지역 변수를 선언합니다: var saved = await save(frame.RecipeId, plan.Rows, frame.FilePath, plan.Basis); / 변수의 초기값을 지정합니다: saved = await save(frame.RecipeId, plan.Rows, frame.FilePath, plan.Basis)
+L000081 |         var saved = await save(frame.RecipeId, plan.Rows, frame.FilePath, plan.Basis); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: _statusReporter($"SAMPLE Review Offset 저장: {saved.FileName}") / 조건에 따라 분기합니다: if (saved is not null)
+L000082 |         if (saved is not null) _statusReporter($"SAMPLE Review Offset 저장: {saved.FileName}"); ⟦EOL⟧
+// 해설 L83: 호출자에게 값 또는 제어를 반환합니다: return saved?.FileName;
+L000083 |         return saved?.FileName; ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 SaveSampleOffsetApplyPreviewAsync.
+L000084 |     } ⟦EOL⟧
+L000085 |  ⟦EOL⟧
+// 해설 L86: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<bool> Drilling.UI.Menu.Menus.CMenuReview.RunSampleOffsetHistoryActionAsync(bool)
+L000086 |     public Task<bool> RunSampleOffsetHistoryActionAsync(bool initialize) ⟦EOL⟧
+// 해설 L87: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryActionAsync.
+L000087 |     { ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다.") / 조건에 따라 분기합니다: if (IsInspectionNavigationLocked) / 예외를 발생/전달합니다: throw new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다.");
+L000088 |         if (IsInspectionNavigationLocked) throw new InvalidOperationException("다른 검사 또는 정지 처리가 진행 중입니다."); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: SampleReviewBlockReason() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException(reason) / 조건에 따라 분기합니다: if (SampleReviewBlockReason() is { } reason) / 예외를 발생/전달합니다: throw new InvalidOperationException(reason);
+L000089 |         if (SampleReviewBlockReason() is { } reason) throw new InvalidOperationException(reason); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("Review Offset 작업이 연결되지 않았습니다.") / 지역 변수를 선언합니다: var change = ChangeSampleOffsetHistoryAsync ?? throw new InvalidOperationException("Review Offset 작업이 연결되지 않았습니다."); / 예외를 발생/전달합니다: throw new InvalidOperationException("Review Offset 작업이 연결되지 않았습니다.") / 변수의 초기값을 지정합니다: change = ChangeSampleOffsetHistoryAsync ?? throw new InvalidOperationException("Review Offset 작업이 연결되지 않았습니다.")
+L000090 |         var change = ChangeSampleOffsetHistoryAsync ?? throw new InvalidOperationException("Review Offset 작업이 연결되지 않았습니다."); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: change(initialize) / 호출자에게 값 또는 제어를 반환합니다: return change(initialize);
+L000091 |         return change(initialize); ⟦EOL⟧
+// 해설 L92: 구문 블록 경계입니다 · 소속 RunSampleOffsetHistoryActionAsync.
+L000092 |     } ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다.
+L000093 | } ⟦EOL⟧

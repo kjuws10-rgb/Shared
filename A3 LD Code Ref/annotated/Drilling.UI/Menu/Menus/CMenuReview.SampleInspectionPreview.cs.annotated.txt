@@ -1,0 +1,697 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.UI.Menu.Menus;
+L000001 | namespace Drilling.UI.Menu.Menus; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review;
+L000003 | using Drilling.Common.Review; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000004 | using Drilling.UI.Views; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Globalization;
+L000005 | using System.Globalization; ⟦EOL⟧
+L000006 |  ⟦EOL⟧
+// 해설 L7: 타입의 구조/상속 선언입니다: public sealed partial class CMenuReview
+L000007 | public sealed partial class CMenuReview ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다.
+L000008 | { ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(1, 1) / 변수의 초기값을 지정합니다: _sampleInspectionPreviewPreparationGate = new(1, 1)
+L000009 |     private readonly SemaphoreSlim _sampleInspectionPreviewPreparationGate = new(1, 1); ⟦EOL⟧
+// 해설 L10: 변수의 초기값을 지정합니다: _sampleInspectionPreviewCache = new(StringComparer.Ordinal)
+L000010 |     private readonly Dictionary<string, CSampleInspectionPreview> _sampleInspectionPreviewCache = ⟦EOL⟧
+// 해설 L11: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.Ordinal)
+L000011 |         new(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L12: 변수의 초기값을 지정합니다: _sampleReviewViewerGlassCache = new(StringComparer.Ordinal)
+L000012 |     private readonly Dictionary<string, ST_REVIEW_GLASS_PREVIEW> _sampleReviewViewerGlassCache = ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.Ordinal)
+L000013 |         new(StringComparer.Ordinal); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(_ => { }) / 변수의 초기값을 지정합니다: _sampleReviewViewerShotCommand = new(_ => { })
+L000014 |     private readonly CButtonCommand _sampleReviewViewerShotCommand = new(_ => { }); ⟦EOL⟧
+L000015 |  ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · object Drilling.UI.Menu.Menus.CMenuReview.ReviewViewerCamera
+L000016 |     public object ReviewViewerCamera => Camera; ⟦EOL⟧
+L000017 |  ⟦EOL⟧
+// 해설 L18: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuReview.PrepareSampleInspectionPreviewAsync(System.Threading.CancellationToken)
+L000018 |     public async Task PrepareSampleInspectionPreviewAsync(CancellationToken cancellationToken = default) ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000019 |     { ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider() / 지역 변수를 선언합니다: var selectedRecipeId = _selectedRecipeIdProvider(); / 변수의 초기값을 지정합니다: selectedRecipeId = _selectedRecipeIdProvider()
+L000020 |         var selectedRecipeId = _selectedRecipeIdProvider(); ⟦EOL⟧
+// 해설 L21: 조건에 따라 분기합니다: if (_lastRecipe is not null && _lastAllPlan is not null && (string.IsNullOrWhiteSpace(selectedRecipeId) || _lastRecipe.Id.Equals(selectedRecipeId, StringComparison.OrdinalIgnoreCase)))
+L000021 |         if (_lastRecipe is not null && _lastAllPlan is not null ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(selectedRecipeId)
+L000022 |             && (string.IsNullOrWhiteSpace(selectedRecipeId) ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lastRecipe.Id.Equals(selectedRecipeId, StringComparison.OrdinalIgnoreCase)
+L000023 |                 || _lastRecipe.Id.Equals(selectedRecipeId, StringComparison.OrdinalIgnoreCase))) ⟦EOL⟧
+// 해설 L24: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000024 |         { ⟦EOL⟧
+// 해설 L25: 호출자에게 값 또는 제어를 반환합니다: return;
+L000025 |             return; ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000026 |         } ⟦EOL⟧
+L000027 |  ⟦EOL⟧
+// 해설 L28: 비동기 완료를 기다립니다: await _sampleInspectionPreviewPreparationGate.WaitAsync(cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleInspectionPreviewPreparationGate.WaitAsync(cancellationToken)
+L000028 |         await _sampleInspectionPreviewPreparationGate.WaitAsync(cancellationToken); ⟦EOL⟧
+// 해설 L29: 예외 처리 범위입니다: try
+L000029 |         try ⟦EOL⟧
+// 해설 L30: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000030 |         { ⟦EOL⟧
+// 해설 L31: 값을 대상에 대입합니다: selectedRecipeId = _selectedRecipeIdProvider() / 함수·델리게이트 또는 객체 생성자를 호출합니다: _selectedRecipeIdProvider()
+L000031 |             selectedRecipeId = _selectedRecipeIdProvider(); ⟦EOL⟧
+// 해설 L32: 조건에 따라 분기합니다: if (_lastRecipe is not null && _lastAllPlan is not null && (string.IsNullOrWhiteSpace(selectedRecipeId) || _lastRecipe.Id.Equals(selectedRecipeId, StringComparison.OrdinalIgnoreCase)))
+L000032 |             if (_lastRecipe is not null && _lastAllPlan is not null ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(selectedRecipeId)
+L000033 |                 && (string.IsNullOrWhiteSpace(selectedRecipeId) ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: _lastRecipe.Id.Equals(selectedRecipeId, StringComparison.OrdinalIgnoreCase)
+L000034 |                     || _lastRecipe.Id.Equals(selectedRecipeId, StringComparison.OrdinalIgnoreCase))) ⟦EOL⟧
+// 해설 L35: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000035 |             { ⟦EOL⟧
+// 해설 L36: 호출자에게 값 또는 제어를 반환합니다: return;
+L000036 |                 return; ⟦EOL⟧
+// 해설 L37: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000037 |             } ⟦EOL⟧
+L000038 |  ⟦EOL⟧
+// 해설 L39: 비동기 완료를 기다립니다: await LoadSelectedRecipe(cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadSelectedRecipe(cancellationToken) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateFallbackRecipe() / 지역 변수를 선언합니다: var recipe = await LoadSelectedRecipe(cancellationToken) ?? CreateFallbackRecipe(); / 변수의 초기값을 지정합니다: recipe = await LoadSelectedRecipe(cancellationToken) ?? CreateFallbackRecipe()
+L000039 |             var recipe = await LoadSelectedRecipe(cancellationToken) ?? CreateFallbackRecipe(); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: cancellationToken.ThrowIfCancellationRequested()
+L000040 |             cancellationToken.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: ApplySplitBeamContext(recipe)
+L000041 |             ApplySplitBeamContext(recipe); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.CreateAllPlan(recipe, _selectedRunBeamNo) / 지역 변수를 선언합니다: var allPlan = _reviewManager.CreateAllPlan(recipe, _selectedRunBeamNo); / 변수의 초기값을 지정합니다: allPlan = _reviewManager.CreateAllPlan(recipe, _selectedRunBeamNo)
+L000042 |             var allPlan = _reviewManager.CreateAllPlan(recipe, _selectedRunBeamNo); ⟦EOL⟧
+// 해설 L43: 값을 대상에 대입합니다: _lastRecipe = recipe
+L000043 |             _lastRecipe = recipe; ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: _lastAllPlan = allPlan
+L000044 |             _lastAllPlan = allPlan; ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: _lastAllPlanBeamNo = _selectedRunBeamNo
+L000045 |             _lastAllPlanBeamNo = _selectedRunBeamNo; ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000046 |         } ⟦EOL⟧
+// 해설 L47: 종료 정리 구간입니다: finally
+L000047 |         finally ⟦EOL⟧
+// 해설 L48: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000048 |         { ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleInspectionPreviewPreparationGate.Release()
+L000049 |             _sampleInspectionPreviewPreparationGate.Release(); ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000050 |         } ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 PrepareSampleInspectionPreviewAsync.
+L000051 |     } ⟦EOL⟧
+L000052 |  ⟦EOL⟧
+// 해설 L53: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000053 |     public CSampleInspectionPreview BuildSampleInspectionPreview(CSampleInspectionPreviewRequest request) ⟦EOL⟧
+// 해설 L54: 구문 블록 경계입니다 · 소속 BuildSampleInspectionPreview.
+L000054 |     { ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(request)
+L000055 |         ArgumentNullException.ThrowIfNull(request); ⟦EOL⟧
+// 해설 L56: 조건에 따라 분기합니다: if (_lastRecipe is null || _lastAllPlan is null)
+L000056 |         if (_lastRecipe is null || _lastAllPlan is null) ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 BuildSampleInspectionPreview.
+L000057 |         { ⟦EOL⟧
+// 해설 L58: 함수·델리게이트 또는 객체 생성자를 호출합니다: CSampleInspectionPreview.Empty("INSPECTION 도면을 준비 중입니다.") / 호출자에게 값 또는 제어를 반환합니다: return CSampleInspectionPreview.Empty("INSPECTION 도면을 준비 중입니다.");
+L000058 |             return CSampleInspectionPreview.Empty("INSPECTION 도면을 준비 중입니다."); ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 BuildSampleInspectionPreview.
+L000059 |         } ⟦EOL⟧
+L000060 |  ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSampleInspectionPreviewCacheKey(request) / 지역 변수를 선언합니다: var key = CreateSampleInspectionPreviewCacheKey(request); / 변수의 초기값을 지정합니다: key = CreateSampleInspectionPreviewCacheKey(request)
+L000061 |         var key = CreateSampleInspectionPreviewCacheKey(request); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleInspectionPreviewCache.TryGetValue(key, out var cached) / 조건에 따라 분기합니다: if (_sampleInspectionPreviewCache.TryGetValue(key, out var cached)) / 호출자에게 값 또는 제어를 반환합니다: return cached;
+L000062 |         if (_sampleInspectionPreviewCache.TryGetValue(key, out var cached)) return cached; ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request, _lastAllPlan) / 지역 변수를 선언합니다: var preview = BuildSampleInspectionPreview(request, _lastAllPlan); / 변수의 초기값을 지정합니다: preview = BuildSampleInspectionPreview(request, _lastAllPlan)
+L000063 |         var preview = BuildSampleInspectionPreview(request, _lastAllPlan); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleInspectionPreviewCache.Clear() / 조건에 따라 분기합니다: if (_sampleInspectionPreviewCache.Count >= 32)
+L000064 |         if (_sampleInspectionPreviewCache.Count >= 32) _sampleInspectionPreviewCache.Clear(); ⟦EOL⟧
+// 해설 L65: 값을 대상에 대입합니다: _sampleInspectionPreviewCache[key] = preview
+L000065 |         _sampleInspectionPreviewCache[key] = preview; ⟦EOL⟧
+// 해설 L66: 호출자에게 값 또는 제어를 반환합니다: return preview;
+L000066 |         return preview; ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 BuildSampleInspectionPreview.
+L000067 |     } ⟦EOL⟧
+L000068 |  ⟦EOL⟧
+// 해설 L69: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000069 |     private static CSampleInspectionPreview BuildSampleInspectionPreview( ⟦EOL⟧
+// 해설 L70: 값별 결과식을 선택합니다: request.Mode switch { "ROUGH" => BuildSampleRoughInspectionPreview(request, plan), "FINE" => BuildSampleFineInspectionPreview(request, plan), "ALL SHOT" or "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT" => BuildSampleSelectionIns
+L000070 |         CSampleInspectionPreviewRequest request, ST_REVIEW_PLAN plan) => request.Mode switch ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 BuildSampleInspectionPreview.
+L000071 |     { ⟦EOL⟧
+// 해설 L72: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleRoughInspectionPreview(request, plan)
+L000072 |         "ROUGH" => BuildSampleRoughInspectionPreview(request, plan), ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleFineInspectionPreview(request, plan)
+L000073 |         "FINE" => BuildSampleFineInspectionPreview(request, plan), ⟦EOL⟧
+// 해설 L74: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleSelectionInspectionPreview(request, plan)
+L000074 |         "ALL SHOT" or "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT" => BuildSampleSelectionInspectionPreview(request, plan), ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ArgumentException("지원하지 않는 검사 모드입니다.", nameof(request)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: nameof(request) / 예외를 발생/전달합니다: throw new ArgumentException("지원하지 않는 검사 모드입니다.", nameof(request))
+L000075 |         _ => throw new ArgumentException("지원하지 않는 검사 모드입니다.", nameof(request)) ⟦EOL⟧
+// 해설 L76: 구문 블록 경계입니다 · 소속 BuildSampleInspectionPreview.
+L000076 |     }; ⟦EOL⟧
+L000077 |  ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000078 |     public CSampleReviewViewerSnapshot BuildSampleReviewViewer( ⟦EOL⟧
+// 해설 L79: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000079 |         CSampleInspectionPreviewRequest request, ⟦EOL⟧
+// 해설 L80: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000080 |         int selectedCellNo) ⟦EOL⟧
+// 해설 L81: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewer.
+L000081 |     { ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(request)
+L000082 |         ArgumentNullException.ThrowIfNull(request); ⟦EOL⟧
+// 해설 L83: 조건에 따라 분기합니다: if (_lastRecipe is null || _lastAllPlan is null)
+L000083 |         if (_lastRecipe is null || _lastAllPlan is null) ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: CSampleReviewViewerSnapshot.Empty("INSPECTION 도면을 준비 중입니다.") / 호출자에게 값 또는 제어를 반환합니다: return CSampleReviewViewerSnapshot.Empty("INSPECTION 도면을 준비 중입니다.");
+L000084 |             return CSampleReviewViewerSnapshot.Empty("INSPECTION 도면을 준비 중입니다."); ⟦EOL⟧
+L000085 |  ⟦EOL⟧
+// 해설 L86: 조건에 따라 결과식을 선택합니다: request.Mode == "RESULT EDIT" ? SampleResultMotion : null / 지역 변수를 선언합니다: var motion = request.Mode == "RESULT EDIT" ? SampleResultMotion : null; / 변수의 초기값을 지정합니다: motion = request.Mode == "RESULT EDIT" ? SampleResultMotion : null
+L000086 |         var motion = request.Mode == "RESULT EDIT" ? SampleResultMotion : null; ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: request = request with { SelectedShots = motion.Targets } / 값을 대상에 대입합니다: SelectedShots = motion.Targets / 조건에 따라 분기합니다: if (motion is not null)
+L000087 |         if (motion is not null) request = request with { SelectedShots = motion.Targets }; ⟦EOL⟧
+// 해설 L88: 지역 변수를 선언합니다: var plan = _lastAllPlan; / 변수의 초기값을 지정합니다: plan = _lastAllPlan
+L000088 |         var plan = _lastAllPlan; ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleInspectionPreview(request) / 지역 변수를 선언합니다: var inspectionPreview = BuildSampleInspectionPreview(request); / 변수의 초기값을 지정합니다: inspectionPreview = BuildSampleInspectionPreview(request)
+L000089 |         var inspectionPreview = BuildSampleInspectionPreview(request); ⟦EOL⟧
+// 해설 L90: 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => target.ShotKey) .ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => target.ShotKey) / 지역 변수를 선언합니다: var targetKeys = inspectionPreview.Targets .Select(target => target.ShotKey) .ToHashSet(StringComparer.OrdinalIgnoreCase); / 변수의 초기값을 지정합니다: targetKeys = inspectionPreview.Targets .Select(target => target.ShotKey) .ToHashSet(StringComparer.OrdinalIgnoreCase)
+L000090 |         var targetKeys = inspectionPreview.Targets ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000091 |             .Select(target => target.ShotKey) ⟦EOL⟧
+// 해설 L92: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000092 |             .ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => target.CellNo) .Where(cellNo => cellNo > 0) .ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => target.CellNo) .Where(cellNo => cellNo > 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => target.CellNo) / 지역 변수를 선언합니다: var targetCellNos = inspectionPreview.Targets .Select(target => target.CellNo) .Where(cellNo => cellNo > 0) .ToHashSet(); / 변수의 초기값을 지정합니다: targetCellNos = inspectionPreview.Targets .Select(t
+L000093 |         var targetCellNos = inspectionPreview.Targets ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000094 |             .Select(target => target.CellNo) ⟦EOL⟧
+// 해설 L95: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000095 |             .Where(cellNo => cellNo > 0) ⟦EOL⟧
+// 해설 L96: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000096 |             .ToHashSet(); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GetCellPoints(selectedCellNo) / 조건에 따라 결과식을 선택합니다: selectedCellNo > 0 && plan.GetCellPoints(selectedCellNo).Count > 0 ? selectedCellNo : inspectionPreview.Targets.FirstOrDefault()?.CellNo ?? plan.Points.FirstOrDefault(point => point.CellNo > 0)?.CellNo ?? 0 / 지역 변수를 선언합니다: var normalizedCellNo = selectedCellNo > 0 && plan.GetCellPoints(selectedCellNo).Count > 0 ? selectedCellNo : inspectionPreview.Targets.FirstOrDefault()?.CellNo ?? plan.Points.FirstOrDefault(point => point.CellNo > 0)?.CellNo ?? 0; / 변
+L000097 |         var normalizedCellNo = selectedCellNo > 0 && plan.GetCellPoints(selectedCellNo).Count > 0 ⟦EOL⟧
+// 해설 L98: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000098 |             ? selectedCellNo ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets.FirstOrDefault()
+L000099 |             : inspectionPreview.Targets.FirstOrDefault()?.CellNo ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.FirstOrDefault(point => point.CellNo > 0)
+L000100 |                 ?? plan.Points.FirstOrDefault(point => point.CellNo > 0)?.CellNo ?? 0; ⟦EOL⟧
+L000101 |  ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetOrBuildSampleReviewViewerGlass(request, inspectionPreview) / 지역 변수를 선언합니다: var glassPreview = GetOrBuildSampleReviewViewerGlass(request, inspectionPreview); / 변수의 초기값을 지정합니다: glassPreview = GetOrBuildSampleReviewViewerGlass(request, inspectionPreview)
+L000102 |         var glassPreview = GetOrBuildSampleReviewViewerGlass(request, inspectionPreview); ⟦EOL⟧
+// 해설 L103: 함수·델리게이트 또는 객체 생성자를 호출합니다: SetCameraPreviewGeometry(glassPreview)
+L000103 |         SetCameraPreviewGeometry(glassPreview); ⟦EOL⟧
+// 해설 L104: 함수·델리게이트 또는 객체 생성자를 호출합니다: glassPreview.CellLabels.Select(label => new CSampleCellPreviewLabel( label.CellNo, label.CanvasCenterX, label.CanvasCenterY, label.DesignWidth, label.DesignHeight) { IsSelected = label.CellNo == normalizedCellNo, HasSele… / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CSampleCellPreviewLabel( label.CellNo, label.CanvasCenterX, label.CanvasCenterY, label.DesignWidth, label.DesignHeight) { IsSelected = label.CellNo == normalizedCellNo, HasSelectedShots = targetCellNos.Contains(label… / 지역 변수를 선언합니다: var labels = glassPrevie
+L000104 |         var labels = glassPreview.CellLabels.Select(label => new CSampleCellPreviewLabel( ⟦EOL⟧
+// 해설 L105: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000105 |             label.CellNo, ⟦EOL⟧
+// 해설 L106: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000106 |             label.CanvasCenterX, ⟦EOL⟧
+// 해설 L107: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000107 |             label.CanvasCenterY, ⟦EOL⟧
+// 해설 L108: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000108 |             label.DesignWidth, ⟦EOL⟧
+// 해설 L109: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000109 |             label.DesignHeight) ⟦EOL⟧
+// 해설 L110: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewer.
+L000110 |         { ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: IsSelected = label.CellNo == normalizedCellNo
+L000111 |             IsSelected = label.CellNo == normalizedCellNo, ⟦EOL⟧
+// 해설 L112: 값을 대상에 대입합니다: HasSelectedShots = targetCellNos.Contains(label.CellNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targetCellNos.Contains(label.CellNo)
+L000112 |             HasSelectedShots = targetCellNos.Contains(label.CellNo) ⟦EOL⟧
+// 해설 L113: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000113 |         }).ToArray(); ⟦EOL⟧
+// 해설 L114: 함수·델리게이트 또는 객체 생성자를 호출합니다: BuildSampleReviewViewerShotRows(plan, normalizedCellNo, targetKeys, motion?.ActiveShot) / 지역 변수를 선언합니다: var shotRows = BuildSampleReviewViewerShotRows(plan, normalizedCellNo, targetKeys, motion?.ActiveShot); / 변수의 초기값을 지정합니다: shotRows = BuildSampleReviewViewerShotRows(plan, normalizedCellNo, targetKeys, motion?.ActiveShot)
+L000114 |         var shotRows = BuildSampleReviewViewerShotRows(plan, normalizedCellNo, targetKeys, motion?.ActiveShot); ⟦EOL⟧
+// 해설 L115: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GetCellPoints(normalizedCellNo) .Select(point => point.HeadNo) .Where(headNo => headNo > 0) .Distinct() .Order() .Select(headNo => $"H{headNo:00}") .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GetCellPoints(normalizedCellNo) .Select(point => point.HeadNo) .Where(headNo => headNo > 0) .Distinct() .Order() .Select(headNo => $"H{headNo:00}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GetCellPoints(normalizedCellNo) .Select(point => point.HeadNo) .Where(headNo => headNo > 0) .Distinct() .Order() / 함수·델리게이트 또는 객체 생성자
+L000115 |         var heads = plan.GetCellPoints(normalizedCellNo) ⟦EOL⟧
+// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000116 |             .Select(point => point.HeadNo) ⟦EOL⟧
+// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000117 |             .Where(headNo => headNo > 0) ⟦EOL⟧
+// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000118 |             .Distinct() ⟦EOL⟧
+// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000119 |             .Order() ⟦EOL⟧
+// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000120 |             .Select(headNo => $"H{headNo:00}") ⟦EOL⟧
+// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000121 |             .ToArray(); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(" / ", heads) / 조건에 따라 결과식을 선택합니다: heads.Length == 0 ? "HEAD 미배정" : string.Join(" / ", heads) / 지역 변수를 선언합니다: var headText = heads.Length == 0 ? "HEAD 미배정" : string.Join(" / ", heads); / 변수의 초기값을 지정합니다: headText = heads.Length == 0 ? "HEAD 미배정" : string.Join(" / ", heads)
+L000122 |         var headText = heads.Length == 0 ? "HEAD 미배정" : string.Join(" / ", heads); ⟦EOL⟧
+// 해설 L123: 지역 변수를 선언합니다: var summary = inspectionPreview.Summary; / 변수의 초기값을 지정합니다: summary = inspectionPreview.Summary
+L000123 |         var summary = inspectionPreview.Summary; ⟦EOL⟧
+// 해설 L124: 조건에 따라 분기합니다: if (motion is not null)
+L000124 |         if (motion is not null) ⟦EOL⟧
+// 해설 L125: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewer.
+L000125 |         { ⟦EOL⟧
+// 해설 L126: 값을 대상에 대입합니다: summary = $"{motion.Operation} · {motion.Step}"
+L000126 |             summary = $"{motion.Operation} · {motion.Step}"; ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.FindPoint(shot.CellNo, shot.ShotNo) / 조건에 따라 분기합니다: if (motion.ActiveShot is { } shot && plan.FindPoint(shot.CellNo, shot.ShotNo) is { } point)
+L000127 |             if (motion.ActiveShot is { } shot && plan.FindPoint(shot.CellNo, shot.ShotNo) is { } point) ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: ToMatrixShotName(point) / 복합 대입 또는 이벤트 구독/해지 표현입니다: summary += $" · CELL {point.CellNo:00} / {ToMatrixShotName(point)} · BEAM {motion.BeamNo}"
+L000128 |                 summary += $" · CELL {point.CellNo:00} / {ToMatrixShotName(point)} · BEAM {motion.BeamNo}"; ⟦EOL⟧
+// 해설 L129: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewer.
+L000129 |         } ⟦EOL⟧
+// 해설 L130: 함수·델리게이트 또는 객체 생성자를 호출합니다: new( glassPreview.Image, glassPreview.InspectionOverlayImage, labels, summary, normalizedCellNo, normalizedCellNo > 0 ? $"SHOT VIEW · CELL {normalizedCellNo:00} · {headText}" : "SHOT VIEW", shotRows, shotRows.Count) / 호출자에게 값 또는 제어를 반환합니다: return new( glassPreview.Image, glassPreview.InspectionOverlayImage, labels, summary, normalizedCellNo, normalizedCellNo > 0 ? $"SHOT VIEW · CELL {normalizedCellNo:00} · {headText}" : "SHOT VIEW", shotRows, shotRows.Count);
+L000130 |         return new( ⟦EOL⟧
+// 해설 L131: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000131 |             glassPreview.Image, ⟦EOL⟧
+// 해설 L132: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000132 |             glassPreview.InspectionOverlayImage, ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000133 |             labels, ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000134 |             summary, ⟦EOL⟧
+// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000135 |             normalizedCellNo, ⟦EOL⟧
+// 해설 L136: 조건에 따라 결과식을 선택합니다: normalizedCellNo > 0 ? $"SHOT VIEW · CELL {normalizedCellNo:00} · {headText}" : "SHOT VIEW"
+L000136 |             normalizedCellNo > 0 ? $"SHOT VIEW · CELL {normalizedCellNo:00} · {headText}" : "SHOT VIEW", ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000137 |             shotRows, ⟦EOL⟧
+// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleReviewViewerSnapshot Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewer(Drilling.UI.Views.CSampleInspectionPreviewRequest, int)
+L000138 |             shotRows.Count); ⟦EOL⟧
+// 해설 L139: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewer.
+L000139 |     } ⟦EOL⟧
+L000140 |  ⟦EOL⟧
+// 해설 L141: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CMenuReview.RefreshSampleReviewViewerCamera(double, double)
+L000141 |     public void RefreshSampleReviewViewerCamera(double viewportWidth, double viewportHeight) => ⟦EOL⟧
+// 해설 L142: 함수·델리게이트 또는 객체 생성자를 호출합니다: RefreshCameraFeedback(viewportWidth, viewportHeight)
+L000142 |         RefreshCameraFeedback(viewportWidth, viewportHeight); ⟦EOL⟧
+L000143 |  ⟦EOL⟧
+// 해설 L144: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000144 |     private static CSampleInspectionPreview BuildSampleSelectionInspectionPreview( ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000145 |         CSampleInspectionPreviewRequest request, ST_REVIEW_PLAN plan) ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000146 |     { ⟦EOL⟧
+// 해설 L147: 지역 변수를 선언합니다: var mode = request.Mode; / 변수의 초기값을 지정합니다: mode = request.Mode
+L000147 |         var mode = request.Mode; ⟦EOL⟧
+L000148 |  ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: request.SelectedShots .Where(shot => shot.CellNo > 0 && shot.ShotNo > 0) .Select(shot => CReviewManager.ToShotKey(shot.CellNo, shot.ShotNo)) .ToHashSet(StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.SelectedShots .Where(shot => shot.CellNo > 0 && shot.ShotNo > 0) .Select(shot => CReviewManager.ToShotKey(shot.CellNo, shot.ShotNo)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.SelectedShots .Where(shot => shot.CellNo > 0 && shot.ShotNo > 0) / 지역 변수를 선언합니다: var selectedKeys = request.SelectedShot
+L000149 |         var selectedKeys = request.SelectedShots ⟦EOL⟧
+// 해설 L150: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000150 |             .Where(shot => shot.CellNo > 0 && shot.ShotNo > 0) ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewManager.ToShotKey(shot.CellNo, shot.ShotNo)
+L000151 |             .Select(shot => CReviewManager.ToShotKey(shot.CellNo, shot.ShotNo)) ⟦EOL⟧
+// 해설 L152: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000152 |             .ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+L000153 |  ⟦EOL⟧
+// 해설 L154: 지역 변수를 선언합니다: IReadOnlyList<ST_REVIEW_PLAN_POINT> inspectionPoints = []; / 변수의 초기값을 지정합니다: inspectionPoints = []
+L000154 |         IReadOnlyList<ST_REVIEW_PLAN_POINT> inspectionPoints = []; ⟦EOL⟧
+// 해설 L155: 조건에 따라 분기합니다: if (mode is "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT")
+L000155 |         if (mode is "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT") ⟦EOL⟧
+// 해설 L156: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000156 |         { ⟦EOL⟧
+// 해설 L157: 값을 대상에 대입합니다: inspectionPoints = selectedKeys .Select(key => TryParseShotKey(key, out var cellNo, out var shotNo) ? plan.FindPoint(cellNo, shotNo) : null) .OfType<ST_REVIEW_PLAN_POINT>().Where(IsSampleReviewTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedKeys .Select(key => TryParseShotKey(key, out var cellNo, out var shotNo) ? plan.FindPoint(cellNo, shotNo) : null) .OfType<ST_REVIEW_PLAN_POINT>().Where(IsSampleReviewTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedKeys .Select(key => TryParseShotKey(key, out var cellNo,
+L000157 |             inspectionPoints = selectedKeys ⟦EOL⟧
+// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: TryParseShotKey(key, out var cellNo, out var shotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.FindPoint(cellNo, shotNo) / 조건에 따라 결과식을 선택합니다: TryParseShotKey(key, out var cellNo, out var shotNo) ? plan.FindPoint(cellNo, shotNo) : null
+L000158 |                 .Select(key => TryParseShotKey(key, out var cellNo, out var shotNo) ? plan.FindPoint(cellNo, shotNo) : null) ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000159 |                 .OfType<ST_REVIEW_PLAN_POINT>().Where(IsSampleReviewTarget).ToArray(); ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000160 |         } ⟦EOL⟧
+L000161 |  ⟦EOL⟧
+// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPoints .Select(ToSampleTarget) .DistinctBy(target => target.ShotKey, StringComparer.OrdinalIgnoreCase) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPoints .Select(ToSampleTarget) .DistinctBy(target => target.ShotKey, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPoints .Select(ToSampleTarget) / 지역 변수를 선언합니다: var targets = inspectionPoints .Select(ToSampleTarget) .DistinctBy(target => target.ShotKey, StringComparer.OrdinalIgnoreCase) .ToArray(); / 변수의 초기값을 지정합니다: targ
+L000162 |         var targets = inspectionPoints ⟦EOL⟧
+// 해설 L163: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000163 |             .Select(ToSampleTarget) ⟦EOL⟧
+// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000164 |             .DistinctBy(target => target.ShotKey, StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L165: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000165 |             .ToArray(); ⟦EOL⟧
+// 해설 L166: 지역 변수를 선언합니다: var summary = mode switch { "SELECT SHOT" => $"SELECT SHOT · 검사 대상 {targets.Length:N0}개", "SELECT LINE" => $"SELECT LINE · 검사 대상 {targets.Length:N0}개", "RESULT EDIT" => $"RESULT EDIT · 대기 · 선택 SHOT {targets.Length:N0}개", _ => $"AL / 값별 결과식을 선택합니다: mode switch { "SELECT SHOT" => $"SELECT SHOT · 검사 대상 {targets.Length:N0}개", "SELECT LINE" => $"SELECT LINE · 검사 대상 {targets.Length:N0}개", "RESULT EDIT" => $"RESULT EDIT · 대기 · 선택 SHOT {targets.Length:N0}개", _ => $"ALL SHOT · 검사 대상 / 변수의 초기값을 지정합니다: summary = mode switch { "SELE
+L000166 |         var summary = mode switch ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000167 |         { ⟦EOL⟧
+// 해설 L168: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000168 |             "SELECT SHOT" => $"SELECT SHOT · 검사 대상 {targets.Length:N0}개", ⟦EOL⟧
+// 해설 L169: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000169 |             "SELECT LINE" => $"SELECT LINE · 검사 대상 {targets.Length:N0}개", ⟦EOL⟧
+// 해설 L170: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000170 |             "RESULT EDIT" => $"RESULT EDIT · 대기 · 선택 SHOT {targets.Length:N0}개", ⟦EOL⟧
+// 해설 L171: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Count(IsSampleReviewTarget)
+L000171 |             _ => $"ALL SHOT · 검사 대상 {plan.Points.Count(IsSampleReviewTarget):N0}개" ⟦EOL⟧
+// 해설 L172: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000172 |         }; ⟦EOL⟧
+// 해설 L173: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], summary) { Targets = mode == "ALL SHOT" ? plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() : targets, DisplayShots = mode == "ALL SHOT" ? plan.Points.Select(ToSampleTarget).ToA… / 호출자에게 값 또는 제어를 반환합니다: return new(null, null, [], summary) { Targets = mode == "ALL SHOT" ? plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() : targets, DisplayShots = mode == "ALL SHOT" ? plan.Points.Select(ToSampleTarget).ToArra
+L000173 |         return new(null, null, [], summary) ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000174 |         { ⟦EOL⟧
+// 해설 L175: 값을 대상에 대입합니다: Targets = mode == "ALL SHOT" ? plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() : targets / 조건에 따라 결과식을 선택합니다: mode == "ALL SHOT" ? plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() : targets
+L000175 |             Targets = mode == "ALL SHOT" ⟦EOL⟧
+// 해설 L176: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(IsSampleReviewTarget)
+L000176 |                 ? plan.Points.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() ⟦EOL⟧
+// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000177 |                 : targets, ⟦EOL⟧
+// 해설 L178: 값을 대상에 대입합니다: DisplayShots = mode == "ALL SHOT" ? plan.Points.Select(ToSampleTarget).ToArray() : targets / 조건에 따라 결과식을 선택합니다: mode == "ALL SHOT" ? plan.Points.Select(ToSampleTarget).ToArray() : targets
+L000178 |             DisplayShots = mode == "ALL SHOT" ⟦EOL⟧
+// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Select(ToSampleTarget)
+L000179 |                 ? plan.Points.Select(ToSampleTarget).ToArray() ⟦EOL⟧
+// 해설 L180: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleSelectionInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000180 |                 : targets ⟦EOL⟧
+// 해설 L181: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000181 |         }; ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 BuildSampleSelectionInspectionPreview.
+L000182 |     } ⟦EOL⟧
+L000183 |  ⟦EOL⟧
+// 해설 L184: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000184 |     private string CreateSampleInspectionPreviewCacheKey(CSampleInspectionPreviewRequest request) => ⟦EOL⟧
+// 해설 L185: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join("|", _lastRecipe?.Id ?? "", _lastAllPlan?.CreatedAt.ToString("O", CultureInfo.InvariantCulture) ?? "", request.Mode, string.Join(",", request.HeadNos.Order()), request.UseHeadCellScope, request.FineLineCount,…
+L000185 |         string.Join("|", ⟦EOL⟧
+// 해설 L186: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000186 |             _lastRecipe?.Id ?? "", ⟦EOL⟧
+// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: .CreatedAt.ToString("O", CultureInfo.InvariantCulture)
+L000187 |             _lastAllPlan?.CreatedAt.ToString("O", CultureInfo.InvariantCulture) ?? "", ⟦EOL⟧
+// 해설 L188: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000188 |             request.Mode, ⟦EOL⟧
+// 해설 L189: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(",", request.HeadNos.Order()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.HeadNos.Order()
+L000189 |             string.Join(",", request.HeadNos.Order()), ⟦EOL⟧
+// 해설 L190: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000190 |             request.UseHeadCellScope, ⟦EOL⟧
+// 해설 L191: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000191 |             request.FineLineCount, ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000192 |             request.InspectionMethod, ⟦EOL⟧
+// 해설 L193: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000193 |             request.BeamNo, ⟦EOL⟧
+// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(",", request.RoughRepresentativeShotKeys.Order(StringComparer.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.RoughRepresentativeShotKeys.Order(StringComparer.OrdinalIgnoreCase)
+L000194 |             string.Join(",", request.RoughRepresentativeShotKeys.Order(StringComparer.OrdinalIgnoreCase)), ⟦EOL⟧
+// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(",", request.SelectedShots.OrderBy(shot => shot.CellNo).ThenBy(shot => shot.ShotNo) .Select(shot => $"{shot.CellNo}:{shot.ShotNo}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.SelectedShots.OrderBy(shot => shot.CellNo).ThenBy(shot => shot.ShotNo) .Select(shot => $"{shot.CellNo}:{shot.ShotNo}") / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.SelectedShots.OrderBy(shot => shot.CellNo).ThenBy(shot => shot.ShotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.SelectedShots.OrderBy(shot => shot.CellNo)
+L000195 |             string.Join(",", request.SelectedShots.OrderBy(shot => shot.CellNo).ThenBy(shot => shot.ShotNo) ⟦EOL⟧
+// 해설 L196: 선언·서명/매개변수·접근 조건입니다 · string Drilling.UI.Menu.Menus.CMenuReview.CreateSampleInspectionPreviewCacheKey(Drilling.UI.Views.CSampleInspectionPreviewRequest)
+L000196 |                 .Select(shot => $"{shot.CellNo}:{shot.ShotNo}"))); ⟦EOL⟧
+L000197 |  ⟦EOL⟧
+// 해설 L198: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000198 |     private ST_REVIEW_GLASS_PREVIEW GetOrBuildSampleReviewViewerGlass( ⟦EOL⟧
+// 해설 L199: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000199 |         CSampleInspectionPreviewRequest request, ⟦EOL⟧
+// 해설 L200: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000200 |         CSampleInspectionPreview inspectionPreview) ⟦EOL⟧
+// 해설 L201: 구문 블록 경계입니다 · 소속 GetOrBuildSampleReviewViewerGlass.
+L000201 |     { ⟦EOL⟧
+// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateSampleInspectionPreviewCacheKey(request) / 지역 변수를 선언합니다: var key = "REVIEW_VIEWER|" + CreateSampleInspectionPreviewCacheKey(request); / 변수의 초기값을 지정합니다: key = "REVIEW_VIEWER|" + CreateSampleInspectionPreviewCacheKey(request)
+L000202 |         var key = "REVIEW_VIEWER|" + CreateSampleInspectionPreviewCacheKey(request); ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleReviewViewerGlassCache.TryGetValue(key, out var cached) / 조건에 따라 분기합니다: if (_sampleReviewViewerGlassCache.TryGetValue(key, out var cached)) / 호출자에게 값 또는 제어를 반환합니다: return cached;
+L000203 |         if (_sampleReviewViewerGlassCache.TryGetValue(key, out var cached)) return cached; ⟦EOL⟧
+L000204 |  ⟦EOL⟧
+// 해설 L205: 지역 변수를 선언합니다: var plan = _lastAllPlan!; / 변수의 초기값을 지정합니다: plan = _lastAllPlan!
+L000205 |         var plan = _lastAllPlan!; ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: request.Mode.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.Mode.Trim() / 지역 변수를 선언합니다: var mode = request.Mode.Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: mode = request.Mode.Trim().ToUpperInvariant()
+L000206 |         var mode = request.Mode.Trim().ToUpperInvariant(); ⟦EOL⟧
+// 해설 L207: 조건에 따라 결과식을 선택합니다: inspectionPreview.DisplayShots.Count > 0 ? inspectionPreview.DisplayShots : inspectionPreview.Targets / 지역 변수를 선언합니다: var displayTargets = inspectionPreview.DisplayShots.Count > 0 ? inspectionPreview.DisplayShots : inspectionPreview.Targets; / 변수의 초기값을 지정합니다: displayTargets = inspectionPreview.DisplayShots.Count > 0 ? inspectionPreview.DisplayShots : inspectionPreview.Targets
+L000207 |         var displayTargets = inspectionPreview.DisplayShots.Count > 0 ⟦EOL⟧
+// 해설 L208: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000208 |             ? inspectionPreview.DisplayShots ⟦EOL⟧
+// 해설 L209: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000209 |             : inspectionPreview.Targets; ⟦EOL⟧
+// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: displayTargets .Select(target => FindPointByShotKey(plan, target.ShotKey)) .OfType<ST_REVIEW_PLAN_POINT>() .DistinctBy(point => point.ShotKey, StringComparer.OrdinalIgnoreCase) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayTargets .Select(target => FindPointByShotKey(plan, target.ShotKey)) .OfType<ST_REVIEW_PLAN_POINT>() .DistinctBy(point => point.ShotKey, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayTargets .Select(target => FindPointByShotKey(plan, target.ShotKey)) .OfType<ST_REVI
+L000210 |         var displayPoints = displayTargets ⟦EOL⟧
+// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindPointByShotKey(plan, target.ShotKey)
+L000211 |             .Select(target => FindPointByShotKey(plan, target.ShotKey)) ⟦EOL⟧
+// 해설 L212: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000212 |             .OfType<ST_REVIEW_PLAN_POINT>() ⟦EOL⟧
+// 해설 L213: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000213 |             .DistinctBy(point => point.ShotKey, StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L214: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000214 |             .ToArray(); ⟦EOL⟧
+// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => FindPointByShotKey(plan, target.ShotKey)) .OfType<ST_REVIEW_PLAN_POINT>() .DistinctBy(point => point.ShotKey, StringComparer.OrdinalIgnoreCase) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => FindPointByShotKey(plan, target.ShotKey)) .OfType<ST_REVIEW_PLAN_POINT>() .DistinctBy(point => point.ShotKey, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: inspectionPreview.Targets .Select(target => FindPointByShotKey(plan,
+L000215 |         var targetPoints = inspectionPreview.Targets ⟦EOL⟧
+// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: FindPointByShotKey(plan, target.ShotKey)
+L000216 |             .Select(target => FindPointByShotKey(plan, target.ShotKey)) ⟦EOL⟧
+// 해설 L217: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000217 |             .OfType<ST_REVIEW_PLAN_POINT>() ⟦EOL⟧
+// 해설 L218: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000218 |             .DistinctBy(point => point.ShotKey, StringComparer.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L219: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000219 |             .ToArray(); ⟦EOL⟧
+// 해설 L220: 지역 변수를 선언합니다: var inspectionPoints = mode switch { "ALL SHOT" => [], "FINE" => displayPoints, _ => targetPoints }; / 값별 결과식을 선택합니다: mode switch { "ALL SHOT" => [], "FINE" => displayPoints, _ => targetPoints } / 변수의 초기값을 지정합니다: inspectionPoints = mode switch { "ALL SHOT" => [], "FINE" => displayPoints, _ => targetPoints }
+L000220 |         var inspectionPoints = mode switch ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 GetOrBuildSampleReviewViewerGlass.
+L000221 |         { ⟦EOL⟧
+// 해설 L222: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000222 |             "ALL SHOT" => [], ⟦EOL⟧
+// 해설 L223: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000223 |             "FINE" => displayPoints, ⟦EOL⟧
+// 해설 L224: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000224 |             _ => targetPoints ⟦EOL⟧
+// 해설 L225: 구문 블록 경계입니다 · 소속 GetOrBuildSampleReviewViewerGlass.
+L000225 |         }; ⟦EOL⟧
+// 해설 L226: 지역 변수를 선언합니다: var inspectionRule = mode switch { "ROUGH" => EN_REVIEW_CORRECTION_RULE.Rough, "FINE" => EN_REVIEW_CORRECTION_RULE.Fine, _ => (EN_REVIEW_CORRECTION_RULE?)null }; / 값별 결과식을 선택합니다: mode switch { "ROUGH" => EN_REVIEW_CORRECTION_RULE.Rough, "FINE" => EN_REVIEW_CORRECTION_RULE.Fine, _ => (EN_REVIEW_CORRECTION_RULE?)null } / 변수의 초기값을 지정합니다: inspectionRule = mode switch { "ROUGH" => EN_REVIEW_CORRECTION_RULE.Rough, "FINE" => EN_REVIEW_CORRECTION_RULE.Fine, _ => (EN_REVIEW_CORRECTION_RULE?)null }
+L000226 |         var inspectionRule = mode switch ⟦EOL⟧
+// 해설 L227: 구문 블록 경계입니다 · 소속 GetOrBuildSampleReviewViewerGlass.
+L000227 |         { ⟦EOL⟧
+// 해설 L228: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000228 |             "ROUGH" => EN_REVIEW_CORRECTION_RULE.Rough, ⟦EOL⟧
+// 해설 L229: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000229 |             "FINE" => EN_REVIEW_CORRECTION_RULE.Fine, ⟦EOL⟧
+// 해설 L230: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000230 |             _ => (EN_REVIEW_CORRECTION_RULE?)null ⟦EOL⟧
+// 해설 L231: 구문 블록 경계입니다 · 소속 GetOrBuildSampleReviewViewerGlass.
+L000231 |         }; ⟦EOL⟧
+// 해설 L232: 조건에 따라 결과식을 선택합니다: mode == "ROUGH" ? targetPoints .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .Select(group => new ST_REVIEW_SCOPE_TARGET(group.Key.HeadNo, group.Key.CellNo)) .ToArray() : null / 지역 변수를 선언합니다: IReadOnlyList<ST_REVIEW_SCOPE_TARGET>? scopeTargets = mode == "ROUGH" ? targetPoints .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .Select(group => new ST_REVIEW_SCOPE_TARGET(group.Key.Head / 변수의 초기값을 지정합니다: scopeTargets = mode == "ROUGH" ? target
+L000232 |         IReadOnlyList<ST_REVIEW_SCOPE_TARGET>? scopeTargets = mode == "ROUGH" ⟦EOL⟧
+// 해설 L233: 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .Select(group => new ST_REVIEW_SCOPE_TARGET(group.Key.HeadNo, group.Key.CellNo)) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .Select(group => new ST_REVIEW_SCOPE_TARGET(group.Key.HeadNo, group.Key.CellNo)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? p
+L000233 |             ? targetPoints ⟦EOL⟧
+// 해설 L234: 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? point.CellNo : 0
+L000234 |                 .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) ⟦EOL⟧
+// 해설 L235: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_SCOPE_TARGET(group.Key.HeadNo, group.Key.CellNo)
+L000235 |                 .Select(group => new ST_REVIEW_SCOPE_TARGET(group.Key.HeadNo, group.Key.CellNo)) ⟦EOL⟧
+// 해설 L236: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000236 |                 .ToArray() ⟦EOL⟧
+// 해설 L237: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000237 |             : null; ⟦EOL⟧
+// 해설 L238: 조건에 따라 결과식을 선택합니다: mode is "ALL SHOT" or "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT" ? targetPoints.Select(point => point.CellNo).Where(cellNo => cellNo > 0).ToHashSet() : null / 지역 변수를 선언합니다: IReadOnlySet<int>? filledCellNos = mode is "ALL SHOT" or "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT" ? targetPoints.Select(point => point.CellNo).Where(cellNo => cellNo > 0).ToHashSet() : null; / 변수의 초기값을 지정합니다: filledCellNos = mode is "ALL SHOT" or "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT" ? targetPoints.Select(point => point.Cell
+L000238 |         IReadOnlySet<int>? filledCellNos = mode is "ALL SHOT" or "SELECT SHOT" or "SELECT LINE" or "RESULT EDIT" ⟦EOL⟧
+// 해설 L239: 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints.Select(point => point.CellNo).Where(cellNo => cellNo > 0).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints.Select(point => point.CellNo).Where(cellNo => cellNo > 0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints.Select(point => point.CellNo)
+L000239 |             ? targetPoints.Select(point => point.CellNo).Where(cellNo => cellNo > 0).ToHashSet() ⟦EOL⟧
+// 해설 L240: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000240 |             : null; ⟦EOL⟧
+// 해설 L241: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewGlassPreviewBuilder.Build( _lastRecipe!, plan.CellCount, showShotPoints: false, inspectionPoints: inspectionPoints, inspectionRule: inspectionRule, scopeTargets: scopeTargets, scopePoints: mode == "ROUGH" ? plan.P… / 지역 변수를 선언합니다: var glassPreview = CReviewGlassPreviewBuilder.Build( _lastRecipe!, plan.CellCount, showShotPoints: false, inspectionPoints: inspectionPoints, inspectionRule: inspectionRule, scopeTargets: scopeTargets, scopePoints: mode == "ROUGH" / 변수의 초기값을 지정합니다: glassPreview = CReviewGlas
+L000241 |         var glassPreview = CReviewGlassPreviewBuilder.Build( ⟦EOL⟧
+// 해설 L242: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000242 |             _lastRecipe!, ⟦EOL⟧
+// 해설 L243: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000243 |             plan.CellCount, ⟦EOL⟧
+// 해설 L244: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000244 |             showShotPoints: false, ⟦EOL⟧
+// 해설 L245: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000245 |             inspectionPoints: inspectionPoints, ⟦EOL⟧
+// 해설 L246: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000246 |             inspectionRule: inspectionRule, ⟦EOL⟧
+// 해설 L247: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000247 |             scopeTargets: scopeTargets, ⟦EOL⟧
+// 해설 L248: 조건에 따라 결과식을 선택합니다: mode == "ROUGH" ? plan.Points : null
+L000248 |             scopePoints: mode == "ROUGH" ? plan.Points : null, ⟦EOL⟧
+// 해설 L249: 함수·델리게이트 또는 객체 생성자를 호출합니다: _reviewManager.GetHeadScopes(_lastRecipe!) / 조건에 따라 결과식을 선택합니다: mode == "ROUGH" ? _reviewManager.GetHeadScopes(_lastRecipe!) : null
+L000249 |             headScopes: mode == "ROUGH" ? _reviewManager.GetHeadScopes(_lastRecipe!) : null, ⟦EOL⟧
+// 해설 L250: 함수·델리게이트 또는 객체 생성자를 호출합니다: targetPoints.FirstOrDefault() / 조건에 따라 결과식을 선택합니다: mode == "ROUGH" ? targetPoints.FirstOrDefault() : null
+L000250 |             currentHolePoint: mode == "ROUGH" ? targetPoints.FirstOrDefault() : null, ⟦EOL⟧
+// 해설 L251: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000251 |             expandSmallCellBounds: false, ⟦EOL⟧
+// 해설 L252: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.ST_REVIEW_GLASS_PREVIEW Drilling.UI.Menu.Menus.CMenuReview.GetOrBuildSampleReviewViewerGlass(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.UI.Views.CSampleInspectionPreview)
+L000252 |             filledCellNos: filledCellNos, ⟦EOL⟧
+// 해설 L253: 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadCoordinatePreviewSettings()
+L000253 |             settings: LoadCoordinatePreviewSettings()); ⟦EOL⟧
+// 해설 L254: 함수·델리게이트 또는 객체 생성자를 호출합니다: _sampleReviewViewerGlassCache.Clear() / 조건에 따라 분기합니다: if (_sampleReviewViewerGlassCache.Count >= 16)
+L000254 |         if (_sampleReviewViewerGlassCache.Count >= 16) _sampleReviewViewerGlassCache.Clear(); ⟦EOL⟧
+// 해설 L255: 값을 대상에 대입합니다: _sampleReviewViewerGlassCache[key] = glassPreview
+L000255 |         _sampleReviewViewerGlassCache[key] = glassPreview; ⟦EOL⟧
+// 해설 L256: 호출자에게 값 또는 제어를 반환합니다: return glassPreview;
+L000256 |         return glassPreview; ⟦EOL⟧
+// 해설 L257: 구문 블록 경계입니다 · 소속 GetOrBuildSampleReviewViewerGlass.
+L000257 |     } ⟦EOL⟧
+L000258 |  ⟦EOL⟧
+// 해설 L259: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000259 |     private IReadOnlyList<ST_REVIEW_RUN_SHOT_MATRIX_ROW> BuildSampleReviewViewerShotRows( ⟦EOL⟧
+// 해설 L260: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000260 |         ST_REVIEW_PLAN plan, ⟦EOL⟧
+// 해설 L261: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000261 |         int cellNo, ⟦EOL⟧
+// 해설 L262: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000262 |         IReadOnlySet<string> targetKeys, ⟦EOL⟧
+// 해설 L263: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000263 |         CSampleInspectionShot? activeShot) ⟦EOL⟧
+// 해설 L264: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewerShotRows.
+L000264 |     { ⟦EOL⟧
+// 해설 L265: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.GetCellPoints(cellNo) / 지역 변수를 선언합니다: var points = plan.GetCellPoints(cellNo); / 변수의 초기값을 지정합니다: points = plan.GetCellPoints(cellNo)
+L000265 |         var points = plan.GetCellPoints(cellNo); ⟦EOL⟧
+// 해설 L266: 조건에 따라 분기합니다: if (points.Count == 0) / 호출자에게 값 또는 제어를 반환합니다: return [];
+L000266 |         if (points.Count == 0) return []; ⟦EOL⟧
+// 해설 L267: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, points[0].PixelCountX) / 지역 변수를 선언합니다: var columnCount = Math.Max(1, points[0].PixelCountX); / 변수의 초기값을 지정합니다: columnCount = Math.Max(1, points[0].PixelCountX)
+L000267 |         var columnCount = Math.Max(1, points[0].PixelCountX); ⟦EOL⟧
+// 해설 L268: 지역 변수를 선언합니다: var rowCount = (points.Count + columnCount - 1) / columnCount; / 변수의 초기값을 지정합니다: rowCount = (points.Count + columnCount - 1) / columnCount
+L000268 |         var rowCount = (points.Count + columnCount - 1) / columnCount; ⟦EOL⟧
+// 해설 L269: 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, rowCount).Select(rowIndex => { var start = rowIndex * columnCount; var count = Math.Min(columnCount, points.Count - start); var shots = points.Skip(start).Take(count).Select(point => { var active = ac… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Enumerable.Range(0, rowCount) / 호출자에게 값 또는 제어를 반환합니다: return Enumerable.Range(0, rowCount).Select(rowIndex => { var start = rowIndex * columnCount; var count = Math.Min(columnCount, points.Count - start); var shots = points.Skip(start).Take(count).Select(point =
+L000269 |         return Enumerable.Range(0, rowCount).Select(rowIndex => ⟦EOL⟧
+// 해설 L270: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewerShotRows.
+L000270 |         { ⟦EOL⟧
+// 해설 L271: 지역 변수를 선언합니다: var start = rowIndex * columnCount; / 변수의 초기값을 지정합니다: start = rowIndex * columnCount
+L000271 |             var start = rowIndex * columnCount; ⟦EOL⟧
+// 해설 L272: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(columnCount, points.Count - start) / 지역 변수를 선언합니다: var count = Math.Min(columnCount, points.Count - start); / 변수의 초기값을 지정합니다: count = Math.Min(columnCount, points.Count - start)
+L000272 |             var count = Math.Min(columnCount, points.Count - start); ⟦EOL⟧
+// 해설 L273: 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Skip(start).Take(count).Select(point => { var active = activeShot is { } shot && shot.CellNo == point.CellNo && shot.ShotNo == point.ShotNo; return new ST_REVIEW_RUN_SHOT_ROW( point.ShotKey, ToMatrixShotName(point… / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Skip(start).Take(count) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Skip(start) / 지역 변수를 선언합니다: var shots = points.Skip(start).Take(count).Select(point => { var active = activeShot is { } shot && shot.CellNo == point.CellNo && shot.ShotNo == point.ShotNo; return
+L000273 |             var shots = points.Skip(start).Take(count).Select(point => ⟦EOL⟧
+// 해설 L274: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewerShotRows.
+L000274 |             { ⟦EOL⟧
+// 해설 L275: 지역 변수를 선언합니다: var active = activeShot is { } shot && shot.CellNo == point.CellNo && shot.ShotNo == point.ShotNo; / 변수의 초기값을 지정합니다: active = activeShot is { } shot && shot.CellNo == point.CellNo && shot.ShotNo == point.ShotNo
+L000275 |                 var active = activeShot is { } shot && shot.CellNo == point.CellNo && shot.ShotNo == point.ShotNo; ⟦EOL⟧
+// 해설 L276: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_RUN_SHOT_ROW( point.ShotKey, ToMatrixShotName(point), active ? "CURRENT" : ToRunShotDetail(point), active ? ToStateText(EN_REVIEW_POINT_STATE.Current) : ToRunShotState(point), active || point.State == EN_RE… / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_RUN_SHOT_ROW( point.ShotKey, ToMatrixShotName(point), active ? "CURRENT" : ToRunShotDetail(point), active ? ToStateText(EN_REVIEW_POINT_STATE.Current) : ToRunShotState(point), active || point.State == EN_REVIE
+L000276 |                 return new ST_REVIEW_RUN_SHOT_ROW( ⟦EOL⟧
+// 해설 L277: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000277 |                     point.ShotKey, ⟦EOL⟧
+// 해설 L278: 함수·델리게이트 또는 객체 생성자를 호출합니다: ToMatrixShotName(point)
+L000278 |                     ToMatrixShotName(point), ⟦EOL⟧
+// 해설 L279: 함수·델리게이트 또는 객체 생성자를 호출합니다: ToRunShotDetail(point) / 조건에 따라 결과식을 선택합니다: active ? "CURRENT" : ToRunShotDetail(point)
+L000279 |                     active ? "CURRENT" : ToRunShotDetail(point), ⟦EOL⟧
+// 해설 L280: 함수·델리게이트 또는 객체 생성자를 호출합니다: ToStateText(EN_REVIEW_POINT_STATE.Current) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ToRunShotState(point) / 조건에 따라 결과식을 선택합니다: active ? ToStateText(EN_REVIEW_POINT_STATE.Current) : ToRunShotState(point)
+L000280 |                     active ? ToStateText(EN_REVIEW_POINT_STATE.Current) : ToRunShotState(point), ⟦EOL⟧
+// 해설 L281: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000281 |                     active || point.State == EN_REVIEW_POINT_STATE.Current, ⟦EOL⟧
+// 해설 L282: 함수·델리게이트 또는 객체 생성자를 호출합니다: targetKeys.Contains(point.ShotKey)
+L000282 |                     targetKeys.Contains(point.ShotKey), ⟦EOL⟧
+// 해설 L283: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000283 |                     false, ⟦EOL⟧
+// 해설 L284: 함수·델리게이트 또는 객체 생성자를 호출합니다: HasReviewLevelResult(point)
+L000284 |                     HasReviewLevelResult(point), ⟦EOL⟧
+// 해설 L285: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetReviewLevelBrush(point)
+L000285 |                     GetReviewLevelBrush(point), ⟦EOL⟧
+// 해설 L286: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000286 |                     point.ExclusionReason, ⟦EOL⟧
+// 해설 L287: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000287 |                     _sampleReviewViewerShotCommand); ⟦EOL⟧
+// 해설 L288: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000288 |             }).ToArray(); ⟦EOL⟧
+// 해설 L289: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_REVIEW_RUN_SHOT_MATRIX_ROW(rowIndex + 1, shots) / 호출자에게 값 또는 제어를 반환합니다: return new ST_REVIEW_RUN_SHOT_MATRIX_ROW(rowIndex + 1, shots);
+L000289 |             return new ST_REVIEW_RUN_SHOT_MATRIX_ROW(rowIndex + 1, shots); ⟦EOL⟧
+// 해설 L290: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<Drilling.UI.Menu.Menus.ST_REVIEW_RUN_SHOT_MATRIX_ROW> Drilling.UI.Menu.Menus.CMenuReview.BuildSampleReviewViewerShotRows(Drilling.Common.Review.ST_REVIEW_PLAN, int, Syst
+L000290 |         }).ToArray(); ⟦EOL⟧
+// 해설 L291: 구문 블록 경계입니다 · 소속 BuildSampleReviewViewerShotRows.
+L000291 |     } ⟦EOL⟧
+L000292 |  ⟦EOL⟧
+// 해설 L293: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000293 |     private static CSampleInspectionPreview BuildSampleRoughInspectionPreview( ⟦EOL⟧
+// 해설 L294: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000294 |         CSampleInspectionPreviewRequest request, ST_REVIEW_PLAN plan) ⟦EOL⟧
+// 해설 L295: 구문 블록 경계입니다 · 소속 BuildSampleRoughInspectionPreview.
+L000295 |     { ⟦EOL⟧
+// 해설 L296: 함수·델리게이트 또는 객체 생성자를 호출합니다: request.HeadNos.Where(head => head is >= 1 and <= 8).Distinct().Order().ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.HeadNos.Where(head => head is >= 1 and <= 8).Distinct().Order() / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.HeadNos.Where(head => head is >= 1 and <= 8).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.HeadNos.Where(head => head is >= 1 and <= 8) / 지역 변수를 선언합니다: var selectedHeads = request.HeadNos.Where(head => head is >= 1 and <= 8).Distinct().Order().ToArray(); / 변수의 초기값을 지정합니다: selectedHeads = re
+L000296 |         var selectedHeads = request.HeadNos.Where(head => head is >= 1 and <= 8).Distinct().Order().ToArray(); ⟦EOL⟧
+// 해설 L297: 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedHeads.ToHashSet() / 지역 변수를 선언합니다: var headSet = selectedHeads.ToHashSet(); / 변수의 초기값을 지정합니다: headSet = selectedHeads.ToHashSet()
+L000297 |         var headSet = selectedHeads.ToHashSet(); ⟦EOL⟧
+// 해설 L298: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points .Where(point => IsSampleReviewTarget(point) && headSet.Contains(point.HeadNo)) .OrderBy(point => point.PointNo) .ThenBy(point => point.CellNo) .ThenBy(point => point.ShotNo) .ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points .Where(point => IsSampleReviewTarget(point) && headSet.Contains(point.HeadNo)) .OrderBy(point => point.PointNo) .ThenBy(point => point.CellNo) .ThenBy(point => point.ShotNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points .Where(point => IsSampleReviewTarget(point) && headSet.Conta
+L000298 |         var candidates = plan.Points ⟦EOL⟧
+// 해설 L299: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsSampleReviewTarget(point) / 함수·델리게이트 또는 객체 생성자를 호출합니다: headSet.Contains(point.HeadNo)
+L000299 |             .Where(point => IsSampleReviewTarget(point) && headSet.Contains(point.HeadNo)) ⟦EOL⟧
+// 해설 L300: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000300 |             .OrderBy(point => point.PointNo) ⟦EOL⟧
+// 해설 L301: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000301 |             .ThenBy(point => point.CellNo) ⟦EOL⟧
+// 해설 L302: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000302 |             .ThenBy(point => point.ShotNo) ⟦EOL⟧
+// 해설 L303: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000303 |             .ToArray(); ⟦EOL⟧
+// 해설 L304: 함수·델리게이트 또는 객체 생성자를 호출합니다: request.RoughRepresentativeShotKeys .Select(key => candidates.FirstOrDefault(point => point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase))) .OfType<ST_REVIEW_PLAN_POINT>() .GroupBy(point => (point.HeadNo, CellN… / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.RoughRepresentativeShotKeys .Select(key => candidates.FirstOrDefault(point => point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase))) .OfType<ST_REVIEW_PLAN_POINT>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: request.RoughRepresentativeShotKeys .Select(key =>
+L000304 |         var overrides = request.RoughRepresentativeShotKeys ⟦EOL⟧
+// 해설 L305: 함수·델리게이트 또는 객체 생성자를 호출합니다: candidates.FirstOrDefault(point => point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase)
+L000305 |             .Select(key => candidates.FirstOrDefault(point => point.ShotKey.Equals(key, StringComparison.OrdinalIgnoreCase))) ⟦EOL⟧
+// 해설 L306: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000306 |             .OfType<ST_REVIEW_PLAN_POINT>() ⟦EOL⟧
+// 해설 L307: 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? point.CellNo : 0
+L000307 |             .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) ⟦EOL⟧
+// 해설 L308: 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Last()
+L000308 |             .ToDictionary(group => group.Key, group => group.Last()); ⟦EOL⟧
+// 해설 L309: 함수·델리게이트 또는 객체 생성자를 호출합니다: candidates .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .OrderBy(group => group.Key.HeadNo) .ThenBy(group => group.Key.CellNo) .Select(group => overrides.GetValueOrDefault(group.… / 함수·델리게이트 또는 객체 생성자를 호출합니다: candidates .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) .OrderBy(group => group.Key.HeadNo) .ThenBy(group => group.Key.CellNo) / 함수·델리게이트 또는 객체 생성자를 호출합니다: candidates .GroupBy(point => (point.HeadNo, CellNo: request.UseH
+L000309 |         var references = candidates ⟦EOL⟧
+// 해설 L310: 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? point.CellNo : 0
+L000310 |             .GroupBy(point => (point.HeadNo, CellNo: request.UseHeadCellScope ? point.CellNo : 0)) ⟦EOL⟧
+// 해설 L311: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000311 |             .OrderBy(group => group.Key.HeadNo) ⟦EOL⟧
+// 해설 L312: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000312 |             .ThenBy(group => group.Key.CellNo) ⟦EOL⟧
+// 해설 L313: 함수·델리게이트 또는 객체 생성자를 호출합니다: overrides.GetValueOrDefault(group.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.First()
+L000313 |             .Select(group => overrides.GetValueOrDefault(group.Key) ?? group.First()) ⟦EOL⟧
+// 해설 L314: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleRoughInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000314 |             .ToArray(); ⟦EOL⟧
+// 해설 L315: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(", ", selectedHeads.Select(head => $"H{head:00}")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedHeads.Select(head => $"H{head:00}") / 지역 변수를 선언합니다: var heads = string.Join(", ", selectedHeads.Select(head => $"H{head:00}")); / 변수의 초기값을 지정합니다: heads = string.Join(", ", selectedHeads.Select(head => $"H{head:00}"))
+L000315 |         var heads = string.Join(", ", selectedHeads.Select(head => $"H{head:00}")); ⟦EOL⟧
+// 해설 L316: 함수·델리게이트 또는 객체 생성자를 호출합니다: references.Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: references.Select(ToSampleTarget) / 지역 변수를 선언합니다: var targets = references.Select(ToSampleTarget).ToArray(); / 변수의 초기값을 지정합니다: targets = references.Select(ToSampleTarget).ToArray()
+L000316 |         var targets = references.Select(ToSampleTarget).ToArray(); ⟦EOL⟧
+// 해설 L317: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], $"ROUGH · {(heads.Length == 0 ? "HEAD 선택 없음" : heads)} · {(request.UseHeadCellScope ? "HEAD + CELL" : "HEAD")} · 검사 대상 {targets.Length:N0}개") { Targets = targets, DisplayShots = targets, SelectableSho… / 호출자에게 값 또는 제어를 반환합니다: return new(null, null, [], $"ROUGH · {(heads.Length == 0 ? "HEAD 선택 없음" : heads)} · {(request.UseHeadCellScope ? "HEAD + CELL" : "HEAD")} · 검사 대상 {targets.Length:N0}개") { Targets = targets, DisplayShots = targets, SelectableShots
+L000317 |         return new(null, null, [], ⟦EOL⟧
+// 해설 L318: 조건에 따라 결과식을 선택합니다: heads.Length == 0 ? "HEAD 선택 없음" : heads / 조건에 따라 결과식을 선택합니다: request.UseHeadCellScope ? "HEAD + CELL" : "HEAD"
+L000318 |             $"ROUGH · {(heads.Length == 0 ? "HEAD 선택 없음" : heads)} · {(request.UseHeadCellScope ? "HEAD + CELL" : "HEAD")} · 검사 대상 {targets.Length:N0}개") ⟦EOL⟧
+// 해설 L319: 구문 블록 경계입니다 · 소속 BuildSampleRoughInspectionPreview.
+L000319 |         { ⟦EOL⟧
+// 해설 L320: 값을 대상에 대입합니다: Targets = targets
+L000320 |             Targets = targets, ⟦EOL⟧
+// 해설 L321: 값을 대상에 대입합니다: DisplayShots = targets
+L000321 |             DisplayShots = targets, ⟦EOL⟧
+// 해설 L322: 값을 대상에 대입합니다: SelectableShots = candidates.Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: candidates.Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: candidates.Select(ToSampleTarget)
+L000322 |             SelectableShots = candidates.Select(ToSampleTarget).ToArray() ⟦EOL⟧
+// 해설 L323: 구문 블록 경계입니다 · 소속 BuildSampleRoughInspectionPreview.
+L000323 |         }; ⟦EOL⟧
+// 해설 L324: 구문 블록 경계입니다 · 소속 BuildSampleRoughInspectionPreview.
+L000324 |     } ⟦EOL⟧
+L000325 |  ⟦EOL⟧
+// 해설 L326: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000326 |     private static CSampleInspectionPreview BuildSampleFineInspectionPreview( ⟦EOL⟧
+// 해설 L327: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000327 |         CSampleInspectionPreviewRequest request, ST_REVIEW_PLAN plan) ⟦EOL⟧
+// 해설 L328: 구문 블록 경계입니다 · 소속 BuildSampleFineInspectionPreview.
+L000328 |     { ⟦EOL⟧
+// 해설 L329: 조건에 따라 결과식을 선택합니다: request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1 / 지역 변수를 선언합니다: var lineCount = request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1; / 변수의 초기값을 지정합니다: lineCount = request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1
+L000329 |         var lineCount = request.FineLineCount is 1 or 3 or 5 or 7 ? request.FineLineCount : 1; ⟦EOL⟧
+// 해설 L330: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)).ShotKeys.ToHashSet(StringComparer.OrdinalIgnore… / 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewRulePlanBuilder.Build(plan, new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SCOPE.HeadCell, request.BeamNo, "", EN_REVIEW_REFERENCE_LINE.First, lineCount)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new( EN_REVIEW_CORRECTION_RULE.Fine, EN_REVIEW_CORRECTION_SC
+L000330 |         var selection = CReviewRulePlanBuilder.Build(plan, new( ⟦EOL⟧
+// 해설 L331: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000331 |             EN_REVIEW_CORRECTION_RULE.Fine, ⟦EOL⟧
+// 해설 L332: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000332 |             EN_REVIEW_CORRECTION_SCOPE.HeadCell, ⟦EOL⟧
+// 해설 L333: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000333 |             request.BeamNo, ⟦EOL⟧
+// 해설 L334: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000334 |             "", ⟦EOL⟧
+// 해설 L335: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000335 |             EN_REVIEW_REFERENCE_LINE.First, ⟦EOL⟧
+// 해설 L336: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000336 |             lineCount)).ShotKeys.ToHashSet(StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L337: 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: plan.Points.Where(point => selection.Contains(point.ShotKey)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: selection.Contains(point.ShotKey) / 지역 변수를 선언합니다: var displayPoints = plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray(); / 변수의 초기값을 지정합니다: displayPoints = plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray()
+L000337 |         var displayPoints = plan.Points.Where(point => selection.Contains(point.ShotKey)).ToArray(); ⟦EOL⟧
+// 해설 L338: 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget) / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Where(IsSampleReviewTarget) / 지역 변수를 선언합니다: var targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray(); / 변수의 초기값을 지정합니다: targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray()
+L000338 |         var targets = displayPoints.Where(IsSampleReviewTarget).Select(ToSampleTarget).ToArray(); ⟦EOL⟧
+// 해설 L339: 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(ToSampleTarget).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(ToSampleTarget) / 지역 변수를 선언합니다: var displayShots = displayPoints.Select(ToSampleTarget).ToArray(); / 변수의 초기값을 지정합니다: displayShots = displayPoints.Select(ToSampleTarget).ToArray()
+L000339 |         var displayShots = displayPoints.Select(ToSampleTarget).ToArray(); ⟦EOL⟧
+// 해설 L340: 함수·델리게이트 또는 객체 생성자를 호출합니다: request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) / 조건에 따라 결과식을 선택합니다: request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P" / 지역 변수를 선언합니다: var method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P"; / 변수의 초기값을 지정합니다: method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P"
+L000340 |         var method = request.InspectionMethod.Equals("FLYING", StringComparison.OrdinalIgnoreCase) ? "FLYING" : "P2P"; ⟦EOL⟧
+// 해설 L341: 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count() / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct() / 함수·델리게이트 또는 객체 생성자를 호출합니다: displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Round(point.DesignY, 6) / 지역 변수를 선언합니다: var inspectionLines = displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Co
+L000341 |         var inspectionLines = displayPoints.Select(point => (point.CellNo, Y: Math.Round(point.DesignY, 6))).Distinct().Count(); ⟦EOL⟧
+// 해설 L342: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(null, null, [], $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") { Targets = targets, DisplayShots = displayShots } / 호출자에게 값 또는 제어를 반환합니다: return new(null, null, [], $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") { Targets = targets, DisplayShots = displayShots };
+L000342 |         return new(null, null, [], ⟦EOL⟧
+// 해설 L343: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionPreview Drilling.UI.Menu.Menus.CMenuReview.BuildSampleFineInspectionPreview(Drilling.UI.Views.CSampleInspectionPreviewRequest, Drilling.Common.Review.ST_REVIEW_PLAN)
+L000343 |             $"FINE · {lineCount} LINE · {method} · Beam {request.BeamNo} · 검사 Line {inspectionLines:N0}개") ⟦EOL⟧
+// 해설 L344: 구문 블록 경계입니다 · 소속 BuildSampleFineInspectionPreview.
+L000344 |         { ⟦EOL⟧
+// 해설 L345: 값을 대상에 대입합니다: Targets = targets
+L000345 |             Targets = targets, ⟦EOL⟧
+// 해설 L346: 값을 대상에 대입합니다: DisplayShots = displayShots
+L000346 |             DisplayShots = displayShots ⟦EOL⟧
+// 해설 L347: 구문 블록 경계입니다 · 소속 BuildSampleFineInspectionPreview.
+L000347 |         }; ⟦EOL⟧
+// 해설 L348: 구문 블록 경계입니다 · 소속 BuildSampleFineInspectionPreview.
+L000348 |     } ⟦EOL⟧
+L000349 |  ⟦EOL⟧
+// 해설 L350: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CMenuReview.IsSampleReviewTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000350 |     private static bool IsSampleReviewTarget(ST_REVIEW_PLAN_POINT point) => ⟦EOL⟧
+// 해설 L351: 함수·델리게이트 또는 객체 생성자를 호출합니다: IsReviewPointExcluded(point)
+L000351 |         point.Use && point.HeadNo > 0 && !IsReviewPointExcluded(point); ⟦EOL⟧
+L000352 |  ⟦EOL⟧
+// 해설 L353: 함수·델리게이트 또는 객체 생성자를 호출합니다: new( point.ShotKey, point.HeadNo, point.CellNo, CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX))
+L000353 |     private static CSampleInspectionTarget ToSampleTarget(ST_REVIEW_PLAN_POINT point) => new( ⟦EOL⟧
+// 해설 L354: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionTarget Drilling.UI.Menu.Menus.CMenuReview.ToSampleTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000354 |         point.ShotKey, ⟦EOL⟧
+// 해설 L355: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionTarget Drilling.UI.Menu.Menus.CMenuReview.ToSampleTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000355 |         point.HeadNo, ⟦EOL⟧
+// 해설 L356: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Views.CSampleInspectionTarget Drilling.UI.Menu.Menus.CMenuReview.ToSampleTarget(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)
+L000356 |         point.CellNo, ⟦EOL⟧
+// 해설 L357: 함수·델리게이트 또는 객체 생성자를 호출합니다: CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX)
+L000357 |         CReviewShotNameFormatter.ToMatrixName(point.ShotNo, point.PixelCountX)); ⟦EOL⟧
+L000358 |  ⟦EOL⟧
+// 해설 L359: 구문 블록 경계입니다.
+L000359 | } ⟦EOL⟧

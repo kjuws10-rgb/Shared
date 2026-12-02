@@ -1,0 +1,667 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs">Git 원본</a></p><h1>tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>a678cc982ec7cdee0dace4e5f19db00584b0f6a83f6eae72107307a793ff259c</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>12,804 bytes / 130 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/c8e661f1adc259ef6b6e.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>7–130</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunRetryVisibilityChecks</td><td>MethodDeclaration</td><td>L9–129</td><td>System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()</td></tr>
+<tr><td>FailSecond</td><td>LocalFunctionStatement</td><td>L11–12</td><td>System.Threading.Tasks.Task FailSecond(Program.FakeBackend, Drilling.UI.Menu.Menus.CManualInspectionController)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L9">MethodDeclaration <code>RunRetryVisibilityChecks</code> · L9–129</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L9-L129">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:9–129</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.RunRetryVisibilityChecks()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:150:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>13</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>15</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>15</td><td>FailSecond</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>16</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>17</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>17</td><td>f.Executed.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>18</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>19</td><td>Directory.GetFiles(Path.Combine(f.StateDirectory,&quot;Sessions&quot;),&quot;*.json&quot;).Single</td><td>resolved</td><td>string System.Collections.Generic.IEnumerable&lt;string&gt;.Single&lt;string&gt;()</td></tr>
+<tr><td>19</td><td>Directory.GetFiles</td><td>resolved</td><td>string[] System.IO.Directory.GetFiles(string, string)</td></tr>
+<tr><td>19</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>19</td><td>JsonSerializer.Deserialize&lt;CManualInspectionController.SessionBundle&gt;</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>19</td><td>File.ReadAllTextAsync</td><td>unresolved</td><td>None</td></tr>
+<tr><td>20</td><td>JsonSerializer.Deserialize&lt;ST_MANUAL_OPERATION&gt;</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION? System.Text.Json.JsonSerializer.Deserialize&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_OPERATION&gt;(string, System.Text.Json.JsonSerializerOptions?)</td></tr>
+<tr><td>20</td><td>saved.Session.Audit.Single</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_AUDIT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_AUDIT&gt;.Single&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_AUDIT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_AUDIT, bool&gt;)</td></tr>
+<tr><td>21</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>21</td><td>old.RemainingKeys.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>21</td><td>old.CompletedKeys.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>22</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>22</td><td>f.SavedConsumption.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;System.Collections.Generic.KeyValuePair&lt;string, string&gt;&gt;.All&lt;System.Collections.Generic.KeyValuePair&lt;string, string&gt;&gt;(System.Func&lt;System.Collections.Generic.KeyValuePair&lt;string, string&gt;, bool&gt;)</td></tr>
+<tr><td>24</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>26</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>FailSecond</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>new CManualInspectionUiRequest</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290</td></tr>
+<tr><td>27</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>27</td><td>request.Keys.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>28</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>28</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>28</td><td>f.Executed.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>30</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>32</td><td>f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p).ToArray</td><td>unresolved</td><td>None</td></tr>
+<tr><td>32</td><td>f.Source.Points.Select</td><td>unresolved</td><td>None</td></tr>
+<tr><td>33</td><td>Do</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>33</td><td>FailSecond</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>Throws</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>c.ExecuteAsync</td><td>unresolved</td><td>None</td></tr>
+<tr><td>34</td><td>new</td><td>unresolved</td><td>None</td></tr>
+<tr><td>35</td><td>Throws</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>35</td><td>Do</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>35</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>Do</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>f.Executed.Last</td><td>unresolved</td><td>None</td></tr>
+<tr><td>38</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>FailSecond</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>41</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>f.Executed.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>43</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>FailSecond</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>45</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>46</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>51</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>new List&lt;(string Key,string? Active,string? Last,string[] Batch,bool Measuring)&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;(string Key, string? Active, string? Last, string[] Batch, bool Measuring)&gt;.List()</td></tr>
+<tr><td>52</td><td>observed.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;(string Key, string? Active, string? Last, string[] Batch, bool Measuring)&gt;.Add((string Key, string? Active, string? Last, string[] Batch, bool Measuring))</td></tr>
+<tr><td>52</td><td>c.Snapshot.ActiveMeasurementPointKeys.ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>53</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>54</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>observed.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;(string Key, string? Active, string? Last, string[] Batch, bool Measuring)&gt;.All&lt;(string Key, string? Active, string? Last, string[] Batch, bool Measuring)&gt;(System.Func&lt;(string Key, string? Active, string? Last, string[] Batch, bool Measuring), bool&gt;)</td></tr>
+<tr><td>54</td><td>o.Batch.SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;string&gt;.SequenceEqual&lt;string&gt;(System.ReadOnlySpan&lt;string&gt;)</td></tr>
+<tr><td>55</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>57</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>59</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>59</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>59</td><td>f.Entered.Task.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan)</td></tr>
+<tr><td>59</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>60</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>Throws</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>60</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>61</td><td>c.RequestStop</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375</td></tr>
+<tr><td>61</td><td>f.CancelObserved.Task.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan)</td></tr>
+<tr><td>61</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>61</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>62</td><td>f.Release.TrySetResult</td><td>resolved</td><td>bool System.Threading.Tasks.TaskCompletionSource.TrySetResult()</td></tr>
+<tr><td>62</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>Throws</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>63</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>68</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>68</td><td>f.Executed.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>70</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>72</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>72</td><td>new List&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt;.List()</td></tr>
+<tr><td>72</td><td>c.Snapshot.ActiveMeasurementPointKeys.Contains</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Contains&lt;string&gt;(string)</td></tr>
+<tr><td>73</td><td>string.Join</td><td>resolved</td><td>string string.Join(string?, System.Collections.Generic.IEnumerable&lt;string?&gt;)</td></tr>
+<tr><td>73</td><td>batches.LastOrDefault</td><td>resolved</td><td>string? System.Collections.Generic.IEnumerable&lt;string&gt;.LastOrDefault&lt;string&gt;()</td></tr>
+<tr><td>73</td><td>batches.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;string&gt;.Add(string)</td></tr>
+<tr><td>74</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>75</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>75</td><td>batches.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>77</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>79</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>Throws</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>80</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>81</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>81</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>81</td><td>f.Executed.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>83</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>85</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>86</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>86</td><td>old!</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;.Invoke(System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
+<tr><td>87</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>88</td><td>new TaskCompletionSource</td><td>resolved</td><td>System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions)</td></tr>
+<tr><td>89</td><td>active.TrySetResult</td><td>resolved</td><td>bool System.Threading.Tasks.TaskCompletionSource.TrySetResult()</td></tr>
+<tr><td>90</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>90</td><td>active.Task.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan)</td></tr>
+<tr><td>90</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>91</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>91</td><td>old</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;.Invoke(System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
+<tr><td>91</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>92</td><td>c.RequestStop</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CManualInspectionController.RequestStop() · Drilling.UI/Menu/Menus/CManualInspectionController.cs:1375</td></tr>
+<tr><td>92</td><td>f.CancelObserved.Task.WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan)</td></tr>
+<tr><td>92</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>92</td><td>f.Release.TrySetResult</td><td>resolved</td><td>bool System.Threading.Tasks.TaskCompletionSource.TrySetResult()</td></tr>
+<tr><td>92</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>94</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>96</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>96</td><td>callback</td><td>resolved · 동적 구현 선택 가능</td><td>void System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;.Invoke(System.Collections.Generic.IReadOnlyList&lt;string&gt;)</td></tr>
+<tr><td>96</td><td>Throws</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>96</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>97</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>99</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>101</td><td>Loaded</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>101</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>102</td><td>c.Snapshot.Points.First</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiPoint System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.First&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, bool&gt;)</td></tr>
+<tr><td>103</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>103</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>105</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>107</td><td>new CManualInspectionReplayBackend</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.CManualInspectionReplayBackend(string, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:25</td></tr>
+<tr><td>107</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>107</td><td>Guid.NewGuid().ToString</td><td>resolved</td><td>string System.Guid.ToString(string?)</td></tr>
+<tr><td>107</td><td>Guid.NewGuid</td><td>resolved</td><td>System.Guid System.Guid.NewGuid()</td></tr>
+<tr><td>108</td><td>replay.LoadAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyList&lt;string&gt;?) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:37</td></tr>
+<tr><td>108</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2).Select(g=&gt;g.First().Key).ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>108</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2).Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt;.Select&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;, string&gt;(System.Func&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;, string&gt;)</td></tr>
+<tr><td>108</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt;.Take&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt;(int)</td></tr>
+<tr><td>108</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.GroupBy&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, int&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, int&gt;)</td></tr>
+<tr><td>108</td><td>source.Points.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Where&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>108</td><td>g.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;()</td></tr>
+<tr><td>109</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>109</td><td>replay.Configure</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:30</td></tr>
+<tr><td>109</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290</td></tr>
+<tr><td>110</td><td>new List&lt;string[]&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string[]&gt;.List()</td></tr>
+<tr><td>110</td><td>new List&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt;.List()</td></tr>
+<tr><td>111</td><td>replay.ExecuteFlyingAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>112</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>112</td><td>active.Last().SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;string&gt;.SequenceEqual&lt;string&gt;(System.ReadOnlySpan&lt;string&gt;)</td></tr>
+<tr><td>112</td><td>active.Last</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string[]&gt;.Last&lt;string[]&gt;()</td></tr>
+<tr><td>112</td><td>measured.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;string&gt;.Add(string)</td></tr>
+<tr><td>112</td><td>active.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;string[]&gt;.Add(string[])</td></tr>
+<tr><td>112</td><td>current.ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>113</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>113</td><td>measured.SequenceEqual</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.SequenceEqual&lt;string&gt;(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
+<tr><td>113</td><td>active[0].SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;string&gt;.SequenceEqual&lt;string&gt;(System.ReadOnlySpan&lt;string&gt;)</td></tr>
+<tr><td>113</td><td>active[1].SequenceEqual</td><td>resolved</td><td>bool System.ReadOnlySpan&lt;string&gt;.SequenceEqual&lt;string&gt;(System.ReadOnlySpan&lt;string&gt;)</td></tr>
+<tr><td>115</td><td>Check</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>119</td><td>new CManualInspectionReplayBackend</td><td>resolved</td><td>Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.CManualInspectionReplayBackend(string, string, Drilling.Common.Review.ManualInspection.ST_MANUAL_SESSION?) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:25</td></tr>
+<tr><td>119</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>119</td><td>Guid.NewGuid().ToString</td><td>resolved</td><td>string System.Guid.ToString(string?)</td></tr>
+<tr><td>119</td><td>Guid.NewGuid</td><td>resolved</td><td>System.Guid System.Guid.NewGuid()</td></tr>
+<tr><td>120</td><td>replay.LoadAsync</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;Drilling.UI.Menu.Menus.CManualInspectionSource&gt; Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.LoadAsync(string?, System.Threading.CancellationToken, System.Collections.Generic.IReadOnlyList&lt;string&gt;?) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:37</td></tr>
+<tr><td>120</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3).Select(g=&gt;g.First().Key).ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>120</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3).Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt;.Select&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;, string&gt;(System.Func&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;, string&gt;)</td></tr>
+<tr><td>120</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt; System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt;.Take&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt;(int)</td></tr>
+<tr><td>120</td><td>source.Points.Where(p=&gt;!p.Masked).GroupBy</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;System.Linq.IGrouping&lt;int, Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.GroupBy&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, int&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, int&gt;)</td></tr>
+<tr><td>120</td><td>source.Points.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.Where&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;(System.Func&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT, bool&gt;)</td></tr>
+<tr><td>120</td><td>g.First</td><td>resolved</td><td>Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;.First&lt;Drilling.Common.Review.ManualInspection.ST_MANUAL_POINT&gt;()</td></tr>
+<tr><td>121</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>121</td><td>replay.Configure</td><td>resolved</td><td>void Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.Configure(Drilling.UI.Views.CManualInspectionUiRequest) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:30</td></tr>
+<tr><td>121</td><td>new</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionUiRequest.CManualInspectionUiRequest() · Drilling.UI/Views/CManualInspectionUiContract.cs:290</td></tr>
+<tr><td>122</td><td>new CancellationTokenSource</td><td>resolved</td><td>System.Threading.CancellationTokenSource.CancellationTokenSource()</td></tr>
+<tr><td>122</td><td>new List&lt;string[]&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string[]&gt;.List()</td></tr>
+<tr><td>122</td><td>new List&lt;string&gt;</td><td>resolved</td><td>System.Collections.Generic.List&lt;string&gt;.List()</td></tr>
+<tr><td>123</td><td>Throws</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>123</td><td>replay.ExecuteFlyingAsync</td><td>resolved</td><td>System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CManualInspectionReplayBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Action&lt;Drilling.UI.Menu.Menus.CManualInspectionMeasurement&gt;, System.Action&lt;string&gt;, System.Action&lt;System.Collections.Generic.IReadOnlyList&lt;string&gt;&gt;, System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CManualInspectionReplayBackend.cs:111</td></tr>
+<tr><td>123</td><td>measured.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;string&gt;.Add(string)</td></tr>
+<tr><td>124</td><td>active.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;string[]&gt;.Add(string[])</td></tr>
+<tr><td>124</td><td>current.ToArray</td><td>resolved</td><td>string[] System.Collections.Generic.IEnumerable&lt;string&gt;.ToArray&lt;string&gt;()</td></tr>
+<tr><td>124</td><td>cancellation.Cancel</td><td>resolved</td><td>void System.Threading.CancellationTokenSource.Cancel()</td></tr>
+<tr><td>125</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>125</td><td>active.All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string[]&gt;.All&lt;string[]&gt;(System.Func&lt;string[], bool&gt;)</td></tr>
+<tr><td>126</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>126</td><td>active.Where(batch=&gt;batch.Length&gt;0).SelectMany(batch=&gt;batch).All</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.All&lt;string&gt;(System.Func&lt;string, bool&gt;)</td></tr>
+<tr><td>126</td><td>active.Where(batch=&gt;batch.Length&gt;0).SelectMany</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;string[]&gt;.SelectMany&lt;string[], string&gt;(System.Func&lt;string[], System.Collections.Generic.IEnumerable&lt;string&gt;&gt;)</td></tr>
+<tr><td>126</td><td>active.Where</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string[]&gt; System.Collections.Generic.IEnumerable&lt;string[]&gt;.Where&lt;string[]&gt;(System.Func&lt;string[], bool&gt;)</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>13</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;retry_failed_queue_does_not_force_old_remaining_when_new_point_is_explicitly_measured&quot;,async()=&gt; { var(f,c)=await Loaded();await FailSecond(f,c);var original=c.Snapshot.Points[1].OriginalXUm;var completed=c.Snapshot.P</td></tr>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retry_failed_queue_does_not_force_old_remaining_when_new_point_is_explicitly_measured&quot;,async()=&gt; { var(f,c)=await Loaded();await FailSecond(f,c);var original=c.Snapshot.Points[1].OriginalXUm;var completed=c.Snapsh…</td></tr>
+<tr><td>15</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>15</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>15</td><td>await</td><td>비동기 완료를 기다립니다: await FailSecond(f,c)</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c)</td></tr>
+<tr><td>15</td><td>local-declaration</td><td>지역 변수를 선언합니다: var original=c.Snapshot.Points[1].OriginalXUm;</td></tr>
+<tr><td>15</td><td>local-declaration</td><td>지역 변수를 선언합니다: var completed=c.Snapshot.Points[0].WorkingXUm;</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: original=c.Snapshot.Points[1].OriginalXUm</td></tr>
+<tr><td>15</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: completed=c.Snapshot.Points[0].WorkingXUm</td></tr>
+<tr><td>16</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P3&quot;])&amp;&amp;!c.Snapshot.HasIncomplete&amp;&amp;f.Saves==0&amp;&amp;c.Snapshot.Points[0].WorkingXUm==completed)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P3&quot;])</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[1].WorkingJudge==&quot;UNMEASURED&quot;&amp;&amp;c.Snapshot.Points[1].WorkingXUm is null&amp;&amp;c.Snapshot.Points[1].OriginalXUm==original)</td></tr>
+<tr><td>19</td><td>await</td><td>비동기 완료를 기다립니다: await File.ReadAllTextAsync(path)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(Path.Combine(f.StateDirectory,&quot;Sessions&quot;),&quot;*.json&quot;).Single()</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.GetFiles(Path.Combine(f.StateDirectory,&quot;Sessions&quot;),&quot;*.json&quot;)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,&quot;Sessions&quot;)</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Deserialize&lt;CManualInspectionController.SessionBundle&gt;(await File.ReadAllTextAsync(path))</td></tr>
+<tr><td>19</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllTextAsync(path)</td></tr>
+<tr><td>19</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path=Directory.GetFiles(Path.Combine(f.StateDirectory,&quot;Sessions&quot;),&quot;*.json&quot;).Single();</td></tr>
+<tr><td>19</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved=JsonSerializer.Deserialize&lt;CManualInspectionController.SessionBundle&gt;(await File.ReadAllTextAsync(path))!;</td></tr>
+<tr><td>19</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path=Directory.GetFiles(Path.Combine(f.StateDirectory,&quot;Sessions&quot;),&quot;*.json&quot;).Single()</td></tr>
+<tr><td>19</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved=JsonSerializer.Deserialize&lt;CManualInspectionController.SessionBundle&gt;(await File.ReadAllTextAsync(path))!</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Deserialize&lt;ST_MANUAL_OPERATION&gt;(saved.Session.Audit.Single(a=&gt;a.Kind==&quot;OP_SUPERSEDED&quot;).Message)</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: saved.Session.Audit.Single(a=&gt;a.Kind==&quot;OP_SUPERSEDED&quot;)</td></tr>
+<tr><td>20</td><td>local-declaration</td><td>지역 변수를 선언합니다: var old=JsonSerializer.Deserialize&lt;ST_MANUAL_OPERATION&gt;(saved.Session.Audit.Single(a=&gt;a.Kind==&quot;OP_SUPERSEDED&quot;).Message)!;</td></tr>
+<tr><td>20</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: old=JsonSerializer.Deserialize&lt;ST_MANUAL_OPERATION&gt;(saved.Session.Audit.Single(a=&gt;a.Kind==&quot;OP_SUPERSEDED&quot;).Message)!</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(old.RemainingKeys.SequenceEqual([&quot;P2&quot;])&amp;&amp;old.CompletedKeys.SequenceEqual([&quot;P1&quot;]))</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: old.RemainingKeys.SequenceEqual([&quot;P2&quot;])</td></tr>
+<tr><td>21</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: old.CompletedKeys.SequenceEqual([&quot;P1&quot;])</td></tr>
+<tr><td>22</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&amp;&amp;f.SavedConsumption.All(pair=&gt;pair.Key!=&quot;P2&quot;))</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.SavedConsumption.All(pair=&gt;pair.Key!=&quot;P2&quot;)</td></tr>
+<tr><td>24</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;retry_remaining_is_still_optional_and_unchanged_until_new_operation_begins&quot;,async()=&gt; { var(f,c)=await Loaded();await FailSecond(f,c);var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retry_remaining_is_still_optional_and_unchanged_until_new_operation_begins&quot;,async()=&gt; { var(f,c)=await Loaded();await FailSecond(f,c);var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,K…</td></tr>
+<tr><td>26</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>26</td><td>assignment</td><td>값을 대상에 대입합니다: ExpectedVersion=c.Snapshot.Version</td></tr>
+<tr><td>26</td><td>assignment</td><td>값을 대상에 대입합니다: Keys=[&quot;P3&quot;]</td></tr>
+<tr><td>26</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>26</td><td>await</td><td>비동기 완료를 기다립니다: await FailSecond(f,c)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=[&quot;P3&quot;]}</td></tr>
+<tr><td>26</td><td>local-declaration</td><td>지역 변수를 선언합니다: var request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=[&quot;P3&quot;]};</td></tr>
+<tr><td>26</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: request=new CManualInspectionUiRequest{ExpectedVersion=c.Snapshot.Version,Keys=[&quot;P3&quot;]}</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&amp;&amp;c.Snapshot.RemainingCount==1&amp;&amp;f.Executed.Count==2&amp;&amp;request.Keys.SequenceEqual([&quot;P3&quot;]))</td></tr>
+<tr><td>27</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: request.Keys.SequenceEqual([&quot;P3&quot;])</td></tr>
+<tr><td>28</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P2&quot;])&amp;&amp;!c.Snapshot.HasIncomplete&amp;&amp;f.Saves==0)</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P2&quot;])</td></tr>
+<tr><td>30</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;retry_stale_or_all_masked_new_request_does_not_erase_existing_queue&quot;,async()=&gt; { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p).ToArray()}; await Do(c,EN_</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retry_stale_or_all_masked_new_request_does_not_erase_existing_queue&quot;,async()=&gt; { var(f,c)=Fixture();f.Source=f.Source with{Points=f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p).ToArray()}; await Do(c…</td></tr>
+<tr><td>32</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=Fixture()</td></tr>
+<tr><td>32</td><td>assignment</td><td>값을 대상에 대입합니다: f.Source=f.Source with{Points=f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p).ToArray()}</td></tr>
+<tr><td>32</td><td>assignment</td><td>값을 대상에 대입합니다: Points=f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p).ToArray()</td></tr>
+<tr><td>32</td><td>assignment</td><td>값을 대상에 대입합니다: Masked=true</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p).ToArray()</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(p=&gt;p.Key==&quot;P3&quot;?p with{Masked=true}:p)</td></tr>
+<tr><td>32</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: p.Key==&quot;P3&quot;?p with{Masked=true}:p</td></tr>
+<tr><td>33</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)</td></tr>
+<tr><td>33</td><td>await</td><td>비동기 완료를 기다립니다: await FailSecond(f,c)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c)</td></tr>
+<tr><td>34</td><td>assignment</td><td>값을 대상에 대입합니다: ExpectedVersion=c.Snapshot.Version-1</td></tr>
+<tr><td>34</td><td>assignment</td><td>값을 대상에 대입합니다: Keys=[&quot;P1&quot;]</td></tr>
+<tr><td>34</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=[&quot;P1&quot;]}))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=[&quot;P1&quot;]}))</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.ExecuteAsync(EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,new(){ExpectedVersion=c.Snapshot.Version-1,Keys=[&quot;P1&quot;]})</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){ExpectedVersion=c.Snapshot.Version-1,Keys=[&quot;P1&quot;]}</td></tr>
+<tr><td>35</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&amp;&amp;c.Snapshot.RemainingCount==1&amp;&amp;f.Executed.Count==2&amp;&amp;f.Saves==0)</td></tr>
+<tr><td>36</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RetryRemaining)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.Last()==&quot;P2&quot;&amp;&amp;!c.Snapshot.HasIncomplete)</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.Last()</td></tr>
+<tr><td>38</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;retry_new_current_measure_or_move_can_leave_stopped_queue_without_applying_old_residual&quot;,async()=&gt; { foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move}) {var(f,c)=a</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retry_new_current_measure_or_move_can_leave_stopped_queue_without_applying_old_residual&quot;,async()=&gt; { foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move}) {var(f,…</td></tr>
+<tr><td>40</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.Measure,EN_MANUAL_INSPECTION_UI_ACTION.Move})</td></tr>
+<tr><td>41</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await FailSecond(f,c)</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,action,[&quot;P3&quot;])</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,action,[&quot;P3&quot;])</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P3&quot;])&amp;&amp;!c.Snapshot.HasIncomplete&amp;&amp;c.Snapshot.Points[1].WorkingJudge==&quot;UNMEASURED&quot;&amp;&amp;f.Saves==0)</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P3&quot;])</td></tr>
+<tr><td>43</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;retry_new_ng_response_stays_ng_and_selected_correction_is_rejected&quot;,async()=&gt; { var(f,c)=await Loaded();await FailSecond(f,c);f.NewJudge=&quot;NG&quot;;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]); True(c.Snaps</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;retry_new_ng_response_stays_ng_and_selected_correction_is_rejected&quot;,async()=&gt; { var(f,c)=await Loaded();await FailSecond(f,c);f.NewJudge=&quot;NG&quot;;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]); True(c.S…</td></tr>
+<tr><td>45</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>45</td><td>assignment</td><td>값을 대상에 대입합니다: f.NewJudge=&quot;NG&quot;</td></tr>
+<tr><td>45</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>45</td><td>await</td><td>비동기 완료를 기다립니다: await FailSecond(f,c)</td></tr>
+<tr><td>45</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FailSecond(f,c)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[2].WorkingJudge==&quot;NG&quot;&amp;&amp;!c.Snapshot.HasIncomplete)</td></tr>
+<tr><td>47</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[&quot;P3&quot;])</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,[&quot;P3&quot;])</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==1&amp;&amp;c.Snapshot.Points[2].WorkingJudge==&quot;NG&quot;&amp;&amp;c.Snapshot.Points[2].BaseXUm==0)</td></tr>
+<tr><td>49</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_p2p_target_is_published_before_response_and_is_separate_from_last_measured&quot;,async()=&gt; { var(f,c)=await Loaded();var observed=new List&lt;(string Key,string? Active,string? Last,string[] Batch,bool Measuring)&gt;(); f</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_p2p_target_is_published_before_response_and_is_separate_from_last_measured&quot;,async()=&gt; { var(f,c)=await Loaded();var observed=new List&lt;(string Key,string? Active,string? Last,string[] Batch,bool Measuring)&gt;(…</td></tr>
+<tr><td>51</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>51</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;(string Key,string? Active,string? Last,string[] Batch,bool Measuring)&gt;()</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var observed=new List&lt;(string Key,string? Active,string? Last,string[] Batch,bool Measuring)&gt;();</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: observed=new List&lt;(string Key,string? Active,string? Last,string[] Batch,bool Measuring)&gt;()</td></tr>
+<tr><td>52</td><td>assignment</td><td>값을 대상에 대입합니다: f.PointHook=key=&gt;observed.Add((key,c.Snapshot.ActiveMeasurementPointKey,c.Snapshot.LastMeasuredPointKey,c.Snapshot.ActiveMeasurementPointKeys.ToArray(),c.Snapshot.IsMeasurementInProgress))</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: observed.Add((key,c.Snapshot.ActiveMeasurementPointKey,c.Snapshot.LastMeasuredPointKey,c.Snapshot.ActiveMeasurementPointKeys.ToArray(),c.Snapshot.IsMeasurementInProgress))</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.ActiveMeasurementPointKeys.ToArray()</td></tr>
+<tr><td>53</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P2&quot;])</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P2&quot;])</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(observed.Count==2&amp;&amp;observed.All(o=&gt;o.Measuring&amp;&amp;o.Active==o.Key&amp;&amp;o.Batch.SequenceEqual([o.Key]))&amp;&amp;observed[0].Last is null&amp;&amp;observed[1].Last==&quot;P1&quot;)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: observed.All(o=&gt;o.Measuring&amp;&amp;o.Active==o.Key&amp;&amp;o.Batch.SequenceEqual([o.Key]))</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: o.Batch.SequenceEqual([o.Key])</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKey is null&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0)</td></tr>
+<tr><td>57</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_target_stays_inflight_until_stop_cleanup_and_clears_after_stop_or_error&quot;,async()=&gt; { var(f,c)=await Loaded();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;]);await f.Entered.Task.Wait</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_target_stays_inflight_until_stop_cleanup_and_clears_after_stop_or_error&quot;,async()=&gt; { var(f,c)=await Loaded();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;]);await f.Entered.Task.…</td></tr>
+<tr><td>59</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>59</td><td>assignment</td><td>값을 대상에 대입합니다: f.Hold=true</td></tr>
+<tr><td>59</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>59</td><td>await</td><td>비동기 완료를 기다립니다: await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;])</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>59</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)</td></tr>
+<tr><td>59</td><td>local-declaration</td><td>지역 변수를 선언합니다: var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;]);</td></tr>
+<tr><td>59</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;])</td></tr>
+<tr><td>60</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKey==&quot;P1&quot;)</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]))</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>61</td><td>await</td><td>비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop()</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)</td></tr>
+<tr><td>61</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&amp;&amp;c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKey==&quot;P1&quot;)</td></tr>
+<tr><td>62</td><td>await</td><td>비동기 완료를 기다립니다: await run</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult()</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.IsBusy&amp;&amp;!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKey is null&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0)</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: f.Hold=false</td></tr>
+<tr><td>63</td><td>assignment</td><td>값을 대상에 대입합니다: f.FailKey=&quot;P3&quot;</td></tr>
+<tr><td>63</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]))</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]))</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0&amp;&amp;f.Saves==0)</td></tr>
+<tr><td>65</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_target_is_never_reported_for_move_only_or_offset_file_write&quot;,async()=&gt; { var(f,c)=await Loaded();var bad=false;c.Changed+=(_,_)=&gt;bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_target_is_never_reported_for_move_only_or_offset_file_write&quot;,async()=&gt; { var(f,c)=await Loaded();var bad=false;c.Changed+=(_,_)=&gt;bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey…</td></tr>
+<tr><td>67</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>67</td><td>assignment</td><td>값을 대상에 대입합니다: bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||c.Snapshot.ActiveMeasurementPointKeys.Count&gt;0</td></tr>
+<tr><td>67</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>67</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=&gt;bad|=c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||c.Snapshot.ActiveMeasurementPointKeys.Count&gt;0</td></tr>
+<tr><td>67</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bad=false;</td></tr>
+<tr><td>67</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bad=false</td></tr>
+<tr><td>68</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,[&quot;P1&quot;])</td></tr>
+<tr><td>68</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Move,[&quot;P1&quot;])</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!bad&amp;&amp;f.Saves==1&amp;&amp;f.Executed.SequenceEqual([&quot;P1&quot;]))</td></tr>
+<tr><td>68</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual([&quot;P1&quot;])</td></tr>
+<tr><td>70</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_flying_batch_contains_only_current_typed_line_and_never_guesses_a_single_point&quot;,async()=&gt; { var(f,c)=await Loaded();var batches=new List&lt;string&gt;();var bad=false;f.PointHook=key=&gt;bad|=!c.Snapshot.IsMeasurementIn</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_flying_batch_contains_only_current_typed_line_and_never_guesses_a_single_point&quot;,async()=&gt; { var(f,c)=await Loaded();var batches=new List&lt;string&gt;();var bad=false;f.PointHook=key=&gt;bad|=!c.Snapshot.IsMeasureme…</td></tr>
+<tr><td>72</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>72</td><td>assignment</td><td>값을 대상에 대입합니다: f.PointHook=key=&gt;bad|=!c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||!c.Snapshot.ActiveMeasurementPointKeys.Contains(key)</td></tr>
+<tr><td>72</td><td>assignment</td><td>값을 대상에 대입합니다: bad|=!c.Snapshot.IsMeasurementInProgress||c.Snapshot.ActiveMeasurementPointKey is not null||!c.Snapshot.ActiveMeasurementPointKeys.Contains(key)</td></tr>
+<tr><td>72</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string&gt;()</td></tr>
+<tr><td>72</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.ActiveMeasurementPointKeys.Contains(key)</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var batches=new List&lt;string&gt;();</td></tr>
+<tr><td>72</td><td>local-declaration</td><td>지역 변수를 선언합니다: var bad=false;</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: batches=new List&lt;string&gt;()</td></tr>
+<tr><td>72</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: bad=false</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: string.Join(&quot;,&quot;,c.Snapshot.ActiveMeasurementPointKeys)</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: batches.LastOrDefault()</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: batches.Add(current)</td></tr>
+<tr><td>73</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=&gt;{if(c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count&gt;0){var current=string.Join(&quot;,&quot;,c.Snapshot.ActiveMeasurementPointKeys);if(batches.LastOrDefault()!=current)batches.Add(current);}</td></tr>
+<tr><td>73</td><td>if</td><td>조건에 따라 분기합니다: if (c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count&gt;0)</td></tr>
+<tr><td>73</td><td>if</td><td>조건에 따라 분기합니다: if (batches.LastOrDefault()!=current)</td></tr>
+<tr><td>73</td><td>local-declaration</td><td>지역 변수를 선언합니다: var current=string.Join(&quot;,&quot;,c.Snapshot.ActiveMeasurementPointKeys);</td></tr>
+<tr><td>73</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: current=string.Join(&quot;,&quot;,c.Snapshot.ActiveMeasurementPointKeys)</td></tr>
+<tr><td>74</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementMode=&quot;FLYING&quot;</td></tr>
+<tr><td>74</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>74</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!bad&amp;&amp;batches.SequenceEqual([&quot;P1,P2&quot;,&quot;P3&quot;])&amp;&amp;!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0&amp;&amp;f.Saves==0)</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: batches.SequenceEqual([&quot;P1,P2&quot;,&quot;P3&quot;])</td></tr>
+<tr><td>77</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_flying_failure_clears_line_then_new_p2p_selection_is_not_blocked&quot;,async()=&gt; { var(f,c)=await Loaded();f.FailKey=&quot;P3&quot;;await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{Measur</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_flying_failure_clears_line_then_new_p2p_selection_is_not_blocked&quot;,async()=&gt; { var(f,c)=await Loaded();f.FailKey=&quot;P3&quot;;await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{Me…</td></tr>
+<tr><td>79</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>79</td><td>assignment</td><td>값을 대상에 대입합니다: f.FailKey=&quot;P3&quot;</td></tr>
+<tr><td>79</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementMode=&quot;FLYING&quot;</td></tr>
+<tr><td>79</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>79</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;}))</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;}))</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P3&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&amp;&amp;!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0&amp;&amp;c.Snapshot.RemainingCount==1)</td></tr>
+<tr><td>81</td><td>assignment</td><td>값을 대상에 대입합니다: f.FailKey=null</td></tr>
+<tr><td>81</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;])</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;])</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.HasIncomplete&amp;&amp;f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P3&quot;,&quot;P1&quot;])&amp;&amp;c.Snapshot.Points[2].WorkingJudge==&quot;UNMEASURED&quot;)</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Executed.SequenceEqual([&quot;P1&quot;,&quot;P2&quot;,&quot;P3&quot;,&quot;P1&quot;])</td></tr>
+<tr><td>83</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_late_flying_callback_cannot_restart_or_clear_another_operations_marker&quot;,async()=&gt; { var(f,c)=await Loaded();Action&lt;IReadOnlyList&lt;string&gt;&gt;? old=null;f.FlyingActiveHook=callback=&gt;old=callback; await Do(c,EN_MANUA</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_late_flying_callback_cannot_restart_or_clear_another_operations_marker&quot;,async()=&gt; { var(f,c)=await Loaded();Action&lt;IReadOnlyList&lt;string&gt;&gt;? old=null;f.FlyingActiveHook=callback=&gt;old=callback; await Do(c,EN_M…</td></tr>
+<tr><td>85</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>85</td><td>assignment</td><td>값을 대상에 대입합니다: f.FlyingActiveHook=callback=&gt;old=callback</td></tr>
+<tr><td>85</td><td>assignment</td><td>값을 대상에 대입합니다: old=callback</td></tr>
+<tr><td>85</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>85</td><td>local-declaration</td><td>지역 변수를 선언합니다: Action&lt;IReadOnlyList&lt;string&gt;&gt;? old=null;</td></tr>
+<tr><td>85</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: old=null</td></tr>
+<tr><td>86</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementMode=&quot;FLYING&quot;</td></tr>
+<tr><td>86</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>86</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>86</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: old!([&quot;P1&quot;])</td></tr>
+<tr><td>87</td><td>assignment</td><td>값을 대상에 대입합니다: f.Hold=true</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0)</td></tr>
+<tr><td>88</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)</td></tr>
+<tr><td>88</td><td>local-declaration</td><td>지역 변수를 선언합니다: var active=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);</td></tr>
+<tr><td>88</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: active=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.TrySetResult()</td></tr>
+<tr><td>89</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=&gt;{if(c.Snapshot.ActiveMeasurementPointKey==&quot;P3&quot;)active.TrySetResult();}</td></tr>
+<tr><td>89</td><td>if</td><td>조건에 따라 분기합니다: if (c.Snapshot.ActiveMeasurementPointKey==&quot;P3&quot;)</td></tr>
+<tr><td>90</td><td>await</td><td>비동기 완료를 기다립니다: await active.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;]);</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P3&quot;])</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.ActiveMeasurementPointKey==&quot;P3&quot;)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: old([])</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.ActiveMeasurementPointKey==&quot;P3&quot;&amp;&amp;c.Snapshot.IsMeasurementInProgress)</td></tr>
+<tr><td>92</td><td>await</td><td>비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>92</td><td>await</td><td>비동기 완료를 기다립니다: await run</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop()</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult()</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0)</td></tr>
+<tr><td>94</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_invalid_flying_target_is_rejected_before_backend_measurement&quot;,async()=&gt; { var(f,c)=await Loaded();f.FlyingActiveHook=callback=&gt;callback([&quot;OUTSIDE-OPERATION&quot;]);await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTIO</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_invalid_flying_target_is_rejected_before_backend_measurement&quot;,async()=&gt; { var(f,c)=await Loaded();f.FlyingActiveHook=callback=&gt;callback([&quot;OUTSIDE-OPERATION&quot;]);await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_A…</td></tr>
+<tr><td>96</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>96</td><td>assignment</td><td>값을 대상에 대입합니다: f.FlyingActiveHook=callback=&gt;callback([&quot;OUTSIDE-OPERATION&quot;])</td></tr>
+<tr><td>96</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementMode=&quot;FLYING&quot;</td></tr>
+<tr><td>96</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>96</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;}))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: callback([&quot;OUTSIDE-OPERATION&quot;])</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;}))</td></tr>
+<tr><td>96</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Executed.Count==0&amp;&amp;f.Saves==0&amp;&amp;!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0)</td></tr>
+<tr><td>99</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;active_replay_backend_flying_remains_compatible_without_device_calls&quot;,async()=&gt; { var(f,c)=await Loaded();f.Simulation=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=&gt;r with{Scenario=&quot;good&quot;}); var</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;active_replay_backend_flying_remains_compatible_without_device_calls&quot;,async()=&gt; { var(f,c)=await Loaded();f.Simulation=true;await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=&gt;r with{Scenario=&quot;good&quot;});…</td></tr>
+<tr><td>101</td><td>assignment</td><td>값을 대상에 대입합니다: var(f,c)=await Loaded()</td></tr>
+<tr><td>101</td><td>assignment</td><td>값을 대상에 대입합니다: f.Simulation=true</td></tr>
+<tr><td>101</td><td>assignment</td><td>값을 대상에 대입합니다: Scenario=&quot;good&quot;</td></tr>
+<tr><td>101</td><td>await</td><td>비동기 완료를 기다립니다: await Loaded()</td></tr>
+<tr><td>101</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=&gt;r with{Scenario=&quot;good&quot;})</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Loaded()</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.NewSimulation,null,r=&gt;r with{Scenario=&quot;good&quot;})</td></tr>
+<tr><td>102</td><td>assignment</td><td>값을 대상에 대입합니다: seen|=c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKey is null&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count&gt;0</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.First(p=&gt;!p.IsMasked)</td></tr>
+<tr><td>102</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: c.Changed+=(_,_)=&gt;seen|=c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKey is null&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count&gt;0</td></tr>
+<tr><td>102</td><td>local-declaration</td><td>지역 변수를 선언합니다: var key=c.Snapshot.Points.First(p=&gt;!p.IsMasked).Key;</td></tr>
+<tr><td>102</td><td>local-declaration</td><td>지역 변수를 선언합니다: var seen=false;</td></tr>
+<tr><td>102</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: key=c.Snapshot.Points.First(p=&gt;!p.IsMasked).Key</td></tr>
+<tr><td>102</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: seen=false</td></tr>
+<tr><td>103</td><td>assignment</td><td>값을 대상에 대입합니다: MeasurementMode=&quot;FLYING&quot;</td></tr>
+<tr><td>103</td><td>await</td><td>비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[key],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[key],r=&gt;r with{MeasurementMode=&quot;FLYING&quot;})</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(seen&amp;&amp;!c.Snapshot.IsMeasurementInProgress&amp;&amp;c.Snapshot.ActiveMeasurementPointKeys.Count==0&amp;&amp;f.Executed.Count==0&amp;&amp;f.Saves==0)</td></tr>
+<tr><td>105</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;actual_replay_flying_across_rows_publishes_only_the_current_synthetic_point&quot;,async()=&gt; { var replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;))); var source=await replay.L</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;actual_replay_flying_across_rows_publishes_only_the_current_synthetic_point&quot;,async()=&gt; { var replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;))); var source=await repl…</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;)))</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;))</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString(&quot;N&quot;)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid()</td></tr>
+<tr><td>107</td><td>local-declaration</td><td>지역 변수를 선언합니다: var replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;)));</td></tr>
+<tr><td>107</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;)))</td></tr>
+<tr><td>108</td><td>await</td><td>비동기 완료를 기다립니다: await replay.LoadAsync(null,default)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: replay.LoadAsync(null,default)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2).Select(g=&gt;g.First().Key).ToArray()</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2).Select(g=&gt;g.First().Key)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked)</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: g.First()</td></tr>
+<tr><td>108</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await replay.LoadAsync(null,default);</td></tr>
+<tr><td>108</td><td>local-declaration</td><td>지역 변수를 선언합니다: var keys=source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2).Select(g=&gt;g.First().Key).ToArray();</td></tr>
+<tr><td>108</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await replay.LoadAsync(null,default)</td></tr>
+<tr><td>108</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: keys=source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(2).Select(g=&gt;g.First().Key).ToArray()</td></tr>
+<tr><td>109</td><td>assignment</td><td>값을 대상에 대입합니다: Keys=keys</td></tr>
+<tr><td>109</td><td>assignment</td><td>값을 대상에 대입합니다: Speed=16</td></tr>
+<tr><td>109</td><td>assignment</td><td>값을 대상에 대입합니다: Fault=&quot;NONE&quot;</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(keys.Length==2)</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: replay.Configure(new(){Keys=keys,Speed=16,Fault=&quot;NONE&quot;})</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){Keys=keys,Speed=16,Fault=&quot;NONE&quot;}</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string[]&gt;()</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string&gt;()</td></tr>
+<tr><td>110</td><td>local-declaration</td><td>지역 변수를 선언합니다: var active=new List&lt;string[]&gt;();</td></tr>
+<tr><td>110</td><td>local-declaration</td><td>지역 변수를 선언합니다: var measured=new List&lt;string&gt;();</td></tr>
+<tr><td>110</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: active=new List&lt;string[]&gt;()</td></tr>
+<tr><td>110</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: measured=new List&lt;string&gt;()</td></tr>
+<tr><td>111</td><td>await</td><td>비동기 완료를 기다립니다: await replay.ExecuteFlyingAsync(source,keys,value=&gt; {True(active.Last().SequenceEqual([value.Key]));measured.Add(value.Key);},_=&gt;{},current=&gt;active.Add(current.ToArray()),default)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: replay.ExecuteFlyingAsync(source,keys,value=&gt; {True(active.Last().SequenceEqual([value.Key]));measured.Add(value.Key);},_=&gt;{},current=&gt;active.Add(current.ToArray()),default)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(active.Last().SequenceEqual([value.Key]))</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Last().SequenceEqual([value.Key])</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Last()</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Add(value.Key)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Add(current.ToArray())</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: current.ToArray()</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(measured.SequenceEqual(keys)&amp;&amp;active.Count==3&amp;&amp;active[0].SequenceEqual([keys[0]])&amp;&amp;active[1].SequenceEqual([keys[1]])&amp;&amp;active[2].Length==0)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.SequenceEqual(keys)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active[0].SequenceEqual([keys[0]])</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active[1].SequenceEqual([keys[1]])</td></tr>
+<tr><td>115</td><td>await</td><td>비동기 완료를 기다립니다: await Check(&quot;actual_replay_flying_failure_and_cancellation_always_clear_the_current_target&quot;,async()=&gt; { foreach(var cancel in new[]{false,true}) { var replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Check(&quot;actual_replay_flying_failure_and_cancellation_always_clear_the_current_target&quot;,async()=&gt; { foreach(var cancel in new[]{false,true}) { var replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.New…</td></tr>
+<tr><td>117</td><td>foreach</td><td>컬렉션 요소를 순회합니다: foreach (var cancel in new[]{false,true})</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;)))</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;))</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid().ToString(&quot;N&quot;)</td></tr>
+<tr><td>119</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Guid.NewGuid()</td></tr>
+<tr><td>119</td><td>local-declaration</td><td>지역 변수를 선언합니다: var replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;)));</td></tr>
+<tr><td>119</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: replay=new CManualInspectionReplayBackend(&quot;good&quot;,Path.Combine(Root,Guid.NewGuid().ToString(&quot;N&quot;)))</td></tr>
+<tr><td>120</td><td>await</td><td>비동기 완료를 기다립니다: await replay.LoadAsync(null,default)</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: replay.LoadAsync(null,default)</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3).Select(g=&gt;g.First().Key).ToArray()</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3).Select(g=&gt;g.First().Key)</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3)</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row)</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Where(p=&gt;!p.Masked)</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: g.First()</td></tr>
+<tr><td>120</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source=await replay.LoadAsync(null,default);</td></tr>
+<tr><td>120</td><td>local-declaration</td><td>지역 변수를 선언합니다: var keys=source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3).Select(g=&gt;g.First().Key).ToArray();</td></tr>
+<tr><td>120</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source=await replay.LoadAsync(null,default)</td></tr>
+<tr><td>120</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: keys=source.Points.Where(p=&gt;!p.Masked).GroupBy(p=&gt;p.Row).Take(3).Select(g=&gt;g.First().Key).ToArray()</td></tr>
+<tr><td>121</td><td>assignment</td><td>값을 대상에 대입합니다: Keys=keys</td></tr>
+<tr><td>121</td><td>assignment</td><td>값을 대상에 대입합니다: Speed=16</td></tr>
+<tr><td>121</td><td>assignment</td><td>값을 대상에 대입합니다: Fault=cancel?&quot;NONE&quot;:&quot;VISION_TIMEOUT&quot;</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(keys.Length==3)</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: replay.Configure(new(){Keys=keys,Speed=16,Fault=cancel?&quot;NONE&quot;:&quot;VISION_TIMEOUT&quot;})</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new(){Keys=keys,Speed=16,Fault=cancel?&quot;NONE&quot;:&quot;VISION_TIMEOUT&quot;}</td></tr>
+<tr><td>121</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: cancel?&quot;NONE&quot;:&quot;VISION_TIMEOUT&quot;</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource()</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string[]&gt;()</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new List&lt;string&gt;()</td></tr>
+<tr><td>122</td><td>local-declaration</td><td>지역 변수를 선언합니다: var active=new List&lt;string[]&gt;();</td></tr>
+<tr><td>122</td><td>local-declaration</td><td>지역 변수를 선언합니다: var measured=new List&lt;string&gt;();</td></tr>
+<tr><td>122</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var cancellation=new CancellationTokenSource();</td></tr>
+<tr><td>122</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: cancellation=new CancellationTokenSource()</td></tr>
+<tr><td>122</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: active=new List&lt;string[]&gt;()</td></tr>
+<tr><td>122</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: measured=new List&lt;string&gt;()</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: measured.Add(value.Key)</td></tr>
+<tr><td>123</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;replay.ExecuteFlyingAsync(source,keys,value=&gt;measured.Add(value.Key),_=&gt;{},current=&gt; {active.Add(current.ToArray());if(cancel&amp;&amp;current.Count&gt;0)cancellation.Cancel();},cancellation.Token))</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;replay.ExecuteFlyingAsync(source,keys,value=&gt;measured.Add(value.Key),_=&gt;{},current=&gt; {active.Add(current.ToArray());if(cancel&amp;&amp;current.Count&gt;0)cancellation.Cancel();},cancellation.Token))</td></tr>
+<tr><td>123</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: replay.ExecuteFlyingAsync(source,keys,value=&gt;measured.Add(value.Key),_=&gt;{},current=&gt; {active.Add(current.ToArray());if(cancel&amp;&amp;current.Count&gt;0)cancellation.Cancel();},cancellation.Token)</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Add(current.ToArray())</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: current.ToArray()</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: cancellation.Cancel()</td></tr>
+<tr><td>124</td><td>if</td><td>조건에 따라 분기합니다: if (cancel&amp;&amp;current.Count&gt;0)</td></tr>
+<tr><td>125</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(active.Count&gt;=2&amp;&amp;active[^1].Length==0&amp;&amp;active.All(batch=&gt;batch.Length&lt;=1)&amp;&amp;measured.Count==(cancel?0:1))</td></tr>
+<tr><td>125</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.All(batch=&gt;batch.Length&lt;=1)</td></tr>
+<tr><td>125</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: cancel?0:1</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(active.Where(batch=&gt;batch.Length&gt;0).SelectMany(batch=&gt;batch).All(key=&gt;key!=keys[2]))</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Where(batch=&gt;batch.Length&gt;0).SelectMany(batch=&gt;batch).All(key=&gt;key!=keys[2])</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Where(batch=&gt;batch.Length&gt;0).SelectMany(batch=&gt;batch)</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: active.Where(batch=&gt;batch.Length&gt;0)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunRetryVisibilityChecks&quot;]
+ N0[&quot;L40 foreach&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L73 if&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L73 if&quot;]
+ M --&gt;|포함| N2
+ N3[&quot;L89 if&quot;]
+ M --&gt;|포함| N3
+ N4[&quot;L117 foreach&quot;]
+ M --&gt;|포함| N4
+ N5[&quot;L124 if&quot;]
+ N4 --&gt;|포함| N5</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L11">LocalFunctionStatement <code>FailSecond</code> · L11–12</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs#L11-L12">tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:11–12</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task FailSecond(Program.FakeBackend, Drilling.UI.Menu.Menus.CManualInspectionController)</td></tr>
+<tr><td>접근/수식자</td><td>Private / static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs:150:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>f</td><td>Program.FakeBackend</td><td>None</td><td>False /</td></tr>
+<tr><td>c</td><td>Drilling.UI.Menu.Menus.CManualInspectionController</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>12</td><td>Throws</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>12</td><td>Do</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>12</td><td>assignment</td><td>값을 대상에 대입합니다: f.FailKey=&quot;P2&quot;</td></tr>
+<tr><td>12</td><td>assignment</td><td>값을 대상에 대입합니다: f.FailKey=null</td></tr>
+<tr><td>12</td><td>await</td><td>비동기 완료를 기다립니다: await Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P2&quot;]))</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=&gt;Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P2&quot;]))</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,[&quot;P1&quot;,&quot;P2&quot;])</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/ControllerHarness/RetryVisibilityCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

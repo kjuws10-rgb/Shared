@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 3cf04c34acd3b3296ef02e6be2df05f48aed3b244d5a4ac467d9bcd9445bda91 |
 | 파일 분류 | code |
 | 원본 크기/행 | 24,559 bytes / 511 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -84,14 +84,14 @@
 
 ### FieldDeclaration `DefaultSettingName` · L13–13
 
-[Drilling.File/JHMI/CManualScanFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L13-L13)
+[Drilling.File/JHMI/CManualScanFile.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.DefaultSettingName |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -105,14 +105,14 @@
 
 ### FieldDeclaration `ValueHeaders` · L14–14
 
-[Drilling.File/JHMI/CManualScanFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L14-L14)
+[Drilling.File/JHMI/CManualScanFile.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<string> Drilling.File.JHMI.CManualScanFile.ValueHeaders |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<string> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -126,14 +126,14 @@
 
 ### FieldDeclaration `LaserActionParameterNames` · L15–15
 
-[Drilling.File/JHMI/CManualScanFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L15-L15)
+[Drilling.File/JHMI/CManualScanFile.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string[] Drilling.File.JHMI.CManualScanFile.LaserActionParameterNames |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | string[] |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -147,14 +147,14 @@
 
 ### FieldDeclaration `_manualDirectory` · L16–16
 
-[Drilling.File/JHMI/CManualScanFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L16-L16)
+[Drilling.File/JHMI/CManualScanFile.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile._manualDirectory |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -175,14 +175,14 @@
 
 ### MethodDeclaration `List` · L17–37
 
-[Drilling.File/JHMI/CManualScanFile.cs:17–37](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L17-L37)
+[Drilling.File/JHMI/CManualScanFile.cs:17–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L17-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<string>> Drilling.File.JHMI.CManualScanFile.List(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<string>> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -240,14 +240,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L25–28
 
-[Drilling.File/JHMI/CManualScanFile.cs:25–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L25-L28)
+[Drilling.File/JHMI/CManualScanFile.cs:25–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L25-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(string?) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -274,14 +274,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L30–33
 
-[Drilling.File/JHMI/CManualScanFile.cs:30–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L30-L33)
+[Drilling.File/JHMI/CManualScanFile.cs:30–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L30-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectName(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -301,14 +301,14 @@ flowchart TD
 
 ### MethodDeclaration `LoadForm` · L39–43
 
-[Drilling.File/JHMI/CManualScanFile.cs:39–43](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L39-L43)
+[Drilling.File/JHMI/CManualScanFile.cs:39–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L39-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>> Drilling.File.JHMI.CManualScanFile.LoadForm(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -339,14 +339,14 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L45–48
 
-[Drilling.File/JHMI/CManualScanFile.cs:45–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L45-L48)
+[Drilling.File/JHMI/CManualScanFile.cs:45–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L45-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_MANUAL_SCAN_PARAM> Drilling.File.JHMI.CManualScanFile.Load(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_MANUAL_SCAN_PARAM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -375,14 +375,14 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L50–92
 
-[Drilling.File/JHMI/CManualScanFile.cs:50–92](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L50-L92)
+[Drilling.File/JHMI/CManualScanFile.cs:50–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L50-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_MANUAL_SCAN_PARAM> Drilling.File.JHMI.CManualScanFile.Load(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Managers.ST_MANUAL_SCAN_PARAM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -395,7 +395,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L47-L47) | Load | True |
+| [Drilling.File/JHMI/CManualScanFile.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L47-L47) | Load | True |
 
 호출하는 대상과 해석 범위:
 
@@ -472,14 +472,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L54–57
 
-[Drilling.File/JHMI/CManualScanFile.cs:54–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L54-L57)
+[Drilling.File/JHMI/CManualScanFile.cs:54–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L54-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -508,14 +508,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDictionaryKey` · L59–62
 
-[Drilling.File/JHMI/CManualScanFile.cs:59–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L59-L62)
+[Drilling.File/JHMI/CManualScanFile.cs:59–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L59-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectDictionaryKey(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -542,14 +542,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L64–67
 
-[Drilling.File/JHMI/CManualScanFile.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L64-L67)
+[Drilling.File/JHMI/CManualScanFile.cs:64–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L64-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectValue(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -576,14 +576,14 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L94–97
 
-[Drilling.File/JHMI/CManualScanFile.cs:94–97](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L94-L97)
+[Drilling.File/JHMI/CManualScanFile.cs:94–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L94-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.JHMI.CManualScanFile.Save(Drilling.Common.Managers.ST_MANUAL_SCAN_PARAM, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -613,14 +613,14 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L99–149
 
-[Drilling.File/JHMI/CManualScanFile.cs:99–149](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L99-L149)
+[Drilling.File/JHMI/CManualScanFile.cs:99–149](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L99-L149)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.JHMI.CManualScanFile.Save(string, Drilling.Common.Managers.ST_MANUAL_SCAN_PARAM, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -634,7 +634,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L96-L96) | Save | True |
+| [Drilling.File/JHMI/CManualScanFile.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L96-L96) | Save | True |
 
 호출하는 대상과 해석 범위:
 
@@ -733,14 +733,14 @@ flowchart TD
 
 ### LocalFunctionStatement `IsUse` · L126–129
 
-[Drilling.File/JHMI/CManualScanFile.cs:126–129](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L126-L129)
+[Drilling.File/JHMI/CManualScanFile.cs:126–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L126-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool IsUse(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -760,14 +760,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDisplayOrder` · L131–134
 
-[Drilling.File/JHMI/CManualScanFile.cs:131–134](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L131-L134)
+[Drilling.File/JHMI/CManualScanFile.cs:131–134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L131-L134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int SelectDisplayOrder(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -787,14 +787,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildManualSettingValueRow` · L136–143
 
-[Drilling.File/JHMI/CManualScanFile.cs:136–143](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L136-L143)
+[Drilling.File/JHMI/CManualScanFile.cs:136–143](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L136-L143)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, string> BuildManualSettingValueRow(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, string> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -826,14 +826,14 @@ flowchart TD
 
 ### MethodDeclaration `Rename` · L151–169
 
-[Drilling.File/JHMI/CManualScanFile.cs:151–169](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L151-L169)
+[Drilling.File/JHMI/CManualScanFile.cs:151–169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L151-L169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.JHMI.CManualScanFile.Rename(string, string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -901,14 +901,14 @@ flowchart TD
 
 ### MethodDeclaration `Delete` · L171–181
 
-[Drilling.File/JHMI/CManualScanFile.cs:171–181](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L171-L181)
+[Drilling.File/JHMI/CManualScanFile.cs:171–181](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L171-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task Drilling.File.JHMI.CManualScanFile.Delete(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | System.Threading.Tasks.Task |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -954,21 +954,21 @@ flowchart TD
 
 ### MethodDeclaration `GetDefaultSettingName` · L183–196
 
-[Drilling.File/JHMI/CManualScanFile.cs:183–196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L183-L196)
+[Drilling.File/JHMI/CManualScanFile.cs:183–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L183-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.GetDefaultSettingName() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L47-L47) | GetDefaultSettingName | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L96-L96) | GetDefaultSettingName | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L47-L47) | GetDefaultSettingName | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L96-L96) | GetDefaultSettingName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1009,14 +1009,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L190–193
 
-[Drilling.File/JHMI/CManualScanFile.cs:190–193](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L190-L193)
+[Drilling.File/JHMI/CManualScanFile.cs:190–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L190-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesItem(string?) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1043,22 +1043,22 @@ flowchart TD
 
 ### MethodDeclaration `LoadFormItems` · L198–252
 
-[Drilling.File/JHMI/CManualScanFile.cs:198–252](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L198-L252)
+[Drilling.File/JHMI/CManualScanFile.cs:198–252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L198-L252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM> Drilling.File.JHMI.CManualScanFile.LoadFormItems() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L42-L42) | LoadFormItems | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L53-L53) | LoadFormItems | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L103-L103) | LoadFormItems | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L42-L42) | LoadFormItems | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L53-L53) | LoadFormItems | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L103-L103) | LoadFormItems | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1143,14 +1143,14 @@ flowchart TD
 
 ### LocalFunctionStatement `BuildManual` · L200–218
 
-[Drilling.File/JHMI/CManualScanFile.cs:200–218](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L200-L218)
+[Drilling.File/JHMI/CManualScanFile.cs:200–218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L200-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM BuildManual(System.Collections.Generic.IReadOnlyDictionary<string, string>, int) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1225,14 +1225,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L220–223
 
-[Drilling.File/JHMI/CManualScanFile.cs:220–223](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L220-L223)
+[Drilling.File/JHMI/CManualScanFile.cs:220–223](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L220-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1259,14 +1259,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateSavedSetting` · L254–285
 
-[Drilling.File/JHMI/CManualScanFile.cs:254–285](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L254-L285)
+[Drilling.File/JHMI/CManualScanFile.cs:254–285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L254-L285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.JHMI.CManualScanFile.ValidateSavedSetting(string, System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1280,7 +1280,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L147-L147) | ValidateSavedSetting | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:147–147](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L147-L147) | ValidateSavedSetting | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1334,14 +1334,14 @@ flowchart TD
 
 ### LocalFunctionStatement `ShouldIncludeItem` · L257–260
 
-[Drilling.File/JHMI/CManualScanFile.cs:257–260](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L257-L260)
+[Drilling.File/JHMI/CManualScanFile.cs:257–260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L257-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool ShouldIncludeItem(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1370,14 +1370,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectDictionaryKey` · L262–265
 
-[Drilling.File/JHMI/CManualScanFile.cs:262–265](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L262-L265)
+[Drilling.File/JHMI/CManualScanFile.cs:262–265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L262-L265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectDictionaryKey(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1404,14 +1404,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectValue` · L267–270
 
-[Drilling.File/JHMI/CManualScanFile.cs:267–270](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L267-L270)
+[Drilling.File/JHMI/CManualScanFile.cs:267–270](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L267-L270)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectValue(System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1438,14 +1438,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateValues` · L287–324
 
-[Drilling.File/JHMI/CManualScanFile.cs:287–324](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L287-L324)
+[Drilling.File/JHMI/CManualScanFile.cs:287–324](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L287-L324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.File.JHMI.CManualScanFile.ValidateValues(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>, System.Collections.Generic.IReadOnlyDictionary<string, string>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1458,7 +1458,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L125-L125) | ValidateValues | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L125-L125) | ValidateValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1525,14 +1525,14 @@ flowchart TD
 
 ### LocalFunctionStatement `IsUse` · L289–292
 
-[Drilling.File/JHMI/CManualScanFile.cs:289–292](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L289-L292)
+[Drilling.File/JHMI/CManualScanFile.cs:289–292](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L289-L292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool IsUse(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1552,14 +1552,14 @@ flowchart TD
 
 ### LocalFunctionStatement `SelectName` · L294–297
 
-[Drilling.File/JHMI/CManualScanFile.cs:294–297](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L294-L297)
+[Drilling.File/JHMI/CManualScanFile.cs:294–297](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L294-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string SelectName(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1579,14 +1579,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateIntParameter` · L326–334
 
-[Drilling.File/JHMI/CManualScanFile.cs:326–334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L326-L334)
+[Drilling.File/JHMI/CManualScanFile.cs:326–334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L326-L334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.ValidateIntParameter(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1599,7 +1599,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L314-L314) | ValidateIntParameter | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:314–314](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L314-L314) | ValidateIntParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1631,14 +1631,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateDoubleParameter` · L336–344
 
-[Drilling.File/JHMI/CManualScanFile.cs:336–344](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L336-L344)
+[Drilling.File/JHMI/CManualScanFile.cs:336–344](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L336-L344)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.ValidateDoubleParameter(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1651,7 +1651,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L315-L315) | ValidateDoubleParameter | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L315-L315) | ValidateDoubleParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1685,14 +1685,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateBoolParameter` · L346–350
 
-[Drilling.File/JHMI/CManualScanFile.cs:346–350](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L346-L350)
+[Drilling.File/JHMI/CManualScanFile.cs:346–350](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L346-L350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.ValidateBoolParameter(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1705,7 +1705,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L316-L316) | ValidateBoolParameter | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L316-L316) | ValidateBoolParameter | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1729,14 +1729,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateNumericRange` · L352–360
 
-[Drilling.File/JHMI/CManualScanFile.cs:352–360](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L352-L360)
+[Drilling.File/JHMI/CManualScanFile.cs:352–360](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L352-L360)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.ValidateNumericRange(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1749,8 +1749,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L333-L333) | ValidateNumericRange | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L343-L343) | ValidateNumericRange | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L333-L333) | ValidateNumericRange | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:343–343](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L343-L343) | ValidateNumericRange | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1781,14 +1781,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L362–366
 
-[Drilling.File/JHMI/CManualScanFile.cs:362–366](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L362-L366)
+[Drilling.File/JHMI/CManualScanFile.cs:362–366](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L362-L366)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.File.JHMI.CManualScanFile.ReadDouble(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>, string, double) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1803,15 +1803,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L71-L71) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L72-L72) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L73-L73) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L76-L76) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L77-L77) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L78-L78) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L80-L80) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L81-L81) | ReadDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L82-L82) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L71-L71) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L72-L72) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L73-L73) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L76-L76) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L77-L77) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L78-L78) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L80-L80) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L81-L81) | ReadDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L82-L82) | ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1837,14 +1837,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L368–372
 
-[Drilling.File/JHMI/CManualScanFile.cs:368–372](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L368-L372)
+[Drilling.File/JHMI/CManualScanFile.cs:368–372](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L368-L372)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.File.JHMI.CManualScanFile.ReadInt(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>, string, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1859,8 +1859,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L85-L85) | ReadInt | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L86-L86) | ReadInt | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:85–85](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L85-L85) | ReadInt | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L86-L86) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1886,14 +1886,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadLaserActionDouble` · L374–380
 
-[Drilling.File/JHMI/CManualScanFile.cs:374–380](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L374-L380)
+[Drilling.File/JHMI/CManualScanFile.cs:374–380](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L374-L380)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.File.JHMI.CManualScanFile.ReadLaserActionDouble(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>, string, double) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1908,8 +1908,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L83-L83) | ReadLaserActionDouble | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L89-L89) | ReadLaserActionDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L83-L83) | ReadLaserActionDouble | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L89-L89) | ReadLaserActionDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1949,14 +1949,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadLaserActionCount` · L382–388
 
-[Drilling.File/JHMI/CManualScanFile.cs:382–388](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L382-L388)
+[Drilling.File/JHMI/CManualScanFile.cs:382–388](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L382-L388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.File.JHMI.CManualScanFile.ReadLaserActionCount(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>, string, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -1971,8 +1971,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L84-L84) | ReadLaserActionCount | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L88-L88) | ReadLaserActionCount | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L84-L84) | ReadLaserActionCount | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L88-L88) | ReadLaserActionCount | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2010,14 +2010,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeLaserOnMode` · L390–394
 
-[Drilling.File/JHMI/CManualScanFile.cs:390–394](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L390-L394)
+[Drilling.File/JHMI/CManualScanFile.cs:390–394](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L390-L394)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.NormalizeLaserOnMode(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2029,8 +2029,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L87-L87) | NormalizeLaserOnMode | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L119-L119) | NormalizeLaserOnMode | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L87-L87) | NormalizeLaserOnMode | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:119–119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L119-L119) | NormalizeLaserOnMode | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2057,14 +2057,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleValue` · L396–399
 
-[Drilling.File/JHMI/CManualScanFile.cs:396–399](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L396-L399)
+[Drilling.File/JHMI/CManualScanFile.cs:396–399](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L396-L399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.File.JHMI.CManualScanFile.ReadDoubleValue(string, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2077,8 +2077,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L213-L213) | ReadDoubleValue | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L214-L214) | ReadDoubleValue | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L213-L213) | ReadDoubleValue | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L214-L214) | ReadDoubleValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2098,14 +2098,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadString` · L401–409
 
-[Drilling.File/JHMI/CManualScanFile.cs:401–409](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L401-L409)
+[Drilling.File/JHMI/CManualScanFile.cs:401–409](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L401-L409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.ReadString(System.Collections.Generic.IReadOnlyDictionary<string, string>, System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM>, string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2120,13 +2120,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L74-L74) | ReadString | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L75-L75) | ReadString | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L87-L87) | ReadString | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L364-L364) | ReadString | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L370-L370) | ReadString | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L376-L376) | ReadString | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L384-L384) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L74-L74) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L75-L75) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L87-L87) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L364-L364) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:370–370](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L370-L370) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L376-L376) | ReadString | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:384–384](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L384-L384) | ReadString | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2150,14 +2150,14 @@ flowchart TD
 
 ### LocalFunctionStatement `MatchesItem` · L403–406
 
-[Drilling.File/JHMI/CManualScanFile.cs:403–406](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L403-L406)
+[Drilling.File/JHMI/CManualScanFile.cs:403–406](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L403-L406)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool MatchesItem(Drilling.Common.Managers.ST_MANUAL_SCAN_FORM) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2184,20 +2184,20 @@ flowchart TD
 
 ### MethodDeclaration `GetFormPath` · L411–414
 
-[Drilling.File/JHMI/CManualScanFile.cs:411–414](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L411-L414)
+[Drilling.File/JHMI/CManualScanFile.cs:411–414](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L411-L414)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.GetFormPath() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L225-L225) | GetFormPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:225–225](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L225-L225) | GetFormPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2216,14 +2216,14 @@ flowchart TD
 
 ### MethodDeclaration `GetSettingPath` · L416–419
 
-[Drilling.File/JHMI/CManualScanFile.cs:416–419](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L416-L419)
+[Drilling.File/JHMI/CManualScanFile.cs:416–419](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L416-L419)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.GetSettingPath(string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2235,13 +2235,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L69-L69) | GetSettingPath | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L146-L146) | GetSettingPath | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L154-L154) | GetSettingPath | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L155-L155) | GetSettingPath | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L174-L174) | GetSettingPath | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L185-L185) | GetSettingPath | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L272-L272) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L69-L69) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L146-L146) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L154-L154) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L155-L155) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L174-L174) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L185-L185) | GetSettingPath | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:272–272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L272-L272) | GetSettingPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2262,14 +2262,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeSettingName` · L421–435
 
-[Drilling.File/JHMI/CManualScanFile.cs:421–435](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L421-L435)
+[Drilling.File/JHMI/CManualScanFile.cs:421–435](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L421-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.NormalizeSettingName(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2281,10 +2281,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L102-L102) | NormalizeSettingName | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L158-L158) | NormalizeSettingName | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L163-L163) | NormalizeSettingName | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:418–418](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L418-L418) | NormalizeSettingName | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L102-L102) | NormalizeSettingName | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L158-L158) | NormalizeSettingName | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L163-L163) | NormalizeSettingName | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:418–418](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L418-L418) | NormalizeSettingName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2326,14 +2326,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDataType` · L437–446
 
-[Drilling.File/JHMI/CManualScanFile.cs:437–446](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L437-L446)
+[Drilling.File/JHMI/CManualScanFile.cs:437–446](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L437-L446)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE Drilling.File.JHMI.CManualScanFile.ReadDataType(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Managers.EN_RECIPE_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2345,7 +2345,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L208-L208) | ReadDataType | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L208-L208) | ReadDataType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2376,14 +2376,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadBool` · L448–456
 
-[Drilling.File/JHMI/CManualScanFile.cs:448–456](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L448-L456)
+[Drilling.File/JHMI/CManualScanFile.cs:448–456](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L448-L456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.File.JHMI.CManualScanFile.ReadBool(string, bool) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2396,8 +2396,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L210-L210) | ReadBool | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L211-L211) | ReadBool | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L210-L210) | ReadBool | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L211-L211) | ReadBool | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2435,14 +2435,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L458–461
 
-[Drilling.File/JHMI/CManualScanFile.cs:458–461](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L458-L461)
+[Drilling.File/JHMI/CManualScanFile.cs:458–461](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L458-L461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.File.JHMI.CManualScanFile.ReadInt(string, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2455,7 +2455,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L216-L216) | ReadInt | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L216-L216) | ReadInt | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2475,14 +2475,14 @@ flowchart TD
 
 ### MethodDeclaration `GetOrDefault` · L463–466
 
-[Drilling.File/JHMI/CManualScanFile.cs:463–466](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L463-L466)
+[Drilling.File/JHMI/CManualScanFile.cs:463–466](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L463-L466)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.File.JHMI.CManualScanFile.GetOrDefault(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 입력 계약:
 
@@ -2495,8 +2495,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L207-L207) | GetOrDefault | False |
-| [Drilling.File/JHMI/CManualScanFile.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L246-L246) | GetOrDefault | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L207-L207) | GetOrDefault | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L246-L246) | GetOrDefault | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2516,43 +2516,43 @@ flowchart TD
 
 ### MethodDeclaration `CreateFallbackFormItems` · L468–510
 
-[Drilling.File/JHMI/CManualScanFile.cs:468–510](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L468-L510)
+[Drilling.File/JHMI/CManualScanFile.cs:468–510](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L468-L510)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM> Drilling.File.JHMI.CManualScanFile.CreateFallbackFormItems() |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_MANUAL_SCAN_FORM> |
-| 소속 타입 | NamedType:Drilling.File.JHMI.CManualScanFile |
+| 소속 타입 | source:Drilling.File/JHMI/CManualScanFile.cs:285:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.File/JHMI/CManualScanFile.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.File/JHMI/CManualScanFile.cs#L226-L226) | CreateFallbackFormItems | False |
+| [Drilling.File/JHMI/CManualScanFile.cs:226–226](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/JHMI/CManualScanFile.cs#L226-L226) | CreateFallbackFormItems | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 473 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 475 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 477 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 479 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 481 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 483 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 485 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 487 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 489 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 491 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 493 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 495 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 497 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 499 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 501 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 503 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 505 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
-| 507 | new | resolved | Drilling.Common.Managers.ST_MANUAL_SCAN_FORM.ST_MANUAL_SCAN_FORM(string, string, Drilling.Common.Managers.EN_RECIPE_DATA_TYPE, string, bool, bool, string, double, double, string, int) · Drilling.Common/Managers/CManager.cs:694 |
+| 473 | new | candidate | OverloadResolutionFailure |
+| 475 | new | candidate | OverloadResolutionFailure |
+| 477 | new | candidate | OverloadResolutionFailure |
+| 479 | new | candidate | OverloadResolutionFailure |
+| 481 | new | candidate | OverloadResolutionFailure |
+| 483 | new | candidate | OverloadResolutionFailure |
+| 485 | new | candidate | OverloadResolutionFailure |
+| 487 | new | candidate | OverloadResolutionFailure |
+| 489 | new | candidate | OverloadResolutionFailure |
+| 491 | new | candidate | OverloadResolutionFailure |
+| 493 | new | candidate | OverloadResolutionFailure |
+| 495 | new | candidate | OverloadResolutionFailure |
+| 497 | new | candidate | OverloadResolutionFailure |
+| 499 | new | candidate | OverloadResolutionFailure |
+| 501 | new | candidate | OverloadResolutionFailure |
+| 503 | new | candidate | OverloadResolutionFailure |
+| 505 | new | candidate | OverloadResolutionFailure |
+| 507 | new | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

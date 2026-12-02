@@ -1,0 +1,437 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Menu.Menus;
+L000002 | using Drilling.UI.Menu.Menus; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000003 | using Drilling.UI.Views; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000004 | using System.IO; ⟦EOL⟧
+L000005 |  ⟦EOL⟧
+// 해설 L6: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000006 | internal static partial class Program ⟦EOL⟧
+// 해설 L7: 구문 블록 경계입니다.
+L000007 | { ⟦EOL⟧
+// 해설 L8: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000008 |     private static async Task RunFinalOffsetSyncChecks() ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000009 |     { ⟦EOL⟧
+// 해설 L10: 비동기 완료를 기다립니다: await Check("final_saved_snapshot_is_separate_from_residual_and_engine_baseline",async()=> { var(f,backend,c)=await LoadedFinal();var raw=c.Snapshot.Points[0].WorkingXUm; backend.Saved=Saved(f.Source,"EXTERNAL-FINE",12); await c.N / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_snapshot_is_separate_from_residual_and_engine_baseline",async()=> { var(f,backend,c)=await LoadedFinal();var raw=c.Snapshot.Points[0].WorkingXUm; backend.Saved=Saved(f.Source,"EXTERNAL-FINE",12); await…
+L000010 |         await Check("final_saved_snapshot_is_separate_from_residual_and_engine_baseline",async()=> ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000011 |         { ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: var(f,backend,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 지역 변수를 선언합니다: var raw=c.Snapshot.Points[0].WorkingXUm; / 변수의 초기값을 지정합니다: raw=c.Snapshot.Points[0].WorkingXUm
+L000012 |             var(f,backend,c)=await LoadedFinal();var raw=c.Snapshot.Points[0].WorkingXUm; ⟦EOL⟧
+// 해설 L13: 값을 대상에 대입합니다: backend.Saved=Saved(f.Source,"EXTERNAL-FINE",12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"EXTERNAL-FINE",12)
+L000013 |             backend.Saved=Saved(f.Source,"EXTERNAL-FINE",12); ⟦EOL⟧
+// 해설 L14: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000014 |             await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetFileName=="EXTERNAL-FINE.csv")
+L000015 |             True(c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetFileName=="EXTERNAL-FINE.csv"); ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.Points[0].WorkingXUm==raw&&f.Saves==0&&f.Executed.Count==0)
+L000016 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,12);True(c.Snapshot.Points[0].WorkingXUm==raw&&f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L17: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000017 |         }); ⟦EOL⟧
+// 해설 L18: 비동기 완료를 기다립니다: await Check("final_saved_refresh_preserves_unapplied_candidate_and_native_raw",async()=> { var(f,b,c)=await LoadedFinal();await Prepared(c);var before=c.Snapshot.CandidateRows.ToArray();var raw=c.Snapshot.Points.ToArray();var load / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_refresh_preserves_unapplied_candidate_and_native_raw",async()=> { var(f,b,c)=await LoadedFinal();await Prepared(c);var before=c.Snapshot.CandidateRows.ToArray();var raw=c.Snapshot.Points.ToArray();var …
+L000018 |         await Check("final_saved_refresh_preserves_unapplied_candidate_and_native_raw",async()=> ⟦EOL⟧
+// 해설 L19: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000019 |         { ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.ToArray() / 지역 변수를 선언합니다: var before=c.Snapshot.CandidateRows.ToArray(); / 지역 변수를 선언합니다: var raw=c.Snapshot.Points.ToArray(); / 지역 변수를 선언합니다: var loads=f.Loads; / 변수의 초기값을 지정합니다: before=c.Snapshot.CandidateRows.ToArray() / 변수의 초
+L000020 |             var(f,b,c)=await LoadedFinal();await Prepared(c);var before=c.Snapshot.CandidateRows.ToArray();var raw=c.Snapshot.Points.ToArray();var loads=f.Loads; ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"ROUGH-AFTER-DRAFT",18) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"ROUGH-AFTER-DRAFT",18) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000021 |             b.Saved=Saved(f.Source,"ROUGH-AFTER-DRAFT",18);await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.SyncPending&&c.Snapshot.CandidateRows.SequenceEqual(before)&&c.Snapshot.Points.SequenceEqual(raw)&&f.Loads==loads) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.SequenceEqual(before) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.SequenceEqual(raw)
+L000022 |             True(c.Snapshot.SyncPending&&c.Snapshot.CandidateRows.SequenceEqual(before)&&c.Snapshot.Points.SequenceEqual(raw)&&f.Loads==loads); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,18) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.ActiveRevisionId=="INITIAL"&&f.Saves==0)
+L000023 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,18);True(c.Snapshot.ActiveRevisionId=="INITIAL"&&f.Saves==0); ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000024 |         }); ⟦EOL⟧
+// 해설 L25: 비동기 완료를 기다립니다: await Check("final_saved_refresh_during_offset_init_preserves_pending_replacement",async()=> { var(f,b,c)=await LoadedFinal();await StageLegacyInitDraft(c);var before=c.Snapshot.CandidateRows.ToArray(); b.Saved=Saved(f.Source,"SIM / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_refresh_during_offset_init_preserves_pending_replacement",async()=> { var(f,b,c)=await LoadedFinal();await StageLegacyInitDraft(c);var before=c.Snapshot.CandidateRows.ToArray(); b.Saved=Saved(f.Source,…
+L000025 |         await Check("final_saved_refresh_during_offset_init_preserves_pending_replacement",async()=> ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000026 |         { ⟦EOL⟧
+// 해설 L27: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.ToArray() / 지역 변수를 선언합니다: var before=c.Snapshot.CandidateRows.ToArray(); / 변수의 초기값을 지정합니다: before=c.Snapshot.CandidateRows.ToArray()
+L000027 |             var(f,b,c)=await LoadedFinal();await StageLegacyInitDraft(c);var before=c.Snapshot.CandidateRows.ToArray(); ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"SIMPLE-WHILE-INIT",9) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"SIMPLE-WHILE-INIT",9) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000028 |             b.Saved=Saved(f.Source,"SIMPLE-WHILE-INIT",9);await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.IsOffsetEditPending&&c.Snapshot.OffsetInitPending&&c.Snapshot.CandidateRows.SequenceEqual(before)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.SequenceEqual(before)
+L000029 |             True(c.Snapshot.IsOffsetEditPending&&c.Snapshot.OffsetInitPending&&c.Snapshot.CandidateRows.SequenceEqual(before)); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,9) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0&&f.Executed.Count==0)
+L000030 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,9);True(f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000031 |         }); ⟦EOL⟧
+// 해설 L32: 비동기 완료를 기다립니다: await Check("final_saved_refresh_preserves_explicit_file_workspace_and_its_candidate",async()=> { var(f,b,c)=await LoadedFinal();f.FileSources["selected-archive.csv"]=f.Source with { SourcePath="selected-archive.csv" }; await Do(c / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_refresh_preserves_explicit_file_workspace_and_its_candidate",async()=> { var(f,b,c)=await LoadedFinal();f.FileSources["selected-archive.csv"]=f.Source with { SourcePath="selected-archive.csv" }; await …
+L000032 |         await Check("final_saved_refresh_preserves_explicit_file_workspace_and_its_candidate",async()=> ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000033 |         { ⟦EOL⟧
+// 해설 L34: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: f.FileSources["selected-archive.csv"]=f.Source with { SourcePath="selected-archive.csv" } / 값을 대상에 대입합니다: SourcePath="selected-archive.csv" / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal()
+L000034 |             var(f,b,c)=await LoadedFinal();f.FileSources["selected-archive.csv"]=f.Source with { SourcePath="selected-archive.csv" }; ⟦EOL⟧
+// 해설 L35: 값을 대상에 대입합니다: ResultPath="selected-archive.csv" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="selected-archive.csv" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="selected-archive.csv" })
+L000035 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="selected-archive.csv" }); ⟦EOL⟧
+// 해설 L36: 비동기 완료를 기다립니다: await Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.ToArray() / 지역 변수를 선언합니다: var candidate=c.Snapshot.CandidateRows.ToArray(); / 지역 변수를 선언합니다: var points=c.Snapshot.Points.ToArray(); / 지역 변수를 선언합니다: var loads=f.Loads; / 변수의 초기값을 지정합니다: candidate=c.Snapshot.CandidateRows.ToArray() / 변수의 초기값을 지정합니다: points=c.Snapshot.Points.ToArray() / 변수의 초기값을 지정합니다: loads=f.Loads
+L000036 |             await Prepared(c);var candidate=c.Snapshot.CandidateRows.ToArray();var points=c.Snapshot.Points.ToArray();var loads=f.Loads; ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"LATEST-WHILE-ARCHIVE",21) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"LATEST-WHILE-ARCHIVE",21) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000037 |             b.Saved=Saved(f.Source,"LATEST-WHILE-ARCHIVE",21);await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.SourcePath=="selected-archive.csv")
+L000038 |             True(c.Snapshot.SourcePath=="selected-archive.csv"); ⟦EOL⟧
+// 해설 L39: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.CanReturnToPreviousWorkspace&&c.Snapshot.CandidateRows.SequenceEqual(candidate)&&c.Snapshot.Points.SequenceEqual(points)&&f.Loads==loads) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.SequenceEqual(candidate) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.Points.SequenceEqual(points)
+L000039 |             True(c.Snapshot.CanReturnToPreviousWorkspace&&c.Snapshot.CandidateRows.SequenceEqual(candidate)&&c.Snapshot.Points.SequenceEqual(points)&&f.Loads==loads); ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,21) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0)
+L000040 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,21);True(f.Saves==0); ⟦EOL⟧
+// 해설 L41: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000041 |         }); ⟦EOL⟧
+// 해설 L42: 비동기 완료를 기다립니다: await Check("final_saved_refresh_during_incomplete_measurement_preserves_remaining",async()=> { var(f,b,c)=await LoadedFinal();f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]));var loads / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_refresh_during_incomplete_measurement_preserves_remaining",async()=> { var(f,b,c)=await LoadedFinal();f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]));var l…
+L000042 |         await Check("final_saved_refresh_during_incomplete_measurement_preserves_remaining",async()=> ⟦EOL⟧
+// 해설 L43: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000043 |         { ⟦EOL⟧
+// 해설 L44: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: f.FailKey="P2" / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]) / 지역 변수를 선언합니다: var loads=f.Loads; / 변수의 초기값을 지정합니다: loads=f.Loads
+L000044 |             var(f,b,c)=await LoadedFinal();f.FailKey="P2";await Throws(()=>Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]));var loads=f.Loads; ⟦EOL⟧
+// 해설 L45: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"FINAL-WITH-REMAINING",7) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"FINAL-WITH-REMAINING",7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000045 |             b.Saved=Saved(f.Source,"FINAL-WITH-REMAINING",7);await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&c.Snapshot.CompletedCount==1&&f.Loads==loads)
+L000046 |             True(c.Snapshot.HasIncomplete&&c.Snapshot.RemainingCount==1&&c.Snapshot.CompletedCount==1&&f.Loads==loads); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0)
+L000047 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,7);True(f.Saves==0); ⟦EOL⟧
+// 해설 L48: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000048 |         }); ⟦EOL⟧
+// 해설 L49: 비동기 완료를 기다립니다: await Check("final_saved_refresh_during_busy_does_not_reenter_live_adapter",async()=> { var(f,b,c)=await LoadedFinal();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); await f.Entered.Task.WaitAsyn / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_refresh_during_busy_does_not_reenter_live_adapter",async()=> { var(f,b,c)=await LoadedFinal();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); await f.Entered.Task.Wait…
+L000049 |         await Check("final_saved_refresh_during_busy_does_not_reenter_live_adapter",async()=> ⟦EOL⟧
+// 해설 L50: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000050 |         { ⟦EOL⟧
+// 해설 L51: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: f.Hold=true / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]) / 지역 변수를 선언합니다: var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); / 변수의 초기값을 지정합니다: run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"])
+L000051 |             var(f,b,c)=await LoadedFinal();f.Hold=true;var run=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.MoveMeasure,["P1","P2"]); ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"BUSY-FINAL",8) / 비동기 완료를 기다립니다: await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"BUSY-FINAL",8) / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 지역 변수를 선언합니다: var previous=c.Snapshot.FinalOffsetPoints["P1"].XUm; / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads / 변수의 초기값을 지정합니다: p
+L000052 |             await f.Entered.Task.WaitAsync(TimeSpan.FromSeconds(3));var loads=f.Loads;var reads=b.Reads;var previous=c.Snapshot.FinalOffsetPoints["P1"].XUm;b.Saved=Saved(f.Source,"BUSY-FINAL",8); ⟦EOL⟧
+// 해설 L53: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.IsBusy&&f.Loads==loads&&b.Reads==reads&&c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.SyncPending) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,previous)
+L000053 |             await c.NotifyExternalReviewChangedAsync();True(c.IsBusy&&f.Loads==loads&&b.Reads==reads&&c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.SyncPending);Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,previous); ⟦EOL⟧
+// 해설 L54: 비동기 완료를 기다립니다: await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 비동기 완료를 기다립니다: await run / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.RequestStop() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Release.TrySetResult()
+L000054 |             c.RequestStop();await f.CancelObserved.Task.WaitAsync(TimeSpan.FromSeconds(3));f.Release.TrySetResult();await run; ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasIncomplete&&f.Saves==0)
+L000055 |             True(c.Snapshot.HasIncomplete&&f.Saves==0); ⟦EOL⟧
+// 해설 L56: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Loads==loads&&b.Reads>reads)
+L000056 |             await c.NotifyExternalReviewChangedAsync();Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,8);True(f.Loads==loads&&b.Reads>reads); ⟦EOL⟧
+// 해설 L57: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000057 |         }); ⟦EOL⟧
+// 해설 L58: 비동기 완료를 기다립니다: await Check("final_saved_empty_init_and_real_zero_remain_distinct",async()=> { var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"ZERO-STATE",0) with { RowCount=2,InitializedRowCount=1,InitializedOffsetKeys=new HashSet<string> / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_empty_init_and_real_zero_remain_distinct",async()=> { var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"ZERO-STATE",0) with { RowCount=2,InitializedRowCount=1,InitializedOffsetKeys=new HashSet<str…
+L000058 |         await Check("final_saved_empty_init_and_real_zero_remain_distinct",async()=> ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000059 |         { ⟦EOL⟧
+// 해설 L60: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"ZERO-STATE",0) with { RowCount=2,InitializedRowCount=1,InitializedOffsetKeys=new HashSet<string>([f.Source.Points[1].OffsetKey,f.Source.Points[2].OffsetKey]),AppliedPointKeys=new HashSet<string>(["P1","P3"] / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"ZERO-STATE",0)
+L000060 |             var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"ZERO-STATE",0) with ⟦EOL⟧
+// 해설 L61: 값을 대상에 대입합니다: RowCount=2 / 값을 대상에 대입합니다: InitializedRowCount=1 / 값을 대상에 대입합니다: InitializedOffsetKeys=new HashSet<string>([f.Source.Points[1].OffsetKey,f.Source.Points[2].OffsetKey]) / 값을 대상에 대입합니다: AppliedPointKeys=new HashSet<string>(["P1","P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>([f.Source.Points[1].OffsetKey,f.Source.Points[2].OffsetKey]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(["P1","P3"])
+L000061 |             { RowCount=2,InitializedRowCount=1,InitializedOffsetKeys=new HashSet<string>([f.Source.Points[1].OffsetKey,f.Source.Points[2].OffsetKey]),AppliedPointKeys=new HashSet<string>(["P1","P3"]) }; ⟦EOL⟧
+// 해설 L62: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetPoints.Values.All(value=>value.XUm==0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.FinalOffsetPoints.Values.All(value=>value.XUm==0)
+L000062 |             await c.NotifyExternalReviewChangedAsync();True(c.Snapshot.FinalOffsetPoints.Values.All(value=>value.XUm==0)); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalInitializedPointKeys.SetEquals(["P2","P3"])&&c.Snapshot.FinalAppliedPointKeys.SetEquals(["P1","P3"])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.FinalInitializedPointKeys.SetEquals(["P2","P3"]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.FinalAppliedPointKeys.SetEquals(["P1","P3"])
+L000063 |             True(c.Snapshot.FinalInitializedPointKeys.SetEquals(["P2","P3"])&&c.Snapshot.FinalAppliedPointKeys.SetEquals(["P1","P3"])); ⟦EOL⟧
+// 해설 L64: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetRowCount==2&&c.Snapshot.FinalOffsetInitializedRowCount==1&&f.Saves==0)
+L000064 |             True(c.Snapshot.FinalOffsetRowCount==2&&c.Snapshot.FinalOffsetInitializedRowCount==1&&f.Saves==0); ⟦EOL⟧
+// 해설 L65: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000065 |         }); ⟦EOL⟧
+// 해설 L66: 비동기 완료를 기다립니다: await Check("final_saved_model_frame_mismatch_clears_old_saved_projection",async()=> { var(f,b,c)=await LoadedFinal();True(c.Snapshot.HasFinalOffsetSnapshot); b.Saved=Saved(f.Source,"WRONG",13) with { RecipeId="OTHER" };await c.No / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_model_frame_mismatch_clears_old_saved_projection",async()=> { var(f,b,c)=await LoadedFinal();True(c.Snapshot.HasFinalOffsetSnapshot); b.Saved=Saved(f.Source,"WRONG",13) with { RecipeId="OTHER" };await …
+L000066 |         await Check("final_saved_model_frame_mismatch_clears_old_saved_projection",async()=> ⟦EOL⟧
+// 해설 L67: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000067 |         { ⟦EOL⟧
+// 해설 L68: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasFinalOffsetSnapshot)
+L000068 |             var(f,b,c)=await LoadedFinal();True(c.Snapshot.HasFinalOffsetSnapshot); ⟦EOL⟧
+// 해설 L69: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"WRONG",13) with { RecipeId="OTHER" } / 값을 대상에 대입합니다: RecipeId="OTHER" / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"WRONG",13) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000069 |             b.Saved=Saved(f.Source,"WRONG",13) with { RecipeId="OTHER" };await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetPoints.Count==0&&c.Snapshot.FinalOffsetFilePath=="" &&c.Snapshot.FinalOffsetStatusText.Contains("실패")&&f.Saves==0)
+L000070 |             True(!c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetPoints.Count==0&&c.Snapshot.FinalOffsetFilePath=="" ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.FinalOffsetStatusText.Contains("실패")
+L000071 |                 &&c.Snapshot.FinalOffsetStatusText.Contains("실패")&&f.Saves==0); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 비동기 완료를 기다립니다: await Check("final_saved_nonfinite_or_missing_display_key_is_not_published",async()=> { var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"INVALID",1) with { ValuesByPointKey=new Dictionary<string,ST_MANUAL_OFFSET>{["P1"]=new( / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_nonfinite_or_missing_display_key_is_not_published",async()=> { var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"INVALID",1) with { ValuesByPointKey=new Dictionary<string,ST_MANUAL_OFFSET>{["P1"]=…
+L000073 |         await Check("final_saved_nonfinite_or_missing_display_key_is_not_published",async()=> ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"INVALID",1) with { ValuesByPointKey=new Dictionary<string,ST_MANUAL_OFFSET>{["P1"]=new(double.NaN,0)} } / 값을 대상에 대입합니다: ValuesByPointKey=new Dictionary<string,ST_MANUAL_OFFSET>{["P1"]=new(double.NaN,0)} / 값을 대상에 대입합니다: ["P1"]=new(double.NaN,0) / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"INVALID",1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string,ST_MANUAL_OFFSET>{["P1"
+L000075 |             var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"INVALID",1) with { ValuesByPointKey=new Dictionary<string,ST_MANUAL_OFFSET>{["P1"]=new(double.NaN,0)} }; ⟦EOL⟧
+// 해설 L76: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0)
+L000076 |             await c.NotifyExternalReviewChangedAsync();True(!c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0); ⟦EOL⟧
+// 해설 L77: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000077 |         }); ⟦EOL⟧
+// 해설 L78: 비동기 완료를 기다립니다: await Check("final_saved_same_path_changed_sha_replaces_display_without_raw_rewrite",async()=> { var(f,b,c)=await LoadedFinal();var raw=c.Snapshot.Points[0].OriginalXUm;var old=c.Snapshot.FinalOffsetFilePath; b.Saved=b.Saved! with / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_same_path_changed_sha_replaces_display_without_raw_rewrite",async()=> { var(f,b,c)=await LoadedFinal();var raw=c.Snapshot.Points[0].OriginalXUm;var old=c.Snapshot.FinalOffsetFilePath; b.Saved=b.Saved! …
+L000078 |         await Check("final_saved_same_path_changed_sha_replaces_display_without_raw_rewrite",async()=> ⟦EOL⟧
+// 해설 L79: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000079 |         { ⟦EOL⟧
+// 해설 L80: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 지역 변수를 선언합니다: var raw=c.Snapshot.Points[0].OriginalXUm; / 지역 변수를 선언합니다: var old=c.Snapshot.FinalOffsetFilePath; / 변수의 초기값을 지정합니다: raw=c.Snapshot.Points[0].OriginalXUm / 변수의 초기값을 지정합니다: old=c.Snapshot.FinalOffsetFilePath
+L000080 |             var(f,b,c)=await LoadedFinal();var raw=c.Snapshot.Points[0].OriginalXUm;var old=c.Snapshot.FinalOffsetFilePath; ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: b.Saved=b.Saved! with { ContentSha256="DIFFERENT",RevisionId="REPLACED-IN-PLACE",ValuesByPointKey=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(19,-2)) } / 값을 대상에 대입합니다: ContentSha256="DIFFERENT" / 값을 대상에 대입합니다: RevisionId="REPLACED-IN-PLACE" / 값을 대상에 대입합니다: ValuesByPointKey=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(19,-2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(19,-2)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUA
+L000081 |             b.Saved=b.Saved! with { ContentSha256="DIFFERENT",RevisionId="REPLACED-IN-PLACE",ValuesByPointKey=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(19,-2)) }; ⟦EOL⟧
+// 해설 L82: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetFilePath==old&&c.Snapshot.FinalOffsetContentSha256=="DIFFERENT"&&c.Snapshot.Points[0].OriginalXUm==raw)
+L000082 |             await c.NotifyExternalReviewChangedAsync();True(c.Snapshot.FinalOffsetFilePath==old&&c.Snapshot.FinalOffsetContentSha256=="DIFFERENT"&&c.Snapshot.Points[0].OriginalXUm==raw); ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,19)
+L000083 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,19); ⟦EOL⟧
+// 해설 L84: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000084 |         }); ⟦EOL⟧
+// 해설 L85: 비동기 완료를 기다립니다: await Check("final_saved_successful_apply_and_undo_immediately_update_saved_metadata",async()=> { var(f,b,c)=await LoadedFinal();b.UseCurrent=true;await Prepared(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); True(c.Snapshot / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_successful_apply_and_undo_immediately_update_saved_metadata",async()=> { var(f,b,c)=await LoadedFinal();b.UseCurrent=true;await Prepared(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); True(c.Snap…
+L000085 |         await Check("final_saved_successful_apply_and_undo_immediately_update_saved_metadata",async()=> ⟦EOL⟧
+// 해설 L86: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000086 |         { ⟦EOL⟧
+// 해설 L87: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.UseCurrent=true / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Prepared(c) / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)
+L000087 |             var(f,b,c)=await LoadedFinal();b.UseCurrent=true;await Prepared(c);await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); ⟦EOL⟧
+// 해설 L88: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetRevisionId=="REV-1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,3)
+L000088 |             True(c.Snapshot.FinalOffsetRevisionId=="REV-1");Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,3); ⟦EOL⟧
+// 해설 L89: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetRevisionId=="REV-2") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,0)
+L000089 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets);True(c.Snapshot.FinalOffsetRevisionId=="REV-2");Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,0); ⟦EOL⟧
+// 해설 L90: 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetRevisionId=="REV-3") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==3)
+L000090 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets);True(c.Snapshot.FinalOffsetRevisionId=="REV-3");Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,3);True(f.Saves==3); ⟦EOL⟧
+// 해설 L91: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000091 |         }); ⟦EOL⟧
+// 해설 L92: 비동기 완료를 기다립니다: await Check("final_export_ignores_pending_draft_and_keeps_candidate_unchanged",async()=> { var(f,b,c)=await LoadedFinal();await StageLegacyInitDraft(c);var before=c.Snapshot.CandidateRows.ToArray(); b.Saved=Saved(f.Source,"EXPORT- / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_export_ignores_pending_draft_and_keeps_candidate_unchanged",async()=> { var(f,b,c)=await LoadedFinal();await StageLegacyInitDraft(c);var before=c.Snapshot.CandidateRows.ToArray(); b.Saved=Saved(f.Source,"EXP…
+L000092 |         await Check("final_export_ignores_pending_draft_and_keeps_candidate_unchanged",async()=> ⟦EOL⟧
+// 해설 L93: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000093 |         { ⟦EOL⟧
+// 해설 L94: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: StageLegacyInitDraft(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.ToArray() / 지역 변수를 선언합니다: var before=c.Snapshot.CandidateRows.ToArray(); / 변수의 초기값을 지정합니다: before=c.Snapshot.CandidateRows.ToArray()
+L000094 |             var(f,b,c)=await LoadedFinal();await StageLegacyInitDraft(c);var before=c.Snapshot.CandidateRows.ToArray(); ⟦EOL⟧
+// 해설 L95: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"EXPORT-NEWEST",16) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"EXPORT-NEWEST",16) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.StateDirectory,"final.json") / 지역 변수를 선언합니다: var path=Path.Combine(f.StateDirectory,"final.json"); / 변수의 초기값을 지정합니다: path=Path.Combine(f.StateDirectory,"final.json")
+L000095 |             b.Saved=Saved(f.Source,"EXPORT-NEWEST",16);var path=Path.Combine(f.StateDirectory,"final.json"); ⟦EOL⟧
+// 해설 L96: 값을 대상에 대입합니다: ResultPath=path / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ExportFinalOffsets,null,r=>r with { ResultPath=path }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ExportFinalOffsets,null,r=>r with { ResultPath=path })
+L000096 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.ExportFinalOffsets,null,r=>r with { ResultPath=path }); ⟦EOL⟧
+// 해설 L97: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.Exports==1&&b.ExportedPath==path&&c.Snapshot.IsOffsetEditPending&&c.Snapshot.CandidateRows.SequenceEqual(before)&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.SequenceEqual(before)
+L000097 |             True(b.Exports==1&&b.ExportedPath==path&&c.Snapshot.IsOffsetEditPending&&c.Snapshot.CandidateRows.SequenceEqual(before)&&f.Saves==0); ⟦EOL⟧
+// 해설 L98: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(b.Exported!.ValuesByPointKey["P1"].XUm,16) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetRevisionId=="EXPORT-NEWEST")
+L000098 |             Near(b.Exported!.ValuesByPointKey["P1"].XUm,16);True(c.Snapshot.FinalOffsetRevisionId=="EXPORT-NEWEST"); ⟦EOL⟧
+// 해설 L99: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000099 |         }); ⟦EOL⟧
+// 해설 L100: 비동기 완료를 기다립니다: await Check("final_snapshot_failed_read_does_not_discard_pending_work",async()=> { var(f,b,c)=await LoadedFinal();await Prepared(c);var before=c.Snapshot.CandidateRows.ToArray();b.FailRead=true; await c.NotifyExternalReviewChanged / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_snapshot_failed_read_does_not_discard_pending_work",async()=> { var(f,b,c)=await LoadedFinal();await Prepared(c);var before=c.Snapshot.CandidateRows.ToArray();b.FailRead=true; await c.NotifyExternalReviewCha…
+L000100 |         await Check("final_snapshot_failed_read_does_not_discard_pending_work",async()=> ⟦EOL⟧
+// 해설 L101: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000101 |         { ⟦EOL⟧
+// 해설 L102: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.FailRead=true / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.ToArray() / 지역 변수를 선언합니다: var before=c.Snapshot.CandidateRows.ToArray(); / 변수의 초기값을 지정합니다: before=c.Snapshot.CandidateRows.ToArray()
+L000102 |             var(f,b,c)=await LoadedFinal();await Prepared(c);var before=c.Snapshot.CandidateRows.ToArray();b.FailRead=true; ⟦EOL⟧
+// 해설 L103: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.CandidateRows.SequenceEqual(before)&&c.Snapshot.SyncPending&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.SequenceEqual(before)
+L000103 |             await c.NotifyExternalReviewChangedAsync();True(!c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.CandidateRows.SequenceEqual(before)&&c.Snapshot.SyncPending&&f.Saves==0); ⟦EOL⟧
+// 해설 L104: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000104 |         }); ⟦EOL⟧
+// 해설 L105: 비동기 완료를 기다립니다: await Check("final_snapshot_read_is_single_flight_and_does_not_starve_on_repeated_notifications",async()=> { var(f,b,c)=await LoadedFinal();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);v / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_snapshot_read_is_single_flight_and_does_not_starve_on_repeated_notifications",async()=> { var(f,b,c)=await LoadedFinal();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronousl…
+L000105 |         await Check("final_snapshot_read_is_single_flight_and_does_not_starve_on_repeated_notifications",async()=> ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000106 |         { ⟦EOL⟧
+// 해설 L107: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchrono
+L000107 |             var(f,b,c)=await LoadedFinal();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L108: 값을 대상에 대입합니다: b.ReadHook=async token=>{entered.TrySetResult();await release.Task.WaitAsync(token);} / 비동기 완료를 기다립니다: await release.Task.WaitAsync(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Task.WaitAsync(token) / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: reads=b.Reads
+L000108 |             b.ReadHook=async token=>{entered.TrySetResult();await release.Task.WaitAsync(token);};var reads=b.Reads; ⟦EOL⟧
+// 해설 L109: 비동기 완료를 기다립니다: await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 지역 변수를 선언합니다: var first=c.NotifyExternalReviewChangedAsync(); / 변수의 초기값을 지정합니다: first=c.NotifyExternalReviewChangedAsync()
+L000109 |             var first=c.NotifyExternalReviewChangedAsync();await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L110: 비동기 완료를 기다립니다: await Task.Delay(20) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(20) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.Reads==reads+1) / 지역 변수를 선언합니다: var second=c.NotifyExternalReviewChangedAsync(); / 변수의 초기값을 지정합니다: second=c.NotifyExternalReviewChangedAsync()
+L000110 |             var second=c.NotifyExternalReviewChangedAsync();await Task.Delay(20);True(b.Reads==reads+1); ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: b.ReadHook=null / 비동기 완료를 기다립니다: await Task.WhenAll(first,second) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(first,second) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0)
+L000111 |             release.TrySetResult();b.ReadHook=null;await Task.WhenAll(first,second);True(c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0); ⟦EOL⟧
+// 해설 L112: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000112 |         }); ⟦EOL⟧
+// 해설 L113: 비동기 완료를 기다립니다: await Check("final_no_file_snapshot_has_empty_metadata_not_a_saved_zero_file",async()=> { var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"INITIAL_ZERO",0) with { FilePath="",FileName="",SavedAt=null,ContentSha256="",RowCoun / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_no_file_snapshot_has_empty_metadata_not_a_saved_zero_file",async()=> { var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"INITIAL_ZERO",0) with { FilePath="",FileName="",SavedAt=null,ContentSha256="",Row…
+L000113 |         await Check("final_no_file_snapshot_has_empty_metadata_not_a_saved_zero_file",async()=> ⟦EOL⟧
+// 해설 L114: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000114 |         { ⟦EOL⟧
+// 해설 L115: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"INITIAL_ZERO",0) with { FilePath="",FileName="",SavedAt=null,ContentSha256="",RowCount=0,InitializedRowCount=0, AppliedPointKeys=new HashSet<string>(),InitializedOffsetKeys=f.Source.Points.Select(point=>poi / 값을 대상에 대입합니다: FilePath="" / 값을 대상에 대입합니다: FileName="" / 값을 대상에 대입합니다: SavedAt=null / 값을 대상에 대입합니다: ContentSha256="" / 값을 대상에 대입합니다: RowCount=0 / 값을 대상에 대입합니다: InitializedRowCount=0 / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000115 |             var(f,b,c)=await LoadedFinal();b.Saved=Saved(f.Source,"INITIAL_ZERO",0) with { FilePath="",FileName="",SavedAt=null,ContentSha256="",RowCount=0,InitializedRowCount=0, ⟦EOL⟧
+// 해설 L116: 값을 대상에 대입합니다: AppliedPointKeys=new HashSet<string>() / 값을 대상에 대입합니다: InitializedOffsetKeys=f.Source.Points.Select(point=>point.OffsetKey).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(point=>point.OffsetKey).ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.Select(point=>point.OffsetKey)
+L000116 |                 AppliedPointKeys=new HashSet<string>(),InitializedOffsetKeys=f.Source.Points.Select(point=>point.OffsetKey).ToHashSet() }; ⟦EOL⟧
+// 해설 L117: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetFilePath==""&&c.Snapshot.FinalOffsetSavedAt is null &&c.Snapshot.FinalAppliedPointKeys.Count==0&&c.Snapshot.FinalInitializedPointKeys.Count==3&&c.Snapshot.Fin…
+L000117 |             await c.NotifyExternalReviewChangedAsync();True(c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetFilePath==""&&c.Snapshot.FinalOffsetSavedAt is null ⟦EOL⟧
+// 해설 L118: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.FinalOffsetStatusText.Contains("파일 없음")
+L000118 |                 &&c.Snapshot.FinalAppliedPointKeys.Count==0&&c.Snapshot.FinalInitializedPointKeys.Count==3&&c.Snapshot.FinalOffsetStatusText.Contains("파일 없음")); ⟦EOL⟧
+// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000119 |         }); ⟦EOL⟧
+// 해설 L120: 비동기 완료를 기다립니다: await Check("final_own_save_waits_for_old_inflight_read_then_reloads_committed_revision",async()=> { var(f,b,c)=await LoadedFinal();b.UseCurrent=true;b.CaptureBeforeRead=true;await Prepared(c); var entered=new TaskCompletionSource / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_own_save_waits_for_old_inflight_read_then_reloads_committed_revision",async()=> { var(f,b,c)=await LoadedFinal();b.UseCurrent=true;b.CaptureBeforeRead=true;await Prepared(c); var entered=new TaskCompletionSo…
+L000120 |         await Check("final_own_save_waits_for_old_inflight_read_then_reloads_committed_revision",async()=> ⟦EOL⟧
+// 해설 L121: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000121 |         { ⟦EOL⟧
+// 해설 L122: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.UseCurrent=true / 값을 대상에 대입합니다: b.CaptureBeforeRead=true / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c)
+L000122 |             var(f,b,c)=await LoadedFinal();b.UseCurrent=true;b.CaptureBeforeRead=true;await Prepared(c); ⟦EOL⟧
+// 해설 L123: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 변수의 초기값을 지정합니다: release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000123 |             var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L124: 값을 대상에 대입합니다: b.ReadHook=async token=>{b.ReadHook=null;entered.TrySetResult();await release.Task.WaitAsync(token);} / 값을 대상에 대입합니다: b.ReadHook=null / 비동기 완료를 기다립니다: await release.Task.WaitAsync(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Task.WaitAsync(token)
+L000124 |             b.ReadHook=async token=>{b.ReadHook=null;entered.TrySetResult();await release.Task.WaitAsync(token);}; ⟦EOL⟧
+// 해설 L125: 비동기 완료를 기다립니다: await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 지역 변수를 선언합니다: var notification=c.NotifyExternalReviewChangedAsync(); / 변수의 초기값을 지정합니다: notification=c.NotifyExternalReviewChangedAsync()
+L000125 |             var notification=c.NotifyExternalReviewChangedAsync();await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L126: 비동기 완료를 기다립니다: await Until(()=>f.Saves==1) / 비동기 완료를 기다립니다: await Task.WhenAll(notification,apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Until(()=>f.Saves==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(notification,apply) / 지역 변수를 선언합니다: var apply=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply); / 변수의 초기값을 지정합니다: apply=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply)
+L000126 |             var apply=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.Apply);await Until(()=>f.Saves==1);release.TrySetResult();await Task.WhenAll(notification,apply); ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.FinalOffsetRevisionId=="REV-1"&&c.Snapshot.ActiveRevisionId=="REV-1"&&f.Saves==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,3)
+L000127 |             True(c.Snapshot.FinalOffsetRevisionId=="REV-1"&&c.Snapshot.ActiveRevisionId=="REV-1"&&f.Saves==1);Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,3); ⟦EOL⟧
+// 해설 L128: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000128 |         }); ⟦EOL⟧
+// 해설 L129: 비동기 완료를 기다립니다: await Check("final_delayed_old_frame_read_cannot_replace_new_model_frame_preview",async()=> { var(f,b,c)=await LoadedFinal();b.UseCurrent=true;b.CaptureBeforeRead=true;await Prepared(c); var entered=new TaskCompletionSource(TaskCr / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_delayed_old_frame_read_cannot_replace_new_model_frame_preview",async()=> { var(f,b,c)=await LoadedFinal();b.UseCurrent=true;b.CaptureBeforeRead=true;await Prepared(c); var entered=new TaskCompletionSource(Ta…
+L000129 |         await Check("final_delayed_old_frame_read_cannot_replace_new_model_frame_preview",async()=> ⟦EOL⟧
+// 해설 L130: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000130 |         { ⟦EOL⟧
+// 해설 L131: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: b.UseCurrent=true / 값을 대상에 대입합니다: b.CaptureBeforeRead=true / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c)
+L000131 |             var(f,b,c)=await LoadedFinal();b.UseCurrent=true;b.CaptureBeforeRead=true;await Prepared(c); ⟦EOL⟧
+// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 변수의 초기값을 지정합니다: release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000132 |             var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L133: 값을 대상에 대입합니다: b.ReadHook=async token=>{b.ReadHook=null;entered.TrySetResult();await release.Task.WaitAsync(token);} / 값을 대상에 대입합니다: b.ReadHook=null / 비동기 완료를 기다립니다: await release.Task.WaitAsync(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Task.WaitAsync(token)
+L000133 |             b.ReadHook=async token=>{b.ReadHook=null;entered.TrySetResult();await release.Task.WaitAsync(token);}; ⟦EOL⟧
+// 해설 L134: 비동기 완료를 기다립니다: await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 지역 변수를 선언합니다: var notification=c.NotifyExternalReviewChangedAsync(); / 변수의 초기값을 지정합니다: notification=c.NotifyExternalReviewChangedAsync()
+L000134 |             var notification=c.NotifyExternalReviewChangedAsync();await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L135: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync()
+L000135 |             await c.NotifyExternalReviewChangedAsync(); // Queue an old-frame notification before the Run changes. ⟦EOL⟧
+// 해설 L136: 값을 대상에 대입합니다: f.Source=f.Source with { Context=f.Source.Context with { RunId="NEXT-RUN" },Values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(17,0)) } / 값을 대상에 대입합니다: Context=f.Source.Context with { RunId="NEXT-RUN" } / 값을 대상에 대입합니다: RunId="NEXT-RUN" / 값을 대상에 대입합니다: Values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(17,0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(17,0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(17,0)
+L000136 |             f.Source=f.Source with { Context=f.Source.Context with { RunId="NEXT-RUN" },Values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(17,0)) }; ⟦EOL⟧
+// 해설 L137: 비동기 완료를 기다립니다: await Task.WhenAll(notification,load) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(notification,load) / 지역 변수를 선언합니다: var load=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe); / 변수의 초기값을 지정합니다: load=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe)
+L000137 |             var load=Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);release.TrySetResult();await Task.WhenAll(notification,load); ⟦EOL⟧
+// 해설 L138: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.RunId=="NEXT-RUN"&&c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,17)
+L000138 |             True(c.Snapshot.RunId=="NEXT-RUN"&&c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0);Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,17); ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000139 |         }); ⟦EOL⟧
+// 해설 L140: 비동기 완료를 기다립니다: await Check("final_saved_snapshot_copies_read_values_before_publishing",async()=> { var(f,b,c)=await LoadedFinal();var values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(4,0)); b.Saved=Saved(f.Source,"IMM / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_saved_snapshot_copies_read_values_before_publishing",async()=> { var(f,b,c)=await LoadedFinal();var values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(4,0)); b.Saved=Saved(f.Source,…
+L000140 |         await Check("final_saved_snapshot_copies_read_values_before_publishing",async()=> ⟦EOL⟧
+// 해설 L141: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000141 |         { ⟦EOL⟧
+// 해설 L142: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(4,0)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(4,0) / 지역 변수를 선언합니다: var values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(4,0)); / 변수의 초기값을 지정합니다: values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(4,0))
+L000142 |             var(f,b,c)=await LoadedFinal();var values=f.Source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(4,0)); ⟦EOL⟧
+// 해설 L143: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"IMMUTABLE",4) with { ValuesByPointKey=values } / 값을 대상에 대입합니다: ValuesByPointKey=values / 값을 대상에 대입합니다: values["P1"]=new(999,999) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"IMMUTABLE",4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(999,999)
+L000143 |             b.Saved=Saved(f.Source,"IMMUTABLE",4) with { ValuesByPointKey=values };await c.NotifyExternalReviewChangedAsync();values["P1"]=new(999,999); ⟦EOL⟧
+// 해설 L144: 함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Saves==0)
+L000144 |             Near(c.Snapshot.FinalOffsetPoints["P1"].XUm,4);True(f.Saves==0); ⟦EOL⟧
+// 해설 L145: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000145 |         }); ⟦EOL⟧
+// 해설 L146: 비동기 완료를 기다립니다: await Check("final_coalesced_notification_retries_failed_old_read_in_explicit_file_workspace",async()=> { var(f,b,c)=await LoadedFinal();f.FileSources["archive.csv"]=f.Source with { SourcePath="archive.csv" }; await Do(c,EN_MANUAL / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_coalesced_notification_retries_failed_old_read_in_explicit_file_workspace",async()=> { var(f,b,c)=await LoadedFinal();f.FileSources["archive.csv"]=f.Source with { SourcePath="archive.csv" }; await Do(c,EN_MA…
+L000146 |         await Check("final_coalesced_notification_retries_failed_old_read_in_explicit_file_workspace",async()=> ⟦EOL⟧
+// 해설 L147: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000147 |         { ⟦EOL⟧
+// 해설 L148: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: f.FileSources["archive.csv"]=f.Source with { SourcePath="archive.csv" } / 값을 대상에 대입합니다: SourcePath="archive.csv" / 비동기 완료를 기다립니다: await LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal()
+L000148 |             var(f,b,c)=await LoadedFinal();f.FileSources["archive.csv"]=f.Source with { SourcePath="archive.csv" }; ⟦EOL⟧
+// 해설 L149: 값을 대상에 대입합니다: ResultPath="archive.csv" / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }) / 비동기 완료를 기다립니다: await Prepared(c) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Prepared(c)
+L000149 |             await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" });await Prepared(c); ⟦EOL⟧
+// 해설 L150: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.ToArray() / 지역 변수를 선언합니다: var candidate=c.Snapshot.CandidateRows.ToArray(); / 지역 변수를 선언합니다: var loads=f.Loads; / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: candidate=c.Snapshot.CandidateRows.ToArray() / 변수의 초기값을 지정합니다: loads=f.Loads / 변수의 초기값을 지정합니다: reads=b.Reads
+L000150 |             var candidate=c.Snapshot.CandidateRows.ToArray();var loads=f.Loads;var reads=b.Reads; ⟦EOL⟧
+// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 지역 변수를 선언합니다: var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 변수의 초기값을 지정합니다: entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 변수의 초기값을 지정합니다: release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000151 |             var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously);var release=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L152: 값을 대상에 대입합니다: b.ReadHook=async token=>{b.ReadHook=null;entered.TrySetResult();await release.Task.WaitAsync(token);throw new IOException("old revision changed before read completed");} / 값을 대상에 대입합니다: b.ReadHook=null / 비동기 완료를 기다립니다: await release.Task.WaitAsync(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.Task.WaitAsync(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("old revision changed before read completed") / 예외를 발생/전달합니다: throw new IOException("old revision changed before re
+L000152 |             b.ReadHook=async token=>{b.ReadHook=null;entered.TrySetResult();await release.Task.WaitAsync(token);throw new IOException("old revision changed before read completed");}; ⟦EOL⟧
+// 해설 L153: 비동기 완료를 기다립니다: await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 지역 변수를 선언합니다: var first=c.NotifyExternalReviewChangedAsync(); / 변수의 초기값을 지정합니다: first=c.NotifyExternalReviewChangedAsync()
+L000153 |             var first=c.NotifyExternalReviewChangedAsync();await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)); ⟦EOL⟧
+// 해설 L154: 값을 대상에 대입합니다: b.Saved=Saved(f.Source,"COALESCED-NEWEST",24) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 비동기 완료를 기다립니다: await first / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"COALESCED-NEWEST",24) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: release.TrySetResult()
+L000154 |             b.Saved=Saved(f.Source,"COALESCED-NEWEST",24);await c.NotifyExternalReviewChangedAsync();release.TrySetResult();await first; ⟦EOL⟧
+// 해설 L155: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.Reads==reads+2&&c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetRevisionId=="COALESCED-NEWEST" &&c.Snapshot.SourcePath=="archive.csv"&&c.Snapshot.CandidateRows.SequenceEqual(candidate)&&f.Loads==loads&&f.…
+L000155 |             True(b.Reads==reads+2&&c.Snapshot.HasFinalOffsetSnapshot&&c.Snapshot.FinalOffsetRevisionId=="COALESCED-NEWEST" ⟦EOL⟧
+// 해설 L156: 함수·델리게이트 또는 객체 생성자를 호출합니다: c.Snapshot.CandidateRows.SequenceEqual(candidate)
+L000156 |                 &&c.Snapshot.SourcePath=="archive.csv"&&c.Snapshot.CandidateRows.SequenceEqual(candidate)&&f.Loads==loads&&f.Saves==0); ⟦EOL⟧
+// 해설 L157: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000157 |         }); ⟦EOL⟧
+// 해설 L158: 비동기 완료를 기다립니다: await Check("final_continuous_notifications_yield_after_one_coalesced_read",async()=> { var(f,b,c)=await LoadedFinal();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }); var roun / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_continuous_notifications_yield_after_one_coalesced_read",async()=> { var(f,b,c)=await LoadedFinal();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }); var …
+L000158 |         await Check("final_continuous_notifications_yield_after_one_coalesced_read",async()=> ⟦EOL⟧
+// 해설 L159: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000159 |         { ⟦EOL⟧
+// 해설 L160: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: ResultPath="archive.csv" / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" })
+L000160 |             var(f,b,c)=await LoadedFinal();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }); ⟦EOL⟧
+// 해설 L161: 값을 대상에 대입합니다: b.ReadHook=async _=>{rounds++;if(rounds==3)b.ReadHook=null;await c.NotifyExternalReviewChangedAsync();} / 값을 대상에 대입합니다: b.ReadHook=null / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 조건에 따라 분기합니다: if (rounds==3) / 지역 변수를 선언합니다: var rounds=0; / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: rounds=0 / 변수의 초기값을 지정합니다: reads=b.Reads
+L000161 |             var rounds=0;var reads=b.Reads;b.ReadHook=async _=>{rounds++;if(rounds==3)b.ReadHook=null;await c.NotifyExternalReviewChangedAsync();}; ⟦EOL⟧
+// 해설 L162: 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(rounds==2&&b.Reads==reads+2)
+L000162 |             await c.NotifyExternalReviewChangedAsync();True(rounds==2&&b.Reads==reads+2); ⟦EOL⟧
+// 해설 L163: 비동기 완료를 기다립니다: await Until(()=>b.Reads>=reads+4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Until(()=>b.Reads>=reads+4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.Reads==reads+4&&c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0&&f.Executed.Count==0)
+L000163 |             await Until(()=>b.Reads>=reads+4);True(b.Reads==reads+4&&c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0&&f.Executed.Count==0); ⟦EOL⟧
+// 해설 L164: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000164 |         }); ⟦EOL⟧
+// 해설 L165: 비동기 완료를 기다립니다: await Check("final_cancelled_read_clears_coalesced_pending_without_unrequested_retry",async()=> { var(f,b,c)=await LoadedFinal();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("final_cancelled_read_clears_coalesced_pending_without_unrequested_retry",async()=> { var(f,b,c)=await LoadedFinal();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv…
+L000165 |         await Check("final_cancelled_read_clears_coalesced_pending_without_unrequested_retry",async()=> ⟦EOL⟧
+// 해설 L166: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000166 |         { ⟦EOL⟧
+// 해설 L167: 값을 대상에 대입합니다: var(f,b,c)=await LoadedFinal() / 값을 대상에 대입합니다: ResultPath="archive.csv" / 비동기 완료를 기다립니다: await LoadedFinal() / 비동기 완료를 기다립니다: await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }) / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadedFinal() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" })
+L000167 |             var(f,b,c)=await LoadedFinal();await Do(c,EN_MANUAL_INSPECTION_UI_ACTION.LoadResultFile,null,r=>r with { ResultPath="archive.csv" }); ⟦EOL⟧
+// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously) / 지역 변수를 선언합니다: var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); / 정리할 자원을 선언합니다: using var cancel=new CancellationTokenSource(); / 변수의 초기값을 지정합니다: cancel=new CancellationTokenSource() / 변수의 초기값을 지정합니다: entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously)
+L000168 |             using var cancel=new CancellationTokenSource();var entered=new TaskCompletionSource(TaskCreationOptions.RunContinuationsAsynchronously); ⟦EOL⟧
+// 해설 L169: 값을 대상에 대입합니다: b.ReadHook=async token=>{entered.TrySetResult();await Task.Delay(Timeout.Infinite,token);} / 비동기 완료를 기다립니다: await Task.Delay(Timeout.Infinite,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.TrySetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(Timeout.Infinite,token) / 지역 변수를 선언합니다: var reads=b.Reads; / 변수의 초기값을 지정합니다: reads=b.Reads
+L000169 |             b.ReadHook=async token=>{entered.TrySetResult();await Task.Delay(Timeout.Infinite,token);};var reads=b.Reads; ⟦EOL⟧
+// 해설 L170: 비동기 완료를 기다립니다: await entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync(cancel.Token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Task.WaitAsync(TimeSpan.FromSeconds(3)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 지역 변수를 선언합니다: var first=c.NotifyExternalReviewChangedAsync(cancel.Token); / 변수의 초기값을 지정합니다: first=c.NotifyExternalReviewChangedAsync(ca
+L000170 |             var first=c.NotifyExternalReviewChangedAsync(cancel.Token);await entered.Task.WaitAsync(TimeSpan.FromSeconds(3));await c.NotifyExternalReviewChangedAsync(); ⟦EOL⟧
+// 해설 L171: 비동기 완료를 기다립니다: await Throws(()=>first) / 비동기 완료를 기다립니다: await Task.Delay(30) / 함수·델리게이트 또는 객체 생성자를 호출합니다: cancel.Cancel() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>first) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(30) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(b.Reads==reads+1&&!c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0)
+L000171 |             cancel.Cancel();await Throws(()=>first);await Task.Delay(30);True(b.Reads==reads+1&&!c.Snapshot.HasFinalOffsetSnapshot&&f.Saves==0); ⟦EOL⟧
+// 해설 L172: 값을 대상에 대입합니다: b.ReadHook=null / 비동기 완료를 기다립니다: await c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: c.NotifyExternalReviewChangedAsync() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.Snapshot.HasFinalOffsetSnapshot&&b.Reads==reads+2)
+L000172 |             b.ReadHook=null;await c.NotifyExternalReviewChangedAsync();True(c.Snapshot.HasFinalOffsetSnapshot&&b.Reads==reads+2); ⟦EOL⟧
+// 해설 L173: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.RunFinalOffsetSyncChecks()
+L000173 |         }); ⟦EOL⟧
+// 해설 L174: 구문 블록 경계입니다 · 소속 RunFinalOffsetSyncChecks.
+L000174 |     } ⟦EOL⟧
+L000175 |  ⟦EOL⟧
+// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot Program.Saved(Drilling.UI.Menu.Menus.CManualInspectionSource, string, double)
+L000176 |     private static CManualInspectionSavedOffsetSnapshot Saved(CManualInspectionSource source,string revision,double value) ⟦EOL⟧
+// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: new(source.Context.RecipeId,source.Context.RunId,source.Context.CoordinateSignature,revision, revision+".csv",revision+".csv",DateTimeOffset.UtcNow,"SHA-"+revision,source.Points.Count,0, source.Points.ToDictionary(point=…
+L000177 |         => new(source.Context.RecipeId,source.Context.RunId,source.Context.CoordinateSignature,revision, ⟦EOL⟧
+// 해설 L178: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot Program.Saved(Drilling.UI.Menu.Menus.CManualInspectionSource, string, double)
+L000178 |             revision+".csv",revision+".csv",DateTimeOffset.UtcNow,"SHA-"+revision,source.Points.Count,0, ⟦EOL⟧
+// 해설 L179: 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(value,-value)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(value,-value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=>point.Key).ToHashSet(StringComparer.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: source.Points.Select(point=>point.Key)
+L000179 |             source.Points.ToDictionary(point=>point.Key,_=>new ST_MANUAL_OFFSET(value,-value)),new HashSet<string>(StringComparer.Ordinal),source.Points.Select(point=>point.Key).ToHashSet(StringComparer.Ordinal)); ⟦EOL⟧
+L000180 |  ⟦EOL⟧
+// 해설 L181: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<(Program.FakeBackend Fake, Program.FinalBackend Backend, Drilling.UI.Menu.Menus.CManualInspectionController Controller)> Program.LoadedFinal()
+L000181 |     private static async Task<(FakeBackend Fake,FinalBackend Backend,CManualInspectionController Controller)> LoadedFinal() ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 LoadedFinal.
+L000182 |     { ⟦EOL⟧
+// 해설 L183: 값을 대상에 대입합니다: var(f,_)=Fixture() / 값을 대상에 대입합니다: Saved=Saved(f.Source,"INITIAL",0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FinalBackend(f){Saved=Saved(f.Source,"INITIAL",0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Saved(f.Source,"INITIAL",0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionController(backend) / 지역 변수를 선언합니다: var backend=new FinalBackend(f){Saved=Saved(f.Source,"INITIAL",0)}; / 지역 변수를 선언합니다: var controller=new CManualInspectionController(backend); / 변수의 초기값을 지정합니다: backend=new FinalBackend(f){Save
+L000183 |         var(f,_)=Fixture();var backend=new FinalBackend(f){Saved=Saved(f.Source,"INITIAL",0)};var controller=new CManualInspectionController(backend); ⟦EOL⟧
+// 해설 L184: 비동기 완료를 기다립니다: await Do(controller,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Do(controller,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe) / 호출자에게 값 또는 제어를 반환합니다: return(f,backend,controller);
+L000184 |         await Do(controller,EN_MANUAL_INSPECTION_UI_ACTION.LoadCurrentRecipe);return(f,backend,controller); ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다 · 소속 LoadedFinal.
+L000185 |     } ⟦EOL⟧
+L000186 |  ⟦EOL⟧
+// 해설 L187: 타입의 구조/상속 선언입니다: private sealed class FinalBackend(FakeBackend inner):IManualInspectionBackend
+L000187 |     private sealed class FinalBackend(FakeBackend inner):IManualInspectionBackend ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다.
+L000188 |     { ⟦EOL⟧
+// 해설 L189: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<string> Program.FinalBackend.WatchRoots
+L000189 |         public IReadOnlyList<string> WatchRoots=>inner.WatchRoots; ⟦EOL⟧
+// 해설 L190: 선언·서명/매개변수·접근 조건입니다 · Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot? Program.FinalBackend.Saved
+L000190 |         public CManualInspectionSavedOffsetSnapshot? Saved,Exported; ⟦EOL⟧
+// 해설 L191: 선언·서명/매개변수·접근 조건입니다 · bool Program.FinalBackend.FailRead
+L000191 |         public bool FailRead,UseCurrent,CaptureBeforeRead;public int Reads,Exports;public string? ExportedPath; ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · System.Func<System.Threading.CancellationToken, System.Threading.Tasks.Task>? Program.FinalBackend.ReadHook
+L000192 |         public Func<CancellationToken,Task>? ReadHook; ⟦EOL⟧
+// 해설 L193: 선언·서명/매개변수·접근 조건입니다 · bool Program.FinalBackend.IsSimulation
+L000193 |         public bool IsSimulation=>inner.IsSimulation;public string StateDirectory=>inner.StateDirectory; ⟦EOL⟧
+// 해설 L194: 선언·서명/매개변수·접근 조건입니다 · System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<string, string>> Program.FinalBackend.ConsumedMeasurements
+L000194 |         public IReadOnlyList<KeyValuePair<string,string>> ConsumedMeasurements=>inner.ConsumedMeasurements; ⟦EOL⟧
+// 해설 L195: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.LoadAsync(path,token,keys)
+L000195 |         public Task<CManualInspectionSource> LoadAsync(string? path,CancellationToken token,IReadOnlyList<string>? keys=null)=>inner.LoadAsync(path,token,keys); ⟦EOL⟧
+// 해설 L196: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.EnsureCurrentAsync(source,token)
+L000196 |         public Task EnsureCurrentAsync(CManualInspectionSource source,CancellationToken token)=>inner.EnsureCurrentAsync(source,token); ⟦EOL⟧
+// 해설 L197: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.GuardOperation()
+L000197 |         public void GuardOperation()=>inner.GuardOperation(); ⟦EOL⟧
+// 해설 L198: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionMeasurement> Program.FinalBackend.ExecutePointAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, Drilling.Common.Review.ManualInspe
+L000198 |         public Task<CManualInspectionMeasurement> ExecutePointAsync(CManualInspectionSource source,string key,EN_MANUAL_OPERATION_KIND kind,Action<string> progress,CancellationToken token) ⟦EOL⟧
+// 해설 L199: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.ExecutePointAsync(source,key,kind,progress,token)
+L000199 |             =>inner.ExecutePointAsync(source,key,kind,progress,token); ⟦EOL⟧
+// 해설 L200: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task Program.FinalBackend.ExecuteFlyingAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyList<string>, System.Action<Drilling.UI.Menu.Menus.CManual
+L000200 |         public Task ExecuteFlyingAsync(CManualInspectionSource source,IReadOnlyList<string> keys,Action<CManualInspectionMeasurement> measured,Action<string> progress,CancellationToken token) ⟦EOL⟧
+// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.ExecuteFlyingAsync(source,keys,measured,progress,token)
+L000201 |             =>inner.ExecuteFlyingAsync(source,keys,measured,progress,token); ⟦EOL⟧
+// 해설 L202: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Program.FinalBackend.SaveAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualInspection.
+L000202 |         public Task<string> SaveAsync(CManualInspectionSource source,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values,string identity,IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> rows,CancellationToken token,IReadOnlyDictionary<string,string>? consumed=null) ⟦EOL⟧
+// 해설 L203: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.SaveAsync(source,values,identity,rows,token,consumed)
+L000203 |             =>inner.SaveAsync(source,values,identity,rows,token,consumed); ⟦EOL⟧
+// 해설 L204: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<string> Program.FinalBackend.SaveCumulativeAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Review.ManualI
+L000204 |         public Task<string> SaveCumulativeAsync(CManualInspectionSource source,IReadOnlyDictionary<string,ST_MANUAL_OFFSET> values,string identity,IReadOnlyList<ST_MANUAL_CANDIDATE_ROW> rows,bool initialize,CancellationToken token,IReadOnlyDictionary<string,string>? consumed=null) ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.SaveCumulativeAsync(source,values,identity,rows,initialize,token,consumed)
+L000205 |             =>inner.SaveCumulativeAsync(source,values,identity,rows,initialize,token,consumed); ⟦EOL⟧
+// 해설 L206: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot?> Program.FinalBackend.ReadSavedOffsetSnapshotAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, System.Threading.Cance
+L000206 |         public async Task<CManualInspectionSavedOffsetSnapshot?> ReadSavedOffsetSnapshotAsync(CManualInspectionSource source,CancellationToken token) ⟦EOL⟧
+// 해설 L207: 구문 블록 경계입니다 · 소속 ReadSavedOffsetSnapshotAsync.
+L000207 |         { ⟦EOL⟧
+// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: Program.Saved(inner.Source,inner.Source.Context.RevisionId,0) / 조건에 따라 결과식을 선택합니다: UseCurrent?Program.Saved(inner.Source,inner.Source.Context.RevisionId,0) with { ValuesByPointKey=inner.Source.Values,InitializedOffsetKeys=inner.Source.StoredInitializedOffsetKeys??new HashSet<string>() }:Saved
+L000208 |             CManualInspectionSavedOffsetSnapshot? Current()=>UseCurrent?Program.Saved(inner.Source,inner.Source.Context.RevisionId,0) with ⟦EOL⟧
+// 해설 L209: 값을 대상에 대입합니다: ValuesByPointKey=inner.Source.Values / 값을 대상에 대입합니다: InitializedOffsetKeys=inner.Source.StoredInitializedOffsetKeys??new HashSet<string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new HashSet<string>()
+L000209 |                 { ValuesByPointKey=inner.Source.Values,InitializedOffsetKeys=inner.Source.StoredInitializedOffsetKeys??new HashSet<string>() }:Saved; ⟦EOL⟧
+// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: Current() / 조건에 따라 결과식을 선택합니다: CaptureBeforeRead?Current():null / 지역 변수를 선언합니다: var captured=CaptureBeforeRead?Current():null; / 변수의 초기값을 지정합니다: captured=CaptureBeforeRead?Current():null
+L000210 |             var captured=CaptureBeforeRead?Current():null; ⟦EOL⟧
+// 해설 L211: 비동기 완료를 기다립니다: await ReadHook(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadHook(token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new IOException("saved read failed") / 조건에 따라 분기합니다: if (ReadHook is not null) / 조건에 따라 분기합니다: if (FailRead) / 예외를 발생/전달합니다: throw new IOException("saved read failed");
+L000211 |             Reads++;if(ReadHook is not null)await ReadHook(token);token.ThrowIfCancellationRequested();if(FailRead)throw new IOException("saved read failed"); ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: Current() / 조건에 따라 결과식을 선택합니다: CaptureBeforeRead?captured:Current() / 호출자에게 값 또는 제어를 반환합니다: return CaptureBeforeRead?captured:Current();
+L000212 |             return CaptureBeforeRead?captured:Current(); ⟦EOL⟧
+// 해설 L213: 구문 블록 경계입니다 · 소속 ReadSavedOffsetSnapshotAsync.
+L000213 |         } ⟦EOL⟧
+// 해설 L214: 선언·서명/매개변수·접근 조건입니다 · System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CManualInspectionSavedOffsetSnapshot?> Program.FinalBackend.ExportFinalOffsetBundleAsync(Drilling.UI.Menu.Menus.CManualInspectionSource, string, System.Threadi
+L000214 |         public async Task<CManualInspectionSavedOffsetSnapshot?> ExportFinalOffsetBundleAsync(CManualInspectionSource source,string path,CancellationToken token) ⟦EOL⟧
+// 해설 L215: 값을 대상에 대입합니다: ExportedPath=path / 값을 대상에 대입합니다: Exported=snapshot / 비동기 완료를 기다립니다: await ReadSavedOffsetSnapshotAsync(source,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadSavedOffsetSnapshotAsync(source,token) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("wrong model") / 조건에 따라 분기합니다: if (snapshot?.RecipeId!=source.Context.RecipeId) / 지역 변수를 선언합니다: var snapshot=await ReadSavedOffsetSnapshotAsync(source,token); / 호출자에게 값 또는 제어를 반환합니다: return Exported=snapshot; / 예외를 발생/전달합니다: throw new InvalidOperationException("wrong model");
+L000215 |         { var snapshot=await ReadSavedOffsetSnapshotAsync(source,token);if(snapshot?.RecipeId!=source.Context.RecipeId)throw new InvalidOperationException("wrong model");Exports++;ExportedPath=path;return Exported=snapshot; } ⟦EOL⟧
+// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: inner.Stop()
+L000216 |         public void Stop()=>inner.Stop(); ⟦EOL⟧
+// 해설 L217: 구문 블록 경계입니다.
+L000217 |     } ⟦EOL⟧
+// 해설 L218: 구문 블록 경계입니다.
+L000218 | } ⟦EOL⟧

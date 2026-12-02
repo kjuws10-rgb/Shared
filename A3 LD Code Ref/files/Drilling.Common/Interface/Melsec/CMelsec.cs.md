@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | b57367eef12cab616f493e29ea7aed3ce1a583d13756a42890e07f57df8def1e |
 | 파일 분류 | code |
 | 원본 크기/행 | 155,015 bytes / 3,349 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -462,14 +462,14 @@
 
 ### FieldDeclaration `DefaultWriteTimeoutMs` · L15–15
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L15-L15)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.DefaultWriteTimeoutMs |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -483,14 +483,14 @@
 
 ### FieldDeclaration `MelsecThreadDelayMs` · L16–16
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L16-L16)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.MelsecThreadDelayMs |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -504,14 +504,14 @@
 
 ### FieldDeclaration `MelsecNetMaximumTransferBytes` · L17–17
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L17-L17)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.MelsecNetMaximumTransferBytes |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -525,14 +525,14 @@
 
 ### FieldDeclaration `MaximumStoredWriteStatusCount` · L18–18
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L18-L18)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.MaximumStoredWriteStatusCount |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -546,14 +546,14 @@
 
 ### FieldDeclaration `MaximumWriteQueueCount` · L19–19
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L19-L19)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.MaximumWriteQueueCount |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -567,14 +567,14 @@
 
 ### FieldDeclaration `_interfaceManager` · L20–20
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L20-L20)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CInterfaceManager Drilling.Common.Interface.CMelsec._interfaceManager |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Interface.CInterfaceManager |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -582,14 +582,14 @@
 
 ### FieldDeclaration `_logManager` · L21–21
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L21-L21)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:21–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L21-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Log.CLogManager? Drilling.Common.Interface.CMelsec._logManager |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Log.CLogManager? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -597,14 +597,14 @@
 
 ### FieldDeclaration `_melsecNetApi` · L22–22
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L22-L22)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:22–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L22-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsecNetApi Drilling.Common.Interface.CMelsec._melsecNetApi |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsecNetApi |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -612,14 +612,14 @@
 
 ### FieldDeclaration `_ioLock` · L23–23
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L23-L23)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._ioLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -640,14 +640,14 @@
 
 ### FieldDeclaration `_mapLock` · L24–24
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L24-L24)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._mapLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -668,14 +668,14 @@
 
 ### FieldDeclaration `_requestLock` · L25–25
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L25-L25)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._requestLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -696,14 +696,14 @@
 
 ### FieldDeclaration `_writeLock` · L26–26
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L26-L26)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._writeLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -724,14 +724,14 @@
 
 ### FieldDeclaration `_readStateLock` · L27–27
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L27-L27)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._readStateLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -752,14 +752,14 @@
 
 ### FieldDeclaration `_simulationLock` · L28–28
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L28-L28)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._simulationLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -780,14 +780,14 @@
 
 ### FieldDeclaration `_simulationWords` · L29–29
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L29-L29)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, ushort> Drilling.Common.Interface.CMelsec._simulationWords |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, ushort> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -808,14 +808,14 @@
 
 ### FieldDeclaration `_requestQueue` · L30–30
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L30-L30)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Queue<Drilling.Common.Interface.CMelsec.CMelsecThreadRequest> Drilling.Common.Interface.CMelsec._requestQueue |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Queue<Drilling.Common.Interface.CMelsec.CMelsecThreadRequest> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -836,14 +836,14 @@
 
 ### FieldDeclaration `_writeQueue` · L31–31
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L31-L31)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Queue<Drilling.Common.Interface.CMelsec.CMelsecWriteCommand> Drilling.Common.Interface.CMelsec._writeQueue |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Queue<Drilling.Common.Interface.CMelsec.CMelsecWriteCommand> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -864,14 +864,14 @@
 
 ### FieldDeclaration `_writeStatus` · L32–32
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L32-L32)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CMelsec.CMelsecWriteCommand> Drilling.Common.Interface.CMelsec._writeStatus |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, Drilling.Common.Interface.CMelsec.CMelsecWriteCommand> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -892,14 +892,14 @@
 
 ### FieldDeclaration `_readSnapshots` · L33–33
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L33-L33)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.CMelsec.CMelsecReadSnapshot> Drilling.Common.Interface.CMelsec._readSnapshots |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.CMelsec.CMelsecReadSnapshot> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -920,14 +920,14 @@
 
 ### FieldDeclaration `_melsecNetPaths` · L34–34
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L34-L34)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, int> Drilling.Common.Interface.CMelsec._melsecNetPaths |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, int> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -948,14 +948,14 @@
 
 ### FieldDeclaration `_map` · L35–35
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L35-L35)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsec._map |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -976,14 +976,14 @@
 
 ### FieldDeclaration `_mapSnapshot` · L36–36
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L36-L36)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsec._mapSnapshot |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1006,14 +1006,14 @@
 
 ### FieldDeclaration `_acceptRequests` · L37–37
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L37-L37)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec._acceptRequests |
 | 접근/수식자 | Private / private, volatile |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1027,14 +1027,14 @@
 
 ### FieldDeclaration `_nextRequestNo` · L38–38
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L38-L38)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec._nextRequestNo |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1042,14 +1042,14 @@
 
 ### FieldDeclaration `_activeWriteCommand` · L39–39
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L39-L39)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand? Drilling.Common.Interface.CMelsec._activeWriteCommand |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1057,14 +1057,14 @@
 
 ### FieldDeclaration `_process` · L40–40
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L40-L40)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS Drilling.Common.Interface.CMelsec._process |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1078,14 +1078,14 @@
 
 ### FieldDeclaration `_simulationReadback` · L41–41
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L41-L41)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK Drilling.Common.Interface.CMelsec._simulationReadback |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1099,14 +1099,14 @@
 
 ### FieldDeclaration `_readCycleNo` · L42–42
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L42-L42)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec._readCycleNo |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1114,14 +1114,14 @@
 
 ### FieldDeclaration `_lastSuccessfulReadAt` · L43–43
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L43-L43)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CMelsec._lastSuccessfulReadAt |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1129,14 +1129,14 @@
 
 ### FieldDeclaration `_lastReadReturnCode` · L44–44
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L44-L44)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec._lastReadReturnCode |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1144,14 +1144,14 @@
 
 ### FieldDeclaration `_consecutiveReadFailureCount` · L45–45
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L45-L45)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec._consecutiveReadFailureCount |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1159,14 +1159,14 @@
 
 ### FieldDeclaration `_communicationAvailable` · L46–46
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L46-L46)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec._communicationAvailable |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1174,14 +1174,14 @@
 
 ### FieldDeclaration `DefaultPollingIntervalMs` · L47–47
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L47-L47)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.DefaultPollingIntervalMs |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1195,14 +1195,14 @@
 
 ### FieldDeclaration `PollingFailureBackoffMs` · L48–48
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L48-L48)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollingFailureBackoffMs |
 | 접근/수식자 | Private / private, const |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1216,14 +1216,14 @@
 
 ### FieldDeclaration `_pollLock` · L49–49
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L49-L49)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec._pollLock |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1244,14 +1244,14 @@
 
 ### FieldDeclaration `_cachedValues` · L50–50
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L50-L50)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec._cachedValues |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1272,14 +1272,14 @@
 
 ### FieldDeclaration `_pollBlockById` · L51–51
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L51-L51)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L51-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.CMelsec.PollBlock> Drilling.Common.Interface.CMelsec._pollBlockById |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.CMelsec.PollBlock> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1300,14 +1300,14 @@
 
 ### FieldDeclaration `_pollDeviceBackoff` · L52–52
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L52-L52)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L52-L52)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, System.DateTimeOffset> Drilling.Common.Interface.CMelsec._pollDeviceBackoff |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, System.DateTimeOffset> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1328,14 +1328,14 @@
 
 ### FieldDeclaration `_pollBlocks` · L53–53
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L53-L53)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L53-L53)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollBlock> Drilling.Common.Interface.CMelsec._pollBlocks |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollBlock> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1349,14 +1349,14 @@
 
 ### FieldDeclaration `_requestedPollBlocks` · L54–54
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L54-L54)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L54-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Queue<Drilling.Common.Interface.CMelsec.PollBlock> Drilling.Common.Interface.CMelsec._requestedPollBlocks |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.Queue<Drilling.Common.Interface.CMelsec.PollBlock> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1377,14 +1377,14 @@
 
 ### FieldDeclaration `_requestedPollBlockSet` · L55–55
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L55-L55)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L55-L55)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.HashSet<Drilling.Common.Interface.CMelsec.PollBlock> Drilling.Common.Interface.CMelsec._requestedPollBlockSet |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Generic.HashSet<Drilling.Common.Interface.CMelsec.PollBlock> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1405,14 +1405,14 @@
 
 ### FieldDeclaration `_serveRequestedPoll` · L56–56
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L56-L56)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec._serveRequestedPoll |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1426,14 +1426,14 @@
 
 ### FieldDeclaration `_controlPollStreak` · L57–57
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L57-L57)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec._controlPollStreak |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1441,14 +1441,14 @@
 
 ### FieldDeclaration `_pollGeneration` · L58–58
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L58-L58)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:58–58](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L58-L58)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec._pollGeneration |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1456,14 +1456,14 @@
 
 ### FieldDeclaration `_nextPollBlock` · L59–59
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L59-L59)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L59-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec._nextPollBlock |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1471,14 +1471,14 @@
 
 ### FieldDeclaration `StageAlignBusyWordId` · L60–60
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L60-L60)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L60-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.StageAlignBusyWordId |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1492,14 +1492,14 @@
 
 ### FieldDeclaration `StageProtectWindowCountId` · L61–61
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L61-L61)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L61-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.StageProtectWindowCountId |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1513,14 +1513,14 @@
 
 ### FieldDeclaration `StageProtectWindowCompleteId` · L62–62
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L62-L62)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:62–62](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L62-L62)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.StageProtectWindowCompleteId |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1534,14 +1534,14 @@
 
 ### ConstructorDeclaration `.ctor` · L65–71
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:65–71](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L65-L71)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:65–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L65-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsec(Drilling.Common.Interface.CInterfaceManager, Drilling.Common.Log.CLogManager?, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>?, Drilling.Common.Interface.CMelsecNetApi?) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -1556,7 +1556,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L54-L54) | new CMelsec | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L54-L54) | new CMelsec | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1579,14 +1579,14 @@
 
 ### PropertyDeclaration `Process` · L75–84
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:75–84](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L75-L84)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:75–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L75-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS Drilling.Common.Interface.CMelsec.Process |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1594,14 +1594,14 @@
 
 ### GetAccessorDeclaration `get_Process` · L77–83
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:77–83](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L77-L83)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:77–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L77-L83)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS Drilling.Common.Interface.CMelsec.Process.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1625,14 +1625,14 @@ flowchart TD
 
 ### PropertyDeclaration `ReadCycleNo` · L86–95
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:86–95](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L86-L95)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:86–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L86-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.ReadCycleNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1640,14 +1640,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReadCycleNo` · L88–94
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:88–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L88-L94)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:88–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L88-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.ReadCycleNo.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1671,14 +1671,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastSuccessfulReadAt` · L97–106
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:97–106](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L97-L106)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:97–106](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L97-L106)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CMelsec.LastSuccessfulReadAt |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1686,14 +1686,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastSuccessfulReadAt` · L99–105
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:99–105](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L99-L105)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:99–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L99-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CMelsec.LastSuccessfulReadAt.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1717,14 +1717,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastReadReturnCode` · L108–117
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:108–117](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L108-L117)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:108–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L108-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.LastReadReturnCode |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1732,14 +1732,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastReadReturnCode` · L110–116
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:110–116](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L110-L116)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:110–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L110-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.LastReadReturnCode.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1763,14 +1763,14 @@ flowchart TD
 
 ### PropertyDeclaration `ConsecutiveReadFailureCount` · L119–128
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:119–128](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L119-L128)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:119–128](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L119-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.ConsecutiveReadFailureCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1778,14 +1778,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConsecutiveReadFailureCount` · L121–127
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:121–127](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L121-L127)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:121–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L121-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.ConsecutiveReadFailureCount.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1809,14 +1809,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsCommunicationAvailable` · L130–139
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:130–139](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L130-L139)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:130–139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L130-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsCommunicationAvailable |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1824,14 +1824,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsCommunicationAvailable` · L132–138
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:132–138](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L132-L138)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:132–138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L132-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsCommunicationAvailable.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -1855,23 +1855,23 @@ flowchart TD
 
 ### MethodDeclaration `Initialize` · L141–154
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:141–154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L141-L154)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:141–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L141-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.Initialize() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L150-L150) | _melsec.Initialize | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L603-L603) | _melsec.Initialize | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L629-L629) | Initialize | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:969–969](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L969-L969) | Initialize | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:150–150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L150-L150) | _melsec.Initialize | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:603–603](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L603-L603) | _melsec.Initialize | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:629–629](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L629-L629) | Initialize | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:969–969](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L969-L969) | Initialize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1905,23 +1905,23 @@ flowchart TD
 
 ### MethodDeclaration `DeInitialize` · L156–195
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:156–195](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L156-L195)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:156–195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L156-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.DeInitialize() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L138-L138) | _melsec.DeInitialize | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L257-L257) | _melsec.DeInitialize | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:625–625](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L625-L625) | _melsec.DeInitialize | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L483-L483) | DeInitialize | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:138–138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L138-L138) | _melsec.DeInitialize | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:257–257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L257-L257) | _melsec.DeInitialize | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:625–625](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L625-L625) | _melsec.DeInitialize | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:483–483](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L483-L483) | DeInitialize | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1986,14 +1986,14 @@ flowchart TD
 
 ### MethodDeclaration `Run` · L197–230
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:197–230](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L197-L230)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:197–230](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L197-L230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.Run() |
 | 접근/수식자 | Public / public, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2063,14 +2063,14 @@ flowchart TD
 
 ### MethodDeclaration `OnThreadError` · L232–236
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:232–236](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L232-L236)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:232–236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L232-L236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.OnThreadError(System.Exception) |
 | 접근/수식자 | Protected / protected, override |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2098,14 +2098,14 @@ flowchart TD
 
 ### PropertyDeclaration `Map` · L238–243
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:238–243](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L238-L243)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:238–243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L238-L243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsec.Map |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2113,14 +2113,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Map` · L242–242
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L242-L242)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L242-L242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsec.Map.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -2140,14 +2140,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateMapData` · L245–271
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:245–271](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L245-L271)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:245–271](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L245-L271)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ValidateMapData(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2159,14 +2159,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:418–418](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CAlignInterpolation.cs#L418-L418) | CMelsec.ValidateMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L548-L548) | ValidateMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L569-L569) | ValidateMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2430–2430](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2430-L2430) | ValidateMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2473–2473](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2473-L2473) | ValidateMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2505–2505](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2505-L2505) | ValidateMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2666–2666](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2666-L2666) | ValidateMapData | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5706–5706](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5706-L5706) | CMelsec.ValidateMapData | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:418–418](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CAlignInterpolation.cs#L418-L418) | CMelsec.ValidateMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:548–548](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L548-L548) | ValidateMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:569–569](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L569-L569) | ValidateMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2430–2430](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2430-L2430) | ValidateMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2473–2473](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2473-L2473) | ValidateMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2505–2505](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2505-L2505) | ValidateMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2666–2666](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2666-L2666) | ValidateMapData | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5832–5832](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5832-L5832) | CMelsec.ValidateMapData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2237,14 +2237,14 @@ flowchart TD
 
 ### MethodDeclaration `ReloadMap` · L273–296
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:273–296](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L273-L296)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:273–296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L273-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ReloadMap(System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2256,8 +2256,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L70-L70) | ReloadMap | False |
-| [Drilling.Common/Managers/CManager.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Managers/CManager.cs#L110-L110) | _interfaceManager.Melsec.ReloadMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L70-L70) | ReloadMap | False |
+| [Drilling.Common/Managers/CManager.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Managers/CManager.cs#L110-L110) | _interfaceManager.Melsec.ReloadMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2309,14 +2309,14 @@ flowchart TD
 
 ### LocalFunctionStatement `FilterData4` · L275–278
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:275–278](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L275-L278)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:275–278](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L275-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool FilterData4(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2336,14 +2336,14 @@ flowchart TD
 
 ### LocalFunctionStatement `HandleMap5` · L280–283
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:280–283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L280-L283)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:280–283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L280-L283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string HandleMap5(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2370,14 +2370,14 @@ flowchart TD
 
 ### MethodDeclaration `GetMapList` · L298–307
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:298–307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L298-L307)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:298–307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L298-L307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsec.GetMapList(string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2389,11 +2389,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CAlignInterpolation.cs#L398-L398) | .Melsec.GetMapList | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2354–2354](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2354-L2354) | GetMapList | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5650–5650](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5650-L5650) | .Melsec.GetMapList | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:4165–4165](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMain.cs#L4165-L4165) | interfaceManager.Melsec.GetMapList | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4318–4318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4318-L4318) | _interfaceManager.Melsec.GetMapList | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:398–398](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CAlignInterpolation.cs#L398-L398) | .Melsec.GetMapList | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2354–2354](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2354-L2354) | GetMapList | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5776–5776](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5776-L5776) | .Melsec.GetMapList | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:4165–4165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMain.cs#L4165-L4165) | interfaceManager.Melsec.GetMapList | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:4449–4449](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L4449-L4449) | _interfaceManager.Melsec.GetMapList | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2418,14 +2418,14 @@ flowchart TD
 
 ### LocalFunctionStatement `FilterData6` · L301–304
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:301–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L301-L304)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:301–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L301-L304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool FilterData6(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2454,14 +2454,14 @@ flowchart TD
 
 ### MethodDeclaration `GetMapData` · L309–329
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:309–329](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L309-L329)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:309–329](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L309-L329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA Drilling.Common.Interface.CMelsec.GetMapData(string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2473,20 +2473,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:999–999](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L999-L999) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1007-L1007) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1943–1943](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1943-L1943) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1961–1961](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1961-L1961) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2426–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2426-L2426) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2582–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2582-L2582) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2584–2584](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2584-L2584) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3069–3069](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3069-L3069) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3103–3103](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3103-L3103) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3132–3132](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3132-L3132) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3150–3150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3150-L3150) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3173–3173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3173-L3173) | GetMapData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3190–3190](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3190-L3190) | GetMapData | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L275-L275) | _interfaces.Melsec.GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:999–999](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L999-L999) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1007–1007](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1007-L1007) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1943–1943](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1943-L1943) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1961–1961](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1961-L1961) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2426–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2426-L2426) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2582–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2582-L2582) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2584–2584](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2584-L2584) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3069–3069](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3069-L3069) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3103–3103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3103-L3103) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3132–3132](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3132-L3132) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3150–3150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3150-L3150) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3173–3173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3173-L3173) | GetMapData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3190–3190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3190-L3190) | GetMapData | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L275-L275) | _interfaces.Melsec.GetMapData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2533,14 +2533,14 @@ flowchart TD
 
 ### LocalFunctionStatement `GetKeySortKey7` · L323–326
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:323–326](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L323-L326)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:323–326](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L323-L326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string GetKeySortKey7(string) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2560,14 +2560,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadBit` · L331–336
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:331–336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L331-L336)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:331–336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L331-L336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.ReadBit(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2599,14 +2599,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadBitNoLog` · L338–343
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:338–343](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L338-L343)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:338–343](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L338-L343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.ReadBitNoLog(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2638,14 +2638,14 @@ flowchart TD
 
 ### MethodDeclaration `Open` · L345–349
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:345–349](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L345-L349)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:345–349](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L345-L349)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.Open(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2658,8 +2658,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L606-L606) | _melsec.Open | False |
-| [Drilling.Common/Interface/CInterfaceManager.cs:613–613](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L613-L613) | _melsec.Open | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:606–606](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L606-L606) | _melsec.Open | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:613–613](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L613-L613) | _melsec.Open | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2683,14 +2683,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteBit` · L351–355
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:351–355](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L351-L355)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:351–355](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L351-L355)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteBit(string, bool, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2704,7 +2704,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3068–3068](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3068-L3068) | _interfaceManager.Melsec.WriteBit | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3133-L3133) | _interfaceManager.Melsec.WriteBit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2726,14 +2726,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadWord` · L357–362
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:357–362](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L357-L362)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:357–362](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L357-L362)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CMelsec.ReadWord(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2765,14 +2765,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadWordNoLog` · L364–369
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:364–369](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L364-L369)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:364–369](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L364-L369)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CMelsec.ReadWordNoLog(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2785,7 +2785,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2586–2586](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2586-L2586) | ReadWordNoLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2586–2586](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2586-L2586) | ReadWordNoLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2808,14 +2808,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteWord` · L371–375
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:371–375](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L371-L375)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:371–375](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L371-L375)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteWord(string, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2829,17 +2829,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CPowerMeasureRun.cs#L366-L366) | Interfaces.Melsec.WriteWord | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CPowerMeasureRun.cs#L383-L383) | Interfaces.Melsec.WriteWord | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L346-L346) | _interfaces.Melsec.WriteWord | False |
-| [Drilling.Common/Station/CStationProcess.cs:3972–3972](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L3972-L3972) | _interfaceManager.Melsec.WriteWord | False |
-| [Drilling.Common/Station/CStationProcess.cs:4370–4370](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4370-L4370) | interfaces.Melsec.WriteWord | False |
-| [Drilling.Common/Station/CStationProcess.cs:4490–4490](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4490-L4490) | interfaces.Melsec.WriteWord | False |
-| [Drilling.Common/Station/CStationProcess.cs:4876–4876](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4876-L4876) | interfaces.Melsec.WriteWord | False |
-| [Drilling.Common/Station/CStationProcess.cs:6603–6603](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6603-L6603) | interfaces.Melsec.WriteWord | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6948–6948](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6948-L6948) | _melsec.WriteWord | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6973–6973](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6973-L6973) | _melsec.WriteWord | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3072-L3072) | _interfaceManager.Melsec.WriteWord | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CPowerMeasureRun.cs#L366-L366) | Interfaces.Melsec.WriteWord | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CPowerMeasureRun.cs#L383-L383) | Interfaces.Melsec.WriteWord | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:346–346](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L346-L346) | _interfaces.Melsec.WriteWord | False |
+| [Drilling.Common/Station/CStationProcess.cs:3972–3972](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L3972-L3972) | _interfaceManager.Melsec.WriteWord | False |
+| [Drilling.Common/Station/CStationProcess.cs:4370–4370](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4370-L4370) | interfaces.Melsec.WriteWord | False |
+| [Drilling.Common/Station/CStationProcess.cs:4490–4490](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4490-L4490) | interfaces.Melsec.WriteWord | False |
+| [Drilling.Common/Station/CStationProcess.cs:4876–4876](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4876-L4876) | interfaces.Melsec.WriteWord | False |
+| [Drilling.Common/Station/CStationProcess.cs:6603–6603](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6603-L6603) | interfaces.Melsec.WriteWord | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6948–6948](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6948-L6948) | _melsec.WriteWord | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6973–6973](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6973-L6973) | _melsec.WriteWord | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3137–3137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3137-L3137) | _interfaceManager.Melsec.WriteWord | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2861,14 +2861,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L377–382
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:377–382](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L377-L382)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:377–382](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L377-L382)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CMelsec.ReadDouble(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2881,8 +2881,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2586–2586](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2586-L2586) | ReadDouble | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3079–3079](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3079-L3079) | _interfaceManager.Melsec.ReadDouble | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2586–2586](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2586-L2586) | ReadDouble | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3144–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3144-L3144) | _interfaceManager.Melsec.ReadDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2906,14 +2906,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleNoLog` · L384–389
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:384–389](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L384-L389)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:384–389](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L384-L389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CMelsec.ReadDoubleNoLog(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2926,8 +2926,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CAlignInterpolation.cs#L400-L400) | .Melsec.ReadDoubleNoLog | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5650–5650](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5650-L5650) | .Melsec.ReadDoubleNoLog | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CAlignInterpolation.cs#L400-L400) | .Melsec.ReadDoubleNoLog | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:5776–5776](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L5776-L5776) | .Melsec.ReadDoubleNoLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2951,14 +2951,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteDouble` · L391–395
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:391–395](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L391-L395)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:391–395](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L391-L395)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteDouble(string, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -2972,10 +2972,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Correction/CAlignInterpolation.cs:401–401](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Correction/CAlignInterpolation.cs#L401-L401) | manager.Melsec.WriteDouble | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L344-L344) | _interfaces.Melsec.WriteDouble | False |
-| [Drilling.Common/Station/CStationProcess.cs:4874–4874](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4874-L4874) | interfaces.Melsec.WriteDouble | False |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3076–3076](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3076-L3076) | _interfaceManager.Melsec.WriteDouble | False |
+| [Drilling.Common/Correction/CAlignInterpolation.cs:401–401](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Correction/CAlignInterpolation.cs#L401-L401) | manager.Melsec.WriteDouble | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:344–344](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L344-L344) | _interfaces.Melsec.WriteDouble | False |
+| [Drilling.Common/Station/CStationProcess.cs:4874–4874](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4874-L4874) | interfaces.Melsec.WriteDouble | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3141–3141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3141-L3141) | _interfaceManager.Melsec.WriteDouble | False |
 
 호출하는 대상과 해석 범위:
 
@@ -2997,14 +2997,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadString` · L397–402
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:397–402](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L397-L402)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:397–402](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L397-L402)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.ReadString(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3036,14 +3036,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadStringNoLog` · L404–409
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:404–409](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L404-L409)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:404–409](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L404-L409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.ReadStringNoLog(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3075,14 +3075,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteString` · L411–415
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:411–415](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L411-L415)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:411–415](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L411-L415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteString(string, string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3096,7 +3096,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3082–3082](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3082-L3082) | _interfaceManager.Melsec.WriteString | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3147–3147](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3147-L3147) | _interfaceManager.Melsec.WriteString | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3118,14 +3118,14 @@ flowchart TD
 
 ### MethodDeclaration `QueueWriteBit` · L417–420
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:417–420](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L417-L420)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:417–420](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L417-L420)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.QueueWriteBit(string, bool, string, int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3156,14 +3156,14 @@ flowchart TD
 
 ### MethodDeclaration `QueueWriteWord` · L422–425
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:422–425](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L422-L425)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:422–425](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L422-L425)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.QueueWriteWord(string, double, string, int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3194,14 +3194,14 @@ flowchart TD
 
 ### MethodDeclaration `QueueWriteDouble` · L427–430
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:427–430](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L427-L430)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:427–430](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L427-L430)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.QueueWriteDouble(string, double, string, int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3232,14 +3232,14 @@ flowchart TD
 
 ### MethodDeclaration `QueueWriteString` · L432–435
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:432–435](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L432-L435)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:432–435](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L432-L435)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.QueueWriteString(string, string, string, int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3270,14 +3270,14 @@ flowchart TD
 
 ### MethodDeclaration `GetWriteResult` · L437–441
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:437–441](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L437-L441)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:437–441](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L437-L441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT Drilling.Common.Interface.CMelsec.GetWriteResult(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3307,14 +3307,14 @@ flowchart TD
 
 ### MethodDeclaration `GetWriteStatus` · L443–454
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:443–454](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L443-L454)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:443–454](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L443-L454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_WRITE_STATUS? Drilling.Common.Interface.CMelsec.GetWriteStatus(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_WRITE_STATUS? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3326,7 +3326,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L439-L439) | GetWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:439–439](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L439-L439) | GetWriteStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3361,14 +3361,14 @@ flowchart TD
 
 ### MethodDeclaration `TryGetReadSnapshot` · L456–471
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:456–471](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L456-L471)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:456–471](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L456-L471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.TryGetReadSnapshot(string, out object?, out long) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3417,14 +3417,14 @@ flowchart TD
 
 ### MethodDeclaration `SetSimulationReadbackMode` · L473–479
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:473–479](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L473-L479)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:473–479](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L473-L479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetSimulationReadbackMode(Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3454,14 +3454,14 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L481–485
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:481–485](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L481-L485)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:481–485](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L481-L485)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.Dispose() |
 | 접근/수식자 | Public / public, new |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -3483,14 +3483,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadBitCore` · L487–496
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:487–496](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L487-L496)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:487–496](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L487-L496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.ReadBitCore(string, System.Threading.CancellationToken, bool, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3505,9 +3505,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:676–676](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L676-L676) | ReadBitCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L863-L863) | ReadBitCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1481–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1481-L1481) | ReadBitCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:676–676](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L676-L676) | ReadBitCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:863–863](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L863-L863) | ReadBitCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1481–1481](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1481-L1481) | ReadBitCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3544,14 +3544,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteBitCore` · L498–515
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:498–515](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L498-L515)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:498–515](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L498-L515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteBitCore(string, bool, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3565,8 +3565,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L679-L679) | WriteBitCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1460-L1460) | WriteBitCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:679–679](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L679-L679) | WriteBitCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1460–1460](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1460-L1460) | WriteBitCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3617,14 +3617,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadWordCore` · L517–526
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:517–526](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L517-L526)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:517–526](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L517-L526)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CMelsec.ReadWordCore(string, System.Threading.CancellationToken, bool, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3639,9 +3639,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L682-L682) | ReadWordCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:867–867](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L867-L867) | ReadWordCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1483-L1483) | ReadWordCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:682–682](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L682-L682) | ReadWordCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:867–867](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L867-L867) | ReadWordCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1483–1483](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1483-L1483) | ReadWordCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3682,14 +3682,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteWordCore` · L528–535
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:528–535](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L528-L535)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:528–535](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L528-L535)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteWordCore(string, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3703,8 +3703,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L685-L685) | WriteWordCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1463–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1463-L1463) | WriteWordCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:685–685](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L685-L685) | WriteWordCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1463–1463](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1463-L1463) | WriteWordCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3742,14 +3742,14 @@ flowchart TD
 
 ### MethodDeclaration `EncodeIntegerValue` · L537–543
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:537–543](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L537-L543)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:537–543](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L537-L543)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.EncodeIntegerValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3762,11 +3762,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L532-L532) | EncodeIntegerValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1562–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1562-L1562) | EncodeIntegerValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1565-L1565) | EncodeIntegerValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1570-L1570) | EncodeIntegerValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3110–3110](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3110-L3110) | EncodeIntegerValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:532–532](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L532-L532) | EncodeIntegerValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1562–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1562-L1562) | EncodeIntegerValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1565-L1565) | EncodeIntegerValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1570-L1570) | EncodeIntegerValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3110–3110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3110-L3110) | EncodeIntegerValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3806,14 +3806,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleCore` · L545–564
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:545–564](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L545-L564)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:545–564](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L545-L564)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Interface.CMelsec.ReadDoubleCore(string, System.Threading.CancellationToken, bool, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | double |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3828,9 +3828,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L688-L688) | ReadDoubleCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:871–871](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L871-L871) | ReadDoubleCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1485-L1485) | ReadDoubleCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:688–688](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L688-L688) | ReadDoubleCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:871–871](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L871-L871) | ReadDoubleCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1485–1485](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1485-L1485) | ReadDoubleCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3883,14 +3883,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteDoubleCore` · L566–580
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:566–580](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L566-L580)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:566–580](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L566-L580)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteDoubleCore(string, double, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3904,8 +3904,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L691-L691) | WriteDoubleCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1466-L1466) | WriteDoubleCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:691–691](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L691-L691) | WriteDoubleCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1466–1466](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1466-L1466) | WriteDoubleCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -3963,14 +3963,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadStringCore` · L582–596
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:582–596](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L582-L596)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:582–596](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L582-L596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.ReadStringCore(string, System.Threading.CancellationToken, bool, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -3985,9 +3985,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L700-L700) | ReadStringCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L874-L874) | ReadStringCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1487–1487](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1487-L1487) | ReadStringCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:700–700](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L700-L700) | ReadStringCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:874–874](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L874-L874) | ReadStringCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1487–1487](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1487-L1487) | ReadStringCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4037,14 +4037,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteStringCore` · L598–612
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:598–612](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L598-L612)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:598–612](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L598-L612)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteStringCore(string, string, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4058,8 +4058,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L703-L703) | WriteStringCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1469-L1469) | WriteStringCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:703–703](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L703-L703) | WriteStringCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1469–1469](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1469-L1469) | WriteStringCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4113,14 +4113,14 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteThreadRequest` · L614–643
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:614–643](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L614-L643)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:614–643](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L614-L643)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ExecuteThreadRequest(Drilling.Common.Interface.CMelsec.CMelsecThreadRequest) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4132,22 +4132,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L334-L334) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L341-L341) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L348-L348) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L354-L354) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L360-L360) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L367-L367) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L374-L374) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L380-L380) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L387-L387) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L394-L394) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L400-L400) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L407-L407) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L414-L414) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2385–2385](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2385-L2385) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2460–2460](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2460-L2460) | ExecuteThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2466–2466](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2466-L2466) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:334–334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L334-L334) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:341–341](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L341-L341) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:348–348](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L348-L348) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:354–354](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L354-L354) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:360–360](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L360-L360) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:367–367](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L367-L367) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:374–374](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L374-L374) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:380–380](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L380-L380) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:387–387](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L387-L387) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:394–394](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L394-L394) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:400–400](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L400-L400) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:407–407](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L407-L407) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:414–414](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L414-L414) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2385–2385](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2385-L2385) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2460–2460](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2460-L2460) | ExecuteThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2466–2466](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2466-L2466) | ExecuteThreadRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4208,20 +4208,20 @@ flowchart TD
 
 ### MethodDeclaration `GetThreadRequest` · L645–656
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:645–656](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L645-L656)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:645–656](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L645-L656)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsecThreadRequest? Drilling.Common.Interface.CMelsec.GetThreadRequest() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.CMelsecThreadRequest? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L209-L209) | GetThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L209-L209) | GetThreadRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4254,14 +4254,14 @@ flowchart TD
 
 ### MethodDeclaration `ProcessThreadRequest` · L658–715
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:658–715](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L658-L715)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:658–715](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L658-L715)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ProcessThreadRequest(Drilling.Common.Interface.CMelsec.CMelsecThreadRequest) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4273,7 +4273,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L212-L212) | ProcessThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L212-L212) | ProcessThreadRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4378,14 +4378,14 @@ flowchart TD
 
 ### MethodDeclaration `OpenCore` · L717–769
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:717–769](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L717-L769)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:717–769](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L717-L769)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.OpenCore(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4398,7 +4398,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L667-L667) | OpenCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:667–667](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L667-L667) | OpenCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4508,20 +4508,20 @@ flowchart TD
 
 ### MethodDeclaration `CloseMelsecNetChannels` · L771–794
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:771–794](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L771-L794)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:771–794](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L771-L794)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CloseMelsecNetChannels() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L167-L167) | CloseMelsecNetChannels | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L167-L167) | CloseMelsecNetChannels | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4570,20 +4570,20 @@ flowchart TD
 
 ### MethodDeclaration `CloseMelsecNetChannelsCore` · L796–816
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:796–816](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L796-L816)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:796–816](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L796-L816)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CloseMelsecNetChannelsCore() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L673-L673) | CloseMelsecNetChannelsCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:673–673](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L673-L673) | CloseMelsecNetChannelsCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4633,14 +4633,14 @@ flowchart TD
 
 ### MethodDeclaration `CloseMelsecNetChannelCore` · L818–847
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:818–847](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L818-L847)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:818–847](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L818-L847)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CloseMelsecNetChannelCore(int, Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4654,9 +4654,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L766-L766) | CloseMelsecNetChannelCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L814-L814) | CloseMelsecNetChannelCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2397–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2397-L2397) | CloseMelsecNetChannelCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:766–766](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L766-L766) | CloseMelsecNetChannelCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:814–814](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L814-L814) | CloseMelsecNetChannelCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2397–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2397-L2397) | CloseMelsecNetChannelCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4716,14 +4716,14 @@ flowchart TD
 
 ### MethodDeclaration `ProbeDeviceRead` · L849–880
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:849–880](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L849-L880)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:849–880](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L849-L880)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ProbeDeviceRead(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4736,7 +4736,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:760–760](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L760-L760) | ProbeDeviceRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:760–760](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L760-L760) | ProbeDeviceRead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4799,14 +4799,14 @@ flowchart TD
 
 ### MethodDeclaration `CancelQueuedRequests` · L882–893
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:882–893](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L882-L893)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:882–893](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L882-L893)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CancelQueuedRequests(string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4818,7 +4818,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L165-L165) | CancelQueuedRequests | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:165–165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L165-L165) | CancelQueuedRequests | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4856,14 +4856,14 @@ flowchart TD
 
 ### MethodDeclaration `QueueWriteCommand` · L895–972
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:895–972](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L895-L972)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:895–972](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L895-L972)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.QueueWriteCommand(Drilling.Common.Interface.EN_MELSEC_DATA_TYPE, string, string, object, int, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -4880,10 +4880,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L419-L419) | QueueWriteCommand | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L424-L424) | QueueWriteCommand | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L429-L429) | QueueWriteCommand | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L434-L434) | QueueWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:419–419](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L419-L419) | QueueWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:424–424](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L424-L424) | QueueWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:429–429](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L429-L429) | QueueWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:434–434](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L434-L434) | QueueWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -4999,14 +4999,14 @@ flowchart TD
 
 ### MethodDeclaration `FindPendingDuplicateRequest` · L974–990
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:974–990](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L974-L990)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:974–990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L974-L990)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.FindPendingDuplicateRequest(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5018,7 +5018,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L949-L949) | FindPendingDuplicateRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:949–949](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L949-L949) | FindPendingDuplicateRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5057,14 +5057,14 @@ flowchart TD
 
 ### MethodDeclaration `IsSameWriteRequest` · L992–995
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:992–995](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L992-L995)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:992–995](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L992-L995)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsSameWriteRequest(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5077,8 +5077,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L976-L976) | IsSameWriteRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L983-L983) | IsSameWriteRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:976–976](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L976-L976) | IsSameWriteRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:983–983](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L983-L983) | IsSameWriteRequest | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5105,14 +5105,14 @@ flowchart TD
 
 ### MethodDeclaration `PrepareQueuedWriteCommand` · L997–1021
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:997–1021](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L997-L1021)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:997–1021](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L997-L1021)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PrepareQueuedWriteCommand(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, int, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5126,7 +5126,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L912-L912) | PrepareQueuedWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L912-L912) | PrepareQueuedWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5202,14 +5202,14 @@ flowchart TD
 
 ### MethodDeclaration `ResolveReadbackId` · L1023–1047
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1023–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1023-L1047)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1023–1047](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1023-L1047)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.ResolveReadbackId(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5221,7 +5221,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1004-L1004) | ResolveReadbackId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1004–1004](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1004-L1004) | ResolveReadbackId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5271,14 +5271,14 @@ flowchart TD
 
 ### MethodDeclaration `GetAcceptedDataTypes` · L1049–1060
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1049–1060](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1049-L1060)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1049–1060](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1049-L1060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.EN_MELSEC_DATA_TYPE> Drilling.Common.Interface.CMelsec.GetAcceptedDataTypes(Drilling.Common.Interface.EN_MELSEC_DATA_TYPE) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.EN_MELSEC_DATA_TYPE> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5290,9 +5290,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1001-L1001) | GetAcceptedDataTypes | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1009-L1009) | GetAcceptedDataTypes | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1064–1064](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1064-L1064) | GetAcceptedDataTypes | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1001-L1001) | GetAcceptedDataTypes | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1009-L1009) | GetAcceptedDataTypes | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1064–1064](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1064-L1064) | GetAcceptedDataTypes | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5319,14 +5319,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateRequestedDataType` · L1062–1072
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1062–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1062-L1072)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1062–1072](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1062-L1072)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ValidateRequestedDataType(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, Drilling.Common.Interface.EN_MELSEC_DATA_TYPE, bool) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5340,8 +5340,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1000-L1000) | ValidateRequestedDataType | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1008-L1008) | ValidateRequestedDataType | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1000–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1000-L1000) | ValidateRequestedDataType | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1008–1008](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1008-L1008) | ValidateRequestedDataType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5382,14 +5382,14 @@ flowchart TD
 
 ### MethodDeclaration `StoreWriteStatus` · L1074–1081
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1074–1081](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1074-L1081)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1074–1081](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1074-L1081)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.StoreWriteStatus(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5401,9 +5401,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:918–918](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L918-L918) | StoreWriteStatus | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:929–929](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L929-L929) | StoreWriteStatus | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L941-L941) | StoreWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:918–918](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L918-L918) | StoreWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:929–929](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L929-L929) | StoreWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:941–941](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L941-L941) | StoreWriteStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5432,20 +5432,20 @@ flowchart TD
 
 ### MethodDeclaration `GetActiveWriteCommand` · L1083–1089
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1083–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1083-L1089)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1083–1089](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1083-L1089)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand? Drilling.Common.Interface.CMelsec.GetActiveWriteCommand() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L201-L201) | GetActiveWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L201-L201) | GetActiveWriteCommand | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5467,20 +5467,20 @@ flowchart TD
 
 ### MethodDeclaration `GetQueuedWriteCommand` · L1091–1102
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1091–1102](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1091-L1102)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1091–1102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1091-L1102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand? Drilling.Common.Interface.CMelsec.GetQueuedWriteCommand() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L217-L217) | GetQueuedWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L217-L217) | GetQueuedWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5513,14 +5513,14 @@ flowchart TD
 
 ### MethodDeclaration `ActivateWriteCommand` · L1104–1119
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1104–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1104-L1119)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1104–1119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1104-L1119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ActivateWriteCommand(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5532,7 +5532,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L220-L220) | ActivateWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:220–220](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L220-L220) | ActivateWriteCommand | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5562,14 +5562,14 @@ flowchart TD
 
 ### MethodDeclaration `ProcessWriteCommand` · L1121–1156
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1121–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1121-L1156)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1121–1156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1121-L1156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ProcessWriteCommand(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5581,7 +5581,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L204-L204) | ProcessWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L204-L204) | ProcessWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5642,14 +5642,14 @@ flowchart TD
 
 ### MethodDeclaration `PrepareActiveWrite` · L1158–1177
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1158–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1158-L1177)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1158–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1158-L1177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PrepareActiveWrite(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5661,7 +5661,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1138–1138](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1138-L1138) | PrepareActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1138–1138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1138-L1138) | PrepareActiveWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5708,14 +5708,14 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteActiveWrite` · L1179–1218
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1179–1218](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1179-L1218)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1179–1218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1179-L1218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ExecuteActiveWrite(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5727,7 +5727,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1141-L1141) | ExecuteActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1141–1141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1141-L1141) | ExecuteActiveWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5792,14 +5792,14 @@ flowchart TD
 
 ### MethodDeclaration `CheckActiveWriteReadback` · L1220–1283
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1220–1283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1220-L1283)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1220–1283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1220-L1283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CheckActiveWriteReadback(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5811,7 +5811,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1144–1144](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1144-L1144) | CheckActiveWriteReadback | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1144–1144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1144-L1144) | CheckActiveWriteReadback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -5923,14 +5923,14 @@ flowchart TD
 
 ### MethodDeclaration `BeginRetryWrite` · L1285–1292
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1285–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1285-L1292)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1285–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1285-L1292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.BeginRetryWrite(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5942,7 +5942,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1147–1147](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1147-L1147) | BeginRetryWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1147–1147](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1147-L1147) | BeginRetryWrite | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5965,14 +5965,14 @@ flowchart TD
 
 ### MethodDeclaration `RetryOrCompleteTimeout` · L1294–1309
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1294–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1294-L1309)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1294–1309](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1294-L1309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RetryOrCompleteTimeout(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -5984,7 +5984,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1270–1270](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1270-L1270) | RetryOrCompleteTimeout | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1270–1270](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1270-L1270) | RetryOrCompleteTimeout | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6024,14 +6024,14 @@ flowchart TD
 
 ### MethodDeclaration `RetryOrCompleteCommunicationError` · L1311–1319
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1311–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1311-L1319)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1311–1319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1311-L1319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RetryOrCompleteCommunicationError(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6044,8 +6044,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1216–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1216-L1216) | RetryOrCompleteCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1281–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1281-L1281) | RetryOrCompleteCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1216–1216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1216-L1216) | RetryOrCompleteCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1281–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1281-L1281) | RetryOrCompleteCommunicationError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6076,14 +6076,14 @@ flowchart TD
 
 ### MethodDeclaration `TryScheduleRetry` · L1321–1338
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1321–1338](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1321-L1338)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1321–1338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1321-L1338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.TryScheduleRetry(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6096,8 +6096,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1296-L1296) | TryScheduleRetry | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1313-L1313) | TryScheduleRetry | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1296–1296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1296-L1296) | TryScheduleRetry | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1313–1313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1313-L1313) | TryScheduleRetry | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6137,14 +6137,14 @@ flowchart TD
 
 ### MethodDeclaration `IsWriteAttemptTimedOut` · L1340–1346
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1340–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1340-L1346)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1340–1346](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1340-L1346)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsWriteAttemptTimedOut(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, System.DateTimeOffset) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6157,7 +6157,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1268-L1268) | IsWriteAttemptTimedOut | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1268–1268](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1268-L1268) | IsWriteAttemptTimedOut | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6186,14 +6186,14 @@ flowchart TD
 
 ### MethodDeclaration `CompleteCommunicationError` · L1348–1351
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1348–1351](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1348-L1351)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1348–1351](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1348-L1351)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CompleteCommunicationError(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6205,7 +6205,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1150–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1150-L1150) | CompleteCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1150–1150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1150-L1150) | CompleteCommunicationError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6223,14 +6223,14 @@ flowchart TD
 
 ### MethodDeclaration `CompleteCommunicationError` · L1353–1364
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1353–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1353-L1364)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1353–1364](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1353-L1364)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CompleteCommunicationError(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6243,9 +6243,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1169-L1169) | CompleteCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1318–1318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1318-L1318) | CompleteCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1350–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1350-L1350) | CompleteCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1169-L1169) | CompleteCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1318–1318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1318-L1318) | CompleteCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1350–1350](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1350-L1350) | CompleteCommunicationError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6278,14 +6278,14 @@ flowchart TD
 
 ### MethodDeclaration `CompleteInvalidWrite` · L1366–1376
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1366–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1366-L1376)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1366–1376](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1366-L1376)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CompleteInvalidWrite(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6298,7 +6298,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1162-L1162) | CompleteInvalidWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1162–1162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1162-L1162) | CompleteInvalidWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6330,14 +6330,14 @@ flowchart TD
 
 ### MethodDeclaration `CompleteCancelledWrite` · L1378–1390
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1378–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1378-L1390)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1378–1390](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1378-L1390)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CompleteCancelledWrite(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6349,11 +6349,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1128–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1128-L1128) | CompleteCancelledWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1153-L1153) | CompleteCancelledWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1186–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1186-L1186) | CompleteCancelledWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1211–1211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1211-L1211) | CompleteCancelledWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1277–1277](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1277-L1277) | CompleteCancelledWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1128–1128](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1128-L1128) | CompleteCancelledWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1153–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1153-L1153) | CompleteCancelledWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1186–1186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1186-L1186) | CompleteCancelledWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1211–1211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1211-L1211) | CompleteCancelledWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1277–1277](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1277-L1277) | CompleteCancelledWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6388,14 +6388,14 @@ flowchart TD
 
 ### MethodDeclaration `CompleteActiveWrite` · L1392–1404
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1392–1404](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1392-L1404)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1392–1404](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1392-L1404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CompleteActiveWrite(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6407,11 +6407,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1258–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1258-L1258) | CompleteActiveWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1308–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1308-L1308) | CompleteActiveWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1363-L1363) | CompleteActiveWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1375-L1375) | CompleteActiveWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1389-L1389) | CompleteActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1258–1258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1258-L1258) | CompleteActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1308–1308](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1308-L1308) | CompleteActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1363–1363](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1363-L1363) | CompleteActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1375–1375](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1375-L1375) | CompleteActiveWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1389–1389](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1389-L1389) | CompleteActiveWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6444,14 +6444,14 @@ flowchart TD
 
 ### MethodDeclaration `CancelQueuedWrites` · L1406–1426
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1406–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1406-L1426)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1406–1426](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1406-L1426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CancelQueuedWrites(string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6463,7 +6463,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L166-L166) | CancelQueuedWrites | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:166–166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L166-L166) | CancelQueuedWrites | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6506,21 +6506,21 @@ flowchart TD
 
 ### MethodDeclaration `TrimWriteStatus` · L1428–1448
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1428–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1428-L1448)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1428–1448](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1428-L1448)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.TrimWriteStatus() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1079-L1079) | TrimWriteStatus | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1402-L1402) | TrimWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1079-L1079) | TrimWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1402–1402](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1402-L1402) | TrimWriteStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6563,14 +6563,14 @@ flowchart TD
 
 ### MethodDeclaration `IsTerminalWriteResult` · L1450–1453
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1450–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1450-L1453)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1450–1453](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1450-L1453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsTerminalWriteResult(Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6582,7 +6582,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1435–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1435-L1435) | IsTerminalWriteResult | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1435–1435](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1435-L1435) | IsTerminalWriteResult | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6594,14 +6594,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteCommandValue` · L1455–1474
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1455–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1455-L1474)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1455–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1455-L1474)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteCommandValue(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6613,7 +6613,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1183–1183](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1183-L1183) | WriteCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1183–1183](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1183-L1183) | WriteCommandValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6659,14 +6659,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadCommandValue` · L1476–1491
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1476–1491](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1476-L1491)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1476–1491](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1476-L1491)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec.ReadCommandValue(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6678,7 +6678,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1239–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1239-L1239) | ReadCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1239–1239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1239-L1239) | ReadCommandValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6724,14 +6724,14 @@ flowchart TD
 
 ### MethodDeclaration `IsExpectedValue` · L1493–1511
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1493–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1493-L1511)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1493–1511](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1493-L1511)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsExpectedValue(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, object) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6744,7 +6744,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1248–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1248-L1248) | IsExpectedValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1248–1248](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1248-L1248) | IsExpectedValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6796,14 +6796,14 @@ flowchart TD
 
 ### MethodDeclaration `ApplySimulationReadback` · L1513–1531
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1513–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1513-L1531)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1513–1531](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1513-L1531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ApplySimulationReadback(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6815,7 +6815,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1199–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1199-L1199) | ApplySimulationReadback | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1199–1199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1199-L1199) | ApplySimulationReadback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -6861,21 +6861,21 @@ flowchart TD
 
 ### MethodDeclaration `GetSimulationReadbackMode` · L1533–1539
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1533–1539](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1533-L1539)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1533–1539](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1533-L1539)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK Drilling.Common.Interface.CMelsec.GetSimulationReadbackMode() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1233-L1233) | GetSimulationReadbackMode | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1526–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1526-L1526) | GetSimulationReadbackMode | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1233-L1233) | GetSimulationReadbackMode | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1526–1526](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1526-L1526) | GetSimulationReadbackMode | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -6897,14 +6897,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteSimulationValue` · L1541–1580
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1541–1580](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1541-L1580)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1541–1580](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1541-L1580)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, object) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -6917,14 +6917,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1529–1529](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1529-L1529) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3048–3048](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3048-L3048) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3092–3092](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3092-L3092) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3114–3114](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3114-L3114) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3137–3137](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3137-L3137) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3158–3158](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3158-L3158) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3178–3178](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3178-L3178) | WriteSimulationValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3195–3195](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3195-L3195) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1529–1529](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1529-L1529) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3048–3048](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3048-L3048) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3092–3092](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3092-L3092) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3114–3114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3114-L3114) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3137–3137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3137-L3137) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3158–3158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3158-L3158) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3178–3178](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3178-L3178) | WriteSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3195–3195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3195-L3195) | WriteSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7020,14 +7020,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteSimulationString` · L1582–1595
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1582–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1582-L1595)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1582–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1582-L1595)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteSimulationString(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7041,7 +7041,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1577–1577](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1577-L1577) | WriteSimulationString | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1577–1577](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1577-L1577) | WriteSimulationString | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7089,14 +7089,14 @@ flowchart TD
 
 ### MethodDeclaration `SaveReadSnapshot` · L1597–1612
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1597–1612](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1597-L1612)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1597–1612](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1597-L1612)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SaveReadSnapshot(string, object) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7109,12 +7109,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L494-L494) | SaveReadSnapshot | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L524-L524) | SaveReadSnapshot | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L562-L562) | SaveReadSnapshot | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L594-L594) | SaveReadSnapshot | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2522–2522](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2522-L2522) | SaveReadSnapshot | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2942–2942](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2942-L2942) | SaveReadSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:494–494](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L494-L494) | SaveReadSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:524–524](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L524-L524) | SaveReadSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:562–562](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L562-L562) | SaveReadSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:594–594](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L594-L594) | SaveReadSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2522–2522](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2522-L2522) | SaveReadSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2942–2942](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2942-L2942) | SaveReadSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7167,21 +7167,21 @@ flowchart TD
 
 ### MethodDeclaration `RegisterReadSuccess` · L1614–1624
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1614–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1614-L1624)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1614–1624](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1614-L1624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RegisterReadSuccess() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1673–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1673-L1673) | RegisterReadSuccess | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1760–1760](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1760-L1760) | RegisterReadSuccess | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1673–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1673-L1673) | RegisterReadSuccess | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1760–1760](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1760-L1760) | RegisterReadSuccess | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7206,14 +7206,14 @@ flowchart TD
 
 ### MethodDeclaration `RegisterReadFailure` · L1626–1634
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1626–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1626-L1634)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1626–1634](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1626-L1634)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RegisterReadFailure(int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7225,10 +7225,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1235-L1235) | RegisterReadFailure | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1703–1703](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1703-L1703) | RegisterReadFailure | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1718–1718](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1718-L1718) | RegisterReadFailure | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1734–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1734-L1734) | RegisterReadFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1235–1235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1235-L1235) | RegisterReadFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1703–1703](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1703-L1703) | RegisterReadFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1718–1718](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1718-L1718) | RegisterReadFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1734–1734](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1734-L1734) | RegisterReadFailure | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7251,21 +7251,21 @@ flowchart TD
 
 ### MethodDeclaration `RegisterCommunicationFailure` · L1636–1642
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1636–1642](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1636-L1642)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1636–1642](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1636-L1642)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RegisterCommunicationFailure() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1215–1215](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1215-L1215) | RegisterCommunicationFailure | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1891–1891](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1891-L1891) | RegisterCommunicationFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1215–1215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1215-L1215) | RegisterCommunicationFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1891–1891](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1891-L1891) | RegisterCommunicationFailure | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7287,23 +7287,23 @@ flowchart TD
 
 ### MethodDeclaration `RegisterCommunicationSuccess` · L1644–1650
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1644–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1644-L1650)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1644–1650](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1644-L1650)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RegisterCommunicationSuccess() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L723-L723) | RegisterCommunicationSuccess | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:761–761](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L761-L761) | RegisterCommunicationSuccess | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1782–1782](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1782-L1782) | RegisterCommunicationSuccess | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1837–1837](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1837-L1837) | RegisterCommunicationSuccess | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:723–723](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L723-L723) | RegisterCommunicationSuccess | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:761–761](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L761-L761) | RegisterCommunicationSuccess | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1782–1782](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1782-L1782) | RegisterCommunicationSuccess | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1837–1837](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1837-L1837) | RegisterCommunicationSuccess | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -7325,14 +7325,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadWords` · L1652–1762
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1652–1762](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1652-L1762)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1652–1762](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1652-L1762)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | ushort[] Drilling.Common.Interface.CMelsec.ReadWords(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int, System.Threading.CancellationToken, bool, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | ushort[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7349,13 +7349,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:492–492](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L492-L492) | ReadWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L503-L503) | ReadWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L521-L521) | ReadWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L551-L551) | ReadWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L585-L585) | ReadWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2516–2516](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2516-L2516) | ReadWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2927–2927](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2927-L2927) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:492–492](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L492-L492) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:503–503](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L503-L503) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L521-L521) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L551-L551) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L585-L585) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2516–2516](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2516-L2516) | ReadWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2927–2927](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2927-L2927) | ReadWords | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7560,14 +7560,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteWords` · L1764–1838
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1764–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1764-L1838)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1764–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1764-L1838)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteWords(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, System.Collections.Generic.IReadOnlyList<ushort>, System.Threading.CancellationToken, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7583,11 +7583,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L514-L514) | WriteWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:534–534](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L534-L534) | WriteWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L579-L579) | WriteWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L611-L611) | WriteWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2498–2498](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2498-L2498) | WriteWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L514-L514) | WriteWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:534–534](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L534-L534) | WriteWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L579-L579) | WriteWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L611-L611) | WriteWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2498–2498](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2498-L2498) | WriteWords | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7746,14 +7746,14 @@ flowchart TD
 
 ### MethodDeclaration `GetInterfaceData` · L1840–1843
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1840–1843](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1840-L1843)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1840–1843](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1840-L1843)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_INTERFACE_DATA Drilling.Common.Interface.CMelsec.GetInterfaceData(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_INTERFACE_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7765,20 +7765,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L936-L936) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1015–1015](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1015-L1015) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1166-L1166) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1233-L1233) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1520-L1520) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1659-L1659) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1771–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1771-L1771) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2914–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2914-L2914) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3072-L3072) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3107-L3107) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3133-L3133) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3156–3156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3156-L3156) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3176–3176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3176-L3176) | GetInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3193-L3193) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:936–936](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L936-L936) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1015–1015](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1015-L1015) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1166-L1166) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1233-L1233) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1520–1520](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1520-L1520) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1659–1659](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1659-L1659) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1771–1771](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1771-L1771) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2914–2914](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2914-L2914) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3072-L3072) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3107-L3107) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3133-L3133) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3156–3156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3156-L3156) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3176–3176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3176-L3176) | GetInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3193-L3193) | GetInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7800,14 +7800,14 @@ flowchart TD
 
 ### MethodDeclaration `IsSimulation` · L1845–1848
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1845–1848](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1845-L1848)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1845–1848](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1845-L1848)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsSimulation(Drilling.Common.Interface.ST_INTERFACE_DATA) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7819,24 +7819,24 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L720-L720) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L937-L937) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1167-L1167) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1233-L1233) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1521–1521](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1521-L1521) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1660-L1660) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1664–1664](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1664-L1664) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1772–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1772-L1772) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1778–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1778-L1778) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2176–2176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2176-L2176) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2185–2185](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2185-L2185) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2915–2915](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2915-L2915) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3072-L3072) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3107-L3107) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3133-L3133) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3156–3156](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3156-L3156) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3176–3176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3176-L3176) | IsSimulation | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3193-L3193) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:720–720](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L720-L720) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:937–937](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L937-L937) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1167-L1167) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1233–1233](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1233-L1233) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1521–1521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1521-L1521) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1660-L1660) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1664–1664](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1664-L1664) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1772–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1772-L1772) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1778–1778](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1778-L1778) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2176–2176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2176-L2176) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2185–2185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2185-L2185) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2915–2915](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2915-L2915) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3072–3072](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3072-L3072) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3107-L3107) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3133-L3133) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3156–3156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3156-L3156) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3176–3176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3176-L3176) | IsSimulation | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3193-L3193) | IsSimulation | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7855,14 +7855,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadSimulationWords` · L1850–1860
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1850–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1850-L1860)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1850–1860](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1850-L1860)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | ushort[] Drilling.Common.Interface.CMelsec.ReadSimulationWords(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | ushort[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7876,9 +7876,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1548-L1548) | ReadSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1667–1667](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1667-L1667) | ReadSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3122–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3122-L3122) | ReadSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1548–1548](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1548-L1548) | ReadSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1667–1667](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1667-L1667) | ReadSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3122–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3122-L3122) | ReadSimulationWords | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7915,14 +7915,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteSimulationWords` · L1862–1869
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1862–1869](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1862-L1869)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1862–1869](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1862-L1869)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteSimulationWords(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, System.Collections.Generic.IReadOnlyList<ushort>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7936,13 +7936,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1559–1559](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1559-L1559) | WriteSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1562–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1562-L1562) | WriteSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1565-L1565) | WriteSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1570-L1570) | WriteSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1574-L1574) | WriteSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1594–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1594-L1594) | WriteSimulationWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1780–1780](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1780-L1780) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1559–1559](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1559-L1559) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1562–1562](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1562-L1562) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1565-L1565) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1570-L1570) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1574-L1574) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1594–1594](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1594-L1594) | WriteSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1780–1780](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1780-L1780) | WriteSimulationWords | False |
 
 호출하는 대상과 해석 범위:
 
@@ -7975,14 +7975,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateSimulationKey` · L1871–1874
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1871–1874](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1871-L1874)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1871–1874](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1871-L1874)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CreateSimulationKey(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -7996,8 +7996,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1856-L1856) | CreateSimulationKey | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1867–1867](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1867-L1867) | CreateSimulationKey | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1856–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1856-L1856) | CreateSimulationKey | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1867–1867](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1867-L1867) | CreateSimulationKey | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8009,14 +8009,14 @@ flowchart TD
 
 ### MethodDeclaration `GetMelsecNetPath` · L1876–1887
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1876–1887](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1876-L1887)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1876–1887](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1876-L1887)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.GetMelsecNetPath(int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8028,8 +8028,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1678–1678](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1678-L1678) | GetMelsecNetPath | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1787-L1787) | GetMelsecNetPath | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1678–1678](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1678-L1678) | GetMelsecNetPath | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1787–1787](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1787-L1787) | GetMelsecNetPath | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8066,14 +8066,14 @@ flowchart TD
 
 ### MethodDeclaration `RegisterMelsecNetCommunicationError` · L1889–1895
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1889–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1889-L1895)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1889–1895](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1889-L1895)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RegisterMelsecNetCommunicationError(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION, int, int, string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8091,12 +8091,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1710–1710](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1710-L1710) | RegisterMelsecNetCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1726–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1726-L1726) | RegisterMelsecNetCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1742–1742](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1742-L1742) | RegisterMelsecNetCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1817–1817](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1817-L1817) | RegisterMelsecNetCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1824–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1824-L1824) | RegisterMelsecNetCommunicationError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1831–1831](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1831-L1831) | RegisterMelsecNetCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1710–1710](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1710-L1710) | RegisterMelsecNetCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1726–1726](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1726-L1726) | RegisterMelsecNetCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1742–1742](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1742-L1742) | RegisterMelsecNetCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1817–1817](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1817-L1817) | RegisterMelsecNetCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1824–1824](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1824-L1824) | RegisterMelsecNetCommunicationError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1831–1831](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1831-L1831) | RegisterMelsecNetCommunicationError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8122,14 +8122,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteMelsecNetOpenLog` · L1897–1900
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1897–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1897-L1900)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1897–1900](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1897-L1900)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteMelsecNetOpenLog(Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8143,7 +8143,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:754–754](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L754-L754) | WriteMelsecNetOpenLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:754–754](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L754-L754) | WriteMelsecNetOpenLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8163,14 +8163,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatMelsecNetContext` · L1902–1917
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1902–1917](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1902-L1917)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1902–1917](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1902-L1917)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.FormatMelsecNetContext(Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION, int, int, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8185,10 +8185,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L846-L846) | FormatMelsecNetContext | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1892–1892](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1892-L1892) | FormatMelsecNetContext | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1899–1899](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1899-L1899) | FormatMelsecNetContext | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1921–1921](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1921-L1921) | FormatMelsecNetContext | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:846–846](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L846-L846) | FormatMelsecNetContext | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1892–1892](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1892-L1892) | FormatMelsecNetContext | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1899–1899](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1899-L1899) | FormatMelsecNetContext | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1921–1921](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1921-L1921) | FormatMelsecNetContext | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8237,14 +8237,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateMelsecNetReturnCodeException` · L1919–1923
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1919–1923](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1919-L1923)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1919–1923](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1919-L1923)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.IO.IOException Drilling.Common.Interface.CMelsec.CreateMelsecNetReturnCodeException(string, int, Drilling.Common.Interface.ST_INTERFACE_DATA, Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION, int, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | System.IO.IOException |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8261,10 +8261,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:750–750](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L750-L750) | CreateMelsecNetReturnCodeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:843–843](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L843-L843) | CreateMelsecNetReturnCodeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1719–1719](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1719-L1719) | CreateMelsecNetReturnCodeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1823–1823](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1823-L1823) | CreateMelsecNetReturnCodeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:750–750](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L750-L750) | CreateMelsecNetReturnCodeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:843–843](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L843-L843) | CreateMelsecNetReturnCodeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1719–1719](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1719-L1719) | CreateMelsecNetReturnCodeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1823–1823](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1823-L1823) | CreateMelsecNetReturnCodeException | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8287,14 +8287,14 @@ flowchart TD
 
 ### MethodDeclaration `IsMelsecNetRuntimeException` · L1925–1928
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1925–1928](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1925-L1928)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1925–1928](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1925-L1928)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsMelsecNetRuntimeException(System.Exception) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8306,10 +8306,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:743–743](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L743-L743) | IsMelsecNetRuntimeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:836–836](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L836-L836) | IsMelsecNetRuntimeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1701–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1701-L1701) | IsMelsecNetRuntimeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1815–1815](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1815-L1815) | IsMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:743–743](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L743-L743) | IsMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:836–836](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L836-L836) | IsMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1701–1701](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1701-L1701) | IsMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1815–1815](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1815-L1815) | IsMelsecNetRuntimeException | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8321,14 +8321,14 @@ flowchart TD
 
 ### MethodDeclaration `CreateMelsecNetRuntimeException` · L1930–1933
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1930–1933](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1930-L1933)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1930–1933](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1930-L1933)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.InvalidOperationException Drilling.Common.Interface.CMelsec.CreateMelsecNetRuntimeException(string, System.Exception) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | System.InvalidOperationException |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8341,10 +8341,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L745-L745) | CreateMelsecNetRuntimeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L838-L838) | CreateMelsecNetRuntimeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1713–1713](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1713-L1713) | CreateMelsecNetRuntimeException | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1818–1818](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1818-L1818) | CreateMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:745–745](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L745-L745) | CreateMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:838–838](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L838-L838) | CreateMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1713–1713](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1713-L1713) | CreateMelsecNetRuntimeException | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1818–1818](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1818-L1818) | CreateMelsecNetRuntimeException | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8363,14 +8363,14 @@ flowchart TD
 
 ### MethodDeclaration `PrepareRead` · L1935–1938
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1935–1938](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1935-L1938)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1935–1938](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1935-L1938)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA Drilling.Common.Interface.CMelsec.PrepareRead(string, Drilling.Common.Interface.EN_MELSEC_DATA_TYPE, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8384,8 +8384,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L489-L489) | PrepareRead | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L584-L584) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:489–489](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L489-L489) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:584–584](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L584-L584) | PrepareRead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8404,14 +8404,14 @@ flowchart TD
 
 ### MethodDeclaration `PrepareRead` · L1940–1951
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1940–1951](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1940-L1951)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1940–1951](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1940-L1951)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA Drilling.Common.Interface.CMelsec.PrepareRead(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.EN_MELSEC_DATA_TYPE>, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8425,11 +8425,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:519–519](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L519-L519) | PrepareRead | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L547-L547) | PrepareRead | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1009-L1009) | PrepareRead | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1937–1937](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1937-L1937) | PrepareRead | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2504–2504](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2504-L2504) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:519–519](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L519-L519) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:547–547](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L547-L547) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1009–1009](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1009-L1009) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1937–1937](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1937-L1937) | PrepareRead | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2504–2504](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2504-L2504) | PrepareRead | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8469,14 +8469,14 @@ flowchart TD
 
 ### MethodDeclaration `PrepareWrite` · L1953–1956
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1953–1956](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1953-L1956)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1953–1956](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1953-L1956)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA Drilling.Common.Interface.CMelsec.PrepareWrite(string, Drilling.Common.Interface.EN_MELSEC_DATA_TYPE, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8490,8 +8490,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L500-L500) | PrepareWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:600–600](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L600-L600) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:500–500](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L500-L500) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:600–600](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L600-L600) | PrepareWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8510,14 +8510,14 @@ flowchart TD
 
 ### MethodDeclaration `PrepareWrite` · L1958–1969
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1958–1969](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1958-L1969)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1958–1969](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1958-L1969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA Drilling.Common.Interface.CMelsec.PrepareWrite(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.EN_MELSEC_DATA_TYPE>, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8531,11 +8531,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L530-L530) | PrepareWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:568–568](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L568-L568) | PrepareWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1001-L1001) | PrepareWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1955–1955](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1955-L1955) | PrepareWrite | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2472–2472](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2472-L2472) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:530–530](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L530-L530) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:568–568](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L568-L568) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1001–1001](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1001-L1001) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1955–1955](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1955-L1955) | PrepareWrite | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2472–2472](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2472-L2472) | PrepareWrite | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8575,14 +8575,14 @@ flowchart TD
 
 ### MethodDeclaration `EnsureDataType` · L1971–1979
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1971–1979](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1971-L1979)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1971–1979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1971-L1979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.EnsureDataType(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.EN_MELSEC_DATA_TYPE>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8595,8 +8595,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1944–1944](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1944-L1944) | EnsureDataType | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1962–1962](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1962-L1962) | EnsureDataType | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1944–1944](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1944-L1944) | EnsureDataType | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1962–1962](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1962-L1962) | EnsureDataType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8632,14 +8632,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseAddress` · L1981–2012
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:1981–2012](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1981-L2012)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:1981–2012](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1981-L2012)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS Drilling.Common.Interface.CMelsec.ParseAddress(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8651,24 +8651,24 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L253-L253) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L252-L252) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L490-L490) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L501-L501) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L521-L521) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:534–534](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L534-L534) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L551-L551) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L579-L579) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L585-L585) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L611-L611) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1543–1543](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1543-L1543) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2439–2439](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2439-L2439) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2449–2449](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2449-L2449) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2489–2489](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2489-L2489) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2508–2508](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2508-L2508) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2682–2682](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2682-L2682) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3043–3043](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3043-L3043) | ParseAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3122–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3122-L3122) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:253–253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L253-L253) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:252–252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L252-L252) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:490–490](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L490-L490) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:501–501](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L501-L501) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:521–521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L521-L521) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:534–534](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L534-L534) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:551–551](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L551-L551) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:579–579](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L579-L579) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:585–585](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L585-L585) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:611–611](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L611-L611) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1543–1543](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1543-L1543) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2439–2439](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2439-L2439) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2449–2449](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2449-L2449) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2489–2489](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2489-L2489) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2508–2508](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2508-L2508) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2682–2682](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2682-L2682) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3043–3043](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3043-L3043) | ParseAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3122–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3122-L3122) | ParseAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8754,14 +8754,14 @@ flowchart TD
 
 ### MethodDeclaration `ParseDeviceNumber` · L2014–2028
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2014–2028](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2014-L2028)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2014–2028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2014-L2028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.ParseDeviceNumber(string, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8774,7 +8774,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2010–2010](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2010-L2010) | ParseDeviceNumber | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2010–2010](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2010-L2010) | ParseDeviceNumber | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8821,14 +8821,14 @@ flowchart TD
 
 ### MethodDeclaration `IsHexDevice` · L2030–2033
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2030–2033](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2030-L2033)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2030–2033](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2030-L2033)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsHexDevice(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8840,7 +8840,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2026–2026](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2026-L2026) | IsHexDevice | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2026–2026](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2026-L2026) | IsHexDevice | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -8852,14 +8852,14 @@ flowchart TD
 
 ### MethodDeclaration `GetMelsecNetDeviceType` · L2035–2078
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2035–2078](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2035-L2078)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2035–2078](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2035-L2078)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.GetMelsecNetDeviceType(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8871,7 +8871,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2011–2011](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2011-L2011) | GetMelsecNetDeviceType | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2011–2011](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2011-L2011) | GetMelsecNetDeviceType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8890,20 +8890,20 @@ flowchart TD
 
 ### LocalFunctionStatement `EvaluateDeviceSwitch1` · L2037–2075
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2037–2075](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2037-L2075)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2037–2075](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2037-L2075)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int EvaluateDeviceSwitch1() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2077–2077](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2077-L2077) | EvaluateDeviceSwitch1 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2077–2077](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2077-L2077) | EvaluateDeviceSwitch1 | False |
 
 호출하는 대상과 해석 범위:
 
@@ -8965,14 +8965,14 @@ flowchart TD
 
 ### MethodDeclaration `RequireWordBit` · L2080–2088
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2080–2088](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2080-L2088)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2080–2088](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2080-L2088)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.RequireWordBit(Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -8985,10 +8985,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L260-L260) | RequireWordBit | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:491–491](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L491-L491) | RequireWordBit | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L502-L502) | RequireWordBit | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1547–1547](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1547-L1547) | RequireWordBit | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L260-L260) | RequireWordBit | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:491–491](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L491-L491) | RequireWordBit | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L502-L502) | RequireWordBit | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1547–1547](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1547-L1547) | RequireWordBit | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9020,14 +9020,14 @@ flowchart TD
 
 ### MethodDeclaration `WordsToInt32` · L2090–2098
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2090–2098](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2090-L2098)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2090–2098](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2090-L2098)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.WordsToInt32(System.Collections.Generic.IReadOnlyList<ushort>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9039,17 +9039,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L243-L243) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L246-L246) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L247-L247) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L248-L248) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L304-L304) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L522-L522) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:559–559](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L559-L559) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2519–2519](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2519-L2519) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2988–2988](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2988-L2988) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2990–2990](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2990-L2990) | WordsToInt32 | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3122–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3122-L3122) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:243–243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L243-L243) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:246–246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L246-L246) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:247–247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L247-L247) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:248–248](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L248-L248) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L304-L304) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:522–522](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L522-L522) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:559–559](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L559-L559) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2519–2519](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2519-L2519) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2988–2988](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2988-L2988) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2990–2990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2990-L2990) | WordsToInt32 | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3122–3122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3122-L3122) | WordsToInt32 | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -9073,14 +9073,14 @@ flowchart TD
 
 ### MethodDeclaration `Int32ToWords` · L2100–2110
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2100–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2100-L2110)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2100–2110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2100-L2110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | ushort[] Drilling.Common.Interface.CMelsec.Int32ToWords(int, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | ushort[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9093,11 +9093,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:533–533](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L533-L533) | Int32ToWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L578-L578) | Int32ToWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1565-L1565) | Int32ToWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1570-L1570) | Int32ToWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2484–2484](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2484-L2484) | Int32ToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:533–533](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L533-L533) | Int32ToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L578-L578) | Int32ToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1565–1565](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1565-L1565) | Int32ToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1570–1570](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1570-L1570) | Int32ToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2484–2484](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2484-L2484) | Int32ToWords | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -9123,14 +9123,14 @@ flowchart TD
 
 ### MethodDeclaration `WordsToFloat` · L2112–2118
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2112–2118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2112-L2118)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2112–2118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2112-L2118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | float Drilling.Common.Interface.CMelsec.WordsToFloat(System.Collections.Generic.IReadOnlyList<ushort>) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | float |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9142,11 +9142,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L242-L242) | WordsToFloat | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L244-L244) | WordsToFloat | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L304-L304) | WordsToFloat | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L555-L555) | WordsToFloat | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2992–2992](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2992-L2992) | WordsToFloat | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:242–242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L242-L242) | WordsToFloat | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:244–244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L244-L244) | WordsToFloat | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:304–304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L304-L304) | WordsToFloat | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:555–555](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L555-L555) | WordsToFloat | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2992–2992](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2992-L2992) | WordsToFloat | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9177,14 +9177,14 @@ flowchart TD
 
 ### MethodDeclaration `FloatToWords` · L2120–2131
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2120–2131](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2120-L2131)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2120–2131](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2120-L2131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | ushort[] Drilling.Common.Interface.CMelsec.FloatToWords(float, int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | ushort[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9197,8 +9197,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L578-L578) | FloatToWords | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1574-L1574) | FloatToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:578–578](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L578-L578) | FloatToWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1574-L1574) | FloatToWords | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9241,14 +9241,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadMelsecNetOption` · L2133–2150
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2133–2150](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2133-L2150)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2133–2150](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2133-L2150)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION Drilling.Common.Interface.CMelsec.ReadMelsecNetOption(Drilling.Common.Interface.ST_INTERFACE_DATA) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.ST_MELSEC_NET_OPTION |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9260,11 +9260,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:731–731](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L731-L731) | ReadMelsecNetOption | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L813-L813) | ReadMelsecNetOption | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1677–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1677-L1677) | ReadMelsecNetOption | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1786–1786](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1786-L1786) | ReadMelsecNetOption | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2397–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2397-L2397) | ReadMelsecNetOption | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:731–731](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L731-L731) | ReadMelsecNetOption | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:813–813](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L813-L813) | ReadMelsecNetOption | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1677–1677](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1677-L1677) | ReadMelsecNetOption | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1786–1786](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1786-L1786) | ReadMelsecNetOption | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2397–2397](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2397-L2397) | ReadMelsecNetOption | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9314,14 +9314,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadMelsecNetShortArgument` · L2152–2161
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2152–2161](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2152-L2161)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2152–2161](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2152-L2161)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | short Drilling.Common.Interface.CMelsec.ReadMelsecNetShortArgument(Drilling.Common.Interface.ST_INTERFACE_DATA, int, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | short |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9335,7 +9335,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2145-L2145) | ReadMelsecNetShortArgument | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2145–2145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2145-L2145) | ReadMelsecNetShortArgument | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9371,14 +9371,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadMelsecNetIntArgument` · L2163–2171
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2163–2171](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2163-L2171)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2163–2171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2163-L2171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.ReadMelsecNetIntArgument(Drilling.Common.Interface.ST_INTERFACE_DATA, int, string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9392,9 +9392,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2146–2146](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2146-L2146) | ReadMelsecNetIntArgument | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2147–2147](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2147-L2147) | ReadMelsecNetIntArgument | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2154–2154](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2154-L2154) | ReadMelsecNetIntArgument | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2146–2146](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2146-L2146) | ReadMelsecNetIntArgument | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2147–2147](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2147-L2147) | ReadMelsecNetIntArgument | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2154–2154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2154-L2154) | ReadMelsecNetIntArgument | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9426,14 +9426,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteHandshakeLog` · L2173–2180
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2173–2180](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2173-L2180)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2173–2180](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2173-L2180)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteHandshakeLog(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9447,11 +9447,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L970-L970) | WriteHandshakeLog | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1200–1200](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1200-L1200) | WriteHandshakeLog | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1256-L1256) | WriteHandshakeLog | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1257-L1257) | WriteHandshakeLog | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1336–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1336-L1336) | WriteHandshakeLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:970–970](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L970-L970) | WriteHandshakeLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1200–1200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1200-L1200) | WriteHandshakeLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1256–1256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1256-L1256) | WriteHandshakeLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1257–1257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1257-L1257) | WriteHandshakeLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1336–1336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1336-L1336) | WriteHandshakeLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9487,14 +9487,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteHandshakeError` · L2182–2189
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2182–2189](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2182-L2189)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2182–2189](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2182-L2189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteHandshakeError(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand, string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9508,12 +9508,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:919–919](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L919-L919) | WriteHandshakeError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L942-L942) | WriteHandshakeError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:960–960](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L960-L960) | WriteHandshakeError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1307–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1307-L1307) | WriteHandshakeError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1362-L1362) | WriteHandshakeError | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1374-L1374) | WriteHandshakeError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:919–919](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L919-L919) | WriteHandshakeError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:942–942](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L942-L942) | WriteHandshakeError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:960–960](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L960-L960) | WriteHandshakeError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1307–1307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1307-L1307) | WriteHandshakeError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1362–1362](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1362-L1362) | WriteHandshakeError | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1374–1374](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1374-L1374) | WriteHandshakeError | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9549,14 +9549,14 @@ flowchart TD
 
 ### MethodDeclaration `GetHandshakeInterfaceData` · L2191–2199
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2191–2199](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2191-L2199)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2191–2199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2191-L2199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_INTERFACE_DATA? Drilling.Common.Interface.CMelsec.GetHandshakeInterfaceData(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_INTERFACE_DATA? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9568,8 +9568,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2175–2175](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2175-L2175) | GetHandshakeInterfaceData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2184–2184](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2184-L2184) | GetHandshakeInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2175–2175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2175-L2175) | GetHandshakeInterfaceData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2184–2184](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2184-L2184) | GetHandshakeInterfaceData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9599,14 +9599,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatWriteCommand` · L2201–2204
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2201–2204](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2201-L2204)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2201–2204](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2201-L2204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.FormatWriteCommand(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9618,8 +9618,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2179–2179](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2179-L2179) | FormatWriteCommand | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2188–2188](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2188-L2188) | FormatWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2179–2179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2179-L2179) | FormatWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2188–2188](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2188-L2188) | FormatWriteCommand | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9640,14 +9640,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatWriteStatus` · L2206–2209
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2206–2209](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2206-L2209)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2206–2209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2206-L2209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.FormatWriteStatus(Drilling.Common.Interface.CMelsec.CMelsecWriteCommand) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9659,8 +9659,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2179–2179](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2179-L2179) | FormatWriteStatus | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2188–2188](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2188-L2188) | FormatWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2179–2179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2179-L2179) | FormatWriteStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2188–2188](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2188-L2188) | FormatWriteStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9687,14 +9687,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatCommandValue` · L2211–2239
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2211–2239](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2211-L2239)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2211–2239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2211-L2239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.FormatCommandValue(object?) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9706,11 +9706,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L994-L994) | FormatCommandValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L994-L994) | FormatCommandValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1241–1241](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1241-L1241) | FormatCommandValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2203–2203](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2203-L2203) | FormatCommandValue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2331–2331](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2331-L2331) | FormatCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L994-L994) | FormatCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:994–994](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L994-L994) | FormatCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1241–1241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1241-L1241) | FormatCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2203–2203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2203-L2203) | FormatCommandValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2331–2331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2331-L2331) | FormatCommandValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9763,14 +9763,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteErrorLog` · L2241–2244
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2241–2244](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2241-L2244)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2241–2244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2241-L2244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteErrorLog(Drilling.Common.Interface.ST_MELSEC_MAP_DATA, Drilling.Common.Interface.ST_INTERFACE_DATA, string, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9785,7 +9785,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1893–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1893-L1893) | WriteErrorLog | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1893–1893](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1893-L1893) | WriteErrorLog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9805,14 +9805,14 @@ flowchart TD
 
 ### MethodDeclaration `FormatMap` · L2246–2249
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2246–2249](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2246-L2249)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2246–2249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2246-L2249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.FormatMap(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9824,22 +9824,22 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L249-L249) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L255-L255) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L264-L264) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L269-L269) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1071–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1071-L1071) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1656-L1656) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1682–1682](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1682-L1682) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1745–1745](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1745-L1745) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1768–1768](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1768-L1768) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1791-L1791) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1832–1832](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1832-L1832) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1947–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1947-L1947) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1965–1965](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1965-L1965) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1978–1978](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1978-L1978) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2087–2087](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2087-L2087) | FormatMap | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2243–2243](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2243-L2243) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L249-L249) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:255–255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L255-L255) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:264–264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L264-L264) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:269–269](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L269-L269) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1071–1071](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1071-L1071) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1656–1656](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1656-L1656) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1682–1682](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1682-L1682) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1745–1745](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1745-L1745) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1768–1768](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1768-L1768) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1791–1791](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1791-L1791) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1832–1832](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1832-L1832) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1947–1947](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1947-L1947) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1965–1965](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1965-L1965) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1978–1978](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1978-L1978) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2087–2087](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2087-L2087) | FormatMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2243–2243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2243-L2243) | FormatMap | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -9851,14 +9851,14 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeId` · L2251–2254
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2251–2254](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2251-L2254)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2251–2254](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2251-L2254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.NormalizeId(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -9870,29 +9870,29 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L49-L49) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L63-L63) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L282-L282) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L311-L311) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L460-L460) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L909-L909) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L909-L909) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1599–1599](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1599-L1599) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2354–2354](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2354-L2354) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2407–2407](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2407-L2407) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2561–2561](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2561-L2561) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2571–2571](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2571-L2571) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2581–2581](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2581-L2581) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2663–2663](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2663-L2663) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2744–2744](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2744-L2744) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2810–2810](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2810-L2810) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2937-L2937) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3093–3093](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3093-L3093) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3123–3123](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3123-L3123) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3139–3139](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3139-L3139) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3159–3159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3159-L3159) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3179–3179](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3179-L3179) | NormalizeId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3197–3197](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3197-L3197) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L49-L49) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.InterfaceLog.cs#L63-L63) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L282-L282) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:311–311](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L311-L311) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:460–460](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L460-L460) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L909-L909) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L909-L909) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1599–1599](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1599-L1599) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2354–2354](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2354-L2354) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2407–2407](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2407-L2407) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2561–2561](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2561-L2561) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2571–2571](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2571-L2571) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2581–2581](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2581-L2581) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2663–2663](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2663-L2663) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2744–2744](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2744-L2744) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2810–2810](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2810-L2810) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2937–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2937-L2937) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3093–3093](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3093-L3093) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3123–3123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3123-L3123) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3139–3139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3139-L3139) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3159–3159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3159-L3159) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3179–3179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3179-L3179) | NormalizeId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3197–3197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3197-L3197) | NormalizeId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -9913,14 +9913,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Open` · L2258–2258
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2258–2258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2258-L2258)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2258–2258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2258-L2258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.Open |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9928,14 +9928,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Close` · L2259–2259
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2259–2259](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2259-L2259)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2259–2259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2259-L2259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.Close |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9943,14 +9943,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadBit` · L2260–2260
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2260–2260](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2260-L2260)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2260–2260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2260-L2260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.ReadBit |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9958,14 +9958,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WriteBit` · L2261–2261
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2261–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2261-L2261)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2261–2261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2261-L2261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.WriteBit |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9973,14 +9973,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadWord` · L2262–2262
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2262–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2262-L2262)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2262–2262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2262-L2262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.ReadWord |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -9988,14 +9988,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WriteWord` · L2263–2263
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2263–2263](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2263-L2263)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2263–2263](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2263-L2263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.WriteWord |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10003,14 +10003,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadDouble` · L2264–2264
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2264–2264](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2264-L2264)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2264–2264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2264-L2264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.ReadDouble |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10018,14 +10018,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WriteDouble` · L2265–2265
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2265–2265](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2265-L2265)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2265–2265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2265-L2265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.WriteDouble |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10033,14 +10033,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WriteDoubleArray` · L2266–2266
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2266–2266](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2266-L2266)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2266–2266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2266-L2266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.WriteDoubleArray |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10048,14 +10048,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadDoubleArray` · L2267–2267
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2267–2267](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2267-L2267)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2267–2267](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2267-L2267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.ReadDoubleArray |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10063,14 +10063,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadString` · L2268–2268
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2268–2268](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2268-L2268)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2268–2268](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2268-L2268)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.ReadString |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10078,14 +10078,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WriteString` · L2269–2269
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2269–2269](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2269-L2269)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2269–2269](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2269-L2269)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND.WriteString |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97365:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10093,14 +10093,14 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2274–2281
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2274–2281](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2274-L2281)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2274–2281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2274-L2281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.CMelsecThreadRequest(Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND, string, object?, System.Threading.CancellationToken, bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 입력 계약:
 
@@ -10116,23 +10116,23 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L333-L333) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L340-L340) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L347-L347) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L353-L353) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L359-L359) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L366-L366) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L373-L373) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L379-L379) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L386-L386) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L393-L393) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L399-L399) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L406-L406) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L413-L413) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:778–778](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L778-L778) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2385–2385](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2385-L2385) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2459–2459](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2459-L2459) | new CMelsecThreadRequest | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2465–2465](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2465-L2465) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:333–333](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L333-L333) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:340–340](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L340-L340) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:347–347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L347-L347) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:353–353](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L353-L353) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:359–359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L359-L359) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L366-L366) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:373–373](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L373-L373) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:379–379](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L379-L379) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L386-L386) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:393–393](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L393-L393) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:399–399](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L399-L399) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:406–406](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L406-L406) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:413–413](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L413-L413) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:778–778](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L778-L778) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2385–2385](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2385-L2385) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2459–2459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2459-L2459) | new CMelsecThreadRequest | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2465–2465](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2465-L2465) | new CMelsecThreadRequest | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -10148,14 +10148,14 @@ flowchart TD
 
 ### PropertyDeclaration `Command` · L2283–2283
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2283–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2283-L2283)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2283–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2283-L2283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Command |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10163,14 +10163,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Command` · L2283–2283
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2283–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2283-L2283)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2283–2283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2283-L2283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Command.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.EN_MELSEC_THREAD_COMMAND |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10178,14 +10178,14 @@ flowchart TD
 
 ### PropertyDeclaration `QueuedTimestamp` · L2284–2284
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2284-L2284)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2284-L2284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.QueuedTimestamp |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10193,14 +10193,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_QueuedTimestamp` · L2284–2284
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2284-L2284)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2284-L2284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.QueuedTimestamp.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10208,14 +10208,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_QueuedTimestamp` · L2284–2284
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2284-L2284)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2284–2284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2284-L2284)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.QueuedTimestamp.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 입력 계약:
 
@@ -10229,14 +10229,14 @@ flowchart TD
 
 ### PropertyDeclaration `Id` · L2285–2285
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2285–2285](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2285-L2285)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2285–2285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2285-L2285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Id |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10244,14 +10244,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Id` · L2285–2285
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2285–2285](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2285-L2285)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2285–2285](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2285-L2285)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Id.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10259,14 +10259,14 @@ flowchart TD
 
 ### PropertyDeclaration `Value` · L2286–2286
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2286–2286](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2286-L2286)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2286–2286](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2286-L2286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object? Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Value |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | object? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10274,14 +10274,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Value` · L2286–2286
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2286–2286](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2286-L2286)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2286–2286](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2286-L2286)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object? Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Value.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | object? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10289,14 +10289,14 @@ flowchart TD
 
 ### PropertyDeclaration `CancellationToken` · L2287–2287
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2287-L2287)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2287-L2287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.CancellationToken Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.CancellationToken |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Threading.CancellationToken |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10304,14 +10304,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CancellationToken` · L2287–2287
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2287-L2287)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2287–2287](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2287-L2287)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.CancellationToken Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.CancellationToken.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Threading.CancellationToken |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10319,14 +10319,14 @@ flowchart TD
 
 ### PropertyDeclaration `SuppressLog` · L2288–2288
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2288–2288](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2288-L2288)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2288–2288](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2288-L2288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.SuppressLog |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10334,14 +10334,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SuppressLog` · L2288–2288
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2288–2288](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2288-L2288)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2288–2288](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2288-L2288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.SuppressLog.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10349,14 +10349,14 @@ flowchart TD
 
 ### PropertyDeclaration `Completed` · L2289–2289
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2289–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2289-L2289)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2289–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2289-L2289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.ManualResetEvent Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Completed |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Threading.ManualResetEvent |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10376,14 +10376,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Completed` · L2289–2289
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2289–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2289-L2289)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2289–2289](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2289-L2289)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.ManualResetEvent Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Completed.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Threading.ManualResetEvent |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10391,14 +10391,14 @@ flowchart TD
 
 ### PropertyDeclaration `Result` · L2290–2290
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2290-L2290)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2290-L2290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object? Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Result |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | object? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10406,14 +10406,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Result` · L2290–2290
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2290-L2290)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2290-L2290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object? Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Result.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | object? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10421,14 +10421,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Result` · L2290–2290
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2290-L2290)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2290–2290](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2290-L2290)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Result.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 입력 계약:
 
@@ -10442,14 +10442,14 @@ flowchart TD
 
 ### PropertyDeclaration `Error` · L2291–2291
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2291-L2291)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2291-L2291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Exception? Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Error |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Exception? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10457,14 +10457,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Error` · L2291–2291
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2291-L2291)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2291-L2291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Exception? Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Error.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Exception? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10472,14 +10472,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Error` · L2291–2291
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2291-L2291)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2291–2291](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2291-L2291)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecThreadRequest.Error.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecThreadRequest |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:97729:ClassDeclaration |
 
 입력 계약:
 
@@ -10493,14 +10493,14 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2296–2303
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2296–2303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2296-L2303)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2296–2303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2296-L2303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.CMelsecWriteCommand(int, string, string, Drilling.Common.Interface.EN_MELSEC_DATA_TYPE, object) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10516,7 +10516,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L909-L909) | new CMelsecWriteCommand | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:909–909](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L909-L909) | new CMelsecWriteCommand | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -10532,14 +10532,14 @@ flowchart TD
 
 ### PropertyDeclaration `RequestNo` · L2305–2305
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2305–2305](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2305-L2305)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2305–2305](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2305-L2305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RequestNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10547,14 +10547,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RequestNo` · L2305–2305
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2305–2305](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2305-L2305)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2305–2305](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2305-L2305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RequestNo.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10562,14 +10562,14 @@ flowchart TD
 
 ### PropertyDeclaration `WriteId` · L2306–2306
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2306–2306](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2306-L2306)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2306–2306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2306-L2306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10577,14 +10577,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_WriteId` · L2306–2306
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2306–2306](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2306-L2306)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2306–2306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2306-L2306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteId.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10592,14 +10592,14 @@ flowchart TD
 
 ### PropertyDeclaration `ReadbackId` · L2307–2307
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2307–2307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2307-L2307)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2307–2307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2307-L2307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ReadbackId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10607,14 +10607,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReadbackId` · L2307–2307
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2307–2307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2307-L2307)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2307–2307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2307-L2307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ReadbackId.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10622,14 +10622,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ReadbackId` · L2307–2307
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2307–2307](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2307-L2307)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2307–2307](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2307-L2307)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ReadbackId.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10643,14 +10643,14 @@ flowchart TD
 
 ### PropertyDeclaration `RequestedDataType` · L2308–2308
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2308–2308](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2308-L2308)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2308–2308](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2308-L2308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RequestedDataType |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10658,14 +10658,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RequestedDataType` · L2308–2308
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2308–2308](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2308-L2308)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2308–2308](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2308-L2308)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RequestedDataType.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10673,14 +10673,14 @@ flowchart TD
 
 ### PropertyDeclaration `ExpectedValue` · L2309–2309
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2309–2309](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2309-L2309)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2309–2309](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2309-L2309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ExpectedValue |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10688,14 +10688,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ExpectedValue` · L2309–2309
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2309–2309](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2309-L2309)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2309–2309](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2309-L2309)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ExpectedValue.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10703,14 +10703,14 @@ flowchart TD
 
 ### PropertyDeclaration `ActualValue` · L2310–2310
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2310–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2310-L2310)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2310–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2310-L2310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ActualValue |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10718,14 +10718,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ActualValue` · L2310–2310
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2310–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2310-L2310)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2310–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2310-L2310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ActualValue.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10733,14 +10733,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ActualValue` · L2310–2310
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2310–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2310-L2310)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2310–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2310-L2310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ActualValue.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10754,14 +10754,14 @@ flowchart TD
 
 ### PropertyDeclaration `Result` · L2311–2311
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2311–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2311-L2311)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2311–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2311-L2311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.Result |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10769,14 +10769,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Result` · L2311–2311
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2311–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2311-L2311)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2311–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2311-L2311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.Result.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10784,14 +10784,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Result` · L2311–2311
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2311–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2311-L2311)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2311–2311](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2311-L2311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.Result.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10805,14 +10805,14 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentRetryCount` · L2312–2312
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2312–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2312-L2312)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2312–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2312-L2312)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.CurrentRetryCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10820,14 +10820,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentRetryCount` · L2312–2312
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2312–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2312-L2312)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2312–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2312-L2312)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.CurrentRetryCount.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10835,14 +10835,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_CurrentRetryCount` · L2312–2312
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2312–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2312-L2312)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2312–2312](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2312-L2312)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.CurrentRetryCount.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10856,14 +10856,14 @@ flowchart TD
 
 ### PropertyDeclaration `RetryCount` · L2313–2313
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2313–2313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2313-L2313)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2313–2313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2313-L2313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RetryCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10871,14 +10871,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RetryCount` · L2313–2313
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2313–2313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2313-L2313)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2313–2313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2313-L2313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RetryCount.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10886,14 +10886,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_RetryCount` · L2313–2313
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2313–2313](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2313-L2313)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2313–2313](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2313-L2313)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.RetryCount.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10907,14 +10907,14 @@ flowchart TD
 
 ### PropertyDeclaration `TimeoutMs` · L2314–2314
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2314–2314](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2314-L2314)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2314–2314](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2314-L2314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.TimeoutMs |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10922,14 +10922,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TimeoutMs` · L2314–2314
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2314–2314](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2314-L2314)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2314–2314](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2314-L2314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.TimeoutMs.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10937,14 +10937,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_TimeoutMs` · L2314–2314
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2314–2314](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2314-L2314)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2314–2314](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2314-L2314)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.TimeoutMs.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -10958,14 +10958,14 @@ flowchart TD
 
 ### PropertyDeclaration `WriteBeforeReadCycle` · L2315–2315
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2315–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2315-L2315)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2315–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2315-L2315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteBeforeReadCycle |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10973,14 +10973,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_WriteBeforeReadCycle` · L2315–2315
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2315–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2315-L2315)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2315–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2315-L2315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteBeforeReadCycle.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -10988,14 +10988,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_WriteBeforeReadCycle` · L2315–2315
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2315–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2315-L2315)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2315–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2315-L2315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteBeforeReadCycle.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11009,14 +11009,14 @@ flowchart TD
 
 ### PropertyDeclaration `MinimumReadCycle` · L2316–2316
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2316–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2316-L2316)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2316–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2316-L2316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.MinimumReadCycle |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11024,14 +11024,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MinimumReadCycle` · L2316–2316
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2316–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2316-L2316)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2316–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2316-L2316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.MinimumReadCycle.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11039,14 +11039,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_MinimumReadCycle` · L2316–2316
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2316–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2316-L2316)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2316–2316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2316-L2316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.MinimumReadCycle.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11060,14 +11060,14 @@ flowchart TD
 
 ### PropertyDeclaration `ConfirmReadCycle` · L2317–2317
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2317–2317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2317-L2317)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2317–2317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2317-L2317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ConfirmReadCycle |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11075,14 +11075,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ConfirmReadCycle` · L2317–2317
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2317–2317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2317-L2317)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2317–2317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2317-L2317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ConfirmReadCycle.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11090,14 +11090,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ConfirmReadCycle` · L2317–2317
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2317–2317](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2317-L2317)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2317–2317](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2317-L2317)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ConfirmReadCycle.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11111,14 +11111,14 @@ flowchart TD
 
 ### PropertyDeclaration `ErrorMessage` · L2318–2318
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2318–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2318-L2318)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2318–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2318-L2318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ErrorMessage |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11126,14 +11126,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ErrorMessage` · L2318–2318
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2318–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2318-L2318)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2318–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2318-L2318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ErrorMessage.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11141,14 +11141,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ErrorMessage` · L2318–2318
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2318–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2318-L2318)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2318–2318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2318-L2318)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ErrorMessage.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11162,14 +11162,14 @@ flowchart TD
 
 ### PropertyDeclaration `AttemptStartedAt` · L2319–2319
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2319-L2319)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2319-L2319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.AttemptStartedAt |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11177,14 +11177,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AttemptStartedAt` · L2319–2319
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2319-L2319)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2319-L2319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.AttemptStartedAt.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11192,14 +11192,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AttemptStartedAt` · L2319–2319
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2319-L2319)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2319–2319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2319-L2319)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.AttemptStartedAt.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11213,14 +11213,14 @@ flowchart TD
 
 ### PropertyDeclaration `NextReadAt` · L2320–2320
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2320–2320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2320-L2320)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2320–2320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2320-L2320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.NextReadAt |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11228,14 +11228,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NextReadAt` · L2320–2320
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2320–2320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2320-L2320)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2320–2320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2320-L2320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.NextReadAt.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11243,14 +11243,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_NextReadAt` · L2320–2320
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2320–2320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2320-L2320)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2320–2320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2320-L2320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.NextReadAt.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11264,14 +11264,14 @@ flowchart TD
 
 ### PropertyDeclaration `WriteData` · L2321–2321
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2321–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2321-L2321)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2321–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2321-L2321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteData |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11279,14 +11279,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_WriteData` · L2321–2321
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2321–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2321-L2321)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2321–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2321-L2321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteData.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11294,14 +11294,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_WriteData` · L2321–2321
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2321–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2321-L2321)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2321–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2321-L2321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.WriteData.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11315,14 +11315,14 @@ flowchart TD
 
 ### PropertyDeclaration `ReadbackData` · L2322–2322
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2322–2322](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2322-L2322)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2322–2322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2322-L2322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ReadbackData |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11330,14 +11330,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReadbackData` · L2322–2322
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2322–2322](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2322-L2322)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2322–2322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2322-L2322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ReadbackData.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11345,14 +11345,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_ReadbackData` · L2322–2322
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2322–2322](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2322-L2322)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2322–2322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2322-L2322)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.ReadbackData.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 입력 계약:
 
@@ -11366,14 +11366,14 @@ flowchart TD
 
 ### FieldDeclaration `CancelRequested` · L2324–2324
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2324–2324](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2324-L2324)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2324–2324](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2324-L2324)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.CancelRequested |
 | 접근/수식자 | Public / public, volatile |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -11381,20 +11381,20 @@ flowchart TD
 
 ### MethodDeclaration `CreateStatus` · L2325–2342
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2325–2342](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2325-L2342)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2325–2342](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2325-L2342)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_WRITE_STATUS Drilling.Common.Interface.CMelsec.CMelsecWriteCommand.CreateStatus() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_WRITE_STATUS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.CMelsecWriteCommand |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:98691:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L452-L452) | command.CreateStatus | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:452–452](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L452-L452) | command.CreateStatus | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11415,14 +11415,14 @@ flowchart TD
 
 ### MethodDeclaration `CloseDevice` · L2351–2388
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2351–2388](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2351-L2388)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2351–2388](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2351-L2388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CloseDevice(int, System.Threading.CancellationToken) |
 | 접근/수식자 | Internal / internal |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11435,7 +11435,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CInterfaceManager.cs:2088–2088](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CInterfaceManager.cs#L2088-L2088) | _melsec.CloseDevice | False |
+| [Drilling.Common/Interface/CInterfaceManager.cs:2088–2088](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CInterfaceManager.cs#L2088-L2088) | _melsec.CloseDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11538,14 +11538,14 @@ flowchart TD
 
 ### MethodDeclaration `CloseDeviceCore` · L2390–2410
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2390–2410](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2390-L2410)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2390–2410](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2390-L2410)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CloseDeviceCore(int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11557,8 +11557,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:671–671](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L671-L671) | CloseDeviceCore | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2387–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2387-L2387) | CloseDeviceCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:671–671](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L671-L671) | CloseDeviceCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2387–2387](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2387-L2387) | CloseDeviceCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11622,14 +11622,14 @@ flowchart TD
 
 ### MethodDeclaration `IsIofPositionId` · L2414–2415
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2414–2415](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2414-L2415)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2414–2415](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2414-L2415)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsIofPositionId(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11641,7 +11641,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2417–2417](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2417-L2417) | IsIofPositionId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2417–2417](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2417-L2417) | IsIofPositionId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11661,14 +11661,14 @@ flowchart TD
 
 ### MethodDeclaration `IsOnDemandValueId` · L2417–2423
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2417–2423](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2417-L2423)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2417–2423](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2417-L2423)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsOnDemandValueId(string) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11680,10 +11680,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1608–1608](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1608-L1608) | IsOnDemandValueId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2582–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2582-L2582) | IsOnDemandValueId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2642–2642](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2642-L2642) | IsOnDemandValueId | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2667–2667](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2667-L2667) | IsOnDemandValueId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1608–1608](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1608-L1608) | IsOnDemandValueId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2582–2582](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2582-L2582) | IsOnDemandValueId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2642–2642](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2642-L2642) | IsOnDemandValueId | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2667–2667](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2667-L2667) | IsOnDemandValueId | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11713,14 +11713,14 @@ flowchart TD
 
 ### MethodDeclaration `GetDoubleArrayCapacity` · L2426–2426
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2426–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2426-L2426)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2426–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2426-L2426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.GetDoubleArrayCapacity(string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 원본 XML 주석:
 
@@ -11738,8 +11738,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L159-L159) | interfaces.Melsec.GetDoubleArrayCapacity | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:779–779](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L779-L779) | _interfaces.Melsec.GetDoubleArrayCapacity | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L159-L159) | interfaces.Melsec.GetDoubleArrayCapacity | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:791–791](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L791-L791) | _interfaces.Melsec.GetDoubleArrayCapacity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11759,14 +11759,14 @@ flowchart TD
 
 ### MethodDeclaration `ResolveDoubleArrayData` · L2428–2454
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2428–2454](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2428-L2454)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2428–2454](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2428-L2454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA Drilling.Common.Interface.CMelsec.ResolveDoubleArrayData(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_MAP_DATA |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11778,9 +11778,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2426–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2426-L2426) | ResolveDoubleArrayData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2472–2472](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2472-L2472) | ResolveDoubleArrayData | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2504–2504](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2504-L2504) | ResolveDoubleArrayData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2426–2426](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2426-L2426) | ResolveDoubleArrayData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2472–2472](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2472-L2472) | ResolveDoubleArrayData | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2504–2504](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2504-L2504) | ResolveDoubleArrayData | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11847,14 +11847,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteDoubleArray` · L2457–2461
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2457–2461](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2457-L2461)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2457–2461](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2457-L2461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteDoubleArray(string, System.Collections.Generic.IReadOnlyList<double>, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 원본 XML 주석:
 
@@ -11874,7 +11874,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:781–781](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L781-L781) | _interfaces.Melsec.WriteDoubleArray | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:793–793](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L793-L793) | _interfaces.Melsec.WriteDoubleArray | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11898,14 +11898,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleArray` · L2463–2468
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2463–2468](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2463-L2468)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2463–2468](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2463-L2468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<double> Drilling.Common.Interface.CMelsec.ReadDoubleArray(string, int, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<double> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11919,7 +11919,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:782–782](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L782-L782) | _interfaces.Melsec.ReadDoubleArray | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:794–794](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L794-L794) | _interfaces.Melsec.ReadDoubleArray | False |
 
 호출하는 대상과 해석 범위:
 
@@ -11942,14 +11942,14 @@ flowchart TD
 
 ### MethodDeclaration `WriteDoubleArrayCore` · L2470–2500
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2470–2500](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2470-L2500)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2470–2500](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2470-L2500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.WriteDoubleArrayCore(string, double[], System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -11963,7 +11963,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:694–694](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L694-L694) | WriteDoubleArrayCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:694–694](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L694-L694) | WriteDoubleArrayCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12052,14 +12052,14 @@ flowchart TD
 
 ### MethodDeclaration `ReadDoubleArrayCore` · L2502–2524
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2502–2524](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2502-L2524)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2502–2524](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2502-L2524)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double[] Drilling.Common.Interface.CMelsec.ReadDoubleArrayCore(string, int, System.Threading.CancellationToken) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | double[] |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12073,7 +12073,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L697-L697) | ReadDoubleArrayCore | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:697–697](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L697-L697) | ReadDoubleArrayCore | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12164,14 +12164,14 @@ flowchart TD
 
 ### MethodDeclaration `ValidateArrayAddress` · L2526–2530
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2526–2530](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2526-L2530)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2526–2530](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2526-L2530)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.ValidateArrayAddress(Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12183,9 +12183,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2440–2440](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2440-L2440) | ValidateArrayAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2490–2490](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2490-L2490) | ValidateArrayAddress | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2509–2509](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2509-L2509) | ValidateArrayAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2440–2440](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2440-L2440) | ValidateArrayAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2490–2490](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2490-L2490) | ValidateArrayAddress | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2509–2509](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2509-L2509) | ValidateArrayAddress | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12214,21 +12214,21 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedSnapshot` · L2536–2536
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2536–2536](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2536-L2536)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2536–2536](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2536-L2536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.GetCachedSnapshot() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStationProcess.cs:4447–4447](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4447-L4447) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3633–3633](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3633-L3633) | manager.Interface().Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4447–4447](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4447-L4447) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3730–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3730-L3730) | manager.Interface().Melsec.GetCachedSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12246,14 +12246,14 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedSnapshot` · L2539–2547
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2539–2547](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2539-L2547)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2539–2547](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2539-L2547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.GetCachedSnapshot(out System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12265,14 +12265,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2536–2536](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2536-L2536) | GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:4854–4854](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4854-L4854) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:4882–4882](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4882-L4882) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMain.cs#L140-L140) | interfaceManager.Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:3320–3320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L3320-L3320) | _manager.Interface().Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:6999–6999](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L6999-L6999) | _melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L291-L291) | interfaceManager.Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L158-L158) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2536–2536](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2536-L2536) | GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4854–4854](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4854-L4854) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4882–4882](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4882-L4882) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:140–140](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMain.cs#L140-L140) | interfaceManager.Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:3320–3320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L3320-L3320) | _manager.Interface().Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:6999–6999](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L6999-L6999) | _melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs:291–291](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs#L291-L291) | interfaceManager.Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L158-L158) | interfaces.Melsec.GetCachedSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12306,14 +12306,14 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedSnapshot` · L2551–2567
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2551–2567](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2551-L2567)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2551–2567](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2551-L2567)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.GetCachedSnapshot(System.Collections.Generic.IEnumerable<string>, out System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12326,23 +12326,23 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CPowerMeasureRun.cs#L177-L177) | Interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CPowerMeasureRun.cs#L194-L194) | Interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L94-L94) | melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L386-L386) | _interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:885–885](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L885-L885) | _interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:3965–3965](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L3965-L3965) | melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:4471–4471](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4471-L4471) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:4496–4496](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4496-L4496) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:4644–4644](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4644-L4644) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:4959–4959](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4959-L4959) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:6100–6100](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6100-L6100) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:6211–6211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6211-L6211) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:6302–6302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6302-L6302) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.Common/Station/CStationProcess.cs:6336–6336](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6336-L6336) | interfaces.Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:4119–4119](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMain.cs#L4119-L4119) | interfaceManager.Melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Menu/Menus/CMenuManual.cs:7831–7831](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuManual.cs#L7831-L7831) | melsec.GetCachedSnapshot | False |
-| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L64-L64) | _interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CPowerMeasureRun.cs#L177-L177) | Interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CPowerMeasureRun.cs#L194-L194) | Interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L94-L94) | melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:386–386](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L386-L386) | _interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:897–897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L897-L897) | _interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:3965–3965](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L3965-L3965) | melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4471–4471](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4471-L4471) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4496–4496](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4496-L4496) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4644–4644](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4644-L4644) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:4959–4959](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4959-L4959) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:6100–6100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6100-L6100) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:6211–6211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6211-L6211) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:6302–6302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6302-L6302) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.Common/Station/CStationProcess.cs:6336–6336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6336-L6336) | interfaces.Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:4119–4119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMain.cs#L4119-L4119) | interfaceManager.Melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Menu/Menus/CMenuManual.cs:7831–7831](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuManual.cs#L7831-L7831) | melsec.GetCachedSnapshot | False |
+| [Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CProtectWindowRequestDialog.xaml.cs#L64-L64) | _interfaces.Melsec.GetCachedSnapshot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12393,14 +12393,14 @@ flowchart TD
 
 ### MethodDeclaration `GetCachedValue` · L2569–2574
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2569–2574](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2569-L2574)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2569–2574](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2569-L2574)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE? Drilling.Common.Interface.CMelsec.GetCachedValue(string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12412,13 +12412,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CSettingManager.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Managers/CSettingManager.cs#L146-L146) | .Melsec.GetCachedValue | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L284-L284) | _interfaces.Melsec.GetCachedValue | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L298-L298) | _interfaces.Melsec.GetCachedValue | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L309-L309) | _interfaces.Melsec.GetCachedValue | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:915–915](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L915-L915) | _interfaces.Melsec.GetCachedValue | False |
-| [Drilling.Common/Station/CStationProcess.cs:6082–6082](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6082-L6082) | interfaces.Melsec.GetCachedValue | False |
-| [Drilling.UI/Menu/Menus/CMenuMain.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuMain.cs#L51-L51) | .Melsec.GetCachedValue | False |
+| [Drilling.Common/Managers/CSettingManager.cs:146–146](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Managers/CSettingManager.cs#L146-L146) | .Melsec.GetCachedValue | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:284–284](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L284-L284) | _interfaces.Melsec.GetCachedValue | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L298-L298) | _interfaces.Melsec.GetCachedValue | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:309–309](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L309-L309) | _interfaces.Melsec.GetCachedValue | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:927–927](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L927-L927) | _interfaces.Melsec.GetCachedValue | False |
+| [Drilling.Common/Station/CStationProcess.cs:6082–6082](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6082-L6082) | interfaces.Melsec.GetCachedValue | False |
+| [Drilling.UI/Menu/Menus/CMenuMain.cs:51–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMain.cs#L51-L51) | .Melsec.GetCachedValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12454,14 +12454,14 @@ flowchart TD
 
 ### MethodDeclaration `RefreshCachedValueAsync` · L2578–2638
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2578–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2578-L2638)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2578–2638](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2578-L2638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> Drilling.Common.Interface.CMelsec.RefreshCachedValueAsync(string, System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, async |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12474,17 +12474,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/CPowerMeasureRun.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/CPowerMeasureRun.cs#L229-L229) | Interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L93-L93) | melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L316-L316) | _interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L349-L349) | _interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L376-L376) | _interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStageReviewSequences.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L488-L488) | _interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L3985-L3985) | _interfaceManager.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:4371–4371](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4371-L4371) | interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:4811–4811](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L4811-L4811) | interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:6059–6059](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6059-L6059) | interfaces.Melsec.RefreshCachedValueAsync | False |
-| [Drilling.Common/Station/CStationProcess.cs:6604–6604](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L6604-L6604) | interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Interface/CPowerMeasureRun.cs:229–229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/CPowerMeasureRun.cs#L229-L229) | Interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs:93–93](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CStageGlassDataMap.cs#L93-L93) | melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L316-L316) | _interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:349–349](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L349-L349) | _interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L376-L376) | _interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:488–488](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L488-L488) | _interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L3985-L3985) | _interfaceManager.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:4371–4371](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4371-L4371) | interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:4811–4811](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L4811-L4811) | interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:6059–6059](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6059-L6059) | interfaces.Melsec.RefreshCachedValueAsync | False |
+| [Drilling.Common/Station/CStationProcess.cs:6604–6604](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6604-L6604) | interfaces.Melsec.RefreshCachedValueAsync | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12619,14 +12619,14 @@ flowchart TD
 
 ### MethodDeclaration `WithCacheFreshness` · L2640–2653
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2640–2653](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2640-L2653)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2640–2653](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2640-L2653)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE Drilling.Common.Interface.CMelsec.WithCacheFreshness(string, Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE, System.DateTimeOffset) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12640,11 +12640,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2545–2545](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2545-L2545) | WithCacheFreshness | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2563–2563](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2563-L2563) | WithCacheFreshness | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2573–2573](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2573-L2573) | WithCacheFreshness | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2619–2619](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2619-L2619) | WithCacheFreshness | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2939–2939](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2939-L2939) | WithCacheFreshness | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2545–2545](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2545-L2545) | WithCacheFreshness | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2563–2563](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2563-L2563) | WithCacheFreshness | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2573–2573](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2573-L2573) | WithCacheFreshness | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2619–2619](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2619-L2619) | WithCacheFreshness | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2939–2939](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2939-L2939) | WithCacheFreshness | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12692,14 +12692,14 @@ flowchart TD
 
 ### MethodDeclaration `RebuildPollingMap` · L2655–2748
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2655–2748](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2655-L2748)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2655–2748](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2655-L2748)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RebuildPollingMap(System.Collections.Generic.Dictionary<string, Drilling.Common.Interface.ST_MELSEC_MAP_DATA>) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12711,7 +12711,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L295-L295) | RebuildPollingMap | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L295-L295) | RebuildPollingMap | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12907,20 +12907,20 @@ flowchart TD
 
 ### MethodDeclaration `RestartPollingSchedule` · L2750–2761
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2750–2761](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2750-L2761)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2750–2761](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2750-L2761)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RestartPollingSchedule() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L145-L145) | RestartPollingSchedule | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L145-L145) | RestartPollingSchedule | False |
 
 호출하는 대상과 해석 범위:
 
@@ -12954,14 +12954,14 @@ flowchart TD
 
 ### MethodDeclaration `RestartPollingDevice` · L2763–2774
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2763–2774](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2763-L2774)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2763–2774](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2763-L2774)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RestartPollingDevice(int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -12973,8 +12973,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:724–724](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L724-L724) | RestartPollingDevice | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:762–762](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L762-L762) | RestartPollingDevice | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:724–724](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L724-L724) | RestartPollingDevice | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:762–762](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L762-L762) | RestartPollingDevice | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13010,14 +13010,14 @@ flowchart TD
 
 ### MethodDeclaration `InvalidatePollingCache` · L2776–2783
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2776–2783](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2776-L2783)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2776–2783](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2776-L2783)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.InvalidatePollingCache(Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13030,7 +13030,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L163-L163) | InvalidatePollingCache | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:163–163](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L163-L163) | InvalidatePollingCache | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13061,14 +13061,14 @@ flowchart TD
 
 ### MethodDeclaration `InvalidateWrittenCache` · L2785–2800
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2785–2800](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2785-L2800)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2785–2800](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2785-L2800)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.InvalidateWrittenCache(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13082,7 +13082,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1777–1777](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1777-L1777) | InvalidateWrittenCache | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1777–1777](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1777-L1777) | InvalidateWrittenCache | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13123,14 +13123,14 @@ flowchart TD
 
 ### MethodDeclaration `SetBlockState` · L2802–2806
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2802–2806](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2802-L2806)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2802–2806](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2802-L2806)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetBlockState(Drilling.Common.Interface.CMelsec.PollBlock, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13144,11 +13144,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2404–2404](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2404-L2404) | SetBlockState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2758–2758](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2758-L2758) | SetBlockState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2771–2771](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2771-L2771) | SetBlockState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2781–2781](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2781-L2781) | SetBlockState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2974–2974](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2974-L2974) | SetBlockState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2404–2404](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2404-L2404) | SetBlockState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2758–2758](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2758-L2758) | SetBlockState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2771–2771](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2771-L2771) | SetBlockState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2781–2781](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2781-L2781) | SetBlockState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2974–2974](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2974-L2974) | SetBlockState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13176,14 +13176,14 @@ flowchart TD
 
 ### MethodDeclaration `SetItemState` · L2808–2814
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2808–2814](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2808-L2814)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2808–2814](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2808-L2814)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetItemState(Drilling.Common.Interface.CMelsec.PollItem, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13197,8 +13197,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2796–2796](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2796-L2796) | SetItemState | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2805–2805](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2805-L2805) | SetItemState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2796–2796](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2796-L2796) | SetItemState | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2805–2805](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2805-L2805) | SetItemState | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13236,14 +13236,14 @@ flowchart TD
 
 ### MethodDeclaration `RequestPollingBlock` · L2817–2824
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2817–2824](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2817-L2824)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2817–2824](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2817-L2824)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.RequestPollingBlock(Drilling.Common.Interface.CMelsec.PollBlock) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13255,9 +13255,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2603–2603](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2603-L2603) | RequestPollingBlock | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2627–2627](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2627-L2627) | RequestPollingBlock | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2797–2797](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2797-L2797) | RequestPollingBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2603–2603](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2603-L2603) | RequestPollingBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2627–2627](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2627-L2627) | RequestPollingBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2797–2797](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2797-L2797) | RequestPollingBlock | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13292,22 +13292,22 @@ flowchart TD
 
 ### MethodDeclaration `PollNextCacheBlock` · L2826–2848
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2826–2848](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2826-L2848)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2826–2848](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2826-L2848)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollNextCacheBlock() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L205-L205) | PollNextCacheBlock | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L213-L213) | PollNextCacheBlock | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L223-L223) | PollNextCacheBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L205-L205) | PollNextCacheBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L213-L213) | PollNextCacheBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L223-L223) | PollNextCacheBlock | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13365,14 +13365,14 @@ flowchart TD
 
 ### MethodDeclaration `PollDue` · L2851–2852
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2851–2852](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2851-L2852)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2851–2852](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2851-L2852)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.PollDue(Drilling.Common.Interface.CMelsec.PollBlock, System.DateTimeOffset) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13385,9 +13385,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2881-L2881) | PollDue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2890–2890](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2890-L2890) | PollDue | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2896–2896](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2896-L2896) | PollDue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2881–2881](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2881-L2881) | PollDue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2890–2890](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2890-L2890) | PollDue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2896–2896](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2896-L2896) | PollDue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13405,20 +13405,20 @@ flowchart TD
 
 ### MethodDeclaration `TryPollNextCacheBlock` · L2854–2961
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2854–2961](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2854-L2961)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2854–2961](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2854-L2961)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.TryPollNextCacheBlock() |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2845–2845](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2845-L2845) | TryPollNextCacheBlock | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2845–2845](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2845-L2845) | TryPollNextCacheBlock | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13629,14 +13629,14 @@ flowchart TD
 
 ### MethodDeclaration `CompletePollingFailure` · L2963–2976
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2963–2976](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2963-L2976)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2963–2976](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2963-L2976)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.CompletePollingFailure(Drilling.Common.Interface.CMelsec.PollBlock, int, Drilling.Common.Interface.EN_MELSEC_CACHE_STATE, string) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13651,8 +13651,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2922–2922](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2922-L2922) | CompletePollingFailure | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2953–2953](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2953-L2953) | CompletePollingFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2922–2922](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2922-L2922) | CompletePollingFailure | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2953–2953](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2953-L2953) | CompletePollingFailure | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13695,14 +13695,14 @@ flowchart TD
 
 ### MethodDeclaration `DecodePollingValue` · L2978–3005
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:2978–3005](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2978-L3005)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:2978–3005](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2978-L3005)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec.DecodePollingValue(Drilling.Common.Interface.CMelsec.PollItem, ushort[], int) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13716,7 +13716,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2930–2930](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2930-L2930) | DecodePollingValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2930–2930](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2930-L2930) | DecodePollingValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13786,14 +13786,14 @@ flowchart TD
 
 ### MethodDeclaration `ScaleInteger` · L3007–3007
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3007–3007](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3007-L3007)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3007–3007](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3007-L3007)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | object Drilling.Common.Interface.CMelsec.ScaleInteger(int, double) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | object |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13806,8 +13806,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2986–2986](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2986-L2986) | ScaleInteger | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2988–2988](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2988-L2988) | ScaleInteger | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2986–2986](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2986-L2986) | ScaleInteger | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2988–2988](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2988-L2988) | ScaleInteger | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -13819,14 +13819,14 @@ flowchart TD
 
 ### MethodDeclaration `IsControlPollItem` · L3009–3013
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3009–3013](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3009-L3013)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3009–3013](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3009-L3013)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsControlPollItem(Drilling.Common.Interface.CMelsec.PollItem) |
 | 접근/수식자 | Private / private, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -13838,8 +13838,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:2714–2714](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L2714-L2714) | IsControlPollItem | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030) | IsControlPollItem | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:2714–2714](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L2714-L2714) | IsControlPollItem | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030) | IsControlPollItem | False |
 
 호출하는 대상과 해석 범위:
 
@@ -13865,14 +13865,14 @@ flowchart TD
 
 ### PropertyDeclaration `Items` · L3016–3016
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3016–3016](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3016-L3016)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3016–3016](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3016-L3016)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollItem> Drilling.Common.Interface.CMelsec.PollBlock.Items |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollItem> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13880,14 +13880,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Items` · L3016–3016
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3016–3016](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3016-L3016)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3016–3016](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3016-L3016)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollItem> Drilling.Common.Interface.CMelsec.PollBlock.Items.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.List<Drilling.Common.Interface.CMelsec.PollItem> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13895,14 +13895,14 @@ flowchart TD
 
 ### PropertyDeclaration `DeviceNo` · L3017–3017
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3017–3017](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3017-L3017)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3017–3017](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3017-L3017)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.DeviceNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13910,14 +13910,14 @@ flowchart TD
 
 ### PropertyDeclaration `Address` · L3018–3021
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3018–3021](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3018-L3021)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3018–3021](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3018-L3021)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS Drilling.Common.Interface.CMelsec.PollBlock.Address |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13931,14 +13931,14 @@ flowchart TD
 
 ### PropertyDeclaration `Start` · L3022–3022
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3022–3022](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3022-L3022)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3022–3022](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3022-L3022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.Start |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13946,14 +13946,14 @@ flowchart TD
 
 ### PropertyDeclaration `End` · L3023–3023
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3023-L3023)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3023-L3023)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.End |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13961,14 +13961,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_End` · L3023–3023
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3023-L3023)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3023-L3023)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.End.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -13976,14 +13976,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_End` · L3023–3023
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3023-L3023)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3023–3023](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3023-L3023)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.End.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -13997,14 +13997,14 @@ flowchart TD
 
 ### PropertyDeclaration `WordCount` · L3024–3024
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3024–3024](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3024-L3024)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3024–3024](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3024-L3024)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.WordCount |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14012,14 +14012,14 @@ flowchart TD
 
 ### PropertyDeclaration `IntervalMs` · L3025–3025
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3025-L3025)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3025-L3025)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.IntervalMs |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14027,14 +14027,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IntervalMs` · L3025–3025
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3025-L3025)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3025-L3025)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsec.PollBlock.IntervalMs.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14042,14 +14042,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IntervalMs` · L3025–3025
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3025-L3025)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3025–3025](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3025-L3025)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.IntervalMs.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -14063,14 +14063,14 @@ flowchart TD
 
 ### PropertyDeclaration `NextReadAt` · L3026–3026
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3026-L3026)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3026-L3026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.Common.Interface.CMelsec.PollBlock.NextReadAt |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14078,14 +14078,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NextReadAt` · L3026–3026
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3026-L3026)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3026-L3026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset Drilling.Common.Interface.CMelsec.PollBlock.NextReadAt.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.DateTimeOffset |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14093,14 +14093,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_NextReadAt` · L3026–3026
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3026-L3026)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3026–3026](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3026-L3026)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.NextReadAt.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -14114,14 +14114,14 @@ flowchart TD
 
 ### PropertyDeclaration `AttemptNo` · L3027–3027
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3027–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3027-L3027)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3027–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3027-L3027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.PollBlock.AttemptNo |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14129,14 +14129,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AttemptNo` · L3027–3027
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3027–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3027-L3027)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3027–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3027-L3027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | long Drilling.Common.Interface.CMelsec.PollBlock.AttemptNo.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | long |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14144,14 +14144,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_AttemptNo` · L3027–3027
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3027–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3027-L3027)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3027–3027](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3027-L3027)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.AttemptNo.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -14165,14 +14165,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsReading` · L3028–3028
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3028–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3028-L3028)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3028–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3028-L3028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.PollBlock.IsReading |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14180,14 +14180,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsReading` · L3028–3028
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3028–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3028-L3028)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3028–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3028-L3028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.PollBlock.IsReading.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14195,14 +14195,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsReading` · L3028–3028
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3028–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3028-L3028)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3028–3028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3028-L3028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.IsReading.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -14216,14 +14216,14 @@ flowchart TD
 
 ### PropertyDeclaration `LastReadAt` · L3029–3029
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3029–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3029-L3029)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3029–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3029-L3029)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CMelsec.PollBlock.LastReadAt |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14231,14 +14231,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastReadAt` · L3029–3029
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3029–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3029-L3029)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3029–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3029-L3029)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.DateTimeOffset? Drilling.Common.Interface.CMelsec.PollBlock.LastReadAt.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.DateTimeOffset? |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14246,14 +14246,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_LastReadAt` · L3029–3029
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3029–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3029-L3029)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3029–3029](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3029-L3029)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.LastReadAt.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -14267,14 +14267,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsControl` · L3030–3030
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.PollBlock.IsControl |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14294,14 +14294,14 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsControl` · L3030–3030
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.PollBlock.IsControl.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14309,14 +14309,14 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_IsControl` · L3030–3030
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3030–3030](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3030-L3030)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PollBlock.IsControl.set |
 | 접근/수식자 | Public / set |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec.PollBlock |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:136436:ClassDeclaration |
 
 입력 계약:
 
@@ -14330,14 +14330,14 @@ flowchart TD
 
 ### MethodDeclaration `UpdateStageMotionSimulationWords` · L3037–3050
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3037–3050](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3037-L3050)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3037–3050](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3037-L3050)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.UpdateStageMotionSimulationWords(int, Drilling.Common.Interface.CMelsec.ST_MELSEC_ADDRESS, int) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14351,7 +14351,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1666–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1666-L1666) | UpdateStageMotionSimulationWords | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1666–1666](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1666-L1666) | UpdateStageMotionSimulationWords | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14404,14 +14404,14 @@ flowchart TD
 
 ### MethodDeclaration `IsSimulationOnlyRoute` · L3054–3054
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3054–3054](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3054-L3054)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3054–3054](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3054-L3054)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsSimulationOnlyRoute(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14423,14 +14423,14 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L726-L726) | IsSimulationOnlyRoute | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:855–855](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L855-L855) | IsSimulationOnlyRoute | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1660-L1660) | IsSimulationOnlyRoute | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1772–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1772-L1772) | IsSimulationOnlyRoute | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3138–3138](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3138-L3138) | IsSimulationOnlyRoute | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3196–3196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3196-L3196) | IsSimulationOnlyRoute | False |
-| [Drilling.Common/Station/CStationProcess.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStationProcess.cs#L3968-L3968) | CMelsec.IsSimulationOnlyRoute | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L318-L318) | CMelsec.IsSimulationOnlyRoute | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:726–726](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L726-L726) | IsSimulationOnlyRoute | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:855–855](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L855-L855) | IsSimulationOnlyRoute | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1660–1660](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1660-L1660) | IsSimulationOnlyRoute | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1772–1772](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1772-L1772) | IsSimulationOnlyRoute | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3138–3138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3138-L3138) | IsSimulationOnlyRoute | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3196–3196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3196-L3196) | IsSimulationOnlyRoute | False |
+| [Drilling.Common/Station/CStationProcess.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L3968-L3968) | CMelsec.IsSimulationOnlyRoute | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:318–318](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L318-L318) | CMelsec.IsSimulationOnlyRoute | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14448,14 +14448,14 @@ flowchart TD
 
 ### FieldDeclaration `DistortionMeasurementIds` · L3055–3057
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3055–3057](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3055-L3057)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3055–3057](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3055-L3057)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.HashSet<string> Drilling.Common.Interface.CMelsec.DistortionMeasurementIds |
 | 접근/수식자 | Private / private, static, readonly |
 | 반환/값 타입 | System.Collections.Generic.HashSet<string> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -14486,14 +14486,14 @@ flowchart TD
 
 ### MethodDeclaration `IsDistortionMeasurementSimulationValue` · L3058–3059
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3058–3059](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3058-L3059)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3058–3059](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3058-L3059)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsDistortionMeasurementSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14505,9 +14505,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3107-L3107) | IsDistortionMeasurementSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsDistortionMeasurementSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L282-L282) | CMelsec.IsDistortionMeasurementSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3107–3107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3107-L3107) | IsDistortionMeasurementSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsDistortionMeasurementSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:282–282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L282-L282) | CMelsec.IsDistortionMeasurementSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14525,14 +14525,14 @@ flowchart TD
 
 ### MethodDeclaration `IsStageGlassDataSimulationValue` · L3060–3064
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3060–3064](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3060-L3064)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3060–3064](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3060-L3064)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsStageGlassDataSimulationValue(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14544,11 +14544,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3070–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3070-L3070) | IsStageGlassDataSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageGlassDataSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L167-L167) | CMelsec.IsStageGlassDataSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L320-L320) | CMelsec.IsStageGlassDataSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L322-L322) | CMelsec.IsStageGlassDataSimulationValue | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3070–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3070-L3070) | IsStageGlassDataSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageGlassDataSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:167–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L167-L167) | CMelsec.IsStageGlassDataSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:320–320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L320-L320) | CMelsec.IsStageGlassDataSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:322–322](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L322-L322) | CMelsec.IsStageGlassDataSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14566,14 +14566,14 @@ flowchart TD
 
 ### MethodDeclaration `SetStageGlassDataSimulationValue` · L3065–3096
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3065–3096](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3065-L3096)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3065–3096](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3065-L3096)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetStageGlassDataSimulationValue(string, string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14586,8 +14586,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L168-L168) | interfaces.Melsec.SetStageGlassDataSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L178-L178) | interfaces.Melsec.SetStageGlassDataSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:168–168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L168-L168) | interfaces.Melsec.SetStageGlassDataSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:178–178](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L178-L178) | interfaces.Melsec.SetStageGlassDataSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14679,14 +14679,14 @@ flowchart TD
 
 ### MethodDeclaration `SetDistortionMeasurementSimulationValue` · L3097–3097
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3097–3097](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3097-L3097)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3097–3097](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3097-L3097)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetDistortionMeasurementSimulationValue(string, double) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14699,7 +14699,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L177-L177) | interfaces.Melsec.SetDistortionMeasurementSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:177–177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L177-L177) | interfaces.Melsec.SetDistortionMeasurementSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14720,14 +14720,14 @@ flowchart TD
 
 ### MethodDeclaration `SetDistortionMeasurementSimulationValues` · L3098–3118
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3098–3118](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3098-L3118)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3098–3118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3098-L3118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetDistortionMeasurementSimulationValues(System.Collections.Generic.IReadOnlyDictionary<string, double>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14739,8 +14739,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3097–3097](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3097-L3097) | SetDistortionMeasurementSimulationValues | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L79-L79) | interfaces.Melsec.SetDistortionMeasurementSimulationValues | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3097–3097](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3097-L3097) | SetDistortionMeasurementSimulationValues | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L79-L79) | interfaces.Melsec.SetDistortionMeasurementSimulationValues | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14815,14 +14815,14 @@ flowchart TD
 
 ### MethodDeclaration `PublishSimulationInput` · L3119–3125
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3119–3125](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3119-L3125)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3119–3125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3119-L3125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.PublishSimulationInput(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14834,10 +14834,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L727-L727) | PublishSimulationInput | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3115–3115](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3115-L3115) | PublishSimulationInput | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3138–3138](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3138-L3138) | PublishSimulationInput | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3196–3196](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3196-L3196) | PublishSimulationInput | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:727–727](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L727-L727) | PublishSimulationInput | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3115–3115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3115-L3115) | PublishSimulationInput | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3138–3138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3138-L3138) | PublishSimulationInput | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3196–3196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3196-L3196) | PublishSimulationInput | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14868,14 +14868,14 @@ flowchart TD
 
 ### MethodDeclaration `IsStageFlowSimulationSignal` · L3127–3127
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3127–3127](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3127-L3127)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3127–3127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3127-L3127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsStageFlowSimulationSignal(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14887,9 +14887,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3133-L3133) | IsStageFlowSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageFlowSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L173-L173) | CMelsec.IsStageFlowSimulationSignal | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3133–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3133-L3133) | IsStageFlowSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageFlowSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L173-L173) | CMelsec.IsStageFlowSimulationSignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14907,14 +14907,14 @@ flowchart TD
 
 ### MethodDeclaration `SetStageFlowSimulationValue` · L3128–3142
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3128–3142](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3128-L3142)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3128–3142](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3128-L3142)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetStageFlowSimulationValue(string, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -14927,8 +14927,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Station/CStageReviewSequences.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Station/CStageReviewSequences.cs#L375-L375) | _interfaces.Melsec.SetStageFlowSimulationValue | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L174-L174) | interfaces.Melsec.SetStageFlowSimulationValue | False |
+| [Drilling.Common/Station/CStageReviewSequences.cs:375–375](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStageReviewSequences.cs#L375-L375) | _interfaces.Melsec.SetStageFlowSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L174-L174) | interfaces.Melsec.SetStageFlowSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -14995,14 +14995,14 @@ flowchart TD
 
 ### MethodDeclaration `IsStageProtectWindowSimulationSignal` · L3144–3144
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3144–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3144-L3144)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3144–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3144-L3144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsStageProtectWindowSimulationSignal(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -15014,9 +15014,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3151–3151](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3151-L3151) | IsStageProtectWindowSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageProtectWindowSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L171-L171) | CMelsec.IsStageProtectWindowSimulationSignal | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3151–3151](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3151-L3151) | IsStageProtectWindowSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageProtectWindowSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L171-L171) | CMelsec.IsStageProtectWindowSimulationSignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15038,14 +15038,14 @@ flowchart TD
 
 ### MethodDeclaration `SetStageProtectWindowSimulationValue` · L3146–3162
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3146–3162](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3146-L3162)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3146–3162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3146-L3162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetStageProtectWindowSimulationValue(string, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 원본 XML 주석:
 
@@ -15064,7 +15064,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L172-L172) | interfaces.Melsec.SetStageProtectWindowSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L172-L172) | interfaces.Melsec.SetStageProtectWindowSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15137,14 +15137,14 @@ flowchart TD
 
 ### MethodDeclaration `IsStageSimulationSignal` · L3164–3164
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3164-L3164)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3164–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3164-L3164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsStageSimulationSignal(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -15156,9 +15156,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3127–3127](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3127-L3127) | IsStageSimulationSignal | False |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3191–3191](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3191-L3191) | IsStageSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageSimulationSignal | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3127–3127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3127-L3127) | IsStageSimulationSignal | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3191–3191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3191-L3191) | IsStageSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageSimulationSignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15178,14 +15178,14 @@ flowchart TD
 
 ### MethodDeclaration `IsStageAlignSimulationSignal` · L3165–3165
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3165–3165](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3165-L3165)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3165–3165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3165-L3165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.CMelsec.IsStageAlignSimulationSignal(Drilling.Common.Interface.ST_MELSEC_MAP_DATA) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 입력 계약:
 
@@ -15197,10 +15197,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3174–3174](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3174-L3174) | IsStageAlignSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageAlignSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L169-L169) | CMelsec.IsStageAlignSimulationSignal | False |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L321-L321) | CMelsec.IsStageAlignSimulationSignal | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3174–3174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3174-L3174) | IsStageAlignSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L159-L159) | CMelsec.IsStageAlignSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:169–169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L169-L169) | CMelsec.IsStageAlignSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:321–321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L321-L321) | CMelsec.IsStageAlignSimulationSignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15222,14 +15222,14 @@ flowchart TD
 
 ### MethodDeclaration `SetStageAlignSimulationValue` · L3167–3182
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3167–3182](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3167-L3182)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3167–3182](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3167-L3182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetStageAlignSimulationValue(string, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 원본 XML 주석:
 
@@ -15248,7 +15248,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L170-L170) | interfaces.Melsec.SetStageAlignSimulationValue | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L170-L170) | interfaces.Melsec.SetStageAlignSimulationValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15314,14 +15314,14 @@ flowchart TD
 
 ### MethodDeclaration `SetStageSimulationSignal` · L3185–3200
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3185–3200](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3185-L3200)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3185–3200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3185-L3200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Interface.CMelsec.SetStageSimulationSignal(string, bool) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsec |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:326:ClassDeclaration |
 
 원본 XML 주석:
 
@@ -15340,7 +15340,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L176-L176) | interfaces.Melsec.SetStageSimulationSignal | False |
+| [Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CMelsecStageSimulationDialog.xaml.cs#L176-L176) | interfaces.Melsec.SetStageSimulationSignal | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15406,14 +15406,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Bit` · L3206–3206
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3206–3206](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3206-L3206)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3206–3206](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3206-L3206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Bit |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149266:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15421,14 +15421,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Word` · L3207–3207
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3207–3207](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3207-L3207)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3207–3207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3207-L3207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Word |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149266:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15436,14 +15436,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `DWord` · L3208–3208
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3208–3208](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3208-L3208)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3208–3208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3208-L3208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.DWord |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149266:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15451,14 +15451,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Double` · L3211–3211
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3211–3211](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3211-L3211)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3211–3211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3211-L3211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Double |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149266:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15466,14 +15466,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Float` · L3212–3212
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3212–3212](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3212-L3212)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3212–3212](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3212-L3212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.Float |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149266:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15481,14 +15481,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `String` · L3213–3213
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3213–3213](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3213-L3213)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3213–3213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3213-L3213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE.String |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DATA_TYPE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149266:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15496,14 +15496,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `In` · L3218–3218
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3218–3218](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3218-L3218)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3218–3218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3218-L3218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DIRECTION.In |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DIRECTION |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DIRECTION |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149610:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15511,14 +15511,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Out` · L3219–3219
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3219–3219](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3219-L3219)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3219–3219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3219-L3219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DIRECTION.Out |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DIRECTION |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DIRECTION |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149610:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15526,14 +15526,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `InOut` · L3220–3220
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3220–3220](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3220-L3220)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3220–3220](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3220-L3220)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_DIRECTION.InOut |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_DIRECTION |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_DIRECTION |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149610:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15541,14 +15541,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Read` · L3225–3225
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3225–3225](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3225-L3225)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3225–3225](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3225-L3225)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_ACCESS.Read |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_ACCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_ACCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149705:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15556,14 +15556,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Write` · L3226–3226
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3226–3226](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3226-L3226)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3226–3226](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3226-L3226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_ACCESS.Write |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_ACCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_ACCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149705:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15571,14 +15571,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `ReadWrite` · L3227–3227
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3227–3227](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3227-L3227)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3227–3227](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3227-L3227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_ACCESS.ReadWrite |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_ACCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_ACCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149705:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15586,14 +15586,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ready` · L3232–3232
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3232–3232](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3232-L3232)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3232–3232](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3232-L3232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.Ready |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15601,14 +15601,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `PrepareWrite` · L3233–3233
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3233–3233](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3233-L3233)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3233–3233](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3233-L3233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.PrepareWrite |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15616,14 +15616,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Write` · L3234–3234
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3234–3234](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3234-L3234)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3234–3234](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3234-L3234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.Write |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15631,14 +15631,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WaitReadback` · L3235–3235
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3235–3235](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3235-L3235)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3235–3235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3235-L3235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.WaitReadback |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15646,14 +15646,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `RetryWrite` · L3236–3236
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3236–3236](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3236-L3236)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3236–3236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3236-L3236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.RetryWrite |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15661,14 +15661,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommunicationError` · L3237–3237
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3237–3237](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3237-L3237)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3237–3237](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3237-L3237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.CommunicationError |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15676,14 +15676,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Close` · L3238–3238
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3238–3238](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3238-L3238)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3238–3238](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3238-L3238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_PROCESS.Close |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_PROCESS |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_PROCESS |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149805:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15691,14 +15691,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `None` · L3243–3243
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3243–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3243-L3243)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3243–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3243-L3243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.None |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15706,14 +15706,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Queued` · L3244–3244
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3244–3244](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3244-L3244)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3244–3244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3244-L3244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Queued |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15721,14 +15721,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Writing` · L3245–3245
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3245–3245](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3245-L3245)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3245–3245](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3245-L3245)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Writing |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15736,14 +15736,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WriteSuccess` · L3246–3246
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3246–3246](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3246-L3246)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3246–3246](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3246-L3246)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.WriteSuccess |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15751,14 +15751,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `WaitReadback` · L3247–3247
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3247–3247](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3247-L3247)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3247–3247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3247-L3247)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.WaitReadback |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15766,14 +15766,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Confirmed` · L3248–3248
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3248–3248](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3248-L3248)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3248–3248](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3248-L3248)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Confirmed |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15781,14 +15781,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Timeout` · L3249–3249
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3249–3249](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3249-L3249)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3249–3249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3249-L3249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Timeout |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15796,14 +15796,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommunicationError` · L3250–3250
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3250–3250](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3250-L3250)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3250–3250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3250-L3250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.CommunicationError |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15811,14 +15811,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `InvalidParameter` · L3251–3251
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3251–3251](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3251-L3251)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3251–3251](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3251-L3251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.InvalidParameter |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15826,14 +15826,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Cancelled` · L3252–3252
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3252–3252](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3252-L3252)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3252–3252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3252-L3252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT.Cancelled |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_WRITE_RESULT |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:149999:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15841,14 +15841,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `AutoEcho` · L3257–3257
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3257–3257](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3257-L3257)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3257–3257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3257-L3257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.AutoEcho |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:150264:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15856,14 +15856,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `HoldValue` · L3258–3258
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3258–3258](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3258-L3258)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3258–3258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3258-L3258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.HoldValue |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:150264:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15871,14 +15871,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `FailFirstAttempt` · L3259–3259
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3259–3259](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3259-L3259)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3259–3259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3259-L3259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.FailFirstAttempt |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:150264:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15886,14 +15886,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `CommunicationError` · L3260–3260
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3260–3260](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3260-L3260)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3260–3260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3260-L3260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK.CommunicationError |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_SIMULATION_READBACK |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:150264:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15901,14 +15901,14 @@ flowchart TD
 
 ### MethodDeclaration `LoadAll` · L3296–3296
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3296–3296](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3296-L3296)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3296–3296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3296-L3296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> Drilling.Common.Interface.CMelsecMapFileBase.LoadAll(System.Threading.CancellationToken) |
 | 접근/수식자 | Public / public, abstract |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Interface.ST_MELSEC_MAP_DATA> |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecMapFileBase |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151315:ClassDeclaration |
 
 입력 계약:
 
@@ -15920,20 +15920,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Managers/CManager.cs:531–531](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Managers/CManager.cs#L531-L531) | _melsecMapFile.LoadAll | False |
+| [Drilling.Common/Managers/CManager.cs:531–531](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Managers/CManager.cs#L531-L531) | _melsecMapFile.LoadAll | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### EnumMemberDeclaration `Pending` · L3301–3301
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3301–3301](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3301-L3301)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3301–3301](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3301-L3301)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Pending |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151492:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15941,14 +15941,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Valid` · L3302–3302
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3302–3302](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3302-L3302)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3302–3302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3302-L3302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Valid |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151492:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15956,14 +15956,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Stale` · L3303–3303
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3303–3303](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3303-L3303)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3303–3303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3303-L3303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Stale |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151492:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15971,14 +15971,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Error` · L3304–3304
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3304–3304](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3304-L3304)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3304–3304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3304-L3304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Error |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151492:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -15986,14 +15986,14 @@ flowchart TD
 
 ### EnumMemberDeclaration `Offline` · L3305–3305
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3305–3305](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3305-L3305)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3305–3305](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3305-L3305)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE.Offline |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
-| 소속 타입 | NamedType:Drilling.Common.Interface.EN_MELSEC_CACHE_STATE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151492:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -16001,14 +16001,14 @@ flowchart TD
 
 ### PropertyDeclaration `IsValid` · L3310–3310
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3310–3310](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3310-L3310)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3310–3310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3310-L3310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE.IsValid |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | NamedType:Drilling.Common.Interface.ST_MELSEC_CACHED_VALUE |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151630:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -16016,14 +16016,14 @@ flowchart TD
 
 ### FieldDeclaration `OpenMode` · L3315–3315
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3315–3315](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3315-L3315)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3315–3315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3315-L3315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | short Drilling.Common.Interface.CMelsecNetApi.OpenMode |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | short |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetApi |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151886:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -16037,14 +16037,14 @@ flowchart TD
 
 ### FieldDeclaration `NativeLibraryName` · L3316–3316
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3316–3316](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3316-L3316)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3316–3316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3316-L3316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Interface.CMelsecNetApi.NativeLibraryName |
 | 접근/수식자 | Public / public, const |
 | 반환/값 타입 | string |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetApi |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151886:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -16058,14 +16058,14 @@ flowchart TD
 
 ### MethodDeclaration `Open` · L3317–3320
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3317–3320](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3317-L3320)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3317–3320](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3317-L3320)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsecNetApi.Open(short, out int) |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetApi |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151886:ClassDeclaration |
 
 입력 계약:
 
@@ -16078,13 +16078,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:741–741](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L741-L741) | _melsecNetApi.Open | True |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:741–741](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L741-L741) | _melsecNetApi.Open | True |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 3319 | CMelsecNetNativeMethods.mdOpen | resolved | short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int) · Drilling.Common/Interface/Melsec/CMelsec.cs:3341 |
+| 3319 | CMelsecNetNativeMethods.mdOpen | resolved | short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int) · Drilling.Common/Interface/Melsec/CMelsec.cs:3340 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16097,14 +16097,14 @@ flowchart TD
 
 ### MethodDeclaration `Close` · L3322–3325
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3322–3325](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3322-L3325)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3322–3325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3322-L3325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsecNetApi.Close(int) |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetApi |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151886:ClassDeclaration |
 
 입력 계약:
 
@@ -16116,13 +16116,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L834-L834) | _melsecNetApi.Close | True |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:834–834](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L834-L834) | _melsecNetApi.Close | True |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 3324 | CMelsecNetNativeMethods.mdClose | resolved | short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int) · Drilling.Common/Interface/Melsec/CMelsec.cs:3343 |
+| 3324 | CMelsecNetNativeMethods.mdClose | resolved | short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int) · Drilling.Common/Interface/Melsec/CMelsec.cs:3342 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16135,14 +16135,14 @@ flowchart TD
 
 ### MethodDeclaration `SendEx` · L3327–3330
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3327–3330](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3327-L3330)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3327–3330](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3327-L3330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsecNetApi.SendEx(int, int, int, int, int, ref int, short[]) |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetApi |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151886:ClassDeclaration |
 
 입력 계약:
 
@@ -16160,13 +16160,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1808–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1808-L1808) | _melsecNetApi.SendEx | True |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1808–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1808-L1808) | _melsecNetApi.SendEx | True |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 3329 | CMelsecNetNativeMethods.mdSendEx | resolved | int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[]) · Drilling.Common/Interface/Melsec/CMelsec.cs:3345 |
+| 3329 | CMelsecNetNativeMethods.mdSendEx | resolved | int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[]) · Drilling.Common/Interface/Melsec/CMelsec.cs:3344 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16179,14 +16179,14 @@ flowchart TD
 
 ### MethodDeclaration `ReceiveEx` · L3332–3335
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3332–3335](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3332-L3335)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3332–3335](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3332-L3335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsecNetApi.ReceiveEx(int, int, int, int, int, ref int, short[]) |
 | 접근/수식자 | Public / public, virtual |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetApi |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:151886:ClassDeclaration |
 
 입력 계약:
 
@@ -16204,13 +16204,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:1694–1694](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L1694-L1694) | _melsecNetApi.ReceiveEx | True |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:1694–1694](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L1694-L1694) | _melsecNetApi.ReceiveEx | True |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 3334 | CMelsecNetNativeMethods.mdReceiveEx | resolved | int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[]) · Drilling.Common/Interface/Melsec/CMelsec.cs:3347 |
+| 3334 | CMelsecNetNativeMethods.mdReceiveEx | resolved | int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[]) · Drilling.Common/Interface/Melsec/CMelsec.cs:3346 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -16223,14 +16223,14 @@ flowchart TD
 
 ### MethodDeclaration `mdOpen` · L3340–3341
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3340–3341](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3340-L3341)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3340–3341](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3340-L3341)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | short Drilling.Common.Interface.CMelsecNetNativeMethods.mdOpen(short, short, out int) |
 | 접근/수식자 | Internal / internal, static, extern |
 | 반환/값 타입 | short |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetNativeMethods |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:152898:ClassDeclaration |
 
 입력 계약:
 
@@ -16244,20 +16244,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3319–3319](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3319-L3319) | CMelsecNetNativeMethods.mdOpen | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3319–3319](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3319-L3319) | CMelsecNetNativeMethods.mdOpen | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `mdClose` · L3342–3343
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3342–3343](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3342-L3343)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3342–3343](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3342-L3343)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | short Drilling.Common.Interface.CMelsecNetNativeMethods.mdClose(int) |
 | 접근/수식자 | Internal / internal, static, extern |
 | 반환/값 타입 | short |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetNativeMethods |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:152898:ClassDeclaration |
 
 입력 계약:
 
@@ -16269,20 +16269,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3324–3324](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3324-L3324) | CMelsecNetNativeMethods.mdClose | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3324–3324](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3324-L3324) | CMelsecNetNativeMethods.mdClose | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `mdSendEx` · L3344–3345
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3344–3345](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3344-L3345)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3344–3345](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3344-L3345)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsecNetNativeMethods.mdSendEx(int, int, int, int, int, ref int, short[]) |
 | 접근/수식자 | Internal / internal, static, extern |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetNativeMethods |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:152898:ClassDeclaration |
 
 입력 계약:
 
@@ -16300,20 +16300,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3329–3329](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3329-L3329) | CMelsecNetNativeMethods.mdSendEx | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3329–3329](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3329-L3329) | CMelsecNetNativeMethods.mdSendEx | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `mdReceiveEx` · L3346–3347
 
-[Drilling.Common/Interface/Melsec/CMelsec.cs:3346–3347](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3346-L3347)
+[Drilling.Common/Interface/Melsec/CMelsec.cs:3346–3347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3346-L3347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Interface.CMelsecNetNativeMethods.mdReceiveEx(int, int, int, int, int, ref int, short[]) |
 | 접근/수식자 | Internal / internal, static, extern |
 | 반환/값 타입 | int |
-| 소속 타입 | NamedType:Drilling.Common.Interface.CMelsecNetNativeMethods |
+| 소속 타입 | source:Drilling.Common/Interface/Melsec/CMelsec.cs:152898:ClassDeclaration |
 
 입력 계약:
 
@@ -16331,7 +16331,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Interface/Melsec/CMelsec.cs:3334–3334](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.Common/Interface/Melsec/CMelsec.cs#L3334-L3334) | CMelsecNetNativeMethods.mdReceiveEx | False |
+| [Drilling.Common/Interface/Melsec/CMelsec.cs:3334–3334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Interface/Melsec/CMelsec.cs#L3334-L3334) | CMelsecNetNativeMethods.mdReceiveEx | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

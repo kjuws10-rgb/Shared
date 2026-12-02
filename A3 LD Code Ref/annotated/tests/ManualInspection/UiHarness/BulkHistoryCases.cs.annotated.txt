@@ -1,0 +1,230 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/UiHarness/BulkHistoryCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.IO;
+L000001 | using System.IO; ⟦EOL⟧
+// 해설 L2: 네임스페이스 또는 자원 사용 선언입니다: using System.Security.Cryptography;
+L000002 | using System.Security.Cryptography; ⟦EOL⟧
+// 해설 L3: 네임스페이스 또는 자원 사용 선언입니다: using System.Text.Json;
+L000003 | using System.Text.Json; ⟦EOL⟧
+// 해설 L4: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
+L000004 | using System.Windows; ⟦EOL⟧
+// 해설 L5: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows.Controls;
+L000005 | using System.Windows.Controls; ⟦EOL⟧
+// 해설 L6: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.UI.Views;
+L000006 | using Drilling.UI.Views; ⟦EOL⟧
+L000007 |  ⟦EOL⟧
+// 해설 L8: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000008 | internal static partial class Program ⟦EOL⟧
+// 해설 L9: 구문 블록 경계입니다.
+L000009 | { ⟦EOL⟧
+// 해설 L10: 선언·서명/매개변수·접근 조건입니다 · int Program.BulkHistory()
+L000010 |     private static int BulkHistory() ⟦EOL⟧
+// 해설 L11: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000011 |     { ⟦EOL⟧
+// 해설 L12: 예외 처리 범위입니다: try
+L000012 |         try ⟦EOL⟧
+// 해설 L13: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000013 |         { ⟦EOL⟧
+// 해설 L14: 값을 대상에 대입합니다: CanBulkApply=true / 값을 대상에 대입합니다: BulkEligibleCount=180 / 값을 대상에 대입합니다: BulkSummaryText="모델 전체 · 보정 대상 180 · NG 20 · 미측정 40" / 값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary<int,int>{{1,60},{2,60},{3,60}} / 값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 60 · NG/미측정 제외"},{2,"Cell 2 · 보정 대상 60"},{3,"Cell 3 · 보정 대상 60"}} / 값을 대상에 대입합니다: CanUndoOffsets=false / 값을 대상에 대입합니다: CanRedoOffsets=false / 값을 대상에 대입합니다: OffsetHistoryText="되돌리기 0 / 다시 적용 0" / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResourc
+L000014 |             LoadResources("Light");var state=Snapshot(240) with{CanBulkApply=true,BulkEligibleCount=180,BulkSummaryText="모델 전체 · 보정 대상 180 · NG 20 · 미측정 40",CellBulkEligibleCounts=new Dictionary<int,int>{{1,60},{2,60},{3,60}},CellBulkSummaryTexts=new Dictionary<int,string>{{1,"Cell 1 · 보정 대상 60 · NG/미측정 제외"},{2,"Cell 2 · 보정 대상 60"},{3,"Cell 3 · 보정 대상 60"}},CanUndoOffsets=false,CanRedoOffsets=false,OffsetHistoryText="되돌리기 0 / 다시 적용 0"}; ⟦EOL⟧
+// 해설 L15: 값을 대상에 대입합니다: DataContext=fake / 값을 대상에 대입합니다: ConfirmationForTesting=(_,_,_)=>{confirms++;return false;} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new FakeController(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>{confirms++;return false;}} / 지역 변수를 선언합니다: var fake=new FakeController(state); / 지역 변수를 선언합니다: var confirms=0; / 지역 변수를 선언합니다: var view=new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>{confirms++;return false;}}; / 호출자에게 값 또는 제어를 반환합니다: return fal
+L000015 |             var fake=new FakeController(state);var confirms=0;var view=new CManualInspectionView{DataContext=fake,ConfirmationForTesting=(_,_,_)=>{confirms++;return false;}}; ⟦EOL⟧
+// 해설 L16: 값을 대상에 대입합니다: Width=1490 / 값을 대상에 대입합니다: Height=900 / 값을 대상에 대입합니다: Content=view / 값을 대상에 대입합니다: Left=-20000 / 값을 대상에 대입합니다: Top=-20000 / 값을 대상에 대입합니다: ShowInTaskbar=false / 값을 대상에 대입합니다: ShowActivated=false / 값을 대상에 대입합니다: WindowStyle=WindowStyle.None / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Window{Width=1490,Height=900,Content=view,Left=-20000,Top=-20000,ShowInTaskbar=false,ShowActivated=false,WindowStyle=WindowStyle.None} / 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Show() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: SelectMeasu
+L000016 |             var window=new Window{Width=1490,Height=900,Content=view,Left=-20000,Top=-20000,ShowInTaskbar=false,ShowActivated=false,WindowStyle=WindowStyle.None};window.Show();Pump();SelectMeasurementView(view); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(name)
+L000017 |             T Find<T>(string name)=>(T)view.FindName(name); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>(name).RaiseEvent(new RoutedEventArgs(Button.ClickEvent)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>(name) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new RoutedEventArgs(Button.ClickEvent) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000018 |             void Click(string name){Find<Button>(name).RaiseEvent(new RoutedEventArgs(Button.ClickEvent));Pump();} ⟦EOL⟧
+// 해설 L19: 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<CManualInspectionMapControl>("PositionMap") / 지역 변수를 선언합니다: var map=Find<CManualInspectionMapControl>("PositionMap"); / 변수의 초기값을 지정합니다: map=Find<CManualInspectionMapControl>("PositionMap")
+L000019 |             var map=Find<CManualInspectionMapControl>("PositionMap"); ⟦EOL⟧
+// 해설 L20: 값을 대상에 대입합니다: Find<Expander>("InspectorSection").IsExpanded=true / 값을 대상에 대입합니다: Find<Expander>("CorrectionSection").IsExpanded=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Expander>("InspectorSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Expander>("CorrectionSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000020 |             Find<Expander>("InspectorSection").IsExpanded=true;Find<Expander>("CorrectionSection").IsExpanded=true;Pump(); ⟦EOL⟧
+// 해설 L21: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_exposes_separate_bulk_apply_undo_redo_controls",Find<Button>("BulkApplyButton").Content.ToString()!.Contains("일괄")&&Find<Button>("RollbackButton").Content.ToString()!.Contains("되돌리기")&&Find<Button>("RedoOff… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton").Content.ToString()!.Contains("일괄") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton").Content.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackBut
+L000021 |             Test("bulk_ui_exposes_separate_bulk_apply_undo_redo_controls",Find<Button>("BulkApplyButton").Content.ToString()!.Contains("일괄")&&Find<Button>("RollbackButton").Content.ToString()!.Contains("되돌리기")&&Find<Button>("RedoOffsetsButton").Content.ToString()!.Contains("다시")); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_initial_history_buttons_disabled",!Find<Button>("RollbackButton").IsEnabled&&!Find<Button>("RedoOffsetsButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton")
+L000022 |             Test("bulk_ui_initial_history_buttons_disabled",!Find<Button>("RollbackButton").IsEnabled&&!Find<Button>("RedoOffsetsButton").IsEnabled); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_summary_discloses_current_cell_eligible_and_excluded_counts",Find<TextBlock>("BulkSummaryText").Text==state.CellBulkSummaryTexts[1]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("BulkSummaryText")
+L000023 |             Test("bulk_ui_summary_discloses_current_cell_eligible_and_excluded_counts",Find<TextBlock>("BulkSummaryText").Text==state.CellBulkSummaryTexts[1]); ⟦EOL⟧
+// 해설 L24: 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.First(x=>!x.IsMasked&&x.WorkingJudge=="OK"&&!x.IsProxy) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([p.Key],p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionSelectionEventArgs([p.Key],p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ShowOperationMenu() / 지역 변수를 선언합니다: var p=state.Points.First(x=>!x.IsMasked&&x.WorkingJudge=="OK"&&!x.IsProxy); / 변수의 초기값을 지정합니다: p=state.Points.First(x=>!x.IsMasked&&x.Working
+L000024 |             var p=state.Points.First(x=>!x.IsMasked&&x.WorkingJudge=="OK"&&!x.IsProxy);Invoke(view,"ChangeSelection",new CManualInspectionSelectionEventArgs([p.Key],p.Key));Pump();map.ShowOperationMenu();Pump(); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ContextMenu!.Items.OfType<MenuItem>().Where(i=>i.IsEnabled).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ContextMenu!.Items.OfType<MenuItem>().Where(i=>i.IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: map.ContextMenu!.Items.OfType<MenuItem>() / 지역 변수를 선언합니다: var items=map.ContextMenu!.Items.OfType<MenuItem>().Where(i=>i.IsEnabled).ToArray(); / 변수의 초기값을 지정합니다: items=map.ContextMenu!.Items.OfType<MenuItem>().Where(i=>i.IsEnabled).ToArray()
+L000025 |             var items=map.ContextMenu!.Items.OfType<MenuItem>().Where(i=>i.IsEnabled).ToArray(); // Disabled selection summary is not an action. ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_point_context_has_move_and_move_measure_without_automatic_correction",items.Count(i=>i.Header.ToString()!.StartsWith("이동",StringComparison.Ordinal))==2&&items.All(i=>!i.Header.ToString()!.Contains("&")&&!i.… / 함수·델리게이트 또는 객체 생성자를 호출합니다: items.Count(i=>i.Header.ToString()!.StartsWith("이동",StringComparison.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString()!.StartsWith("이동",StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: items.All(i=>
+L000026 |             Test("bulk_ui_point_context_has_move_and_move_measure_without_automatic_correction",items.Count(i=>i.Header.ToString()!.StartsWith("이동",StringComparison.Ordinal))==2&&items.All(i=>!i.Header.ToString()!.Contains("&")&&!i.Header.ToString()!.Contains("보정"))); ⟦EOL⟧
+// 해설 L27: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_point_context_retains_single_measure_details_and_manual_input",items.Length==6&&items.Any(i=>i.Header.ToString()!.Contains("현재 위치"))&&items.Any(i=>i.Header.ToString()!.Contains("상세")) &&items.Any(i=>i.Heade… / 함수·델리게이트 또는 객체 생성자를 호출합니다: items.Any(i=>i.Header.ToString()!.Contains("현재 위치")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString()!.Contains("현재 위치") / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: items.Any(i=>i.Header.ToString()!.Contains("상세")) / 함수·델리게이트 또는
+L000027 |             Test("bulk_ui_point_context_retains_single_measure_details_and_manual_input",items.Length==6&&items.Any(i=>i.Header.ToString()!.Contains("현재 위치"))&&items.Any(i=>i.Header.ToString()!.Contains("상세")) ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: map.ContextMenu.IsOpen=false / 함수·델리게이트 또는 객체 생성자를 호출합니다: items.Any(i=>i.Header.ToString()!.StartsWith("측정 완료",StringComparison.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString()!.StartsWith("측정 완료",StringComparison.Ordinal) / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString() / 함수·델리게이트 또는 객체 생성자를 호출합니다: items.Any(i=>i.Header.ToString()!.StartsWith("편차 직접 입력",StringComparison.Ordinal)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: i.Header.ToString()!.StartsWith("편차 직접 입력",StringComparison.Ordinal)
+L000028 |                 &&items.Any(i=>i.Header.ToString()!.StartsWith("측정 완료",StringComparison.Ordinal))&&items.Any(i=>i.Header.ToString()!.StartsWith("편차 직접 입력",StringComparison.Ordinal)));map.ContextMenu.IsOpen=false; ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton") / 지역 변수를 선언합니다: var before=fake.Calls.Count; / 변수의 초기값을 지정합니다: before=fake.Calls.Count
+L000029 |             var before=fake.Calls.Count;Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L30: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_confirmation_cancel_writes_nothing",fake.Calls.Count==before&&confirms==1)
+L000030 |             Test("bulk_ui_confirmation_cancel_writes_nothing",fake.Calls.Count==before&&confirms==1); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_confirmation_cancel_unlocks_apply",Find<Button>("BulkApplyButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton")
+L000031 |             Test("bulk_ui_confirmation_cancel_unlocks_apply",Find<Button>("BulkApplyButton").IsEnabled); ⟦EOL⟧
+// 해설 L32: 지역 변수를 선언합니다: string confirmationText=""; / 변수의 초기값을 지정합니다: confirmationText=""
+L000032 |             string confirmationText=""; ⟦EOL⟧
+// 해설 L33: 값을 대상에 대입합니다: view.ConfirmationForTesting=(title,text,accept)=>{confirms++;confirmationText=title+text+accept;return true;} / 값을 대상에 대입합니다: confirmationText=title+text+accept / 호출자에게 값 또는 제어를 반환합니다: return true;
+L000033 |             view.ConfirmationForTesting=(title,text,accept)=>{confirms++;confirmationText=title+text+accept;return true;}; ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000034 |             Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_confirmed_apply_dispatches_once_with_frozen_version",fake.Calls.Count==before+1&&fake.Calls[^1].Action==EN_MANUAL_INSPECTION_UI_ACTION.BulkApply&&confirms==2&&fake.Calls[^1].Request.ExpectedVersion==state.V…
+L000035 |             Test("bulk_ui_confirmed_apply_dispatches_once_with_frozen_version",fake.Calls.Count==before+1&&fake.Calls[^1].Action==EN_MANUAL_INSPECTION_UI_ACTION.BulkApply&&confirms==2&&fake.Calls[^1].Request.ExpectedVersion==state.Version); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_confirmation_describes_current_cell_scope_and_exclusions",confirmationText.Contains("60")&&confirmationText.Contains("Cell 1")&&confirmationText.Contains("NG")&&fake.Calls[^1].Request.CurrentCellNo==1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmationText.Contains("60") / 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmationText.Contains("Cell 1") / 함수·델리게이트 또는 객체 생성자를 호출합니다: confirmationText.Contains("NG")
+L000036 |             Test("bulk_ui_confirmation_describes_current_cell_scope_and_exclusions",confirmationText.Contains("60")&&confirmationText.Contains("Cell 1")&&confirmationText.Contains("NG")&&fake.Calls[^1].Request.CurrentCellNo==1); ⟦EOL⟧
+// 해설 L37: 값을 대상에 대입합니다: before=fake.Calls.Count / 지역 변수를 선언합니다: var confirmsBefore=confirms; / 변수의 초기값을 지정합니다: confirmsBefore=confirms
+L000037 |             before=fake.Calls.Count;var confirmsBefore=confirms; ⟦EOL⟧
+// 해설 L38: 값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=> { confirms++; Test("bulk_ui_modal_disables_repeat_apply",!Find<Button>("BulkApplyButton").IsEnabled); Click("BulkApplyButton"); Test("bulk_ui_reentrant_modal_cannot_dispatch_early",fake.Calls.
+L000038 |             view.ConfirmationForTesting=(_,_,_)=> ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000039 |             { ⟦EOL⟧
+// 해설 L40: 선언·서명/매개변수·접근 조건입니다 · int Program.BulkHistory()
+L000040 |                 confirms++; ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_modal_disables_repeat_apply",!Find<Button>("BulkApplyButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton")
+L000041 |                 Test("bulk_ui_modal_disables_repeat_apply",!Find<Button>("BulkApplyButton").IsEnabled); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000042 |                 Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_reentrant_modal_cannot_dispatch_early",fake.Calls.Count==before)
+L000043 |                 Test("bulk_ui_reentrant_modal_cannot_dispatch_early",fake.Calls.Count==before); ⟦EOL⟧
+// 해설 L44: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000044 |                 return true; ⟦EOL⟧
+// 해설 L45: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000045 |             }; ⟦EOL⟧
+// 해설 L46: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000046 |             Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L47: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_reentrant_modal_produces_one_confirmation_and_request",confirms==confirmsBefore+1&&fake.Calls.Count==before+1)
+L000047 |             Test("bulk_ui_reentrant_modal_produces_one_confirmation_and_request",confirms==confirmsBefore+1&&fake.Calls.Count==before+1); ⟦EOL⟧
+// 해설 L48: 값을 대상에 대입합니다: before=fake.Calls.Count
+L000048 |             before=fake.Calls.Count; ⟦EOL⟧
+// 해설 L49: 값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=>{confirms++;fake.Replace(state with{Version=state.Version+1});Pump();return true;} / 값을 대상에 대입합니다: Version=state.Version+1 / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=state.Version+1}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 호출자에게 값 또는 제어를 반환합니다: return true;
+L000049 |             view.ConfirmationForTesting=(_,_,_)=>{confirms++;fake.Replace(state with{Version=state.Version+1});Pump();return true;}; ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000050 |             Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_changed_version_during_confirmation_cannot_apply",fake.Calls.Count==before)
+L000051 |             Test("bulk_ui_changed_version_during_confirmation_cannot_apply",fake.Calls.Count==before); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000052 |             fake.Replace(state);Pump(); ⟦EOL⟧
+// 해설 L53: 값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=>{confirms++;fake.Replace(state with{CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>()});Pump();return tru / 값을 대상에 대입합니다: CanBulkApply=false / 값을 대상에 대입합니다: BulkEligibleCount=0 / 값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary<int,int>() / 값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary<int,string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{CanBulkApply=false,BulkEligibleCount=0,C
+L000053 |             view.ConfirmationForTesting=(_,_,_)=>{confirms++;fake.Replace(state with{CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>()});Pump();return true;}; ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000054 |             Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_lost_eligibility_during_confirmation_cannot_apply",fake.Calls.Count==before)
+L000055 |             Test("bulk_ui_lost_eligibility_during_confirmation_cannot_apply",fake.Calls.Count==before); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000056 |             fake.Replace(state);Pump(); ⟦EOL⟧
+// 해설 L57: 값을 대상에 대입합니다: view.ConfirmationForTesting=(_,_,_)=>{confirms++;return true;} / 호출자에게 값 또는 제어를 반환합니다: return true;
+L000057 |             view.ConfirmationForTesting=(_,_,_)=>{confirms++;return true;}; ⟦EOL⟧
+// 해설 L58: 값을 대상에 대입합니다: fake.OnExecute=(action,_)=> { if(action!=EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)return; Test("bulk_ui_inflight_disables_repeat_apply",!Find<Button>("BulkApplyButton").IsEnabled); Click("BulkApplyButton"); }
+L000058 |             fake.OnExecute=(action,_)=> ⟦EOL⟧
+// 해설 L59: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000059 |             { ⟦EOL⟧
+// 해설 L60: 조건에 따라 분기합니다: if (action!=EN_MANUAL_INSPECTION_UI_ACTION.BulkApply) / 호출자에게 값 또는 제어를 반환합니다: return;
+L000060 |                 if(action!=EN_MANUAL_INSPECTION_UI_ACTION.BulkApply)return; ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_inflight_disables_repeat_apply",!Find<Button>("BulkApplyButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton")
+L000061 |                 Test("bulk_ui_inflight_disables_repeat_apply",!Find<Button>("BulkApplyButton").IsEnabled); ⟦EOL⟧
+// 해설 L62: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000062 |                 Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000063 |             }; ⟦EOL⟧
+// 해설 L64: 값을 대상에 대입합니다: fake.OnExecute=null / 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton")
+L000064 |             Click("BulkApplyButton");fake.OnExecute=null; ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_inflight_repeat_cannot_dispatch_twice",fake.Calls.Count==before+1)
+L000065 |             Test("bulk_ui_inflight_repeat_cannot_dispatch_twice",fake.Calls.Count==before+1); ⟦EOL⟧
+// 해설 L66: 값을 대상에 대입합니다: CanBulkApply=false / 값을 대상에 대입합니다: BulkEligibleCount=0 / 값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary<int,int>() / 값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary<int,string>() / 값을 대상에 대입합니다: before=fake.Calls.Count / 값을 대상에 대입합니다: confirmsBefore=confirms / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>()}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,int>() / 함수·델리게이트 또
+L000066 |             fake.Replace(state with{CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>()});Pump();before=fake.Calls.Count;confirmsBefore=confirms;Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L67: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_consumed_snapshot_rejects_second_click_without_confirmation",fake.Calls.Count==before&&confirms==confirmsBefore)
+L000067 |             Test("bulk_ui_consumed_snapshot_rejects_second_click_without_confirmation",fake.Calls.Count==before&&confirms==confirmsBefore); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000068 |             fake.Replace(state);Pump(); ⟦EOL⟧
+// 해설 L69: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("correction_surface_removes_selected_apply_and_candidate_steps",new[]{"CalculateButton","ValidateButton","ApplyButton","CandidateGrid"}.All(name=>view.FindName(name)is null)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new[]{"CalculateButton","ValidateButton","ApplyButton","CandidateGrid"}.All(name=>view.FindName(name)is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: view.FindName(name)
+L000069 |             Test("correction_surface_removes_selected_apply_and_candidate_steps",new[]{"CalculateButton","ValidateButton","ApplyButton","CandidateGrid"}.All(name=>view.FindName(name)is null)); ⟦EOL⟧
+// 해설 L70: 컬렉션 요소를 순회합니다: foreach (var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,EN_MANUAL_INSPECTION_UI_ACTION.Validate,EN_MANUAL_INSPECTION_UI_ACTION.Apply})
+L000070 |             foreach(var action in new[]{EN_MANUAL_INSPECTION_UI_ACTION.ApplySelectedOffsets,EN_MANUAL_INSPECTION_UI_ACTION.Validate,EN_MANUAL_INSPECTION_UI_ACTION.Apply}) ⟦EOL⟧
+// 해설 L71: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000071 |             { ⟦EOL⟧
+// 해설 L72: 값을 대상에 대입합니다: ExpectedVersion=fake.Snapshot.Version / 값을 대상에 대입합니다: CurrentCellNo=1 / 값을 대상에 대입합니다: Keys=[p.Key] / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view,"Execute",action,new CManualInspectionUiRequest{ExpectedVersion=fake.Snapshot.Version,CurrentCellNo=1,Keys=[p.Key]})!).GetAwaiter().GetResult() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ((Task)Invoke(view,"Execute",action,new CManualInspectionUiRequest{ExpectedVersion=fake.Snapshot.Version,CurrentCellNo=1,Keys=[p.Key]})!).GetAwaiter() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Invoke(view,"Execute",acti
+L000072 |                 var countBefore=fake.Calls.Count;((Task)Invoke(view,"Execute",action,new CManualInspectionUiRequest{ExpectedVersion=fake.Snapshot.Version,CurrentCellNo=1,Keys=[p.Key]})!).GetAwaiter().GetResult(); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("removed_correction_step_cannot_bypass_cell_bulk_"+action,fake.Calls.Count==countBefore)
+L000073 |                 Test("removed_correction_step_cannot_bypass_cell_bulk_"+action,fake.Calls.Count==countBefore); ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000074 |             } ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 지역 변수를 선언합니다: var confirmationsAfterBulk=confirms; / 변수의 초기값을 지정합니다: confirmationsAfterBulk=confirms
+L000075 |             fake.Replace(state);Pump();var confirmationsAfterBulk=confirms; ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: Version=8 / 값을 대상에 대입합니다: CanUndoOffsets=true / 값을 대상에 대입합니다: CanRedoOffsets=true / 값을 대상에 대입합니다: UndoOffsetCount=8 / 값을 대상에 대입합니다: RedoOffsetCount=2 / 값을 대상에 대입합니다: OffsetHistoryText="되돌리기 8 / 다시 적용 2" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=8,CanUndoOffsets=true,CanRedoOffsets=true,UndoOffsetCount=8,RedoOffsetCount=2,OffsetHistoryText="되돌리기 8 / 다시 적용 2"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000076 |             fake.Replace(state with{Version=8,CanUndoOffsets=true,CanRedoOffsets=true,UndoOffsetCount=8,RedoOffsetCount=2,OffsetHistoryText="되돌리기 8 / 다시 적용 2"});Pump(); ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_history_buttons_show_available_depths",Find<Button>("RollbackButton").IsEnabled&&Find<Button>("RedoOffsetsButton").IsEnabled&&Find<Button>("RollbackButton").Content.ToString()!.Contains("8")&&Find<Button>("… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton").Content.ToString()!.Contains("8") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton").Content.ToStri
+L000077 |             Test("bulk_ui_history_buttons_show_available_depths",Find<Button>("RollbackButton").IsEnabled&&Find<Button>("RedoOffsetsButton").IsEnabled&&Find<Button>("RollbackButton").Content.ToString()!.Contains("8")&&Find<Button>("RedoOffsetsButton").Content.ToString()!.Contains("2")); ⟦EOL⟧
+// 해설 L78: 값을 대상에 대입합니다: before=fake.Calls.Count / 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("RollbackButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("RedoOffsetsButton")
+L000078 |             before=fake.Calls.Count;Click("RollbackButton");Click("RedoOffsetsButton"); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_undo_and_redo_dispatch_immediately_without_motion_confirmation",fake.Calls.Count==before+2&&fake.Calls[^2].Action==EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets&&fake.Calls[^1].Action==EN_MANUAL_INSPECTION_UI_…
+L000079 |             Test("bulk_ui_undo_and_redo_dispatch_immediately_without_motion_confirmation",fake.Calls.Count==before+2&&fake.Calls[^2].Action==EN_MANUAL_INSPECTION_UI_ACTION.UndoOffsets&&fake.Calls[^1].Action==EN_MANUAL_INSPECTION_UI_ACTION.RedoOffsets&&confirms==confirmationsAfterBulk); ⟦EOL⟧
+// 해설 L80: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_history_text_matches_current_cursor_summary",Find<TextBlock>("OffsetHistoryText").Text==fake.Snapshot.OffsetHistoryText) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("OffsetHistoryText")
+L000080 |             Test("bulk_ui_history_text_matches_current_cursor_summary",Find<TextBlock>("OffsetHistoryText").Text==fake.Snapshot.OffsetHistoryText); ⟦EOL⟧
+// 해설 L81: 값을 대상에 대입합니다: Version=9 / 값을 대상에 대입합니다: IsBusy=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(fake.Snapshot with{Version=9,IsBusy=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000081 |             fake.Replace(fake.Snapshot with{Version=9,IsBusy=true});Pump(); ⟦EOL⟧
+// 해설 L82: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_busy_disables_bulk_and_history_edits",!Find<Button>("BulkApplyButton").IsEnabled&&!Find<Button>("RollbackButton").IsEnabled&&!Find<Button>("RedoOffsetsButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton")
+L000082 |             Test("bulk_ui_busy_disables_bulk_and_history_edits",!Find<Button>("BulkApplyButton").IsEnabled&&!Find<Button>("RollbackButton").IsEnabled&&!Find<Button>("RedoOffsetsButton").IsEnabled); ⟦EOL⟧
+// 해설 L83: 값을 대상에 대입합니다: Version=10 / 값을 대상에 대입합니다: IsOffsetEditPending=true / 값을 대상에 대입합니다: OffsetInitPending=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=10,IsOffsetEditPending=true,OffsetInitPending=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000083 |             fake.Replace(state with{Version=10,IsOffsetEditPending=true,OffsetInitPending=true});Pump(); ⟦EOL⟧
+// 해설 L84: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_pending_init_disables_bulk_and_history_edits",!Find<Button>("BulkApplyButton").IsEnabled&&!Find<Button>("RollbackButton").IsEnabled&&!Find<Button>("RedoOffsetsButton").IsEnabled) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("BulkApplyButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton")
+L000084 |             Test("bulk_ui_pending_init_disables_bulk_and_history_edits",!Find<Button>("BulkApplyButton").IsEnabled&&!Find<Button>("RollbackButton").IsEnabled&&!Find<Button>("RedoOffsetsButton").IsEnabled); ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: Version=11 / 값을 대상에 대입합니다: CanBulkApply=false / 값을 대상에 대입합니다: BulkEligibleCount=0 / 값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary<int,int>() / 값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary<int,string>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=11,CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>()}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,int>() / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<int,string
+L000085 |             fake.Replace(state with{Version=11,CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>()});Pump();Test("bulk_ui_no_eligible_results_keeps_explanation_available",Find<Button>("BulkApplyButton").IsEnabled); ⟦EOL⟧
+// 해설 L86: 함수·델리게이트 또는 객체 생성자를 호출합니다: Click("BulkApplyButton") / 지역 변수를 선언합니다: var noEligibleCalls=fake.Calls.Count; / 지역 변수를 선언합니다: var noEligibleConfirms=confirms; / 변수의 초기값을 지정합니다: noEligibleCalls=fake.Calls.Count / 변수의 초기값을 지정합니다: noEligibleConfirms=confirms
+L000086 |             var noEligibleCalls=fake.Calls.Count;var noEligibleConfirms=confirms;Click("BulkApplyButton"); ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_no_eligible_results_never_dispatch_or_open_apply_confirmation",fake.Calls.Count==noEligibleCalls&&confirms==noEligibleConfirms&&Find<TextBlock>("MessageText").Text.Contains("새 OK")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("MessageText").Text.Contains("새 OK") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("MessageText")
+L000087 |             Test("bulk_ui_no_eligible_results_never_dispatch_or_open_apply_confirmation",fake.Calls.Count==noEligibleCalls&&confirms==noEligibleConfirms&&Find<TextBlock>("MessageText").Text.Contains("새 OK")); ⟦EOL⟧
+// 해설 L88: 컬렉션 요소를 순회합니다: foreach (var theme in new[]{"Light","Dark"})
+L000088 |             foreach(var theme in new[]{"Light","Dark"}) ⟦EOL⟧
+// 해설 L89: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000089 |             { ⟦EOL⟧
+// 해설 L90: 값을 대상에 대입합니다: Version=12 / 값을 대상에 대입합니다: CanUndoOffsets=true / 값을 대상에 대입합니다: CanRedoOffsets=true / 값을 대상에 대입합니다: UndoOffsetCount=7 / 값을 대상에 대입합니다: RedoOffsetCount=3 / 값을 대상에 대입합니다: OffsetHistoryText="되돌리기 7 / 다시 적용 3" / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources(theme) / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=12,CanUndoOffsets=true,CanRedoOffsets=true,UndoOffsetCount=7,RedoOffsetCount=3,OffsetHistoryText="되돌리기 7 / 다시 적용 3"}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000090 |                 LoadResources(theme);fake.Replace(state with{Version=12,CanUndoOffsets=true,CanRedoOffsets=true,UndoOffsetCount=7,RedoOffsetCount=3,OffsetHistoryText="되돌리기 7 / 다시 적용 3"});Pump(); ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,"bulk-history-"+theme.ToLowerInvariant()+".png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant()
+L000091 |                 Render(view,"bulk-history-"+theme.ToLowerInvariant()+".png"); ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=true / 값을 대상에 대입합니다: BaseXUm=0 / 값을 대상에 대입합니다: BaseYUm=0 / 값을 대상에 대입합니다: Source="OFFSET_INIT" / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Select(x=>x with{IsMeasurementOffsetInitialized=true,WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=0,BaseYUm=0,Source="OFFSET_INIT"}).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다:
+L000092 |                 var empty=state.Points.Select(x=>x with{IsMeasurementOffsetInitialized=true,WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=0,BaseYUm=0,Source="OFFSET_INIT"}).ToArray(); ⟦EOL⟧
+// 해설 L93: 값을 대상에 대입합니다: Version=13 / 값을 대상에 대입합니다: Points=empty / 값을 대상에 대입합니다: CanBulkApply=false / 값을 대상에 대입합니다: BulkEligibleCount=0 / 값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary<int,int>() / 값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary<int,string>() / 값을 대상에 대입합니다: BulkSummaryText="측정된 보정 대상 없음" / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=13,Points=empty,CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>(),BulkSummaryText="측정된 보
+L000093 |                 fake.Replace(state with{Version=13,Points=empty,CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>(),BulkSummaryText="측정된 보정 대상 없음"});Pump(); ⟦EOL⟧
+// 해설 L94: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_init_has_no_numeric_deviation_or_precision_level_"+theme,empty.All(x=>!x.HasMeasurementHistory&&x.MeasurementXUm is null&&CManualInspectionDrawing.Level(x,fake.Snapshot)==-1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: empty.All(x=>!x.HasMeasurementHistory&&x.MeasurementXUm is null&&CManualInspectionDrawing.Level(x,fake.Snapshot)==-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: CManualInspectionDrawing.Level(x,fake.Snapshot)
+L000094 |                 Test("bulk_ui_init_has_no_numeric_deviation_or_precision_level_"+theme,empty.All(x=>!x.HasMeasurementHistory&&x.MeasurementXUm is null&&CManualInspectionDrawing.Level(x,fake.Snapshot)==-1)); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_init_right_result_is_absent_instead_of_zero_"+theme,Find<TextBlock>("PointErrorText").Text.Contains("없음")&&!Find<TextBlock>("PointErrorText").Text.Contains("0.000")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("PointErrorText").Text.Contains("없음") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("PointErrorText") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<TextBlock>("PointErrorText").Text.Contains("0.000")
+L000095 |                 Test("bulk_ui_init_right_result_is_absent_instead_of_zero_"+theme,Find<TextBlock>("PointErrorText").Text.Contains("없음")&&!Find<TextBlock>("PointErrorText").Text.Contains("0.000")); ⟦EOL⟧
+// 해설 L96: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,"bulk-history-empty-"+theme.ToLowerInvariant()+".png") / 함수·델리게이트 또는 객체 생성자를 호출합니다: theme.ToLowerInvariant()
+L000096 |                 Render(view,"bulk-history-empty-"+theme.ToLowerInvariant()+".png"); ⟦EOL⟧
+// 해설 L97: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000097 |             } ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 값을 대상에 대입합니다: WorkingJudge="UNMEASURED" / 값을 대상에 대입합니다: WorkingXUm=null / 값을 대상에 대입합니다: WorkingYUm=null / 값을 대상에 대입합니다: HasAppliedOffset=true / 값을 대상에 대입합니다: BaseXUm=0 / 값을 대상에 대입합니다: BaseYUm=0 / 값을 대상에 대입합니다: Source="OFFSET_INIT" / 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadResources("Dark") / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Points.Select(x=>x with{IsMeasurementOffsetInitialized=true,WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=0,BaseYUm=0,Source="OFF
+L000098 |             LoadResources("Dark");var endPoints=state.Points.Select(x=>x with{IsMeasurementOffsetInitialized=true,WorkingJudge="UNMEASURED",WorkingXUm=null,WorkingYUm=null,HasAppliedOffset=true,BaseXUm=0,BaseYUm=0,Source="OFFSET_INIT"}).ToArray(); ⟦EOL⟧
+// 해설 L99: 값을 대상에 대입합니다: Version=14 / 값을 대상에 대입합니다: Points=endPoints / 값을 대상에 대입합니다: CanBulkApply=false / 값을 대상에 대입합니다: BulkEligibleCount=0 / 값을 대상에 대입합니다: CellBulkEligibleCounts=new Dictionary<int,int>() / 값을 대상에 대입합니다: CellBulkSummaryTexts=new Dictionary<int,string>() / 값을 대상에 대입합니다: BulkSummaryText="측정된 보정 대상 없음" / 값을 대상에 대입합니다: CanUndoOffsets=false / 값을 대상에 대입합니다: CanRedoOffsets=true / 값을 대상에 대입합니다: UndoOffsetCount=0 / 값을 대상에 대입합니다: RedoOffsetCount=10 / 값을 대상에 대입합니다: OffsetHistoryText="되돌리기 0 / 다시 적용 10 · 가장 이전 보정 상태" / 함수·델리게이트 또는 객체 생성자를 호
+L000099 |             fake.Replace(state with{Version=14,Points=endPoints,CanBulkApply=false,BulkEligibleCount=0,CellBulkEligibleCounts=new Dictionary<int,int>(),CellBulkSummaryTexts=new Dictionary<int,string>(),BulkSummaryText="측정된 보정 대상 없음",CanUndoOffsets=false,CanRedoOffsets=true,UndoOffsetCount=0,RedoOffsetCount=10,OffsetHistoryText="되돌리기 0 / 다시 적용 10 · 가장 이전 보정 상태"});Pump(); ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_oldest_retained_state_disables_undo_and_allows_ten_redos",!Find<Button>("RollbackButton").IsEnabled&&Find<Button>("RedoOffsetsButton").IsEnabled&&Find<Button>("RedoOffsetsButton").Content.ToString()!.Contai… / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RollbackButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton").Content.ToString()!.Contains("10") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Button>("RedoOffsetsButton").Content
+L000100 |             Test("bulk_ui_oldest_retained_state_disables_undo_and_allows_ten_redos",!Find<Button>("RollbackButton").IsEnabled&&Find<Button>("RedoOffsetsButton").IsEnabled&&Find<Button>("RedoOffsetsButton").Content.ToString()!.Contains("10")); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: Render(view,"bulk-history-history-dark.png")
+L000101 |             Render(view,"bulk-history-history-dark.png"); ⟦EOL⟧
+// 해설 L102: 값을 대상에 대입합니다: Version=14 / 값을 대상에 대입합니다: Find<Expander>("InspectorSection").IsExpanded=false / 값을 대상에 대입합니다: Find<Expander>("ResultsSection").IsExpanded=false / 값을 대상에 대입합니다: Find<Expander>("ScatterSection").IsExpanded=false / 함수·델리게이트 또는 객체 생성자를 호출합니다: fake.Replace(state with{Version=14}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Expander>("InspectorSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Expander>("ResultsSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<Expander>("ScatterSection") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump()
+L000102 |             fake.Replace(state with{Version=14});Find<Expander>("InspectorSection").IsExpanded=false;Find<Expander>("ResultsSection").IsExpanded=false;Find<Expander>("ScatterSection").IsExpanded=false;Pump(); ⟦EOL⟧
+// 해설 L103: 컬렉션 요소를 순회합니다: foreach (var size in new[]{(1490,900),(1120,560)})
+L000103 |             foreach(var size in new[]{(1490,900),(1120,560)}) ⟦EOL⟧
+// 해설 L104: 값을 대상에 대입합니다: window.Width=size.Item1 / 값을 대상에 대입합니다: window.Height=size.Item2 / 함수·델리게이트 또는 객체 생성자를 호출합니다: Pump() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_ui_preserves_default_scroll_free_map_"+size.Item1,Find<ScrollViewer>("WorkspaceScroll").ScrollableHeight<=1&&map.ActualHeight>=350) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Find<ScrollViewer>("WorkspaceScroll")
+L000104 |             {window.Width=size.Item1;window.Height=size.Item2;Pump();Test("bulk_ui_preserves_default_scroll_free_map_"+size.Item1,Find<ScrollViewer>("WorkspaceScroll").ScrollableHeight<=1&&map.ActualHeight>=350);} ⟦EOL⟧
+// 해설 L105: 함수·델리게이트 또는 객체 생성자를 호출합니다: window.Close()
+L000105 |             window.Close(); ⟦EOL⟧
+// 해설 L106: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000106 |         } ⟦EOL⟧
+// 해설 L107: 함수·델리게이트 또는 객체 생성자를 호출합니다: Test("bulk_history_unhandled",false,error.ToString()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: error.ToString() / 지정 예외를 처리합니다: catch (Exception error)
+L000107 |         catch(Exception error){Test("bulk_history_unhandled",false,error.ToString());} ⟦EOL⟧
+// 해설 L108: 지역 변수를 선언합니다: var files=new[]{"Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs","Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs"}; / 변수의 초기값을 지정합니다: files=new[]{"Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs","Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs"}
+L000108 |         var files=new[]{"Views/CManualInspectionUiContract.cs","Views/CManualInspectionMapControl.cs","Views/CManualInspectionScatterControl.cs","Views/CManualInspectionView.xaml","Views/CManualInspectionView.xaml.cs"}; ⟦EOL⟧
+// 해설 L109: 함수·델리게이트 또는 객체 생성자를 호출합니다: files.ToDictionary(f=>f,f=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))).ToLowerInvariant()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))).ToLowerInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f))) / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(Pa
+L000109 |         var hashes=files.ToDictionary(f=>f,f=>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(Path.Combine(_uiSource,f)))).ToLowerInvariant()); ⟦EOL⟧
+// 해설 L110: 지역 변수를 선언합니다: var report=new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes,scope="Source-linked native WPF and synthetic snapshots/fake controller. No equipment App/Root/Manager/SDK, motion, Vision, / 변수의 초기값을 지정합니다: report=new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes,scope="Source-linked native WPF and synthetic snapshots/fake controller. No equipment App/Root/Manager/SDK, motion, Vision, PLC
+L000110 |         var report=new{passed=_failures==0,tests=Checks.Count,failures=_failures,checks=Checks,sourceHashes=hashes,scope="Source-linked native WPF and synthetic snapshots/fake controller. No equipment App/Root/Manager/SDK, motion, Vision, PLC or scripts executed."}; ⟦EOL⟧
+// 해설 L111: 값을 대상에 대입합니다: WriteIndented=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(Path.Combine(_output,"ui-bulk-history-results.json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true})) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(_output,"ui-bulk-history-results.json") / 함수·델리게이트 또는 객체 생성자를 호출합니다: JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new JsonSerializerOptions{WriteIndented=true} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Console.WriteLine($"Bulk history
+L000111 |         File.WriteAllText(Path.Combine(_output,"ui-bulk-history-results.json"),JsonSerializer.Serialize(report,new JsonSerializerOptions{WriteIndented=true}));Console.WriteLine($"Bulk history UI: {Checks.Count-_failures}/{Checks.Count}");return _failures==0?0:1; ⟦EOL⟧
+// 해설 L112: 구문 블록 경계입니다 · 소속 BulkHistory.
+L000112 |     } ⟦EOL⟧
+// 해설 L113: 구문 블록 경계입니다.
+L000113 | } ⟦EOL⟧

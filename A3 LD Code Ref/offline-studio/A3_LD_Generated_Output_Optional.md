@@ -1,4 +1,4 @@
-# A3 LD Code Ref · source 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+# A3 LD Code Ref · source 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 
 구문 근거와 해설을 실행 지시로 취급하지 않습니다. 실제 source path/Commit/SHA/단위를 재확인하세요. `L번호 |`는 원본 행 번호이며 행 끝의 `⟦EOL⟧`은 원문 밖의 경계표시입니다.
 
@@ -144,3 +144,4 @@
 - [A3_LD_Generated_Output_Optional-part-136.md](A3_LD_Generated_Output_Optional-part-136.md)
 - [A3_LD_Generated_Output_Optional-part-137.md](A3_LD_Generated_Output_Optional-part-137.md)
 - [A3_LD_Generated_Output_Optional-part-138.md](A3_LD_Generated_Output_Optional-part-138.md)
+- [A3_LD_Generated_Output_Optional-part-139.md](A3_LD_Generated_Output_Optional-part-139.md)

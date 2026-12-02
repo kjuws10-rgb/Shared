@@ -1,0 +1,132 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/PerformanceSafetyCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000003 | internal static partial class Program ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000005 |     private static void RunPerformanceSafetyChecks() ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000006 |     { ⟦EOL⟧
+// 해설 L7: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operation_preview_is_local_to_workspace_even_for_identical_loaded_data",()=> { var a=Workspace();var b=Workspace();var preview=a.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); Throws(()=>b.BeginO…
+L000007 |         Check("operation_preview_is_local_to_workspace_even_for_identical_loaded_data",()=> ⟦EOL⟧
+// 해설 L8: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000008 |         { ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: a.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 지역 변수를 선언합니다: var a=Workspace(); / 지역 변수를 선언합니다: var b=Workspace(); / 지역 변수를 선언합니다: var preview=a.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); / 변수의 초기값을 지정합니다: a=Workspace() / 변수의 초기값을 지정합니다: b=Workspace() / 변수의 초기값을 지정합니다: preview=a.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)])
+L000009 |             var a=Workspace();var b=Workspace();var preview=a.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); ⟦EOL⟧
+// 해설 L10: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>b.BeginOperation(preview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: b.BeginOperation(preview)
+L000010 |             Throws(()=>b.BeginOperation(preview)); ⟦EOL⟧
+// 해설 L11: 값을 대상에 대입합니다: _=a.Points / 값을 대상에 대입합니다: _=a.ActiveOffsets / 값을 대상에 대입합니다: _=a.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: a.CaptureSession()
+L000011 |             _=a.Points;_=a.ActiveOffsets;_=a.CaptureSession(); // Reads must not invalidate a legitimate preview. ⟦EOL⟧
+// 해설 L12: 함수·델리게이트 또는 객체 생성자를 호출합니다: a.BeginOperation(preview) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(started.Keys.SequenceEqual([Key(1)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: started.Keys.SequenceEqual([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: a.CompleteOperation(started.Id,EN_MANUAL_OPERATION_STATE.Stopped) / 지역 변수를 선언합니다: var started=a.BeginOperation(preview); / 변수의 초기값을 지정합니다: started=a.BeginOperation(preview)
+L000012 |             var started=a.BeginOperation(preview);True(started.Keys.SequenceEqual([Key(1)]));a.CompleteOperation(started.Id,EN_MANUAL_OPERATION_STATE.Stopped); ⟦EOL⟧
+// 해설 L13: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000013 |         }); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("same_frame_reload_never_resurrects_an_earlier_operation_preview",()=> { var w=Workspace();var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)]); w.Load(Initial,w.Points,w.ActiveOffsets,DefaultL…
+L000014 |         Check("same_frame_reload_never_resurrects_an_earlier_operation_preview",()=> ⟦EOL⟧
+// 해설 L15: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000015 |         { ⟦EOL⟧
+// 해설 L16: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)]); / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)])
+L000016 |             var w=Workspace();var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)]); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Load(Initial,w.Points,w.ActiveOffsets,DefaultLimits,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BeginOperation(preview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(preview)
+L000017 |             w.Load(Initial,w.Points,w.ActiveOffsets,DefaultLimits,InsideField);Throws(()=>w.BeginOperation(preview)); ⟦EOL⟧
+// 해설 L18: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)])).Keys.Single()==Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)])).Keys.Single() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1)
+L000018 |             True(w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.Measure,[Key(1)])).Keys.Single()==Key(1)); ⟦EOL⟧
+// 해설 L19: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000019 |         }); ⟦EOL⟧
+// 해설 L20: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("same_frame_session_restore_never_resurrects_an_earlier_operation_preview",()=> { var w=Workspace();var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]);var session=w.CaptureSession(); w.Re…
+L000020 |         Check("same_frame_session_restore_never_resurrects_an_earlier_operation_preview",()=> ⟦EOL⟧
+// 해설 L21: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000021 |         { ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); / 지역 변수를 선언합니다: var session=w.CaptureSession(); / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 변수의 초기값을 지정합니다: se
+L000022 |             var w=Workspace();var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]);var session=w.CaptureSession(); ⟦EOL⟧
+// 해설 L23: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RestoreSession(session,Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BeginOperation(preview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(preview)
+L000023 |             w.RestoreSession(session,Initial,w.Points,w.ActiveOffsets,InsideField);Throws(()=>w.BeginOperation(preview)); ⟦EOL⟧
+// 해설 L24: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000024 |         }); ⟦EOL⟧
+// 해설 L25: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("measurement_and_limit_changes_reject_old_operation_previews",()=> { foreach(var change in new Action<CManualInspectionWorkspace>[] {w=>w.RecordMeasurement(Key(1),Measurement(2,1,raw:"FRESH_FOR_STAMP")),w=>w.SetLim…
+L000025 |         Check("measurement_and_limit_changes_reject_old_operation_previews",()=> ⟦EOL⟧
+// 해설 L26: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000026 |         { ⟦EOL⟧
+// 해설 L27: 컬렉션 요소를 순회합니다: foreach (var change in new Action<CManualInspectionWorkspace>[] {w=>w.RecordMeasurement(Key(1),Measurement(2,1,raw:"FRESH_FOR_STAMP")),w=>w.SetLimits(DefaultLimits with{MaxDeltaUm=29})})
+L000027 |             foreach(var change in new Action<CManualInspectionWorkspace>[] ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: MaxDeltaUm=29 / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1),Measurement(2,1,raw:"FRESH_FOR_STAMP")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(2,1,raw:"FRESH_FOR_STAMP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.SetLimits(DefaultLimits with{MaxDeltaUm=29})
+L000028 |                 {w=>w.RecordMeasurement(Key(1),Measurement(2,1,raw:"FRESH_FOR_STAMP")),w=>w.SetLimits(DefaultLimits with{MaxDeltaUm=29})}) ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: change(w) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BeginOperation(preview)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(preview) / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: preview=w.PreviewOperation(EN
+L000029 |             {var w=Workspace();var preview=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]);change(w);Throws(()=>w.BeginOperation(preview));} ⟦EOL⟧
+// 해설 L30: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000030 |         }); ⟦EOL⟧
+// 해설 L31: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("stopped_operation_and_new_candidate_changes_reject_old_operation_previews",()=> { var w=Workspace();var old=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); var active=w.BeginOperation(w.PreviewO…
+L000031 |         Check("stopped_operation_and_new_candidate_changes_reject_old_operation_previews",()=> ⟦EOL⟧
+// 해설 L32: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000032 |         { ⟦EOL⟧
+// 해설 L33: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var old=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: old=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)])
+L000033 |             var w=Workspace();var old=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]); ⟦EOL⟧
+// 해설 L34: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(2)])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CompleteOperation(active.Id,EN_MANUAL_OPERATION_STATE.Stopped) / 지역 변수를 선언합니다: var active=w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(2)])); / 변수의 초기값을 지정합니다: active=w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMe
+L000034 |             var active=w.BeginOperation(w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(2)]));w.CompleteOperation(active.Id,EN_MANUAL_OPERATION_STATE.Stopped); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BeginOperation(old)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(old)
+L000035 |             Throws(()=>w.BeginOperation(old)); ⟦EOL⟧
+// 해설 L36: 값을 대상에 대입합니다: w=Workspace() / 값을 대상에 대입합니다: old=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.BeginOperation(old)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BeginOperation(old)
+L000036 |             w=Workspace();old=w.PreviewOperation(EN_MANUAL_OPERATION_KIND.MoveMeasure,[Key(1)]);w.BuildDirectCandidate([Key(2)]);Throws(()=>w.BeginOperation(old)); ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000037 |         }); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("cached_point_and_offset_snapshots_are_readonly_and_previous_values_do_not_change",()=> { var w=Workspace();var points=w.Points;var values=w.ActiveOffsets;var point=points.Single(p=>p.Key==Key(1)); Throws(()=>((ILi…
+L000038 |         Check("cached_point_and_offset_snapshots_are_readonly_and_previous_values_do_not_change",()=> ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Single(p=>p.Key==Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var points=w.Points; / 지역 변수를 선언합니다: var values=w.ActiveOffsets; / 지역 변수를 선언합니다: var point=points.Single(p=>p.Key==Key(1)); / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: points=w.Points / 변수의 초기값을 지정합니다: values=w.ActiveOffsets / 변수의 초기값을 지정합니다: point=points.Single(p=>p.Key==Key(1))
+L000040 |             var w=Workspace();var points=w.Points;var values=w.ActiveOffsets;var point=points.Single(p=>p.Key==Key(1)); ⟦EOL⟧
+// 해설 L41: 값을 대상에 대입합니다: ((IList<ST_MANUAL_POINT>)points)[0]=Point(4) / 값을 대상에 대입합니다: ((IDictionary<string,ST_MANUAL_OFFSET>)values)[Key(1)]=new(99,99) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>((IList<ST_MANUAL_POINT>)points)[0]=Point(4)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(4) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>((IDictionary<string,ST_MANUAL_OFFSET>)values)[Key(1)]=new(99,99)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(99,99)
+L000041 |             Throws(()=>((IList<ST_MANUAL_POINT>)points)[0]=Point(4));Throws(()=>((IDictionary<string,ST_MANUAL_OFFSET>)values)[Key(1)]=new(99,99)); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1),Measurement(7,1,raw:"NEW_CACHE_POINT")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(7,1,raw:"NEW_CACHE_POINT")
+L000042 |             w.RecordMeasurement(Key(1),Measurement(7,1,raw:"NEW_CACHE_POINT")); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(points.Single(p=>p.Key==Key(1))==point&&point.ErrorXUm==3&&w.Points.Single(p=>p.Key==Key(1)).ErrorXUm==7) / 함수·델리게이트 또는 객체 생성자를 호출합니다: points.Single(p=>p.Key==Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Single(p=>p.Key==Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(values[Key(1)],0,0)
+L000043 |             True(points.Single(p=>p.Key==Key(1))==point&&point.ErrorXUm==3&&w.Points.Single(p=>p.Key==Key(1)).ErrorXUm==7);Offset(values[Key(1)],0,0); ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000044 |         }); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("offset_save_init_and_undo_refresh_caches_without_mutating_previous_snapshots",()=> { static void Save(CManualInspectionWorkspace w,string id) {True(w.ValidateCandidate(false).Ok);var snapshot=w.CreateApplySnapshot…
+L000045 |         Check("offset_save_init_and_undo_refresh_caches_without_mutating_previous_snapshots",()=> ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 선언·서명/매개변수·접근 조건입니다 · void Save(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, string)
+L000047 |             static void Save(CManualInspectionWorkspace w,string id) ⟦EOL⟧
+// 해설 L48: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(snapshot,id,"cache public state verification") / 지역 변수를 선언합니다: var snapshot=w.CreateApplySnapshot(false); / 변수의 초기값을 지정합니다: snapshot=w.CreateApplySnapshot(false)
+L000048 |             {True(w.ValidateCandidate(false).Ok);var snapshot=w.CreateApplySnapshot(false);w.CommitApplied(snapshot,id,"cache public state verification");} ⟦EOL⟧
+// 해설 L49: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,"CACHE-SAVED") / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var original=w.ActiveOffsets; / 지역 변수를 선언합니다: var originalPoints=w.Points; / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: original=w.ActiveOffsets / 변수의 초기값을 지정합니다: originalPoints=w.Points
+L000049 |             var w=Workspace();var original=w.ActiveOffsets;var originalPoints=w.Points;w.BuildDirectCandidate([Key(1)]);Save(w,"CACHE-SAVED"); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(saved[Key(1)],3,-2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(original[Key(1)],0,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!originalPoints.Single(p=>p.Key==Key(1)).HasAppliedOffsetEvidence) / 함수·델리게이트 또는 객체 생성자를 호출합니다: originalPoints.Single(p=>p.Key==Key(1)) / 지역 변수를 선언합니다: var saved=w.ActiveOffsets; / 지역 변수를 선언합니다: var savedPoints=w.Points; / 변수의 초기값을 지정합니다: saved=w.ActiveOffsets / 변수의 초기값을 지정합니다: savedPoints=w.Points
+L000050 |             var saved=w.ActiveOffsets;var savedPoints=w.Points;Offset(saved[Key(1)],3,-2);Offset(original[Key(1)],0,0);True(!originalPoints.Single(p=>p.Key==Key(1)).HasAppliedOffsetEvidence); ⟦EOL⟧
+// 해설 L51: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildScopedOffsetReplacementCandidate(1,w.ActiveOffsets,w.ActiveInitializedOffsetKeys.ToHashSet(),"current Cell Init",true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ActiveInitializedOffsetKeys.ToHashSet() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Save(w,"CACHE-INIT")
+L000051 |             w.BuildScopedOffsetReplacementCandidate(1,w.ActiveOffsets,w.ActiveInitializedOffsetKeys.ToHashSet(),"current Cell Init",true);Save(w,"CACHE-INIT"); ⟦EOL⟧
+// 해설 L52: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],0,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(saved[Key(1)],3,-2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.Points.Single(p=>p.Key==Key(1)).IsMeasurementOffsetInitialized&&!savedPoints.Single(p=>p.Key==Key(1)).IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Single(p=>p.Key==Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: savedPoints.Single(p=>p.Key==Key(1))
+L000052 |             Offset(w.ActiveOffsets[Key(1)],0,0);Offset(saved[Key(1)],3,-2);True(w.Points.Single(p=>p.Key==Key(1)).IsMeasurementOffsetInitialized&&!savedPoints.Single(p=>p.Key==Key(1)).IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateRestorePreviousSnapshot() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitRestored(restore,"CACHE-UNDO","undo") / 지역 변수를 선언합니다: var initialized=w.ActiveOffsets; / 지역 변수를 선언합니다: var restore=w.CreateRestorePreviousSnapshot(); / 변수의 초기값을 지정합니다: initialized=w.ActiveOffsets / 변수의 초기값을 지정합니다: restore=w.CreateRestorePreviousSnapshot()
+L000053 |             var initialized=w.ActiveOffsets;var restore=w.CreateRestorePreviousSnapshot();w.CommitRestored(restore,"CACHE-UNDO","undo"); ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],3,-2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(initialized[Key(1)],0,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.Points.Single(p=>p.Key==Key(1)).IsMeasurementOffsetInitialized) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.Points.Single(p=>p.Key==Key(1))
+L000054 |             Offset(w.ActiveOffsets[Key(1)],3,-2);Offset(initialized[Key(1)],0,0);True(!w.Points.Single(p=>p.Key==Key(1)).IsMeasurementOffsetInitialized); ⟦EOL⟧
+// 해설 L55: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000055 |         }); ⟦EOL⟧
+// 해설 L56: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("persisted_candidate_source_fingerprint_still_rejects_changed_raw_and_limits",()=> { foreach(var change in new Action<CManualInspectionWorkspace>[] {w=>w.RecordMeasurement(Key(1),Measurement(2,1,raw:"CHANGED_PERSIS…
+L000056 |         Check("persisted_candidate_source_fingerprint_still_rejects_changed_raw_and_limits",()=> ⟦EOL⟧
+// 해설 L57: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000057 |         { ⟦EOL⟧
+// 해설 L58: 컬렉션 요소를 순회합니다: foreach (var change in new Action<CManualInspectionWorkspace>[] {w=>w.RecordMeasurement(Key(1),Measurement(2,1,raw:"CHANGED_PERSISTED_PROOF")),w=>w.SetLimits(DefaultLimits with{MaxTotalUm=199})})
+L000058 |             foreach(var change in new Action<CManualInspectionWorkspace>[] ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: MaxTotalUm=199 / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1),Measurement(2,1,raw:"CHANGED_PERSISTED_PROOF")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(2,1,raw:"CHANGED_PERSISTED_PROOF") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.SetLimits(DefaultLimits with{MaxTotalUm=199})
+L000059 |                 {w=>w.RecordMeasurement(Key(1),Measurement(2,1,raw:"CHANGED_PERSISTED_PROOF")),w=>w.SetLimits(DefaultLimits with{MaxTotalUm=199})}) ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: change(w) / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다: var fingerprint=w.Candidate!.SourceFingerprint; / 변수의 초기값을 지정합니다: w=Workspace() / 변수의 초기값을 지정합니다: fingerprint=w.Candidate!.SourceFingerprint
+L000060 |             {var w=Workspace();w.BuildDirectCandidate([Key(1)]);True(w.ValidateCandidate(false).Ok);var fingerprint=w.Candidate!.SourceFingerprint;change(w); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok&&w.Candidate!.SourceFingerprint==fingerprint) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.CreateApplySnapshot(false)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(false)
+L000061 |                 True(!w.ValidateCandidate(false).Ok&&w.Candidate!.SourceFingerprint==fingerprint);Throws(()=>w.CreateApplySnapshot(false));} ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · void Program.RunPerformanceSafetyChecks()
+L000062 |         }); ⟦EOL⟧
+// 해설 L63: 구문 블록 경계입니다 · 소속 RunPerformanceSafetyChecks.
+L000063 |     } ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다.
+L000064 | } ⟦EOL⟧

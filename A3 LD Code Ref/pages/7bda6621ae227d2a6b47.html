@@ -1,0 +1,791 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs">Git 원본</a></p><h1>tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs</h1>
+<table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
+<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 SHA256</td><td>f8609bf60eee4986e9b1128e15a705ff8dca8213160d74333f324310669078df</td></tr>
+<tr><td>파일 분류</td><td>code</td></tr>
+<tr><td>원본 크기/행</td><td>10,740 bytes / 140 physical lines</td></tr>
+<tr><td>인코딩</td><td>utf-8-sig</td></tr>
+<tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs">고정 Commit 원본</a></td></tr>
+</tbody></table>
+<h2>파일의 역할과 읽는 순서</h2>
+<p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
+<p><img alt="파일 관계도" src="../diagrams/files/7bda6621ae227d2a6b47.svg"></p>
+<h2>네임스페이스·타입·상속</h2>
+<table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
+<tr><td>Program</td><td>ClassDeclaration</td><td>6–140</td><td>Program</td></tr>
+</tbody></table>
+<h2>멤버 빠른 목록</h2>
+<table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
+<tr><td>RunHardeningCases</td><td>MethodDeclaration</td><td>L8–137</td><td>System.Threading.Tasks.Task Program.RunHardeningCases()</td></tr>
+<tr><td>Write</td><td>LocalFunctionStatement</td><td>L34–34</td><td>System.Threading.Tasks.Task&lt;bool&gt; Write(Drilling.File.ReviewOffset.CReviewOffsetFile, string, int)</td></tr>
+<tr><td>Hash</td><td>MethodDeclaration</td><td>L139–139</td><td>string Program.Hash(string)</td></tr>
+</tbody></table>
+<h2>멤버별 상세 계약·호출·처리 해설</h2>
+<h3 id="L8">MethodDeclaration <code>RunHardeningCases</code> · L8–137</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L8-L137">tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:8–137</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task Program.RunHardeningCases()</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static, async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:132:ClassDeclaration</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>10</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>12</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>12</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>12</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>13</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>14</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>14</td><td>Hash</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>15</td><td>Near</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>16</td><td>f.Store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>16</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>16</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>17</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>18</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>18</td><td>Hash</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>18</td><td>Near</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>20</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>22</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>22</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>22</td><td>Hash</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>23</td><td>File.ReadAllText</td><td>unresolved</td><td>None</td></tr>
+<tr><td>23</td><td>File.GetLastWriteTimeUtc</td><td>unresolved</td><td>None</td></tr>
+<tr><td>24</td><td>File.WriteAllText</td><td>unresolved</td><td>None</td></tr>
+<tr><td>24</td><td>text.Replace</td><td>unresolved</td><td>None</td></tr>
+<tr><td>24</td><td>new System.Text.UTF8Encoding</td><td>resolved</td><td>System.Text.UTF8Encoding.UTF8Encoding(bool)</td></tr>
+<tr><td>24</td><td>File.SetLastWriteTimeUtc</td><td>unresolved</td><td>None</td></tr>
+<tr><td>25</td><td>ThrowsAsync</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>f.Store.SaveNewIfUnchanged</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>25</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>25</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>26</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>26</td><td>ActiveCount</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>26</td><td>Near</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>26</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>28</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>30</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>30</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>30</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>31</td><td>new ManualResetEventSlim</td><td>resolved</td><td>System.Threading.ManualResetEventSlim.ManualResetEventSlim()</td></tr>
+<tr><td>31</td><td>new ManualResetEventSlim</td><td>resolved</td><td>System.Threading.ManualResetEventSlim.ManualResetEventSlim()</td></tr>
+<tr><td>32</td><td>new CReviewOffsetFile</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>32</td><td>entered.Set</td><td>resolved</td><td>void System.Threading.ManualResetEventSlim.Set()</td></tr>
+<tr><td>32</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>32</td><td>release.Wait</td><td>resolved</td><td>bool System.Threading.ManualResetEventSlim.Wait(System.TimeSpan)</td></tr>
+<tr><td>32</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>33</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>33</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>35</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;bool&gt; System.Threading.Tasks.Task.Run&lt;bool&gt;(System.Func&lt;System.Threading.Tasks.Task&lt;bool&gt;?&gt;)</td></tr>
+<tr><td>35</td><td>Write</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>35</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>36</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>36</td><td>entered.Wait</td><td>resolved</td><td>bool System.Threading.ManualResetEventSlim.Wait(System.TimeSpan)</td></tr>
+<tr><td>36</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>37</td><td>Task.Run</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;bool&gt; System.Threading.Tasks.Task.Run&lt;bool&gt;(System.Func&lt;System.Threading.Tasks.Task&lt;bool&gt;?&gt;)</td></tr>
+<tr><td>37</td><td>Write</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>37</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>38</td><td>Task.Delay</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int)</td></tr>
+<tr><td>38</td><td>release.Set</td><td>resolved</td><td>void System.Threading.ManualResetEventSlim.Set()</td></tr>
+<tr><td>39</td><td>Task.WhenAll</td><td>resolved</td><td>System.Threading.Tasks.Task&lt;bool[]&gt; System.Threading.Tasks.Task.WhenAll&lt;bool&gt;(params System.ReadOnlySpan&lt;System.Threading.Tasks.Task&lt;bool&gt;&gt;)</td></tr>
+<tr><td>39</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>39</td><td>result.Count</td><td>resolved</td><td>int System.Collections.Generic.IEnumerable&lt;bool&gt;.Count&lt;bool&gt;(System.Func&lt;bool, bool&gt;)</td></tr>
+<tr><td>39</td><td>ActiveCount</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>41</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>43</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>43</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>43</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>44</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>44</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>45</td><td>peer.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>45</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>46</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>46</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>ThrowsAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>f.Store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>47</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>47</td><td>ActiveCount</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>49</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>51</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>51</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>52</td><td>f.Store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>52</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>53</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>54</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>55</td><td>File.GetLastWriteTimeUtc</td><td>unresolved</td><td>None</td></tr>
+<tr><td>55</td><td>new FileInfo</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>56</td><td>File.WriteAllText</td><td>unresolved</td><td>None</td></tr>
+<tr><td>56</td><td>File.ReadAllText(history).Replace</td><td>unresolved</td><td>None</td></tr>
+<tr><td>56</td><td>File.ReadAllText</td><td>unresolved</td><td>None</td></tr>
+<tr><td>56</td><td>new System.Text.UTF8Encoding</td><td>resolved</td><td>System.Text.UTF8Encoding.UTF8Encoding(bool)</td></tr>
+<tr><td>56</td><td>File.SetLastWriteTimeUtc</td><td>unresolved</td><td>None</td></tr>
+<tr><td>57</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>57</td><td>new FileInfo</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>58</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>60</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>62</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>62</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>62</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>62</td><td>FixedTime.AddDays</td><td>resolved</td><td>System.DateTimeOffset System.DateTimeOffset.AddDays(double)</td></tr>
+<tr><td>63</td><td>future.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>63</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>64</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>64</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>65</td><td>Near</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>67</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>69</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>69</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>69</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>70</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>70</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>70</td><td>first.SavedAt.AddTicks</td><td>unresolved</td><td>None</td></tr>
+<tr><td>71</td><td>peer.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>71</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>71</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>71</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>73</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>75</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>75</td><td>new DateTimeOffset</td><td>resolved</td><td>System.DateTimeOffset.DateTimeOffset(int, int, int, int, int, int, int, System.TimeSpan)</td></tr>
+<tr><td>76</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>76</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>77</td><td>store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>77</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>77</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>78</td><td>store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>78</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>79</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>80</td><td>store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>80</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>81</td><td>store.RollbackLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>82</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>82</td><td>store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>83</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>83</td><td>store.FindCommittedSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>84</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>84</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>85</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>85</td><td>fresh.FindCommittedSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>87</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>89</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>89</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>90</td><td>f.Store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>90</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>91</td><td>f.Store.RollbackLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>92</td><td>new CReviewOffsetFile</td><td>resolved</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func&lt;System.DateTimeOffset&gt;?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66</td></tr>
+<tr><td>92</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>93</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>93</td><td>fresh.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>94</td><td>fresh.FindCommittedSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>95</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>95</td><td>File.Exists</td><td>unresolved</td><td>None</td></tr>
+<tr><td>97</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>99</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>99</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>99</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>100</td><td>File.Copy</td><td>unresolved</td><td>None</td></tr>
+<tr><td>100</td><td>Path.Combine</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>100</td><td>Path.GetDirectoryName</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>101</td><td>ThrowsAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>101</td><td>f.Store.SaveNew</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>101</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>101</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>101</td><td>ActiveCount</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>103</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>105</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>105</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>106</td><td>f.Store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>106</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>107</td><td>f.Store.FindSourceApplication</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>108</td><td>File.ReadAllBytes</td><td>unresolved</td><td>None</td></tr>
+<tr><td>109</td><td>new FileStream</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>110</td><td>ThrowsAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>110</td><td>f.Store.SaveNewFromSource</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>110</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>110</td><td>Source</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>111</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>111</td><td>File.ReadAllBytes(history).SequenceEqual</td><td>unresolved</td><td>None</td></tr>
+<tr><td>111</td><td>File.ReadAllBytes</td><td>unresolved</td><td>None</td></tr>
+<tr><td>112</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>112</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>112</td><td>ActiveCount</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>113</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>113</td><td>Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, &quot;*.tmp&quot;, SearchOption.AllDirectories).Any</td><td>resolved</td><td>bool System.Collections.Generic.IEnumerable&lt;string&gt;.Any&lt;string&gt;()</td></tr>
+<tr><td>113</td><td>Directory.EnumerateFiles</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>113</td><td>Path.GetDirectoryName</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>115</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>117</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>117</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>118</td><td>new FileStream</td><td>resolved</td><td>System.IO.FileStream.FileStream(string, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare, int, System.IO.FileOptions)</td></tr>
+<tr><td>120</td><td>new CancellationTokenSource</td><td>resolved</td><td>System.Threading.CancellationTokenSource.CancellationTokenSource(int)</td></tr>
+<tr><td>121</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>122</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>124</td><td>f.Store.LoadLatest</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>124</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>124</td><td>File.Exists</td><td>unresolved</td><td>None</td></tr>
+<tr><td>126</td><td>CheckAsync</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>128</td><td>Fixture</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+<tr><td>128</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>128</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>129</td><td>new ProcessStartInfo</td><td>resolved</td><td>System.Diagnostics.ProcessStartInfo.ProcessStartInfo(string)</td></tr>
+<tr><td>130</td><td>info.ArgumentList.Add</td><td>resolved</td><td>void System.Collections.ObjectModel.Collection&lt;string&gt;.Add(string)</td></tr>
+<tr><td>130</td><td>info.ArgumentList.Add</td><td>resolved</td><td>void System.Collections.ObjectModel.Collection&lt;string&gt;.Add(string)</td></tr>
+<tr><td>130</td><td>Path.Combine</td><td>resolved</td><td>string System.IO.Path.Combine(string, string)</td></tr>
+<tr><td>130</td><td>info.ArgumentList.Add</td><td>resolved</td><td>void System.Collections.ObjectModel.Collection&lt;string&gt;.Add(string)</td></tr>
+<tr><td>131</td><td>new FileStream</td><td>resolved</td><td>System.IO.FileStream.FileStream(string, System.IO.FileMode, System.IO.FileAccess, System.IO.FileShare, int, System.IO.FileOptions)</td></tr>
+<tr><td>132</td><td>Process.Start</td><td>resolved</td><td>System.Diagnostics.Process? System.Diagnostics.Process.Start(System.Diagnostics.ProcessStartInfo)</td></tr>
+<tr><td>133</td><td>File.Exists</td><td>unresolved</td><td>None</td></tr>
+<tr><td>133</td><td>Task.Delay</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int)</td></tr>
+<tr><td>134</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>134</td><td>File.Exists</td><td>unresolved</td><td>None</td></tr>
+<tr><td>134</td><td>Task.Delay</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int)</td></tr>
+<tr><td>134</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>134</td><td>File.Exists</td><td>unresolved</td><td>None</td></tr>
+<tr><td>135</td><td>held.Dispose</td><td>resolved</td><td>void System.IO.Stream.Dispose()</td></tr>
+<tr><td>135</td><td>peer.WaitForExitAsync().WaitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.TimeSpan)</td></tr>
+<tr><td>135</td><td>peer.WaitForExitAsync</td><td>resolved</td><td>System.Threading.Tasks.Task System.Diagnostics.Process.WaitForExitAsync(System.Threading.CancellationToken)</td></tr>
+<tr><td>135</td><td>TimeSpan.FromSeconds</td><td>resolved</td><td>System.TimeSpan System.TimeSpan.FromSeconds(long)</td></tr>
+<tr><td>135</td><td>True</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>135</td><td>File.Exists</td><td>unresolved</td><td>None</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>10</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;load_and_all_save_paths_return_actual_file_sha_and_precision&quot;, async () =&gt; { var f = Fixture(); var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1.234567, -2.345678)); var b = await f.Store.LoadLatest(&quot;QA&quot;); True(a.Conte</td></tr>
+<tr><td>10</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;load_and_all_save_paths_return_actual_file_sha_and_precision&quot;, async () =&gt; { var f = Fixture(); var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1.234567, -2.345678)); var b = await f.Store.LoadLatest(&quot;QA&quot;); True(a.C…</td></tr>
+<tr><td>12</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNew(&quot;QA&quot;, Rows(1.234567, -2.345678))</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(1.234567, -2.345678))</td></tr>
+<tr><td>12</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1.234567, -2.345678)</td></tr>
+<tr><td>12</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>12</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1.234567, -2.345678));</td></tr>
+<tr><td>12</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>12</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1.234567, -2.345678))</td></tr>
+<tr><td>13</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>13</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>13</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b = await f.Store.LoadLatest(&quot;QA&quot;);</td></tr>
+<tr><td>13</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b = await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(a.ContentSha256 == Hash(a.FilePath) &amp;&amp; b.ContentSha256 == a.ContentSha256)</td></tr>
+<tr><td>14</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Hash(a.FilePath)</td></tr>
+<tr><td>15</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Near(a.Rows[0].ReviewOffsetX, b.Rows[0].ReviewOffsetX, 1e-12)</td></tr>
+<tr><td>16</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2.456789, -.123456), Source(f.Root, &quot;precision&quot;), false)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2.456789, -.123456), Source(f.Root, &quot;precision&quot;), false)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2.456789, -.123456)</td></tr>
+<tr><td>16</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;precision&quot;)</td></tr>
+<tr><td>16</td><td>local-declaration</td><td>지역 변수를 선언합니다: var c = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2.456789, -.123456), Source(f.Root, &quot;precision&quot;), false);</td></tr>
+<tr><td>16</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: c = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2.456789, -.123456), Source(f.Root, &quot;precision&quot;), false)</td></tr>
+<tr><td>17</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>17</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>17</td><td>local-declaration</td><td>지역 변수를 선언합니다: var d = await f.Store.LoadLatest(&quot;QA&quot;);</td></tr>
+<tr><td>17</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: d = await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(c.ContentSha256 == Hash(c.FilePath))</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Hash(c.FilePath)</td></tr>
+<tr><td>18</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Near(c.Rows[0].ReviewOffsetX, d.Rows[0].ReviewOffsetX, 1e-12)</td></tr>
+<tr><td>20</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;cas_same_path_replacement_rejects_stale_content_hash&quot;, async () =&gt; { var f = Fixture(); var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1)); var original = Hash(a.FilePath); var text = File.ReadAllText(a.FilePath); v</td></tr>
+<tr><td>20</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;cas_same_path_replacement_rejects_stale_content_hash&quot;, async () =&gt; { var f = Fixture(); var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1)); var original = Hash(a.FilePath); var text = File.ReadAllText(a.FilePath…</td></tr>
+<tr><td>22</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>22</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Hash(a.FilePath)</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1));</td></tr>
+<tr><td>22</td><td>local-declaration</td><td>지역 변수를 선언합니다: var original = Hash(a.FilePath);</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>22</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: original = Hash(a.FilePath)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(a.FilePath)</td></tr>
+<tr><td>23</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.GetLastWriteTimeUtc(a.FilePath)</td></tr>
+<tr><td>23</td><td>local-declaration</td><td>지역 변수를 선언합니다: var text = File.ReadAllText(a.FilePath);</td></tr>
+<tr><td>23</td><td>local-declaration</td><td>지역 변수를 선언합니다: var time = File.GetLastWriteTimeUtc(a.FilePath);</td></tr>
+<tr><td>23</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: text = File.ReadAllText(a.FilePath)</td></tr>
+<tr><td>23</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: time = File.GetLastWriteTimeUtc(a.FilePath)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(a.FilePath, text.Replace(&quot;0.001000&quot;, &quot;0.009000&quot;), new System.Text.UTF8Encoding(true))</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: text.Replace(&quot;0.001000&quot;, &quot;0.009000&quot;)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new System.Text.UTF8Encoding(true)</td></tr>
+<tr><td>24</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.SetLastWriteTimeUtc(a.FilePath, time)</td></tr>
+<tr><td>25</td><td>await</td><td>비동기 완료를 기다립니다: await ThrowsAsync(() =&gt; f.Store.SaveNewIfUnchanged(&quot;QA&quot;, a.FilePath, Rows(2, 2), Source(f.Root, &quot;same-path&quot;), expectedLatestContentSha256: original))</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() =&gt; f.Store.SaveNewIfUnchanged(&quot;QA&quot;, a.FilePath, Rows(2, 2), Source(f.Root, &quot;same-path&quot;), expectedLatestContentSha256: original))</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewIfUnchanged(&quot;QA&quot;, a.FilePath, Rows(2, 2), Source(f.Root, &quot;same-path&quot;), expectedLatestContentSha256: original)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>25</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;same-path&quot;)</td></tr>
+<tr><td>26</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(a) == 1)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(a)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Near((await f.Store.LoadLatest(&quot;QA&quot;)).Rows[0].ReviewOffsetX, .009)</td></tr>
+<tr><td>26</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>28</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;shared_store_instances_allow_only_one_compare_and_save&quot;, async () =&gt; { var f = Fixture(); var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(0, 0)); using var entered = new ManualResetEventSlim(); using var release = new M</td></tr>
+<tr><td>28</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;shared_store_instances_allow_only_one_compare_and_save&quot;, async () =&gt; { var f = Fixture(); var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(0, 0)); using var entered = new ManualResetEventSlim(); using var release = n…</td></tr>
+<tr><td>30</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNew(&quot;QA&quot;, Rows(0, 0))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(0, 0))</td></tr>
+<tr><td>30</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(0, 0)</td></tr>
+<tr><td>30</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>30</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a = await f.Store.SaveNew(&quot;QA&quot;, Rows(0, 0));</td></tr>
+<tr><td>30</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>30</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a = await f.Store.SaveNew(&quot;QA&quot;, Rows(0, 0))</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ManualResetEventSlim()</td></tr>
+<tr><td>31</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ManualResetEventSlim()</td></tr>
+<tr><td>31</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var entered = new ManualResetEventSlim();</td></tr>
+<tr><td>31</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var release = new ManualResetEventSlim();</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: entered = new ManualResetEventSlim()</td></tr>
+<tr><td>31</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: release = new ManualResetEventSlim()</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; { entered.Set(); True(release.Wait(TimeSpan.FromSeconds(5))); return FixedTime; })</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Set()</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(release.Wait(TimeSpan.FromSeconds(5)))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: release.Wait(TimeSpan.FromSeconds(5))</td></tr>
+<tr><td>32</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(5)</td></tr>
+<tr><td>32</td><td>local-declaration</td><td>지역 변수를 선언합니다: var slow = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; { entered.Set(); True(release.Wait(TimeSpan.FromSeconds(5))); return FixedTime; });</td></tr>
+<tr><td>32</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return FixedTime;</td></tr>
+<tr><td>32</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: slow = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; { entered.Set(); True(release.Wait(TimeSpan.FromSeconds(5))); return FixedTime; })</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime)</td></tr>
+<tr><td>33</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>33</td><td>local-declaration</td><td>지역 변수를 선언합니다: var peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime);</td></tr>
+<tr><td>33</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() =&gt; Write(slow, Source(f.Root, &quot;shared-slow&quot;), 1))</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Write(slow, Source(f.Root, &quot;shared-slow&quot;), 1)</td></tr>
+<tr><td>35</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;shared-slow&quot;)</td></tr>
+<tr><td>35</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = Task.Run(() =&gt; Write(slow, Source(f.Root, &quot;shared-slow&quot;), 1));</td></tr>
+<tr><td>35</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = Task.Run(() =&gt; Write(slow, Source(f.Root, &quot;shared-slow&quot;), 1))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(entered.Wait(TimeSpan.FromSeconds(3)))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: entered.Wait(TimeSpan.FromSeconds(3))</td></tr>
+<tr><td>36</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(3)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Run(() =&gt; Write(peer, Source(f.Root, &quot;shared-peer&quot;), 2))</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Write(peer, Source(f.Root, &quot;shared-peer&quot;), 2)</td></tr>
+<tr><td>37</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;shared-peer&quot;)</td></tr>
+<tr><td>37</td><td>local-declaration</td><td>지역 변수를 선언합니다: var second = Task.Run(() =&gt; Write(peer, Source(f.Root, &quot;shared-peer&quot;), 2));</td></tr>
+<tr><td>37</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: second = Task.Run(() =&gt; Write(peer, Source(f.Root, &quot;shared-peer&quot;), 2))</td></tr>
+<tr><td>38</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Delay(100)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(100)</td></tr>
+<tr><td>38</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: release.Set()</td></tr>
+<tr><td>39</td><td>await</td><td>비동기 완료를 기다립니다: await Task.WhenAll(first, second)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.WhenAll(first, second)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(result.Count(p =&gt; p) == 1 &amp;&amp; ActiveCount(a) == 2)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: result.Count(p =&gt; p)</td></tr>
+<tr><td>39</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(a)</td></tr>
+<tr><td>39</td><td>local-declaration</td><td>지역 변수를 선언합니다: var result = await Task.WhenAll(first, second);</td></tr>
+<tr><td>39</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: result = await Task.WhenAll(first, second)</td></tr>
+<tr><td>41</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;warm_history_cache_observes_other_store_commit&quot;, async () =&gt; { var f = Fixture(); var source = Source(f.Root, &quot;warm&quot;); True(await f.Store.FindSourceApplication(&quot;QA&quot;, source) is null); var peer = new CReviewOffset</td></tr>
+<tr><td>41</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;warm_history_cache_observes_other_store_commit&quot;, async () =&gt; { var f = Fixture(); var source = Source(f.Root, &quot;warm&quot;); True(await f.Store.FindSourceApplication(&quot;QA&quot;, source) is null); var peer = new CReviewOf…</td></tr>
+<tr><td>43</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;warm&quot;)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication(&quot;QA&quot;, source) is null)</td></tr>
+<tr><td>43</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>43</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source = Source(f.Root, &quot;warm&quot;);</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>43</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source = Source(f.Root, &quot;warm&quot;)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime)</td></tr>
+<tr><td>44</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>44</td><td>local-declaration</td><td>지역 변수를 선언합니다: var peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime);</td></tr>
+<tr><td>44</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime)</td></tr>
+<tr><td>45</td><td>await</td><td>비동기 완료를 기다립니다: await peer.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: peer.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false)</td></tr>
+<tr><td>45</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>45</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved = await peer.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false);</td></tr>
+<tr><td>45</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved = await peer.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false)</td></tr>
+<tr><td>46</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication(&quot;QA&quot;, source) is not null)</td></tr>
+<tr><td>46</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>47</td><td>await</td><td>비동기 완료를 기다립니다: await ThrowsAsync(() =&gt; f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false))</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() =&gt; f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false))</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(saved) == 1)</td></tr>
+<tr><td>47</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(saved)</td></tr>
+<tr><td>49</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;history_same_length_and_time_replacement_invalidates_digest_cache&quot;, async () =&gt; { var f = Fixture(); var a = Source(f.Root, &quot;sameA&quot;); var b = Source(f.Root, &quot;sameB&quot;); await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1,</td></tr>
+<tr><td>49</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;history_same_length_and_time_replacement_invalidates_digest_cache&quot;, async () =&gt; { var f = Fixture(); var a = Source(f.Root, &quot;sameA&quot;); var b = Source(f.Root, &quot;sameB&quot;); await f.Store.SaveNewFromSource(&quot;QA&quot;, Row…</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;sameA&quot;)</td></tr>
+<tr><td>51</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;sameB&quot;)</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var a = Source(f.Root, &quot;sameA&quot;);</td></tr>
+<tr><td>51</td><td>local-declaration</td><td>지역 변수를 선언합니다: var b = Source(f.Root, &quot;sameB&quot;);</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: a = Source(f.Root, &quot;sameA&quot;)</td></tr>
+<tr><td>51</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: b = Source(f.Root, &quot;sameB&quot;)</td></tr>
+<tr><td>52</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), a, false)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), a, false)</td></tr>
+<tr><td>52</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>53</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, a)</td></tr>
+<tr><td>53</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, a)</td></tr>
+<tr><td>53</td><td>local-declaration</td><td>지역 변수를 선언합니다: var history = (await f.Store.FindSourceApplication(&quot;QA&quot;, a))!.HistoryFilePath;</td></tr>
+<tr><td>53</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: history = (await f.Store.FindSourceApplication(&quot;QA&quot;, a))!.HistoryFilePath</td></tr>
+<tr><td>54</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, b)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication(&quot;QA&quot;, b) is null)</td></tr>
+<tr><td>54</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, b)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.GetLastWriteTimeUtc(history)</td></tr>
+<tr><td>55</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(history)</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var time = File.GetLastWriteTimeUtc(history);</td></tr>
+<tr><td>55</td><td>local-declaration</td><td>지역 변수를 선언합니다: var length = new FileInfo(history).Length;</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: time = File.GetLastWriteTimeUtc(history)</td></tr>
+<tr><td>55</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: length = new FileInfo(history).Length</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.WriteAllText(history, File.ReadAllText(history).Replace(&quot;sameA.csv&quot;, &quot;sameB.csv&quot;), new System.Text.UTF8Encoding(true))</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(history).Replace(&quot;sameA.csv&quot;, &quot;sameB.csv&quot;)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllText(history)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new System.Text.UTF8Encoding(true)</td></tr>
+<tr><td>56</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.SetLastWriteTimeUtc(history, time)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(new FileInfo(history).Length == length)</td></tr>
+<tr><td>57</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileInfo(history)</td></tr>
+<tr><td>58</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, b)</td></tr>
+<tr><td>58</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, a)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await f.Store.FindSourceApplication(&quot;QA&quot;, b) is not null &amp;&amp; await f.Store.FindSourceApplication(&quot;QA&quot;, a) is null)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, b)</td></tr>
+<tr><td>58</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, a)</td></tr>
+<tr><td>60</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;backward_clock_save_is_the_new_active_revision&quot;, async () =&gt; { var f = Fixture(); var future = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime.AddDays(2)); var old = await future.SaveNew(&quot;QA</td></tr>
+<tr><td>60</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;backward_clock_save_is_the_new_active_revision&quot;, async () =&gt; { var f = Fixture(); var future = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime.AddDays(2)); var old = await future.SaveNew…</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime.AddDays(2))</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>62</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: FixedTime.AddDays(2)</td></tr>
+<tr><td>62</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>62</td><td>local-declaration</td><td>지역 변수를 선언합니다: var future = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime.AddDays(2));</td></tr>
+<tr><td>62</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>62</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: future = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; FixedTime.AddDays(2))</td></tr>
+<tr><td>63</td><td>await</td><td>비동기 완료를 기다립니다: await future.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: future.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>63</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>63</td><td>local-declaration</td><td>지역 변수를 선언합니다: var old = await future.SaveNew(&quot;QA&quot;, Rows(1, 1));</td></tr>
+<tr><td>63</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: old = await future.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>64</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>64</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>64</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved = await f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2));</td></tr>
+<tr><td>64</td><td>local-declaration</td><td>지역 변수를 선언합니다: var actual = await f.Store.LoadLatest(&quot;QA&quot;);</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved = await f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>64</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: actual = await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(actual.FilePath == saved.FilePath &amp;&amp; saved.SavedAt &gt; old.SavedAt)</td></tr>
+<tr><td>65</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Near(actual.Rows[0].ReviewOffsetX, .002)</td></tr>
+<tr><td>67</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;submillisecond_clock_collision_advances_version&quot;, async () =&gt; { var f = Fixture(); var first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1)); var peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; first</td></tr>
+<tr><td>67</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;submillisecond_clock_collision_advances_version&quot;, async () =&gt; { var f = Fixture(); var first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1)); var peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; f…</td></tr>
+<tr><td>69</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>69</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>69</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>69</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1));</td></tr>
+<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>69</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; first.SavedAt.AddTicks(1))</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>70</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: first.SavedAt.AddTicks(1)</td></tr>
+<tr><td>70</td><td>local-declaration</td><td>지역 변수를 선언합니다: var peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; first.SavedAt.AddTicks(1));</td></tr>
+<tr><td>70</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: peer = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; first.SavedAt.AddTicks(1))</td></tr>
+<tr><td>71</td><td>await</td><td>비동기 완료를 기다립니다: await peer.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>71</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: peer.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Store.LoadLatest(&quot;QA&quot;)).FilePath == second.FilePath)</td></tr>
+<tr><td>71</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>71</td><td>local-declaration</td><td>지역 변수를 선언합니다: var second = await peer.SaveNew(&quot;QA&quot;, Rows(2, 2));</td></tr>
+<tr><td>71</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: second = await peer.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>73</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;midnight_version_shift_keeps_history_and_rollback_evidence&quot;, async () =&gt; { var f = Fixture(); var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset); var store = new CReviewOffsetFi</td></tr>
+<tr><td>73</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;midnight_version_shift_keeps_history_and_rollback_evidence&quot;, async () =&gt; { var f = Fixture(); var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset); var store = new CReviewOffs…</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>75</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset)</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>75</td><td>local-declaration</td><td>지역 변수를 선언합니다: var at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset);</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>75</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: at = new DateTimeOffset(2026, 11, 20, 23, 59, 59, 999, DateTimeOffset.Now.Offset)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; at)</td></tr>
+<tr><td>76</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>76</td><td>local-declaration</td><td>지역 변수를 선언합니다: var store = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; at);</td></tr>
+<tr><td>76</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: store = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;), () =&gt; at)</td></tr>
+<tr><td>77</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>77</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;midnight&quot;)</td></tr>
+<tr><td>77</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = await store.SaveNew(&quot;QA&quot;, Rows(1, 1));</td></tr>
+<tr><td>77</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source = Source(f.Root, &quot;midnight&quot;);</td></tr>
+<tr><td>77</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = await store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>77</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source = Source(f.Root, &quot;midnight&quot;)</td></tr>
+<tr><td>78</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false)</td></tr>
+<tr><td>78</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>78</td><td>local-declaration</td><td>지역 변수를 선언합니다: var second = await store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false);</td></tr>
+<tr><td>78</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: second = await store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), source, false)</td></tr>
+<tr><td>79</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(second.SavedAt.Date &gt; first.SavedAt.Date)</td></tr>
+<tr><td>80</td><td>await</td><td>비동기 완료를 기다립니다: await store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>80</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(app.AppliedAt == second.SavedAt)</td></tr>
+<tr><td>80</td><td>local-declaration</td><td>지역 변수를 선언합니다: var app = (await store.FindSourceApplication(&quot;QA&quot;, source))!;</td></tr>
+<tr><td>80</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: app = (await store.FindSourceApplication(&quot;QA&quot;, source))!</td></tr>
+<tr><td>81</td><td>await</td><td>비동기 완료를 기다립니다: await store.RollbackLatest(&quot;QA&quot;, second.FilePath)</td></tr>
+<tr><td>81</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.RollbackLatest(&quot;QA&quot;, second.FilePath)</td></tr>
+<tr><td>82</td><td>await</td><td>비동기 완료를 기다립니다: await store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await store.FindSourceApplication(&quot;QA&quot;, source) is null)</td></tr>
+<tr><td>82</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>83</td><td>await</td><td>비동기 완료를 기다립니다: await store.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await store.FindCommittedSourceApplication(&quot;QA&quot;, source) is not null)</td></tr>
+<tr><td>83</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;))</td></tr>
+<tr><td>84</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>84</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fresh = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;));</td></tr>
+<tr><td>84</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fresh = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;))</td></tr>
+<tr><td>85</td><td>await</td><td>비동기 완료를 기다립니다: await fresh.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await fresh.FindCommittedSourceApplication(&quot;QA&quot;, source) is not null)</td></tr>
+<tr><td>85</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>87</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;legacy_rollback_preserves_immutable_source_receipt_for_fresh_store&quot;, async () =&gt; { var f = Fixture(); var source = Source(f.Root, &quot;commit-proof&quot;); var saved = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), sou</td></tr>
+<tr><td>87</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;legacy_rollback_preserves_immutable_source_receipt_for_fresh_store&quot;, async () =&gt; { var f = Fixture(); var source = Source(f.Root, &quot;commit-proof&quot;); var saved = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1),…</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>89</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;commit-proof&quot;)</td></tr>
+<tr><td>89</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>89</td><td>local-declaration</td><td>지역 변수를 선언합니다: var source = Source(f.Root, &quot;commit-proof&quot;);</td></tr>
+<tr><td>89</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>89</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: source = Source(f.Root, &quot;commit-proof&quot;)</td></tr>
+<tr><td>90</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false)</td></tr>
+<tr><td>90</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>90</td><td>local-declaration</td><td>지역 변수를 선언합니다: var saved = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false);</td></tr>
+<tr><td>90</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: saved = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), source, false)</td></tr>
+<tr><td>91</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.RollbackLatest(&quot;QA&quot;, saved.FilePath)</td></tr>
+<tr><td>91</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.RollbackLatest(&quot;QA&quot;, saved.FilePath)</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;))</td></tr>
+<tr><td>92</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>92</td><td>local-declaration</td><td>지역 변수를 선언합니다: var fresh = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;));</td></tr>
+<tr><td>92</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: fresh = new CReviewOffsetFile(Path.Combine(f.Root, &quot;Config&quot;))</td></tr>
+<tr><td>93</td><td>await</td><td>비동기 완료를 기다립니다: await fresh.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(await fresh.FindSourceApplication(&quot;QA&quot;, source) is null)</td></tr>
+<tr><td>93</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.FindSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>94</td><td>await</td><td>비동기 완료를 기다립니다: await fresh.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>94</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: fresh.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>94</td><td>local-declaration</td><td>지역 변수를 선언합니다: var proof = await fresh.FindCommittedSourceApplication(&quot;QA&quot;, source);</td></tr>
+<tr><td>94</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: proof = await fresh.FindCommittedSourceApplication(&quot;QA&quot;, source)</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(proof is not null &amp;&amp; proof.OffsetFile == saved.FileName &amp;&amp; File.Exists(proof.HistoryFilePath))</td></tr>
+<tr><td>95</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(proof.HistoryFilePath)</td></tr>
+<tr><td>97</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;invalid_latest_name_cannot_report_a_nonactive_save_as_success&quot;, async () =&gt; { var f = Fixture(); var first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1)); File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryName(f</td></tr>
+<tr><td>97</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;invalid_latest_name_cannot_report_a_nonactive_save_as_success&quot;, async () =&gt; { var f = Fixture(); var first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1)); File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryNa…</td></tr>
+<tr><td>99</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>99</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>99</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>99</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1));</td></tr>
+<tr><td>99</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>99</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = await f.Store.SaveNew(&quot;QA&quot;, Rows(1, 1))</td></tr>
+<tr><td>100</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Copy(first.FilePath, Path.Combine(Path.GetDirectoryName(first.FilePath)!, &quot;Z_reviewoffset.csv&quot;))</td></tr>
+<tr><td>100</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(Path.GetDirectoryName(first.FilePath)!, &quot;Z_reviewoffset.csv&quot;)</td></tr>
+<tr><td>100</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(first.FilePath)</td></tr>
+<tr><td>101</td><td>await</td><td>비동기 완료를 기다립니다: await ThrowsAsync(() =&gt; f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2)))</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() =&gt; f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2)))</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNew(&quot;QA&quot;, Rows(2, 2))</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(ActiveCount(first) == 2)</td></tr>
+<tr><td>101</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)</td></tr>
+<tr><td>103</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;history_publish_failure_preserves_previous_bytes_and_active_offset&quot;, async () =&gt; { var f = Fixture(); var firstSource = Source(f.Root, &quot;history-first&quot;); var first = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1</td></tr>
+<tr><td>103</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;history_publish_failure_preserves_previous_bytes_and_active_offset&quot;, async () =&gt; { var f = Fixture(); var firstSource = Source(f.Root, &quot;history-first&quot;); var first = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(…</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;history-first&quot;)</td></tr>
+<tr><td>105</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>105</td><td>local-declaration</td><td>지역 변수를 선언합니다: var firstSource = Source(f.Root, &quot;history-first&quot;);</td></tr>
+<tr><td>105</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>105</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: firstSource = Source(f.Root, &quot;history-first&quot;)</td></tr>
+<tr><td>106</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), firstSource, false)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), firstSource, false)</td></tr>
+<tr><td>106</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(1, 1)</td></tr>
+<tr><td>106</td><td>local-declaration</td><td>지역 변수를 선언합니다: var first = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), firstSource, false);</td></tr>
+<tr><td>106</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: first = await f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(1, 1), firstSource, false)</td></tr>
+<tr><td>107</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.FindSourceApplication(&quot;QA&quot;, firstSource)</td></tr>
+<tr><td>107</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.FindSourceApplication(&quot;QA&quot;, firstSource)</td></tr>
+<tr><td>107</td><td>local-declaration</td><td>지역 변수를 선언합니다: var history = (await f.Store.FindSourceApplication(&quot;QA&quot;, firstSource))!.HistoryFilePath;</td></tr>
+<tr><td>107</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: history = (await f.Store.FindSourceApplication(&quot;QA&quot;, firstSource))!.HistoryFilePath</td></tr>
+<tr><td>108</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(history)</td></tr>
+<tr><td>108</td><td>local-declaration</td><td>지역 변수를 선언합니다: var originalBytes = File.ReadAllBytes(history);</td></tr>
+<tr><td>108</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: originalBytes = File.ReadAllBytes(history)</td></tr>
+<tr><td>109</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read)</td></tr>
+<tr><td>109</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: reader = new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read)</td></tr>
+<tr><td>109</td><td>using</td><td>자원 사용과 정리 범위를 지정합니다: using (var reader = new FileStream(history, FileMode.Open, FileAccess.Read, FileShare.Read))</td></tr>
+<tr><td>110</td><td>await</td><td>비동기 완료를 기다립니다: await ThrowsAsync(() =&gt; f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), Source(f.Root, &quot;history-next&quot;), false))</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ThrowsAsync(() =&gt; f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), Source(f.Root, &quot;history-next&quot;), false))</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.SaveNewFromSource(&quot;QA&quot;, Rows(2, 2), Source(f.Root, &quot;history-next&quot;), false)</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(2, 2)</td></tr>
+<tr><td>110</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Source(f.Root, &quot;history-next&quot;)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(File.ReadAllBytes(history).SequenceEqual(originalBytes))</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(history).SequenceEqual(originalBytes)</td></tr>
+<tr><td>111</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(history)</td></tr>
+<tr><td>112</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True((await f.Store.LoadLatest(&quot;QA&quot;)).FilePath == first.FilePath &amp;&amp; ActiveCount(first) == 1)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>112</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: ActiveCount(first)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, &quot;*.tmp&quot;, SearchOption.AllDirectories).Any())</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, &quot;*.tmp&quot;, SearchOption.AllDirectories).Any()</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Directory.EnumerateFiles(Path.GetDirectoryName(first.FilePath)!, &quot;*.tmp&quot;, SearchOption.AllDirectories)</td></tr>
+<tr><td>113</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.GetDirectoryName(first.FilePath)</td></tr>
+<tr><td>115</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;cooperating_process_lock_wait_is_cancellable&quot;, async () =&gt; { var f = Fixture(); var path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;); using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.</td></tr>
+<tr><td>115</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;cooperating_process_lock_wait_is_cancellable&quot;, async () =&gt; { var f = Fixture(); var path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;); using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAcc…</td></tr>
+<tr><td>117</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>117</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;)</td></tr>
+<tr><td>117</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>117</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;);</td></tr>
+<tr><td>117</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>117</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;)</td></tr>
+<tr><td>118</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)</td></tr>
+<tr><td>118</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)</td></tr>
+<tr><td>118</td><td>using</td><td>자원 사용과 정리 범위를 지정합니다: using (var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose))</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new CancellationTokenSource(120)</td></tr>
+<tr><td>120</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var c = new CancellationTokenSource(120);</td></tr>
+<tr><td>120</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: c = new CancellationTokenSource(120)</td></tr>
+<tr><td>121</td><td>assignment</td><td>값을 대상에 대입합니다: cancelled = true</td></tr>
+<tr><td>121</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;, c.Token)</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;, c.Token)</td></tr>
+<tr><td>121</td><td>catch</td><td>지정 예외를 처리합니다: catch (OperationCanceledException)</td></tr>
+<tr><td>121</td><td>local-declaration</td><td>지역 변수를 선언합니다: var cancelled = false;</td></tr>
+<tr><td>121</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+<tr><td>121</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: cancelled = false</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(cancelled)</td></tr>
+<tr><td>124</td><td>await</td><td>비동기 완료를 기다립니다: await f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: f.Store.LoadLatest(&quot;QA&quot;)</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!File.Exists(path))</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(path)</td></tr>
+<tr><td>126</td><td>await</td><td>비동기 완료를 기다립니다: await CheckAsync(&quot;another_process_waits_for_the_same_store_file_lease&quot;, async () =&gt; { var f = Fixture(); var path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;); var output = Path.Combine(f.Root, &quot;probe.loaded&quot;); var info = new</td></tr>
+<tr><td>126</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CheckAsync(&quot;another_process_waits_for_the_same_store_file_lease&quot;, async () =&gt; { var f = Fixture(); var path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;); var output = Path.Combine(f.Root, &quot;probe.loaded&quot;); var info = …</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Fixture()</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;)</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;probe.loaded&quot;)</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var f = Fixture();</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;);</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var output = Path.Combine(f.Root, &quot;probe.loaded&quot;);</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: f = Fixture()</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: path = Path.Combine(f.Root, &quot;.reviewoffset.lock.tmp&quot;)</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: output = Path.Combine(f.Root, &quot;probe.loaded&quot;)</td></tr>
+<tr><td>129</td><td>assignment</td><td>값을 대상에 대입합니다: UseShellExecute = false</td></tr>
+<tr><td>129</td><td>assignment</td><td>값을 대상에 대입합니다: CreateNoWindow = true</td></tr>
+<tr><td>129</td><td>assignment</td><td>값을 대상에 대입합니다: WindowStyle = ProcessWindowStyle.Hidden</td></tr>
+<tr><td>129</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden }</td></tr>
+<tr><td>129</td><td>local-declaration</td><td>지역 변수를 선언합니다: var info = new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden };</td></tr>
+<tr><td>129</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: info = new ProcessStartInfo(Environment.ProcessPath!) { UseShellExecute = false, CreateNoWindow = true, WindowStyle = ProcessWindowStyle.Hidden }</td></tr>
+<tr><td>130</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: info.ArgumentList.Add(&quot;--probe-store-load&quot;)</td></tr>
+<tr><td>130</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: info.ArgumentList.Add(Path.Combine(f.Root, &quot;Config&quot;))</td></tr>
+<tr><td>130</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Path.Combine(f.Root, &quot;Config&quot;)</td></tr>
+<tr><td>130</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: info.ArgumentList.Add(output)</td></tr>
+<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)</td></tr>
+<tr><td>131</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose);</td></tr>
+<tr><td>131</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: held = new FileStream(path, FileMode.OpenOrCreate, FileAccess.ReadWrite, FileShare.None, 1, FileOptions.DeleteOnClose)</td></tr>
+<tr><td>132</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Process.Start(info)</td></tr>
+<tr><td>132</td><td>using-declaration</td><td>정리할 자원을 선언합니다: using var peer = Process.Start(info)!;</td></tr>
+<tr><td>132</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: peer = Process.Start(info)!</td></tr>
+<tr><td>133</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Delay(25)</td></tr>
+<tr><td>133</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output + &quot;.started&quot;)</td></tr>
+<tr><td>133</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(25)</td></tr>
+<tr><td>133</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var i = 0; i &lt; 200 &amp;&amp; !File.Exists(output + &quot;.started&quot;); i++)</td></tr>
+<tr><td>133</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: i = 0</td></tr>
+<tr><td>134</td><td>await</td><td>비동기 완료를 기다립니다: await Task.Delay(150)</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(File.Exists(output + &quot;.started&quot;))</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output + &quot;.started&quot;)</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Task.Delay(150)</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(!File.Exists(output))</td></tr>
+<tr><td>134</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output)</td></tr>
+<tr><td>135</td><td>await</td><td>비동기 완료를 기다립니다: await peer.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10))</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: held.Dispose()</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: peer.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10))</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: peer.WaitForExitAsync()</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: TimeSpan.FromSeconds(10)</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: True(peer.ExitCode == 0 &amp;&amp; File.Exists(output))</td></tr>
+<tr><td>135</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.Exists(output)</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;RunHardeningCases&quot;]
+ N0[&quot;L109 using&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L118 using&quot;]
+ M --&gt;|포함| N1
+ N2[&quot;L121 catch&quot;]
+ N1 --&gt;|포함| N2
+ N3[&quot;L121 try&quot;]
+ N1 --&gt;|포함| N3
+ N4[&quot;L133 for&quot;]
+ M --&gt;|포함| N4</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L34">LocalFunctionStatement <code>Write</code> · L34–34</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L34-L34">tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:34–34</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>System.Threading.Tasks.Task&lt;bool&gt; Write(Drilling.File.ReviewOffset.CReviewOffsetFile, string, int)</td></tr>
+<tr><td>접근/수식자</td><td>Private / async</td></tr>
+<tr><td>반환/값 타입</td><td>System.Threading.Tasks.Task&lt;bool&gt;</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:132:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>store</td><td>Drilling.File.ReviewOffset.CReviewOffsetFile</td><td>None</td><td>False /</td></tr>
+<tr><td>source</td><td>string</td><td>None</td><td>False /</td></tr>
+<tr><td>value</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>34</td><td>store.SaveNewIfUnchanged</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>34</td><td>Rows</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>34</td><td>await</td><td>비동기 완료를 기다립니다: await store.SaveNewIfUnchanged(&quot;QA&quot;, a.FilePath, Rows(value, value), source)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: store.SaveNewIfUnchanged(&quot;QA&quot;, a.FilePath, Rows(value, value), source)</td></tr>
+<tr><td>34</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Rows(value, value)</td></tr>
+<tr><td>34</td><td>catch</td><td>지정 예외를 처리합니다: catch (InvalidOperationException)</td></tr>
+<tr><td>34</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>34</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>34</td><td>try</td><td>예외 처리 범위입니다: try</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;Write&quot;]
+ N0[&quot;L34 catch&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L34 try&quot;]
+ M --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L139">MethodDeclaration <code>Hash</code> · L139–139</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L139-L139">tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:139–139</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>string Program.Hash(string)</td></tr>
+<tr><td>접근/수식자</td><td>Private / private, static</td></tr>
+<tr><td>반환/값 타입</td><td>string</td></tr>
+<tr><td>소속 타입</td><td>source:tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:132:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>path</td><td>string</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>139</td><td>Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant</td><td>resolved</td><td>string string.ToLowerInvariant()</td></tr>
+<tr><td>139</td><td>Convert.ToHexString</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>139</td><td>SHA256.HashData</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>139</td><td>File.ReadAllBytes</td><td>unresolved</td><td>None</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant()</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path)))</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: SHA256.HashData(File.ReadAllBytes(path))</td></tr>
+<tr><td>139</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: File.ReadAllBytes(path)</td></tr>
+</tbody></table>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h2>구문·바인딩 한계</h2>
+<p>전체 WPF/벤더 SDK/프로젝트별 빌드 조건을 로드한 정식 빌드가 아닙니다. <code>resolved</code>는 이 부분 컴파일에서의 심볼 연결이며 virtual/interface/delegate/이벤트/Reflection/XAML의 실제 런타임 구현을 확정하지 않습니다. <code>candidate</code>와 <code>unresolved</code>는 후속 확인 대상으로 남깁니다.</p>
+<h2>원문 전체 주석 해설본</h2>
+<p><a href="../annotated/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs.annotated.txt">원본 모든 행과 행별 해설 보기</a></p>
+<p>원본을 빠뜨리거나 임의로 줄이지 않았습니다. <code>L000001 |</code> 표시는 원본 행 번호, <code>// 해설</code>은 별도 설명입니다. 실행용 소스가 아닌 문서입니다.</p>
+<h2>수정·재검증 체크</h2>
+<p>• 원본 Commit과 현재 작업 파일 SHA가 같은지 먼저 확인합니다. 다르면 이 문서를 과거 버전 자료로 취급합니다.</p>
+<p>• 선언·직접 호출·이벤트/인터페이스 경계·설정 소비를 함께 확인합니다. 정적 연결의 빈 곳을 정상 경로로 추정하지 않습니다.</p>
+<p>• 저장 형식/단위/식별자·재시도·취소·예외·롤백에 영향을 주는 변경은 상세 해설장과 호출자를 다시 검토합니다.</p>
+<p>• 도구의 구문 추출과 별도 정적 추적 해설, 실제 빌드·시뮬레이션·실장비 검증 결과를 분리합니다.</p></main></html>

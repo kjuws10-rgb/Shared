@@ -1,0 +1,199 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/verify_master_integration.py
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000001 | """Verify the 11.24.2 integration without starting the equipment application. ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000003 | Keep three different baselines: the current master, the imported Manual Inspection ⟦EOL⟧
+// 해설 L4: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000004 | tip, and their common ancestor. Comparing whole trees against the feature alone ⟦EOL⟧
+// 해설 L5: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000005 | would incorrectly treat master's operational files as deletions to import. ⟦EOL⟧
+// 해설 L6: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000006 | """ ⟦EOL⟧
+// 해설 L7: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000007 | import argparse ⟦EOL⟧
+// 해설 L8: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000008 | import hashlib ⟦EOL⟧
+// 해설 L9: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000009 | import json ⟦EOL⟧
+// 해설 L10: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000010 | import subprocess ⟦EOL⟧
+// 해설 L11: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000011 | import tempfile ⟦EOL⟧
+// 해설 L12: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000012 | from pathlib import Path ⟦EOL⟧
+// 해설 L13: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000013 | import xml.etree.ElementTree as ET ⟦EOL⟧
+L000014 |  ⟦EOL⟧
+// 해설 L15: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000015 | ROOT = Path(__file__).resolve().parents[2] ⟦EOL⟧
+// 해설 L16: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000016 | MASTER = "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4" ⟦EOL⟧
+// 해설 L17: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000017 | FEATURE = "fb869deb2e02b695c8fd39d57bbd01f80932e5c7" ⟦EOL⟧
+// 해설 L18: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000018 | VERSION = "11.24.2" ⟦EOL⟧
+// 해설 L19: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000019 | VERSION_FILES = { ⟦EOL⟧
+// 해설 L20: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000020 |     "Drilling.UI/Drilling.UI.csproj", ⟦EOL⟧
+// 해설 L21: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000021 |     "Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs", ⟦EOL⟧
+// 해설 L22: 구문 블록 경계입니다.
+L000022 | } ⟦EOL⟧
+// 해설 L23: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000023 | MONITOR = "Drilling.UI/Menu/Menus/CMenuMonitor.cs" ⟦EOL⟧
+L000024 |  ⟦EOL⟧
+L000025 |  ⟦EOL⟧
+// 해설 L26: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000026 | def git(*args): ⟦EOL⟧
+// 해설 L27: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000027 |     return subprocess.check_output(["git", *args], cwd=ROOT) ⟦EOL⟧
+L000028 |  ⟦EOL⟧
+L000029 |  ⟦EOL⟧
+// 해설 L30: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000030 | def text(data): ⟦EOL⟧
+// 해설 L31: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000031 |     return data.decode("utf-8-sig").replace("\r\n", "\n") ⟦EOL⟧
+L000032 |  ⟦EOL⟧
+L000033 |  ⟦EOL⟧
+// 해설 L34: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000034 | def at(commit, path): ⟦EOL⟧
+// 해설 L35: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000035 |     return text(git("show", f"{commit}:{path}")) ⟦EOL⟧
+L000036 |  ⟦EOL⟧
+L000037 |  ⟦EOL⟧
+// 해설 L38: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000038 | def current(path): ⟦EOL⟧
+// 해설 L39: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000039 |     return text((ROOT / path).read_bytes()) ⟦EOL⟧
+L000040 |  ⟦EOL⟧
+L000041 |  ⟦EOL⟧
+// 해설 L42: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000042 | def names(*args): ⟦EOL⟧
+// 해설 L43: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000043 |     return set(text(git(*args)).splitlines()) ⟦EOL⟧
+L000044 |  ⟦EOL⟧
+L000045 |  ⟦EOL⟧
+// 해설 L46: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000046 | def main(): ⟦EOL⟧
+// 해설 L47: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000047 |     parser = argparse.ArgumentParser(description=__doc__) ⟦EOL⟧
+// 해설 L48: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000048 |     parser.add_argument("--report", required=True) ⟦EOL⟧
+// 해설 L49: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000049 |     args = parser.parse_args() ⟦EOL⟧
+// 해설 L50: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000050 |     checks = [] ⟦EOL⟧
+L000051 |  ⟦EOL⟧
+// 해설 L52: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000052 |     def check(name, value): ⟦EOL⟧
+// 해설 L53: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000053 |         checks.append({"name": name, "passed": bool(value)}) ⟦EOL⟧
+L000054 |  ⟦EOL⟧
+// 해설 L55: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000055 |     ancestor = text(git("merge-base", MASTER, FEATURE)).strip() ⟦EOL⟧
+// 해설 L56: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000056 |     master_changes = names("diff", "--name-only", ancestor, MASTER) ⟦EOL⟧
+// 해설 L57: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000057 |     feature_changes = names("diff", "--name-only", ancestor, FEATURE) ⟦EOL⟧
+// 해설 L58: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000058 |     changed = names("diff", "--name-only", MASTER, "--") | names("ls-files", "--others", "--exclude-standard") ⟦EOL⟧
+// 해설 L59: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000059 |     production = sorted(p for p in feature_changes if p.startswith(("Drilling.Common/", "Drilling.File/", "Drilling.UI/"))) ⟦EOL⟧
+// 해설 L60: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000060 |     check("master_and_feature_have_expected_common_ancestor", ancestor == "334b3599651b2e8e0181fd4459bafaf3cddafff3") ⟦EOL⟧
+// 해설 L61: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000061 |     check("all_changes_are_manual_sources_or_dedicated_tests_and_docs", all(p in production or p.startswith(("tests/ManualInspection/", "docs/ManualInspection/")) for p in changed)) ⟦EOL⟧
+// 해설 L62: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000062 |     check("master_only_files_not_modified_or_removed", not ((master_changes - feature_changes) & changed)) ⟦EOL⟧
+// 해설 L63: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000063 |     check("master_configuration_data_vendor_and_global_theme_unchanged", not any(p.startswith(("Config/", "Data/", "Drilling.Common/Interface/", "Drilling.Common/Motion/", "Drilling.UI/Themes/")) or p.endswith((".dll", ".exe")) for p in changed)) ⟦EOL⟧
+// 해설 L64: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000064 |     check("every_imported_feature_file_is_present", all((ROOT / p).is_file() for p in feature_changes)) ⟦EOL⟧
+// 해설 L65: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000065 |     check("daily_program_version", ET.parse(ROOT / "Drilling.UI/Drilling.UI.csproj").findtext(".//Version") == "2026." + VERSION) ⟦EOL⟧
+// 해설 L66: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000066 |     for p in production: ⟦EOL⟧
+// 해설 L67: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000067 |         if p not in VERSION_FILES and p != MONITOR: ⟦EOL⟧
+// 해설 L68: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000068 |             check("imported_implementation_exact:" + p, current(p) == at(FEATURE, p)) ⟦EOL⟧
+// 해설 L69: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000069 |     check("portable_schema_only_version_changed", current("Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs") == at(FEATURE, "Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs").replace('ProgramVersion = "11.24.1"', 'ProgramVersion = "11.24.2"')) ⟦EOL⟧
+// 해설 L70: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000070 |     check("project_only_version_changed", current("Drilling.UI/Drilling.UI.csproj") == at(FEATURE, "Drilling.UI/Drilling.UI.csproj").replace("2026.11.24.1", "2026.11.24.2")) ⟦EOL⟧
+// 해설 L71: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: # Independently reproduce the textual three-way result outside the repository.
+L000071 |     # Independently reproduce the textual three-way result outside the repository. ⟦EOL⟧
+// 해설 L72: 전처리/영역 지시문입니다. 활성 빌드 조건을 확인합니다: # merge-file reads C# as text; it never executes or compiles the application.
+L000072 |     # merge-file reads C# as text; it never executes or compiles the application. ⟦EOL⟧
+// 해설 L73: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000073 |     with tempfile.TemporaryDirectory(prefix="A3ManualMerge-") as directory: ⟦EOL⟧
+// 해설 L74: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000074 |         files = [Path(directory) / s for s in ("master.cs", "base.cs", "feature.cs")] ⟦EOL⟧
+// 해설 L75: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000075 |         for p, commit in zip(files, (MASTER, ancestor, FEATURE)): ⟦EOL⟧
+// 해설 L76: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000076 |             p.write_bytes(at(commit, MONITOR).encode("utf-8")) ⟦EOL⟧
+// 해설 L77: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000077 |         merged = subprocess.run(["git", "merge-file", "-p", *(str(p) for p in files)], cwd=ROOT, capture_output=True) ⟦EOL⟧
+// 해설 L78: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000078 |         check("monitor_reproduces_conflict_free_three_way_merge", merged.returncode == 0 and text(merged.stdout) == current(MONITOR)) ⟦EOL⟧
+// 해설 L79: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000079 |     monitor = current(MONITOR) ⟦EOL⟧
+// 해설 L80: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000080 |     check("monitor_master_melsec_product_and_manual_review_paths_coexist", all(s in monitor for s in ("SelectedMelsecGroupOption", "RefreshMelsecNow", "ShowGlassDataSourceChoice", "EN_GLASS_DATA_SOURCE_CHOICE.StagePcData", "RefreshCoordinateReviewOffsets", "CReviewOffsetDisplaySnapshot.Create", "BuildCoordinateReviewOffsetDescription"))) ⟦EOL⟧
+// 해설 L81: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000081 |     check("manual_host_and_navigation_included", "new CManualInspectionController" in current("Drilling.UI/Menu/Menus/CMenuCorrection.cs") and "ManualInspection" in current("Drilling.UI/Views/CCorrectionView.xaml")) ⟦EOL⟧
+// 해설 L82: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000082 |     check("all_review_init_missing_value_semantics_included", current("Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs") == at(FEATURE, "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs")) ⟦EOL⟧
+// 해설 L83: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000083 |     check("no_unresolved_merge_conflicts", not names("diff", "--name-only", "--diff-filter=U")) ⟦EOL⟧
+// 해설 L84: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000084 |     check("diff_check", subprocess.run(["git", "diff", MASTER, "--check"], cwd=ROOT, capture_output=True).returncode == 0) ⟦EOL⟧
+// 해설 L85: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000085 |     result = { ⟦EOL⟧
+// 해설 L86: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000086 |         "passed": all(c["passed"] for c in checks), "count": len(checks), ⟦EOL⟧
+// 해설 L87: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000087 |         "programVersion": VERSION, "masterCommit": MASTER, "featureCommit": FEATURE, ⟦EOL⟧
+// 해설 L88: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000088 |         "commonAncestor": ancestor, "masterChangedFiles": len(master_changes), ⟦EOL⟧
+// 해설 L89: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000089 |         "masterOnlyFilesPreserved": len(master_changes - feature_changes), ⟦EOL⟧
+// 해설 L90: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000090 |         "featureFilesImported": len(feature_changes), "importedProductionFileCount": len(production), ⟦EOL⟧
+// 해설 L91: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000091 |         "changedPaths": sorted(changed), "checks": checks, ⟦EOL⟧
+// 해설 L92: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000092 |         "productionSha256": {p: hashlib.sha256((ROOT / p).read_bytes()).hexdigest() for p in production}, ⟦EOL⟧
+// 해설 L93: 타입의 구조/상속 선언입니다: "scope": "Git/source/layout contracts only. No equipment execution, vendor loading or operating-record publication.",
+L000093 |         "scope": "Git/source/layout contracts only. No equipment execution, vendor loading or operating-record publication.", ⟦EOL⟧
+// 해설 L94: 구문 블록 경계입니다.
+L000094 |     } ⟦EOL⟧
+// 해설 L95: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000095 |     path = Path(args.report) ⟦EOL⟧
+// 해설 L96: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000096 |     path.parent.mkdir(parents=True, exist_ok=True) ⟦EOL⟧
+// 해설 L97: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000097 |     path.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8") ⟦EOL⟧
+// 해설 L98: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000098 |     print(json.dumps({k: result[k] for k in ("passed", "count", "masterOnlyFilesPreserved", "featureFilesImported", "importedProductionFileCount")}, ensure_ascii=False)) ⟦EOL⟧
+// 해설 L99: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000099 |     for c in checks: ⟦EOL⟧
+// 해설 L100: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000100 |         if not c["passed"]: ⟦EOL⟧
+// 해설 L101: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000101 |             print("FAIL", c["name"]) ⟦EOL⟧
+// 해설 L102: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000102 |     return 0 if result["passed"] else 1 ⟦EOL⟧
+L000103 |  ⟦EOL⟧
+L000104 |  ⟦EOL⟧
+// 해설 L105: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000105 | if __name__ == "__main__": ⟦EOL⟧
+// 해설 L106: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000106 |     raise SystemExit(main()) ⟦EOL⟧

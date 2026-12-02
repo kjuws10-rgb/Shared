@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4 |
+| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
 | 원본 SHA256 | 4ac3b11f95de998c5e16193cfb2ea6e4086d8babac6d32fc94857218cc72c049 |
 | 파일 분류 | code |
 | 원본 크기/행 | 653 bytes / 21 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -36,14 +36,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L9–13
 
-[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:9–13](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L9-L13)
+[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:9–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L9-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.UI.Popup.CAlignOffsetToleranceDialog.CAlignOffsetToleranceDialog(Drilling.Common.Correction.ST_ALIGN_OFFSET_TOLERANCE_CHECK) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CAlignOffsetToleranceDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:121:ClassDeclaration |
 
 입력 계약:
 
@@ -55,7 +55,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2891–2894](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2891-L2894) | new CAlignOffsetToleranceDialog | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:2972–2975](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L2972-L2975) | new CAlignOffsetToleranceDialog | False |
 
 호출하는 대상과 해석 범위:
 
@@ -74,14 +74,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnApplyRemaining` · L15–15
 
-[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L15-L15)
+[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CAlignOffsetToleranceDialog.OnApplyRemaining(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CAlignOffsetToleranceDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:121:ClassDeclaration |
 
 입력 계약:
 
@@ -102,14 +102,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnCancel` · L16–16
 
-[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L16-L16)
+[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CAlignOffsetToleranceDialog.OnCancel(object, RoutedEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CAlignOffsetToleranceDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:121:ClassDeclaration |
 
 입력 계약:
 
@@ -130,14 +130,14 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `OnKeyDown` · L17–20
 
-[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:17–20](https://github.com/kjuws10-rgb/A3Drilling/blob/0219666f9053b907d96d7e0aa7d0c6c1be3a73d4/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L17-L20)
+[Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:17–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs#L17-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.UI.Popup.CAlignOffsetToleranceDialog.OnKeyDown(object, KeyEventArgs) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | NamedType:Drilling.UI.Popup.CAlignOffsetToleranceDialog |
+| 소속 타입 | source:Drilling.UI/Popup/CAlignOffsetToleranceDialog.xaml.cs:121:ClassDeclaration |
 
 입력 계약:
 

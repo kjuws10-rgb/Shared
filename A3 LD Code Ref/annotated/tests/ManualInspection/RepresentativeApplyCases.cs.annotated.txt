@@ -1,0 +1,212 @@
+A3 LD Code Ref · 문서용 전체 주석 해설본
+원본: tests/ManualInspection/RepresentativeApplyCases.cs
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
+
+// 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using Drilling.Common.Review.ManualInspection;
+L000001 | using Drilling.Common.Review.ManualInspection; ⟦EOL⟧
+L000002 |  ⟦EOL⟧
+// 해설 L3: 타입의 구조/상속 선언입니다: internal static partial class Program
+L000003 | internal static partial class Program ⟦EOL⟧
+// 해설 L4: 구문 블록 경계입니다.
+L000004 | { ⟦EOL⟧
+// 해설 L5: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000005 |     private static void RunRepresentativeApplyChecks() ⟦EOL⟧
+// 해설 L6: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000006 |     { ⟦EOL⟧
+// 해설 L7: 선언·서명/매개변수·접근 조건입니다 · void ManualSave(Drilling.Common.Review.ManualInspection.CManualInspectionWorkspace, string)
+L000007 |         static void ManualSave(CManualInspectionWorkspace w,string revision) ⟦EOL⟧
+// 해설 L8: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CreateApplySnapshot(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CommitApplied(s,revision,"synthetic operator/proxy save") / 지역 변수를 선언합니다: var s=w.CreateApplySnapshot(true); / 변수의 초기값을 지정합니다: s=w.CreateApplySnapshot(true)
+L000008 |         {True(w.ValidateCandidate(true).Ok);var s=w.CreateApplySnapshot(true);w.CommitApplied(s,revision,"synthetic operator/proxy save");} ⟦EOL⟧
+// 해설 L9: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("representative_saved_known_offset_copies_final_without_residual_and_remains_session_eligible",()=> { var source=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true};var target=P…
+L000009 |         Check("representative_saved_known_offset_copies_final_without_residual_and_remains_session_eligible",()=> ⟦EOL⟧
+// 해설 L10: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000010 |         { ⟦EOL⟧
+// 해설 L11: 값을 대상에 대입합니다: OriginalMeasurement=null / 값을 대상에 대입합니다: HasAppliedOffsetEvidence=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,judge:"UNMEASURED") / 지역 변수를 선언합니다: var source=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true}; / 지역 변수를 선언합니다: var target=Point(2,judge:"UNMEASURED") with{OriginalMeasurement=null}; / 변수의 초기값을 지정합니다: source=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true} / 변수의 초기값을 지정합니다: targe
+L000011 |             var source=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,HasAppliedOffsetEvidence=true};var target=Point(2,judge:"UNMEASURED") with{OriginalMeasurement=null}; ⟦EOL⟧
+// 해설 L12: 값을 대상에 대입합니다: [source.Key]=new(7,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([source,target],new(){[source.Key]=new(7,-3)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[source.Key]=new(7,-3)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(7,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(source.Key,[target.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(p.Judge=="OK"&&p.ErrorXUm is null&&p.ReferenceValueKind=="APPLIED_OFFSET") / 지역 변수를 선언합니다: var w=Workspace([source,target],new(){[source.Key]=new(7,-3)}); / 지역 변수를 선언합니다: var p=w.PreviewReferenceCopy(source.K
+L000012 |             var w=Workspace([source,target],new(){[source.Key]=new(7,-3)});var p=w.PreviewReferenceCopy(source.Key,[target.Key]);True(p.Judge=="OK"&&p.ErrorXUm is null&&p.ReferenceValueKind=="APPLIED_OFFSET"); ⟦EOL⟧
+// 해설 L13: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(p,[target.Key],"known saved F") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.PreviewBulkCorrection([target.Key]).Keys.SequenceEqual([target.Key])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection([target.Key]).Keys.SequenceEqual([target.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection([target.Key])
+L000013 |             w.ConfirmReferenceCopy(p,[target.Key],"known saved F");True(w.PreviewBulkCorrection([target.Key]).Keys.SequenceEqual([target.Key])); ⟦EOL⟧
+// 해설 L14: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: restored.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(restored.Context!.LineageValid) / 지역 변수를 선언합니다: var restored=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: restored=new CManualInspectionWorkspace()
+L000014 |             var restored=new CManualInspectionWorkspace();restored.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField);True(restored.Context!.LineageValid); ⟦EOL⟧
+// 해설 L15: 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualSave(w,"STORED-F") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[target.Key],7,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(target.Key).OriginalMeasurement is null&&!w.GetPoint(target.Key).HasFiniteError&&w.PreviewBulkCorrection([target.Key]).Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection([target.Key])
+L000015 |             ManualSave(w,"STORED-F");Offset(w.ActiveOffsets[target.Key],7,-3);True(w.GetPoint(target.Key).OriginalMeasurement is null&&!w.GetPoint(target.Key).HasFiniteError&&w.PreviewBulkCorrection([target.Key]).Keys.Count==0); ⟦EOL⟧
+// 해설 L16: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000016 |         }); ⟦EOL⟧
+// 해설 L17: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("representative_saved_known_but_ng_error_init_or_unassigned_never_auto_ok",()=> { foreach(var judge in new[]{"NG","ERROR"}) { var p=Point(1,judge:judge) with{Source="KEPT",HasAppliedOffsetEvidence=true};var w=Works…
+L000017 |         Check("representative_saved_known_but_ng_error_init_or_unassigned_never_auto_ok",()=> ⟦EOL⟧
+// 해설 L18: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000018 |         { ⟦EOL⟧
+// 해설 L19: 컬렉션 요소를 순회합니다: foreach (var judge in new[]{"NG","ERROR"})
+L000019 |             foreach(var judge in new[]{"NG","ERROR"}) ⟦EOL⟧
+// 해설 L20: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000020 |             { ⟦EOL⟧
+// 해설 L21: 값을 대상에 대입합니다: Source="KEPT" / 값을 대상에 대입합니다: HasAppliedOffsetEvidence=true / 값을 대상에 대입합니다: [p.Key]=new(7,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:judge) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([p,Point(2)],new(){[p.Key]=new(7,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[p.Key]=new(7,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(7,0) / 지역 변수를 선언합니다: var p=Point(1,judge:judge) with{Source="KEPT",HasAppliedOffsetEvidence=true}; / 지역 변수를 선언합니다: var w=Workspace([p,Point(2)],new(){[p.Key]=new(7,0)}); / 변수의 초기값을 지
+L000021 |                 var p=Point(1,judge:judge) with{Source="KEPT",HasAppliedOffsetEvidence=true};var w=Workspace([p,Point(2)],new(){[p.Key]=new(7,0)}); ⟦EOL⟧
+// 해설 L22: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.PreviewReferenceCopy(p.Key,[Key(2)]).Judge==judge) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(p.Key,[Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2)
+L000022 |                 True(w.PreviewReferenceCopy(p.Key,[Key(2)]).Judge==judge); ⟦EOL⟧
+// 해설 L23: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000023 |             } ⟦EOL⟧
+// 해설 L24: 값을 대상에 대입합니다: HeadNo=0 / 값을 대상에 대입합니다: Masked=true / 값을 대상에 대입합니다: HasAppliedOffsetEvidence=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([head0,Point(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(a.ResolveReferenceValue(head0.Key).Judge=="UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: a.ResolveReferenceValue(head0.Key) / 지역 변수를 선언합니다: var head0=Point(1,judge:"UNMEASURED") with{HeadNo=0,Masked=true,HasAppliedOffsetEvidence=true}; / 지역 변수를 선언합니다: var a=Wor
+L000024 |             var head0=Point(1,judge:"UNMEASURED") with{HeadNo=0,Masked=true,HasAppliedOffsetEvidence=true};var a=Workspace([head0,Point(2)]);True(a.ResolveReferenceValue(head0.Key).Judge=="UNMEASURED"); ⟦EOL⟧
+// 해설 L25: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000025 |         }); ⟦EOL⟧
+// 해설 L26: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("representative_numeric_exclusion_is_per_point_and_does_not_remove_field_or_shot_validation",()=> { var a=Point(1,1,0);var b=Point(2,31,0);var c=Point(3,1,0);var w=Workspace([a,b,c],new(){[c.Key]=new(200,0)});var p…
+L000026 |         Check("representative_numeric_exclusion_is_per_point_and_does_not_remove_field_or_shot_validation",()=> ⟦EOL⟧
+// 해설 L27: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000027 |         { ⟦EOL⟧
+// 해설 L28: 값을 대상에 대입합니다: [c.Key]=new(200,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,31,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3,1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,c],new(){[c.Key]=new(200,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[c.Key]=new(200,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(200,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(p.Keys.SequenceEqual([a.Key])&&p.ExcludedNumeric==2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: p.Keys.SequenceEqual([a.Key]) / 지역 변수를 선
+L000028 |             var a=Point(1,1,0);var b=Point(2,31,0);var c=Point(3,1,0);var w=Workspace([a,b,c],new(){[c.Key]=new(200,0)});var p=w.PreviewBulkCorrection();True(p.Keys.SequenceEqual([a.Key])&&p.ExcludedNumeric==2); ⟦EOL⟧
+// 해설 L29: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"NUMERIC-SUBSET") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[b.Key],0,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[c.Key],200,0)
+L000029 |             w.BuildBulkCandidate();True(w.ValidateCandidate(false).Ok);Apply(w,"NUMERIC-SUBSET");Offset(w.ActiveOffsets[b.Key],0,0);Offset(w.ActiveOffsets[c.Key],200,0); ⟦EOL⟧
+// 해설 L30: 값을 대상에 대입합니다: w=Workspace([a],evaluator:(_,_,_)=>new(false,"field protected")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a],evaluator:(_,_,_)=>new(false,"field protected")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(false,"field protected") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000030 |             w=Workspace([a],evaluator:(_,_,_)=>new(false,"field protected"));w.BuildBulkCandidate();True(!w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L31: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000031 |         }); ⟦EOL⟧
+// 해설 L32: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_ng_completion_preserves_raw_and_creates_separate_current_manual_result",()=> { var p=Point(1,4,-2,"NG");var w=Workspace([p],new(){[p.Key]=new(5,1)});var raw=p.OriginalMeasurement;w.RecordOperatorResults([…
+L000032 |         Check("operator_ng_completion_preserves_raw_and_creates_separate_current_manual_result",()=> ⟦EOL⟧
+// 해설 L33: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000033 |         { ⟦EOL⟧
+// 해설 L34: 값을 대상에 대입합니다: [p.Key]=new(5,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,4,-2,"NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([p],new(){[p.Key]=new(5,1)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[p.Key]=new(5,1)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(5,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],null,null,"operator verified surface") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key) / 지역 변수를 선언합니다: var p=Point(1,4,-2,"NG"); / 지역 변수를 선언합니다: var w=Workspace([p],new(){[p.Key]=new(5,1)}); / 지역 변수를 선언합니다: var raw=p.OriginalMeasurement; / 지역
+L000034 |             var p=Point(1,4,-2,"NG");var w=Workspace([p],new(){[p.Key]=new(5,1)});var raw=p.OriginalMeasurement;w.RecordOperatorResults([p.Key],null,null,"operator verified surface");var after=w.GetPoint(p.Key); ⟦EOL⟧
+// 해설 L35: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(after.Judge=="OK"&&after.Source=="OPERATOR"&&after.OperatorResult is not null&&after.OriginalMeasurement==raw&&raw!.Judge=="NG"&&!after.IsDirectMeasurement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(after.OperatorResult!.FinalOffset,9,-1)
+L000035 |             True(after.Judge=="OK"&&after.Source=="OPERATOR"&&after.OperatorResult is not null&&after.OriginalMeasurement==raw&&raw!.Judge=="NG"&&!after.IsDirectMeasurement);Offset(after.OperatorResult!.FinalOffset,9,-1); ⟦EOL⟧
+// 해설 L36: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualSave(w,"FORCED-NG") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[p.Key],9,-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(p.Key).OriginalMeasurement==raw&&w.PreviewBulkCorrection().Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection()
+L000036 |             w.BuildBulkCandidate();ManualSave(w,"FORCED-NG");Offset(w.ActiveOffsets[p.Key],9,-1);True(w.GetPoint(p.Key).OriginalMeasurement==raw&&w.PreviewBulkCorrection().Keys.Count==0); ⟦EOL⟧
+// 해설 L37: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000037 |         }); ⟦EOL⟧
+// 해설 L38: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_missing_numbers_require_explicit_pair_and_real_manual_zero_does_not_create_camera_raw",()=> { var p=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,IsMeasurementOffsetInitialized=true};var w=Wor…
+L000038 |         Check("operator_missing_numbers_require_explicit_pair_and_real_manual_zero_does_not_create_camera_raw",()=> ⟦EOL⟧
+// 해설 L39: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000039 |         { ⟦EOL⟧
+// 해설 L40: 값을 대상에 대입합니다: OriginalMeasurement=null / 값을 대상에 대입합니다: IsMeasurementOffsetInitialized=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([p]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.RecordOperatorResults([p.Key],null,null,"missing")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],null,null,"missing") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.RecordOperatorResults([p.Key],0,null,"partial")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],0,null,"partial") /
+L000040 |             var p=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null,IsMeasurementOffsetInitialized=true};var w=Workspace([p]);Throws(()=>w.RecordOperatorResults([p.Key],null,null,"missing"));Throws(()=>w.RecordOperatorResults([p.Key],0,null,"partial")); ⟦EOL⟧
+// 해설 L41: 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.RecordOperatorResults([p.Key],double.NaN,0,"nan")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],double.NaN,0,"nan") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(p.Key)==p) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key)
+L000041 |             Throws(()=>w.RecordOperatorResults([p.Key],double.NaN,0,"nan"));True(w.GetPoint(p.Key)==p); ⟦EOL⟧
+// 해설 L42: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],0,0,"explicit zero") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(p.Key).Judge=="OK"&&!w.GetPoint(p.Key).IsMeasurementOffsetInitialized&&w.GetPoint(p.Key).OriginalMeasurement is null) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key)
+L000042 |             w.RecordOperatorResults([p.Key],0,0,"explicit zero");True(w.GetPoint(p.Key).Judge=="OK"&&!w.GetPoint(p.Key).IsMeasurementOffsetInitialized&&w.GetPoint(p.Key).OriginalMeasurement is null); ⟦EOL⟧
+// 해설 L43: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualSave(w,"MANUAL-ZERO") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(p.Key).HasAppliedOffsetEvidence&&!w.GetPoint(p.Key).IsDirectMeasurement) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key)
+L000043 |             w.BuildBulkCandidate();ManualSave(w,"MANUAL-ZERO");True(w.GetPoint(p.Key).HasAppliedOffsetEvidence&&!w.GetPoint(p.Key).IsDirectMeasurement); ⟦EOL⟧
+// 해설 L44: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000044 |         }); ⟦EOL⟧
+// 해설 L45: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_multiple_targets_preflight_is_atomic_and_masked_targets_are_rejected",()=> { var a=Point(1);var missing=Point(2,judge:"UNMEASURED") with{OriginalMeasurement=null};var w=Workspace([a,missing]);Throws(()=>w…
+L000045 |         Check("operator_multiple_targets_preflight_is_atomic_and_masked_targets_are_rejected",()=> ⟦EOL⟧
+// 해설 L46: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000046 |         { ⟦EOL⟧
+// 해설 L47: 값을 대상에 대입합니다: OriginalMeasurement=null / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,missing]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.RecordOperatorResults([a.Key,missing.Key],null,null,"not partial")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([a.Key,missing.Key],null,null,"not partial") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(a.Key)==a&&w.History.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(a.Key) / 지역 변수를 선언합니다: var a=P
+L000047 |             var a=Point(1);var missing=Point(2,judge:"UNMEASURED") with{OriginalMeasurement=null};var w=Workspace([a,missing]);Throws(()=>w.RecordOperatorResults([a.Key,missing.Key],null,null,"not partial"));True(w.GetPoint(a.Key)==a&&w.History.Count==0); ⟦EOL⟧
+// 해설 L48: 값을 대상에 대입합니다: w=Workspace([a with{Masked=true}]) / 값을 대상에 대입합니다: Masked=true / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a with{Masked=true}]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.RecordOperatorResults([a.Key],1,2,"masked")) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([a.Key],1,2,"masked")
+L000048 |             w=Workspace([a with{Masked=true}]);Throws(()=>w.RecordOperatorResults([a.Key],1,2,"masked")); ⟦EOL⟧
+// 해설 L49: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000049 |         }); ⟦EOL⟧
+// 해설 L50: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_unadopted_foreign_import_requires_explicit_operator_action_and_preserves_origin",()=> { var raw=Measurement(2,-1) with{RunId="OLD-RUN",CoordinateSignature="OLD-FRAME"};var p=Point(1,2,-1) with{Source="IMP…
+L000050 |         Check("operator_unadopted_foreign_import_requires_explicit_operator_action_and_preserves_origin",()=> ⟦EOL⟧
+// 해설 L51: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000051 |         { ⟦EOL⟧
+// 해설 L52: 값을 대상에 대입합니다: RunId="OLD-RUN" / 값을 대상에 대입합니다: CoordinateSignature="OLD-FRAME" / 값을 대상에 대입합니다: Source="IMPORTED" / 값을 대상에 대입합니다: OriginalMeasurement=raw / 값을 대상에 대입합니다: [p.Key]=new(5,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(2,-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,2,-1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([p],new(){[p.Key]=new(5,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[p.Key]=new(5,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(5,0) / 지역 변수를 선언합니다: var raw=Measurement(2,-1) with{RunId="OLD-RUN",CoordinateSignature="OLD-FRAME"}; / 지역 변수를
+L000052 |             var raw=Measurement(2,-1) with{RunId="OLD-RUN",CoordinateSignature="OLD-FRAME"};var p=Point(1,2,-1) with{Source="IMPORTED",OriginalMeasurement=raw};var w=Workspace([p],new(){[p.Key]=new(5,0)}); ⟦EOL⟧
+// 해설 L53: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.PreviewBulkCorrection().Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection() / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.ResolveReferenceValue(p.Key)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ResolveReferenceValue(p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],null,null,"operator accepts displayed imported numbers") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key) / 지역 변수를 선언합니다: var op=w.GetPoint(p.Key).OperatorResult!; / 변수의 초기값을 지정합니다: op=w.GetPoint(p.Key).OperatorResult!
+L000053 |             True(w.PreviewBulkCorrection().Keys.Count==0);Throws(()=>w.ResolveReferenceValue(p.Key));w.RecordOperatorResults([p.Key],null,null,"operator accepts displayed imported numbers");var op=w.GetPoint(p.Key).OperatorResult!; ⟦EOL⟧
+// 해설 L54: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(op.RunId==Initial.RunId&&op.ObservedCoordinateSignature=="OLD-FRAME"&&op.OriginalSource=="IMPORTED"&&w.GetPoint(p.Key).OriginalMeasurement==raw) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(op.FinalOffset,7,-1)
+L000054 |             True(op.RunId==Initial.RunId&&op.ObservedCoordinateSignature=="OLD-FRAME"&&op.OriginalSource=="IMPORTED"&&w.GetPoint(p.Key).OriginalMeasurement==raw);Offset(op.FinalOffset,7,-1); ⟦EOL⟧
+// 해설 L55: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Context!.LineageValid) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualSave(f,"IMPORTED-OPERATOR") / 지역 변수를 선언합니다: var f=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: f=new CManualInspectionWorkspace()
+L000055 |             var f=new CManualInspectionWorkspace();f.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField);True(f.Context!.LineageValid);f.BuildBulkCandidate();ManualSave(f,"IMPORTED-OPERATOR"); ⟦EOL⟧
+// 해설 L56: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000056 |         }); ⟦EOL⟧
+// 해설 L57: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_saved_absolute_base_can_be_acknowledged_without_fabricating_residual",()=> { var p=Point(1,judge:"UNMEASURED") with{HasAppliedOffsetEvidence=true,OriginalMeasurement=null};var w=Workspace([p],new(){[p.Key…
+L000057 |         Check("operator_saved_absolute_base_can_be_acknowledged_without_fabricating_residual",()=> ⟦EOL⟧
+// 해설 L58: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000058 |         { ⟦EOL⟧
+// 해설 L59: 값을 대상에 대입합니다: HasAppliedOffsetEvidence=true / 값을 대상에 대입합니다: OriginalMeasurement=null / 값을 대상에 대입합니다: [p.Key]=new(7,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([p],new(){[p.Key]=new(7,-3)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[p.Key]=new(7,-3)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(7,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([p.Key],null,null,"known B approved") / 지역 변수를 선언합니다: var p=Point(1,judge:"UNMEASURED") with{HasAppliedOffsetEvidence=true,OriginalMeasurement=null};
+L000059 |             var p=Point(1,judge:"UNMEASURED") with{HasAppliedOffsetEvidence=true,OriginalMeasurement=null};var w=Workspace([p],new(){[p.Key]=new(7,-3)});w.RecordOperatorResults([p.Key],null,null,"known B approved"); ⟦EOL⟧
+// 해설 L60: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(p.Key).Judge=="OK"&&!w.GetPoint(p.Key).HasFiniteError&&w.GetPoint(p.Key).OperatorResult?.FinalOffset==new ST_MANUAL_OFFSET(7,-3)&&w.PreviewBulkCorrection().Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(p.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_MANUAL_OFFSET(7,-3) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection()
+L000060 |             True(w.GetPoint(p.Key).Judge=="OK"&&!w.GetPoint(p.Key).HasFiniteError&&w.GetPoint(p.Key).OperatorResult?.FinalOffset==new ST_MANUAL_OFFSET(7,-3)&&w.PreviewBulkCorrection().Keys.Count==0); ⟦EOL⟧
+// 해설 L61: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Context!.LineageValid) / 지역 변수를 선언합니다: var f=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: f=new CManualInspectionWorkspace()
+L000061 |             var f=new CManualInspectionWorkspace();f.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField);True(f.Context!.LineageValid); ⟦EOL⟧
+// 해설 L62: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000062 |         }); ⟦EOL⟧
+// 해설 L63: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_consumed_raw_and_repeated_explicit_input_never_readds_old_residual",()=> { var w=Workspace([Point(1,3,0)]);w.BuildDirectCandidate([Key(1)]);True(w.ValidateCandidate(false).Ok);Apply(w,"RAW-SAVED");w.Recor…
+L000063 |         Check("operator_consumed_raw_and_repeated_explicit_input_never_readds_old_residual",()=> ⟦EOL⟧
+// 해설 L64: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000064 |         { ⟦EOL⟧
+// 해설 L65: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([Point(1,3,0)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,3,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildDirectCandidate([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"RAW-SAVED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],null,null,"ack old consumed raw") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.GetPoint(Key(1)).OperatorResult!.FinalOffs
+L000065 |             var w=Workspace([Point(1,3,0)]);w.BuildDirectCandidate([Key(1)]);True(w.ValidateCandidate(false).Ok);Apply(w,"RAW-SAVED");w.RecordOperatorResults([Key(1)],null,null,"ack old consumed raw");Offset(w.GetPoint(Key(1)).OperatorResult!.FinalOffset,3,0);True(w.PreviewBulkCorrection().Keys.Count==0); ⟦EOL⟧
+// 해설 L66: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],2,0,"new manual deviation") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualSave(w,"MANUAL-NEW") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Offset(w.ActiveOffsets[Key(1)],5,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],2,0,"same typed values repeated") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.PreviewBulkCorrection().Keys.Count==0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection() / 함수·델리게이트 또는 객체
+L000066 |             w.RecordOperatorResults([Key(1)],2,0,"new manual deviation");w.BuildBulkCandidate();ManualSave(w,"MANUAL-NEW");Offset(w.ActiveOffsets[Key(1)],5,0);w.RecordOperatorResults([Key(1)],2,0,"same typed values repeated");True(w.PreviewBulkCorrection().Keys.Count==0);Offset(w.GetPoint(Key(1)).OperatorResult!.FinalOffset,5,0); ⟦EOL⟧
+// 해설 L67: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000067 |         }); ⟦EOL⟧
+// 해설 L68: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_result_new_measurement_and_init_clear_manual_metadata_but_keep_original_history",()=> { var w=Workspace();w.RecordOperatorResults([Key(1)],2,1,"manual");var op=w.GetPoint(Key(1)).OperatorResult;var raw=Me…
+L000068 |         Check("operator_result_new_measurement_and_init_clear_manual_metadata_but_keep_original_history",()=> ⟦EOL⟧
+// 해설 L69: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000069 |         { ⟦EOL⟧
+// 해설 L70: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],2,1,"manual") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(1,1,raw:"NEW-ACTUAL") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordMeasurement(Key(1),raw) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(1)).OperatorResult is null&&w.GetPoint(Key(1)).OriginalMeasurement==raw&&w.History.Last().Before.OperatorResult==op) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.History.Last() / 지역
+L000070 |             var w=Workspace();w.RecordOperatorResults([Key(1)],2,1,"manual");var op=w.GetPoint(Key(1)).OperatorResult;var raw=Measurement(1,1,raw:"NEW-ACTUAL");w.RecordMeasurement(Key(1),raw);True(w.GetPoint(Key(1)).OperatorResult is null&&w.GetPoint(Key(1)).OriginalMeasurement==raw&&w.History.Last().Before.OperatorResult==op); ⟦EOL⟧
+// 해설 L71: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],2,1,"manual again") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.InitializeMeasurementOffsets([Key(1)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Apply(w,"INIT-AFTER-OPERATOR") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(1)).OperatorResult is null&&w.GetPoint(Key(1)).OriginalMeasurement==raw) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(1))
+L000071 |             w.RecordOperatorResults([Key(1)],2,1,"manual again");w.InitializeMeasurementOffsets([Key(1)]);True(w.ValidateCandidate(false).Ok);Apply(w,"INIT-AFTER-OPERATOR");True(w.GetPoint(Key(1)).OperatorResult is null&&w.GetPoint(Key(1)).OriginalMeasurement==raw); ⟦EOL⟧
+// 해설 L72: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000072 |         }); ⟦EOL⟧
+// 해설 L73: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_result_is_copyable_frozen_and_cannot_be_laundered_after_session_tamper",()=> { var w=Workspace();w.RecordOperatorResults([Key(1)],2,1,"manual");var copy=w.PreviewReferenceCopy(Key(1),[Key(2)]);w.ConfirmRe…
+L000073 |         Check("operator_result_is_copyable_frozen_and_cannot_be_laundered_after_session_tamper",()=> ⟦EOL⟧
+// 해설 L74: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000074 |         { ⟦EOL⟧
+// 해설 L75: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],2,1,"manual") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(Key(1),[Key(2)]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(copy,[Key(2)],"copy operator final") / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(Key(2)).ProxySource!.ReferenceValueKind=="OPERATOR") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(2)) / 지역 변수를 선언합니다: var w=Workspace(); / 지역 변수를 선언합니다
+L000075 |             var w=Workspace();w.RecordOperatorResults([Key(1)],2,1,"manual");var copy=w.PreviewReferenceCopy(Key(1),[Key(2)]);w.ConfirmReferenceCopy(copy,[Key(2)],"copy operator final");True(w.GetPoint(Key(2)).ProxySource!.ReferenceValueKind=="OPERATOR"); ⟦EOL⟧
+// 해설 L76: 값을 대상에 대입합니다: Points=session.Points.Select(x=>x.Key==p.Key?p with{OperatorResult=p.OperatorResult! with{FinalOffset=new(99,1)}}:x).ToArray() / 값을 대상에 대입합니다: OperatorResult=p.OperatorResult! with{FinalOffset=new(99,1)} / 값을 대상에 대입합니다: FinalOffset=new(99,1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Points.Single(p=>p.Key==Key(1)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Points.Select(x=>x.Key==p.Key?p with{OperatorResult=p.OperatorResult! with{FinalOffset=new(99,
+L000076 |             var session=w.CaptureSession();var p=session.Points.Single(p=>p.Key==Key(1));var bad=session with{Points=session.Points.Select(x=>x.Key==p.Key?p with{OperatorResult=p.OperatorResult! with{FinalOffset=new(99,1)}}:x).ToArray()}; ⟦EOL⟧
+// 해설 L77: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(bad,Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!f.Context!.LineageValid) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>f.BuildBulkCandidate()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.BuildBulkCandidate() / 지역 변수를 선언합니다: var f=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: f=new CManualInspectionWorkspace()
+L000077 |             var f=new CManualInspectionWorkspace();f.RestoreSession(bad,Initial,w.Points,w.ActiveOffsets,InsideField);True(!f.Context!.LineageValid);Throws(()=>f.BuildBulkCandidate()); ⟦EOL⟧
+// 해설 L78: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000078 |         }); ⟦EOL⟧
+// 해설 L79: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_shared_shot_conflict_remains_atomic_and_no_field_guard_is_bypassed",()=> { var a=Point(1);var b=Point(1,beam:12);var w=Workspace([a,b]);w.RecordOperatorResults([a.Key],1,0,"one");w.RecordOperatorResults([…
+L000079 |         Check("operator_shared_shot_conflict_remains_atomic_and_no_field_guard_is_bypassed",()=> ⟦EOL⟧
+// 해설 L80: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000080 |         { ⟦EOL⟧
+// 해설 L81: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,beam:12) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([a.Key],1,0,"one") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([b.Key],2,0,"other") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!w.ValidateCandidate(true).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(true) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>w.CreateApplySnapshot(true)) / 함수·델리게이트 또는 객체 생성자를 호출합
+L000081 |             var a=Point(1);var b=Point(1,beam:12);var w=Workspace([a,b]);w.RecordOperatorResults([a.Key],1,0,"one");w.RecordOperatorResults([b.Key],2,0,"other");w.BuildBulkCandidate();True(!w.ValidateCandidate(true).Ok);Throws(()=>w.CreateApplySnapshot(true)); ⟦EOL⟧
+// 해설 L82: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000082 |         }); ⟦EOL⟧
+// 해설 L83: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("operator_session_value_evidence_is_bound_to_the_exact_subject_point",()=> { var w=Workspace(values:new(){[Key(1)]=new(20,0)});w.RecordOperatorResults([Key(1)],2,0,"subject one");var session=w.CaptureSession();var …
+L000083 |         Check("operator_session_value_evidence_is_bound_to_the_exact_subject_point",()=> ⟦EOL⟧
+// 해설 L84: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000084 |         { ⟦EOL⟧
+// 해설 L85: 값을 대상에 대입합니다: [Key(1)]=new(20,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace(values:new(){[Key(1)]=new(20,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[Key(1)]=new(20,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: Key(1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(20,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.RecordOperatorResults([Key(1)],2,0,"subject one") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(Key(1)) / 지역 변수를 선언합니다: var w=Workspace(values:new(){[Key(1)]=new(20,0)}); / 지역 변수를 선언합니다: var session=w.CaptureSession(); / 지역 변수를 선언합
+L000085 |             var w=Workspace(values:new(){[Key(1)]=new(20,0)});w.RecordOperatorResults([Key(1)],2,0,"subject one");var session=w.CaptureSession();var source=w.GetPoint(Key(1)); ⟦EOL⟧
+// 해설 L86: 값을 대상에 대입합니다: Points=session.Points.Select(p=>p.Key==Key(2)?p with{Judge="OK",Source="OPERATOR",ErrorXUm=2,ErrorYUm=0,OperatorResult=source.OperatorResult}:p).ToArray() / 값을 대상에 대입합니다: Judge="OK" / 값을 대상에 대입합니다: Source="OPERATOR" / 값을 대상에 대입합니다: ErrorXUm=2 / 값을 대상에 대입합니다: ErrorYUm=0 / 값을 대상에 대입합니다: OperatorResult=source.OperatorResult / 함수·델리게이트 또는 객체 생성자를 호출합니다: session.Points.Select(p=>p.Key==Key(2)?p with{Judge="OK",Source="OPERATOR",ErrorXUm=2,ErrorYUm=0,OperatorResult=source.OperatorResult}:p).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니
+L000086 |             var moved=session with{Points=session.Points.Select(p=>p.Key==Key(2)?p with{Judge="OK",Source="OPERATOR",ErrorXUm=2,ErrorYUm=0,OperatorResult=source.OperatorResult}:p).ToArray()}; ⟦EOL⟧
+// 해설 L87: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(moved,Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(!f.Context!.LineageValid) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Throws(()=>f.BuildBulkCandidate()) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.BuildBulkCandidate() / 지역 변수를 선언합니다: var f=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: f=new CManualInspectionWorkspace()
+L000087 |             var f=new CManualInspectionWorkspace();f.RestoreSession(moved,Initial,w.Points,w.ActiveOffsets,InsideField);True(!f.Context!.LineageValid);Throws(()=>f.BuildBulkCandidate()); ⟦EOL⟧
+// 해설 L88: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000088 |         }); ⟦EOL⟧
+// 해설 L89: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("representative_numeric_exclusion_checks_both_original_and_file_rounded_limits",()=> { var a=Point(1,30.0004,0);var b=Point(2,30,0);var c=Point(3,1,0);var d=Point(4,1,0); var w=Workspace([a,b,c,d],new(){[b.Key]=new…
+L000089 |         Check("representative_numeric_exclusion_checks_both_original_and_file_rounded_limits",()=> ⟦EOL⟧
+// 해설 L90: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000090 |         { ⟦EOL⟧
+// 해설 L91: 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,30.0004,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,30,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3,1,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(4,1,0) / 지역 변수를 선언합니다: var a=Point(1,30.0004,0); / 지역 변수를 선언합니다: var b=Point(2,30,0); / 지역 변수를 선언합니다: var c=Point(3,1,0); / 지역 변수를 선언합니다: var d=Point(4,1,0); / 변수의 초기값을 지정합니다: a=Point(1,30.0004,0) / 변수의 초기값을 지정합니다: b=Point(2,30,0) / 변수의 초기값을 지정합니다: c=Point(3,1,0) / 변수의 초기값을 지정합니다: d=Point(4,1,0)
+L000091 |             var a=Point(1,30.0004,0);var b=Point(2,30,0);var c=Point(3,1,0);var d=Point(4,1,0); ⟦EOL⟧
+// 해설 L92: 값을 대상에 대입합니다: [b.Key]=new(-.0004,0) / 값을 대상에 대입합니다: [c.Key]=new(199.0004,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([a,b,c,d],new(){[b.Key]=new(-.0004,0),[c.Key]=new(199.0004,0)}) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(){[b.Key]=new(-.0004,0),[c.Key]=new(199.0004,0)} / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(-.0004,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new(199.0004,0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewBulkCorrection() / 지역 변수를 선언합니다: var w=Workspace([a,b,c,d],new(){[b.Key]=new(-.0004,0),[c.Key]=new(199.0004,0)}); / 지역 변수를 선언합니다: var preview=w.PreviewBu
+L000092 |             var w=Workspace([a,b,c,d],new(){[b.Key]=new(-.0004,0),[c.Key]=new(199.0004,0)});var preview=w.PreviewBulkCorrection(); ⟦EOL⟧
+// 해설 L93: 함수·델리게이트 또는 객체 생성자를 호출합니다: True(preview.ExcludedNumeric==3&&preview.Keys.SequenceEqual([d.Key])) / 함수·델리게이트 또는 객체 생성자를 호출합니다: preview.Keys.SequenceEqual([d.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.BuildBulkCandidate() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.ValidateCandidate(false).Ok) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ValidateCandidate(false)
+L000093 |             True(preview.ExcludedNumeric==3&&preview.Keys.SequenceEqual([d.Key]));w.BuildBulkCandidate();True(w.ValidateCandidate(false).Ok); ⟦EOL⟧
+// 해설 L94: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000094 |         }); ⟦EOL⟧
+// 해설 L95: 함수·델리게이트 또는 객체 생성자를 호출합니다: Check("representative_finite_copy_after_empty_copy_preserves_foreign_original_provenance",()=> { var raw=Measurement(1,2) with{RunId="FOREIGN-RUN",CoordinateSignature="FOREIGN-FRAME"}; var empty=Point(1,judge:"UNMEASURED…
+L000095 |         Check("representative_finite_copy_after_empty_copy_preserves_foreign_original_provenance",()=> ⟦EOL⟧
+// 해설 L96: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000096 |         { ⟦EOL⟧
+// 해설 L97: 값을 대상에 대입합니다: RunId="FOREIGN-RUN" / 값을 대상에 대입합니다: CoordinateSignature="FOREIGN-FRAME" / 함수·델리게이트 또는 객체 생성자를 호출합니다: Measurement(1,2) / 지역 변수를 선언합니다: var raw=Measurement(1,2) with{RunId="FOREIGN-RUN",CoordinateSignature="FOREIGN-FRAME"}; / 변수의 초기값을 지정합니다: raw=Measurement(1,2) with{RunId="FOREIGN-RUN",CoordinateSignature="FOREIGN-FRAME"}
+L000097 |             var raw=Measurement(1,2) with{RunId="FOREIGN-RUN",CoordinateSignature="FOREIGN-FRAME"}; ⟦EOL⟧
+// 해설 L98: 값을 대상에 대입합니다: OriginalMeasurement=null / 값을 대상에 대입합니다: Source="IMPORTED" / 값을 대상에 대입합니다: OriginalMeasurement=raw / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(1,judge:"UNMEASURED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(2,1,2) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Point(3) / 지역 변수를 선언합니다: var empty=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null}; / 지역 변수를 선언합니다: var target=Point(2,1,2) with{Source="IMPORTED",OriginalMeasurement=raw}; / 지역 변수를 선언합니다: var source=Point(3); / 변수의 초기값을 지정합니다: empty=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=n
+L000098 |             var empty=Point(1,judge:"UNMEASURED") with{OriginalMeasurement=null};var target=Point(2,1,2) with{Source="IMPORTED",OriginalMeasurement=raw};var source=Point(3); ⟦EOL⟧
+// 해설 L99: 함수·델리게이트 또는 객체 생성자를 호출합니다: Workspace([empty,target,source]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceStateCopy(w.PreviewReferenceStateCopy(empty.Key,[target.Key]),[target.Key],"clear state") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceStateCopy(empty.Key,[target.Key]) / 지역 변수를 선언합니다: var w=Workspace([empty,target,source]); / 변수의 초기값을 지정합니다: w=Workspace([empty,target,source])
+L000099 |             var w=Workspace([empty,target,source]);w.ConfirmReferenceStateCopy(w.PreviewReferenceStateCopy(empty.Key,[target.Key]),[target.Key],"clear state"); ⟦EOL⟧
+// 해설 L100: 함수·델리게이트 또는 객체 생성자를 호출합니다: w.ConfirmReferenceCopy(w.PreviewReferenceCopy(source.Key,[target.Key]),[target.Key],"new finite representative") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.PreviewReferenceCopy(source.Key,[target.Key]) / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(w.GetPoint(target.Key).ProxySource!.OriginalSource=="IMPORTED") / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.GetPoint(target.Key)
+L000100 |             w.ConfirmReferenceCopy(w.PreviewReferenceCopy(source.Key,[target.Key]),[target.Key],"new finite representative");True(w.GetPoint(target.Key).ProxySource!.OriginalSource=="IMPORTED"); ⟦EOL⟧
+// 해설 L101: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CManualInspectionWorkspace() / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField) / 함수·델리게이트 또는 객체 생성자를 호출합니다: w.CaptureSession() / 함수·델리게이트 또는 객체 생성자를 호출합니다: True(f.Context!.LineageValid&&f.GetPoint(target.Key).OriginalMeasurement==raw) / 함수·델리게이트 또는 객체 생성자를 호출합니다: f.GetPoint(target.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ManualSave(f,"COPY-AFTER-STATE") / 지역 변수를 선언합니다: var f=new CManualInspectionWorkspace(); / 변수의 초기값을 지정합니다: f=new CManualInspectionWo
+L000101 |             var f=new CManualInspectionWorkspace();f.RestoreSession(w.CaptureSession(),Initial,w.Points,w.ActiveOffsets,InsideField);True(f.Context!.LineageValid&&f.GetPoint(target.Key).OriginalMeasurement==raw);ManualSave(f,"COPY-AFTER-STATE"); ⟦EOL⟧
+// 해설 L102: 선언·서명/매개변수·접근 조건입니다 · void Program.RunRepresentativeApplyChecks()
+L000102 |         }); ⟦EOL⟧
+// 해설 L103: 구문 블록 경계입니다 · 소속 RunRepresentativeApplyChecks.
+L000103 |     } ⟦EOL⟧
+// 해설 L104: 구문 블록 경계입니다.
+L000104 | } ⟦EOL⟧

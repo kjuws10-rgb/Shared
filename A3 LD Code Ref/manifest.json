@@ -1,26 +1,26 @@
 {
   "schemaVersion": "a3-code-reference/1",
-  "generatorVersion": "1.1.5",
+  "generatorVersion": "12.02.0",
   "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
   "sourceBranch": "master",
-  "sourceCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
-  "generatedAt": "2026-11-25T00:53:36.898115+00:00",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "generatedAt": "2026-12-02T00:33:28.213239+00:00",
   "coverage": {
-    "trackedFiles": 2289,
-    "filePages": 2289,
+    "trackedFiles": 3638,
+    "filePages": 3638,
     "byKind": {
-      "build_or_reference": 124,
-      "data_schema": 898,
-      "code": 1255,
-      "binary_reference": 12
+      "build_or_reference": 170,
+      "data_schema": 1627,
+      "code": 1769,
+      "binary_reference": 72
     },
-    "csharpFiles": 159,
-    "typeCount": 946,
-    "memberCount": 16543,
-    "callSites": 43603,
-    "sourceLines": 26471124,
-    "annotatedFiles": 1379,
-    "ragRecords": 373996
+    "csharpFiles": 273,
+    "typeCount": 1215,
+    "memberCount": 20222,
+    "callSites": 72714,
+    "sourceLines": 40267543,
+    "annotatedFiles": 1939,
+    "ragRecords": 384090
   },
   "semanticScope": {
     "syntax": "All Git-tracked C# files parsed with Roslyn; inactive conditional-compilation branches are reported separately as disabled text.",
@@ -42,288 +42,438 @@
       {
         "path": "Drilling.UI/Drilling.UI.csproj",
         "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/BackendReadHarness/BackendReadHarness.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/BridgeWriterHarness/BridgeWriterHarness.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/ControllerHarness/ControllerHarness.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/ExternalResultsHarness/ExternalResultsHarness.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/IncrementalLoopHarness/IncrementalLoopHarness.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/ManualInspection.Tests.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/PerformanceHarness/PerformanceHarness.csproj",
+        "implicitUsings": true
+      },
+      {
+        "path": "tests/ManualInspection/UiHarness/ManualInspection.UiHarness.csproj",
+        "implicitUsings": true
       }
     ],
-    "projectBoundaries": "Source declarations are combined into one compilation. Project-reference accessibility and exact target-framework overload selection are not build-verified."
+    "projectBoundaries": "Source declarations are combined into one compilation. Nearest csproj ancestry is an ownership hint, not a reconstruction of Compile items, project references or target frameworks. Conflicting source containers and multi-declaration targets remain candidates.",
+    "sourceIdentity": "Every explicit type/member declaration has a Git path + syntax-span ID. Partial declarations remain separate and share only a logical display group; that group is not proof of cross-project type identity.",
+    "projectScopeHints": [
+      "Drilling.Common/Drilling.Common.csproj",
+      "Drilling.File/Drilling.File.csproj",
+      "Drilling.UI/Drilling.UI.csproj",
+      "tests/ManualInspection/BackendReadHarness/BackendReadHarness.csproj",
+      "tests/ManualInspection/BridgeWriterHarness/BridgeWriterHarness.csproj",
+      "tests/ManualInspection/ControllerHarness/ControllerHarness.csproj",
+      "tests/ManualInspection/ExternalResultsHarness/ExternalResultsHarness.csproj",
+      "tests/ManualInspection/IncrementalLoopHarness/IncrementalLoopHarness.csproj",
+      "tests/ManualInspection/ManualInspection.Tests.csproj",
+      "tests/ManualInspection/PerformanceHarness/PerformanceHarness.csproj",
+      "tests/ManualInspection/UiHarness/ManualInspection.UiHarness.csproj"
+    ]
   },
   "syntaxSummary": {
-    "trackedFiles": 2289,
-    "csharpFiles": 159,
-    "sourceLines": 124666,
-    "types": 946,
-    "members": 16543,
-    "calls": 43603,
-    "operations": 98387,
+    "trackedFiles": 3638,
+    "csharpFiles": 273,
+    "sourceLines": 153023,
+    "types": 1215,
+    "members": 20222,
+    "calls": 72714,
+    "operations": 155376,
     "callResolution": {
-      "resolved": 39226,
-      "unresolved": 3680,
-      "candidate": 697
+      "resolved": 51847,
+      "unresolved": 6373,
+      "candidate": 14494
     },
     "compilationDiagnostics": {
-      "Error": 4361,
-      "Hidden": 431,
-      "Warning": 3
+      "Error": 11816,
+      "Hidden": 704,
+      "Warning": 29,
+      "Info": 5
     },
     "diagnosticCodes": [
       {
         "code": "CS0246",
-        "count": 2359
+        "count": 3690
       },
       {
         "code": "CS0103",
-        "count": 1540
+        "count": 2777
       },
       {
-        "code": "CS8019",
-        "count": 410
+        "code": "CS0121",
+        "count": 2040
       },
       {
         "code": "CS1061",
-        "count": 206
+        "count": 1404
       },
       {
-        "code": "CS0234",
-        "count": 151
+        "code": "CS8019",
+        "count": 621
       },
       {
-        "code": "CS0117",
-        "count": 64
+        "code": "CS0229",
+        "count": 537
       },
       {
         "code": "CS1503",
-        "count": 16
+        "count": 352
+      },
+      {
+        "code": "CS0234",
+        "count": 232
+      },
+      {
+        "code": "CS0119",
+        "count": 205
+      },
+      {
+        "code": "CS0708",
+        "count": 153
+      },
+      {
+        "code": "CS0117",
+        "count": 124
       },
       {
         "code": "CS8933",
-        "count": 15
+        "count": 77
+      },
+      {
+        "code": "CS0111",
+        "count": 68
+      },
+      {
+        "code": "CS0723",
+        "count": 33
+      },
+      {
+        "code": "CS0101",
+        "count": 27
+      },
+      {
+        "code": "CS0534",
+        "count": 24
+      },
+      {
+        "code": "CS0712",
+        "count": 21
+      },
+      {
+        "code": "CS8863",
+        "count": 19
+      },
+      {
+        "code": "CS8422",
+        "count": 18
+      },
+      {
+        "code": "CS0721",
+        "count": 14
+      },
+      {
+        "code": "CS0165",
+        "count": 14
+      },
+      {
+        "code": "CS8618",
+        "count": 12
+      },
+      {
+        "code": "CS0029",
+        "count": 11
+      },
+      {
+        "code": "CS0102",
+        "count": 10
       },
       {
         "code": "CS1069",
         "count": 9
       },
       {
-        "code": "CS0165",
-        "count": 9
+        "code": "CS0169",
+        "count": 8
+      },
+      {
+        "code": "CS0722",
+        "count": 6
       },
       {
         "code": "CS9335",
         "count": 6
       },
       {
-        "code": "CS0403",
-        "count": 3
-      },
-      {
-        "code": "CS0029",
-        "count": 1
-      },
-      {
-        "code": "CS7036",
-        "count": 1
-      },
-      {
-        "code": "CS0019",
-        "count": 1
-      },
-      {
-        "code": "CS8619",
-        "count": 1
-      },
-      {
-        "code": "CS8506",
-        "count": 1
-      },
-      {
         "code": "CS8602",
-        "count": 1
+        "count": 6
       },
       {
-        "code": "CS8604",
-        "count": 1
+        "code": "CS9236",
+        "count": 5
       }
     ]
   },
   "originalSourceModified": false,
   "detailedReview": "Agent-authored and cross-checked static tracing chapters cover selected critical domains; generated per-file/member/line explanations are structural analysis, not human semantic certification",
   "build": "Equipment project not built/executed by documentation generator",
-  "operationalRecords": "CSV and Data JSON runtime record bodies omitted; schema and definitions only",
+  "operationalRecords": "CSV and Data JSON runtime bodies omitted; schema and definitions only",
   "binaryPolicy": "names/path/size/SHA only; no code load or decompilation",
-  "extractorVersion": "1.0.3",
+  "retrievalPolicy": "Primary: implementation/configuration and authored manual. Optional: Data generated evidence and docs source reports. JSONL and individual documents retain every record; docs JSON values are not schema-filtered.",
+  "extractorVersion": "12.02.0",
   "xamlCoverage": {
-    "files": 58,
-    "namedElements": 385,
-    "events": 308,
-    "bindings": 2960
+    "files": 62,
+    "namedElements": 645,
+    "events": 429,
+    "bindings": 3029
   },
   "memberScope": "Explicit C# source declarations; compiler-synthesized record/primary-constructor members and WPF-generated fields are not counted. Static XAML named elements/events/bindings are recorded separately in metadata/xaml.",
+  "documentVersion": "12.02.0",
   "validation": {
     "status": "passed",
-    "scope": "Documentation coverage/provenance/navigation validation; static code findings remain open, not a program correctness pass",
+    "scope": "Documentation coverage/provenance/navigation only; code findings remain open",
     "staticReport": "validation/static-validation.json",
     "browserReport": "validation/browser-validation.json",
-    "independentReport": "validation/generator-independent-validation.json",
-    "sourceModelReport": "validation/source-model-validation.json",
+    "diagramReport": "validation/diagram-browser-validation.json",
+    "manualReport": "validation/manual-integrated-validation.json",
+    "sourcePreservationReport": "validation/source-preservation.json",
     "sourceModelExtractionReport": "validation/source-model-extraction.json",
-    "crosscheckReports": [
-      "validation/architecture-crosscheck.json",
-      "validation/manual-crosscheck.json",
-      "validation/manual-independent-content-review.json"
-    ],
-    "stageDefinitionReport": "validation/stage-layout-static.json",
-    "transportPipelineReport": "validation/generator-transport-pipeline-validation.json",
     "extractorReport": "validation/extractor-regression-validation.json",
     "pythonRegressionReport": "validation/python-regression-validation.json",
-    "sourcePreservationReport": "validation/source-preservation.json",
+    "crosscheckReports": [
+      "validation/manual-ui-crosscheck.json",
+      "validation/review-offset-crosscheck.json"
+    ],
     "equipmentBuild": "not_run",
     "equipmentExecution": "not_run",
-    "stageCommunicationExecution": "not_run",
+    "coreSyntheticTests": {
+      "passed": 300,
+      "failed": 0,
+      "scope": "production core subset; not active SAMPLE provider end-to-end"
+    },
+    "controllerStubHarness": "compile_failed_CS0246_missing_ST_REVIEW_RESULT_LEVEL_SETTINGS",
+    "gitDiffCheck": "Initial full staged text check plus targeted binary-rule/manifest/README check after repair; six PNG index bytes verified.",
     "modelWeightTraining": "not_run",
     "modelInferenceAccuracy": "not_tested",
-    "gitDiffCheck": "passed",
-    "previousBehaviorEvidence": "Prior Log tests retained verbatim under validation/history; not re-run or summed as current tests",
-    "diagramReport": "validation/diagram-browser-validation.json",
-    "manualUpdateReport": "validation/manual-refresh-validation.json",
-    "postManualIndependentReport": "validation/post-manual-independent-validation.json",
-    "postManualBrowserReport": "validation/post-manual-browser-validation.json",
-    "staticReportScope": "Full source/annotation/RAG baseline plus targeted final manual-prefix/HTML revalidation. No source/RAG-body changes after full audit.",
-    "evidenceSerialization": {
-      "method": "JSON reserialization as UTF-8/LF and removal of private local paths only. SHA fields inside reports identify the original evidence bytes, unless explicitly named publishedRedactedSha256. They must not be interpreted as SHA of the redacted public copy. Prior history remains exact Git blob bytes.",
-      "reports": [
-        {
-          "report": "validation/architecture-crosscheck.json",
-          "originalEvidenceSha256": "d0d6bb14490aae3b0c0f59b661bdb7935bb344692a91bd9bb8a01c09de3e6634",
-          "publishedRedactedSha256": "d0d6bb14490aae3b0c0f59b661bdb7935bb344692a91bd9bb8a01c09de3e6634",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/browser-validation.json",
-          "originalEvidenceSha256": "202ef375f8edead43b8ef0774e7335689df3a099ee9fe306a4304dafe2873634",
-          "publishedRedactedSha256": "830fcecab43fe1fce30ef03d014435b039f8d11a7d680cbc5e579496bab41d05",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/diagram-browser-validation.json",
-          "originalEvidenceSha256": "5b7ed6031321e6473894a31b6a9ca1ede80c43230fc156a03b16c1535bb72011",
-          "publishedRedactedSha256": "9d87a04216b80c915994e4c332e3968e6141e424cf0ee6ccb01bbbe88032f97d",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/extractor-regression-validation.json",
-          "originalEvidenceSha256": "141ebb0b7aa1e0e26a54df8c791548b57f5e30061db30af61e286b16518293bd",
-          "publishedRedactedSha256": "02daa0286aac094fb670534980e1e6ce8f0cf392810a9dc290903a4f73e0463a",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/generator-independent-validation.json",
-          "originalEvidenceSha256": "101f8ef228f0c25bde4b2fc074bbb9b8a05395c87c1b190e956a1dee8cbfef59",
-          "publishedRedactedSha256": "bbcb9ef7d596b0d60104cd0a64a5d57eb3540f7868a80585e8b2ef20e9960757",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/generator-transport-pipeline-validation.json",
-          "originalEvidenceSha256": "eabc6b2fa73298ab99c0c92f4f5339e60284a1dad322e1ac255371f991d24c04",
-          "publishedRedactedSha256": "04ea2f900f10bdff729da25ac38ec2884ac8e55c62a1b1c92b5c0f547251f4a8",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/independent-baseline.json",
-          "originalEvidenceSha256": "f4810bd33f0e7d0d711c65e1e0150456c9b62792d45a1f74f616379b9f6d8f00",
-          "publishedRedactedSha256": "1f12f145122c78d34ef03150b1d04e7c5181b2b020397465b3205664e7a5842f",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/manual-crosscheck.json",
-          "originalEvidenceSha256": "a698042cefe27a4974b1201bc9e03073a18c95e1cf556f9c6ad8e799b6679d39",
-          "publishedRedactedSha256": "2999728c20a15c8a619526b45636c9c23c275eeb55dd6e63f95009811dbe209d",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/manual-independent-content-review.json",
-          "originalEvidenceSha256": "8ab51ef3e42284755be0671a8b967d54d670783aeb07097231cab9042a335b01",
-          "publishedRedactedSha256": "8ab51ef3e42284755be0671a8b967d54d670783aeb07097231cab9042a335b01",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/manual-refresh-initial-validation.json",
-          "originalEvidenceSha256": "cbb970793f83bc0afe78de916c2d12212d3190470ad2d36ae9c4b0d5272e7c4a",
-          "publishedRedactedSha256": "141b76fefa274e8ced452e122765963821d153739ceca3b5a45c888f2e6d90ec",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/manual-refresh-validation.json",
-          "originalEvidenceSha256": "a9c0fa8858c19a65f6ccfb450d1aafa705436eafd416117d2a4e2423700be91d",
-          "publishedRedactedSha256": "a9c0fa8858c19a65f6ccfb450d1aafa705436eafd416117d2a4e2423700be91d",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/post-manual-browser-validation.json",
-          "originalEvidenceSha256": "a6c2b7a0e1453307e6a2ae62d770a336fe185095e29883971e12b1fd97ad0b22",
-          "publishedRedactedSha256": "4b483e3dc6ffa7040fcada74b0acf6c0d5c1384f3a33aafaa96e76fa20ee7598",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/post-manual-independent-validation.json",
-          "originalEvidenceSha256": "e655fe3f320648bc8df67fe4d4d94c545318d4db8caa50829a563cc6b5673f66",
-          "publishedRedactedSha256": "0a2f21cd345287ff53561bebe9c068e4fc64fd8aea82cac51489939adc4f25e9",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/python-regression-validation.json",
-          "originalEvidenceSha256": "81ac2c282b5bfb0eaa0f2c1a943bd19a5b18e056b5888cc71493bdbf72a267c1",
-          "publishedRedactedSha256": "e82a83611ed74fc7f1569a2a716cc819e5a11e283b8338b5803680e9df4cce49",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/source-model-extraction.json",
-          "originalEvidenceSha256": "974fd3bcb27a189ceb4a2828a858137e8a70d5f8fa8faccf411505562d612f21",
-          "publishedRedactedSha256": "a372eba6b4839ee3e0ab6056d4efeb2e615ce272ee65832b4033c674f376a6ec",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/source-model-validation.json",
-          "originalEvidenceSha256": "e5493a2f1dca55e14ce01b879af8c7d7f4e92c1c9aa70a9307d17e4a255bfd5a",
-          "publishedRedactedSha256": "aec3eac81b4ade741c6e71dcd08a943922b97182e903b4163c80ff0d6af130d6",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/stage-layout-static.json",
-          "originalEvidenceSha256": "ada8938d544540d990f91d6c4cdd787932afca05b34d8da5ac57ce2b836f2c18",
-          "publishedRedactedSha256": "ada8938d544540d990f91d6c4cdd787932afca05b34d8da5ac57ce2b836f2c18",
-          "semanticComparison": "exact after declared private-path redaction"
-        },
-        {
-          "report": "validation/static-validation.json",
-          "originalEvidenceSha256": "cd2db0ef78d858edd110370a4d128f6d00609276835b9e86ef2557eb1f41ee64",
-          "publishedRedactedSha256": "b6dfc1685657965bb9e3bd7fbda03d8cae128c7da69852961e2e3694b445892b",
-          "semanticComparison": "exact after declared private-path redaction"
-        }
-      ]
-    }
-  },
-  "offlineTransport": {
-    "optionalMarkdownParts": 138,
-    "recordBodiesTruncated": false,
-    "splitAtRecordBoundaries": true,
-    "approximatePartBytes": 8000000,
-    "runtimeJsonPolicy": "schema_only"
-  },
-  "manualSourceReview": {
-    "chapters": 17,
-    "navigationGuides": 1,
-    "sourceCitationOccurrences": 911,
-    "uniqueSourceCitationRanges": 783,
-    "runtimeCertified": false
+    "staticReportScope": "Composite: initial full 19,872,416 evaluations with only 59 source-Markdown navigation errors; targeted formatting repair preserves all record IDs/metadata/source rows and verifies affected JSONL plus complete primary Markdown. Full validator not rerun.",
+    "initialFullReport": "validation/full-static-initial.json",
+    "targetedReport": "validation/markdown-fence-targeted-validation.json",
+    "toolInputReport": "validation/tool-consumption-audit.json",
+    "binaryPackagingReport": "validation/png-packaging-validation.json"
   },
   "architectureBaseline": {
-    "sharedPath": "20261125_093610_SW아키텍쳐분석/README.md",
-    "sourceCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
-    "comparisonBaseCommit": "334b3599651b2e8e0181fd4459bafaf3cddafff3"
+    "sharedPath": "20261202_085622_SW아키텍쳐분석/README.md",
+    "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+    "comparisonBaseCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4"
   },
   "recurringUpdate": {
     "automationId": "a3",
     "timezone": "Asia/Seoul",
-    "schedule": "Existing daily schedule unchanged",
     "independentReferenceBaseline": true
   },
-  "documentNormalization": "UTF-8/LF; original source rows retained with EOL markers. Old validation archived as original canonical Git bytes."
+  "manualSourceReview": {
+    "chapters": 19,
+    "navigationGuides": 1,
+    "sourceCitationOccurrences": 1164,
+    "uniqueSourceCitationRanges": 962,
+    "runtimeCertified": false
+  },
+  "offlineTransport": {
+    "optionalMarkdownParts": 139,
+    "jsonlShards": 153,
+    "primarySourceRecords": 26654,
+    "recordBodiesTruncated": false,
+    "splitAtRecordBoundaries": true,
+    "approximatePartBytes": 8000000
+  },
+  "evidenceRedaction": [
+    {
+      "report": "static-validation.json",
+      "privateEvidenceSha256": "f16880a1aea9227718650183d749670ff6f812a1cdaf751e8fe3d88257b25dc6",
+      "publishedSha256": "f16880a1aea9227718650183d749670ff6f812a1cdaf751e8fe3d88257b25dc6",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "browser-validation.json",
+      "privateEvidenceSha256": "d694acd47f9b66265527584f62bdc1560472985520f58319edcf4e6c2d50434d",
+      "publishedSha256": "78835c0b3dfa4eab7fb1ec93d61c6d50e345b9e8c03820141dbd78bae3eeda42",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "diagram-browser-validation.json",
+      "privateEvidenceSha256": "6d4d51c8cbd35b7763d103ed05ac94dd2758a78f532b8e41c17b831ccf3bd672",
+      "publishedSha256": "66ab6fa394990cb33bd0add80bbeeec429aa9e111b26a1962e667107ec242407",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-integrated-validation.json",
+      "privateEvidenceSha256": "e81742d2cf04e982abfeb6b215fe4efd083d84b5c38227fc9f8bb9ad926e4edf",
+      "publishedSha256": "dc85c9ea85ef7a899ba9731a6614855f89093f99879bd6eeef67417f2fb7215f",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "report-content-independent.json",
+      "privateEvidenceSha256": "e5e92e57a5704075bcd90ab222490b0289ac6504867bd1f7d618cd95f1f2c95c",
+      "publishedSha256": "75bd65d9f28be9e7449bc3ecdd02cd715541804c9a121426c7d45c22eb488299",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "model-source-audit.json",
+      "privateEvidenceSha256": "a9d80fd5d2d75c1d28ca65b3c0c591c01ab9b9cf425087038c03d4f14c764db9",
+      "publishedSha256": "a9d80fd5d2d75c1d28ca65b3c0c591c01ab9b9cf425087038c03d4f14c764db9",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "publication-privacy-check.json",
+      "privateEvidenceSha256": "63ae7ca597bd4c9446cff056566500ff8f1ae463c82f1163695e18eb926bd5db",
+      "publishedSha256": "63ae7ca597bd4c9446cff056566500ff8f1ae463c82f1163695e18eb926bd5db",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-formatting-audit.json",
+      "privateEvidenceSha256": "fb457f8158fbad8f3277ed461d1f75b95bcb178cfc6f8dfd7dfad50de2ae0bed",
+      "publishedSha256": "fb457f8158fbad8f3277ed461d1f75b95bcb178cfc6f8dfd7dfad50de2ae0bed",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "tool-consumption-audit.json",
+      "privateEvidenceSha256": "8ac7020178fb9f9f2eed0597b011baf47cd04fe2cfebead828fe268996f3a4d2",
+      "publishedSha256": "8ac7020178fb9f9f2eed0597b011baf47cd04fe2cfebead828fe268996f3a4d2",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "markdown-fence-targeted-validation.json",
+      "privateEvidenceSha256": "acbda4911a8d41371509bba81d69319b149fe272eb20e2d123f1a13f529cb7fa",
+      "publishedSha256": "acbda4911a8d41371509bba81d69319b149fe272eb20e2d123f1a13f529cb7fa",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "tool-validation-summary.json",
+      "privateEvidenceSha256": "0296221bc91ee91bb30897aadc767efc44f874b94ae43a86217e4d36f5ac8098",
+      "publishedSha256": "0296221bc91ee91bb30897aadc767efc44f874b94ae43a86217e4d36f5ac8098",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "extractor-regression-validation.json",
+      "privateEvidenceSha256": "f4cd199eb4f4ccbc21f04095e7a04f1a0d8a4482b7f267b1627027ab14a8cdfc",
+      "publishedSha256": "f4cd199eb4f4ccbc21f04095e7a04f1a0d8a4482b7f267b1627027ab14a8cdfc",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "python-regression-validation.json",
+      "privateEvidenceSha256": "61c93b23ac927dff40f9a3ebe517e1b82aaa7ffe72a3f10d9aed7c66b83b3289",
+      "publishedSha256": "61c93b23ac927dff40f9a3ebe517e1b82aaa7ffe72a3f10d9aed7c66b83b3289",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "source-model-extraction.json",
+      "privateEvidenceSha256": "beffe0e9b02fd957daeeb3d959c7033e61491cd9030a9105d721e19ed0000ef7",
+      "publishedSha256": "1743705aeb679b1038e822e4f02f6ef22ac38e9cc210f4ac3e42f5f4c83d48fd",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-ui-crosscheck.json",
+      "privateEvidenceSha256": "1999cdb763153ab08f7ede6daa1249bfe27e63dd3fe071c02a25c981ec4bb1e1",
+      "publishedSha256": "7210c8ea3f49f70104d034cc78a20ed204709f681bac4519c1deb1c38d81616c",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "review-offset-crosscheck.json",
+      "privateEvidenceSha256": "c9fc3881200b818867064c2f4ac3fd48cd63b15755ce6f183c98a882bf4b49ca",
+      "publishedSha256": "fa194d57c7fab440274516baf943a6813ac1797f7df8e8f826aa28ae1d424aaf",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "source-classification-review.json",
+      "privateEvidenceSha256": "88632fbe2d6601128ee3260ac52b93c815e6f81fe4814b6e81cdde667ca99b19",
+      "publishedSha256": "88632fbe2d6601128ee3260ac52b93c815e6f81fe4814b6e81cdde667ca99b19",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "extractor-initial-failure.json",
+      "privateEvidenceSha256": "73211df59bf85ce477b948fa1ae7e76ab8067f75ee1656f9328424e77b90ab92",
+      "publishedSha256": "73211df59bf85ce477b948fa1ae7e76ab8067f75ee1656f9328424e77b90ab92",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "core-test-summary.json",
+      "privateEvidenceSha256": "4313318f223ad856551e22833759bbe6744fd9fc69de9f62aa48f7143cebe82b",
+      "publishedSha256": "da1810b5b23867317e510200bf8fd53096f52db9303abfb45637c33b26127dba",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "core-tests.json",
+      "privateEvidenceSha256": "f21142ad16988f3b237430019aa0d17069f7c849eefd63d6afe301b3dd93a240",
+      "publishedSha256": "3cca99c6c880d67f5996171107e922c27df6a3e5264e4dd02ab5535abcec30c4",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "controller-test-summary.json",
+      "privateEvidenceSha256": "28909a8db3e111cef27208b7e043a42cc42e3af1a9052c7e5687a51b46719562",
+      "publishedSha256": "6be890ff2935f746d450ad3e73cd78ca1ec2adc99023ad75678318f950005caa",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-copy-strict-initial.json",
+      "privateEvidenceSha256": "af458baa0fb3e475190e2a290d61e9551ed912e6470fc6394ab232a727c2c93a",
+      "publishedSha256": "af458baa0fb3e475190e2a290d61e9551ed912e6470fc6394ab232a727c2c93a",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "generation-launcher-scope.json",
+      "privateEvidenceSha256": "8d8343f6baf383ca28b66070bd500b9e3ad0c14e2c1cd9f1bcf8871d1af09158",
+      "publishedSha256": "8d8343f6baf383ca28b66070bd500b9e3ad0c14e2c1cd9f1bcf8871d1af09158",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "full-static-initial.json",
+      "privateEvidenceSha256": "80a54e85932eebfe76f45aacd36777d4d31982ed353f29a3dca3765c5bb08c71",
+      "publishedSha256": "83d66b70b7bcafb9662d2cc873014419806f66ef632f493fd6d985be35765c88",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "browser-validation.initial.json",
+      "privateEvidenceSha256": "90980ee7f9406810e9a3e7bfbe51adb6c58ffc5833716ec479ae838f3ed14d0d",
+      "publishedSha256": "18bdb1b9446d20edacd9e61474887902a405b79b1c878f493f107ca8345e3e8e",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "tools-final-hashes.json",
+      "privateEvidenceSha256": "1bf3a0a359ba419c7b15587f975d0b4cfcf7a2379b94cfce369a058d816a2ee4",
+      "publishedSha256": "1bf3a0a359ba419c7b15587f975d0b4cfcf7a2379b94cfce369a058d816a2ee4",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "markdown-fence-tools-update.json",
+      "privateEvidenceSha256": "f37fdb9cd7fc6b8e8287f21ea949c3a9e9bf711523b1f78aa2ad352b24d8244d",
+      "publishedSha256": "f37fdb9cd7fc6b8e8287f21ea949c3a9e9bf711523b1f78aa2ad352b24d8244d",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "full-static-initial-run.json",
+      "privateEvidenceSha256": "d15fec30706d8b9105f64805973884b23bf832381055115019e6e19b0c3538b6",
+      "publishedSha256": "d15fec30706d8b9105f64805973884b23bf832381055115019e6e19b0c3538b6",
+      "privatePathsRedacted": true
+    }
+  ]
 }

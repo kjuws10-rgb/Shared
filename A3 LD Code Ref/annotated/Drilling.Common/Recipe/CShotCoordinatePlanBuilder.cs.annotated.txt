@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs
-Commit: 0219666f9053b907d96d7e0aa7d0c6c1be3a73d4
+Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 타입 이름의 논리적 범위를 선언합니다: namespace Drilling.Common.Recipe
@@ -2177,529 +2177,574 @@ L001151 |             if (markerAt <= separator + 1) ⟦EOL⟧
 L001152 |                 return false; ⟦EOL⟧
 // 해설 L1153: 함수·델리게이트 또는 객체 생성자를 호출합니다: key.AsSpan(markerAt + marker.Length) / 지역 변수를 선언합니다: var field = key.AsSpan(markerAt + marker.Length); / 변수의 초기값을 지정합니다: field = key.AsSpan(markerAt + marker.Length)
 L001153 |             var field = key.AsSpan(markerAt + marker.Length); ⟦EOL⟧
-// 해설 L1154: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("X", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("Y", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("SPACE", StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return field.Equals("X", StringComparison.OrdinalIgnoreCase) || field.Equals("Y", StringComparison.OrdinalIgnoreCase) || field.Equals("SPACE", StringComparison.OrdinalIgnoreCase);
-L001154 |             return field.Equals("X", StringComparison.OrdinalIgnoreCase) || field.Equals("Y", StringComparison.OrdinalIgnoreCase) || field.Equals("SPACE", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L1155: 구문 블록 경계입니다 · 소속 IsParameterKey.
-L001155 |         } ⟦EOL⟧
-L001156 |  ⟦EOL⟧
-// 해설 L1157: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Recipe.CReviewOffsetData.RemoveFromParameters(System.Collections.Generic.IDictionary<string, string>)
-L001157 |         public static void RemoveFromParameters(IDictionary<string, string> parameters) ⟦EOL⟧
-// 해설 L1158: 구문 블록 경계입니다 · 소속 RemoveFromParameters.
-L001158 |         { ⟦EOL⟧
-// 해설 L1159: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Keys.Where(IsParameterKey).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Keys.Where(IsParameterKey) / 컬렉션 요소를 순회합니다: foreach (var key in parameters.Keys.Where(IsParameterKey).ToArray())
-L001159 |             foreach (var key in parameters.Keys.Where(IsParameterKey).ToArray()) ⟦EOL⟧
-// 해설 L1160: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Remove(key)
-L001160 |                 parameters.Remove(key); ⟦EOL⟧
-// 해설 L1161: 구문 블록 경계입니다 · 소속 RemoveFromParameters.
-L001161 |         } ⟦EOL⟧
-L001162 |  ⟦EOL⟧
-// 해설 L1163: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW[] Drilling.Common.Recipe.CReviewOffsetData.ValidateRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Collecti
-L001163 |         public static ST_REVIEW_OFFSET_ROW[] ValidateRows(IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, string source, IReadOnlyList<int>? lineNumbers = null, CancellationToken token = default) ⟦EOL⟧
-// 해설 L1164: 구문 블록 경계입니다 · 소속 ValidateRows.
-L001164 |         { ⟦EOL⟧
-// 해설 L1165: 지역 변수를 선언합니다: var normalized = new ST_REVIEW_OFFSET_ROW[rows.Count]; / 변수의 초기값을 지정합니다: normalized = new ST_REVIEW_OFFSET_ROW[rows.Count]
-L001165 |             var normalized = new ST_REVIEW_OFFSET_ROW[rows.Count]; ⟦EOL⟧
-// 해설 L1166: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<(int Cell, string Shot), int>(rows.Count) / 지역 변수를 선언합니다: var seen = new Dictionary<(int Cell, string Shot), int>(rows.Count); / 변수의 초기값을 지정합니다: seen = new Dictionary<(int Cell, string Shot), int>(rows.Count)
-L001166 |             var seen = new Dictionary<(int Cell, string Shot), int>(rows.Count); ⟦EOL⟧
-// 해설 L1167: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < rows.Count; index++) / 변수의 초기값을 지정합니다: index = 0
-L001167 |             for (var index = 0; index < rows.Count; index++) ⟦EOL⟧
-// 해설 L1168: 구문 블록 경계입니다 · 소속 ValidateRows.
-L001168 |             { ⟦EOL⟧
-// 해설 L1169: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
-L001169 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
-// 해설 L1170: 지역 변수를 선언합니다: var line = lineNumbers?[index] ?? index + 2; / 변수의 초기값을 지정합니다: line = lineNumbers?[index] ?? index + 2
-L001170 |                 var line = lineNumbers?[index] ?? index + 2; ⟦EOL⟧
-// 해설 L1171: 지역 변수를 선언합니다: var row = rows[index]; / 변수의 초기값을 지정합니다: row = rows[index]
-L001171 |                 var row = rows[index]; ⟦EOL⟧
-// 해설 L1172: 조건에 따라 분기합니다: if (row is null)
-L001172 |                 if (row is null) ⟦EOL⟧
-// 해설 L1173: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, "Offset 행이 비어 있습니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, "Offset 행이 비어 있습니다.");
-L001173 |                     throw new CReviewOffsetValidationException(source, line, "Offset 행이 비어 있습니다."); ⟦EOL⟧
-// 해설 L1174: 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim().Replace('-', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim() / 지역 변수를 선언합니다: var shot = (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant(); / 변수의 초기값을 지정합니다: shot = (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant(
-L001174 |                 var shot = (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant(); ⟦EOL⟧
-// 해설 L1175: 조건에 따라 분기합니다: if (row.CellId <= 0 || shot.Length == 0)
-L001175 |                 if (row.CellId <= 0 || shot.Length == 0) ⟦EOL⟧
-// 해설 L1176: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, "Cell 번호는 1 이상이고 Shot 이름은 비어 있지 않아야 합니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, "Cell 번호는 1 이상이고 Shot 이름은 비어 있지 않아야 합니다.");
-L001176 |                     throw new CReviewOffsetValidationException(source, line, "Cell 번호는 1 이상이고 Shot 이름은 비어 있지 않아야 합니다."); ⟦EOL⟧
-// 해설 L1177: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ReviewOffsetX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ReviewOffsetY) / 조건에 따라 분기합니다: if (!double.IsFinite(row.ReviewOffsetX) || !double.IsFinite(row.ReviewOffsetY))
-L001177 |                 if (!double.IsFinite(row.ReviewOffsetX) || !double.IsFinite(row.ReviewOffsetY)) ⟦EOL⟧
-// 해설 L1178: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: Offset X/Y에 NaN 또는 무한대를 사용할 수 없습니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: Offset X/Y에 NaN 또는 무한대를 사용할 수 없습니다.");
-L001178 |                     throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: Offset X/Y에 NaN 또는 무한대를 사용할 수 없습니다."); ⟦EOL⟧
-// 해설 L1179: 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.TryAdd((row.CellId, shot), line) / 조건에 따라 분기합니다: if (!seen.TryAdd((row.CellId, shot), line))
-L001179 |                 if (!seen.TryAdd((row.CellId, shot), line)) ⟦EOL⟧
-// 해설 L1180: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}이 중복되어 있습니다. 최초 행: {seen[(row.CellId, shot)]}.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}이 중복되어 있습니다. 최초 행: {seen[(row.CellId, shot)]}.");
-L001180 |                     throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}이 중복되어 있습니다. 최초 행: {seen[(row.CellId, shot)]}."); ⟦EOL⟧
-// 해설 L1181: 값을 대상에 대입합니다: normalized[index] = row.ShotId == shot ? row : row with { ShotId = shot } / 조건에 따라 결과식을 선택합니다: row.ShotId == shot ? row : row with { ShotId = shot }
-L001181 |                 normalized[index] = row.ShotId == shot ? row : row with ⟦EOL⟧
-// 해설 L1182: 구문 블록 경계입니다 · 소속 ValidateRows.
-L001182 |                 { ⟦EOL⟧
-// 해설 L1183: 값을 대상에 대입합니다: ShotId = shot
-L001183 |                     ShotId = shot ⟦EOL⟧
-// 해설 L1184: 구문 블록 경계입니다 · 소속 ValidateRows.
-L001184 |                 }; ⟦EOL⟧
+// 해설 L1154: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("X", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("Y", StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("SPACE", StringComparison.OrdinalIgnoreCase) / 호출자에게 값 또는 제어를 반환합니다: return field.Equals("X", StringComparison.OrdinalIgnoreCase) || field.Equals("Y", StringComparison.OrdinalIgnoreCase) || field.Equals("SPACE", StringComparison.OrdinalIgnoreCase) || field.Equals("STATE", StringComparison.OrdinalIg
+L001154 |             return field.Equals("X", StringComparison.OrdinalIgnoreCase) || field.Equals("Y", StringComparison.OrdinalIgnoreCase) || field.Equals("SPACE", StringComparison.OrdinalIgnoreCase) ⟦EOL⟧
+// 해설 L1155: 함수·델리게이트 또는 객체 생성자를 호출합니다: field.Equals("STATE", StringComparison.OrdinalIgnoreCase)
+L001155 |                 || field.Equals("STATE", StringComparison.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L1156: 구문 블록 경계입니다 · 소속 IsParameterKey.
+L001156 |         } ⟦EOL⟧
+L001157 |  ⟦EOL⟧
+// 해설 L1158: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Recipe.CReviewOffsetData.RemoveFromParameters(System.Collections.Generic.IDictionary<string, string>)
+L001158 |         public static void RemoveFromParameters(IDictionary<string, string> parameters) ⟦EOL⟧
+// 해설 L1159: 구문 블록 경계입니다 · 소속 RemoveFromParameters.
+L001159 |         { ⟦EOL⟧
+// 해설 L1160: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Keys.Where(IsParameterKey).ToArray() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Keys.Where(IsParameterKey) / 컬렉션 요소를 순회합니다: foreach (var key in parameters.Keys.Where(IsParameterKey).ToArray())
+L001160 |             foreach (var key in parameters.Keys.Where(IsParameterKey).ToArray()) ⟦EOL⟧
+// 해설 L1161: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.Remove(key)
+L001161 |                 parameters.Remove(key); ⟦EOL⟧
+// 해설 L1162: 구문 블록 경계입니다 · 소속 RemoveFromParameters.
+L001162 |         } ⟦EOL⟧
+L001163 |  ⟦EOL⟧
+// 해설 L1164: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Review.ST_REVIEW_OFFSET_ROW[] Drilling.Common.Recipe.CReviewOffsetData.ValidateRows(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Collecti
+L001164 |         public static ST_REVIEW_OFFSET_ROW[] ValidateRows(IReadOnlyList<ST_REVIEW_OFFSET_ROW> rows, string source, IReadOnlyList<int>? lineNumbers = null, CancellationToken token = default) ⟦EOL⟧
+// 해설 L1165: 구문 블록 경계입니다 · 소속 ValidateRows.
+L001165 |         { ⟦EOL⟧
+// 해설 L1166: 지역 변수를 선언합니다: var normalized = new ST_REVIEW_OFFSET_ROW[rows.Count]; / 변수의 초기값을 지정합니다: normalized = new ST_REVIEW_OFFSET_ROW[rows.Count]
+L001166 |             var normalized = new ST_REVIEW_OFFSET_ROW[rows.Count]; ⟦EOL⟧
+// 해설 L1167: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<(int Cell, string Shot), int>(rows.Count) / 지역 변수를 선언합니다: var seen = new Dictionary<(int Cell, string Shot), int>(rows.Count); / 변수의 초기값을 지정합니다: seen = new Dictionary<(int Cell, string Shot), int>(rows.Count)
+L001167 |             var seen = new Dictionary<(int Cell, string Shot), int>(rows.Count); ⟦EOL⟧
+// 해설 L1168: 초기화·조건·증감이 있는 반복입니다: for (var index = 0; index < rows.Count; index++) / 변수의 초기값을 지정합니다: index = 0
+L001168 |             for (var index = 0; index < rows.Count; index++) ⟦EOL⟧
+// 해설 L1169: 구문 블록 경계입니다 · 소속 ValidateRows.
+L001169 |             { ⟦EOL⟧
+// 해설 L1170: 함수·델리게이트 또는 객체 생성자를 호출합니다: token.ThrowIfCancellationRequested()
+L001170 |                 token.ThrowIfCancellationRequested(); ⟦EOL⟧
+// 해설 L1171: 지역 변수를 선언합니다: var line = lineNumbers?[index] ?? index + 2; / 변수의 초기값을 지정합니다: line = lineNumbers?[index] ?? index + 2
+L001171 |                 var line = lineNumbers?[index] ?? index + 2; ⟦EOL⟧
+// 해설 L1172: 지역 변수를 선언합니다: var row = rows[index]; / 변수의 초기값을 지정합니다: row = rows[index]
+L001172 |                 var row = rows[index]; ⟦EOL⟧
+// 해설 L1173: 조건에 따라 분기합니다: if (row is null)
+L001173 |                 if (row is null) ⟦EOL⟧
+// 해설 L1174: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, "Offset 행이 비어 있습니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, "Offset 행이 비어 있습니다.");
+L001174 |                     throw new CReviewOffsetValidationException(source, line, "Offset 행이 비어 있습니다."); ⟦EOL⟧
+// 해설 L1175: 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim().Replace('-', '_') / 함수·델리게이트 또는 객체 생성자를 호출합니다: (row.ShotId ?? "").Trim() / 지역 변수를 선언합니다: var shot = (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant(); / 변수의 초기값을 지정합니다: shot = (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant(
+L001175 |                 var shot = (row.ShotId ?? "").Trim().Replace('-', '_').Replace('.', '_').ToUpperInvariant(); ⟦EOL⟧
+// 해설 L1176: 조건에 따라 분기합니다: if (row.CellId <= 0 || shot.Length == 0)
+L001176 |                 if (row.CellId <= 0 || shot.Length == 0) ⟦EOL⟧
+// 해설 L1177: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, "Cell 번호는 1 이상이고 Shot 이름은 비어 있지 않아야 합니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, "Cell 번호는 1 이상이고 Shot 이름은 비어 있지 않아야 합니다.");
+L001177 |                     throw new CReviewOffsetValidationException(source, line, "Cell 번호는 1 이상이고 Shot 이름은 비어 있지 않아야 합니다."); ⟦EOL⟧
+// 해설 L1178: 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ReviewOffsetX) / 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(row.ReviewOffsetY) / 조건에 따라 분기합니다: if (!double.IsFinite(row.ReviewOffsetX) || !double.IsFinite(row.ReviewOffsetY))
+L001178 |                 if (!double.IsFinite(row.ReviewOffsetX) || !double.IsFinite(row.ReviewOffsetY)) ⟦EOL⟧
+// 해설 L1179: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: Offset X/Y에 NaN 또는 무한대를 사용할 수 없습니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: Offset X/Y에 NaN 또는 무한대를 사용할 수 없습니다.");
+L001179 |                     throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: Offset X/Y에 NaN 또는 무한대를 사용할 수 없습니다."); ⟦EOL⟧
+// 해설 L1180: 조건에 따라 분기합니다: if (row.IsMeasurementOffsetInitialized && (row.ReviewOffsetX != 0 || row.ReviewOffsetY != 0))
+L001180 |                 if (row.IsMeasurementOffsetInitialized && (row.ReviewOffsetX != 0 || row.ReviewOffsetY != 0)) ⟦EOL⟧
+// 해설 L1181: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: 초기화 상태에 0이 아닌 보정값을 사용할 수 없습니다.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: 초기화 상태에 0이 아닌 보정값을 사용할 수 없습니다.");
+L001181 |                     throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}: 초기화 상태에 0이 아닌 보정값을 사용할 수 없습니다."); ⟦EOL⟧
+// 해설 L1182: 함수·델리게이트 또는 객체 생성자를 호출합니다: seen.TryAdd((row.CellId, shot), line) / 조건에 따라 분기합니다: if (!seen.TryAdd((row.CellId, shot), line))
+L001182 |                 if (!seen.TryAdd((row.CellId, shot), line)) ⟦EOL⟧
+// 해설 L1183: 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}이 중복되어 있습니다. 최초 행: {seen[(row.CellId, shot)]}.") / 예외를 발생/전달합니다: throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}이 중복되어 있습니다. 최초 행: {seen[(row.CellId, shot)]}.");
+L001183 |                     throw new CReviewOffsetValidationException(source, line, $"Cell{row.CellId} / {shot}이 중복되어 있습니다. 최초 행: {seen[(row.CellId, shot)]}."); ⟦EOL⟧
+// 해설 L1184: 값을 대상에 대입합니다: normalized[index] = row.ShotId == shot ? row : row with { ShotId = shot } / 조건에 따라 결과식을 선택합니다: row.ShotId == shot ? row : row with { ShotId = shot }
+L001184 |                 normalized[index] = row.ShotId == shot ? row : row with ⟦EOL⟧
 // 해설 L1185: 구문 블록 경계입니다 · 소속 ValidateRows.
-L001185 |             } ⟦EOL⟧
-L001186 |  ⟦EOL⟧
-// 해설 L1187: 호출자에게 값 또는 제어를 반환합니다: return normalized;
-L001187 |             return normalized; ⟦EOL⟧
+L001185 |                 { ⟦EOL⟧
+// 해설 L1186: 값을 대상에 대입합니다: ShotId = shot
+L001186 |                     ShotId = shot ⟦EOL⟧
+// 해설 L1187: 구문 블록 경계입니다 · 소속 ValidateRows.
+L001187 |                 }; ⟦EOL⟧
 // 해설 L1188: 구문 블록 경계입니다 · 소속 ValidateRows.
-L001188 |         } ⟦EOL⟧
+L001188 |             } ⟦EOL⟧
 L001189 |  ⟦EOL⟧
-// 해설 L1190: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Recipe.CReviewOffsetData.ApplyToParameters(System.Collections.Generic.IDictionary<string, string>, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
-L001190 |         public static void ApplyToParameters(IDictionary<string, string> parameters, ST_REVIEW_OFFSET_FILE_DATA file) ⟦EOL⟧
-// 해설 L1191: 구문 블록 경계입니다 · 소속 ApplyToParameters.
-L001191 |         { ⟦EOL⟧
-// 해설 L1192: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001192 |             // Reject the entire input before removing any previously valid offsets. ⟦EOL⟧
-// 해설 L1193: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(file.FilePath) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath / 지역 변수를 선언합니다: var rows = ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath); / 변수의 초기값을 지정합니다: rows = ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath)
-L001193 |             var rows = ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath); ⟦EOL⟧
-// 해설 L1194: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001194 |             // Legacy global REVIEW_OFFSET_X/Y defaults are obsolete and are intentionally cleared as well. ⟦EOL⟧
-// 해설 L1195: 함수·델리게이트 또는 객체 생성자를 호출합니다: RemoveFromParameters(parameters)
-L001195 |             RemoveFromParameters(parameters); ⟦EOL⟧
-// 해설 L1196: 컬렉션 요소를 순회합니다: foreach (var row in rows)
-L001196 |             foreach (var row in rows) ⟦EOL⟧
-// 해설 L1197: 구문 블록 경계입니다 · 소속 ApplyToParameters.
-L001197 |             { ⟦EOL⟧
-// 해설 L1198: 지역 변수를 선언합니다: var prefix = $"CELL{row.CellId}_{row.ShotId}_REVIEW_OFFSET_"; / 변수의 초기값을 지정합니다: prefix = $"CELL{row.CellId}_{row.ShotId}_REVIEW_OFFSET_"
-L001198 |                 var prefix = $"CELL{row.CellId}_{row.ShotId}_REVIEW_OFFSET_"; ⟦EOL⟧
-// 해설 L1199: 값을 대상에 대입합니다: parameters[$"{prefix}X"] = row.ReviewOffsetX.ToString("R", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ReviewOffsetX.ToString("R", CultureInfo.InvariantCulture)
-L001199 |                 parameters[$"{prefix}X"] = row.ReviewOffsetX.ToString("R", CultureInfo.InvariantCulture); ⟦EOL⟧
-// 해설 L1200: 값을 대상에 대입합니다: parameters[$"{prefix}Y"] = row.ReviewOffsetY.ToString("R", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ReviewOffsetY.ToString("R", CultureInfo.InvariantCulture)
-L001200 |                 parameters[$"{prefix}Y"] = row.ReviewOffsetY.ToString("R", CultureInfo.InvariantCulture); ⟦EOL⟧
-// 해설 L1201: 값을 대상에 대입합니다: parameters[$"{prefix}SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER" / 조건에 따라 결과식을 선택합니다: row.IsDesignCoordinate ? "DESIGN" : "SCANNER"
-L001201 |                 parameters[$"{prefix}SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER"; ⟦EOL⟧
-// 해설 L1202: 구문 블록 경계입니다 · 소속 ApplyToParameters.
-L001202 |             } ⟦EOL⟧
-// 해설 L1203: 구문 블록 경계입니다 · 소속 ApplyToParameters.
-L001203 |         } ⟦EOL⟧
-L001204 |  ⟦EOL⟧
-// 해설 L1205: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
-L001205 |         public static bool IsDesignCoordinate(IReadOnlyDictionary<string, string> parameters, string prefix) ⟦EOL⟧
-// 해설 L1206: 구문 블록 경계입니다 · 소속 IsDesignCoordinate.
-L001206 |         { ⟦EOL⟧
-// 해설 L1207: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER") / 지역 변수를 선언합니다: var space = parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: space = parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant()
-L001207 |             var space = parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L1208: 호출자에게 값 또는 제어를 반환합니다: return space switch { "DESIGN" => true, "SCANNER" => false, _ => throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")}; / 값별 결과식을 선택합니다: space switch { "DESIGN" => true, "SCANNER" => false, _ => throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")}
-L001208 |             return space switch ⟦EOL⟧
-// 해설 L1209: 구문 블록 경계입니다 · 소속 IsDesignCoordinate.
-L001209 |             { ⟦EOL⟧
-// 해설 L1210: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
-L001210 |                 "DESIGN" => true, ⟦EOL⟧
-// 해설 L1211: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
-L001211 |                 "SCANNER" => false, ⟦EOL⟧
-// 해설 L1212: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Invalid Review Offset coordinate space: {space}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")
-L001212 |                 _ => throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")}; ⟦EOL⟧
-// 해설 L1213: 구문 블록 경계입니다 · 소속 IsDesignCoordinate.
-L001213 |         } ⟦EOL⟧
-L001214 |  ⟦EOL⟧
-// 해설 L1215: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.DesignOffsetToScanner(parameters, headNo, x, y) / 조건에 따라 결과식을 선택합니다: isDesign ? CScannerAxisTransform.DesignOffsetToScanner(parameters, headNo, x, y) : (x, y)
-L001215 |         public static (double X, double Y) ToScanner(IReadOnlyDictionary<string, string> parameters, int headNo, double x, double y, bool isDesign) => isDesign ? CScannerAxisTransform.DesignOffsetToScanner(parameters, headNo, x, y) : (x, y); ⟦EOL⟧
-// 해설 L1216: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, x, y) / 조건에 따라 결과식을 선택합니다: isDesign ? (x, y) : CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, x, y)
-L001216 |         public static (double X, double Y) ToDesign(IReadOnlyDictionary<string, string> parameters, int headNo, double x, double y, bool isDesign) => isDesign ? (x, y) : CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, x, y); ⟦EOL⟧
-// 해설 L1217: 구문 블록 경계입니다.
-L001217 |     } ⟦EOL⟧
-L001218 |  ⟦EOL⟧
-// 해설 L1219: 타입의 구조/상속 선언입니다: public sealed class CReviewOffsetValidationException : IOException
-L001219 |     public sealed class CReviewOffsetValidationException : IOException ⟦EOL⟧
-// 해설 L1220: 구문 블록 경계입니다.
-L001220 |     { ⟦EOL⟧
-// 해설 L1221: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CReviewOffsetValidationException.FilePath
-L001221 |         public string FilePath { get; } ⟦EOL⟧
-// 해설 L1222: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Recipe.CReviewOffsetValidationException.RowNumber
-L001222 |         public int RowNumber { get; } ⟦EOL⟧
-L001223 |  ⟦EOL⟧
-// 해설 L1224: 조건에 따라 결과식을 선택합니다: rowNumber > 0 ? $"행: {rowNumber}\n" : ""
-L001224 |         public CReviewOffsetValidationException(string source, int rowNumber, string reason) : base($"Review Offset을 적용할 수 없습니다.\n파일: {source}\n" + (rowNumber > 0 ? $"행: {rowNumber}\n" : "") + $"원인: {reason}") ⟦EOL⟧
-// 해설 L1225: 구문 블록 경계입니다 · 소속 .ctor.
-L001225 |         { ⟦EOL⟧
-// 해설 L1226: 값을 대상에 대입합니다: FilePath = source
-L001226 |             FilePath = source; ⟦EOL⟧
-// 해설 L1227: 값을 대상에 대입합니다: RowNumber = rowNumber
-L001227 |             RowNumber = rowNumber; ⟦EOL⟧
-// 해설 L1228: 구문 블록 경계입니다 · 소속 .ctor.
-L001228 |         } ⟦EOL⟧
-// 해설 L1229: 구문 블록 경계입니다.
-L001229 |     } ⟦EOL⟧
-L001230 |  ⟦EOL⟧
-// 해설 L1231: 타입의 구조/상속 선언입니다: public readonly record struct ST_SCANNER_AXIS_TRANSFORM(bool XyFlip, bool XFlip, bool YFlip)
-L001231 |     public readonly record struct ST_SCANNER_AXIS_TRANSFORM(bool XyFlip, bool XFlip, bool YFlip) ⟦EOL⟧
-// 해설 L1232: 구문 블록 경계입니다.
-L001232 |     { ⟦EOL⟧
-// 해설 L1233: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM.Apply(double, double)
-L001233 |         public (double X, double Y) Apply(double x, double y) ⟦EOL⟧
-// 해설 L1234: 구문 블록 경계입니다 · 소속 Apply.
-L001234 |         { ⟦EOL⟧
-// 해설 L1235: 조건에 따라 분기합니다: if (XyFlip)
-L001235 |             if (XyFlip) ⟦EOL⟧
-// 해설 L1236: 구문 블록 경계입니다 · 소속 Apply.
-L001236 |             { ⟦EOL⟧
-// 해설 L1237: 값을 대상에 대입합니다: (x, y) = (y, x)
-L001237 |                 (x, y) = (y, x); ⟦EOL⟧
-// 해설 L1238: 구문 블록 경계입니다 · 소속 Apply.
-L001238 |             } ⟦EOL⟧
-L001239 |  ⟦EOL⟧
-// 해설 L1240: 조건에 따라 분기합니다: if (XFlip)
-L001240 |             if (XFlip) ⟦EOL⟧
-// 해설 L1241: 구문 블록 경계입니다 · 소속 Apply.
-L001241 |             { ⟦EOL⟧
-// 해설 L1242: 값을 대상에 대입합니다: x = -x
-L001242 |                 x = -x; ⟦EOL⟧
-// 해설 L1243: 구문 블록 경계입니다 · 소속 Apply.
-L001243 |             } ⟦EOL⟧
-L001244 |  ⟦EOL⟧
-// 해설 L1245: 조건에 따라 분기합니다: if (YFlip)
-L001245 |             if (YFlip) ⟦EOL⟧
-// 해설 L1246: 구문 블록 경계입니다 · 소속 Apply.
-L001246 |             { ⟦EOL⟧
-// 해설 L1247: 값을 대상에 대입합니다: y = -y
-L001247 |                 y = -y; ⟦EOL⟧
-// 해설 L1248: 구문 블록 경계입니다 · 소속 Apply.
-L001248 |             } ⟦EOL⟧
-L001249 |  ⟦EOL⟧
-// 해설 L1250: 호출자에게 값 또는 제어를 반환합니다: return (x, y);
-L001250 |             return (x, y); ⟦EOL⟧
-// 해설 L1251: 구문 블록 경계입니다 · 소속 Apply.
+// 해설 L1190: 호출자에게 값 또는 제어를 반환합니다: return normalized;
+L001190 |             return normalized; ⟦EOL⟧
+// 해설 L1191: 구문 블록 경계입니다 · 소속 ValidateRows.
+L001191 |         } ⟦EOL⟧
+L001192 |  ⟦EOL⟧
+// 해설 L1193: 선언·서명/매개변수·접근 조건입니다 · void Drilling.Common.Recipe.CReviewOffsetData.ApplyToParameters(System.Collections.Generic.IDictionary<string, string>, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA)
+L001193 |         public static void ApplyToParameters(IDictionary<string, string> parameters, ST_REVIEW_OFFSET_FILE_DATA file) ⟦EOL⟧
+// 해설 L1194: 구문 블록 경계입니다 · 소속 ApplyToParameters.
+L001194 |         { ⟦EOL⟧
+// 해설 L1195: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001195 |             // Reject the entire input before removing any previously valid offsets. ⟦EOL⟧
+// 해설 L1196: 함수·델리게이트 또는 객체 생성자를 호출합니다: ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(file.FilePath) / 조건에 따라 결과식을 선택합니다: string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath / 지역 변수를 선언합니다: var rows = ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath); / 변수의 초기값을 지정합니다: rows = ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath)
+L001196 |             var rows = ValidateRows(file.Rows, string.IsNullOrWhiteSpace(file.FilePath) ? file.FileName : file.FilePath); ⟦EOL⟧
+// 해설 L1197: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001197 |             // Legacy global REVIEW_OFFSET_X/Y defaults are obsolete and are intentionally cleared as well. ⟦EOL⟧
+// 해설 L1198: 함수·델리게이트 또는 객체 생성자를 호출합니다: RemoveFromParameters(parameters)
+L001198 |             RemoveFromParameters(parameters); ⟦EOL⟧
+// 해설 L1199: 컬렉션 요소를 순회합니다: foreach (var row in rows)
+L001199 |             foreach (var row in rows) ⟦EOL⟧
+// 해설 L1200: 구문 블록 경계입니다 · 소속 ApplyToParameters.
+L001200 |             { ⟦EOL⟧
+// 해설 L1201: 지역 변수를 선언합니다: var prefix = $"CELL{row.CellId}_{row.ShotId}_REVIEW_OFFSET_"; / 변수의 초기값을 지정합니다: prefix = $"CELL{row.CellId}_{row.ShotId}_REVIEW_OFFSET_"
+L001201 |                 var prefix = $"CELL{row.CellId}_{row.ShotId}_REVIEW_OFFSET_"; ⟦EOL⟧
+// 해설 L1202: 값을 대상에 대입합니다: parameters[$"{prefix}X"] = row.ReviewOffsetX.ToString("R", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ReviewOffsetX.ToString("R", CultureInfo.InvariantCulture)
+L001202 |                 parameters[$"{prefix}X"] = row.ReviewOffsetX.ToString("R", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L1203: 값을 대상에 대입합니다: parameters[$"{prefix}Y"] = row.ReviewOffsetY.ToString("R", CultureInfo.InvariantCulture) / 함수·델리게이트 또는 객체 생성자를 호출합니다: row.ReviewOffsetY.ToString("R", CultureInfo.InvariantCulture)
+L001203 |                 parameters[$"{prefix}Y"] = row.ReviewOffsetY.ToString("R", CultureInfo.InvariantCulture); ⟦EOL⟧
+// 해설 L1204: 값을 대상에 대입합니다: parameters[$"{prefix}SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER" / 조건에 따라 결과식을 선택합니다: row.IsDesignCoordinate ? "DESIGN" : "SCANNER"
+L001204 |                 parameters[$"{prefix}SPACE"] = row.IsDesignCoordinate ? "DESIGN" : "SCANNER"; ⟦EOL⟧
+// 해설 L1205: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001205 |                 // The numeric zero is the neutral coordinate correction, not proof of a measured ⟦EOL⟧
+// 해설 L1206: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001206 |                 // zero error. Keep display provenance separate from the arithmetic inputs. ⟦EOL⟧
+// 해설 L1207: 값을 대상에 대입합니다: parameters[$"{prefix}STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED" / 조건에 따라 결과식을 선택합니다: row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED"
+L001207 |                 parameters[$"{prefix}STATE"] = row.IsMeasurementOffsetInitialized ? "INITIALIZED" : "MEASURED"; ⟦EOL⟧
+// 해설 L1208: 구문 블록 경계입니다 · 소속 ApplyToParameters.
+L001208 |             } ⟦EOL⟧
+// 해설 L1209: 구문 블록 경계입니다 · 소속 ApplyToParameters.
+L001209 |         } ⟦EOL⟧
+L001210 |  ⟦EOL⟧
+// 해설 L1211: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001211 |         /// <summary>Whether a saved per-Shot value represents measurement-derived history. ⟦EOL⟧
+// 해설 L1212: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001212 |         /// Missing rows and explicit Init are empty; an actual saved zero remains a value.</summary> ⟦EOL⟧
+// 해설 L1213: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.HasMeasurementValue(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L001213 |         public static bool HasMeasurementValue(IReadOnlyDictionary<string, string> parameters, string prefix) ⟦EOL⟧
+// 해설 L1214: 구문 블록 경계입니다 · 소속 HasMeasurementValue.
+L001214 |         { ⟦EOL⟧
+// 해설 L1215: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.ContainsKey($"{prefix}X") / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.ContainsKey($"{prefix}Y") / 지역 변수를 선언합니다: var hasPair = parameters.ContainsKey($"{prefix}X") && parameters.ContainsKey($"{prefix}Y"); / 변수의 초기값을 지정합니다: hasPair = parameters.ContainsKey($"{prefix}X") && parameters.ContainsKey($"{prefix}Y")
+L001215 |             var hasPair = parameters.ContainsKey($"{prefix}X") && parameters.ContainsKey($"{prefix}Y"); ⟦EOL⟧
+// 해설 L1216: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue($"{prefix}STATE", out var state) / 조건에 따라 분기합니다: if (parameters.TryGetValue($"{prefix}STATE", out var state))
+L001216 |             if (parameters.TryGetValue($"{prefix}STATE", out var state)) ⟦EOL⟧
+// 해설 L1217: 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: state.Trim() / 호출자에게 값 또는 제어를 반환합니다: return state.Trim().ToUpperInvariant() switch { "INITIALIZED" => false, "MEASURED" => hasPair, _ => throw new InvalidOperationException($"Invalid Review Offset state: {state}") }; / 값별 결과식을 선택합니다: state.Trim().ToUpperInvariant() switch { "INITIALIZED" => false, "MEASURED" => hasPair, _ => throw new InvalidOperationException($"Invalid Review Offset state: {state}") }
+L001217 |                 return state.Trim().ToUpperInvariant() switch ⟦EOL⟧
+// 해설 L1218: 구문 블록 경계입니다 · 소속 HasMeasurementValue.
+L001218 |                 { ⟦EOL⟧
+// 해설 L1219: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.HasMeasurementValue(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L001219 |                     "INITIALIZED" => false, ⟦EOL⟧
+// 해설 L1220: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.HasMeasurementValue(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L001220 |                     "MEASURED" => hasPair, ⟦EOL⟧
+// 해설 L1221: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Invalid Review Offset state: {state}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Invalid Review Offset state: {state}")
+L001221 |                     _ => throw new InvalidOperationException($"Invalid Review Offset state: {state}") ⟦EOL⟧
+// 해설 L1222: 구문 블록 경계입니다 · 소속 HasMeasurementValue.
+L001222 |                 }; ⟦EOL⟧
+// 해설 L1223: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001223 |             // Legacy files did not carry STATE, but still have explicit per-Shot X/Y keys. ⟦EOL⟧
+// 해설 L1224: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001224 |             // Do not turn the fallback global/default numeric zero into a measured result. ⟦EOL⟧
+// 해설 L1225: 호출자에게 값 또는 제어를 반환합니다: return hasPair;
+L001225 |             return hasPair; ⟦EOL⟧
+// 해설 L1226: 구문 블록 경계입니다 · 소속 HasMeasurementValue.
+L001226 |         } ⟦EOL⟧
+L001227 |  ⟦EOL⟧
+// 해설 L1228: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L001228 |         public static bool IsDesignCoordinate(IReadOnlyDictionary<string, string> parameters, string prefix) ⟦EOL⟧
+// 해설 L1229: 구문 블록 경계입니다 · 소속 IsDesignCoordinate.
+L001229 |         { ⟦EOL⟧
+// 해설 L1230: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim() / 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER") / 지역 변수를 선언합니다: var space = parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: space = parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant()
+L001230 |             var space = parameters.GetValueOrDefault($"{prefix}SPACE", "SCANNER").Trim().ToUpperInvariant(); ⟦EOL⟧
+// 해설 L1231: 호출자에게 값 또는 제어를 반환합니다: return space switch { "DESIGN" => true, "SCANNER" => false, _ => throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")}; / 값별 결과식을 선택합니다: space switch { "DESIGN" => true, "SCANNER" => false, _ => throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")}
+L001231 |             return space switch ⟦EOL⟧
+// 해설 L1232: 구문 블록 경계입니다 · 소속 IsDesignCoordinate.
+L001232 |             { ⟦EOL⟧
+// 해설 L1233: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L001233 |                 "DESIGN" => true, ⟦EOL⟧
+// 해설 L1234: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CReviewOffsetData.IsDesignCoordinate(System.Collections.Generic.IReadOnlyDictionary<string, string>, string)
+L001234 |                 "SCANNER" => false, ⟦EOL⟧
+// 해설 L1235: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Invalid Review Offset coordinate space: {space}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")
+L001235 |                 _ => throw new InvalidOperationException($"Invalid Review Offset coordinate space: {space}")}; ⟦EOL⟧
+// 해설 L1236: 구문 블록 경계입니다 · 소속 IsDesignCoordinate.
+L001236 |         } ⟦EOL⟧
+L001237 |  ⟦EOL⟧
+// 해설 L1238: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.DesignOffsetToScanner(parameters, headNo, x, y) / 조건에 따라 결과식을 선택합니다: isDesign ? CScannerAxisTransform.DesignOffsetToScanner(parameters, headNo, x, y) : (x, y)
+L001238 |         public static (double X, double Y) ToScanner(IReadOnlyDictionary<string, string> parameters, int headNo, double x, double y, bool isDesign) => isDesign ? CScannerAxisTransform.DesignOffsetToScanner(parameters, headNo, x, y) : (x, y); ⟦EOL⟧
+// 해설 L1239: 함수·델리게이트 또는 객체 생성자를 호출합니다: CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, x, y) / 조건에 따라 결과식을 선택합니다: isDesign ? (x, y) : CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, x, y)
+L001239 |         public static (double X, double Y) ToDesign(IReadOnlyDictionary<string, string> parameters, int headNo, double x, double y, bool isDesign) => isDesign ? (x, y) : CScannerAxisTransform.ScannerOffsetToDesign(parameters, headNo, x, y); ⟦EOL⟧
+// 해설 L1240: 구문 블록 경계입니다.
+L001240 |     } ⟦EOL⟧
+L001241 |  ⟦EOL⟧
+// 해설 L1242: 타입의 구조/상속 선언입니다: public sealed class CReviewOffsetValidationException : IOException
+L001242 |     public sealed class CReviewOffsetValidationException : IOException ⟦EOL⟧
+// 해설 L1243: 구문 블록 경계입니다.
+L001243 |     { ⟦EOL⟧
+// 해설 L1244: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CReviewOffsetValidationException.FilePath
+L001244 |         public string FilePath { get; } ⟦EOL⟧
+// 해설 L1245: 선언·서명/매개변수·접근 조건입니다 · int Drilling.Common.Recipe.CReviewOffsetValidationException.RowNumber
+L001245 |         public int RowNumber { get; } ⟦EOL⟧
+L001246 |  ⟦EOL⟧
+// 해설 L1247: 조건에 따라 결과식을 선택합니다: rowNumber > 0 ? $"행: {rowNumber}\n" : ""
+L001247 |         public CReviewOffsetValidationException(string source, int rowNumber, string reason) : base($"Review Offset을 적용할 수 없습니다.\n파일: {source}\n" + (rowNumber > 0 ? $"행: {rowNumber}\n" : "") + $"원인: {reason}") ⟦EOL⟧
+// 해설 L1248: 구문 블록 경계입니다 · 소속 .ctor.
+L001248 |         { ⟦EOL⟧
+// 해설 L1249: 값을 대상에 대입합니다: FilePath = source
+L001249 |             FilePath = source; ⟦EOL⟧
+// 해설 L1250: 값을 대상에 대입합니다: RowNumber = rowNumber
+L001250 |             RowNumber = rowNumber; ⟦EOL⟧
+// 해설 L1251: 구문 블록 경계입니다 · 소속 .ctor.
 L001251 |         } ⟦EOL⟧
 // 해설 L1252: 구문 블록 경계입니다.
 L001252 |     } ⟦EOL⟧
 L001253 |  ⟦EOL⟧
-// 해설 L1254: 타입의 구조/상속 선언입니다: public static class CScannerAxisTransform
-L001254 |     public static class CScannerAxisTransform ⟦EOL⟧
+// 해설 L1254: 타입의 구조/상속 선언입니다: public readonly record struct ST_SCANNER_AXIS_TRANSFORM(bool XyFlip, bool XFlip, bool YFlip)
+L001254 |     public readonly record struct ST_SCANNER_AXIS_TRANSFORM(bool XyFlip, bool XFlip, bool YFlip) ⟦EOL⟧
 // 해설 L1255: 구문 블록 경계입니다.
 L001255 |     { ⟦EOL⟧
-// 해설 L1256: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y")
-L001256 |         public static double ReadStageDirection(IReadOnlyDictionary<string, string> parameters) => CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"); ⟦EOL⟧
-// 해설 L1257: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.CreateDefault(int)
-L001257 |         public static ST_SCANNER_AXIS_TRANSFORM CreateDefault(int headNo) ⟦EOL⟧
-// 해설 L1258: 구문 블록 경계입니다 · 소속 CreateDefault.
-L001258 |         { ⟦EOL⟧
-// 해설 L1259: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCANNER_AXIS_TRANSFORM(false, false, false) / 호출자에게 값 또는 제어를 반환합니다: return new ST_SCANNER_AXIS_TRANSFORM(false, false, false);
-L001259 |             return new ST_SCANNER_AXIS_TRANSFORM(false, false, false); ⟦EOL⟧
-// 해설 L1260: 구문 블록 경계입니다 · 소속 CreateDefault.
-L001260 |         } ⟦EOL⟧
-L001261 |  ⟦EOL⟧
-// 해설 L1262: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.Read(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
-L001262 |         public static ST_SCANNER_AXIS_TRANSFORM Read(IReadOnlyDictionary<string, string> parameters, int headNo) ⟦EOL⟧
-// 해설 L1263: 구문 블록 경계입니다 · 소속 Read.
-L001263 |         { ⟦EOL⟧
-// 해설 L1264: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(parameters)
-L001264 |             ArgumentNullException.ThrowIfNull(parameters); ⟦EOL⟧
-// 해설 L1265: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefault(headNo) / 지역 변수를 선언합니다: var defaults = CreateDefault(headNo); / 변수의 초기값을 지정합니다: defaults = CreateDefault(headNo)
-L001265 |             var defaults = CreateDefault(headNo); ⟦EOL⟧
-// 해설 L1266: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(parameters, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(parameters, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(parameters, defaults.YFlip, $"H{head… / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(parameters, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(parameters, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(parameters, defaults.YFlip, $"H{headNo:00}_SCANNER_Y
-L001266 |             return new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(parameters, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(parameters, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(parameters, defaults.YFlip, $"H{headNo:00}_SCANNER_Y_FLIP")); ⟦EOL⟧
-// 해설 L1267: 구문 블록 경계입니다 · 소속 Read.
-L001267 |         } ⟦EOL⟧
-L001268 |  ⟦EOL⟧
-// 해설 L1269: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, int)
-L001269 |         public static ST_SCANNER_AXIS_TRANSFORM Read(IReadOnlyList<ST_SYSTEM_PARAMETER> settings, int headNo) ⟦EOL⟧
-// 해설 L1270: 구문 블록 경계입니다 · 소속 Read.
-L001270 |         { ⟦EOL⟧
-// 해설 L1271: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(settings)
-L001271 |             ArgumentNullException.ThrowIfNull(settings); ⟦EOL⟧
-// 해설 L1272: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefault(headNo) / 지역 변수를 선언합니다: var defaults = CreateDefault(headNo); / 변수의 초기값을 지정합니다: defaults = CreateDefault(headNo)
-L001272 |             var defaults = CreateDefault(headNo); ⟦EOL⟧
-// 해설 L1273: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(settings, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(settings, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(settings, defaults.YFlip, $"H{headNo:00}… / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(settings, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(settings, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(settings, defaults.YFlip, $"H{headNo:00}_SCANNER_Y_FLIP"
-L001273 |             return new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(settings, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(settings, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(settings, defaults.YFlip, $"H{headNo:00}_SCANNER_Y_FLIP")); ⟦EOL⟧
-// 해설 L1274: 구문 블록 경계입니다 · 소속 Read.
+// 해설 L1256: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM.Apply(double, double)
+L001256 |         public (double X, double Y) Apply(double x, double y) ⟦EOL⟧
+// 해설 L1257: 구문 블록 경계입니다 · 소속 Apply.
+L001257 |         { ⟦EOL⟧
+// 해설 L1258: 조건에 따라 분기합니다: if (XyFlip)
+L001258 |             if (XyFlip) ⟦EOL⟧
+// 해설 L1259: 구문 블록 경계입니다 · 소속 Apply.
+L001259 |             { ⟦EOL⟧
+// 해설 L1260: 값을 대상에 대입합니다: (x, y) = (y, x)
+L001260 |                 (x, y) = (y, x); ⟦EOL⟧
+// 해설 L1261: 구문 블록 경계입니다 · 소속 Apply.
+L001261 |             } ⟦EOL⟧
+L001262 |  ⟦EOL⟧
+// 해설 L1263: 조건에 따라 분기합니다: if (XFlip)
+L001263 |             if (XFlip) ⟦EOL⟧
+// 해설 L1264: 구문 블록 경계입니다 · 소속 Apply.
+L001264 |             { ⟦EOL⟧
+// 해설 L1265: 값을 대상에 대입합니다: x = -x
+L001265 |                 x = -x; ⟦EOL⟧
+// 해설 L1266: 구문 블록 경계입니다 · 소속 Apply.
+L001266 |             } ⟦EOL⟧
+L001267 |  ⟦EOL⟧
+// 해설 L1268: 조건에 따라 분기합니다: if (YFlip)
+L001268 |             if (YFlip) ⟦EOL⟧
+// 해설 L1269: 구문 블록 경계입니다 · 소속 Apply.
+L001269 |             { ⟦EOL⟧
+// 해설 L1270: 값을 대상에 대입합니다: y = -y
+L001270 |                 y = -y; ⟦EOL⟧
+// 해설 L1271: 구문 블록 경계입니다 · 소속 Apply.
+L001271 |             } ⟦EOL⟧
+L001272 |  ⟦EOL⟧
+// 해설 L1273: 호출자에게 값 또는 제어를 반환합니다: return (x, y);
+L001273 |             return (x, y); ⟦EOL⟧
+// 해설 L1274: 구문 블록 경계입니다 · 소속 Apply.
 L001274 |         } ⟦EOL⟧
-L001275 |  ⟦EOL⟧
-// 해설 L1276: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CScannerAxisTransform.DesignOffsetToScanner(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, int, double, double)
-L001276 |         public static (double X, double Y) DesignOffsetToScanner(IReadOnlyList<ST_SYSTEM_PARAMETER> settings, int headNo, double offsetX, double offsetY) ⟦EOL⟧
-// 해설 L1277: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
-L001277 |         { ⟦EOL⟧
-// 해설 L1278: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(settings)
-L001278 |             ArgumentNullException.ThrowIfNull(settings); ⟦EOL⟧
-// 해설 L1279: 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.GroupBy(setting => string.IsNullOrWhiteSpace(setting.Key) ? setting.Name : setting.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(group => group.Key, group => group.Last().Value, StringComparer.OrdinalIgnor… / 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.GroupBy(setting => string.IsNullOrWhiteSpace(setting.Key) ? setting.Name : setting.Key, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(setting.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Last() / 조건에 따라 결과식을 선택합니다:
-L001279 |             var parameters = settings.GroupBy(setting => string.IsNullOrWhiteSpace(setting.Key) ? setting.Name : setting.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(group => group.Key, group => group.Last().Value, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
-// 해설 L1280: 함수·델리게이트 또는 객체 생성자를 호출합니다: DesignOffsetToScanner(parameters, headNo, offsetX, offsetY) / 호출자에게 값 또는 제어를 반환합니다: return DesignOffsetToScanner(parameters, headNo, offsetX, offsetY);
-L001280 |             return DesignOffsetToScanner(parameters, headNo, offsetX, offsetY); ⟦EOL⟧
-// 해설 L1281: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
-L001281 |         } ⟦EOL⟧
-L001282 |  ⟦EOL⟧
-// 해설 L1283: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CScannerAxisTransform.DesignOffsetToScanner(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double)
-L001283 |         public static (double X, double Y) DesignOffsetToScanner(IReadOnlyDictionary<string, string> parameters, int headNo, double offsetX, double offsetY) ⟦EOL⟧
-// 해설 L1284: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
-L001284 |         { ⟦EOL⟧
-// 해설 L1285: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y") / 지역 변수를 선언합니다: var stageDirectionY = CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"); / 변수의 초기값을 지정합니다: stageDirectionY = CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y")
-L001285 |             var stageDirectionY = CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"); ⟦EOL⟧
-// 해설 L1286: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
-L001286 |             // Auto-run Shift Offset changes the scanner by Apply(X, Y * stage direction). ⟦EOL⟧
-// 해설 L1287: 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(parameters, headNo).Apply(offsetX, offsetY * stageDirectionY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(parameters, headNo) / 호출자에게 값 또는 제어를 반환합니다: return Read(parameters, headNo).Apply(offsetX, offsetY * stageDirectionY);
-L001287 |             return Read(parameters, headNo).Apply(offsetX, offsetY * stageDirectionY); ⟦EOL⟧
-// 해설 L1288: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
-L001288 |         } ⟦EOL⟧
-L001289 |  ⟦EOL⟧
-// 해설 L1290: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CScannerAxisTransform.Format(Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM)
-L001290 |         public static string Format(ST_SCANNER_AXIS_TRANSFORM transform) ⟦EOL⟧
-// 해설 L1291: 구문 블록 경계입니다 · 소속 Format.
-L001291 |         { ⟦EOL⟧
-// 해설 L1292: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatOnOff(transform.XFlip) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatOnOff(transform.YFlip) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatOnOff(transform.XyFlip) / 호출자에게 값 또는 제어를 반환합니다: return $"X {FormatOnOff(transform.XFlip)} / " + $"Y {FormatOnOff(transform.YFlip)} / " + $"XY {FormatOnOff(transform.XyFlip)}";
-L001292 |             return $"X {FormatOnOff(transform.XFlip)} / " + $"Y {FormatOnOff(transform.YFlip)} / " + $"XY {FormatOnOff(transform.XyFlip)}"; ⟦EOL⟧
-// 해설 L1293: 구문 블록 경계입니다 · 소속 Format.
-L001293 |         } ⟦EOL⟧
-L001294 |  ⟦EOL⟧
-// 해설 L1295: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CScannerAxisTransform.ScannerOffsetToDesign(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double)
-L001295 |         public static (double X, double Y) ScannerOffsetToDesign(IReadOnlyDictionary<string, string> parameters, int headNo, double offsetX, double offsetY) ⟦EOL⟧
-// 해설 L1296: 구문 블록 경계입니다 · 소속 ScannerOffsetToDesign.
-L001296 |         { ⟦EOL⟧
-// 해설 L1297: 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(parameters, headNo) / 지역 변수를 선언합니다: var transform = Read(parameters, headNo); / 변수의 초기값을 지정합니다: transform = Read(parameters, headNo)
-L001297 |             var transform = Read(parameters, headNo); ⟦EOL⟧
-// 해설 L1298: 조건에 따라 분기합니다: if (transform.XFlip)
-L001298 |             if (transform.XFlip) ⟦EOL⟧
-// 해설 L1299: 값을 대상에 대입합니다: offsetX = -offsetX
-L001299 |                 offsetX = -offsetX; ⟦EOL⟧
-// 해설 L1300: 조건에 따라 분기합니다: if (transform.YFlip)
-L001300 |             if (transform.YFlip) ⟦EOL⟧
-// 해설 L1301: 값을 대상에 대입합니다: offsetY = -offsetY
-L001301 |                 offsetY = -offsetY; ⟦EOL⟧
-// 해설 L1302: 조건에 따라 분기합니다: if (transform.XyFlip)
-L001302 |             if (transform.XyFlip) ⟦EOL⟧
-// 해설 L1303: 값을 대상에 대입합니다: (offsetX, offsetY) = (offsetY, offsetX)
-L001303 |                 (offsetX, offsetY) = (offsetY, offsetX); ⟦EOL⟧
-// 해설 L1304: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y") / 호출자에게 값 또는 제어를 반환합니다: return (offsetX, offsetY / CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"));
-L001304 |             return (offsetX, offsetY / CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y")); ⟦EOL⟧
-// 해설 L1305: 구문 블록 경계입니다 · 소속 ScannerOffsetToDesign.
-L001305 |         } ⟦EOL⟧
-L001306 |  ⟦EOL⟧
-// 해설 L1307: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CScannerAxisTransform.ReadOnOff(System.Collections.Generic.IReadOnlyDictionary<string, string>, bool, string)
-L001307 |         private static bool ReadOnOff(IReadOnlyDictionary<string, string> parameters, bool defaultValue, string key) ⟦EOL⟧
-// 해설 L1308: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001308 |         { ⟦EOL⟧
-// 해설 L1309: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue(key, out var value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseOnOff(value, defaultValue, key) / 조건에 따라 결과식을 선택합니다: parameters.TryGetValue(key, out var value) ? ParseOnOff(value, defaultValue, key) : defaultValue / 호출자에게 값 또는 제어를 반환합니다: return parameters.TryGetValue(key, out var value) ? ParseOnOff(value, defaultValue, key) : defaultValue;
-L001309 |             return parameters.TryGetValue(key, out var value) ? ParseOnOff(value, defaultValue, key) : defaultValue; ⟦EOL⟧
-// 해설 L1310: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001310 |         } ⟦EOL⟧
-L001311 |  ⟦EOL⟧
-// 해설 L1312: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CScannerAxisTransform.ReadOnOff(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, bool, string)
-L001312 |         private static bool ReadOnOff(IReadOnlyList<ST_SYSTEM_PARAMETER> settings, bool defaultValue, string key) ⟦EOL⟧
-// 해설 L1313: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001313 |         { ⟦EOL⟧
-// 해설 L1314: 컬렉션 요소를 순회합니다: foreach (var setting in settings)
-L001314 |             foreach (var setting in settings) ⟦EOL⟧
-// 해설 L1315: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001315 |             { ⟦EOL⟧
-// 해설 L1316: 함수·델리게이트 또는 객체 생성자를 호출합니다: setting.Key.Equals(key, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: setting.Name.Equals(key, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (setting.Key.Equals(key, StringComparison.OrdinalIgnoreCase) || setting.Name.Equals(key, StringComparison.OrdinalIgnoreCase))
-L001316 |                 if (setting.Key.Equals(key, StringComparison.OrdinalIgnoreCase) || setting.Name.Equals(key, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
-// 해설 L1317: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001317 |                 { ⟦EOL⟧
-// 해설 L1318: 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseOnOff(setting.Value, defaultValue, key) / 호출자에게 값 또는 제어를 반환합니다: return ParseOnOff(setting.Value, defaultValue, key);
-L001318 |                     return ParseOnOff(setting.Value, defaultValue, key); ⟦EOL⟧
-// 해설 L1319: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001319 |                 } ⟦EOL⟧
-// 해설 L1320: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001320 |             } ⟦EOL⟧
-L001321 |  ⟦EOL⟧
-// 해설 L1322: 호출자에게 값 또는 제어를 반환합니다: return defaultValue;
-L001322 |             return defaultValue; ⟦EOL⟧
-// 해설 L1323: 구문 블록 경계입니다 · 소속 ReadOnOff.
-L001323 |         } ⟦EOL⟧
-L001324 |  ⟦EOL⟧
-// 해설 L1325: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CScannerAxisTransform.ParseOnOff(string?, bool, string)
-L001325 |         private static bool ParseOnOff(string? value, bool defaultValue, string key) ⟦EOL⟧
-// 해설 L1326: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001326 |         { ⟦EOL⟧
-// 해설 L1327: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(value))
-L001327 |             if (string.IsNullOrWhiteSpace(value)) ⟦EOL⟧
-// 해설 L1328: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001328 |             { ⟦EOL⟧
-// 해설 L1329: 호출자에게 값 또는 제어를 반환합니다: return defaultValue;
-L001329 |                 return defaultValue; ⟦EOL⟧
-// 해설 L1330: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001330 |             } ⟦EOL⟧
-L001331 |  ⟦EOL⟧
-// 해설 L1332: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() / 지역 변수를 선언합니다: var normalized = value.Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: normalized = value.Trim().ToUpperInvariant()
-L001332 |             var normalized = value.Trim().ToUpperInvariant(); ⟦EOL⟧
-// 해설 L1333: 조건에 따라 분기합니다: if (normalized is "ON" or "TRUE" or "1" or "YES")
-L001333 |             if (normalized is "ON" or "TRUE" or "1" or "YES") ⟦EOL⟧
-// 해설 L1334: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001334 |             { ⟦EOL⟧
-// 해설 L1335: 호출자에게 값 또는 제어를 반환합니다: return true;
-L001335 |                 return true; ⟦EOL⟧
-// 해설 L1336: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001336 |             } ⟦EOL⟧
-L001337 |  ⟦EOL⟧
-// 해설 L1338: 조건에 따라 분기합니다: if (normalized is "OFF" or "FALSE" or "0" or "NO")
-L001338 |             if (normalized is "OFF" or "FALSE" or "0" or "NO") ⟦EOL⟧
-// 해설 L1339: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001339 |             { ⟦EOL⟧
-// 해설 L1340: 호출자에게 값 또는 제어를 반환합니다: return false;
-L001340 |                 return false; ⟦EOL⟧
-// 해설 L1341: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001341 |             } ⟦EOL⟧
-L001342 |  ⟦EOL⟧
-// 해설 L1343: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Scanner axis flip setting {key} must be ON or OFF. Current value: {value}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Scanner axis flip setting {key} must be ON or OFF. Current value: {value}");
-L001343 |             throw new InvalidOperationException($"Scanner axis flip setting {key} must be ON or OFF. Current value: {value}"); ⟦EOL⟧
-// 해설 L1344: 구문 블록 경계입니다 · 소속 ParseOnOff.
-L001344 |         } ⟦EOL⟧
-L001345 |  ⟦EOL⟧
-// 해설 L1346: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CScannerAxisTransform.FormatOnOff(bool)
-L001346 |         private static string FormatOnOff(bool value) ⟦EOL⟧
-// 해설 L1347: 구문 블록 경계입니다 · 소속 FormatOnOff.
-L001347 |         { ⟦EOL⟧
-// 해설 L1348: 조건에 따라 결과식을 선택합니다: value ? "ON" : "OFF" / 호출자에게 값 또는 제어를 반환합니다: return value ? "ON" : "OFF";
-L001348 |             return value ? "ON" : "OFF"; ⟦EOL⟧
-// 해설 L1349: 구문 블록 경계입니다 · 소속 FormatOnOff.
-L001349 |         } ⟦EOL⟧
-// 해설 L1350: 구문 블록 경계입니다.
-L001350 |     } ⟦EOL⟧
-L001351 |  ⟦EOL⟧
-// 해설 L1352: 타입의 구조/상속 선언입니다: public sealed record ST_HEAD_SHOT_POINT(
-L001352 |     public sealed record ST_HEAD_SHOT_POINT( ⟦EOL⟧
-// 해설 L1353: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001353 |         int SequenceNo,  ⟦EOL⟧
-// 해설 L1354: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001354 |         string ShotKey,  ⟦EOL⟧
-// 해설 L1355: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001355 |         int HeadNo,  ⟦EOL⟧
-// 해설 L1356: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001356 |         int CellNo,  ⟦EOL⟧
-// 해설 L1357: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001357 |         int CellShotNo,  ⟦EOL⟧
-// 해설 L1358: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001358 |         int GroupColumn,  ⟦EOL⟧
-// 해설 L1359: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001359 |         int GroupRow,  ⟦EOL⟧
-// 해설 L1360: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001360 |         int GroupCountX,  ⟦EOL⟧
-// 해설 L1361: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001361 |         int GroupCountY,  ⟦EOL⟧
-// 해설 L1362: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001362 |         double DesignX,  ⟦EOL⟧
-// 해설 L1363: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001363 |         double DesignY,  ⟦EOL⟧
-// 해설 L1364: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001364 |         double ScannerGx,  ⟦EOL⟧
-// 해설 L1365: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001365 |         double ScannerGy,  ⟦EOL⟧
-// 해설 L1366: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001366 |         double StageX,  ⟦EOL⟧
-// 해설 L1367: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001367 |         double StageY,  ⟦EOL⟧
-// 해설 L1368: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001368 |         double RecipeOffsetX,  ⟦EOL⟧
-// 해설 L1369: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001369 |         double RecipeOffsetY,  ⟦EOL⟧
-// 해설 L1370: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001370 |         double HeadDefaultOffsetX,  ⟦EOL⟧
-// 해설 L1371: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001371 |         double HeadDefaultOffsetY,  ⟦EOL⟧
-// 해설 L1372: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001372 |         double FirstBeamOffsetX,  ⟦EOL⟧
-// 해설 L1373: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001373 |         double FirstBeamOffsetY,  ⟦EOL⟧
-// 해설 L1374: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001374 |         double ReviewOffsetX,  ⟦EOL⟧
-// 해설 L1375: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001375 |         double ReviewOffsetY,  ⟦EOL⟧
+// 해설 L1275: 구문 블록 경계입니다.
+L001275 |     } ⟦EOL⟧
+L001276 |  ⟦EOL⟧
+// 해설 L1277: 타입의 구조/상속 선언입니다: public static class CScannerAxisTransform
+L001277 |     public static class CScannerAxisTransform ⟦EOL⟧
+// 해설 L1278: 구문 블록 경계입니다.
+L001278 |     { ⟦EOL⟧
+// 해설 L1279: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y")
+L001279 |         public static double ReadStageDirection(IReadOnlyDictionary<string, string> parameters) => CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"); ⟦EOL⟧
+// 해설 L1280: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.CreateDefault(int)
+L001280 |         public static ST_SCANNER_AXIS_TRANSFORM CreateDefault(int headNo) ⟦EOL⟧
+// 해설 L1281: 구문 블록 경계입니다 · 소속 CreateDefault.
+L001281 |         { ⟦EOL⟧
+// 해설 L1282: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCANNER_AXIS_TRANSFORM(false, false, false) / 호출자에게 값 또는 제어를 반환합니다: return new ST_SCANNER_AXIS_TRANSFORM(false, false, false);
+L001282 |             return new ST_SCANNER_AXIS_TRANSFORM(false, false, false); ⟦EOL⟧
+// 해설 L1283: 구문 블록 경계입니다 · 소속 CreateDefault.
+L001283 |         } ⟦EOL⟧
+L001284 |  ⟦EOL⟧
+// 해설 L1285: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.Read(System.Collections.Generic.IReadOnlyDictionary<string, string>, int)
+L001285 |         public static ST_SCANNER_AXIS_TRANSFORM Read(IReadOnlyDictionary<string, string> parameters, int headNo) ⟦EOL⟧
+// 해설 L1286: 구문 블록 경계입니다 · 소속 Read.
+L001286 |         { ⟦EOL⟧
+// 해설 L1287: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(parameters)
+L001287 |             ArgumentNullException.ThrowIfNull(parameters); ⟦EOL⟧
+// 해설 L1288: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefault(headNo) / 지역 변수를 선언합니다: var defaults = CreateDefault(headNo); / 변수의 초기값을 지정합니다: defaults = CreateDefault(headNo)
+L001288 |             var defaults = CreateDefault(headNo); ⟦EOL⟧
+// 해설 L1289: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(parameters, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(parameters, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(parameters, defaults.YFlip, $"H{head… / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(parameters, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(parameters, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(parameters, defaults.YFlip, $"H{headNo:00}_SCANNER_Y
+L001289 |             return new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(parameters, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(parameters, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(parameters, defaults.YFlip, $"H{headNo:00}_SCANNER_Y_FLIP")); ⟦EOL⟧
+// 해설 L1290: 구문 블록 경계입니다 · 소속 Read.
+L001290 |         } ⟦EOL⟧
+L001291 |  ⟦EOL⟧
+// 해설 L1292: 선언·서명/매개변수·접근 조건입니다 · Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM Drilling.Common.Recipe.CScannerAxisTransform.Read(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, int)
+L001292 |         public static ST_SCANNER_AXIS_TRANSFORM Read(IReadOnlyList<ST_SYSTEM_PARAMETER> settings, int headNo) ⟦EOL⟧
+// 해설 L1293: 구문 블록 경계입니다 · 소속 Read.
+L001293 |         { ⟦EOL⟧
+// 해설 L1294: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(settings)
+L001294 |             ArgumentNullException.ThrowIfNull(settings); ⟦EOL⟧
+// 해설 L1295: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateDefault(headNo) / 지역 변수를 선언합니다: var defaults = CreateDefault(headNo); / 변수의 초기값을 지정합니다: defaults = CreateDefault(headNo)
+L001295 |             var defaults = CreateDefault(headNo); ⟦EOL⟧
+// 해설 L1296: 함수·델리게이트 또는 객체 생성자를 호출합니다: new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(settings, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(settings, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(settings, defaults.YFlip, $"H{headNo:00}… / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(settings, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(settings, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP") / 함수·델리게이트 또는 객체 생성자를 호출합니다: ReadOnOff(settings, defaults.YFlip, $"H{headNo:00}_SCANNER_Y_FLIP"
+L001296 |             return new ST_SCANNER_AXIS_TRANSFORM(ReadOnOff(settings, defaults.XyFlip, $"H{headNo:00}_SCANNER_XY_FLIP"), ReadOnOff(settings, defaults.XFlip, $"H{headNo:00}_SCANNER_X_FLIP"), ReadOnOff(settings, defaults.YFlip, $"H{headNo:00}_SCANNER_Y_FLIP")); ⟦EOL⟧
+// 해설 L1297: 구문 블록 경계입니다 · 소속 Read.
+L001297 |         } ⟦EOL⟧
+L001298 |  ⟦EOL⟧
+// 해설 L1299: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CScannerAxisTransform.DesignOffsetToScanner(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, int, double, double)
+L001299 |         public static (double X, double Y) DesignOffsetToScanner(IReadOnlyList<ST_SYSTEM_PARAMETER> settings, int headNo, double offsetX, double offsetY) ⟦EOL⟧
+// 해설 L1300: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
+L001300 |         { ⟦EOL⟧
+// 해설 L1301: 함수·델리게이트 또는 객체 생성자를 호출합니다: ArgumentNullException.ThrowIfNull(settings)
+L001301 |             ArgumentNullException.ThrowIfNull(settings); ⟦EOL⟧
+// 해설 L1302: 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.GroupBy(setting => string.IsNullOrWhiteSpace(setting.Key) ? setting.Name : setting.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(group => group.Key, group => group.Last().Value, StringComparer.OrdinalIgnor… / 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.GroupBy(setting => string.IsNullOrWhiteSpace(setting.Key) ? setting.Name : setting.Key, StringComparer.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(setting.Key) / 함수·델리게이트 또는 객체 생성자를 호출합니다: group.Last() / 조건에 따라 결과식을 선택합니다:
+L001302 |             var parameters = settings.GroupBy(setting => string.IsNullOrWhiteSpace(setting.Key) ? setting.Name : setting.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(group => group.Key, group => group.Last().Value, StringComparer.OrdinalIgnoreCase); ⟦EOL⟧
+// 해설 L1303: 함수·델리게이트 또는 객체 생성자를 호출합니다: DesignOffsetToScanner(parameters, headNo, offsetX, offsetY) / 호출자에게 값 또는 제어를 반환합니다: return DesignOffsetToScanner(parameters, headNo, offsetX, offsetY);
+L001303 |             return DesignOffsetToScanner(parameters, headNo, offsetX, offsetY); ⟦EOL⟧
+// 해설 L1304: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
+L001304 |         } ⟦EOL⟧
+L001305 |  ⟦EOL⟧
+// 해설 L1306: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CScannerAxisTransform.DesignOffsetToScanner(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double)
+L001306 |         public static (double X, double Y) DesignOffsetToScanner(IReadOnlyDictionary<string, string> parameters, int headNo, double offsetX, double offsetY) ⟦EOL⟧
+// 해설 L1307: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
+L001307 |         { ⟦EOL⟧
+// 해설 L1308: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y") / 지역 변수를 선언합니다: var stageDirectionY = CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"); / 변수의 초기값을 지정합니다: stageDirectionY = CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y")
+L001308 |             var stageDirectionY = CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"); ⟦EOL⟧
+// 해설 L1309: 원본 작성자의 주석/설명입니다. 새 해설과 원본 주석을 구분합니다.
+L001309 |             // Auto-run Shift Offset changes the scanner by Apply(X, Y * stage direction). ⟦EOL⟧
+// 해설 L1310: 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(parameters, headNo).Apply(offsetX, offsetY * stageDirectionY) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(parameters, headNo) / 호출자에게 값 또는 제어를 반환합니다: return Read(parameters, headNo).Apply(offsetX, offsetY * stageDirectionY);
+L001310 |             return Read(parameters, headNo).Apply(offsetX, offsetY * stageDirectionY); ⟦EOL⟧
+// 해설 L1311: 구문 블록 경계입니다 · 소속 DesignOffsetToScanner.
+L001311 |         } ⟦EOL⟧
+L001312 |  ⟦EOL⟧
+// 해설 L1313: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CScannerAxisTransform.Format(Drilling.Common.Recipe.ST_SCANNER_AXIS_TRANSFORM)
+L001313 |         public static string Format(ST_SCANNER_AXIS_TRANSFORM transform) ⟦EOL⟧
+// 해설 L1314: 구문 블록 경계입니다 · 소속 Format.
+L001314 |         { ⟦EOL⟧
+// 해설 L1315: 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatOnOff(transform.XFlip) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatOnOff(transform.YFlip) / 함수·델리게이트 또는 객체 생성자를 호출합니다: FormatOnOff(transform.XyFlip) / 호출자에게 값 또는 제어를 반환합니다: return $"X {FormatOnOff(transform.XFlip)} / " + $"Y {FormatOnOff(transform.YFlip)} / " + $"XY {FormatOnOff(transform.XyFlip)}";
+L001315 |             return $"X {FormatOnOff(transform.XFlip)} / " + $"Y {FormatOnOff(transform.YFlip)} / " + $"XY {FormatOnOff(transform.XyFlip)}"; ⟦EOL⟧
+// 해설 L1316: 구문 블록 경계입니다 · 소속 Format.
+L001316 |         } ⟦EOL⟧
+L001317 |  ⟦EOL⟧
+// 해설 L1318: 선언·서명/매개변수·접근 조건입니다 · (double X, double Y) Drilling.Common.Recipe.CScannerAxisTransform.ScannerOffsetToDesign(System.Collections.Generic.IReadOnlyDictionary<string, string>, int, double, double)
+L001318 |         public static (double X, double Y) ScannerOffsetToDesign(IReadOnlyDictionary<string, string> parameters, int headNo, double offsetX, double offsetY) ⟦EOL⟧
+// 해설 L1319: 구문 블록 경계입니다 · 소속 ScannerOffsetToDesign.
+L001319 |         { ⟦EOL⟧
+// 해설 L1320: 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(parameters, headNo) / 지역 변수를 선언합니다: var transform = Read(parameters, headNo); / 변수의 초기값을 지정합니다: transform = Read(parameters, headNo)
+L001320 |             var transform = Read(parameters, headNo); ⟦EOL⟧
+// 해설 L1321: 조건에 따라 분기합니다: if (transform.XFlip)
+L001321 |             if (transform.XFlip) ⟦EOL⟧
+// 해설 L1322: 값을 대상에 대입합니다: offsetX = -offsetX
+L001322 |                 offsetX = -offsetX; ⟦EOL⟧
+// 해설 L1323: 조건에 따라 분기합니다: if (transform.YFlip)
+L001323 |             if (transform.YFlip) ⟦EOL⟧
+// 해설 L1324: 값을 대상에 대입합니다: offsetY = -offsetY
+L001324 |                 offsetY = -offsetY; ⟦EOL⟧
+// 해설 L1325: 조건에 따라 분기합니다: if (transform.XyFlip)
+L001325 |             if (transform.XyFlip) ⟦EOL⟧
+// 해설 L1326: 값을 대상에 대입합니다: (offsetX, offsetY) = (offsetY, offsetX)
+L001326 |                 (offsetX, offsetY) = (offsetY, offsetX); ⟦EOL⟧
+// 해설 L1327: 함수·델리게이트 또는 객체 생성자를 호출합니다: CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y") / 호출자에게 값 또는 제어를 반환합니다: return (offsetX, offsetY / CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y"));
+L001327 |             return (offsetX, offsetY / CShotCoordinatePlanBuilder.ReadDirection(parameters, -1.0, "STAGE_SCAN_DIRECTION_Y")); ⟦EOL⟧
+// 해설 L1328: 구문 블록 경계입니다 · 소속 ScannerOffsetToDesign.
+L001328 |         } ⟦EOL⟧
+L001329 |  ⟦EOL⟧
+// 해설 L1330: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CScannerAxisTransform.ReadOnOff(System.Collections.Generic.IReadOnlyDictionary<string, string>, bool, string)
+L001330 |         private static bool ReadOnOff(IReadOnlyDictionary<string, string> parameters, bool defaultValue, string key) ⟦EOL⟧
+// 해설 L1331: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001331 |         { ⟦EOL⟧
+// 해설 L1332: 함수·델리게이트 또는 객체 생성자를 호출합니다: parameters.TryGetValue(key, out var value) / 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseOnOff(value, defaultValue, key) / 조건에 따라 결과식을 선택합니다: parameters.TryGetValue(key, out var value) ? ParseOnOff(value, defaultValue, key) : defaultValue / 호출자에게 값 또는 제어를 반환합니다: return parameters.TryGetValue(key, out var value) ? ParseOnOff(value, defaultValue, key) : defaultValue;
+L001332 |             return parameters.TryGetValue(key, out var value) ? ParseOnOff(value, defaultValue, key) : defaultValue; ⟦EOL⟧
+// 해설 L1333: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001333 |         } ⟦EOL⟧
+L001334 |  ⟦EOL⟧
+// 해설 L1335: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CScannerAxisTransform.ReadOnOff(System.Collections.Generic.IReadOnlyList<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, bool, string)
+L001335 |         private static bool ReadOnOff(IReadOnlyList<ST_SYSTEM_PARAMETER> settings, bool defaultValue, string key) ⟦EOL⟧
+// 해설 L1336: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001336 |         { ⟦EOL⟧
+// 해설 L1337: 컬렉션 요소를 순회합니다: foreach (var setting in settings)
+L001337 |             foreach (var setting in settings) ⟦EOL⟧
+// 해설 L1338: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001338 |             { ⟦EOL⟧
+// 해설 L1339: 함수·델리게이트 또는 객체 생성자를 호출합니다: setting.Key.Equals(key, StringComparison.OrdinalIgnoreCase) / 함수·델리게이트 또는 객체 생성자를 호출합니다: setting.Name.Equals(key, StringComparison.OrdinalIgnoreCase) / 조건에 따라 분기합니다: if (setting.Key.Equals(key, StringComparison.OrdinalIgnoreCase) || setting.Name.Equals(key, StringComparison.OrdinalIgnoreCase))
+L001339 |                 if (setting.Key.Equals(key, StringComparison.OrdinalIgnoreCase) || setting.Name.Equals(key, StringComparison.OrdinalIgnoreCase)) ⟦EOL⟧
+// 해설 L1340: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001340 |                 { ⟦EOL⟧
+// 해설 L1341: 함수·델리게이트 또는 객체 생성자를 호출합니다: ParseOnOff(setting.Value, defaultValue, key) / 호출자에게 값 또는 제어를 반환합니다: return ParseOnOff(setting.Value, defaultValue, key);
+L001341 |                     return ParseOnOff(setting.Value, defaultValue, key); ⟦EOL⟧
+// 해설 L1342: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001342 |                 } ⟦EOL⟧
+// 해설 L1343: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001343 |             } ⟦EOL⟧
+L001344 |  ⟦EOL⟧
+// 해설 L1345: 호출자에게 값 또는 제어를 반환합니다: return defaultValue;
+L001345 |             return defaultValue; ⟦EOL⟧
+// 해설 L1346: 구문 블록 경계입니다 · 소속 ReadOnOff.
+L001346 |         } ⟦EOL⟧
+L001347 |  ⟦EOL⟧
+// 해설 L1348: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.CScannerAxisTransform.ParseOnOff(string?, bool, string)
+L001348 |         private static bool ParseOnOff(string? value, bool defaultValue, string key) ⟦EOL⟧
+// 해설 L1349: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001349 |         { ⟦EOL⟧
+// 해설 L1350: 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrWhiteSpace(value) / 조건에 따라 분기합니다: if (string.IsNullOrWhiteSpace(value))
+L001350 |             if (string.IsNullOrWhiteSpace(value)) ⟦EOL⟧
+// 해설 L1351: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001351 |             { ⟦EOL⟧
+// 해설 L1352: 호출자에게 값 또는 제어를 반환합니다: return defaultValue;
+L001352 |                 return defaultValue; ⟦EOL⟧
+// 해설 L1353: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001353 |             } ⟦EOL⟧
+L001354 |  ⟦EOL⟧
+// 해설 L1355: 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim().ToUpperInvariant() / 함수·델리게이트 또는 객체 생성자를 호출합니다: value.Trim() / 지역 변수를 선언합니다: var normalized = value.Trim().ToUpperInvariant(); / 변수의 초기값을 지정합니다: normalized = value.Trim().ToUpperInvariant()
+L001355 |             var normalized = value.Trim().ToUpperInvariant(); ⟦EOL⟧
+// 해설 L1356: 조건에 따라 분기합니다: if (normalized is "ON" or "TRUE" or "1" or "YES")
+L001356 |             if (normalized is "ON" or "TRUE" or "1" or "YES") ⟦EOL⟧
+// 해설 L1357: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001357 |             { ⟦EOL⟧
+// 해설 L1358: 호출자에게 값 또는 제어를 반환합니다: return true;
+L001358 |                 return true; ⟦EOL⟧
+// 해설 L1359: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001359 |             } ⟦EOL⟧
+L001360 |  ⟦EOL⟧
+// 해설 L1361: 조건에 따라 분기합니다: if (normalized is "OFF" or "FALSE" or "0" or "NO")
+L001361 |             if (normalized is "OFF" or "FALSE" or "0" or "NO") ⟦EOL⟧
+// 해설 L1362: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001362 |             { ⟦EOL⟧
+// 해설 L1363: 호출자에게 값 또는 제어를 반환합니다: return false;
+L001363 |                 return false; ⟦EOL⟧
+// 해설 L1364: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001364 |             } ⟦EOL⟧
+L001365 |  ⟦EOL⟧
+// 해설 L1366: 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Scanner axis flip setting {key} must be ON or OFF. Current value: {value}") / 예외를 발생/전달합니다: throw new InvalidOperationException($"Scanner axis flip setting {key} must be ON or OFF. Current value: {value}");
+L001366 |             throw new InvalidOperationException($"Scanner axis flip setting {key} must be ON or OFF. Current value: {value}"); ⟦EOL⟧
+// 해설 L1367: 구문 블록 경계입니다 · 소속 ParseOnOff.
+L001367 |         } ⟦EOL⟧
+L001368 |  ⟦EOL⟧
+// 해설 L1369: 선언·서명/매개변수·접근 조건입니다 · string Drilling.Common.Recipe.CScannerAxisTransform.FormatOnOff(bool)
+L001369 |         private static string FormatOnOff(bool value) ⟦EOL⟧
+// 해설 L1370: 구문 블록 경계입니다 · 소속 FormatOnOff.
+L001370 |         { ⟦EOL⟧
+// 해설 L1371: 조건에 따라 결과식을 선택합니다: value ? "ON" : "OFF" / 호출자에게 값 또는 제어를 반환합니다: return value ? "ON" : "OFF";
+L001371 |             return value ? "ON" : "OFF"; ⟦EOL⟧
+// 해설 L1372: 구문 블록 경계입니다 · 소속 FormatOnOff.
+L001372 |         } ⟦EOL⟧
+// 해설 L1373: 구문 블록 경계입니다.
+L001373 |     } ⟦EOL⟧
+L001374 |  ⟦EOL⟧
+// 해설 L1375: 타입의 구조/상속 선언입니다: public sealed record ST_HEAD_SHOT_POINT(
+L001375 |     public sealed record ST_HEAD_SHOT_POINT( ⟦EOL⟧
 // 해설 L1376: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001376 |         double ShiftOffsetX,  ⟦EOL⟧
+L001376 |         int SequenceNo,  ⟦EOL⟧
 // 해설 L1377: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001377 |         double ShiftOffsetY,  ⟦EOL⟧
+L001377 |         string ShotKey,  ⟦EOL⟧
 // 해설 L1378: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001378 |         double ShiftScannerOffsetX,  ⟦EOL⟧
+L001378 |         int HeadNo,  ⟦EOL⟧
 // 해설 L1379: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001379 |         double ShiftScannerOffsetY,  ⟦EOL⟧
+L001379 |         int CellNo,  ⟦EOL⟧
 // 해설 L1380: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001380 |         double FinalScannerOffsetX,  ⟦EOL⟧
+L001380 |         int CellShotNo,  ⟦EOL⟧
 // 해설 L1381: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001381 |         double FinalScannerOffsetY,  ⟦EOL⟧
+L001381 |         int GroupColumn,  ⟦EOL⟧
 // 해설 L1382: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001382 |         double EncoderWaitPosition ⟦EOL⟧
+L001382 |         int GroupRow,  ⟦EOL⟧
 // 해설 L1383: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001383 |     ) ⟦EOL⟧
-// 해설 L1384: 구문 블록 경계입니다.
-L001384 |     { ⟦EOL⟧
-// 해설 L1385: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignOffsetX
-L001385 |         public double AlignOffsetX { get; init; } ⟦EOL⟧
-// 해설 L1386: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignOffsetY
-L001386 |         public double AlignOffsetY { get; init; } ⟦EOL⟧
-// 해설 L1387: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignScannerOffsetX
-L001387 |         public double AlignScannerOffsetX { get; init; } ⟦EOL⟧
-// 해설 L1388: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignScannerOffsetY
-L001388 |         public double AlignScannerOffsetY { get; init; } ⟦EOL⟧
-// 해설 L1389: 구문 블록 경계입니다.
-L001389 |     } ⟦EOL⟧
-L001390 |  ⟦EOL⟧
-// 해설 L1391: 타입의 구조/상속 선언입니다: public sealed record ST_SHOT_COORDINATE_PLAN(int HeadCount, int CellCount, double GlassSizeX, double GlassSizeY, double EncoderScale, IReadOnlyList<ST_HEAD_SHOT_POINT> Shots);
-L001391 |     public sealed record ST_SHOT_COORDINATE_PLAN(int HeadCount, int CellCount, double GlassSizeX, double GlassSizeY, double EncoderScale, IReadOnlyList<ST_HEAD_SHOT_POINT> Shots); ⟦EOL⟧
-// 해설 L1392: 타입의 구조/상속 선언입니다: public sealed record ST_DESIGN_SHOT_POINT(
-L001392 |     public sealed record ST_DESIGN_SHOT_POINT( ⟦EOL⟧
+L001383 |         int GroupCountX,  ⟦EOL⟧
+// 해설 L1384: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001384 |         int GroupCountY,  ⟦EOL⟧
+// 해설 L1385: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001385 |         double DesignX,  ⟦EOL⟧
+// 해설 L1386: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001386 |         double DesignY,  ⟦EOL⟧
+// 해설 L1387: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001387 |         double ScannerGx,  ⟦EOL⟧
+// 해설 L1388: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001388 |         double ScannerGy,  ⟦EOL⟧
+// 해설 L1389: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001389 |         double StageX,  ⟦EOL⟧
+// 해설 L1390: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001390 |         double StageY,  ⟦EOL⟧
+// 해설 L1391: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001391 |         double RecipeOffsetX,  ⟦EOL⟧
+// 해설 L1392: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001392 |         double RecipeOffsetY,  ⟦EOL⟧
 // 해설 L1393: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001393 |         string ShotKey,  ⟦EOL⟧
+L001393 |         double HeadDefaultOffsetX,  ⟦EOL⟧
 // 해설 L1394: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001394 |         int CellNo,  ⟦EOL⟧
+L001394 |         double HeadDefaultOffsetY,  ⟦EOL⟧
 // 해설 L1395: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001395 |         int CellShotNo,  ⟦EOL⟧
+L001395 |         double FirstBeamOffsetX,  ⟦EOL⟧
 // 해설 L1396: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001396 |         int GroupColumn,  ⟦EOL⟧
+L001396 |         double FirstBeamOffsetY,  ⟦EOL⟧
 // 해설 L1397: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001397 |         int GroupRow,  ⟦EOL⟧
+L001397 |         double ReviewOffsetX,  ⟦EOL⟧
 // 해설 L1398: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001398 |         int GroupCountX,  ⟦EOL⟧
+L001398 |         double ReviewOffsetY,  ⟦EOL⟧
 // 해설 L1399: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001399 |         int GroupCountY,  ⟦EOL⟧
+L001399 |         double ShiftOffsetX,  ⟦EOL⟧
 // 해설 L1400: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001400 |         double DesignX,  ⟦EOL⟧
+L001400 |         double ShiftOffsetY,  ⟦EOL⟧
 // 해설 L1401: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001401 |         double DesignY,  ⟦EOL⟧
+L001401 |         double ShiftScannerOffsetX,  ⟦EOL⟧
 // 해설 L1402: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001402 |         double RecipeOffsetX,  ⟦EOL⟧
+L001402 |         double ShiftScannerOffsetY,  ⟦EOL⟧
 // 해설 L1403: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001403 |         double RecipeOffsetY,  ⟦EOL⟧
+L001403 |         double FinalScannerOffsetX,  ⟦EOL⟧
 // 해설 L1404: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001404 |         double ReviewOffsetX,  ⟦EOL⟧
+L001404 |         double FinalScannerOffsetY,  ⟦EOL⟧
 // 해설 L1405: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001405 |         double ReviewOffsetY,  ⟦EOL⟧
+L001405 |         double EncoderWaitPosition ⟦EOL⟧
 // 해설 L1406: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001406 |         double AlignOffsetX = 0,  ⟦EOL⟧
-// 해설 L1407: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001407 |         double AlignOffsetY = 0 ⟦EOL⟧
-// 해설 L1408: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001408 |     ) ⟦EOL⟧
-// 해설 L1409: 구문 블록 경계입니다.
-L001409 |     { ⟦EOL⟧
-// 해설 L1410: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT.ReviewOffsetIsDesign
-L001410 |         public bool ReviewOffsetIsDesign { get; init; } ⟦EOL⟧
-// 해설 L1411: 구문 블록 경계입니다.
-L001411 |     } ⟦EOL⟧
-L001412 |  ⟦EOL⟧
-// 해설 L1413: 타입의 구조/상속 선언입니다: internal readonly record struct ST_HEAD_ASSIGNMENT_CANDIDATE(int HeadNo, double Distance);
-L001413 |     internal readonly record struct ST_HEAD_ASSIGNMENT_CANDIDATE(int HeadNo, double Distance); ⟦EOL⟧
-// 해설 L1414: 타입의 구조/상속 선언입니다: internal sealed record ST_PREPARED_SHOT_POINT(
-L001414 |     internal sealed record ST_PREPARED_SHOT_POINT( ⟦EOL⟧
-// 해설 L1415: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001415 |         int Index,  ⟦EOL⟧
+L001406 |     ) ⟦EOL⟧
+// 해설 L1407: 구문 블록 경계입니다.
+L001407 |     { ⟦EOL⟧
+// 해설 L1408: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignOffsetX
+L001408 |         public double AlignOffsetX { get; init; } ⟦EOL⟧
+// 해설 L1409: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignOffsetY
+L001409 |         public double AlignOffsetY { get; init; } ⟦EOL⟧
+// 해설 L1410: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignScannerOffsetX
+L001410 |         public double AlignScannerOffsetX { get; init; } ⟦EOL⟧
+// 해설 L1411: 선언·서명/매개변수·접근 조건입니다 · double Drilling.Common.Recipe.ST_HEAD_SHOT_POINT.AlignScannerOffsetY
+L001411 |         public double AlignScannerOffsetY { get; init; } ⟦EOL⟧
+// 해설 L1412: 구문 블록 경계입니다.
+L001412 |     } ⟦EOL⟧
+L001413 |  ⟦EOL⟧
+// 해설 L1414: 타입의 구조/상속 선언입니다: public sealed record ST_SHOT_COORDINATE_PLAN(int HeadCount, int CellCount, double GlassSizeX, double GlassSizeY, double EncoderScale, IReadOnlyList<ST_HEAD_SHOT_POINT> Shots);
+L001414 |     public sealed record ST_SHOT_COORDINATE_PLAN(int HeadCount, int CellCount, double GlassSizeX, double GlassSizeY, double EncoderScale, IReadOnlyList<ST_HEAD_SHOT_POINT> Shots); ⟦EOL⟧
+// 해설 L1415: 타입의 구조/상속 선언입니다: public sealed record ST_DESIGN_SHOT_POINT(
+L001415 |     public sealed record ST_DESIGN_SHOT_POINT( ⟦EOL⟧
 // 해설 L1416: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001416 |         ST_DESIGN_SHOT_POINT DesignShot,  ⟦EOL⟧
+L001416 |         string ShotKey,  ⟦EOL⟧
 // 해설 L1417: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001417 |         int HeadNo,  ⟦EOL⟧
+L001417 |         int CellNo,  ⟦EOL⟧
 // 해설 L1418: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001418 |         double HeadCenterX,  ⟦EOL⟧
+L001418 |         int CellShotNo,  ⟦EOL⟧
 // 해설 L1419: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001419 |         ST_SCANNER_AXIS_TRANSFORM ScannerTransform,  ⟦EOL⟧
+L001419 |         int GroupColumn,  ⟦EOL⟧
 // 해설 L1420: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001420 |         double HeadDefaultOffsetX,  ⟦EOL⟧
+L001420 |         int GroupRow,  ⟦EOL⟧
 // 해설 L1421: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001421 |         double HeadDefaultOffsetY,  ⟦EOL⟧
+L001421 |         int GroupCountX,  ⟦EOL⟧
 // 해설 L1422: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001422 |         double FirstBeamOffsetX,  ⟦EOL⟧
+L001422 |         int GroupCountY,  ⟦EOL⟧
 // 해설 L1423: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001423 |         double FirstBeamOffsetY,  ⟦EOL⟧
+L001423 |         double DesignX,  ⟦EOL⟧
 // 해설 L1424: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001424 |         double StageShotX,  ⟦EOL⟧
+L001424 |         double DesignY,  ⟦EOL⟧
 // 해설 L1425: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001425 |         double ShotStageY,  ⟦EOL⟧
+L001425 |         double RecipeOffsetX,  ⟦EOL⟧
 // 해설 L1426: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001426 |         double DesignDistanceYFromAlignKey,  ⟦EOL⟧
+L001426 |         double RecipeOffsetY,  ⟦EOL⟧
 // 해설 L1427: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001427 |         double BaseShotStageY,  ⟦EOL⟧
+L001427 |         double ReviewOffsetX,  ⟦EOL⟧
 // 해설 L1428: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001428 |         double BaseDesignDistanceYFromAlignKey,  ⟦EOL⟧
+L001428 |         double ReviewOffsetY,  ⟦EOL⟧
 // 해설 L1429: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001429 |         double EncoderScale ⟦EOL⟧
+L001429 |         double AlignOffsetX = 0,  ⟦EOL⟧
 // 해설 L1430: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L001430 |     ); ⟦EOL⟧
-// 해설 L1431: 구문 블록 경계입니다.
-L001431 | } ⟦EOL⟧
+L001430 |         double AlignOffsetY = 0 ⟦EOL⟧
+// 해설 L1431: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001431 |     ) ⟦EOL⟧
+// 해설 L1432: 구문 블록 경계입니다.
+L001432 |     { ⟦EOL⟧
+// 해설 L1433: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.Common.Recipe.ST_DESIGN_SHOT_POINT.ReviewOffsetIsDesign
+L001433 |         public bool ReviewOffsetIsDesign { get; init; } ⟦EOL⟧
+// 해설 L1434: 구문 블록 경계입니다.
+L001434 |     } ⟦EOL⟧
+L001435 |  ⟦EOL⟧
+// 해설 L1436: 타입의 구조/상속 선언입니다: internal readonly record struct ST_HEAD_ASSIGNMENT_CANDIDATE(int HeadNo, double Distance);
+L001436 |     internal readonly record struct ST_HEAD_ASSIGNMENT_CANDIDATE(int HeadNo, double Distance); ⟦EOL⟧
+// 해설 L1437: 타입의 구조/상속 선언입니다: internal sealed record ST_PREPARED_SHOT_POINT(
+L001437 |     internal sealed record ST_PREPARED_SHOT_POINT( ⟦EOL⟧
+// 해설 L1438: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001438 |         int Index,  ⟦EOL⟧
+// 해설 L1439: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001439 |         ST_DESIGN_SHOT_POINT DesignShot,  ⟦EOL⟧
+// 해설 L1440: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001440 |         int HeadNo,  ⟦EOL⟧
+// 해설 L1441: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001441 |         double HeadCenterX,  ⟦EOL⟧
+// 해설 L1442: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001442 |         ST_SCANNER_AXIS_TRANSFORM ScannerTransform,  ⟦EOL⟧
+// 해설 L1443: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001443 |         double HeadDefaultOffsetX,  ⟦EOL⟧
+// 해설 L1444: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001444 |         double HeadDefaultOffsetY,  ⟦EOL⟧
+// 해설 L1445: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001445 |         double FirstBeamOffsetX,  ⟦EOL⟧
+// 해설 L1446: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001446 |         double FirstBeamOffsetY,  ⟦EOL⟧
+// 해설 L1447: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001447 |         double StageShotX,  ⟦EOL⟧
+// 해설 L1448: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001448 |         double ShotStageY,  ⟦EOL⟧
+// 해설 L1449: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001449 |         double DesignDistanceYFromAlignKey,  ⟦EOL⟧
+// 해설 L1450: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001450 |         double BaseShotStageY,  ⟦EOL⟧
+// 해설 L1451: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001451 |         double BaseDesignDistanceYFromAlignKey,  ⟦EOL⟧
+// 해설 L1452: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001452 |         double EncoderScale ⟦EOL⟧
+// 해설 L1453: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L001453 |     ); ⟦EOL⟧
+// 해설 L1454: 구문 블록 경계입니다.
+L001454 | } ⟦EOL⟧
