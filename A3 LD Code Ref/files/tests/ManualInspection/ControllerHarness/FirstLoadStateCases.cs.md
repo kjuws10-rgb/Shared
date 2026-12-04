@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 20a441347217b84192a09e3d8d6a3f4ca3b8306a754884fdc1756b9c7d1a1530 |
 | 파일 분류 | code |
 | 원본 크기/행 | 13,982 bytes / 123 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -36,7 +36,7 @@
 
 ### MethodDeclaration `RunFirstLoadStateChecks` · L10–122
 
-[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:10–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L10-L122)
+[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:10–122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L10-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -248,7 +248,7 @@
 | 117 | Copy | candidate | OverloadResolutionFailure |
 | 117 | Throws | candidate | OverloadResolutionFailure |
 | 117 | Do | candidate | OverloadResolutionFailure |
-| 118 | new | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 118 | new | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 118 | Do | candidate | OverloadResolutionFailure |
 | 118 | Copy | candidate | OverloadResolutionFailure |
 | 118 | c.Snapshot.Points.Single | unresolved | None |
@@ -728,7 +728,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Empty` · L12–14
 
-[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:12–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L12-L14)
+[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:12–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L12-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -777,7 +777,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Copy` · L15–15
 
-[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L15-L15)
+[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -814,7 +814,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Checkpoint` · L16–16
 
-[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L16-L16)
+[tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FirstLoadStateCases.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

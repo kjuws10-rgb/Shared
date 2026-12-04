@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Review/CAutoFineReviewCoordinator.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Review/CAutoFineReviewCoordinator.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs">Git 원본</a></p><h1>Drilling.Common/Review/CAutoFineReviewCoordinator.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.Common/Review/CAutoFineReviewCoordinator.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.Common/Review/CAutoFineReviewCoordinator.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs">Git 원본</a></p><h1>Drilling.Common/Review/CAutoFineReviewCoordinator.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
 <tr><td>원본 SHA256</td><td>de93f27b8070bd8bebd6d4c67ee3147299448bc7eb940da7b83ab9bd2b2dbd7e</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>29,501 bytes / 462 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>리뷰 계획·측정·결과 해석 계층입니다. 물리 이동 좌표와 Vision 식별 패킷, 측정 저장의 역할을 별도로 확인합니다.</p>
@@ -77,7 +77,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L18">FieldDeclaration <code>_prepared</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L18-L18">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L18-L18">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Review.ST_AUTO_FINE_PLAN? Drilling.Common.Review.CAutoFineReviewCoordinator._prepared</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -87,7 +87,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">FieldDeclaration <code>_result</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L19-L19">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L19-L19">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT? Drilling.Common.Review.CAutoFineReviewCoordinator._result</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -97,7 +97,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">FieldDeclaration <code>_saved</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L20-L20">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L20-L20">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.CAutoFineReviewCoordinator._saved</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -107,7 +107,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">FieldDeclaration <code>_saveGate</code> · L21–21</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L21-L21">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:21–21</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L21-L21">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:21–21</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.SemaphoreSlim Drilling.Common.Review.CAutoFineReviewCoordinator._saveGate</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -126,7 +126,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">PropertyDeclaration <code>Outcome</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L22-L22">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L22-L22">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Review.CAutoFineReviewCoordinator.Outcome</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -136,7 +136,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">GetAccessorDeclaration <code>get_Outcome</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L22-L22">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L22-L22">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Review.CAutoFineReviewCoordinator.Outcome.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -146,7 +146,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L22">SetAccessorDeclaration <code>set_Outcome</code> · L22–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L22-L22">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:22–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L22-L22">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:22–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.CAutoFineReviewCoordinator.Outcome.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -160,7 +160,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L25">PropertyDeclaration <code>FollowUpInspectionCompleted</code> · L25–27</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L25-L27">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:25–27</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L25-L27">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:25–27</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.CAutoFineReviewCoordinator.FollowUpInspectionCompleted</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -178,7 +178,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L29">MethodDeclaration <code>Prepare</code> · L29–41</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L29-L41">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:29–41</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L29-L41">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:29–41</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Review.CAutoFineReviewCoordinator.Prepare(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, async</td></tr>
@@ -221,7 +221,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L43">MethodDeclaration <code>Measure</code> · L43–77</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L43-L77">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:43–77</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L43-L77">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:43–77</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Review.CAutoFineReviewCoordinator.Measure(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, async</td></tr>
@@ -234,7 +234,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3257-L3257">Drilling.UI/CRootView.cs:3257–3257</a></td><td>_autoFineReview.Measure</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CRootView.cs#L3257-L3257">Drilling.UI/CRootView.cs:3257–3257</a></td><td>_autoFineReview.Measure</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -320,7 +320,7 @@
  N3 --&gt;|포함| N4</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L79">MethodDeclaration <code>Save</code> · L79–93</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L79-L93">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:79–93</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L79-L93">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:79–93</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Review.CAutoFineReviewCoordinator.Save(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, async</td></tr>
@@ -333,9 +333,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/CRootView.cs#L3269-L3269">Drilling.UI/CRootView.cs:3269–3269</a></td><td>_autoFineReview.Save</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L77-L77">tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:77–77</a></td><td>coordinator.Save</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L80-L80">tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:80–80</a></td><td>coordinator.Save</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/CRootView.cs#L3269-L3269">Drilling.UI/CRootView.cs:3269–3269</a></td><td>_autoFineReview.Save</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L77-L77">tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:77–77</a></td><td>coordinator.Save</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L80-L80">tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:80–80</a></td><td>coordinator.Save</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -370,7 +370,7 @@
  N0 --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L95">MethodDeclaration <code>SaveCore</code> · L95–171</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L95-L171">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:95–171</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L95-L171">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:95–171</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.Common.Review.CAutoFineReviewCoordinator.SaveCore(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, async</td></tr>
@@ -383,7 +383,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L87-L87">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:87–87</a></td><td>SaveCore</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L87-L87">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:87–87</a></td><td>SaveCore</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -555,7 +555,7 @@
  N6 --&gt;|포함| N7</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L173">MethodDeclaration <code>ValidateMeasurements</code> · L173–201</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L173-L201">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:173–201</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L173-L201">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:173–201</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] Drilling.Common.Review.CAutoFineReviewCoordinator.ValidateMeasurements(Drilling.Common.Review.ST_AUTO_FINE_PLAN, Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -569,8 +569,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L55-L55">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:55–55</a></td><td>ValidateMeasurements</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L102-L102">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:102–102</a></td><td>ValidateMeasurements</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L55-L55">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:55–55</a></td><td>ValidateMeasurements</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L102-L102">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:102–102</a></td><td>ValidateMeasurements</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -646,7 +646,7 @@
  N4 --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L200">LocalFunctionStatement <code>Identity</code> · L200–200</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L200-L200">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:200–200</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L200-L200">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:200–200</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>(string Key, int Head, int Cell, int Shot, int Beam) Identity(Drilling.Common.Review.ST_REVIEW_PLAN_POINT)</td></tr>
 <tr><td>접근/수식자</td><td>Private / static</td></tr>
@@ -659,8 +659,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L186-L186">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:186–186</a></td><td>Identity</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L193-L193">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:193–193</a></td><td>Identity</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L186-L186">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:186–186</a></td><td>Identity</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L193-L193">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:193–193</a></td><td>Identity</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -674,7 +674,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L203">MethodDeclaration <code>Normalize</code> · L203–203</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L203-L203">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:203–203</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L203-L203">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:203–203</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.Common.Review.CAutoFineReviewCoordinator.Normalize(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -687,7 +687,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L132-L132">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:132–132</a></td><td>Normalize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L132-L132">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:132–132</a></td><td>Normalize</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -705,7 +705,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L205">MethodDeclaration <code>BuildPlan</code> · L205–318</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L205-L318">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:205–318</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L205-L318">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:205–318</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Review.ST_AUTO_FINE_PLAN Drilling.Common.Review.CAutoFineReviewCoordinator.BuildPlan(Drilling.Common.Review.ST_AUTO_REVIEW_INPUT, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Managers.ST_SYSTEM_PARAMETER&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -719,7 +719,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2706-L2706">Drilling.Common/Review/CReviewManager.cs:2706–2706</a></td><td>CAutoFineReviewCoordinator.BuildPlan</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2706-L2706">Drilling.Common/Review/CReviewManager.cs:2706–2706</a></td><td>CAutoFineReviewCoordinator.BuildPlan</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -786,7 +786,7 @@
 <tr><td>273</td><td>line.OrderByDescending</td><td>resolved</td><td>System.Linq.IOrderedEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.OrderByDescending&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, double&gt;(System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, double&gt;)</td></tr>
 <tr><td>275</td><td>calculate</td><td>resolved · 동적 구현 선택 가능</td><td>Drilling.Common.Review.ST_REVIEW_BEAM_POSITION System.Func&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int, Drilling.Common.Review.ST_REVIEW_BEAM_POSITION&gt;.Invoke(Drilling.Common.Review.ST_REVIEW_PLAN_POINT, int)</td></tr>
 <tr><td>282</td><td>lines.Add</td><td>resolved</td><td>void System.Collections.Generic.List&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;.Add(Drilling.Common.Review.ST_FINE_REVIEW_LINE)</td></tr>
-<tr><td>282</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_LINE.ST_FINE_REVIEW_LINE(string, int, int, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE) · Drilling.Common/Review/CReviewManager.cs:4472</td></tr>
+<tr><td>282</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_LINE.ST_FINE_REVIEW_LINE(string, int, int, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE) · Drilling.Common/Review/CReviewManager.cs:4474</td></tr>
 <tr><td>282</td><td>line.Key.ToString</td><td>resolved</td><td>string double.ToString(string?, System.IFormatProvider?)</td></tr>
 <tr><td>282</td><td>Array.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Array.AsReadOnly&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(Drilling.Common.Review.ST_REVIEW_PLAN_POINT[])</td></tr>
 <tr><td>287</td><td>new InvalidOperationException</td><td>resolved</td><td>System.InvalidOperationException.InvalidOperationException(string?)</td></tr>
@@ -803,12 +803,12 @@
 <tr><td>296</td><td>lines.Select(line =&gt; line.ModelNo).Distinct().ToArray</td><td>resolved</td><td>int[] System.Collections.Generic.IEnumerable&lt;int&gt;.ToArray&lt;int&gt;()</td></tr>
 <tr><td>296</td><td>lines.Select(line =&gt; line.ModelNo).Distinct</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;int&gt; System.Collections.Generic.IEnumerable&lt;int&gt;.Distinct&lt;int&gt;()</td></tr>
 <tr><td>296</td><td>lines.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;int&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;.Select&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE, int&gt;(System.Func&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE, int&gt;)</td></tr>
-<tr><td>297</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_LINE.ST_FINE_REVIEW_LINE(string, int, int, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE) · Drilling.Common/Review/CReviewManager.cs:4472</td></tr>
+<tr><td>297</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_LINE.ST_FINE_REVIEW_LINE(string, int, int, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE) · Drilling.Common/Review/CReviewManager.cs:4474</td></tr>
 <tr><td>297</td><td>Array.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Array.AsReadOnly&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(Drilling.Common.Review.ST_REVIEW_PLAN_POINT[])</td></tr>
 <tr><td>301</td><td>Array.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Array.AsReadOnly&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(Drilling.Common.Review.ST_REVIEW_PLAN_POINT[])</td></tr>
 <tr><td>301</td><td>lines.SelectMany(line =&gt; line.Points).ToArray</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.ToArray&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;()</td></tr>
 <tr><td>301</td><td>lines.SelectMany</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;.SelectMany&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE, Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(System.Func&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE, System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;&gt;)</td></tr>
-<tr><td>304</td><td>new ST_FINE_REVIEW_REQUEST</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ST_FINE_REVIEW_REQUEST(Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;, Drilling.Common.Review.EN_FINE_INSPECTION_METHOD, int, bool) · Drilling.Common/Review/CReviewManager.cs:4473</td></tr>
+<tr><td>304</td><td>new ST_FINE_REVIEW_REQUEST</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ST_FINE_REVIEW_REQUEST(Drilling.Common.Review.ST_REVIEW_PLAN, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;, Drilling.Common.Review.EN_FINE_INSPECTION_METHOD, int, bool) · Drilling.Common/Review/CReviewManager.cs:4475</td></tr>
 <tr><td>304</td><td>lines.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt; System.Collections.Generic.List&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;.AsReadOnly()</td></tr>
 <tr><td>309</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ST_FINE_REVIEW_CONTEXT(string, string, string, int, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;) · Drilling.Common/Review/CAutoFineReviewCoordinator.cs:362</td></tr>
 <tr><td>316</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_AUTO_FINE_PLAN.ST_AUTO_FINE_PLAN(Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;) · Drilling.Common/Review/CAutoFineReviewCoordinator.cs:357</td></tr>
@@ -1020,7 +1020,7 @@
  N8 --&gt;|포함| N9</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L317">LocalFunctionStatement <code>Tolerance</code> · L317–317</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L317-L317">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:317–317</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L317-L317">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:317–317</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Tolerance(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1033,8 +1033,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L256-L256">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:256–256</a></td><td>Tolerance</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L257-L257">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:257–257</a></td><td>Tolerance</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L256-L256">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:256–256</a></td><td>Tolerance</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L257-L257">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:257–257</a></td><td>Tolerance</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1054,7 +1054,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L320">MethodDeclaration <code>FindTopmostCells</code> · L320–342</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L320-L342">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:320–342</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L320-L342">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:320–342</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.HashSet&lt;int&gt; Drilling.Common.Review.CAutoFineReviewCoordinator.FindTopmostCells(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1067,7 +1067,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L263-L263">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:263–263</a></td><td>FindTopmostCells</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L263-L263">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:263–263</a></td><td>FindTopmostCells</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1151,7 +1151,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L322">LocalFunctionStatement <code>Read</code> · L322–322</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L322-L322">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:322–322</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L322-L322">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:322–322</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Read(string, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1165,14 +1165,14 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L324-L324">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:324–324</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L324-L324">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:324–324</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L328-L328">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:328–328</a></td><td>Read</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1187,7 +1187,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L348">FieldDeclaration <code>BeamNo</code> · L348–348</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L348-L348">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:348–348</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L348-L348">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:348–348</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.Common.Review.ST_AUTO_REVIEW_OPTIONS.BeamNo</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, const</td></tr>
@@ -1201,7 +1201,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L353">PropertyDeclaration <code>ZeroLineFollowUp</code> · L353–353</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L353-L353">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:353–353</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L353-L353">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:353–353</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineFollowUp</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1211,7 +1211,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L353">GetAccessorDeclaration <code>get_ZeroLineFollowUp</code> · L353–353</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L353-L353">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:353–353</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L353-L353">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:353–353</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineFollowUp.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1221,7 +1221,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L353">InitAccessorDeclaration <code>set_ZeroLineFollowUp</code> · L353–353</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L353-L353">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:353–353</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L353-L353">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:353–353</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineFollowUp.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1235,7 +1235,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L354">PropertyDeclaration <code>ZeroLineRunId</code> · L354–354</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L354-L354">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:354–354</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L354-L354">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:354–354</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid? Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineRunId</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1245,7 +1245,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L354">GetAccessorDeclaration <code>get_ZeroLineRunId</code> · L354–354</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L354-L354">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:354–354</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L354-L354">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:354–354</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid? Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineRunId.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1255,7 +1255,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L354">InitAccessorDeclaration <code>set_ZeroLineRunId</code> · L354–354</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L354-L354">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:354–354</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L354-L354">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:354–354</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineRunId.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1269,7 +1269,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L355">PropertyDeclaration <code>ZeroLineSavedAt</code> · L355–355</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L355-L355">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:355–355</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L355-L355">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:355–355</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineSavedAt</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1279,7 +1279,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L355">GetAccessorDeclaration <code>get_ZeroLineSavedAt</code> · L355–355</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L355-L355">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:355–355</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L355-L355">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:355–355</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineSavedAt.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1289,7 +1289,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L355">InitAccessorDeclaration <code>set_ZeroLineSavedAt</code> · L355–355</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L355-L355">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:355–355</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L355-L355">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:355–355</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_AUTO_REVIEW_INPUT.ZeroLineSavedAt.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1303,7 +1303,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L359">PropertyDeclaration <code>ZeroLineFollowUp</code> · L359–359</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L359-L359">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:359–359</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L359-L359">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:359–359</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.ST_AUTO_FINE_PLAN.ZeroLineFollowUp</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1313,7 +1313,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L359">GetAccessorDeclaration <code>get_ZeroLineFollowUp</code> · L359–359</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L359-L359">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:359–359</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L359-L359">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:359–359</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.ST_AUTO_FINE_PLAN.ZeroLineFollowUp.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1323,7 +1323,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L359">InitAccessorDeclaration <code>set_ZeroLineFollowUp</code> · L359–359</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L359-L359">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:359–359</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L359-L359">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:359–359</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_AUTO_FINE_PLAN.ZeroLineFollowUp.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1337,7 +1337,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L364">PropertyDeclaration <code>ZeroLineFollowUp</code> · L364–364</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L364-L364">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:364–364</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L364-L364">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:364–364</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineFollowUp</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1347,7 +1347,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L364">GetAccessorDeclaration <code>get_ZeroLineFollowUp</code> · L364–364</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L364-L364">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:364–364</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L364-L364">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:364–364</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineFollowUp.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1357,7 +1357,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L364">InitAccessorDeclaration <code>set_ZeroLineFollowUp</code> · L364–364</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L364-L364">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:364–364</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L364-L364">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:364–364</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineFollowUp.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1371,7 +1371,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L365">PropertyDeclaration <code>ZeroLineRunId</code> · L365–365</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L365-L365">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:365–365</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L365-L365">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:365–365</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid? Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineRunId</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1381,7 +1381,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L365">GetAccessorDeclaration <code>get_ZeroLineRunId</code> · L365–365</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L365-L365">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:365–365</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L365-L365">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:365–365</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid? Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineRunId.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1391,7 +1391,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L365">InitAccessorDeclaration <code>set_ZeroLineRunId</code> · L365–365</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L365-L365">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:365–365</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L365-L365">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:365–365</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineRunId.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1405,7 +1405,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L366">PropertyDeclaration <code>ZeroLineSavedAt</code> · L366–366</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L366-L366">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:366–366</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L366-L366">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:366–366</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineSavedAt</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1415,7 +1415,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L366">GetAccessorDeclaration <code>get_ZeroLineSavedAt</code> · L366–366</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L366-L366">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:366–366</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L366-L366">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:366–366</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTimeOffset? Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineSavedAt.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -1425,7 +1425,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L366">InitAccessorDeclaration <code>set_ZeroLineSavedAt</code> · L366–366</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L366-L366">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:366–366</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L366-L366">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:366–366</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT.ZeroLineSavedAt.init</td></tr>
 <tr><td>접근/수식자</td><td>Public / init</td></tr>
@@ -1439,7 +1439,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L380">FieldDeclaration <code>_gate</code> · L380–380</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L380-L380">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:380–380</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L380-L380">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:380–380</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>object Drilling.Common.Review.CFineReviewMonitorStore._gate</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -1458,7 +1458,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L381">FieldDeclaration <code>_latest</code> · L381–381</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L381-L381">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:381–381</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L381-L381">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:381–381</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Review.ST_FINE_REVIEW_MONITOR? Drilling.Common.Review.CFineReviewMonitorStore._latest</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1468,7 +1468,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L382">FieldDeclaration <code>_revision</code> · L382–382</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L382-L382">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:382–382</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L382-L382">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:382–382</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>long Drilling.Common.Review.CFineReviewMonitorStore._revision</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1478,7 +1478,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L383">MethodDeclaration <code>GetSnapshot</code> · L383–387</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L383-L387">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:383–387</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L383-L387">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:383–387</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Review.ST_FINE_REVIEW_MONITOR? Drilling.Common.Review.CFineReviewMonitorStore.GetSnapshot()</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1487,8 +1487,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMain.cs#L151-L151">Drilling.UI/Menu/Menus/CMenuMain.cs:151–151</a></td><td>.FineMonitor.GetSnapshot</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMain.cs#L2515-L2515">Drilling.UI/Menu/Menus/CMenuMain.cs:2515–2515</a></td><td>_store.GetSnapshot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMain.cs#L151-L151">Drilling.UI/Menu/Menus/CMenuMain.cs:151–151</a></td><td>.FineMonitor.GetSnapshot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMain.cs#L2515-L2515">Drilling.UI/Menu/Menus/CMenuMain.cs:2515–2515</a></td><td>_store.GetSnapshot</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -1502,7 +1502,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L389">MethodDeclaration <code>Begin</code> · L389–407</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L389-L407">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:389–407</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L389-L407">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:389–407</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid Drilling.Common.Review.CFineReviewMonitorStore.Begin(Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, int)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal</td></tr>
@@ -1516,7 +1516,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2773-L2773">Drilling.Common/Review/CReviewManager.cs:2773–2773</a></td><td>FineMonitor.Begin</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2773-L2773">Drilling.Common/Review/CReviewManager.cs:2773–2773</a></td><td>FineMonitor.Begin</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1544,7 +1544,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L409">MethodDeclaration <code>Stage</code> · L409–409</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L409-L409">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:409–409</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L409-L409">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:409–409</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid Drilling.Common.Review.CFineReviewMonitorStore.Stage(Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, int)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal</td></tr>
@@ -1558,7 +1558,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2708-L2708">Drilling.Common/Review/CReviewManager.cs:2708–2708</a></td><td>FineMonitor.Stage</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2708-L2708">Drilling.Common/Review/CReviewManager.cs:2708–2708</a></td><td>FineMonitor.Stage</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1570,7 +1570,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L410">MethodDeclaration <code>Replace</code> · L410–438</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L410-L438">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:410–438</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L410-L438">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:410–438</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Guid Drilling.Common.Review.CFineReviewMonitorStore.Replace(Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, int, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1586,8 +1586,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L406-L406">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:406–406</a></td><td>Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L409-L409">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:409–409</a></td><td>Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L406-L406">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:406–406</a></td><td>Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L409-L409">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:409–409</a></td><td>Replace</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1601,7 +1601,7 @@
 <tr><td>428</td><td>Array.AsReadOnly</td><td>resolved</td><td>System.Collections.ObjectModel.ReadOnlyCollection&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt; System.Array.AsReadOnly&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;(Drilling.Common.Review.ST_REVIEW_PLAN_POINT[])</td></tr>
 <tr><td>428</td><td>line.Points.ToArray</td><td>resolved</td><td>Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;.ToArray&lt;Drilling.Common.Review.ST_REVIEW_PLAN_POINT&gt;()</td></tr>
 <tr><td>430</td><td>Guid.NewGuid</td><td>resolved</td><td>System.Guid System.Guid.NewGuid()</td></tr>
-<tr><td>431</td><td>new ST_FINE_REVIEW_SNAPSHOT</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ST_FINE_REVIEW_SNAPSHOT(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string, bool) · Drilling.Common/Review/CReviewManager.cs:4483</td></tr>
+<tr><td>431</td><td>new ST_FINE_REVIEW_SNAPSHOT</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ST_FINE_REVIEW_SNAPSHOT(string, System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Review.ST_FINE_REVIEW_LINE&gt;, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string, bool) · Drilling.Common/Review/CReviewManager.cs:4485</td></tr>
 <tr><td>436</td><td>new</td><td>resolved</td><td>Drilling.Common.Review.ST_FINE_REVIEW_MONITOR.ST_FINE_REVIEW_MONITOR(System.Guid, long, Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT, int, System.DateTimeOffset, string) · Drilling.Common/Review/CAutoFineReviewCoordinator.cs:368</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
@@ -1647,7 +1647,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L440">MethodDeclaration <code>Publish</code> · L440–449</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L440-L449">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:440–449</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L440-L449">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:440–449</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.CFineReviewMonitorStore.Publish(Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT)</td></tr>
 <tr><td>접근/수식자</td><td>Internal / internal</td></tr>
@@ -1660,9 +1660,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L64-L64">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:64–64</a></td><td>review.FineMonitor.Publish</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2762-L2762">Drilling.Common/Review/CReviewManager.cs:2762–2762</a></td><td>FineMonitor.Publish</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3130-L3130">Drilling.Common/Review/CReviewManager.cs:3130–3130</a></td><td>FineMonitor.Publish</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L64-L64">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:64–64</a></td><td>review.FineMonitor.Publish</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2762-L2762">Drilling.Common/Review/CReviewManager.cs:2762–2762</a></td><td>FineMonitor.Publish</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3130-L3130">Drilling.Common/Review/CReviewManager.cs:3130–3130</a></td><td>FineMonitor.Publish</td><td>False</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
@@ -1681,7 +1681,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L451">MethodDeclaration <code>MarkOffsetSaved</code> · L451–460</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L451-L460">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:451–460</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L451-L460">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:451–460</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.Common.Review.CFineReviewMonitorStore.MarkOffsetSaved(System.Guid, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -1695,7 +1695,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L168-L168">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:168–168</a></td><td>review.FineMonitor.MarkOffsetSaved</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L168-L168">Drilling.Common/Review/CAutoFineReviewCoordinator.cs:168–168</a></td><td>review.FineMonitor.MarkOffsetSaved</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>

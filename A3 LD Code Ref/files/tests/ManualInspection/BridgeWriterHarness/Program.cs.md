@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | a90e6db6db9ca0b89841043af8aec7d74ba1108e69ece79060b5d43a6a5ef522 |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,747 bytes / 217 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -52,7 +52,7 @@
 
 ### FieldDeclaration `Results` · L10–10
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L10-L10)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -73,7 +73,7 @@
 
 ### FieldDeclaration `Failed` · L11–11
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L11-L11)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@
 
 ### FieldDeclaration `OptionalSourcePlan` · L12–12
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L12-L12)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -103,7 +103,7 @@
 
 ### FieldDeclaration `WorkRoot` · L13–13
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L13-L13)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -137,7 +137,7 @@
 
 ### FieldDeclaration `FixedTime` · L14–14
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L14-L14)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -167,7 +167,7 @@
 
 ### MethodDeclaration `Main` · L16–200
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:16–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L16-L200)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:16–200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L16-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -190,7 +190,7 @@
 | --- | --- | --- | --- |
 | 20 | File.WriteAllText | unresolved | None |
 | 21 | new CReviewOffsetFile(args[1]).LoadLatest | candidate | OverloadResolutionFailure |
-| 21 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 21 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 22 | File.WriteAllText | unresolved | None |
 | 25 | Check | candidate | OverloadResolutionFailure |
 | 30 | Parameters | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -385,7 +385,7 @@
 | 156 | Source | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 156 | f.Store.SaveNewIfUnchanged | candidate | OverloadResolutionFailure |
 | 156 | Rows | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 157 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 157 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 157 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 157 | FixedTime.AddDays | resolved | System.DateTimeOffset System.DateTimeOffset.AddDays(double) |
 | 158 | ThrowsAsync | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -1098,7 +1098,7 @@ flowchart TD
 
 ### MethodDeclaration `Parameters` · L202–203
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L202-L203)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L202-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1143,7 +1143,7 @@ flowchart TD
 
 ### MethodDeclaration `Flip` · L204–204
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L204-L204)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:204–204](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L204-L204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1191,7 +1191,7 @@ flowchart TD
 
 ### MethodDeclaration `IsOn` · L205–205
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L205-L205)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:205–205](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L205-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1229,7 +1229,7 @@ flowchart TD
 
 ### MethodDeclaration `Shot` · L206–206
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L206-L206)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:206–206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L206-L206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1267,7 +1267,7 @@ flowchart TD
 
 ### MethodDeclaration `Rows` · L207–207
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L207-L207)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:207–207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L207-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1302,7 +1302,7 @@ flowchart TD
 
 ### MethodDeclaration `Fixture` · L208–208
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L208-L208)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1321,7 +1321,7 @@ flowchart TD
 | 208 | Guid.NewGuid().ToString | resolved | string System.Guid.ToString(string?) |
 | 208 | Guid.NewGuid | resolved | System.Guid System.Guid.NewGuid() |
 | 208 | Directory.CreateDirectory | resolved | System.IO.DirectoryInfo System.IO.Directory.CreateDirectory(string) |
-| 208 | new | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 208 | new | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 208 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -1342,7 +1342,7 @@ flowchart TD
 
 ### MethodDeclaration `Source` · L209–209
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L209-L209)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L209-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1385,7 +1385,7 @@ flowchart TD
 
 ### MethodDeclaration `ActiveCount` · L210–210
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L210-L210)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L210-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1422,7 +1422,7 @@ flowchart TD
 
 ### MethodDeclaration `Near` · L211–211
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L211-L211)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L211-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1472,7 +1472,7 @@ flowchart TD
 
 ### MethodDeclaration `True` · L212–212
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L212-L212)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:212–212](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L212-L212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1516,7 +1516,7 @@ flowchart TD
 
 ### MethodDeclaration `Throws` · L213–213
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L213-L213)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:213–213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L213-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1571,7 +1571,7 @@ flowchart TD
 
 ### MethodDeclaration `ThrowsAsync` · L214–214
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L214-L214)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:214–214](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L214-L214)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1627,7 +1627,7 @@ flowchart TD
 
 ### MethodDeclaration `Check` · L215–215
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L215-L215)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:215–215](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L215-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1664,7 +1664,7 @@ flowchart TD
 
 ### MethodDeclaration `CheckAsync` · L216–216
 
-[tests/ManualInspection/BridgeWriterHarness/Program.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/Program.cs#L216-L216)
+[tests/ManualInspection/BridgeWriterHarness/Program.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/Program.cs#L216-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

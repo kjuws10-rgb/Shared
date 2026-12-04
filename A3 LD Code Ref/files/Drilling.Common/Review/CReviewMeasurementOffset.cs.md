@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 24233f0c7c233a1bbc70ff0306056e5582d509abe10756786fbd7c03bd29de61 |
 | 파일 분류 | code |
 | 원본 크기/행 | 1,066 bytes / 20 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewMeasurementOffset.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewMeasurementOffset.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@
 
 ### MethodDeclaration `StageToDesign` · L12–19
 
-[Drilling.Common/Review/CReviewMeasurementOffset.cs:12–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewMeasurementOffset.cs#L12-L19)
+[Drilling.Common/Review/CReviewMeasurementOffset.cs:12–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewMeasurementOffset.cs#L12-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -54,12 +54,12 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L137-L137) | CReviewMeasurementOffset.StageToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L331-L331) | CReviewMeasurementOffset.StageToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3300–3300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3300-L3300) | CReviewMeasurementOffset.StageToDesign | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7887–7887](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7887-L7887) | CReviewMeasurementOffset.StageToDesign | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L28-L28) | CReviewMeasurementOffset.StageToDesign | False |
-| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L52-L52) | CReviewMeasurementOffset.StageToDesign | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:137–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L137-L137) | CReviewMeasurementOffset.StageToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:331–331](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L331-L331) | CReviewMeasurementOffset.StageToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3300–3300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3300-L3300) | CReviewMeasurementOffset.StageToDesign | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:7887–7887](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L7887-L7887) | CReviewMeasurementOffset.StageToDesign | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L28-L28) | CReviewMeasurementOffset.StageToDesign | False |
+| [tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs:52–52](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/FinalOffsetParityCases.cs#L52-L52) | CReviewMeasurementOffset.StageToDesign | False |
 
 호출하는 대상과 해석 범위:
 

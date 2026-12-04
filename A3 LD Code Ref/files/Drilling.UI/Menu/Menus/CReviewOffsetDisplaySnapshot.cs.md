@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 7ddb55f332e36f7ce3b3b597f9ba3bba5415cd19e538b2dc958e9a6fe1f27b83 |
 | 파일 분류 | code |
 | 원본 크기/행 | 2,393 bytes / 52 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -41,7 +41,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_file` · L16–16
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L16-L16)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -56,7 +56,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L17–22
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:17–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L17-L22)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:17–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L17-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -77,7 +77,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L42-L42) | new | False |
+| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L42-L42) | new | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -91,7 +91,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `RecipeId` · L23–23
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -106,7 +106,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_RecipeId` · L23–23
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L23-L23)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L23-L23)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -121,7 +121,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `RevisionIdentity` · L24–24
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -136,7 +136,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_RevisionIdentity` · L24–24
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L24-L24)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -151,7 +151,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `GetRevisionIdentity` · L26–36
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:26–36](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L26-L36)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:26–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L26-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -171,8 +171,9 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1112–1112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1112-L1112) | CReviewOffsetDisplaySnapshot.GetRevisionIdentity | False |
-| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L40-L40) | GetRevisionIdentity | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:1132–1132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1132-L1132) | CReviewOffsetDisplaySnapshot.GetRevisionIdentity | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:747–747](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L747-L747) | CReviewOffsetDisplaySnapshot.GetRevisionIdentity | False |
+| [Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L40-L40) | GetRevisionIdentity | False |
 
 호출하는 대상과 해석 범위:
 
@@ -229,7 +230,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L38–43
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:38–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L38-L43)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:38–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L38-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -249,10 +250,12 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3193-L3193) | CReviewOffsetDisplaySnapshot.Create | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L23-L23) | CReviewOffsetDisplaySnapshot.Create | False |
-| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L60-L60) | CReviewOffsetDisplaySnapshot.Create | False |
-| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L67-L67) | CReviewOffsetDisplaySnapshot.Create | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3252–3252](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3252-L3252) | CReviewOffsetDisplaySnapshot.Create | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:615–615](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L615-L615) | CReviewOffsetDisplaySnapshot.Create | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:753–753](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L753-L753) | CReviewOffsetDisplaySnapshot.Create | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L23-L23) | CReviewOffsetDisplaySnapshot.Create | False |
+| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L60-L60) | CReviewOffsetDisplaySnapshot.Create | False |
+| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L67-L67) | CReviewOffsetDisplaySnapshot.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -287,7 +290,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyToCopy` · L45–51
 
-[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:45–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L45-L51)
+[Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs:45–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs#L45-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -306,11 +309,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3193–3193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3193-L3193) | CReviewOffsetDisplaySnapshot.Create(recipe.Id, reviewOffsetFile).ApplyToCopy | False |
-| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2821–2821](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2821-L2821) | saved.ApplyToCopy | False |
-| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L23-L23) | CReviewOffsetDisplaySnapshot.Create("QA",file).ApplyToCopy | False |
-| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L63-L63) | snapshot.ApplyToCopy | False |
-| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L66-L66) | snapshot.ApplyToCopy | False |
+| [Drilling.UI/Menu/Menus/CMenuMonitor.cs:3252–3253](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3252-L3253) | CReviewOffsetDisplaySnapshot.Create(recipe.Id, reviewOffsetFile) .ApplyToCopy | False |
+| [Drilling.UI/Menu/Menus/CMenuRecipe.cs:2827–2827](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L2827-L2827) | saved.ApplyToCopy | False |
+| [tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/BulkFinalConsistencyCases.cs#L23-L23) | CReviewOffsetDisplaySnapshot.Create("QA",file).ApplyToCopy | False |
+| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L63-L63) | snapshot.ApplyToCopy | False |
+| [tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L66-L66) | snapshot.ApplyToCopy | False |
 
 호출하는 대상과 해석 범위:
 

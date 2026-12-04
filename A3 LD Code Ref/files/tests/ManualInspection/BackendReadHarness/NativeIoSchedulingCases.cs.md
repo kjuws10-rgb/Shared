@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 08cffa6446a72f847b6d05b0011f1e50c5ca9987074c477186570ac948f328c8 |
 | 파일 분류 | code |
 | 원본 크기/행 | 7,525 bytes / 94 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -53,7 +53,7 @@
 
 ### MethodDeclaration `RunNativeIoSchedulingChecks` · L11–74
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:11–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L11-L74)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:11–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L11-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -352,7 +352,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Setup` · L13–17
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:13–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L13-L17)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:13–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L13-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -410,7 +410,7 @@ flowchart TD
 
 ### PropertyDeclaration `Entered` · L77–77
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L77-L77)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -437,7 +437,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Entered` · L77–77
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L77-L77)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -452,7 +452,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_Entered` · L77–77
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L77-L77)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -473,7 +473,7 @@ flowchart TD
 
 ### FieldDeclaration `Release` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -501,7 +501,7 @@ flowchart TD
 
 ### FieldDeclaration `ReadThreadId` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -516,7 +516,7 @@ flowchart TD
 
 ### FieldDeclaration `Writes` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -531,7 +531,7 @@ flowchart TD
 
 ### FieldDeclaration `SelectionOutsideOwner` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -546,7 +546,7 @@ flowchart TD
 
 ### FieldDeclaration `Fault` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -561,7 +561,7 @@ flowchart TD
 
 ### FieldDeclaration `armed` · L78–78
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -576,7 +576,7 @@ flowchart TD
 
 ### MethodDeclaration `Arm` · L79–79
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L79-L79)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -607,7 +607,7 @@ flowchart TD
 
 ### MethodDeclaration `Disarm` · L80–80
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L80-L80)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -635,7 +635,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L81–81
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L81-L81)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -650,7 +650,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L82–87
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:82–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L82-L87)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:82–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L82-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -714,7 +714,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L88–88
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L88-L88)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:88–88](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L88-L88)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -750,7 +750,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L89–89
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L89-L89)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:89–89](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L89-L89)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -785,7 +785,7 @@ flowchart TD
 
 ### MethodDeclaration `FindCommittedSourceApplication` · L90–90
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L90-L90)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -820,7 +820,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L91–91
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L91-L91)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -858,7 +858,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L92–92
 
-[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L92-L92)
+[tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/NativeIoSchedulingCases.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

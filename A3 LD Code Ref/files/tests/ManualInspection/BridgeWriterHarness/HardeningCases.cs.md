@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | f8609bf60eee4986e9b1128e15a705ff8dca8213160d74333f324310669078df |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,740 bytes / 140 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `RunHardeningCases` · L8–137
 
-[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:8–137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L8-L137)
+[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:8–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L8-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -96,7 +96,7 @@
 | 32 | True | candidate | OverloadResolutionFailure |
 | 32 | release.Wait | resolved | bool System.Threading.ManualResetEventSlim.Wait(System.TimeSpan) |
 | 32 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
-| 33 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 33 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 33 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 35 | Task.Run | resolved | System.Threading.Tasks.Task<bool> System.Threading.Tasks.Task.Run<bool>(System.Func<System.Threading.Tasks.Task<bool>?>) |
 | 35 | Write | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -118,7 +118,7 @@
 | 43 | Source | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 43 | True | candidate | OverloadResolutionFailure |
 | 43 | f.Store.FindSourceApplication | candidate | OverloadResolutionFailure |
-| 44 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 44 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 44 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 45 | peer.SaveNewFromSource | candidate | OverloadResolutionFailure |
 | 45 | Rows | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -152,7 +152,7 @@
 | 58 | f.Store.FindSourceApplication | candidate | OverloadResolutionFailure |
 | 60 | CheckAsync | candidate | OverloadResolutionFailure |
 | 62 | Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 62 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 62 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 62 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 62 | FixedTime.AddDays | resolved | System.DateTimeOffset System.DateTimeOffset.AddDays(double) |
 | 63 | future.SaveNew | candidate | OverloadResolutionFailure |
@@ -166,7 +166,7 @@
 | 69 | Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 69 | f.Store.SaveNew | candidate | OverloadResolutionFailure |
 | 69 | Rows | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 70 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 70 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 70 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 70 | first.SavedAt.AddTicks | unresolved | None |
 | 71 | peer.SaveNew | candidate | OverloadResolutionFailure |
@@ -176,7 +176,7 @@
 | 73 | CheckAsync | candidate | OverloadResolutionFailure |
 | 75 | Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 75 | new DateTimeOffset | resolved | System.DateTimeOffset.DateTimeOffset(int, int, int, int, int, int, int, System.TimeSpan) |
-| 76 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 76 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 76 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 77 | store.SaveNew | candidate | OverloadResolutionFailure |
 | 77 | Rows | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -191,7 +191,7 @@
 | 82 | store.FindSourceApplication | candidate | OverloadResolutionFailure |
 | 83 | True | candidate | OverloadResolutionFailure |
 | 83 | store.FindCommittedSourceApplication | candidate | OverloadResolutionFailure |
-| 84 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 84 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 84 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 85 | True | candidate | OverloadResolutionFailure |
 | 85 | fresh.FindCommittedSourceApplication | candidate | OverloadResolutionFailure |
@@ -201,7 +201,7 @@
 | 90 | f.Store.SaveNewFromSource | candidate | OverloadResolutionFailure |
 | 90 | Rows | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 91 | f.Store.RollbackLatest | candidate | OverloadResolutionFailure |
-| 92 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:66 |
+| 92 | new CReviewOffsetFile | resolved | Drilling.File.ReviewOffset.CReviewOffsetFile.CReviewOffsetFile(string, System.Func<System.DateTimeOffset>?) · Drilling.File/ReviewOffset/CReviewOffsetFile.cs:67 |
 | 92 | Path.Combine | resolved | string System.IO.Path.Combine(string, string) |
 | 93 | True | candidate | OverloadResolutionFailure |
 | 93 | fresh.FindSourceApplication | candidate | OverloadResolutionFailure |
@@ -738,7 +738,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Write` · L34–34
 
-[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L34-L34)
+[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -791,7 +791,7 @@ flowchart TD
 
 ### MethodDeclaration `Hash` · L139–139
 
-[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L139-L139)
+[tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs:139–139](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BridgeWriterHarness/HardeningCases.cs#L139-L139)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

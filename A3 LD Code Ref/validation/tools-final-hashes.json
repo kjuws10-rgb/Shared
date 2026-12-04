@@ -1,5 +1,5 @@
 {
-  "releaseVersion": "12.02.0",
+  "generatorVersion": "12.02.0",
   "tools": [
     {
       "path": "build_reference.py",

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 1a21f46b8bf35b183499c59107ac9b56f458060284964c638b708f8711b72990 |
 | 파일 분류 | code |
 | 원본 크기/행 | 8,333 bytes / 109 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -113,7 +113,7 @@
 
 ### PropertyDeclaration `IsSimulation` · L13–13
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L13-L13)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -128,7 +128,7 @@
 
 ### GetAccessorDeclaration `get_IsSimulation` · L13–13
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L13-L13)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -143,7 +143,7 @@
 
 ### PropertyDeclaration `StateDirectory` · L14–14
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L14-L14)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -158,7 +158,7 @@
 
 ### GetAccessorDeclaration `get_StateDirectory` · L14–14
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L14-L14)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -173,7 +173,7 @@
 
 ### PropertyDeclaration `WatchRoots` · L15–15
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L15-L15)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -188,7 +188,7 @@
 
 ### PropertyDeclaration `LastSavedValues` · L16–16
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L16-L16)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -215,7 +215,7 @@
 
 ### PropertyDeclaration `ConsumedMeasurements` · L17–17
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L17-L17)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -230,7 +230,7 @@
 
 ### PropertyDeclaration `ImportedInitializedOffsetKeys` · L18–18
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L18-L18)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -257,7 +257,7 @@
 
 ### PropertyDeclaration `ImportedOffsetDescription` · L19–19
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L19-L19)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -272,7 +272,7 @@
 
 ### MethodDeclaration `LoadAsync` · L20–20
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L20-L20)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L20-L20)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -295,7 +295,7 @@
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L21–22
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:21–22](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L21-L22)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:21–22](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L21-L22)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -329,7 +329,7 @@
 
 ### MethodDeclaration `ExportFinalOffsetBundleAsync` · L23–24
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:23–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L23-L24)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:23–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L23-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -365,7 +365,7 @@
 
 ### MethodDeclaration `ExportCurrentOffsetCsvAsync` · L25–26
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:25–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L25-L26)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:25–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L25-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -402,7 +402,7 @@
 
 ### MethodDeclaration `EnsureCurrentAsync` · L27–27
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L27-L27)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -424,7 +424,7 @@
 
 ### MethodDeclaration `ReadCurrentPositionAsync` · L28–29
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:28–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L28-L29)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:28–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L28-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -459,7 +459,7 @@
 
 ### MethodDeclaration `GuardOperation` · L30–30
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L30-L30)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -474,7 +474,7 @@
 
 ### MethodDeclaration `ExecutePointAsync` · L31–32
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:31–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L31-L32)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:31–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L31-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -499,7 +499,7 @@
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L33–34
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:33–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L33-L34)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:33–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L33-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,7 +524,7 @@
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L35–40
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:35–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L35-L40)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:35–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L35-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -580,7 +580,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L41–47
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:41–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L41-L47)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:41–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L41-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -623,7 +623,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L48–50
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:48–50](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L48-L50)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:48–50](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L48-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -649,7 +649,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCumulativeAsync` · L51–54
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L51-L54)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:51–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L51-L54)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -692,7 +692,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportOffsetBundleAsync` · L55–57
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:55–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L55-L57)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:55–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L55-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -731,7 +731,7 @@ flowchart TD
 
 ### MethodDeclaration `ImportOffsetBundleAsync` · L58–59
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:58–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L58-L59)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:58–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L58-L59)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -767,7 +767,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L60–60
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L60-L60)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L60-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -782,7 +782,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReadOnly` · L68–68
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L68-L68)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -797,7 +797,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReadOnly` · L68–68
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L68-L68)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -812,7 +812,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReadOnly` · L68–68
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L68-L68)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -833,7 +833,7 @@ flowchart TD
 
 ### PropertyDeclaration `AppliedOffsetKeys` · L69–69
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L69-L69)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -860,7 +860,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AppliedOffsetKeys` · L69–69
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L69-L69)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -875,7 +875,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_AppliedOffsetKeys` · L69–69
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L69-L69)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -896,7 +896,7 @@ flowchart TD
 
 ### PropertyDeclaration `ImportedResults` · L70–70
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L70-L70)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -923,7 +923,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ImportedResults` · L70–70
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L70-L70)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -938,7 +938,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ImportedResults` · L70–70
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L70-L70)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -959,7 +959,7 @@ flowchart TD
 
 ### PropertyDeclaration `RecentResults` · L71–71
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L71-L71)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -974,7 +974,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RecentResults` · L71–71
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L71-L71)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -989,7 +989,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RecentResults` · L71–71
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L71-L71)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L71-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1010,7 +1010,7 @@ flowchart TD
 
 ### PropertyDeclaration `ObservationFingerprint` · L72–72
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L72-L72)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1025,7 +1025,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ObservationFingerprint` · L72–72
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L72-L72)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1040,7 +1040,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ObservationFingerprint` · L72–72
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L72-L72)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:72–72](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L72-L72)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1061,7 +1061,7 @@ flowchart TD
 
 ### PropertyDeclaration `CellLayouts` · L73–73
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L73-L73)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1076,7 +1076,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CellLayouts` · L73–73
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L73-L73)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1091,7 +1091,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CellLayouts` · L73–73
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L73-L73)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:73–73](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L73-L73)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1112,7 +1112,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassWidthMm` · L74–74
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L74-L74)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1127,7 +1127,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassWidthMm` · L74–74
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L74-L74)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1142,7 +1142,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassWidthMm` · L74–74
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L74-L74)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:74–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L74-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1163,7 +1163,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassHeightMm` · L75–75
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L75-L75)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1178,7 +1178,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassHeightMm` · L75–75
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L75-L75)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1193,7 +1193,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassHeightMm` · L75–75
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L75-L75)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:75–75](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L75-L75)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1214,7 +1214,7 @@ flowchart TD
 
 ### PropertyDeclaration `InitializationCellNos` · L76–76
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L76-L76)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1229,7 +1229,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InitializationCellNos` · L76–76
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L76-L76)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1244,7 +1244,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_InitializationCellNos` · L76–76
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L76-L76)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L76-L76)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1265,7 +1265,7 @@ flowchart TD
 
 ### PropertyDeclaration `InitializationOffsetKeys` · L77–77
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L77-L77)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1292,7 +1292,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InitializationOffsetKeys` · L77–77
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L77-L77)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1307,7 +1307,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_InitializationOffsetKeys` · L77–77
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L77-L77)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1328,7 +1328,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasExplicitMeasurementState` · L78–78
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L78-L78)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1343,7 +1343,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HasExplicitMeasurementState` · L78–78
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L78-L78)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1358,7 +1358,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_HasExplicitMeasurementState` · L78–78
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L78-L78)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:78–78](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L78-L78)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1379,7 +1379,7 @@ flowchart TD
 
 ### PropertyDeclaration `StoredInitializedOffsetKeys` · L79–79
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1394,7 +1394,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StoredInitializedOffsetKeys` · L79–79
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1409,7 +1409,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StoredInitializedOffsetKeys` · L79–79
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L79-L79)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:79–79](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L79-L79)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1430,7 +1430,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetXmm` · L80–80
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L80-L80)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1445,7 +1445,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetXmm` · L80–80
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L80-L80)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1460,7 +1460,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetXmm` · L80–80
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L80-L80)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1481,7 +1481,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetYmm` · L81–81
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L81-L81)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1496,7 +1496,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetYmm` · L81–81
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L81-L81)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1511,7 +1511,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetYmm` · L81–81
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L81-L81)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1532,7 +1532,7 @@ flowchart TD
 
 ### PropertyDeclaration `SavedOffsets` · L82–82
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L82-L82)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1547,7 +1547,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SavedOffsets` · L82–82
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L82-L82)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1562,7 +1562,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_SavedOffsets` · L82–82
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L82-L82)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1583,7 +1583,7 @@ flowchart TD
 
 ### MethodDeclaration `Digest` · L91–91
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L91-L91)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:91–91](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L91-L91)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1620,7 +1620,7 @@ flowchart TD
 
 ### MethodDeclaration `AtomicText` · L92–97
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:92–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L92-L97)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:92–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L92-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1688,7 +1688,7 @@ flowchart TD
 
 ### MethodDeclaration `ShowWarning` · L108–108
 
-[tests/ManualInspection/ControllerHarness/Contracts.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/Contracts.cs#L108-L108)
+[tests/ManualInspection/ControllerHarness/Contracts.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/Contracts.cs#L108-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

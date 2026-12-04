@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 2349886cb52fa086df522a3fc68f9038b473a108fe1a94c1f420ed6c040876ee |
 | 파일 분류 | data_schema |
 | 원본 크기/행 | 673 bytes / 1 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Data/ManualInspection/ApplySources/88A87726B4DE2712508AC8DB6D1D6E2863050274DF307199205D608689D8F174/point-3772319336E0155D93E66A454DDE1E02DBA82C90ACADAB8ABEA7A3FBDA7EFBFD.json) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Data/ManualInspection/ApplySources/88A87726B4DE2712508AC8DB6D1D6E2863050274DF307199205D608689D8F174/point-3772319336E0155D93E66A454DDE1E02DBA82C90ACADAB8ABEA7A3FBDA7EFBFD.json) |
 
 ## 파일의 역할과 읽는 순서
 

@@ -1,5 +1,12 @@
 # 코드 레퍼런스 변경 이력
 
+## 2026-12-04 · 12.04.0 · 표시 캐시와 최종 보정의 경계
+
+원본 `20f78e62955134bfb69f97bca39bf93ccfaaa30f` → `1ae1e0ec14397888be6f3d084c575f7c210c34af`(Ver2026.12.3.0), 1Commit·243경로를 반영했습니다. 표시용 Offset 읽기, Monitor 계획/선택 문맥, Map 배경/overlay, Sample 가시성, typed 이벤트를 추적했습니다. 공통 설계/Head/Mask/Review 산식은 변경 없지만 Recipe의 Align Offset42,802값 변경은 별도로 기록했습니다. 실측 레코드는 복제하지 않습니다.
+
+추적3,863파일·C#273의 전체 타입/명시적 멤버/호출과 원문 annotation/RAG를 재생성했습니다. 변경 없는 도구12.02.0을 재사용하고 문서12.04.0과 구분합니다. 이전 검증은 history에 원래 Git 바이트로 보존하며 새 부분분석/문서검증과 설비 정식 build/실행 not_run을 구분합니다. 모델 학습·정확도 인증이 아닙니다.
+
+
 ## 2026-12-02 · 12.02.0 · Manual Inspection과 최종 Review 보정
 
 원본 `0219666f9053b907d96d7e0aa7d0c6c1be3a73d4` → `20f78e62955134bfb69f97bca39bf93ccfaaa30f`(Ver2026.11.30.0), 1 Commit·1,381경로를 반영했습니다. 현재 INSPECTION의 SAMPLE/provider 경로(갱신 F=Δ / 누적 F=B+Δ)와 별도 Controller API를 구분했습니다. 결과 편차·최종CSV·초기화 상태·Monitor/Recipe overlay·Station 재준비와 Fine 좌표를 추적했습니다. 활성 APPLY의 한계검사 연결 공백, INIT 저장 후 무효화의 부분 성공 가능성 등 확인 과제는 상세장에 남았습니다. 원본 프로그램은 수정하지 않았습니다.

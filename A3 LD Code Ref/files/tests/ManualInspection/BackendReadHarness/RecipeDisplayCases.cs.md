@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | da8cf56729f7d17cc8a9fefafb8806d4adb71444bcf74edf69980f10f758c06a |
 | 파일 분류 | code |
 | 원본 크기/행 | 17,119 bytes / 213 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -65,7 +65,7 @@
 
 ### MethodDeclaration `RunRecipeDisplayChecks` · L10–153
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:10–153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L10-L153)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:10–153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L10-L153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -82,13 +82,13 @@
 | --- | --- | --- | --- |
 | 12 | Check | candidate | OverloadResolutionFailure |
 | 14 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 14 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 14 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 15 | f.Menu.AllManagedItems.ToArray | resolved | Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM[] System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM>.ToArray<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM>() |
 | 16 | rows.Select(r=>(r.Key,r.Value,r.OriginalValue,r.IsEdited)).ToArray | resolved | (string Key, string Value, string OriginalValue, bool IsEdited)[] System.Collections.Generic.IEnumerable<(string Key, string Value, string OriginalValue, bool IsEdited)>.ToArray<(string Key, string Value, string OriginalValue, bool IsEdited)>() |
 | 16 | rows.Select | resolved | System.Collections.Generic.IEnumerable<(string Key, string Value, string OriginalValue, bool IsEdited)> System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM>.Select<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM, (string Key, string Value, string OriginalValue, bool IsEdited)>(System.Func<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM, (string Key, string Value, string OriginalValue, bool IsEdited)>) |
 | 17 | RecipeSaveRows | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 18 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 18 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 18 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 19 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 20 | True | candidate | OverloadResolutionFailure |
 | 20 | rows.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM>.SequenceEqual<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM>(System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_RECIPE_PARAMETER_EDITOR_ITEM>) |
@@ -104,13 +104,13 @@
 | 23 | CReviewOffsetData.IsParameterKey | resolved | bool Drilling.Common.Recipe.CReviewOffsetData.IsParameterKey(string) · Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs:1139 |
 | 25 | Check | candidate | OverloadResolutionFailure |
 | 27 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 27 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 27 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 28 | RecipeFinalOffsets | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 31 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 31 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 31 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 31 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 33 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 33 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 33 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 33 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 34 | True | candidate | OverloadResolutionFailure |
 | 34 | RecipeFinalOffsets(f.Menu).OrderBy(p=>p.Key).SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>>.SequenceEqual<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>>(System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>>) |
@@ -118,32 +118,32 @@
 | 34 | RecipeFinalOffsets | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 34 | initial.OrderBy | resolved | System.Linq.IOrderedEnumerable<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>> System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>>.OrderBy<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>, (int, int)>(System.Func<System.Collections.Generic.KeyValuePair<(int, int), (double, double)>, (int, int)>) |
 | 35 | ST_REVIEW_OFFSET_FILE_DATA.Empty | candidate | OverloadResolutionFailure |
-| 36 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 36 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 36 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 38 | Check | candidate | OverloadResolutionFailure |
 | 40 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 40 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 40 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 40 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 41 | True | candidate | OverloadResolutionFailure |
-| 42 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 42 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 42 | True | candidate | OverloadResolutionFailure |
 | 42 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 43 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 43 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 43 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 44 | True | candidate | OverloadResolutionFailure |
 | 44 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 46 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 46 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 46 | True | candidate | OverloadResolutionFailure |
 | 46 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 48 | Check | candidate | OverloadResolutionFailure |
 | 50 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 51 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 51 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 52 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 52 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 52 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 53 | True | candidate | OverloadResolutionFailure |
 | 54 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 55 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 55 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 55 | True | candidate | OverloadResolutionFailure |
 | 55 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 57 | Check | candidate | OverloadResolutionFailure |
@@ -164,93 +164,93 @@
 | 70 | Check | candidate | OverloadResolutionFailure |
 | 72 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 72 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 73 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
-| 75 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 73 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
+| 75 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 75 | True | candidate | OverloadResolutionFailure |
 | 75 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 75 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 77 | Check | candidate | OverloadResolutionFailure |
 | 79 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 79 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
-| 82 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
-| 82 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 79 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
+| 82 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
+| 82 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 83 | True | candidate | OverloadResolutionFailure |
 | 83 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 83 | f.Messages.Count | resolved | int System.Collections.Generic.IEnumerable<string>.Count<string>(System.Func<string, bool>) |
 | 83 | m.Contains | resolved | bool string.Contains(string) |
-| 85 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
-| 85 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 85 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
+| 85 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 86 | True | candidate | OverloadResolutionFailure |
 | 86 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 86 | f.Messages.Count | resolved | int System.Collections.Generic.IEnumerable<string>.Count<string>(System.Func<string, bool>) |
 | 86 | m.Contains | resolved | bool string.Contains(string) |
 | 87 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 87 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 87 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 87 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 89 | Check | candidate | OverloadResolutionFailure |
 | 91 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 91 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 91 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 91 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 92 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 93 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 95 | entered.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
 | 95 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 96 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
-| 97 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 96 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
+| 97 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 98 | True | candidate | OverloadResolutionFailure |
 | 98 | release.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
 | 98 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 100 | Check | candidate | OverloadResolutionFailure |
 | 102 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 102 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 102 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 102 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 103 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 104 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 105 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 105 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 106 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
-| 107 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 106 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
+| 107 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 108 | release.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
 | 108 | True | candidate | OverloadResolutionFailure |
 | 108 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 108 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 110 | Check | candidate | OverloadResolutionFailure |
 | 112 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 112 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 112 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 113 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 114 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 115 | entered.TrySetResult | resolved | bool System.Threading.Tasks.TaskCompletionSource.TrySetResult() |
 | 115 | release.Task.WaitAsync | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.WaitAsync(System.Threading.CancellationToken) |
-| 116 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 116 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 116 | release.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
 | 117 | new Exception | resolved | System.Exception.Exception(string?) |
 | 118 | True | candidate | OverloadResolutionFailure |
 | 118 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
-| 119 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 119 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 119 | True | candidate | OverloadResolutionFailure |
 | 119 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 121 | Check | candidate | OverloadResolutionFailure |
 | 123 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 123 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 123 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 124 | new IOException | resolved | System.IO.IOException.IOException(string?) |
-| 125 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
-| 125 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 125 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
+| 125 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 126 | True | candidate | OverloadResolutionFailure |
 | 126 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 126 | f.Messages.Count | resolved | int System.Collections.Generic.IEnumerable<string>.Count<string>(System.Func<string, bool>) |
 | 126 | m.Contains | resolved | bool string.Contains(string) |
 | 127 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
 | 128 | cancel.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 129 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 129 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 129 | new Exception | resolved | System.Exception.Exception(string?) |
 | 130 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 130 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 130 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 130 | AssertRecipePreview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 132 | Check | candidate | OverloadResolutionFailure |
 | 134 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 134 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 134 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 135 | typeof(CMenuRecipe).GetMethod("SchedulePreviewRefresh",BindingFlags.Instance&#124;BindingFlags.NonPublic)!.Invoke | resolved | object? System.Reflection.MethodBase.Invoke(object?, object?[]?) |
 | 135 | typeof(CMenuRecipe).GetMethod | resolved | System.Reflection.MethodInfo? System.Type.GetMethod(string, System.Reflection.BindingFlags) |
 | 136 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int) |
@@ -258,18 +258,18 @@
 | 136 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 137 | typeof(CMenuRecipe).GetMethod("SchedulePreviewRefresh",BindingFlags.Instance&#124;BindingFlags.NonPublic)!.Invoke | resolved | object? System.Reflection.MethodBase.Invoke(object?, object?[]?) |
 | 137 | typeof(CMenuRecipe).GetMethod | resolved | System.Reflection.MethodInfo? System.Type.GetMethod(string, System.Reflection.BindingFlags) |
-| 138 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 138 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 138 | Task.Delay | resolved | System.Threading.Tasks.Task System.Threading.Tasks.Task.Delay(int) |
 | 138 | True | candidate | OverloadResolutionFailure |
 | 138 | ReferenceEquals | resolved | bool object.ReferenceEquals(object?, object?) |
 | 140 | Check | candidate | OverloadResolutionFailure |
 | 142 | new RecipeDisplayFixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 142 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:577 |
+| 142 | f.Menu.Build | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<Drilling.UI.Menu.Menus.CScreenViewModel> Drilling.UI.Menu.Menus.CMenuRecipe.Build(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:578 |
 | 143 | f.Store.Put | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 144 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 145 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 146 | entered.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
-| 147 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:727 |
+| 147 | f.Menu.RefreshSavedReviewOffsetPreview | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuRecipe.RefreshSavedReviewOffsetPreview(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:728 |
 | 148 | True | candidate | OverloadResolutionFailure |
 | 148 | entered.Task.Wait | resolved | bool System.Threading.Tasks.Task.Wait(System.TimeSpan) |
 | 148 | TimeSpan.FromSeconds | resolved | System.TimeSpan System.TimeSpan.FromSeconds(long) |
@@ -724,7 +724,7 @@ flowchart TD
 
 ### MethodDeclaration `RecipeSaveRows` · L155–156
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:155–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L155-L156)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:155–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L155-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -759,7 +759,7 @@ flowchart TD
 
 ### MethodDeclaration `RecipeFinalOffsets` · L157–158
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:157–158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L157-L158)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:157–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L157-L158)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -796,7 +796,7 @@ flowchart TD
 
 ### MethodDeclaration `AssertRecipePreview` · L159–167
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:159–167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L159-L167)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:159–167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L159-L167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -874,7 +874,7 @@ flowchart TD
 
 ### FieldDeclaration `View` · L171–171
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -895,7 +895,7 @@ flowchart TD
 
 ### FieldDeclaration `Selected` · L171–171
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -916,7 +916,7 @@ flowchart TD
 
 ### FieldDeclaration `Category` · L171–171
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -937,7 +937,7 @@ flowchart TD
 
 ### FieldDeclaration `Messages` · L172–172
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L172-L172)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L172-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -958,7 +958,7 @@ flowchart TD
 
 ### FieldDeclaration `Store` · L173–173
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L173-L173)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L173-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -986,7 +986,7 @@ flowchart TD
 
 ### FieldDeclaration `Menu` · L174–174
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L174-L174)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L174-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1001,7 +1001,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L175–181
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:175–181](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L175-L181)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:175–181](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L175-L181)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1019,7 +1019,7 @@ flowchart TD
 | 177 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 177 | new CRecipeManager | resolved | Drilling.Common.Managers.CRecipeManager.CRecipeManager(Drilling.Common.Managers.CRecipeFileBase) · Drilling.Common/Managers/CRecipeManager.cs:11 |
 | 177 | new RecipeDisplayRecipes | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 179 | new | resolved | Drilling.UI.Menu.Menus.CMenuRecipe.CMenuRecipe(Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<Drilling.UI.Menu.Menus.CMenuRecipe?>, System.Action<string>, System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>, System.Action, System.Func<System.Threading.Tasks.Task>, Drilling.Common.Review.CReviewOffsetFileBase?) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:78 |
+| 179 | new | resolved | Drilling.UI.Menu.Menus.CMenuRecipe.CMenuRecipe(Drilling.Common.Managers.CRecipeManager, Drilling.Common.Managers.CSettingManager, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<string>, System.Action<string>, System.Func<Drilling.UI.Menu.Menus.CMenuRecipe?>, System.Action<string>, System.Action<Drilling.UI.Menu.Menus.EN_MENU, string>, System.Action, System.Func<System.Threading.Tasks.Task>, Drilling.Common.Review.CReviewOffsetFileBase?) · Drilling.UI/Menu/Menus/CMenuRecipe.cs:79 |
 | 180 | typeof(CMenuRecipe).GetField("_isCellDetailVisible",BindingFlags.Instance&#124;BindingFlags.NonPublic)!.SetValue | resolved | void System.Reflection.FieldInfo.SetValue(object?, object?) |
 | 180 | typeof(CMenuRecipe).GetField | resolved | System.Reflection.FieldInfo? System.Type.GetField(string, System.Reflection.BindingFlags) |
 
@@ -1051,7 +1051,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAll` · L185–185
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L185-L185)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:185–185](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L185-L185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1084,7 +1084,7 @@ flowchart TD
 
 ### MethodDeclaration `Find` · L186–186
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L186-L186)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L186-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1120,7 +1120,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L187–187
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L187-L187)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:187–187](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L187-L187)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1155,7 +1155,7 @@ flowchart TD
 
 ### MethodDeclaration `Rename` · L188–188
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L188-L188)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:188–188](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L188-L188)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1191,7 +1191,7 @@ flowchart TD
 
 ### MethodDeclaration `Delete` · L189–189
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L189-L189)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L189-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1226,7 +1226,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadHistory` · L190–190
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L190-L190)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L190-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1259,7 +1259,7 @@ flowchart TD
 
 ### MethodDeclaration `RecordSelection` · L191–191
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L191-L191)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1282,7 +1282,7 @@ flowchart TD
 
 ### FieldDeclaration `Files` · L195–195
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L195-L195)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L195-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1310,7 +1310,7 @@ flowchart TD
 
 ### FieldDeclaration `OnRead` · L196–196
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L196-L196)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L196-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1325,7 +1325,7 @@ flowchart TD
 
 ### FieldDeclaration `Reads` · L197–197
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1340,7 +1340,7 @@ flowchart TD
 
 ### FieldDeclaration `LastReadThread` · L197–197
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1355,7 +1355,7 @@ flowchart TD
 
 ### FieldDeclaration `LastRecipe` · L198–198
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L198-L198)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L198-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1376,7 +1376,7 @@ flowchart TD
 
 ### MethodDeclaration `Put` · L199–200
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:199–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L199-L200)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:199–200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L199-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1422,7 +1422,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L201–201
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L201-L201)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L201-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1437,7 +1437,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L202–207
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:202–207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L202-L207)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:202–207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L202-L207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1493,7 +1493,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L208–208
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L208-L208)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1529,7 +1529,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L209–209
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L209-L209)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:209–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L209-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1565,7 +1565,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L210–210
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L210-L210)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:210–210](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L210-L210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1603,7 +1603,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L211–211
 
-[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L211-L211)
+[tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs:211–211](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/RecipeDisplayCases.cs#L211-L211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

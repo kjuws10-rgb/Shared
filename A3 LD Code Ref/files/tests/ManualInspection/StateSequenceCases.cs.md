@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 02f5e6fb13bd5360a062b003e579f900f83017f569a0c2c21b495b75ee25dd73 |
 | 파일 분류 | code |
 | 원본 크기/행 | 9,529 bytes / 137 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/StateSequenceCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/StateSequenceCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -36,7 +36,7 @@
 
 ### MethodDeclaration `RunStateSequenceChecks` · L7–125
 
-[tests/ManualInspection/StateSequenceCases.cs:7–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/StateSequenceCases.cs#L7-L125)
+[tests/ManualInspection/StateSequenceCases.cs:7–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/StateSequenceCases.cs#L7-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -559,7 +559,7 @@ flowchart TD
 
 ### MethodDeclaration `NextError` · L127–127
 
-[tests/ManualInspection/StateSequenceCases.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/StateSequenceCases.cs#L127-L127)
+[tests/ManualInspection/StateSequenceCases.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/StateSequenceCases.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -592,7 +592,7 @@ flowchart TD
 
 ### MethodDeclaration `OffsetState` · L128–129
 
-[tests/ManualInspection/StateSequenceCases.cs:128–129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/StateSequenceCases.cs#L128-L129)
+[tests/ManualInspection/StateSequenceCases.cs:128–129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/StateSequenceCases.cs#L128-L129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -629,7 +629,7 @@ flowchart TD
 
 ### MethodDeclaration `RoundTripState` · L130–136
 
-[tests/ManualInspection/StateSequenceCases.cs:130–136](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/StateSequenceCases.cs#L130-L136)
+[tests/ManualInspection/StateSequenceCases.cs:130–136](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/StateSequenceCases.cs#L130-L136)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 9eb0f110d07c78b2c445a24b910713c20d4d9ecb3fd554ed58694f3cb51eb907 |
 | 파일 분류 | code |
 | 원본 크기/행 | 18,812 bytes / 241 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/HardeningCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `RunHardeningChecks` · L8–233
 
-[tests/ManualInspection/ControllerHarness/HardeningCases.cs:8–233](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L8-L233)
+[tests/ManualInspection/ControllerHarness/HardeningCases.cs:8–233](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L8-L233)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -960,7 +960,7 @@ flowchart TD
 
 ### MethodDeclaration `WithRun` · L235–240
 
-[tests/ManualInspection/ControllerHarness/HardeningCases.cs:235–240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L235-L240)
+[tests/ManualInspection/ControllerHarness/HardeningCases.cs:235–240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/HardeningCases.cs#L235-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

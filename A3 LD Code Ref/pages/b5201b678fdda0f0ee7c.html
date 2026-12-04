@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/UiHarness/Program.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/UiHarness/Program.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs">Git 원본</a></p><h1>tests/ManualInspection/UiHarness/Program.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>tests/ManualInspection/UiHarness/Program.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/tests/ManualInspection/UiHarness/Program.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs">Git 원본</a></p><h1>tests/ManualInspection/UiHarness/Program.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
 <tr><td>원본 SHA256</td><td>5c116d14d8ff595e9f18a6393e39b50604e1dcff702babf423ba8547403265d0</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>41,693 bytes / 368 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>프로그램의 시작·구성·공유 타입 또는 빌드 연결에 사용됩니다. 아래 실제 선언·참조와 원본 근거를 확인합니다.</p>
@@ -54,7 +54,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L17">PropertyDeclaration <code>Snapshot</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L17-L17">tests/ManualInspection/UiHarness/Program.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L17-L17">tests/ManualInspection/UiHarness/Program.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionUiSnapshot FakeController.Snapshot</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -64,7 +64,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">GetAccessorDeclaration <code>get_Snapshot</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L17-L17">tests/ManualInspection/UiHarness/Program.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L17-L17">tests/ManualInspection/UiHarness/Program.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionUiSnapshot FakeController.Snapshot.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -74,7 +74,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L17">SetAccessorDeclaration <code>set_Snapshot</code> · L17–17</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L17-L17">tests/ManualInspection/UiHarness/Program.cs:17–17</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L17-L17">tests/ManualInspection/UiHarness/Program.cs:17–17</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void FakeController.Snapshot.set</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, set</td></tr>
@@ -88,7 +88,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L18">EventFieldDeclaration <code>Changed</code> · L18–18</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L18-L18">tests/ManualInspection/UiHarness/Program.cs:18–18</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L18-L18">tests/ManualInspection/UiHarness/Program.cs:18–18</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.EventHandler? FakeController.Changed</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, event</td></tr>
@@ -98,7 +98,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">PropertyDeclaration <code>Calls</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L19-L19">tests/ManualInspection/UiHarness/Program.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L19-L19">tests/ManualInspection/UiHarness/Program.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)&gt; FakeController.Calls</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -108,7 +108,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L19">GetAccessorDeclaration <code>get_Calls</code> · L19–19</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L19-L19">tests/ManualInspection/UiHarness/Program.cs:19–19</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L19-L19">tests/ManualInspection/UiHarness/Program.cs:19–19</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)&gt; FakeController.Calls.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -118,7 +118,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">PropertyDeclaration <code>OnExecute</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L20-L20">tests/ManualInspection/UiHarness/Program.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L20-L20">tests/ManualInspection/UiHarness/Program.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Action&lt;Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest&gt;? FakeController.OnExecute</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -128,7 +128,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">GetAccessorDeclaration <code>get_OnExecute</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L20-L20">tests/ManualInspection/UiHarness/Program.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L20-L20">tests/ManualInspection/UiHarness/Program.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Action&lt;Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest&gt;? FakeController.OnExecute.get</td></tr>
 <tr><td>접근/수식자</td><td>Public / get</td></tr>
@@ -138,7 +138,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L20">SetAccessorDeclaration <code>set_OnExecute</code> · L20–20</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L20-L20">tests/ManualInspection/UiHarness/Program.cs:20–20</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L20-L20">tests/ManualInspection/UiHarness/Program.cs:20–20</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void FakeController.OnExecute.set</td></tr>
 <tr><td>접근/수식자</td><td>Public / set</td></tr>
@@ -152,7 +152,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L21">MethodDeclaration <code>ExecuteAsync</code> · L21–22</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L21-L22">tests/ManualInspection/UiHarness/Program.cs:21–22</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L21-L22">tests/ManualInspection/UiHarness/Program.cs:21–22</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task FakeController.ExecuteAsync(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION, Drilling.UI.Views.CManualInspectionUiRequest, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -179,7 +179,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L23">MethodDeclaration <code>Replace</code> · L23–23</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L23-L23">tests/ManualInspection/UiHarness/Program.cs:23–23</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L23-L23">tests/ManualInspection/UiHarness/Program.cs:23–23</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public</td></tr>
@@ -192,146 +192,146 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L83-L83">tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:83–83</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L128-L128">tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:128–128</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L49-L49">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:49–49</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L52-L52">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:52–52</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L53-L53">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:53–53</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L56-L56">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:56–56</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L66-L66">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L68-L68">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:68–68</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L75-L75">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:75–75</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L76-L76">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:76–76</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L81-L81">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:81–81</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L83-L83">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:83–83</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L85-L85">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:85–85</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L90-L90">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:90–90</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L93-L93">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:93–93</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L99-L99">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:99–99</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L102-L102">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:102–102</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L70-L70">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:70–70</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L73-L73">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:73–73</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L103-L103">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:103–103</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L106-L106">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:106–106</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L107-L107">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:107–107</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L127-L127">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:127–127</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L126-L126">tests/ManualInspection/UiHarness/CellOverviewCases.cs:126–126</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L162-L162">tests/ManualInspection/UiHarness/CellOverviewCases.cs:162–162</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L196-L196">tests/ManualInspection/UiHarness/CellOverviewCases.cs:196–196</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L207-L207">tests/ManualInspection/UiHarness/CellOverviewCases.cs:207–207</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L208-L208">tests/ManualInspection/UiHarness/CellOverviewCases.cs:208–208</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L227-L227">tests/ManualInspection/UiHarness/CellOverviewCases.cs:227–227</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L235-L235">tests/ManualInspection/UiHarness/CellOverviewCases.cs:235–235</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L103-L103">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:103–103</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L145-L145">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:145–145</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L175-L175">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:175–175</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L78-L78">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L83-L83">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:83–83</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L85-L85">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:85–85</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L87-L87">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:87–87</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L63-L63">tests/ManualInspection/UiHarness/FinalOffsetCases.cs:63–63</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L68-L68">tests/ManualInspection/UiHarness/FinalOffsetCases.cs:68–68</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L50-L51">tests/ManualInspection/UiHarness/HardeningCases.cs:50–51</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L55-L55">tests/ManualInspection/UiHarness/HardeningCases.cs:55–55</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L57-L57">tests/ManualInspection/UiHarness/HardeningCases.cs:57–57</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L60-L60">tests/ManualInspection/UiHarness/HardeningCases.cs:60–60</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L78-L78">tests/ManualInspection/UiHarness/HardeningCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L96-L96">tests/ManualInspection/UiHarness/HardeningCases.cs:96–96</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L102-L102">tests/ManualInspection/UiHarness/HardeningCases.cs:102–102</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/HardeningCases.cs#L105-L105">tests/ManualInspection/UiHarness/HardeningCases.cs:105–105</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L40-L40">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:40–40</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L55-L55">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:55–55</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L58-L58">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:58–58</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L61-L61">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L66-L66">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L71-L71">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:71–71</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L77-L77">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:77–77</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L78-L78">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L112-L112">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:112–112</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L116-L116">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:116–116</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L148-L148">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:148–148</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L150-L150">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:150–150</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L152-L152">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:152–152</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L154-L154">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:154–154</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L156-L156">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:156–156</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MapFirstCases.cs#L100-L100">tests/ManualInspection/UiHarness/MapFirstCases.cs:100–100</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MapFirstCases.cs#L104-L104">tests/ManualInspection/UiHarness/MapFirstCases.cs:104–104</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MapFirstCases.cs#L124-L124">tests/ManualInspection/UiHarness/MapFirstCases.cs:124–124</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MapFirstCases.cs#L163-L163">tests/ManualInspection/UiHarness/MapFirstCases.cs:163–163</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L47-L47">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:47–47</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L50-L50">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:50–50</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L52-L52">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:52–52</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L61-L61">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L66-L66">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L78-L78">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L23-L23">tests/ManualInspection/UiHarness/OffsetInitCases.cs:23–23</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L31-L31">tests/ManualInspection/UiHarness/OffsetInitCases.cs:31–31</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L49-L49">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:49–49</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L61-L61">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L71-L71">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:71–71</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L77-L77">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:77–77</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L79-L79">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:79–79</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L156-L156">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:156–156</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L158-L158">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:158–158</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L160-L160">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:160–160</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L162-L162">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:162–162</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L97-L97">tests/ManualInspection/UiHarness/Program.cs:97–97</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L99-L99">tests/ManualInspection/UiHarness/Program.cs:99–99</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L101-L101">tests/ManualInspection/UiHarness/Program.cs:101–101</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L126-L126">tests/ManualInspection/UiHarness/Program.cs:126–126</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L137-L137">tests/ManualInspection/UiHarness/Program.cs:137–137</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L140-L140">tests/ManualInspection/UiHarness/Program.cs:140–140</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L144-L144">tests/ManualInspection/UiHarness/Program.cs:144–144</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L149-L149">tests/ManualInspection/UiHarness/Program.cs:149–149</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L197-L197">tests/ManualInspection/UiHarness/Program.cs:197–197</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L200-L200">tests/ManualInspection/UiHarness/Program.cs:200–200</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L206-L206">tests/ManualInspection/UiHarness/Program.cs:206–206</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L211-L211">tests/ManualInspection/UiHarness/Program.cs:211–211</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L224-L224">tests/ManualInspection/UiHarness/Program.cs:224–224</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L257-L257">tests/ManualInspection/UiHarness/Program.cs:257–257</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L275-L275">tests/ManualInspection/UiHarness/Program.cs:275–275</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L296-L296">tests/ManualInspection/UiHarness/Program.cs:296–296</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L304-L304">tests/ManualInspection/UiHarness/Program.cs:304–304</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L51-L51">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:51–51</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L55-L55">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:55–55</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L91-L91">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:91–91</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L96-L96">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:96–96</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L99-L99">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:99–99</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L59-L59">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:59–59</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L61-L61">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L69-L70">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:69–70</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L76-L76">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:76–76</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L81-L81">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:81–81</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L103-L103">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:103–103</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L106-L106">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:106–106</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L171-L171">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:171–171</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L181-L181">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:181–181</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L190-L190">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:190–190</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L198-L198">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:198–198</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L206-L206">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:206–206</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L207-L207">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:207–207</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L218-L218">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:218–218</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L220-L220">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:220–220</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L222-L222">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:222–222</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L42-L42">tests/ManualInspection/UiHarness/RepresentativeCases.cs:42–42</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L53-L53">tests/ManualInspection/UiHarness/RepresentativeCases.cs:53–53</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L57-L57">tests/ManualInspection/UiHarness/RepresentativeCases.cs:57–57</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L59-L59">tests/ManualInspection/UiHarness/RepresentativeCases.cs:59–59</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L63-L63">tests/ManualInspection/UiHarness/RepresentativeCases.cs:63–63</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L66-L66">tests/ManualInspection/UiHarness/RepresentativeCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L70-L70">tests/ManualInspection/UiHarness/RepresentativeCases.cs:70–70</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L79-L79">tests/ManualInspection/UiHarness/RepresentativeCases.cs:79–79</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L92-L92">tests/ManualInspection/UiHarness/SidePanelsCases.cs:92–92</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L100-L100">tests/ManualInspection/UiHarness/SidePanelsCases.cs:100–100</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L84-L84">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:84–84</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L92-L92">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:92–92</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L129-L129">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:129–129</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L181-L181">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:181–181</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L185-L186">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:185–186</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L190-L190">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:190–190</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L244-L244">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:244–244</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L279-L279">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:279–279</a></td><td>fake.Replace</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L301-L301">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:301–301</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L83-L83">tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:83–83</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs#L128-L128">tests/ManualInspection/UiHarness/BulkFinalConsistencyCases.cs:128–128</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L49-L49">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:49–49</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L52-L52">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:52–52</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L53-L53">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:53–53</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L56-L56">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:56–56</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L66-L66">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L68-L68">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:68–68</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L75-L75">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:75–75</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L76-L76">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:76–76</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L81-L81">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:81–81</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L83-L83">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:83–83</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L85-L85">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:85–85</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L90-L90">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:90–90</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L93-L93">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:93–93</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L99-L99">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:99–99</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/BulkHistoryCases.cs#L102-L102">tests/ManualInspection/UiHarness/BulkHistoryCases.cs:102–102</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L70-L70">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:70–70</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L73-L73">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:73–73</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L103-L103">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:103–103</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L106-L106">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:106–106</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L107-L107">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:107–107</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs#L127-L127">tests/ManualInspection/UiHarness/CellCsvWorkflowCases.cs:127–127</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L126-L126">tests/ManualInspection/UiHarness/CellOverviewCases.cs:126–126</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L162-L162">tests/ManualInspection/UiHarness/CellOverviewCases.cs:162–162</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L196-L196">tests/ManualInspection/UiHarness/CellOverviewCases.cs:196–196</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L207-L207">tests/ManualInspection/UiHarness/CellOverviewCases.cs:207–207</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L208-L208">tests/ManualInspection/UiHarness/CellOverviewCases.cs:208–208</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L227-L227">tests/ManualInspection/UiHarness/CellOverviewCases.cs:227–227</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CellOverviewCases.cs#L235-L235">tests/ManualInspection/UiHarness/CellOverviewCases.cs:235–235</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L103-L103">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:103–103</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L145-L145">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:145–145</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L175-L175">tests/ManualInspection/UiHarness/CoverageCompactCases.cs:175–175</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L78-L78">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L83-L83">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:83–83</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L85-L85">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:85–85</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs#L87-L87">tests/ManualInspection/UiHarness/ExistingFinalCsvCases.cs:87–87</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L63-L63">tests/ManualInspection/UiHarness/FinalOffsetCases.cs:63–63</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/FinalOffsetCases.cs#L68-L68">tests/ManualInspection/UiHarness/FinalOffsetCases.cs:68–68</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L50-L51">tests/ManualInspection/UiHarness/HardeningCases.cs:50–51</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L55-L55">tests/ManualInspection/UiHarness/HardeningCases.cs:55–55</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L57-L57">tests/ManualInspection/UiHarness/HardeningCases.cs:57–57</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L60-L60">tests/ManualInspection/UiHarness/HardeningCases.cs:60–60</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L78-L78">tests/ManualInspection/UiHarness/HardeningCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L96-L96">tests/ManualInspection/UiHarness/HardeningCases.cs:96–96</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L102-L102">tests/ManualInspection/UiHarness/HardeningCases.cs:102–102</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/HardeningCases.cs#L105-L105">tests/ManualInspection/UiHarness/HardeningCases.cs:105–105</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L40-L40">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:40–40</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L55-L55">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:55–55</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L58-L58">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:58–58</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L61-L61">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L66-L66">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L71-L71">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:71–71</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L77-L77">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:77–77</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L78-L78">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L112-L112">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:112–112</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L116-L116">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:116–116</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L148-L148">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:148–148</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L150-L150">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:150–150</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L152-L152">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:152–152</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L154-L154">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:154–154</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L156-L156">tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:156–156</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L100-L100">tests/ManualInspection/UiHarness/MapFirstCases.cs:100–100</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L104-L104">tests/ManualInspection/UiHarness/MapFirstCases.cs:104–104</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L124-L124">tests/ManualInspection/UiHarness/MapFirstCases.cs:124–124</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L163-L163">tests/ManualInspection/UiHarness/MapFirstCases.cs:163–163</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L47-L47">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:47–47</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L50-L50">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:50–50</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L52-L52">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:52–52</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L61-L61">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L66-L66">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L78-L78">tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:78–78</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L23-L23">tests/ManualInspection/UiHarness/OffsetInitCases.cs:23–23</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/OffsetInitCases.cs#L31-L31">tests/ManualInspection/UiHarness/OffsetInitCases.cs:31–31</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L49-L49">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:49–49</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L61-L61">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L71-L71">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:71–71</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L77-L77">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:77–77</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L79-L79">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:79–79</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L156-L156">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:156–156</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L158-L158">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:158–158</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L160-L160">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:160–160</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/PerformanceProgressCases.cs#L162-L162">tests/ManualInspection/UiHarness/PerformanceProgressCases.cs:162–162</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L97-L97">tests/ManualInspection/UiHarness/Program.cs:97–97</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L99-L99">tests/ManualInspection/UiHarness/Program.cs:99–99</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L101-L101">tests/ManualInspection/UiHarness/Program.cs:101–101</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L126-L126">tests/ManualInspection/UiHarness/Program.cs:126–126</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L137-L137">tests/ManualInspection/UiHarness/Program.cs:137–137</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L140-L140">tests/ManualInspection/UiHarness/Program.cs:140–140</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L144-L144">tests/ManualInspection/UiHarness/Program.cs:144–144</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L149-L149">tests/ManualInspection/UiHarness/Program.cs:149–149</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L197-L197">tests/ManualInspection/UiHarness/Program.cs:197–197</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L200-L200">tests/ManualInspection/UiHarness/Program.cs:200–200</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L206-L206">tests/ManualInspection/UiHarness/Program.cs:206–206</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L211-L211">tests/ManualInspection/UiHarness/Program.cs:211–211</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L224-L224">tests/ManualInspection/UiHarness/Program.cs:224–224</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L257-L257">tests/ManualInspection/UiHarness/Program.cs:257–257</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L275-L275">tests/ManualInspection/UiHarness/Program.cs:275–275</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L296-L296">tests/ManualInspection/UiHarness/Program.cs:296–296</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L304-L304">tests/ManualInspection/UiHarness/Program.cs:304–304</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L51-L51">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:51–51</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L55-L55">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:55–55</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L91-L91">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:91–91</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L96-L96">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:96–96</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs#L99-L99">tests/ManualInspection/UiHarness/ReplacementWorkflowCases.cs:99–99</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L59-L59">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:59–59</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L61-L61">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:61–61</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L69-L70">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:69–70</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L76-L76">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:76–76</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L81-L81">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:81–81</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L103-L103">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:103–103</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L106-L106">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:106–106</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L171-L171">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:171–171</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L181-L181">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:181–181</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L190-L190">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:190–190</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L198-L198">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:198–198</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L206-L206">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:206–206</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L207-L207">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:207–207</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L218-L218">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:218–218</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L220-L220">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:220–220</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs#L222-L222">tests/ManualInspection/UiHarness/RepresentativeApplyCases.cs:222–222</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L42-L42">tests/ManualInspection/UiHarness/RepresentativeCases.cs:42–42</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L53-L53">tests/ManualInspection/UiHarness/RepresentativeCases.cs:53–53</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L57-L57">tests/ManualInspection/UiHarness/RepresentativeCases.cs:57–57</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L59-L59">tests/ManualInspection/UiHarness/RepresentativeCases.cs:59–59</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L63-L63">tests/ManualInspection/UiHarness/RepresentativeCases.cs:63–63</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L66-L66">tests/ManualInspection/UiHarness/RepresentativeCases.cs:66–66</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L70-L70">tests/ManualInspection/UiHarness/RepresentativeCases.cs:70–70</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/RepresentativeCases.cs#L79-L79">tests/ManualInspection/UiHarness/RepresentativeCases.cs:79–79</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L92-L92">tests/ManualInspection/UiHarness/SidePanelsCases.cs:92–92</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/SidePanelsCases.cs#L100-L100">tests/ManualInspection/UiHarness/SidePanelsCases.cs:100–100</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L84-L84">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:84–84</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L92-L92">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:92–92</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L129-L129">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:129–129</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L181-L181">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:181–181</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L185-L186">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:185–186</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L190-L190">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:190–190</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L244-L244">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:244–244</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L279-L279">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:279–279</a></td><td>fake.Replace</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/VisualUsabilityCases.cs#L301-L301">tests/ManualInspection/UiHarness/VisualUsabilityCases.cs:301–301</a></td><td>fake.Replace</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -344,7 +344,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L28">FieldDeclaration <code>Checks</code> · L28–28</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L28-L28">tests/ManualInspection/UiHarness/Program.cs:28–28</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L28-L28">tests/ManualInspection/UiHarness/Program.cs:28–28</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.List&lt;object&gt; Program.Checks</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
@@ -358,7 +358,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L29">FieldDeclaration <code>_output</code> · L29–29</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L29-L29">tests/ManualInspection/UiHarness/Program.cs:29–29</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L29-L29">tests/ManualInspection/UiHarness/Program.cs:29–29</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Program._output</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -372,7 +372,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L30">FieldDeclaration <code>_uiSource</code> · L30–30</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L30-L30">tests/ManualInspection/UiHarness/Program.cs:30–30</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L30-L30">tests/ManualInspection/UiHarness/Program.cs:30–30</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Program._uiSource</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -386,7 +386,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L31">FieldDeclaration <code>_application</code> · L31–31</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L31-L31">tests/ManualInspection/UiHarness/Program.cs:31–31</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L31-L31">tests/ManualInspection/UiHarness/Program.cs:31–31</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Application Program._application</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -400,7 +400,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L32">FieldDeclaration <code>_failures</code> · L32–32</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L32-L32">tests/ManualInspection/UiHarness/Program.cs:32–32</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L32-L32">tests/ManualInspection/UiHarness/Program.cs:32–32</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Program._failures</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -410,7 +410,7 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L34">MethodDeclaration <code>Main</code> · L34–165</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L34-L165">tests/ManualInspection/UiHarness/Program.cs:34–165</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L34-L165">tests/ManualInspection/UiHarness/Program.cs:34–165</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Program.Main(string[])</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -512,26 +512,26 @@
 <tr><td>71</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>71</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
 <tr><td>71</td><td>Math.Sqrt</td><td>resolved</td><td>double System.Math.Sqrt(double)</td></tr>
-<tr><td>72</td><td>map.ZoomAt</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:357</td></tr>
+<tr><td>72</td><td>map.ZoomAt</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365</td></tr>
 <tr><td>72</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
 <tr><td>72</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>73</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>73</td><td>Math.Abs</td><td>resolved</td><td>double System.Math.Abs(double)</td></tr>
-<tr><td>74</td><td>map.ZoomAt</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:357</td></tr>
+<tr><td>74</td><td>map.ZoomAt</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365</td></tr>
 <tr><td>74</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
 <tr><td>75</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>76</td><td>map.ZoomAt</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:357</td></tr>
+<tr><td>76</td><td>map.ZoomAt</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365</td></tr>
 <tr><td>76</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
 <tr><td>77</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>77</td><td>map.ResetView</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:327</td></tr>
+<tr><td>77</td><td>map.ResetView</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335</td></tr>
 <tr><td>78</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>80</td><td>map.PanBy</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:344</td></tr>
+<tr><td>80</td><td>map.PanBy</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:352</td></tr>
 <tr><td>80</td><td>new Vector</td><td>unresolved</td><td>None</td></tr>
 <tr><td>80</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>81</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>81</td><td>Field&lt;Vector&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>81</td><td>new Vector</td><td>unresolved</td><td>None</td></tr>
-<tr><td>82</td><td>map.ResetView</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:327</td></tr>
+<tr><td>82</td><td>map.ResetView</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335</td></tr>
 <tr><td>82</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>84</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>84</td><td>new CManualInspectionSelectionEventArgs</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList&lt;string&gt;, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12</td></tr>
@@ -545,12 +545,12 @@
 <tr><td>88</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>88</td><td>Field&lt;HashSet&lt;string&gt;&gt;(view, &quot;_selected&quot;).SetEquals</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.SetEquals(System.Collections.Generic.IEnumerable&lt;string&gt;)</td></tr>
 <tr><td>88</td><td>Field&lt;HashSet&lt;string&gt;&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>89</td><td>map.SelectRectangle</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1504</td></tr>
+<tr><td>89</td><td>map.SelectRectangle</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1556</td></tr>
 <tr><td>89</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
 <tr><td>89</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>90</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>90</td><td>Field&lt;HashSet&lt;string&gt;&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>91</td><td>map.SelectRectangle</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1504</td></tr>
+<tr><td>91</td><td>map.SelectRectangle</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1556</td></tr>
 <tr><td>91</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
 <tr><td>91</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>92</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
@@ -558,7 +558,7 @@
 <tr><td>93</td><td>Field&lt;HashSet&lt;string&gt;&gt;</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>93</td><td>selected.Add</td><td>resolved</td><td>bool System.Collections.Generic.HashSet&lt;string&gt;.Add(string)</td></tr>
 <tr><td>93</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>94</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553</td></tr>
+<tr><td>94</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605</td></tr>
 <tr><td>94</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>95</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>95</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Count</td><td>unresolved</td><td>None</td></tr>
@@ -567,13 +567,13 @@
 <tr><td>95</td><td>x.Header.ToString</td><td>unresolved</td><td>None</td></tr>
 <tr><td>97</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
 <tr><td>97</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>97</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553</td></tr>
+<tr><td>97</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605</td></tr>
 <tr><td>98</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>98</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().All</td><td>unresolved</td><td>None</td></tr>
 <tr><td>98</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;</td><td>unresolved</td><td>None</td></tr>
 <tr><td>99</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
 <tr><td>99</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>99</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553</td></tr>
+<tr><td>99</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605</td></tr>
 <tr><td>100</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>100</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Where(x =&gt; x.Header.ToString()!.StartsWith(&quot;이동&quot;, StringComparison.Ordinal) || x.Header.ToString()!.Contains(&quot;현재 위치&quot;)).All</td><td>unresolved</td><td>None</td></tr>
 <tr><td>100</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Where</td><td>unresolved</td><td>None</td></tr>
@@ -645,7 +645,7 @@
 <tr><td>127</td><td>Set</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>127</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>127</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>127</td><td>map.SelectRectangle</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1504</td></tr>
+<tr><td>127</td><td>map.SelectRectangle</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.SelectRectangle(Rect, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:1556</td></tr>
 <tr><td>127</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
 <tr><td>127</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>128</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
@@ -1155,7 +1155,7 @@
  N3 --&gt;|포함| N6</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L166">MethodDeclaration <code>IntegrationImpact</code> · L166–236</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L166-L236">tests/ManualInspection/UiHarness/Program.cs:166–236</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L166-L236">tests/ManualInspection/UiHarness/Program.cs:166–236</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Program.IntegrationImpact()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1213,7 +1213,7 @@
 <tr><td>190</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
 <tr><td>192</td><td>Invoke</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>192</td><td>new CManualInspectionSelectionEventArgs</td><td>resolved</td><td>Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList&lt;string&gt;, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12</td></tr>
-<tr><td>193</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553</td></tr>
+<tr><td>193</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605</td></tr>
 <tr><td>193</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>194</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Single(i =&gt; i.Header.ToString()!.Contains(&quot;상세&quot;)).RaiseEvent</td><td>unresolved</td><td>None</td></tr>
 <tr><td>194</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Single</td><td>unresolved</td><td>None</td></tr>
@@ -1226,7 +1226,7 @@
 <tr><td>196</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>197</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
 <tr><td>197</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>198</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553</td></tr>
+<tr><td>198</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605</td></tr>
 <tr><td>198</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>199</td><td>Test</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 <tr><td>199</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Single</td><td>unresolved</td><td>None</td></tr>
@@ -1525,7 +1525,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L237">MethodDeclaration <code>Rejects</code> · L237–237</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L237-L237">tests/ManualInspection/UiHarness/Program.cs:237–237</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L237-L237">tests/ManualInspection/UiHarness/Program.cs:237–237</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Program.Rejects(System.Action)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1558,7 +1558,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L238">MethodDeclaration <code>SyncLevels</code> · L238–320</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L238-L320">tests/ManualInspection/UiHarness/Program.cs:238–320</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L238-L320">tests/ManualInspection/UiHarness/Program.cs:238–320</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Program.SyncLevels()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1608,7 +1608,7 @@
 <tr><td>263</td><td>originSamples.Select</td><td>resolved</td><td>System.Collections.Generic.IEnumerable&lt;string&gt; System.Collections.Generic.IEnumerable&lt;Drilling.UI.Views.CManualInspectionUiPoint&gt;.Select&lt;Drilling.UI.Views.CManualInspectionUiPoint, string&gt;(System.Func&lt;Drilling.UI.Views.CManualInspectionUiPoint, string&gt;)</td></tr>
 <tr><td>263</td><td>Brush</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>264</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>264</td><td>CManualInspectionDrawing.AppliedLevel</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1832</td></tr>
+<tr><td>264</td><td>CManualInspectionDrawing.AppliedLevel</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1886</td></tr>
 <tr><td>265</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>265</td><td>Brush</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>266</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
@@ -1677,7 +1677,7 @@
 <tr><td>287</td><td>((TextBlock)view.FindName(&quot;MessageText&quot;)).Text.Contains</td><td>unresolved</td><td>None</td></tr>
 <tr><td>287</td><td>view.FindName</td><td>unresolved</td><td>None</td></tr>
 <tr><td>288</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>289</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553</td></tr>
+<tr><td>289</td><td>map.ShowOperationMenu</td><td>resolved</td><td>void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605</td></tr>
 <tr><td>289</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>289</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Single(i=&gt;i.Header.ToString()==&quot;이동 후 측정&quot;).RaiseEvent</td><td>unresolved</td><td>None</td></tr>
 <tr><td>289</td><td>map.ContextMenu!.Items.OfType&lt;MenuItem&gt;().Single</td><td>unresolved</td><td>None</td></tr>
@@ -1741,9 +1741,9 @@
 <tr><td>301</td><td>x.Header.ToString</td><td>unresolved</td><td>None</td></tr>
 <tr><td>301</td><td>x.Header.ToString()!.Contains</td><td>unresolved</td><td>None</td></tr>
 <tr><td>301</td><td>x.Header.ToString</td><td>unresolved</td><td>None</td></tr>
-<tr><td>302</td><td>CManualInspectionDrawing.AppliedLevel</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1832</td></tr>
+<tr><td>302</td><td>CManualInspectionDrawing.AppliedLevel</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1886</td></tr>
 <tr><td>303</td><td>Test</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
-<tr><td>303</td><td>CManualInspectionDrawing.AppliedLevel</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1832</td></tr>
+<tr><td>303</td><td>CManualInspectionDrawing.AppliedLevel</td><td>resolved</td><td>int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1886</td></tr>
 <tr><td>304</td><td>fake.Replace</td><td>resolved</td><td>void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23</td></tr>
 <tr><td>304</td><td>Pump</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
 <tr><td>304</td><td>Set</td><td>candidate</td><td>AmbiguousSourceDeclarationsOrProjectContainers</td></tr>
@@ -2144,7 +2144,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L261">LocalFunctionStatement <code>Brush</code> · L261–261</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L261-L261">tests/ManualInspection/UiHarness/Program.cs:261–261</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L261-L261">tests/ManualInspection/UiHarness/Program.cs:261–261</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Brush(Drilling.UI.Views.CManualInspectionUiPoint, string, Drilling.UI.Views.CManualInspectionUiSnapshot?)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -2170,7 +2170,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L321">MethodDeclaration <code>LoadResources</code> · L321–334</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L321-L334">tests/ManualInspection/UiHarness/Program.cs:321–334</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L321-L334">tests/ManualInspection/UiHarness/Program.cs:321–334</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Program.LoadResources(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2253,7 +2253,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L335">MethodDeclaration <code>Snapshot</code> · L335–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L335-L349">tests/ManualInspection/UiHarness/Program.cs:335–349</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L335-L349">tests/ManualInspection/UiHarness/Program.cs:335–349</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Views.CManualInspectionUiSnapshot Program.Snapshot(int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2322,7 +2322,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L350">MethodDeclaration <code>ResourceColor</code> · L350–350</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L350-L350">tests/ManualInspection/UiHarness/Program.cs:350–350</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L350-L350">tests/ManualInspection/UiHarness/Program.cs:350–350</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Program.ResourceColor(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2346,7 +2346,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L351">MethodDeclaration <code>Render</code> · L351–355</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L351-L355">tests/ManualInspection/UiHarness/Program.cs:351–355</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L351-L355">tests/ManualInspection/UiHarness/Program.cs:351–355</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Program.Render(FrameworkElement, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2395,7 +2395,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L356">MethodDeclaration <code>Pump</code> · L356–359</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L356-L359">tests/ManualInspection/UiHarness/Program.cs:356–359</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L356-L359">tests/ManualInspection/UiHarness/Program.cs:356–359</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Program.Pump()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2422,7 +2422,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L360">MethodDeclaration <code>Private</code> · L360–360</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L360-L360">tests/ManualInspection/UiHarness/Program.cs:360–360</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L360-L360">tests/ManualInspection/UiHarness/Program.cs:360–360</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>object Program.Private(object, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2449,7 +2449,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L361">MethodDeclaration <code>Slots</code> · L361–363</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L361-L363">tests/ManualInspection/UiHarness/Program.cs:361–363</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L361-L363">tests/ManualInspection/UiHarness/Program.cs:361–363</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;string, Rect&gt; Program.Slots(object)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2487,7 +2487,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L364">MethodDeclaration <code>Field</code> · L364–364</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L364-L364">tests/ManualInspection/UiHarness/Program.cs:364–364</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L364-L364">tests/ManualInspection/UiHarness/Program.cs:364–364</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>T Program.Field&lt;T&gt;(object, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2510,7 +2510,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L365">MethodDeclaration <code>Set</code> · L365–365</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L365-L365">tests/ManualInspection/UiHarness/Program.cs:365–365</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L365-L365">tests/ManualInspection/UiHarness/Program.cs:365–365</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Program.Set(object, string, object)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2538,7 +2538,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L366">MethodDeclaration <code>Invoke</code> · L366–366</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L366-L366">tests/ManualInspection/UiHarness/Program.cs:366–366</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L366-L366">tests/ManualInspection/UiHarness/Program.cs:366–366</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>object? Program.Invoke(object, string, params object[])</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -2566,7 +2566,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L367">MethodDeclaration <code>Test</code> · L367–367</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/Program.cs#L367-L367">tests/ManualInspection/UiHarness/Program.cs:367–367</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/Program.cs#L367-L367">tests/ManualInspection/UiHarness/Program.cs:367–367</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Program.Test(string, bool, object?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>

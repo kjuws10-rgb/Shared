@@ -1,8 +1,21 @@
 # A3 전체 구조·데이터 흐름 상세 안내
 
-> 최신 원본 기준: **2026-12-02 · master Ver2026.11.30.0 · `20f78e62955134bfb69f97bca39bf93ccfaaa30f`**. 이번 Manual Inspection/Review 최종 보정 변경은 [현행 연결 상세](../architecture/11-manual-inspection-ui-and-offset-flow.md)와 함께 읽습니다.
+> 최신 원본 기준: **2026-12-04 · master · 프로젝트 Version 2026.12.3.0 · 1ae1e0ec14397888be6f3d084c575f7c210c34af**. 비교 원본 20f78e62955134bfb69f97bca39bf93ccfaaa30f. 현재 변경과 이전 이력, 정적 설명과 실행 검증을 구분합니다.
 
-## 현재 갱신 · 12.02.0 문서 / 원본 Ver2026.11.30.0
+## 현재 갱신 · 12.04.0 문서 / 원본 Version2026.12.3.0
+
+이번 원본은 표시 전용 최종 Offset 읽기, Monitor 좌표 계획·선택 문맥 캐시, Recipe 격자/클릭 일치, Sample 비가시·미사용 지도 갱신 생략과 선택·포인터 overlay를 보완합니다. 기존 측정·저장·가공 경로를 UI 캐시와 분리해 읽습니다. 실제 성능 수치·설비 빌드·가공 합격을 뜻하지 않습니다.
+
+| 읽을 장 | 이번 핵심 |
+|---|---|
+| [01 시작·조립](01-startup-and-composition.md) | 재표시 갱신·AUTO 기본 안내의 변경 범위 |
+| [02 저장](02-recipe-settings-and-csv.md) | 표시 캐시와 실제 적용 read의 분리 |
+| [03 좌표](03-coordinate-script-and-mof.md) | Monitor 전체 계획과 선택 점 갱신·Recipe 논리 격자 |
+| [06 스레드·그리기](06-threading-snapshots-and-logs.md) | typed 이벤트·worker poll·retained overlay |
+| [07 변경 영향](07-change-impact-and-offline-reference.md) | 변경별 검증·선택 강조 정적 후보 |
+| [11 현재 INSPECTION](11-manual-inspection-ui-and-offset-flow.md) | 보이는 Matrix/Scatter만 갱신·재표시 시나리오 |
+
+## 이전 갱신 · 12.02.0 문서 / 원본 Ver2026.11.30.0
 
 Manual Inspection이 master에 포함됐습니다. 작업 편차Δ와기존B·최종F,초기화상태,새CSV저장과다른화면/Station재준비경계를함께읽습니다. 현재 INSPECTION 탭은 SAMPLE 화면으로, 갱신 F=Δ / 누적 F=B+Δ를 사용자가 선택합니다. 별도 Controller의 B+Δ·Bulk·10단계 Undo API와 현재 탭의 동작을 구분합니다.
 
@@ -16,7 +29,7 @@ Manual Inspection이 master에 포함됐습니다. 작업 편차Δ와기존B·�
 
 이 묶음은 프로그램 시작부터 조건 파일·좌표·Script·Product·장치·동시성까지 연결해서 읽는 상세 장입니다. 파일별 전체 레퍼런스와 함께 사용합니다. 원본 코드에 주석을 추가하거나 장비 프로그램을 변경한 산출물이 아닙니다.
 
-> 기준: `A3Drilling/master` · `20f78e62955134bfb69f97bca39bf93ccfaaa30f`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
+> 기준: `A3Drilling/master` · `1ae1e0ec14397888be6f3d084c575f7c210c34af`. 본 장은 해당 Commit의 소스를 정적으로 읽어 설명합니다. 정식 설비 빌드·장비 연결·가공을 실행한 결과가 아닙니다.
 
 
 | 장 | 설명 |

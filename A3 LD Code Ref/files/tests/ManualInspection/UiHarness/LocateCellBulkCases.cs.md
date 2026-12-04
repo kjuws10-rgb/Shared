@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 8acae8351997349edae73b6da5ca6a835bc77b11dc14137eef510b93b70e7ef9 |
 | 파일 분류 | code |
 | 원본 크기/행 | 17,037 bytes / 165 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -38,7 +38,7 @@
 
 ### MethodDeclaration `LocateCellBulk` · L12–24
 
-[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:12–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L12-L24)
+[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:12–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L12-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -113,7 +113,7 @@ flowchart TD
 
 ### MethodDeclaration `RunLocatedPointChecks` · L26–84
 
-[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:26–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L26-L84)
+[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:26–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L26-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -222,13 +222,13 @@ flowchart TD
 | 76 | Field<bool> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 77 | fake.Replace | resolved | void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23 |
 | 77 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 77 | map.LocatePoint | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.LocatePoint(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1149 |
+| 77 | map.LocatePoint | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.LocatePoint(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1197 |
 | 78 | fake.Replace | resolved | void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23 |
 | 78 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 79 | Field<string?> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 80 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 80 | map.LocatePoint | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.LocatePoint(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1149 |
+| 80 | map.LocatePoint | resolved | bool Drilling.UI.Views.CManualInspectionMapControl.LocatePoint(string) · Drilling.UI/Views/CManualInspectionMapControl.cs:1197 |
 | 82 | window.Close | unresolved | None |
 | 82 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 
@@ -436,7 +436,7 @@ flowchart TD
 
 ### MethodDeclaration `RunOverviewBulkChecks` · L86–122
 
-[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:86–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L86-L122)
+[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:86–122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L86-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -654,7 +654,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Choose` · L95–95
 
-[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L95-L95)
+[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:95–95](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L95-L95)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -693,7 +693,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Save` · L96–96
 
-[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L96-L96)
+[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:96–96](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L96-L96)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -724,7 +724,7 @@ flowchart TD
 
 ### MethodDeclaration `RunSavedFinalReadoutChecks` · L124–164
 
-[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:124–164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L124-L164)
+[tests/ManualInspection/UiHarness/LocateCellBulkCases.cs:124–164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/LocateCellBulkCases.cs#L124-L164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -763,7 +763,7 @@ flowchart TD
 | 144 | final.Text.Contains | unresolved | None |
 | 145 | Test | candidate | OverloadResolutionFailure |
 | 146 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 146 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 146 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 146 | ((SolidColorBrush)CManualInspectionDrawing.PointBrush(view,target,"level",state)).Color.ToString | unresolved | None |
 | 146 | CManualInspectionDrawing.PointBrush | candidate | OverloadResolutionFailure |
 | 147 | Render | candidate | OverloadResolutionFailure |

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | da154b91bd124476ac7e3d06d2fa35ae4275249b1e814f0a55d61239822cb8de |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,803 bytes / 87 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -42,7 +42,7 @@
 
 ### PropertyDeclaration `IsLinked` · L13–14
 
-[Drilling.Common/Review/CManualInspectionResultProjection.cs:13–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L13-L14)
+[Drilling.Common/Review/CManualInspectionResultProjection.cs:13–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L13-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -75,7 +75,7 @@
 
 ### MethodDeclaration `IsKnownGlass` · L16–17
 
-[Drilling.Common/Review/CManualInspectionResultProjection.cs:16–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L16-L17)
+[Drilling.Common/Review/CManualInspectionResultProjection.cs:16–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L16-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -94,7 +94,7 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CManualInspectionResultProjection.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L13-L13) | IsKnownGlass | False |
+| [Drilling.Common/Review/CManualInspectionResultProjection.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L13-L13) | IsKnownGlass | False |
 
 호출하는 대상과 해석 범위:
 
@@ -116,7 +116,7 @@
 
 ### MethodDeclaration `RowKey` · L30–31
 
-[Drilling.Common/Review/CManualInspectionResultProjection.cs:30–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L30-L31)
+[Drilling.Common/Review/CManualInspectionResultProjection.cs:30–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L30-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -137,10 +137,10 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CManualInspectionResultProjection.cs:46–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L46-L47) | RowKey | False |
-| [Drilling.Common/Review/CManualInspectionResultProjection.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L55-L55) | RowKey | False |
-| [Drilling.Common/Review/CManualInspectionResultProjection.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L65-L65) | RowKey | False |
-| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L16-L16) | CManualInspectionResultProjection.RowKey | False |
+| [Drilling.Common/Review/CManualInspectionResultProjection.cs:46–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L46-L47) | RowKey | False |
+| [Drilling.Common/Review/CManualInspectionResultProjection.cs:55–55](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L55-L55) | RowKey | False |
+| [Drilling.Common/Review/CManualInspectionResultProjection.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L65-L65) | RowKey | False |
+| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L16-L16) | CManualInspectionResultProjection.RowKey | False |
 
 호출하는 대상과 해석 범위:
 
@@ -158,7 +158,7 @@
 
 ### MethodDeclaration `IsSameFrame` · L33–41
 
-[Drilling.Common/Review/CManualInspectionResultProjection.cs:33–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L33-L41)
+[Drilling.Common/Review/CManualInspectionResultProjection.cs:33–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L33-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -178,8 +178,8 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CManualInspectionResultProjection.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L54-L54) | IsSameFrame | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L267-L267) | CManualInspectionResultProjection.IsSameFrame | False |
+| [Drilling.Common/Review/CManualInspectionResultProjection.cs:54–54](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L54-L54) | IsSameFrame | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:267–267](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L267-L267) | CManualInspectionResultProjection.IsSameFrame | False |
 
 호출하는 대상과 해석 범위:
 
@@ -207,7 +207,7 @@
 
 ### MethodDeclaration `Merge` · L43–84
 
-[Drilling.Common/Review/CManualInspectionResultProjection.cs:43–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L43-L84)
+[Drilling.Common/Review/CManualInspectionResultProjection.cs:43–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L43-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -228,16 +228,16 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L316-L316) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L48-L48) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L53-L53) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L59-L59) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:75–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L75-L77) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L83-L83) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L20-L20) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/Program.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L41-L41) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/Program.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L42-L42) | CManualInspectionResultProjection.Merge | False |
-| [tests/ManualInspection/ExternalResultsHarness/Program.cs:52–53](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ExternalResultsHarness/Program.cs#L52-L53) | CManualInspectionResultProjection.Merge | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:316–316](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L316-L316) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L48-L48) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:53–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L53-L53) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L59-L59) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:75–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L75-L77) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs:83–83](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/HardeningCases.cs#L83-L83) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/Program.cs:20–20](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L20-L20) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/Program.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L41-L41) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/Program.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L42-L42) | CManualInspectionResultProjection.Merge | False |
+| [tests/ManualInspection/ExternalResultsHarness/Program.cs:52–53](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ExternalResultsHarness/Program.cs#L52-L53) | CManualInspectionResultProjection.Merge | False |
 
 호출하는 대상과 해석 범위:
 
@@ -361,7 +361,7 @@ flowchart TD
 
 ### MethodDeclaration `Normalize` · L86–86
 
-[Drilling.Common/Review/CManualInspectionResultProjection.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L86-L86)
+[Drilling.Common/Review/CManualInspectionResultProjection.cs:86–86](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L86-L86)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -380,7 +380,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CManualInspectionResultProjection.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CManualInspectionResultProjection.cs#L31-L31) | Normalize | False |
+| [Drilling.Common/Review/CManualInspectionResultProjection.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CManualInspectionResultProjection.cs#L31-L31) | Normalize | False |
 
 호출하는 대상과 해석 범위:
 

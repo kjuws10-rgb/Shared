@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 7655e96355fd798d75480819d8050ce057076fbf24cea4bb411b7fba1e8caf95 |
 | 파일 분류 | code |
 | 원본 크기/행 | 8,950 bytes / 120 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -47,7 +47,7 @@
 
 ### MethodDeclaration `RunMonitorDisplayChecks` · L10–82
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:10–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L10-L82)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:10–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L10-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -66,23 +66,23 @@
 | 14 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 14 | new DisplayOffsets | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 15 | DisplayMonitor | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 16 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 16 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 16 | True | candidate | OverloadResolutionFailure |
 | 17 | SetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 17 | DisplayVersion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 18 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 18 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 18 | True | candidate | OverloadResolutionFailure |
-| 20 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 20 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 20 | True | candidate | OverloadResolutionFailure |
 | 21 | SetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 21 | DisplayVersion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 22 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 22 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 22 | True | candidate | OverloadResolutionFailure |
 | 24 | Check | candidate | OverloadResolutionFailure |
 | 26 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 26 | new DisplayOffsets | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 27 | DisplayMonitor | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 28 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 28 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 28 | True | candidate | OverloadResolutionFailure |
 | 29 | True | candidate | OverloadResolutionFailure |
 | 29 | DisplayVersion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -91,10 +91,10 @@
 | 33 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 33 | new DisplayOffsets | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 34 | DisplayMonitor | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 36 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 36 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 36 | True | candidate | OverloadResolutionFailure |
 | 38 | SetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 39 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 39 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 39 | True | candidate | OverloadResolutionFailure |
 | 41 | Check | candidate | OverloadResolutionFailure |
 | 43 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -103,8 +103,8 @@
 | 45 | new TaskCompletionSource | resolved | System.Threading.Tasks.TaskCompletionSource.TaskCompletionSource(System.Threading.Tasks.TaskCreationOptions) |
 | 46 | entered.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
 | 47 | DisplayMonitor | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 48 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
-| 49 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 48 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
+| 49 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 49 | True | candidate | OverloadResolutionFailure |
 | 50 | release.SetResult | resolved | void System.Threading.Tasks.TaskCompletionSource.SetResult() |
 | 50 | True | candidate | OverloadResolutionFailure |
@@ -116,11 +116,11 @@
 | 56 | SetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 57 | SetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 58 | new IOException | resolved | System.IO.IOException.IOException(string?) |
-| 59 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
-| 59 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 59 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
+| 59 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 60 | True | candidate | OverloadResolutionFailure |
 | 60 | GetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 61 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 61 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 61 | True | candidate | OverloadResolutionFailure |
 | 63 | Check | candidate | OverloadResolutionFailure |
 | 65 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -128,9 +128,9 @@
 | 66 | new CancellationTokenSource | resolved | System.Threading.CancellationTokenSource.CancellationTokenSource() |
 | 67 | DisplayMonitor | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 68 | cancel.Cancel | resolved | void System.Threading.CancellationTokenSource.Cancel() |
-| 69 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 69 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 69 | True | candidate | OverloadResolutionFailure |
-| 70 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 70 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 70 | True | candidate | OverloadResolutionFailure |
 | 72 | Check | candidate | OverloadResolutionFailure |
 | 74 | new Fixture | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -141,13 +141,13 @@
 | 77 | SetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 77 | DisplayVersion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 78 | new IOException | resolved | System.IO.IOException.IOException(string?) |
-| 78 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 78 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 78 | True | candidate | OverloadResolutionFailure |
-| 79 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 79 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 79 | True | candidate | OverloadResolutionFailure |
 | 79 | GetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 80 | new IOException | resolved | System.IO.IOException.IOException(string?) |
-| 80 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 80 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 80 | True | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -387,7 +387,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayMonitor` · L84–99
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:84–99](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L84-L99)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:84–99](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L84-L99)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -447,7 +447,7 @@ flowchart TD
 
 ### MethodDeclaration `SetDisplay` · L100–101
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:100–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L100-L101)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:100–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L100-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -486,7 +486,7 @@ flowchart TD
 
 ### MethodDeclaration `GetDisplay` · L102–103
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:102–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L102-L103)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:102–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L102-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -524,7 +524,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayVersion` · L104–105
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:104–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L104-L105)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:104–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L104-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -560,7 +560,7 @@ flowchart TD
 
 ### FieldDeclaration `Saved` · L109–109
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L109-L109)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:109–109](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L109-L109)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -589,7 +589,7 @@ flowchart TD
 
 ### FieldDeclaration `OnRead` · L110–110
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L110-L110)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:110–110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L110-L110)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -604,7 +604,7 @@ flowchart TD
 
 ### FieldDeclaration `Reads` · L111–111
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L111-L111)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:111–111](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L111-L111)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -619,7 +619,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L112–112
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L112-L112)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -634,7 +634,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L113–114
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:113–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L113-L114)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:113–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L113-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -683,7 +683,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNew` · L115–115
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L115-L115)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L115-L115)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -719,7 +719,7 @@ flowchart TD
 
 ### MethodDeclaration `FindSourceApplication` · L116–116
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L116-L116)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -755,7 +755,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewFromSource` · L117–117
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L117-L117)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -793,7 +793,7 @@ flowchart TD
 
 ### MethodDeclaration `RollbackLatest` · L118–118
 
-[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L118-L118)
+[tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorDisplayCases.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

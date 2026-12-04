@@ -3,24 +3,24 @@
   "generatorVersion": "12.02.0",
   "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
   "sourceBranch": "master",
-  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
-  "generatedAt": "2026-12-02T00:33:28.213239+00:00",
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "generatedAt": "2026-12-04T00:39:27.193841+00:00",
   "coverage": {
-    "trackedFiles": 3638,
-    "filePages": 3638,
+    "trackedFiles": 3863,
+    "filePages": 3863,
     "byKind": {
       "build_or_reference": 170,
-      "data_schema": 1627,
+      "data_schema": 1852,
       "code": 1769,
       "binary_reference": 72
     },
     "csharpFiles": 273,
-    "typeCount": 1215,
-    "memberCount": 20222,
-    "callSites": 72714,
-    "sourceLines": 40267543,
+    "typeCount": 1217,
+    "memberCount": 20266,
+    "callSites": 72834,
+    "sourceLines": 41658568,
     "annotatedFiles": 1939,
-    "ragRecords": 384090
+    "ragRecords": 384364
   },
   "semanticScope": {
     "syntax": "All Git-tracked C# files parsed with Roslyn; inactive conditional-compilation branches are reported separately as disabled text.",
@@ -93,32 +93,32 @@
     ]
   },
   "syntaxSummary": {
-    "trackedFiles": 3638,
+    "trackedFiles": 3863,
     "csharpFiles": 273,
-    "sourceLines": 153023,
-    "types": 1215,
-    "members": 20222,
-    "calls": 72714,
-    "operations": 155376,
+    "sourceLines": 153311,
+    "types": 1217,
+    "members": 20266,
+    "calls": 72834,
+    "operations": 155707,
     "callResolution": {
-      "resolved": 51847,
-      "unresolved": 6373,
-      "candidate": 14494
+      "resolved": 51940,
+      "unresolved": 6385,
+      "candidate": 14509
     },
     "compilationDiagnostics": {
-      "Error": 11816,
+      "Error": 11832,
       "Hidden": 704,
-      "Warning": 29,
+      "Warning": 30,
       "Info": 5
     },
     "diagnosticCodes": [
       {
         "code": "CS0246",
-        "count": 3690
+        "count": 3703
       },
       {
         "code": "CS0103",
-        "count": 2777
+        "count": 2776
       },
       {
         "code": "CS0121",
@@ -138,7 +138,7 @@
       },
       {
         "code": "CS1503",
-        "count": 352
+        "count": 353
       },
       {
         "code": "CS0234",
@@ -237,7 +237,7 @@
   "originalSourceModified": false,
   "detailedReview": "Agent-authored and cross-checked static tracing chapters cover selected critical domains; generated per-file/member/line explanations are structural analysis, not human semantic certification",
   "build": "Equipment project not built/executed by documentation generator",
-  "operationalRecords": "CSV and Data JSON runtime bodies omitted; schema and definitions only",
+  "operationalRecords": "All CSV/bak and Data JSON bodies omitted; schemas/aggregate change analysis only",
   "binaryPolicy": "names/path/size/SHA only; no code load or decompilation",
   "retrievalPolicy": "Primary: implementation/configuration and authored manual. Optional: Data generated evidence and docs source reports. JSONL and individual documents retain every record; docs JSON values are not schema-filtered.",
   "extractorVersion": "12.02.0",
@@ -248,11 +248,12 @@
     "bindings": 3029
   },
   "memberScope": "Explicit C# source declarations; compiler-synthesized record/primary-constructor members and WPF-generated fields are not counted. Static XAML named elements/events/bindings are recorded separately in metadata/xaml.",
-  "documentVersion": "12.02.0",
+  "documentVersion": "12.04.0",
   "validation": {
     "status": "passed",
-    "scope": "Documentation coverage/provenance/navigation only; code findings remain open",
+    "scope": "Documentation/source provenance/navigation validation only; static UI candidates and operational validation remain open",
     "staticReport": "validation/static-validation.json",
+    "staticReportScope": "Fresh full validator for current source and generated output; old validation retained under history only",
     "browserReport": "validation/browser-validation.json",
     "diagramReport": "validation/diagram-browser-validation.json",
     "manualReport": "validation/manual-integrated-validation.json",
@@ -260,220 +261,150 @@
     "sourceModelExtractionReport": "validation/source-model-extraction.json",
     "extractorReport": "validation/extractor-regression-validation.json",
     "pythonRegressionReport": "validation/python-regression-validation.json",
+    "modelSourceAuditReport": "validation/model-source-audit.json",
+    "toolInputReport": "validation/tool-consumption-audit.json",
     "crosscheckReports": [
       "validation/manual-ui-crosscheck.json",
-      "validation/review-offset-crosscheck.json"
+      "validation/review-offset-crosscheck.json",
+      "validation/report-content-independent.json"
     ],
     "equipmentBuild": "not_run",
     "equipmentExecution": "not_run",
-    "coreSyntheticTests": {
-      "passed": 300,
-      "failed": 0,
-      "scope": "production core subset; not active SAMPLE provider end-to-end"
-    },
-    "controllerStubHarness": "compile_failed_CS0246_missing_ST_REVIEW_RESULT_LEVEL_SETTINGS",
-    "gitDiffCheck": "Initial full staged text check plus targeted binary-rule/manifest/README check after repair; six PNG index bytes verified.",
     "modelWeightTraining": "not_run",
     "modelInferenceAccuracy": "not_tested",
-    "staticReportScope": "Composite: initial full 19,872,416 evaluations with only 59 source-Markdown navigation errors; targeted formatting repair preserves all record IDs/metadata/source rows and verifies affected JSONL plus complete primary Markdown. Full validator not rerun.",
-    "initialFullReport": "validation/full-static-initial.json",
-    "targetedReport": "validation/markdown-fence-targeted-validation.json",
-    "toolInputReport": "validation/tool-consumption-audit.json",
-    "binaryPackagingReport": "validation/png-packaging-validation.json"
+    "gitDiffCheck": "passed_final_staged_tree_before_publication",
+    "legacyEvidencePolicy": "Only reports linked by this manifest/current validation README describe this run; preserved unlinked legacy reports keep their original source Commit and execution scope."
   },
   "architectureBaseline": {
-    "sharedPath": "20261202_085622_SW아키텍쳐분석/README.md",
-    "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
-    "comparisonBaseCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4"
+    "sharedPath": "20261204_085619_SW아키텍쳐분석/README.md",
+    "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+    "comparisonBaseCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
   },
   "recurringUpdate": {
     "automationId": "a3",
     "timezone": "Asia/Seoul",
     "independentReferenceBaseline": true
   },
-  "manualSourceReview": {
-    "chapters": 19,
-    "navigationGuides": 1,
-    "sourceCitationOccurrences": 1164,
-    "uniqueSourceCitationRanges": 962,
-    "runtimeCertified": false
-  },
-  "offlineTransport": {
-    "optionalMarkdownParts": 139,
-    "jsonlShards": 153,
-    "primarySourceRecords": 26654,
-    "recordBodiesTruncated": false,
-    "splitAtRecordBoundaries": true,
-    "approximatePartBytes": 8000000
-  },
   "evidenceRedaction": [
     {
       "report": "static-validation.json",
-      "privateEvidenceSha256": "f16880a1aea9227718650183d749670ff6f812a1cdaf751e8fe3d88257b25dc6",
-      "publishedSha256": "f16880a1aea9227718650183d749670ff6f812a1cdaf751e8fe3d88257b25dc6",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "browser-validation.json",
-      "privateEvidenceSha256": "d694acd47f9b66265527584f62bdc1560472985520f58319edcf4e6c2d50434d",
-      "publishedSha256": "78835c0b3dfa4eab7fb1ec93d61c6d50e345b9e8c03820141dbd78bae3eeda42",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "diagram-browser-validation.json",
-      "privateEvidenceSha256": "6d4d51c8cbd35b7763d103ed05ac94dd2758a78f532b8e41c17b831ccf3bd672",
-      "publishedSha256": "66ab6fa394990cb33bd0add80bbeeec429aa9e111b26a1962e667107ec242407",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "manual-integrated-validation.json",
-      "privateEvidenceSha256": "e81742d2cf04e982abfeb6b215fe4efd083d84b5c38227fc9f8bb9ad926e4edf",
-      "publishedSha256": "dc85c9ea85ef7a899ba9731a6614855f89093f99879bd6eeef67417f2fb7215f",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "report-content-independent.json",
-      "privateEvidenceSha256": "e5e92e57a5704075bcd90ab222490b0289ac6504867bd1f7d618cd95f1f2c95c",
-      "publishedSha256": "75bd65d9f28be9e7449bc3ecdd02cd715541804c9a121426c7d45c22eb488299",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "model-source-audit.json",
-      "privateEvidenceSha256": "a9d80fd5d2d75c1d28ca65b3c0c591c01ab9b9cf425087038c03d4f14c764db9",
-      "publishedSha256": "a9d80fd5d2d75c1d28ca65b3c0c591c01ab9b9cf425087038c03d4f14c764db9",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "publication-privacy-check.json",
-      "privateEvidenceSha256": "63ae7ca597bd4c9446cff056566500ff8f1ae463c82f1163695e18eb926bd5db",
-      "publishedSha256": "63ae7ca597bd4c9446cff056566500ff8f1ae463c82f1163695e18eb926bd5db",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "manual-formatting-audit.json",
-      "privateEvidenceSha256": "fb457f8158fbad8f3277ed461d1f75b95bcb178cfc6f8dfd7dfad50de2ae0bed",
-      "publishedSha256": "fb457f8158fbad8f3277ed461d1f75b95bcb178cfc6f8dfd7dfad50de2ae0bed",
+      "privateEvidenceSha256": "e758b7c06bf4bb3d7b4a364b4b7b7e9140b1e434d222bc714cac17e621e59ce0",
+      "publishedSha256": "357e723f246236ee12ea9216fec2d924a9662c46f6ef77831042e9c434902e2b",
       "privatePathsRedacted": true
     },
     {
       "report": "tool-consumption-audit.json",
-      "privateEvidenceSha256": "8ac7020178fb9f9f2eed0597b011baf47cd04fe2cfebead828fe268996f3a4d2",
-      "publishedSha256": "8ac7020178fb9f9f2eed0597b011baf47cd04fe2cfebead828fe268996f3a4d2",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "markdown-fence-targeted-validation.json",
-      "privateEvidenceSha256": "acbda4911a8d41371509bba81d69319b149fe272eb20e2d123f1a13f529cb7fa",
-      "publishedSha256": "acbda4911a8d41371509bba81d69319b149fe272eb20e2d123f1a13f529cb7fa",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "tool-validation-summary.json",
-      "privateEvidenceSha256": "0296221bc91ee91bb30897aadc767efc44f874b94ae43a86217e4d36f5ac8098",
-      "publishedSha256": "0296221bc91ee91bb30897aadc767efc44f874b94ae43a86217e4d36f5ac8098",
+      "privateEvidenceSha256": "d2c22ce34cf65ef82b97637b641f989ce62bc792f94294db272219988fa092e7",
+      "publishedSha256": "d2c22ce34cf65ef82b97637b641f989ce62bc792f94294db272219988fa092e7",
       "privatePathsRedacted": true
     },
     {
       "report": "extractor-regression-validation.json",
-      "privateEvidenceSha256": "f4cd199eb4f4ccbc21f04095e7a04f1a0d8a4482b7f267b1627027ab14a8cdfc",
-      "publishedSha256": "f4cd199eb4f4ccbc21f04095e7a04f1a0d8a4482b7f267b1627027ab14a8cdfc",
+      "privateEvidenceSha256": "57ddd57882aa5ee3061bd448d7737a020142a02cbd593ed624e9a289c11df089",
+      "publishedSha256": "57ddd57882aa5ee3061bd448d7737a020142a02cbd593ed624e9a289c11df089",
       "privatePathsRedacted": true
     },
     {
       "report": "python-regression-validation.json",
-      "privateEvidenceSha256": "61c93b23ac927dff40f9a3ebe517e1b82aaa7ffe72a3f10d9aed7c66b83b3289",
-      "publishedSha256": "61c93b23ac927dff40f9a3ebe517e1b82aaa7ffe72a3f10d9aed7c66b83b3289",
+      "privateEvidenceSha256": "1ff127a50f4cdeb642120c8e47e1ec6c3b7f641732aa8f70cec1c6ae4f2d5204",
+      "publishedSha256": "1ff127a50f4cdeb642120c8e47e1ec6c3b7f641732aa8f70cec1c6ae4f2d5204",
       "privatePathsRedacted": true
     },
     {
-      "report": "source-model-extraction.json",
-      "privateEvidenceSha256": "beffe0e9b02fd957daeeb3d959c7033e61491cd9030a9105d721e19ed0000ef7",
-      "publishedSha256": "1743705aeb679b1038e822e4f02f6ef22ac38e9cc210f4ac3e42f5f4c83d48fd",
+      "report": "model-source-audit.json",
+      "privateEvidenceSha256": "a719300d86128d1fc7ea236cac9f782de710f9e95fe66d5b49fe5e09eb4d58ce",
+      "publishedSha256": "a719300d86128d1fc7ea236cac9f782de710f9e95fe66d5b49fe5e09eb4d58ce",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "browser-validation.json",
+      "privateEvidenceSha256": "b17a930504ed1af5549af4e7c71a49148d6af3416a158e5c8b55edd0d0a3026f",
+      "publishedSha256": "6e4d81a548dcfb267919478887e7eabd39656bde3fb315713662eca0a77ee843",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "diagram-browser-validation.json",
+      "privateEvidenceSha256": "742661ebec79edb85b6dadca79812255c7e06f7970f889f5a7e64354c1b18269",
+      "publishedSha256": "1852db31b5d889915b084891a58debeb6227af383c83c1d59edcf6952f2f9920",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "manual-integrated-validation.json",
+      "privateEvidenceSha256": "38e8443c484a20b23fb24a8b88c7caacd87ac6e78f53a76e6e082b7c54ebf7d9",
+      "publishedSha256": "38e8443c484a20b23fb24a8b88c7caacd87ac6e78f53a76e6e082b7c54ebf7d9",
+      "privatePathsRedacted": true
+    },
+    {
+      "report": "publication-privacy-check.json",
+      "privateEvidenceSha256": "324aeaaa9df40d288e78d95233010b8edca024924d783e69e38a875acce1f931",
+      "publishedSha256": "edcad5540da4df344c786a529ed91a3d4c39a6229167341c4c9126263a888be9",
       "privatePathsRedacted": true
     },
     {
       "report": "manual-ui-crosscheck.json",
-      "privateEvidenceSha256": "1999cdb763153ab08f7ede6daa1249bfe27e63dd3fe071c02a25c981ec4bb1e1",
-      "publishedSha256": "7210c8ea3f49f70104d034cc78a20ed204709f681bac4519c1deb1c38d81616c",
+      "privateEvidenceSha256": "70ac9ad0b82ab04faffdbb5a577a46f723f9a32c31d8496c44cb55ad6abc8462",
+      "publishedSha256": "424e94ab45c4dd420282950a85ebfe0d27051d150477704af4cfd2879bd693b1",
       "privatePathsRedacted": true
     },
     {
       "report": "review-offset-crosscheck.json",
-      "privateEvidenceSha256": "c9fc3881200b818867064c2f4ac3fd48cd63b15755ce6f183c98a882bf4b49ca",
-      "publishedSha256": "fa194d57c7fab440274516baf943a6813ac1797f7df8e8f826aa28ae1d424aaf",
+      "privateEvidenceSha256": "5aef7c984169dc45dacec599c27bae4b7f6cced6cb85fa1cd24bb5aef0b6922a",
+      "publishedSha256": "6a1226886444973dfdff9c1046cce54e4bd2b3aa9b79e64a48828cc328883359",
       "privatePathsRedacted": true
     },
     {
-      "report": "source-classification-review.json",
-      "privateEvidenceSha256": "88632fbe2d6601128ee3260ac52b93c815e6f81fe4814b6e81cdde667ca99b19",
-      "publishedSha256": "88632fbe2d6601128ee3260ac52b93c815e6f81fe4814b6e81cdde667ca99b19",
+      "report": "report-content-independent.json",
+      "privateEvidenceSha256": "3591e67238a699b9c3bea8c1892e073f1a861055e663ee90fa765904a60f88fa",
+      "publishedSha256": "73d345e9356c89437f1cc192c4a26b080dffc88854af46c28213629d3b22a41c",
       "privatePathsRedacted": true
     },
     {
-      "report": "extractor-initial-failure.json",
-      "privateEvidenceSha256": "73211df59bf85ce477b948fa1ae7e76ab8067f75ee1656f9328424e77b90ab92",
-      "publishedSha256": "73211df59bf85ce477b948fa1ae7e76ab8067f75ee1656f9328424e77b90ab92",
+      "report": "source-model-extraction.json",
+      "privateEvidenceSha256": "31f0a12402518b2045a9135cc5f1b876fd80156b6baed7a57f15d4106d2e7946",
+      "publishedSha256": "31f0a12402518b2045a9135cc5f1b876fd80156b6baed7a57f15d4106d2e7946",
       "privatePathsRedacted": true
     },
     {
-      "report": "core-test-summary.json",
-      "privateEvidenceSha256": "4313318f223ad856551e22833759bbe6744fd9fc69de9f62aa48f7143cebe82b",
-      "publishedSha256": "da1810b5b23867317e510200bf8fd53096f52db9303abfb45637c33b26127dba",
+      "report": "source-model-verification.json",
+      "privateEvidenceSha256": "e4f347ea8f87199b7c3a8c97f4b5d550b7357b7e9c4563fee2e3f8c4cfc3b89b",
+      "publishedSha256": "b2a5da3e7d717ab27fe1b65d970f2bd0fa5c3326355700e5b359b1572f89e855",
       "privatePathsRedacted": true
     },
     {
-      "report": "core-tests.json",
-      "privateEvidenceSha256": "f21142ad16988f3b237430019aa0d17069f7c849eefd63d6afe301b3dd93a240",
-      "publishedSha256": "3cca99c6c880d67f5996171107e922c27df6a3e5264e4dd02ab5535abcec30c4",
+      "report": "generation-run.json",
+      "privateEvidenceSha256": "47168e4282992e64e1e5243719a6ac2f7a713817c769a95569dd67abc5b93f57",
+      "publishedSha256": "47168e4282992e64e1e5243719a6ac2f7a713817c769a95569dd67abc5b93f57",
       "privatePathsRedacted": true
     },
     {
-      "report": "controller-test-summary.json",
-      "privateEvidenceSha256": "28909a8db3e111cef27208b7e043a42cc42e3af1a9052c7e5687a51b46719562",
-      "publishedSha256": "6be890ff2935f746d450ad3e73cd78ca1ec2adc99023ad75678318f950005caa",
+      "report": "static-validation-run.json",
+      "privateEvidenceSha256": "9c70049722ea97128ae4d680ea706adaae0a2bdd842db67ba3a1961c034005ec",
+      "publishedSha256": "9c70049722ea97128ae4d680ea706adaae0a2bdd842db67ba3a1961c034005ec",
       "privatePathsRedacted": true
     },
     {
-      "report": "manual-copy-strict-initial.json",
-      "privateEvidenceSha256": "af458baa0fb3e475190e2a290d61e9551ed912e6470fc6394ab232a727c2c93a",
-      "publishedSha256": "af458baa0fb3e475190e2a290d61e9551ed912e6470fc6394ab232a727c2c93a",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "generation-launcher-scope.json",
-      "privateEvidenceSha256": "8d8343f6baf383ca28b66070bd500b9e3ad0c14e2c1cd9f1bcf8871d1af09158",
-      "publishedSha256": "8d8343f6baf383ca28b66070bd500b9e3ad0c14e2c1cd9f1bcf8871d1af09158",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "full-static-initial.json",
-      "privateEvidenceSha256": "80a54e85932eebfe76f45aacd36777d4d31982ed353f29a3dca3765c5bb08c71",
-      "publishedSha256": "83d66b70b7bcafb9662d2cc873014419806f66ef632f493fd6d985be35765c88",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "browser-validation.initial.json",
-      "privateEvidenceSha256": "90980ee7f9406810e9a3e7bfbe51adb6c58ffc5833716ec479ae838f3ed14d0d",
-      "publishedSha256": "18bdb1b9446d20edacd9e61474887902a405b79b1c878f493f107ca8345e3e8e",
+      "report": "manual-consumed-snapshot.json",
+      "privateEvidenceSha256": "0b4a4de5b25c465790e6abbee525ab7f627b3c3f6d2343a950268d31fad376fe",
+      "publishedSha256": "0b4a4de5b25c465790e6abbee525ab7f627b3c3f6d2343a950268d31fad376fe",
       "privatePathsRedacted": true
     },
     {
       "report": "tools-final-hashes.json",
-      "privateEvidenceSha256": "1bf3a0a359ba419c7b15587f975d0b4cfcf7a2379b94cfce369a058d816a2ee4",
-      "publishedSha256": "1bf3a0a359ba419c7b15587f975d0b4cfcf7a2379b94cfce369a058d816a2ee4",
+      "privateEvidenceSha256": "90d78c6be448644597475d61af994bf75992dcce80c83d01cc51d855cb6b2ea0",
+      "publishedSha256": "90d78c6be448644597475d61af994bf75992dcce80c83d01cc51d855cb6b2ea0",
       "privatePathsRedacted": true
     },
     {
-      "report": "markdown-fence-tools-update.json",
-      "privateEvidenceSha256": "f37fdb9cd7fc6b8e8287f21ea949c3a9e9bf711523b1f78aa2ad352b24d8244d",
-      "publishedSha256": "f37fdb9cd7fc6b8e8287f21ea949c3a9e9bf711523b1f78aa2ad352b24d8244d",
-      "privatePathsRedacted": true
-    },
-    {
-      "report": "full-static-initial-run.json",
-      "privateEvidenceSha256": "d15fec30706d8b9105f64805973884b23bf832381055115019e6e19b0c3538b6",
-      "publishedSha256": "d15fec30706d8b9105f64805973884b23bf832381055115019e6e19b0c3538b6",
+      "report": "source-classification-counts.json",
+      "privateEvidenceSha256": "9abddba78931c37d831f0e090781afa2687d92814a4813b643e4644a493a4d76",
+      "publishedSha256": "9abddba78931c37d831f0e090781afa2687d92814a4813b643e4644a493a4d76",
       "privatePathsRedacted": true
     }
-  ]
+  ],
+  "manualSourceReview": {
+    "chapters": 19,
+    "navigationGuides": 1,
+    "sourceLinks": 1244,
+    "runtimeCertified": false
+  }
 }

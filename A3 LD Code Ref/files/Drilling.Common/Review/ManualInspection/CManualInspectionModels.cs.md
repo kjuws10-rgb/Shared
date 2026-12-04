@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 534ec2c0cadcd95d147dcd1a63d7db897aadaf8e7f67928c7fa2b6a9c310838b |
 | 파일 분류 | code |
 | 원본 크기/행 | 19,202 bytes / 303 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -328,7 +328,7 @@
 
 ### PropertyDeclaration `Zero` · L8–8
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L8-L8)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -355,7 +355,7 @@
 
 ### PropertyDeclaration `IsFinite` · L9–9
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L9-L9)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:9–9](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L9-L9)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -384,7 +384,7 @@
 
 ### PropertyDeclaration `LineageValid` · L15–15
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L15-L15)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -399,7 +399,7 @@
 
 ### GetAccessorDeclaration `get_LineageValid` · L15–15
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L15-L15)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -414,7 +414,7 @@
 
 ### InitAccessorDeclaration `set_LineageValid` · L15–15
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L15-L15)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -435,7 +435,7 @@
 
 ### PropertyDeclaration `SourceResultPath` · L16–16
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L16-L16)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -450,7 +450,7 @@
 
 ### GetAccessorDeclaration `get_SourceResultPath` · L16–16
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L16-L16)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -465,7 +465,7 @@
 
 ### InitAccessorDeclaration `set_SourceResultPath` · L16–16
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L16-L16)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -486,7 +486,7 @@
 
 ### PropertyDeclaration `ScannerErrorXUm` · L31–31
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L31-L31)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -501,7 +501,7 @@
 
 ### GetAccessorDeclaration `get_ScannerErrorXUm` · L31–31
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L31-L31)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -516,7 +516,7 @@
 
 ### InitAccessorDeclaration `set_ScannerErrorXUm` · L31–31
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L31-L31)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -537,7 +537,7 @@
 
 ### PropertyDeclaration `ScannerErrorYUm` · L32–32
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L32-L32)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -552,7 +552,7 @@
 
 ### GetAccessorDeclaration `get_ScannerErrorYUm` · L32–32
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L32-L32)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -567,7 +567,7 @@
 
 ### InitAccessorDeclaration `set_ScannerErrorYUm` · L32–32
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L32-L32)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -588,7 +588,7 @@
 
 ### PropertyDeclaration `RawData` · L33–33
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L33-L33)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -603,7 +603,7 @@
 
 ### GetAccessorDeclaration `get_RawData` · L33–33
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L33-L33)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -618,7 +618,7 @@
 
 ### InitAccessorDeclaration `set_RawData` · L33–33
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L33-L33)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -639,7 +639,7 @@
 
 ### PropertyDeclaration `MeasuredAt` · L34–34
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L34-L34)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -654,7 +654,7 @@
 
 ### GetAccessorDeclaration `get_MeasuredAt` · L34–34
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L34-L34)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -669,7 +669,7 @@
 
 ### InitAccessorDeclaration `set_MeasuredAt` · L34–34
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L34-L34)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -690,7 +690,7 @@
 
 ### PropertyDeclaration `CoordinateSignature` · L41–41
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L41-L41)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -705,7 +705,7 @@
 
 ### GetAccessorDeclaration `get_CoordinateSignature` · L41–41
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L41-L41)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -720,7 +720,7 @@
 
 ### InitAccessorDeclaration `set_CoordinateSignature` · L41–41
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L41-L41)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -741,7 +741,7 @@
 
 ### PropertyDeclaration `ReferenceMeasurementToken` · L42–42
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L42-L42)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -756,7 +756,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceMeasurementToken` · L42–42
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L42-L42)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -771,7 +771,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceMeasurementToken` · L42–42
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L42-L42)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -792,7 +792,7 @@
 
 ### PropertyDeclaration `OriginalSource` · L43–43
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L43-L43)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -807,7 +807,7 @@
 
 ### GetAccessorDeclaration `get_OriginalSource` · L43–43
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L43-L43)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -822,7 +822,7 @@
 
 ### InitAccessorDeclaration `set_OriginalSource` · L43–43
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L43-L43)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -843,7 +843,7 @@
 
 ### PropertyDeclaration `CopiedFromKey` · L45–45
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L45-L45)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -864,7 +864,7 @@
 
 ### GetAccessorDeclaration `get_CopiedFromKey` · L45–45
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L45-L45)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -879,7 +879,7 @@
 
 ### InitAccessorDeclaration `set_CopiedFromKey` · L45–45
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L45-L45)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -900,7 +900,7 @@
 
 ### PropertyDeclaration `ReferenceValueKind` · L46–46
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L46-L46)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -915,7 +915,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceValueKind` · L46–46
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L46-L46)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -930,7 +930,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceValueKind` · L46–46
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L46-L46)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:46–46](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L46-L46)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -951,7 +951,7 @@
 
 ### PropertyDeclaration `ReferenceValueSource` · L47–47
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L47-L47)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -966,7 +966,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceValueSource` · L47–47
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L47-L47)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -981,7 +981,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceValueSource` · L47–47
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L47-L47)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L47-L47)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1002,7 +1002,7 @@
 
 ### PropertyDeclaration `BasisRevisionId` · L48–48
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L48-L48)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1017,7 +1017,7 @@
 
 ### GetAccessorDeclaration `get_BasisRevisionId` · L48–48
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L48-L48)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1032,7 +1032,7 @@
 
 ### InitAccessorDeclaration `set_BasisRevisionId` · L48–48
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L48-L48)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1053,7 +1053,7 @@
 
 ### PropertyDeclaration `ReferenceValueProof` · L49–49
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L49-L49)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1068,7 +1068,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceValueProof` · L49–49
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L49-L49)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1083,7 +1083,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceValueProof` · L49–49
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L49-L49)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1104,7 +1104,7 @@
 
 ### PropertyDeclaration `RecipeId` · L56–56
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L56-L56)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1119,7 +1119,7 @@
 
 ### GetAccessorDeclaration `get_RecipeId` · L56–56
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L56-L56)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1134,7 +1134,7 @@
 
 ### InitAccessorDeclaration `set_RecipeId` · L56–56
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L56-L56)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:56–56](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L56-L56)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1155,7 +1155,7 @@
 
 ### PropertyDeclaration `OriginalSource` · L57–57
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L57-L57)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1170,7 +1170,7 @@
 
 ### GetAccessorDeclaration `get_OriginalSource` · L57–57
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L57-L57)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1185,7 +1185,7 @@
 
 ### InitAccessorDeclaration `set_OriginalSource` · L57–57
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L57-L57)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:57–57](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L57-L57)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1206,7 +1206,7 @@
 
 ### PropertyDeclaration `SubjectPointKey` · L65–65
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L65-L65)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1221,7 +1221,7 @@
 
 ### GetAccessorDeclaration `get_SubjectPointKey` · L65–65
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L65-L65)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1236,7 +1236,7 @@
 
 ### InitAccessorDeclaration `set_SubjectPointKey` · L65–65
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L65-L65)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:65–65](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L65-L65)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1257,7 +1257,7 @@
 
 ### PropertyDeclaration `OriginalSource` · L66–66
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L66-L66)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1272,7 +1272,7 @@
 
 ### GetAccessorDeclaration `get_OriginalSource` · L66–66
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L66-L66)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1287,7 +1287,7 @@
 
 ### InitAccessorDeclaration `set_OriginalSource` · L66–66
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L66-L66)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L66-L66)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1308,7 +1308,7 @@
 
 ### PropertyDeclaration `ObservedSource` · L67–67
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L67-L67)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1323,7 +1323,7 @@
 
 ### GetAccessorDeclaration `get_ObservedSource` · L67–67
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L67-L67)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1338,7 +1338,7 @@
 
 ### InitAccessorDeclaration `set_ObservedSource` · L67–67
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L67-L67)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L67-L67)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1359,7 +1359,7 @@
 
 ### PropertyDeclaration `ObservedCoordinateSignature` · L68–68
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L68-L68)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1374,7 +1374,7 @@
 
 ### GetAccessorDeclaration `get_ObservedCoordinateSignature` · L68–68
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L68-L68)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1389,7 +1389,7 @@
 
 ### InitAccessorDeclaration `set_ObservedCoordinateSignature` · L68–68
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L68-L68)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:68–68](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L68-L68)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1410,7 +1410,7 @@
 
 ### PropertyDeclaration `ObservedValueProof` · L69–69
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L69-L69)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1425,7 +1425,7 @@
 
 ### GetAccessorDeclaration `get_ObservedValueProof` · L69–69
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L69-L69)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1440,7 +1440,7 @@
 
 ### InitAccessorDeclaration `set_ObservedValueProof` · L69–69
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L69-L69)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:69–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L69-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1461,7 +1461,7 @@
 
 ### PropertyDeclaration `ValueProof` · L70–70
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L70-L70)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1476,7 +1476,7 @@
 
 ### GetAccessorDeclaration `get_ValueProof` · L70–70
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L70-L70)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1491,7 +1491,7 @@
 
 ### InitAccessorDeclaration `set_ValueProof` · L70–70
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L70-L70)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:70–70](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L70-L70)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1512,7 +1512,7 @@
 
 ### PropertyDeclaration `Row` · L80–80
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L80-L80)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1527,7 +1527,7 @@
 
 ### GetAccessorDeclaration `get_Row` · L80–80
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L80-L80)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1542,7 +1542,7 @@
 
 ### InitAccessorDeclaration `set_Row` · L80–80
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L80-L80)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:80–80](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L80-L80)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1563,7 +1563,7 @@
 
 ### PropertyDeclaration `Column` · L81–81
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L81-L81)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1578,7 +1578,7 @@
 
 ### GetAccessorDeclaration `get_Column` · L81–81
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L81-L81)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1593,7 +1593,7 @@
 
 ### InitAccessorDeclaration `set_Column` · L81–81
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L81-L81)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:81–81](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L81-L81)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1614,7 +1614,7 @@
 
 ### PropertyDeclaration `Masked` · L82–82
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L82-L82)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1629,7 +1629,7 @@
 
 ### GetAccessorDeclaration `get_Masked` · L82–82
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L82-L82)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1644,7 +1644,7 @@
 
 ### InitAccessorDeclaration `set_Masked` · L82–82
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L82-L82)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:82–82](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L82-L82)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1665,7 +1665,7 @@
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialized` · L83–84
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:83–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L83-L84)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:83–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L83-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1680,7 +1680,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementOffsetInitialized` · L84–84
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L84-L84)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1695,7 +1695,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementOffsetInitialized` · L84–84
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L84-L84)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L84-L84)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1716,7 +1716,7 @@
 
 ### PropertyDeclaration `HasAppliedOffsetEvidence` · L86–87
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:86–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L86-L87)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:86–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L86-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1737,7 +1737,7 @@
 
 ### GetAccessorDeclaration `get_HasAppliedOffsetEvidence` · L87–87
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L87-L87)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1752,7 +1752,7 @@
 
 ### InitAccessorDeclaration `set_HasAppliedOffsetEvidence` · L87–87
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L87-L87)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:87–87](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L87-L87)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1773,7 +1773,7 @@
 
 ### PropertyDeclaration `IsMeasurementStateCleared` · L89–90
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:89–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L89-L90)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:89–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L89-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1794,7 +1794,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementStateCleared` · L90–90
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L90-L90)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1809,7 +1809,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementStateCleared` · L90–90
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L90-L90)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:90–90](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L90-L90)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1830,7 +1830,7 @@
 
 ### PropertyDeclaration `StateCopySource` · L91–92
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:91–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L91-L92)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:91–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L91-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1845,7 +1845,7 @@
 
 ### GetAccessorDeclaration `get_StateCopySource` · L92–92
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L92-L92)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1860,7 +1860,7 @@
 
 ### InitAccessorDeclaration `set_StateCopySource` · L92–92
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L92-L92)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:92–92](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L92-L92)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1881,7 +1881,7 @@
 
 ### PropertyDeclaration `OperatorResult` · L93–94
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:93–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L93-L94)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:93–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L93-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1896,7 +1896,7 @@
 
 ### GetAccessorDeclaration `get_OperatorResult` · L94–94
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L94-L94)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1911,7 +1911,7 @@
 
 ### InitAccessorDeclaration `set_OperatorResult` · L94–94
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L94-L94)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:94–94](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L94-L94)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1932,7 +1932,7 @@
 
 ### PropertyDeclaration `ArchivedOperatorResult` · L96–97
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:96–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L96-L97)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:96–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L96-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1953,7 +1953,7 @@
 
 ### GetAccessorDeclaration `get_ArchivedOperatorResult` · L97–97
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L97-L97)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1968,7 +1968,7 @@
 
 ### InitAccessorDeclaration `set_ArchivedOperatorResult` · L97–97
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L97-L97)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L97-L97)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1989,7 +1989,7 @@
 
 ### PropertyDeclaration `MeasurementStateChangedAt` · L99–100
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:99–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L99-L100)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:99–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L99-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2010,7 +2010,7 @@
 
 ### GetAccessorDeclaration `get_MeasurementStateChangedAt` · L100–100
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L100-L100)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2025,7 +2025,7 @@
 
 ### InitAccessorDeclaration `set_MeasurementStateChangedAt` · L100–100
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L100-L100)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L100-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2046,7 +2046,7 @@
 
 ### PropertyDeclaration `Judge` · L101–101
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L101-L101)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2061,7 +2061,7 @@
 
 ### GetAccessorDeclaration `get_Judge` · L101–101
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L101-L101)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2076,7 +2076,7 @@
 
 ### InitAccessorDeclaration `set_Judge` · L101–101
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L101-L101)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:101–101](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L101-L101)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2097,7 +2097,7 @@
 
 ### PropertyDeclaration `Source` · L102–102
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L102-L102)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2112,7 +2112,7 @@
 
 ### GetAccessorDeclaration `get_Source` · L102–102
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L102-L102)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2127,7 +2127,7 @@
 
 ### InitAccessorDeclaration `set_Source` · L102–102
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L102-L102)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:102–102](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L102-L102)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2148,7 +2148,7 @@
 
 ### PropertyDeclaration `ErrorXUm` · L103–103
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L103-L103)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2163,7 +2163,7 @@
 
 ### GetAccessorDeclaration `get_ErrorXUm` · L103–103
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L103-L103)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2178,7 +2178,7 @@
 
 ### InitAccessorDeclaration `set_ErrorXUm` · L103–103
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L103-L103)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L103-L103)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2199,7 +2199,7 @@
 
 ### PropertyDeclaration `ErrorYUm` · L104–104
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L104-L104)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2214,7 +2214,7 @@
 
 ### GetAccessorDeclaration `get_ErrorYUm` · L104–104
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L104-L104)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2229,7 +2229,7 @@
 
 ### InitAccessorDeclaration `set_ErrorYUm` · L104–104
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L104-L104)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L104-L104)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2250,7 +2250,7 @@
 
 ### PropertyDeclaration `OriginalMeasurement` · L105–105
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L105-L105)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2265,7 +2265,7 @@
 
 ### GetAccessorDeclaration `get_OriginalMeasurement` · L105–105
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L105-L105)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2280,7 +2280,7 @@
 
 ### InitAccessorDeclaration `set_OriginalMeasurement` · L105–105
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L105-L105)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:105–105](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L105-L105)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2301,7 +2301,7 @@
 
 ### PropertyDeclaration `AdoptedFileMeasurement` · L111–112
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:111–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L111-L112)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:111–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L111-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2326,7 +2326,7 @@
 
 ### GetAccessorDeclaration `get_AdoptedFileMeasurement` · L112–112
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L112-L112)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2341,7 +2341,7 @@
 
 ### InitAccessorDeclaration `set_AdoptedFileMeasurement` · L112–112
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L112-L112)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:112–112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L112-L112)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2362,7 +2362,7 @@
 
 ### PropertyDeclaration `ProxySource` · L113–113
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L113-L113)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2377,7 +2377,7 @@
 
 ### GetAccessorDeclaration `get_ProxySource` · L113–113
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L113-L113)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2392,7 +2392,7 @@
 
 ### InitAccessorDeclaration `set_ProxySource` · L113–113
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L113-L113)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:113–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L113-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2413,7 +2413,7 @@
 
 ### PropertyDeclaration `MeasurementVersion` · L114–114
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L114-L114)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2428,7 +2428,7 @@
 
 ### GetAccessorDeclaration `get_MeasurementVersion` · L114–114
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L114-L114)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2443,7 +2443,7 @@
 
 ### InitAccessorDeclaration `set_MeasurementVersion` · L114–114
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L114-L114)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L114-L114)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2464,7 +2464,7 @@
 
 ### PropertyDeclaration `ExternalObservedAt` · L116–116
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L116-L116)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2485,7 +2485,7 @@
 
 ### GetAccessorDeclaration `get_ExternalObservedAt` · L116–116
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L116-L116)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2500,7 +2500,7 @@
 
 ### InitAccessorDeclaration `set_ExternalObservedAt` · L116–116
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L116-L116)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:116–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L116-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2521,7 +2521,7 @@
 
 ### PropertyDeclaration `OffsetKey` · L117–117
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L117-L117)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:117–117](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L117-L117)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2536,7 +2536,7 @@
 
 ### PropertyDeclaration `HasFiniteError` · L118–118
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L118-L118)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:118–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L118-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2565,7 +2565,7 @@
 
 ### PropertyDeclaration `IsDirectMeasurement` · L120–120
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L120-L120)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:120–120](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L120-L120)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2586,7 +2586,7 @@
 
 ### PropertyDeclaration `CorrectionMeasurement` · L121–122
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:121–122](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L121-L122)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:121–122](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L121-L122)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2607,7 +2607,7 @@
 
 ### EnumMemberDeclaration `Draft` · L125–125
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2622,7 +2622,7 @@
 
 ### EnumMemberDeclaration `Validated` · L125–125
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2637,7 +2637,7 @@
 
 ### EnumMemberDeclaration `Invalid` · L125–125
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2652,7 +2652,7 @@
 
 ### EnumMemberDeclaration `Applying` · L125–125
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2667,7 +2667,7 @@
 
 ### EnumMemberDeclaration `Applied` · L125–125
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:125–125](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L125-L125)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2682,7 +2682,7 @@
 
 ### EnumMemberDeclaration `Move` · L126–126
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2697,7 +2697,7 @@
 
 ### EnumMemberDeclaration `Measure` · L126–126
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2712,7 +2712,7 @@
 
 ### EnumMemberDeclaration `MoveMeasure` · L126–126
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2727,7 +2727,7 @@
 
 ### EnumMemberDeclaration `Flying` · L126–126
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2742,7 +2742,7 @@
 
 ### EnumMemberDeclaration `MeasureAndCorrect` · L126–126
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:126–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L126-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2757,7 +2757,7 @@
 
 ### EnumMemberDeclaration `Running` · L127–127
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2772,7 +2772,7 @@
 
 ### EnumMemberDeclaration `Completed` · L127–127
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2787,7 +2787,7 @@
 
 ### EnumMemberDeclaration `Stopped` · L127–127
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2802,7 +2802,7 @@
 
 ### EnumMemberDeclaration `Error` · L127–127
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2817,7 +2817,7 @@
 
 ### EnumMemberDeclaration `CorrectionBlocked` · L127–127
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L127-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2832,7 +2832,7 @@
 
 ### EnumMemberDeclaration `Replace` · L128–128
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L128-L128)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2847,7 +2847,7 @@
 
 ### EnumMemberDeclaration `Accumulate` · L128–128
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L128-L128)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:128–128](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L128-L128)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2862,7 +2862,7 @@
 
 ### PropertyDeclaration `IsOffsetReplacement` · L144–145
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:144–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L144-L145)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:144–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L144-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2877,7 +2877,7 @@
 
 ### GetAccessorDeclaration `get_IsOffsetReplacement` · L145–145
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L145-L145)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2892,7 +2892,7 @@
 
 ### InitAccessorDeclaration `set_IsOffsetReplacement` · L145–145
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L145-L145)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L145-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2913,7 +2913,7 @@
 
 ### PropertyDeclaration `IsMeasurementReplacement` · L147–148
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:147–148](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L147-L148)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:147–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L147-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2934,7 +2934,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementReplacement` · L148–148
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L148-L148)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2949,7 +2949,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementReplacement` · L148–148
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L148-L148)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:148–148](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L148-L148)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2970,7 +2970,7 @@
 
 ### PropertyDeclaration `ReplacementCellNo` · L150–151
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:150–151](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L150-L151)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:150–151](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L150-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2991,7 +2991,7 @@
 
 ### GetAccessorDeclaration `get_ReplacementCellNo` · L151–151
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L151-L151)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L151-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3006,7 +3006,7 @@
 
 ### InitAccessorDeclaration `set_ReplacementCellNo` · L151–151
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L151-L151)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:151–151](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L151-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3027,7 +3027,7 @@
 
 ### PropertyDeclaration `InitializeAllReviewRows` · L153–154
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:153–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L153-L154)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:153–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L153-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3048,7 +3048,7 @@
 
 ### GetAccessorDeclaration `get_InitializeAllReviewRows` · L154–154
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L154-L154)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L154-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3063,7 +3063,7 @@
 
 ### InitAccessorDeclaration `set_InitializeAllReviewRows` · L154–154
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L154-L154)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:154–154](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L154-L154)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3084,7 +3084,7 @@
 
 ### PropertyDeclaration `InitializationOffsetKeys` · L155–155
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L155-L155)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L155-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3099,7 +3099,7 @@
 
 ### GetAccessorDeclaration `get_InitializationOffsetKeys` · L155–155
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L155-L155)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L155-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3114,7 +3114,7 @@
 
 ### InitAccessorDeclaration `set_InitializationOffsetKeys` · L155–155
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L155-L155)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:155–155](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L155-L155)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3135,7 +3135,7 @@
 
 ### PropertyDeclaration `InitializedOffsetKeys` · L156–156
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L156-L156)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L156-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3150,7 +3150,7 @@
 
 ### GetAccessorDeclaration `get_InitializedOffsetKeys` · L156–156
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L156-L156)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L156-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3165,7 +3165,7 @@
 
 ### InitAccessorDeclaration `set_InitializedOffsetKeys` · L156–156
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L156-L156)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:156–156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L156-L156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3186,7 +3186,7 @@
 
 ### PropertyDeclaration `InitializationCellNos` · L157–157
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L157-L157)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L157-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3201,7 +3201,7 @@
 
 ### GetAccessorDeclaration `get_InitializationCellNos` · L157–157
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L157-L157)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L157-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3216,7 +3216,7 @@
 
 ### InitAccessorDeclaration `set_InitializationCellNos` · L157–157
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L157-L157)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L157-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3237,7 +3237,7 @@
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialization` · L158–159
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:158–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L158-L159)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:158–159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L158-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3252,7 +3252,7 @@
 
 ### PropertyDeclaration `IsMeasurementReplacement` · L170–170
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L170-L170)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L170-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3267,7 +3267,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementReplacement` · L170–170
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L170-L170)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L170-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3282,7 +3282,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementReplacement` · L170–170
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L170-L170)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:170–170](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L170-L170)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3303,7 +3303,7 @@
 
 ### PropertyDeclaration `OriginReferenceKey` · L171–171
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L171-L171)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3318,7 +3318,7 @@
 
 ### GetAccessorDeclaration `get_OriginReferenceKey` · L171–171
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L171-L171)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3333,7 +3333,7 @@
 
 ### InitAccessorDeclaration `set_OriginReferenceKey` · L171–171
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L171-L171)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:171–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L171-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3354,7 +3354,7 @@
 
 ### PropertyDeclaration `ReferenceValueToken` · L172–172
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L172-L172)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L172-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3369,7 +3369,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceValueToken` · L172–172
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L172-L172)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L172-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3384,7 +3384,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceValueToken` · L172–172
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L172-L172)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:172–172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L172-L172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3405,7 +3405,7 @@
 
 ### PropertyDeclaration `ReferenceValueKind` · L173–173
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L173-L173)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L173-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3420,7 +3420,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceValueKind` · L173–173
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L173-L173)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L173-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3435,7 +3435,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceValueKind` · L173–173
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L173-L173)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:173–173](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L173-L173)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3456,7 +3456,7 @@
 
 ### PropertyDeclaration `ReferenceValueSource` · L174–174
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L174-L174)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L174-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3471,7 +3471,7 @@
 
 ### GetAccessorDeclaration `get_ReferenceValueSource` · L174–174
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L174-L174)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L174-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3486,7 +3486,7 @@
 
 ### InitAccessorDeclaration `set_ReferenceValueSource` · L174–174
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L174-L174)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:174–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L174-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3507,7 +3507,7 @@
 
 ### PropertyDeclaration `BasisRevisionId` · L175–175
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L175-L175)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3522,7 +3522,7 @@
 
 ### GetAccessorDeclaration `get_BasisRevisionId` · L175–175
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L175-L175)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3537,7 +3537,7 @@
 
 ### InitAccessorDeclaration `set_BasisRevisionId` · L175–175
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L175-L175)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:175–175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L175-L175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3558,7 +3558,7 @@
 
 ### PropertyDeclaration `IsMeasurementReplacement` · L184–184
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L184-L184)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L184-L184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3573,7 +3573,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementReplacement` · L184–184
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L184-L184)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L184-L184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3588,7 +3588,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementReplacement` · L184–184
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L184-L184)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:184–184](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L184-L184)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3609,7 +3609,7 @@
 
 ### PropertyDeclaration `IsOffsetReplacement` · L193–193
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L193-L193)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3624,7 +3624,7 @@
 
 ### GetAccessorDeclaration `get_IsOffsetReplacement` · L193–193
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L193-L193)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3639,7 +3639,7 @@
 
 ### InitAccessorDeclaration `set_IsOffsetReplacement` · L193–193
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L193-L193)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3660,7 +3660,7 @@
 
 ### PropertyDeclaration `IsMeasurementReplacement` · L194–195
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:194–195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L194-L195)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:194–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L194-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3675,7 +3675,7 @@
 
 ### GetAccessorDeclaration `get_IsMeasurementReplacement` · L195–195
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L195-L195)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L195-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3690,7 +3690,7 @@
 
 ### InitAccessorDeclaration `set_IsMeasurementReplacement` · L195–195
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L195-L195)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L195-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3711,7 +3711,7 @@
 
 ### PropertyDeclaration `ReplacementCellNo` · L196–197
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:196–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L196-L197)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:196–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L196-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3726,7 +3726,7 @@
 
 ### GetAccessorDeclaration `get_ReplacementCellNo` · L197–197
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L197-L197)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3741,7 +3741,7 @@
 
 ### InitAccessorDeclaration `set_ReplacementCellNo` · L197–197
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L197-L197)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3762,7 +3762,7 @@
 
 ### PropertyDeclaration `InitializeAllReviewRows` · L198–198
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L198-L198)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L198-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3777,7 +3777,7 @@
 
 ### GetAccessorDeclaration `get_InitializeAllReviewRows` · L198–198
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L198-L198)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L198-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3792,7 +3792,7 @@
 
 ### InitAccessorDeclaration `set_InitializeAllReviewRows` · L198–198
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L198-L198)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:198–198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L198-L198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3813,7 +3813,7 @@
 
 ### PropertyDeclaration `InitializationOffsetKeys` · L199–199
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L199-L199)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L199-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3828,7 +3828,7 @@
 
 ### GetAccessorDeclaration `get_InitializationOffsetKeys` · L199–199
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L199-L199)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L199-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3843,7 +3843,7 @@
 
 ### InitAccessorDeclaration `set_InitializationOffsetKeys` · L199–199
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L199-L199)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:199–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L199-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3864,7 +3864,7 @@
 
 ### PropertyDeclaration `InitializedOffsetKeys` · L200–200
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L200-L200)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L200-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3879,7 +3879,7 @@
 
 ### GetAccessorDeclaration `get_InitializedOffsetKeys` · L200–200
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L200-L200)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L200-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3894,7 +3894,7 @@
 
 ### InitAccessorDeclaration `set_InitializedOffsetKeys` · L200–200
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L200-L200)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:200–200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L200-L200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3915,7 +3915,7 @@
 
 ### PropertyDeclaration `InitializationCellNos` · L201–201
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L201-L201)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L201-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3930,7 +3930,7 @@
 
 ### GetAccessorDeclaration `get_InitializationCellNos` · L201–201
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L201-L201)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L201-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3945,7 +3945,7 @@
 
 ### InitAccessorDeclaration `set_InitializationCellNos` · L201–201
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L201-L201)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:201–201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L201-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3966,7 +3966,7 @@
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialization` · L202–202
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L202-L202)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:202–202](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L202-L202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3981,7 +3981,7 @@
 
 ### PropertyDeclaration `ConsumedMeasurements` · L208–209
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:208–209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L208-L209)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:208–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L208-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4020,7 +4020,7 @@
 
 ### GetAccessorDeclaration `get_ConsumedMeasurements` · L208–208
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L208-L208)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4035,7 +4035,7 @@
 
 ### InitAccessorDeclaration `set_ConsumedMeasurements` · L208–208
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L208-L208)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:208–208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L208-L208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4056,7 +4056,7 @@
 
 ### PropertyDeclaration `InitializedOffsetKeys` · L217–217
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L217-L217)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L217-L217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4077,7 +4077,7 @@
 
 ### GetAccessorDeclaration `get_InitializedOffsetKeys` · L217–217
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L217-L217)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L217-L217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4092,7 +4092,7 @@
 
 ### InitAccessorDeclaration `set_InitializedOffsetKeys` · L217–217
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L217-L217)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:217–217](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L217-L217)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4113,7 +4113,7 @@
 
 ### PropertyDeclaration `TargetHistoryIndex` · L218–218
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L218-L218)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L218-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4128,7 +4128,7 @@
 
 ### GetAccessorDeclaration `get_TargetHistoryIndex` · L218–218
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L218-L218)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L218-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4143,7 +4143,7 @@
 
 ### InitAccessorDeclaration `set_TargetHistoryIndex` · L218–218
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L218-L218)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:218–218](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L218-L218)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4164,7 +4164,7 @@
 
 ### PropertyDeclaration `IsRedo` · L219–219
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L219-L219)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L219-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4179,7 +4179,7 @@
 
 ### GetAccessorDeclaration `get_IsRedo` · L219–219
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L219-L219)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L219-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4194,7 +4194,7 @@
 
 ### InitAccessorDeclaration `set_IsRedo` · L219–219
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L219-L219)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:219–219](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L219-L219)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4215,7 +4215,7 @@
 
 ### PropertyDeclaration `InitializationOffsetKeys` · L221–221
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L221-L221)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L221-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4236,7 +4236,7 @@
 
 ### GetAccessorDeclaration `get_InitializationOffsetKeys` · L221–221
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L221-L221)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L221-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4251,7 +4251,7 @@
 
 ### InitAccessorDeclaration `set_InitializationOffsetKeys` · L221–221
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L221-L221)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:221–221](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L221-L221)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4272,7 +4272,7 @@
 
 ### PropertyDeclaration `ConsumedMeasurements` · L223–224
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:223–224](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L223-L224)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:223–224](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L223-L224)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4307,7 +4307,7 @@
 
 ### GetAccessorDeclaration `get_ConsumedMeasurements` · L223–223
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L223-L223)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L223-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4322,7 +4322,7 @@
 
 ### InitAccessorDeclaration `set_ConsumedMeasurements` · L223–223
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L223-L223)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:223–223](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L223-L223)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4343,7 +4343,7 @@
 
 ### PropertyDeclaration `ExcludedNumeric` · L232–232
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L232-L232)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L232-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4358,7 +4358,7 @@
 
 ### GetAccessorDeclaration `get_ExcludedNumeric` · L232–232
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L232-L232)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L232-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4373,7 +4373,7 @@
 
 ### InitAccessorDeclaration `set_ExcludedNumeric` · L232–232
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L232-L232)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:232–232](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L232-L232)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4394,7 +4394,7 @@
 
 ### PropertyDeclaration `InitializedOffsetKeys` · L240–240
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L240-L240)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4415,7 +4415,7 @@
 
 ### GetAccessorDeclaration `get_InitializedOffsetKeys` · L240–240
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L240-L240)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4430,7 +4430,7 @@
 
 ### InitAccessorDeclaration `set_InitializedOffsetKeys` · L240–240
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L240-L240)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:240–240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L240-L240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4451,7 +4451,7 @@
 
 ### PropertyDeclaration `ScannerXMm` · L259–259
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L259-L259)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4466,7 +4466,7 @@
 
 ### GetAccessorDeclaration `get_ScannerXMm` · L259–259
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L259-L259)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4481,7 +4481,7 @@
 
 ### InitAccessorDeclaration `set_ScannerXMm` · L259–259
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L259-L259)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:259–259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L259-L259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4502,7 +4502,7 @@
 
 ### PropertyDeclaration `ScannerYMm` · L260–260
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L260-L260)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L260-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4517,7 +4517,7 @@
 
 ### GetAccessorDeclaration `get_ScannerYMm` · L260–260
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L260-L260)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L260-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4532,7 +4532,7 @@
 
 ### InitAccessorDeclaration `set_ScannerYMm` · L260–260
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L260-L260)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:260–260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L260-L260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4553,7 +4553,7 @@
 
 ### DelegateDeclaration `ManualInspectionFieldEvaluator` · L262–263
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:262–263](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L262-L263)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:262–263](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L262-L263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4574,14 +4574,14 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1079-L1079) | _fieldEvaluator | True |
-| [Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1758–1758](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1758-L1758) | _fieldEvaluator | True |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1079–1079](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1079-L1079) | _fieldEvaluator | True |
+| [Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs:1758–1758](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionWorkspace.cs#L1758-L1758) | _fieldEvaluator | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### PropertyDeclaration `OperatorResult` · L274–275
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:274–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L274-L275)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:274–275](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L274-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4596,7 +4596,7 @@
 
 ### GetAccessorDeclaration `get_OperatorResult` · L275–275
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L275-L275)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L275-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4611,7 +4611,7 @@
 
 ### InitAccessorDeclaration `set_OperatorResult` · L275–275
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L275-L275)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:275–275](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L275-L275)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4632,7 +4632,7 @@
 
 ### PropertyDeclaration `OffsetEditPreviousCandidate` · L294–295
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:294–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L294-L295)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:294–295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L294-L295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4647,7 +4647,7 @@
 
 ### GetAccessorDeclaration `get_OffsetEditPreviousCandidate` · L295–295
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L295-L295)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L295-L295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4662,7 +4662,7 @@
 
 ### InitAccessorDeclaration `set_OffsetEditPreviousCandidate` · L295–295
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L295-L295)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:295–295](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L295-L295)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4683,7 +4683,7 @@
 
 ### PropertyDeclaration `History` · L296–296
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L296-L296)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L296-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4710,7 +4710,7 @@
 
 ### GetAccessorDeclaration `get_History` · L296–296
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L296-L296)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L296-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4725,7 +4725,7 @@
 
 ### InitAccessorDeclaration `set_History` · L296–296
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L296-L296)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:296–296](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L296-L296)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4746,7 +4746,7 @@
 
 ### PropertyDeclaration `CandidateBackups` · L297–297
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L297-L297)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L297-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4773,7 +4773,7 @@
 
 ### GetAccessorDeclaration `get_CandidateBackups` · L297–297
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L297-L297)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L297-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4788,7 +4788,7 @@
 
 ### InitAccessorDeclaration `set_CandidateBackups` · L297–297
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L297-L297)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:297–297](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L297-L297)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4809,7 +4809,7 @@
 
 ### PropertyDeclaration `ConsumedMeasurementHistory` · L298–298
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L298-L298)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L298-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4836,7 +4836,7 @@
 
 ### GetAccessorDeclaration `get_ConsumedMeasurementHistory` · L298–298
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L298-L298)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L298-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4851,7 +4851,7 @@
 
 ### InitAccessorDeclaration `set_ConsumedMeasurementHistory` · L298–298
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L298-L298)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:298–298](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L298-L298)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4872,7 +4872,7 @@
 
 ### PropertyDeclaration `OffsetTimelineRevisionIds` · L300–300
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L300-L300)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L300-L300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4893,7 +4893,7 @@
 
 ### GetAccessorDeclaration `get_OffsetTimelineRevisionIds` · L300–300
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L300-L300)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L300-L300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4908,7 +4908,7 @@
 
 ### InitAccessorDeclaration `set_OffsetTimelineRevisionIds` · L300–300
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L300-L300)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:300–300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L300-L300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4929,7 +4929,7 @@
 
 ### PropertyDeclaration `OffsetHistoryCursor` · L302–302
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L302-L302)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L302-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4950,7 +4950,7 @@
 
 ### GetAccessorDeclaration `get_OffsetHistoryCursor` · L302–302
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L302-L302)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L302-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4965,7 +4965,7 @@
 
 ### InitAccessorDeclaration `set_OffsetHistoryCursor` · L302–302
 
-[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L302-L302)
+[Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs:302–302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/ManualInspection/CManualInspectionModels.cs#L302-L302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

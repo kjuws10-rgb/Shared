@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | b30fb3fa634ac0a2829492c175b8703d61245ba4147875cf3776471f6a3d10e7 |
 | 파일 분류 | code |
 | 원본 크기/행 | 8,251 bytes / 198 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -73,7 +73,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Name` · L10–10
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L10-L10)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -88,7 +88,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Name` · L10–10
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L10-L10)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -103,7 +103,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Name` · L10–10
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L10-L10)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:10–10](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L10-L10)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -124,7 +124,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Detail` · L11–11
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L11-L11)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -139,7 +139,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Detail` · L11–11
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L11-L11)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -154,7 +154,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Detail` · L11–11
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L11-L11)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -175,7 +175,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Path` · L12–12
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L12-L12)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -190,7 +190,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Path` · L12–12
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L12-L12)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -205,7 +205,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Path` · L12–12
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L12-L12)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -226,7 +226,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `ToolTip` · L13–13
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L13-L13)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -254,7 +254,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `Children` · L14–14
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -269,7 +269,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_Children` · L14–14
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -284,7 +284,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### InitAccessorDeclaration `set_Children` · L14–14
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L14-L14)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:14–14](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L14-L14)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -305,7 +305,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsDirectory` · L15–15
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L15-L15)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:15–15](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L15-L15)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -332,7 +332,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsExpanded` · L16–16
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L16-L16)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -347,7 +347,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsExpanded` · L16–16
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L16-L16)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -362,7 +362,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_IsExpanded` · L16–16
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L16-L16)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:16–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L16-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -383,7 +383,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### PropertyDeclaration `IsSelected` · L17–17
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L17-L17)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -398,7 +398,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### GetAccessorDeclaration `get_IsSelected` · L17–17
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L17-L17)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -413,7 +413,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### SetAccessorDeclaration `set_IsSelected` · L17–17
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L17-L17)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:17–17](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L17-L17)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -434,7 +434,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_selected` · L25–25
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L25-L25)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:25–25](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L25-L25)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -449,7 +449,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### FieldDeclaration `_choice` · L26–26
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L26-L26)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:26–26](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L26-L26)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -464,7 +464,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### ConstructorDeclaration `.ctor` · L28–38
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:28–38](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L28-L38)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:28–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L28-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -486,7 +486,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L47-L47) | new CManualInspectionResultBrowser | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:47–47](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L47-L47) | new CManualInspectionResultBrowser | False |
 
 호출하는 대상과 해석 범위:
 
@@ -509,7 +509,7 @@ WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트�
 
 ### MethodDeclaration `Show` · L40–51
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:40–51](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L40-L51)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:40–51](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L40-L51)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -563,7 +563,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildTree` · L53–118
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:53–118](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L53-L118)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:53–118](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L53-L118)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -584,7 +584,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L35-L35) | BuildTree | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L35-L35) | BuildTree | False |
 
 호출하는 대상과 해석 범위:
 
@@ -702,7 +702,7 @@ flowchart TD
 
 ### MethodDeclaration `Origin` · L120–124
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:120–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L120-L124)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:120–124](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L120-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -721,8 +721,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L60-L60) | Origin | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L66-L66) | Origin | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:60–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L60-L60) | Origin | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:66–66](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L66-L66) | Origin | False |
 
 호출하는 대상과 해석 범위:
 
@@ -753,7 +753,7 @@ flowchart TD
 
 ### MethodDeclaration `InferType` · L126–137
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:126–137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L126-L137)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:126–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L126-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -772,7 +772,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L123-L123) | InferType | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L123-L123) | InferType | False |
 
 호출하는 대상과 해석 범위:
 
@@ -818,7 +818,7 @@ flowchart TD
 
 ### MethodDeclaration `SourceOrder` · L139–145
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:139–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L139-L145)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:139–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L139-L145)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -837,7 +837,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L61-L61) | SourceOrder | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:61–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L61-L61) | SourceOrder | False |
 
 호출하는 대상과 해석 범위:
 
@@ -869,7 +869,7 @@ flowchart TD
 
 ### MethodDeclaration `TypeOrder` · L147–157
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:147–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L147-L157)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:147–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L147-L157)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -888,8 +888,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L67-L67) | TypeOrder | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L132-L132) | TypeOrder | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:67–67](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L67-L67) | TypeOrder | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:132–132](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L132-L132) | TypeOrder | False |
 
 호출하는 대상과 해석 범위:
 
@@ -921,7 +921,7 @@ flowchart TD
 
 ### MethodDeclaration `DisplayName` · L159–159
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L159-L159)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:159–159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L159-L159)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -940,8 +940,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L84-L84) | DisplayName | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L100-L100) | DisplayName | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:84–84](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L84-L84) | DisplayName | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:100–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L100-L100) | DisplayName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -963,7 +963,7 @@ flowchart TD
 
 ### MethodDeclaration `Fallback` · L160–160
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L160-L160)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:160–160](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L160-L160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -983,10 +983,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L77-L77) | Fallback | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L123-L123) | Fallback | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L123-L123) | Fallback | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L162-L162) | Fallback | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L77-L77) | Fallback | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L123-L123) | Fallback | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:123–123](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L123-L123) | Fallback | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:162–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L162-L162) | Fallback | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1007,7 +1007,7 @@ flowchart TD
 
 ### MethodDeclaration `FileName` · L161–162
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:161–162](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L161-L162)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:161–162](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L161-L162)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1026,7 +1026,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L76-L76) | FileName | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:76–76](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L76-L76) | FileName | False |
 
 호출하는 대상과 해석 범위:
 
@@ -1046,7 +1046,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultTree_SelectedItemChanged` · L164–171
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:164–171](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L164-L171)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:164–171](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L164-L171)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1086,7 +1086,7 @@ flowchart TD
 
 ### MethodDeclaration `ResultTree_MouseDoubleClick` · L173–177
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:173–177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L173-L177)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:173–177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L173-L177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1132,7 +1132,7 @@ flowchart TD
 
 ### MethodDeclaration `Open_Click` · L179–183
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:179–183](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L179-L183)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:179–183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L179-L183)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1180,7 +1180,7 @@ flowchart TD
 
 ### MethodDeclaration `CurrentResult_Click` · L185–186
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L185-L186)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:185–186](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L185-L186)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1216,7 +1216,7 @@ flowchart TD
 
 ### MethodDeclaration `Browse_Click` · L188–189
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:188–189](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L188-L189)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:188–189](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L188-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1252,7 +1252,7 @@ flowchart TD
 
 ### MethodDeclaration `Cancel_Click` · L191–191
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L191-L191)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1286,7 +1286,7 @@ flowchart TD
 
 ### MethodDeclaration `Complete` · L193–197
 
-[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:193–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L193-L197)
+[Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:193–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L193-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1305,10 +1305,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L176-L176) | Complete | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L182-L182) | Complete | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L186-L186) | Complete | False |
-| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L189-L189) | Complete | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:176–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L176-L176) | Complete | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:182–182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L182-L182) | Complete | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:186–186](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L186-L186) | Complete | False |
+| [Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionResultBrowser.xaml.cs#L189-L189) | Complete | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 

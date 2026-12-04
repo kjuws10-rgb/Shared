@@ -1,0 +1,8 @@
+{
+  "executedLauncher": "validation/generate_run.executed.py",
+  "executedSha256": "44fd20d76ddd9e64b4e80268dc6cf7d4f6f27c268f11f83ed61e6f3d18db63ac",
+  "reusableLauncher": "validation/generate_run.py",
+  "reusableSha256": "3920144a372c349d0cd069962355d41cf8e3e19bef014e01aebac0bc9ecbf6b9",
+  "change": "Second normalization restricted to newly copied tools; executed generation preserved, not rerun.",
+  "publishedToolsChanged": false
+}

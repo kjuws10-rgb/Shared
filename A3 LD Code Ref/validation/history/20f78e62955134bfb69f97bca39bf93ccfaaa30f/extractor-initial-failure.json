@@ -1,0 +1,10 @@
+{
+  "schemaVersion": "a3-extractor-run/1",
+  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "exitCode": 1,
+  "passed": false,
+  "elapsedSeconds": 70.98,
+  "log": "extractor-full.log",
+  "equipmentBuild": false,
+  "vendorAssembliesLoaded": false
+}

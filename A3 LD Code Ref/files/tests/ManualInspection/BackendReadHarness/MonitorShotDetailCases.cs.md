@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 34be9c8e3c3fdc6359c67789706b90f52a6926a76422da6a8aad08f253c2cd39 |
 | 파일 분류 | code |
 | 원본 크기/행 | 10,569 bytes / 145 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `RunMonitorShotDetailChecks` · L11–108
 
-[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:11–108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L11-L108)
+[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:11–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L11-L108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -85,13 +85,13 @@
 | 45 | BuildActualShotDetail | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | f.Offsets.SaveNew | candidate | OverloadResolutionFailure |
 | 46 | new | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 47 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 47 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 47 | NearReview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 47 | monitor.CoordinateCalculationRows.Single | resolved | Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>.Single<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool>) |
 | 49 | GetDisplay | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 50 | f.Offsets.SaveNew | candidate | OverloadResolutionFailure |
 | 50 | new | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 51 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:898 |
+| 51 | monitor.RefreshLiveData | resolved | System.Threading.Tasks.Task Drilling.UI.Menu.Menus.CMenuMonitor.RefreshLiveData(System.Threading.CancellationToken) · Drilling.UI/Menu/Menus/CMenuMonitor.cs:909 |
 | 51 | NearReview | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 51 | monitor.CoordinateCalculationRows.Single | resolved | Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW System.Collections.Generic.IEnumerable<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>.Single<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW>(System.Func<Drilling.UI.Menu.Menus.ST_MONITOR_COORDINATE_CALCULATION_ROW, bool>) |
 | 52 | True | candidate | OverloadResolutionFailure |
@@ -462,7 +462,7 @@ flowchart TD
 
 ### MethodDeclaration `ShotDetailMonitor` · L109–124
 
-[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:109–124](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L109-L124)
+[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:109–124](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L109-L124)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -545,7 +545,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildActualShotDetail` · L125–131
 
-[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:125–131](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L125-L131)
+[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:125–131](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L125-L131)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -590,7 +590,7 @@ flowchart TD
 
 ### MethodDeclaration `NearReview` · L132–133
 
-[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:132–133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L132-L133)
+[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:132–133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L132-L133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -633,7 +633,7 @@ flowchart TD
 
 ### MethodDeclaration `MonitorSta` · L134–144
 
-[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:134–144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L134-L144)
+[tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs:134–144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MonitorShotDetailCases.cs#L134-L144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

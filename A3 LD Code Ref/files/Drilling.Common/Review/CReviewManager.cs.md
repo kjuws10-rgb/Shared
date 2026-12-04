@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
-| 원본 SHA256 | 50d885590d08873d8ab8f15d2674c1b3857700cfcbf16ac678f6bcc51cb5b3aa |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
+| 원본 SHA256 | 628a59b0c2a39c73fcbdf19fb8d83ead724bef6992d68f584e4cb86cf4595928 |
 | 파일 분류 | code |
-| 원본 크기/행 | 249,464 bytes / 4,639 physical lines |
+| 원본 크기/행 | 249,663 bytes / 4,641 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -75,25 +75,25 @@
 | ST_REVIEW_OFFSET_ROLLBACK_RESULT | RecordDeclaration | 4364–4369 | ST_REVIEW_OFFSET_ROLLBACK_RESULT |
 | ST_REVIEW_OFFSET_SOURCE_APPLICATION | RecordDeclaration | 4371–4375 | ST_REVIEW_OFFSET_SOURCE_APPLICATION |
 | CReviewOffsetDuplicateSourceException | ClassDeclaration | 4377–4384 | CReviewOffsetDuplicateSourceException: InvalidOperationException( $"{existingApplication.AppliedAt:yyyy-MM-dd} 적용 이력에 동일한 Review Result가 있습니다: " + existingApplication.SourceResultFile) |
-| CReviewOffsetFileBase | ClassDeclaration | 4386–4435 | CReviewOffsetFileBase |
-| IReviewManager | InterfaceDeclaration | 4437–4455 | IReviewManager |
-| EN_FINE_INSPECTION_METHOD | EnumDeclaration | 4457–4461 | EN_FINE_INSPECTION_METHOD |
-| EN_FINE_REVIEW_LINE_STATE | EnumDeclaration | 4463–4470 | EN_FINE_REVIEW_LINE_STATE |
-| ST_FINE_REVIEW_LINE | RecordDeclaration | 4472–4472 | ST_FINE_REVIEW_LINE |
-| ST_FINE_REVIEW_REQUEST | RecordDeclaration | 4473–4481 | ST_FINE_REVIEW_REQUEST |
-| ST_FINE_REVIEW_SNAPSHOT | RecordDeclaration | 4483–4488 | ST_FINE_REVIEW_SNAPSHOT |
-| ST_FINE_REVIEW_RESULT_DATA | RecordDeclaration | 4490–4495 | ST_FINE_REVIEW_RESULT_DATA |
-| EN_ONE_SHOT_ACTION | EnumDeclaration | 4497–4502 | EN_ONE_SHOT_ACTION |
-| EN_ONE_SHOT_METHOD | EnumDeclaration | 4504–4508 | EN_ONE_SHOT_METHOD |
-| ST_ONE_SHOT_RESULT | RecordDeclaration | 4510–4516 | ST_ONE_SHOT_RESULT |
-| ST_ONE_SHOT_RESULT_DATA | RecordDeclaration | 4517–4517 | ST_ONE_SHOT_RESULT_DATA |
-| ST_ROUGH_REVIEW_SNAPSHOT | RecordDeclaration | 4518–4522 | ST_ROUGH_REVIEW_SNAPSHOT |
-| ST_ROUGH_REVIEW_RESULT_DATA | RecordDeclaration | 4524–4535 | ST_ROUGH_REVIEW_RESULT_DATA |
-| ST_ROUGH_REVIEW_MEASUREMENT | RecordDeclaration | 4537–4540 | ST_ROUGH_REVIEW_MEASUREMENT |
-| ST_REVIEW_MOTION_PARAMETERS | RecordDeclaration | 4541–4558 | ST_REVIEW_MOTION_PARAMETERS |
-| CReviewRuntimePoints | ClassDeclaration | 4562–4638 | CReviewRuntimePoints: IReadOnlyList<ST_REVIEW_PLAN_POINT> |
-| Index | ClassDeclaration | 4564–4587 | Index |
-| Selection | ClassDeclaration | 4625–4637 | Selection: IReadOnlyList<ST_REVIEW_PLAN_POINT> |
+| CReviewOffsetFileBase | ClassDeclaration | 4386–4437 | CReviewOffsetFileBase |
+| IReviewManager | InterfaceDeclaration | 4439–4457 | IReviewManager |
+| EN_FINE_INSPECTION_METHOD | EnumDeclaration | 4459–4463 | EN_FINE_INSPECTION_METHOD |
+| EN_FINE_REVIEW_LINE_STATE | EnumDeclaration | 4465–4472 | EN_FINE_REVIEW_LINE_STATE |
+| ST_FINE_REVIEW_LINE | RecordDeclaration | 4474–4474 | ST_FINE_REVIEW_LINE |
+| ST_FINE_REVIEW_REQUEST | RecordDeclaration | 4475–4483 | ST_FINE_REVIEW_REQUEST |
+| ST_FINE_REVIEW_SNAPSHOT | RecordDeclaration | 4485–4490 | ST_FINE_REVIEW_SNAPSHOT |
+| ST_FINE_REVIEW_RESULT_DATA | RecordDeclaration | 4492–4497 | ST_FINE_REVIEW_RESULT_DATA |
+| EN_ONE_SHOT_ACTION | EnumDeclaration | 4499–4504 | EN_ONE_SHOT_ACTION |
+| EN_ONE_SHOT_METHOD | EnumDeclaration | 4506–4510 | EN_ONE_SHOT_METHOD |
+| ST_ONE_SHOT_RESULT | RecordDeclaration | 4512–4518 | ST_ONE_SHOT_RESULT |
+| ST_ONE_SHOT_RESULT_DATA | RecordDeclaration | 4519–4519 | ST_ONE_SHOT_RESULT_DATA |
+| ST_ROUGH_REVIEW_SNAPSHOT | RecordDeclaration | 4520–4524 | ST_ROUGH_REVIEW_SNAPSHOT |
+| ST_ROUGH_REVIEW_RESULT_DATA | RecordDeclaration | 4526–4537 | ST_ROUGH_REVIEW_RESULT_DATA |
+| ST_ROUGH_REVIEW_MEASUREMENT | RecordDeclaration | 4539–4542 | ST_ROUGH_REVIEW_MEASUREMENT |
+| ST_REVIEW_MOTION_PARAMETERS | RecordDeclaration | 4543–4560 | ST_REVIEW_MOTION_PARAMETERS |
+| CReviewRuntimePoints | ClassDeclaration | 4564–4640 | CReviewRuntimePoints: IReadOnlyList<ST_REVIEW_PLAN_POINT> |
+| Index | ClassDeclaration | 4566–4589 | Index |
+| Selection | ClassDeclaration | 4627–4639 | Selection: IReadOnlyList<ST_REVIEW_PLAN_POINT> |
 
 ## 멤버 빠른 목록
 
@@ -663,130 +663,131 @@
 | get_RootPath | GetAccessorDeclaration | L4388–4388 | string Drilling.Common.Review.CReviewOffsetFileBase.RootPath.get |
 | SaveNewIfUnchanged | MethodDeclaration | L4395–4399 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfUnchanged(string, string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, System.Threading.CancellationToken, string?) |
 | LoadLatest | MethodDeclaration | L4401–4401 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.LoadLatest(string, System.Threading.CancellationToken) |
-| SaveNew | MethodDeclaration | L4402–4402 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNew(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, System.Threading.CancellationToken) |
-| SaveNewIfLatestUnchanged | MethodDeclaration | L4404–4407 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfLatestUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, System.Threading.CancellationToken) |
-| SaveNewFromSourceIfUnchanged | MethodDeclaration | L4408–4412 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSourceIfUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, bool, System.Threading.CancellationToken) |
-| FindSourceApplication | MethodDeclaration | L4413–4416 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken) |
-| FindCommittedSourceApplication | MethodDeclaration | L4422–4424 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindCommittedSourceApplication(string, string, System.Threading.CancellationToken) |
-| SaveNewFromSource | MethodDeclaration | L4425–4430 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, bool, System.Threading.CancellationToken) |
-| RollbackLatest | MethodDeclaration | L4431–4434 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT> Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken) |
-| CurrentPlan | PropertyDeclaration | L4439–4439 | Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.Common.Review.IReviewManager.CurrentPlan |
-| get_CurrentPlan | GetAccessorDeclaration | L4439–4439 | Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.Common.Review.IReviewManager.CurrentPlan.get |
-| CurrentPoint | PropertyDeclaration | L4441–4441 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.CurrentPoint |
-| get_CurrentPoint | GetAccessorDeclaration | L4441–4441 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.CurrentPoint.get |
-| LastMeasuredPoint | PropertyDeclaration | L4443–4443 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.LastMeasuredPoint |
-| get_LastMeasuredPoint | GetAccessorDeclaration | L4443–4443 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.LastMeasuredPoint.get |
-| SequenceState | PropertyDeclaration | L4445–4445 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE Drilling.Common.Review.IReviewManager.SequenceState |
-| get_SequenceState | GetAccessorDeclaration | L4445–4445 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE Drilling.Common.Review.IReviewManager.SequenceState.get |
-| CreatePlan | MethodDeclaration | L4447–4447 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>) |
-| CreatePlan | MethodDeclaration | L4448–4448 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int) |
-| CreatePlan | MethodDeclaration | L4449–4449 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int, double, double) |
-| CreateAllPlan | MethodDeclaration | L4450–4450 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreateAllPlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int) |
-| CreateAllPlan | MethodDeclaration | L4451–4451 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreateAllPlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int, double, double) |
-| Start | MethodDeclaration | L4452–4452 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.Common.Review.IReviewManager.Start(Drilling.Common.Review.ST_REVIEW_PLAN, string?, System.Action<Drilling.Common.Review.ST_REVIEW_PLAN>?, System.Threading.CancellationToken) |
-| Stop | MethodDeclaration | L4453–4453 | void Drilling.Common.Review.IReviewManager.Stop() |
-| RetryRemaining | MethodDeclaration | L4454–4454 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.Common.Review.IReviewManager.RetryRemaining(System.Action<Drilling.Common.Review.ST_REVIEW_PLAN>?, System.Threading.CancellationToken) |
-| Flying | EnumMemberDeclaration | L4459–4459 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD.Flying |
-| PtoP | EnumMemberDeclaration | L4460–4460 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD.PtoP |
-| Wait | EnumMemberDeclaration | L4465–4465 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Wait |
-| Running | EnumMemberDeclaration | L4466–4466 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Running |
-| Complete | EnumMemberDeclaration | L4467–4467 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Complete |
-| Ng | EnumMemberDeclaration | L4468–4468 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Ng |
-| Error | EnumMemberDeclaration | L4469–4469 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Error |
-| Context | PropertyDeclaration | L4475–4475 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context |
-| get_Context | GetAccessorDeclaration | L4475–4475 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context.get |
-| set_Context | InitAccessorDeclaration | L4475–4475 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context.init |
-| StopOnNgLine | PropertyDeclaration | L4476–4476 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine |
-| get_StopOnNgLine | GetAccessorDeclaration | L4476–4476 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine.get |
-| set_StopOnNgLine | InitAccessorDeclaration | L4476–4476 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine.init |
-| PreparedMonitorRunId | PropertyDeclaration | L4477–4477 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId |
-| get_PreparedMonitorRunId | GetAccessorDeclaration | L4477–4477 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId.get |
-| set_PreparedMonitorRunId | InitAccessorDeclaration | L4477–4477 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId.init |
-| CountMismatchRetries | PropertyDeclaration | L4478–4478 | int Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries |
-| get_CountMismatchRetries | GetAccessorDeclaration | L4478–4478 | int Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries.get |
-| set_CountMismatchRetries | InitAccessorDeclaration | L4478–4478 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries.init |
-| ImmediateRetry | PropertyDeclaration | L4480–4480 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry |
-| get_ImmediateRetry | GetAccessorDeclaration | L4480–4480 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry.get |
-| set_ImmediateRetry | InitAccessorDeclaration | L4480–4480 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry.init |
-| RunId | PropertyDeclaration | L4485–4485 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId |
-| get_RunId | GetAccessorDeclaration | L4485–4485 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId.get |
-| set_RunId | InitAccessorDeclaration | L4485–4485 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId.init |
-| ResultFilePath | PropertyDeclaration | L4486–4486 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath |
-| get_ResultFilePath | GetAccessorDeclaration | L4486–4486 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath.get |
-| set_ResultFilePath | InitAccessorDeclaration | L4486–4486 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath.init |
-| ResultSaveError | PropertyDeclaration | L4487–4487 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError |
-| get_ResultSaveError | GetAccessorDeclaration | L4487–4487 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError.get |
-| set_ResultSaveError | InitAccessorDeclaration | L4487–4487 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError.init |
-| IsStageSimulation | PropertyDeclaration | L4492–4492 | bool Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation |
-| get_IsStageSimulation | GetAccessorDeclaration | L4492–4492 | bool Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation.get |
-| set_IsStageSimulation | InitAccessorDeclaration | L4492–4492 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation.init |
-| GlassId | PropertyDeclaration | L4493–4493 | string Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId |
-| get_GlassId | GetAccessorDeclaration | L4493–4493 | string Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId.get |
-| set_GlassId | InitAccessorDeclaration | L4493–4493 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId.init |
-| CaptureAttempts | PropertyDeclaration | L4494–4494 | System.Collections.Generic.IReadOnlyDictionary<string, int> Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts |
-| get_CaptureAttempts | GetAccessorDeclaration | L4494–4494 | System.Collections.Generic.IReadOnlyDictionary<string, int> Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts.get |
-| set_CaptureAttempts | InitAccessorDeclaration | L4494–4494 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts.init |
-| Move | EnumMemberDeclaration | L4499–4499 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.Move |
-| Inspection | EnumMemberDeclaration | L4500–4500 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.Inspection |
-| MoveAndInspection | EnumMemberDeclaration | L4501–4501 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.MoveAndInspection |
-| MarkFindSingle | EnumMemberDeclaration | L4506–4506 | Drilling.Common.Review.EN_ONE_SHOT_METHOD.MarkFindSingle |
-| MarkFindSettingSingle | EnumMemberDeclaration | L4507–4507 | Drilling.Common.Review.EN_ONE_SHOT_METHOD.MarkFindSettingSingle |
-| Resolution | PropertyDeclaration | L4512–4512 | int Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution |
-| get_Resolution | GetAccessorDeclaration | L4512–4512 | int Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution.get |
-| set_Resolution | InitAccessorDeclaration | L4512–4512 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution.init |
-| CameraResolution | PropertyDeclaration | L4513–4513 | double Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution |
-| get_CameraResolution | GetAccessorDeclaration | L4513–4513 | double Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution.get |
-| set_CameraResolution | InitAccessorDeclaration | L4513–4513 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution.init |
-| ResultFilePath | PropertyDeclaration | L4514–4514 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath |
-| get_ResultFilePath | GetAccessorDeclaration | L4514–4514 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath.get |
-| set_ResultFilePath | InitAccessorDeclaration | L4514–4514 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath.init |
-| ResultSaveError | PropertyDeclaration | L4515–4515 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError |
-| get_ResultSaveError | GetAccessorDeclaration | L4515–4515 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError.get |
-| set_ResultSaveError | InitAccessorDeclaration | L4515–4515 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError.init |
-| ResultFilePath | PropertyDeclaration | L4520–4520 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath |
-| get_ResultFilePath | GetAccessorDeclaration | L4520–4520 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath.get |
-| set_ResultFilePath | InitAccessorDeclaration | L4520–4520 | void Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath.init |
-| ResultSaveError | PropertyDeclaration | L4521–4521 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError |
-| get_ResultSaveError | GetAccessorDeclaration | L4521–4521 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError.get |
-| set_ResultSaveError | InitAccessorDeclaration | L4521–4521 | void Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError.init |
-| GlassId | PropertyDeclaration | L4534–4534 | string Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId |
-| get_GlassId | GetAccessorDeclaration | L4534–4534 | string Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId.get |
-| set_GlassId | InitAccessorDeclaration | L4534–4534 | void Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId.init |
-| Resolution | PropertyDeclaration | L4539–4539 | int Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution |
-| get_Resolution | GetAccessorDeclaration | L4539–4539 | int Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution.get |
-| set_Resolution | InitAccessorDeclaration | L4539–4539 | void Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution.init |
-| Read | MethodDeclaration | L4543–4543 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) |
-| Read | MethodDeclaration | L4544–4557 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
-| Get | LocalFunctionStatement | L4547–4554 | double Get(string, double) |
-| Shots | FieldDeclaration | L4566–4566 | System.Collections.Generic.Dictionary<string, int> Drilling.Common.Review.CReviewRuntimePoints.Index.Shots |
-| Positions | FieldDeclaration | L4567–4567 | System.Collections.Generic.Dictionary<(int Cell, int Shot), int> Drilling.Common.Review.CReviewRuntimePoints.Index.Positions |
-| Cells | FieldDeclaration | L4568–4568 | System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>> Drilling.Common.Review.CReviewRuntimePoints.Index.Cells |
-| Selected | FieldDeclaration | L4569–4569 | int[] Drilling.Common.Review.CReviewRuntimePoints.Index.Selected |
-| .ctor | ConstructorDeclaration | L4570–4586 | Drilling.Common.Review.CReviewRuntimePoints.Index.Index(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
-| _points | FieldDeclaration | L4589–4589 | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints._points |
-| _index | FieldDeclaration | L4590–4590 | Drilling.Common.Review.CReviewRuntimePoints.Index Drilling.Common.Review.CReviewRuntimePoints._index |
-| SelectedPoints | PropertyDeclaration | L4591–4591 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.SelectedPoints |
-| get_SelectedPoints | GetAccessorDeclaration | L4591–4591 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.SelectedPoints.get |
-| Count | PropertyDeclaration | L4592–4592 | int Drilling.Common.Review.CReviewRuntimePoints.Count |
-| this[] | IndexerDeclaration | L4594–4594 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT Drilling.Common.Review.CReviewRuntimePoints.this[int] |
-| .ctor | ConstructorDeclaration | L4595–4597 | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
-| .ctor | ConstructorDeclaration | L4599–4604 | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.CReviewRuntimePoints.Index) |
-| Update | MethodDeclaration | L4606–4618 | Drilling.Common.Review.CReviewRuntimePoints Drilling.Common.Review.CReviewRuntimePoints.Update(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
-| Find | MethodDeclaration | L4620–4620 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(string) |
-| Find | MethodDeclaration | L4621–4621 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(int, int) |
-| Cell | MethodDeclaration | L4622–4622 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Cell(int) |
-| GetEnumerator | MethodDeclaration | L4623–4623 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.GetEnumerator() |
-| System.Collections.IEnumerable.GetEnumerator | MethodDeclaration | L4624–4624 | System.Collections.IEnumerator Drilling.Common.Review.CReviewRuntimePoints.System.Collections.IEnumerable.GetEnumerator() |
-| Count | PropertyDeclaration | L4627–4627 | int Drilling.Common.Review.CReviewRuntimePoints.Selection.Count |
-| this[] | IndexerDeclaration | L4629–4629 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT Drilling.Common.Review.CReviewRuntimePoints.Selection.this[int] |
-| GetEnumerator | MethodDeclaration | L4630–4634 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Selection.GetEnumerator() |
-| System.Collections.IEnumerable.GetEnumerator | MethodDeclaration | L4636–4636 | System.Collections.IEnumerator Drilling.Common.Review.CReviewRuntimePoints.Selection.System.Collections.IEnumerable.GetEnumerator() |
+| LoadLatestForDisplay | MethodDeclaration | L4402–4403 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.LoadLatestForDisplay(string, System.Threading.CancellationToken) |
+| SaveNew | MethodDeclaration | L4404–4404 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNew(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, System.Threading.CancellationToken) |
+| SaveNewIfLatestUnchanged | MethodDeclaration | L4406–4409 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewIfLatestUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, System.Threading.CancellationToken) |
+| SaveNewFromSourceIfUnchanged | MethodDeclaration | L4410–4414 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSourceIfUnchanged(string, Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, bool, System.Threading.CancellationToken) |
+| FindSourceApplication | MethodDeclaration | L4415–4418 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindSourceApplication(string, string, System.Threading.CancellationToken) |
+| FindCommittedSourceApplication | MethodDeclaration | L4424–4426 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_SOURCE_APPLICATION?> Drilling.Common.Review.CReviewOffsetFileBase.FindCommittedSourceApplication(string, string, System.Threading.CancellationToken) |
+| SaveNewFromSource | MethodDeclaration | L4427–4432 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.SaveNewFromSource(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_OFFSET_ROW>, string, bool, System.Threading.CancellationToken) |
+| RollbackLatest | MethodDeclaration | L4433–4436 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_ROLLBACK_RESULT> Drilling.Common.Review.CReviewOffsetFileBase.RollbackLatest(string, string, System.Threading.CancellationToken) |
+| CurrentPlan | PropertyDeclaration | L4441–4441 | Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.Common.Review.IReviewManager.CurrentPlan |
+| get_CurrentPlan | GetAccessorDeclaration | L4441–4441 | Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.Common.Review.IReviewManager.CurrentPlan.get |
+| CurrentPoint | PropertyDeclaration | L4443–4443 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.CurrentPoint |
+| get_CurrentPoint | GetAccessorDeclaration | L4443–4443 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.CurrentPoint.get |
+| LastMeasuredPoint | PropertyDeclaration | L4445–4445 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.LastMeasuredPoint |
+| get_LastMeasuredPoint | GetAccessorDeclaration | L4445–4445 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.LastMeasuredPoint.get |
+| SequenceState | PropertyDeclaration | L4447–4447 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE Drilling.Common.Review.IReviewManager.SequenceState |
+| get_SequenceState | GetAccessorDeclaration | L4447–4447 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE Drilling.Common.Review.IReviewManager.SequenceState.get |
+| CreatePlan | MethodDeclaration | L4449–4449 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>) |
+| CreatePlan | MethodDeclaration | L4450–4450 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int) |
+| CreatePlan | MethodDeclaration | L4451–4451 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int, double, double) |
+| CreateAllPlan | MethodDeclaration | L4452–4452 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreateAllPlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int) |
+| CreateAllPlan | MethodDeclaration | L4453–4453 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreateAllPlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int, double, double) |
+| Start | MethodDeclaration | L4454–4454 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.Common.Review.IReviewManager.Start(Drilling.Common.Review.ST_REVIEW_PLAN, string?, System.Action<Drilling.Common.Review.ST_REVIEW_PLAN>?, System.Threading.CancellationToken) |
+| Stop | MethodDeclaration | L4455–4455 | void Drilling.Common.Review.IReviewManager.Stop() |
+| RetryRemaining | MethodDeclaration | L4456–4456 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.Common.Review.IReviewManager.RetryRemaining(System.Action<Drilling.Common.Review.ST_REVIEW_PLAN>?, System.Threading.CancellationToken) |
+| Flying | EnumMemberDeclaration | L4461–4461 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD.Flying |
+| PtoP | EnumMemberDeclaration | L4462–4462 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD.PtoP |
+| Wait | EnumMemberDeclaration | L4467–4467 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Wait |
+| Running | EnumMemberDeclaration | L4468–4468 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Running |
+| Complete | EnumMemberDeclaration | L4469–4469 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Complete |
+| Ng | EnumMemberDeclaration | L4470–4470 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Ng |
+| Error | EnumMemberDeclaration | L4471–4471 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Error |
+| Context | PropertyDeclaration | L4477–4477 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context |
+| get_Context | GetAccessorDeclaration | L4477–4477 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context.get |
+| set_Context | InitAccessorDeclaration | L4477–4477 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context.init |
+| StopOnNgLine | PropertyDeclaration | L4478–4478 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine |
+| get_StopOnNgLine | GetAccessorDeclaration | L4478–4478 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine.get |
+| set_StopOnNgLine | InitAccessorDeclaration | L4478–4478 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine.init |
+| PreparedMonitorRunId | PropertyDeclaration | L4479–4479 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId |
+| get_PreparedMonitorRunId | GetAccessorDeclaration | L4479–4479 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId.get |
+| set_PreparedMonitorRunId | InitAccessorDeclaration | L4479–4479 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId.init |
+| CountMismatchRetries | PropertyDeclaration | L4480–4480 | int Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries |
+| get_CountMismatchRetries | GetAccessorDeclaration | L4480–4480 | int Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries.get |
+| set_CountMismatchRetries | InitAccessorDeclaration | L4480–4480 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries.init |
+| ImmediateRetry | PropertyDeclaration | L4482–4482 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry |
+| get_ImmediateRetry | GetAccessorDeclaration | L4482–4482 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry.get |
+| set_ImmediateRetry | InitAccessorDeclaration | L4482–4482 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry.init |
+| RunId | PropertyDeclaration | L4487–4487 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId |
+| get_RunId | GetAccessorDeclaration | L4487–4487 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId.get |
+| set_RunId | InitAccessorDeclaration | L4487–4487 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId.init |
+| ResultFilePath | PropertyDeclaration | L4488–4488 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath |
+| get_ResultFilePath | GetAccessorDeclaration | L4488–4488 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath.get |
+| set_ResultFilePath | InitAccessorDeclaration | L4488–4488 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath.init |
+| ResultSaveError | PropertyDeclaration | L4489–4489 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError |
+| get_ResultSaveError | GetAccessorDeclaration | L4489–4489 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError.get |
+| set_ResultSaveError | InitAccessorDeclaration | L4489–4489 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError.init |
+| IsStageSimulation | PropertyDeclaration | L4494–4494 | bool Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation |
+| get_IsStageSimulation | GetAccessorDeclaration | L4494–4494 | bool Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation.get |
+| set_IsStageSimulation | InitAccessorDeclaration | L4494–4494 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation.init |
+| GlassId | PropertyDeclaration | L4495–4495 | string Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId |
+| get_GlassId | GetAccessorDeclaration | L4495–4495 | string Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId.get |
+| set_GlassId | InitAccessorDeclaration | L4495–4495 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId.init |
+| CaptureAttempts | PropertyDeclaration | L4496–4496 | System.Collections.Generic.IReadOnlyDictionary<string, int> Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts |
+| get_CaptureAttempts | GetAccessorDeclaration | L4496–4496 | System.Collections.Generic.IReadOnlyDictionary<string, int> Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts.get |
+| set_CaptureAttempts | InitAccessorDeclaration | L4496–4496 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts.init |
+| Move | EnumMemberDeclaration | L4501–4501 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.Move |
+| Inspection | EnumMemberDeclaration | L4502–4502 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.Inspection |
+| MoveAndInspection | EnumMemberDeclaration | L4503–4503 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.MoveAndInspection |
+| MarkFindSingle | EnumMemberDeclaration | L4508–4508 | Drilling.Common.Review.EN_ONE_SHOT_METHOD.MarkFindSingle |
+| MarkFindSettingSingle | EnumMemberDeclaration | L4509–4509 | Drilling.Common.Review.EN_ONE_SHOT_METHOD.MarkFindSettingSingle |
+| Resolution | PropertyDeclaration | L4514–4514 | int Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution |
+| get_Resolution | GetAccessorDeclaration | L4514–4514 | int Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution.get |
+| set_Resolution | InitAccessorDeclaration | L4514–4514 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution.init |
+| CameraResolution | PropertyDeclaration | L4515–4515 | double Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution |
+| get_CameraResolution | GetAccessorDeclaration | L4515–4515 | double Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution.get |
+| set_CameraResolution | InitAccessorDeclaration | L4515–4515 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution.init |
+| ResultFilePath | PropertyDeclaration | L4516–4516 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath |
+| get_ResultFilePath | GetAccessorDeclaration | L4516–4516 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath.get |
+| set_ResultFilePath | InitAccessorDeclaration | L4516–4516 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath.init |
+| ResultSaveError | PropertyDeclaration | L4517–4517 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError |
+| get_ResultSaveError | GetAccessorDeclaration | L4517–4517 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError.get |
+| set_ResultSaveError | InitAccessorDeclaration | L4517–4517 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError.init |
+| ResultFilePath | PropertyDeclaration | L4522–4522 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath |
+| get_ResultFilePath | GetAccessorDeclaration | L4522–4522 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath.get |
+| set_ResultFilePath | InitAccessorDeclaration | L4522–4522 | void Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath.init |
+| ResultSaveError | PropertyDeclaration | L4523–4523 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError |
+| get_ResultSaveError | GetAccessorDeclaration | L4523–4523 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError.get |
+| set_ResultSaveError | InitAccessorDeclaration | L4523–4523 | void Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError.init |
+| GlassId | PropertyDeclaration | L4536–4536 | string Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId |
+| get_GlassId | GetAccessorDeclaration | L4536–4536 | string Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId.get |
+| set_GlassId | InitAccessorDeclaration | L4536–4536 | void Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId.init |
+| Resolution | PropertyDeclaration | L4541–4541 | int Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution |
+| get_Resolution | GetAccessorDeclaration | L4541–4541 | int Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution.get |
+| set_Resolution | InitAccessorDeclaration | L4541–4541 | void Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution.init |
+| Read | MethodDeclaration | L4545–4545 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) |
+| Read | MethodDeclaration | L4546–4559 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
+| Get | LocalFunctionStatement | L4549–4556 | double Get(string, double) |
+| Shots | FieldDeclaration | L4568–4568 | System.Collections.Generic.Dictionary<string, int> Drilling.Common.Review.CReviewRuntimePoints.Index.Shots |
+| Positions | FieldDeclaration | L4569–4569 | System.Collections.Generic.Dictionary<(int Cell, int Shot), int> Drilling.Common.Review.CReviewRuntimePoints.Index.Positions |
+| Cells | FieldDeclaration | L4570–4570 | System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>> Drilling.Common.Review.CReviewRuntimePoints.Index.Cells |
+| Selected | FieldDeclaration | L4571–4571 | int[] Drilling.Common.Review.CReviewRuntimePoints.Index.Selected |
+| .ctor | ConstructorDeclaration | L4572–4588 | Drilling.Common.Review.CReviewRuntimePoints.Index.Index(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
+| _points | FieldDeclaration | L4591–4591 | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints._points |
+| _index | FieldDeclaration | L4592–4592 | Drilling.Common.Review.CReviewRuntimePoints.Index Drilling.Common.Review.CReviewRuntimePoints._index |
+| SelectedPoints | PropertyDeclaration | L4593–4593 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.SelectedPoints |
+| get_SelectedPoints | GetAccessorDeclaration | L4593–4593 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.SelectedPoints.get |
+| Count | PropertyDeclaration | L4594–4594 | int Drilling.Common.Review.CReviewRuntimePoints.Count |
+| this[] | IndexerDeclaration | L4596–4596 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT Drilling.Common.Review.CReviewRuntimePoints.this[int] |
+| .ctor | ConstructorDeclaration | L4597–4599 | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
+| .ctor | ConstructorDeclaration | L4601–4606 | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.CReviewRuntimePoints.Index) |
+| Update | MethodDeclaration | L4608–4620 | Drilling.Common.Review.CReviewRuntimePoints Drilling.Common.Review.CReviewRuntimePoints.Update(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
+| Find | MethodDeclaration | L4622–4622 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(string) |
+| Find | MethodDeclaration | L4623–4623 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(int, int) |
+| Cell | MethodDeclaration | L4624–4624 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Cell(int) |
+| GetEnumerator | MethodDeclaration | L4625–4625 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.GetEnumerator() |
+| System.Collections.IEnumerable.GetEnumerator | MethodDeclaration | L4626–4626 | System.Collections.IEnumerator Drilling.Common.Review.CReviewRuntimePoints.System.Collections.IEnumerable.GetEnumerator() |
+| Count | PropertyDeclaration | L4629–4629 | int Drilling.Common.Review.CReviewRuntimePoints.Selection.Count |
+| this[] | IndexerDeclaration | L4631–4631 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT Drilling.Common.Review.CReviewRuntimePoints.Selection.this[int] |
+| GetEnumerator | MethodDeclaration | L4632–4636 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Selection.GetEnumerator() |
+| System.Collections.IEnumerable.GetEnumerator | MethodDeclaration | L4638–4638 | System.Collections.IEnumerator Drilling.Common.Review.CReviewRuntimePoints.Selection.System.Collections.IEnumerable.GetEnumerator() |
 
 ## 멤버별 상세 계약·호출·처리 해설
 
 ### FieldDeclaration `DefaultReviewBeamNo` · L27–27
 
-[Drilling.Common/Review/CReviewManager.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L27-L27)
+[Drilling.Common/Review/CReviewManager.cs:27–27](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L27-L27)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -807,7 +808,7 @@
 
 ### FieldDeclaration `MaxHeadCount` · L28–28
 
-[Drilling.Common/Review/CReviewManager.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L28-L28)
+[Drilling.Common/Review/CReviewManager.cs:28–28](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L28-L28)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -828,7 +829,7 @@
 
 ### FieldDeclaration `DefaultHeadCount` · L29–29
 
-[Drilling.Common/Review/CReviewManager.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L29-L29)
+[Drilling.Common/Review/CReviewManager.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L29-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -849,7 +850,7 @@
 
 ### FieldDeclaration `DefaultCellCount` · L30–30
 
-[Drilling.Common/Review/CReviewManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L30-L30)
+[Drilling.Common/Review/CReviewManager.cs:30–30](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L30-L30)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -870,7 +871,7 @@
 
 ### FieldDeclaration `IofInspectionType` · L31–31
 
-[Drilling.Common/Review/CReviewManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L31-L31)
+[Drilling.Common/Review/CReviewManager.cs:31–31](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L31-L31)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -891,7 +892,7 @@
 
 ### FieldDeclaration `ReviewSequenceRowTolerance` · L32–32
 
-[Drilling.Common/Review/CReviewManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L32-L32)
+[Drilling.Common/Review/CReviewManager.cs:32–32](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L32-L32)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -912,7 +913,7 @@
 
 ### FieldDeclaration `RecipeParameterIndexes` · L33–33
 
-[Drilling.Common/Review/CReviewManager.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L33-L33)
+[Drilling.Common/Review/CReviewManager.cs:33–33](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L33-L33)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -940,7 +941,7 @@
 
 ### FieldDeclaration `_sequenceLock` · L34–34
 
-[Drilling.Common/Review/CReviewManager.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L34-L34)
+[Drilling.Common/Review/CReviewManager.cs:34–34](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L34-L34)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -968,7 +969,7 @@
 
 ### FieldDeclaration `_stateLock` · L35–35
 
-[Drilling.Common/Review/CReviewManager.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L35-L35)
+[Drilling.Common/Review/CReviewManager.cs:35–35](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L35-L35)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -996,7 +997,7 @@
 
 ### FieldDeclaration `_stopRequested` · L36–36
 
-[Drilling.Common/Review/CReviewManager.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L36-L36)
+[Drilling.Common/Review/CReviewManager.cs:36–36](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L36-L36)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1011,7 +1012,7 @@
 
 ### FieldDeclaration `_sequenceState` · L37–37
 
-[Drilling.Common/Review/CReviewManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L37-L37)
+[Drilling.Common/Review/CReviewManager.cs:37–37](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L37-L37)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1032,7 +1033,7 @@
 
 ### FieldDeclaration `_currentPlan` · L38–38
 
-[Drilling.Common/Review/CReviewManager.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L38-L38)
+[Drilling.Common/Review/CReviewManager.cs:38–38](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L38-L38)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1047,7 +1048,7 @@
 
 ### FieldDeclaration `_currentPoint` · L39–39
 
-[Drilling.Common/Review/CReviewManager.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L39-L39)
+[Drilling.Common/Review/CReviewManager.cs:39–39](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L39-L39)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1062,7 +1063,7 @@
 
 ### FieldDeclaration `_lastMeasuredPoint` · L40–40
 
-[Drilling.Common/Review/CReviewManager.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L40-L40)
+[Drilling.Common/Review/CReviewManager.cs:40–40](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L40-L40)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1077,7 +1078,7 @@
 
 ### FieldDeclaration `_reviewProductId` · L41–41
 
-[Drilling.Common/Review/CReviewManager.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L41-L41)
+[Drilling.Common/Review/CReviewManager.cs:41–41](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L41-L41)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1092,7 +1093,7 @@
 
 ### FieldDeclaration `_reviewStageMotion` · L42–42
 
-[Drilling.Common/Review/CReviewManager.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L42-L42)
+[Drilling.Common/Review/CReviewManager.cs:42–42](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L42-L42)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1107,7 +1108,7 @@
 
 ### FieldDeclaration `_interruptedReviewPlan` · L43–43
 
-[Drilling.Common/Review/CReviewManager.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L43-L43)
+[Drilling.Common/Review/CReviewManager.cs:43–43](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L43-L43)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1122,7 +1123,7 @@
 
 ### FieldDeclaration `_interruptedReviewProductId` · L44–44
 
-[Drilling.Common/Review/CReviewManager.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L44-L44)
+[Drilling.Common/Review/CReviewManager.cs:44–44](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L44-L44)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1137,7 +1138,7 @@
 
 ### PropertyDeclaration `FineMonitor` · L45–45
 
-[Drilling.Common/Review/CReviewManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L45-L45)
+[Drilling.Common/Review/CReviewManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1164,7 +1165,7 @@
 
 ### GetAccessorDeclaration `get_FineMonitor` · L45–45
 
-[Drilling.Common/Review/CReviewManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L45-L45)
+[Drilling.Common/Review/CReviewManager.cs:45–45](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L45-L45)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1179,7 +1180,7 @@
 
 ### PropertyDeclaration `LastSavedResultPath` · L48–48
 
-[Drilling.Common/Review/CReviewManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L48-L48)
+[Drilling.Common/Review/CReviewManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1194,7 +1195,7 @@
 
 ### GetAccessorDeclaration `get_LastSavedResultPath` · L48–48
 
-[Drilling.Common/Review/CReviewManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L48-L48)
+[Drilling.Common/Review/CReviewManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1209,7 +1210,7 @@
 
 ### SetAccessorDeclaration `set_LastSavedResultPath` · L48–48
 
-[Drilling.Common/Review/CReviewManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L48-L48)
+[Drilling.Common/Review/CReviewManager.cs:48–48](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L48-L48)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1230,7 +1231,7 @@
 
 ### PropertyDeclaration `CameraResolution` · L49–49
 
-[Drilling.Common/Review/CReviewManager.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L49-L49)
+[Drilling.Common/Review/CReviewManager.cs:49–49](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L49-L49)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1257,7 +1258,7 @@
 
 ### PropertyDeclaration `AlignKeyMargins` · L50–50
 
-[Drilling.Common/Review/CReviewManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L50-L50)
+[Drilling.Common/Review/CReviewManager.cs:50–50](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L50-L50)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1284,7 +1285,7 @@
 
 ### PropertyDeclaration `CurrentPlan` · L52–61
 
-[Drilling.Common/Review/CReviewManager.cs:52–61](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L52-L61)
+[Drilling.Common/Review/CReviewManager.cs:52–61](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L52-L61)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1299,7 +1300,7 @@
 
 ### GetAccessorDeclaration `get_CurrentPlan` · L54–60
 
-[Drilling.Common/Review/CReviewManager.cs:54–60](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L54-L60)
+[Drilling.Common/Review/CReviewManager.cs:54–60](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L54-L60)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1330,7 +1331,7 @@ flowchart TD
 
 ### PropertyDeclaration `SequenceState` · L63–63
 
-[Drilling.Common/Review/CReviewManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L63-L63)
+[Drilling.Common/Review/CReviewManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L63-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1345,7 +1346,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SequenceState` · L63–63
 
-[Drilling.Common/Review/CReviewManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L63-L63)
+[Drilling.Common/Review/CReviewManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L63-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1372,7 +1373,7 @@ flowchart TD
 
 ### SetAccessorDeclaration `set_SequenceState` · L63–63
 
-[Drilling.Common/Review/CReviewManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L63-L63)
+[Drilling.Common/Review/CReviewManager.cs:63–63](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L63-L63)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1405,7 +1406,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStopRequested` · L64–64
 
-[Drilling.Common/Review/CReviewManager.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L64-L64)
+[Drilling.Common/Review/CReviewManager.cs:64–64](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L64-L64)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1432,7 +1433,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePlan` · L66–69
 
-[Drilling.Common/Review/CReviewManager.cs:66–69](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L66-L69)
+[Drilling.Common/Review/CReviewManager.cs:66–69](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L66-L69)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1467,7 +1468,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePlan` · L71–74
 
-[Drilling.Common/Review/CReviewManager.cs:71–74](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L71-L74)
+[Drilling.Common/Review/CReviewManager.cs:71–74](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L71-L74)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1503,7 +1504,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePlan` · L76–116
 
-[Drilling.Common/Review/CReviewManager.cs:76–116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L76-L116)
+[Drilling.Common/Review/CReviewManager.cs:76–116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L76-L116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1604,7 +1605,7 @@ flowchart TD
 
 ### PropertyDeclaration `CurrentPoint` · L118–127
 
-[Drilling.Common/Review/CReviewManager.cs:118–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L118-L127)
+[Drilling.Common/Review/CReviewManager.cs:118–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L118-L127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1619,7 +1620,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CurrentPoint` · L120–126
 
-[Drilling.Common/Review/CReviewManager.cs:120–126](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L120-L126)
+[Drilling.Common/Review/CReviewManager.cs:120–126](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L120-L126)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1650,7 +1651,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastMeasuredPoint` · L129–138
 
-[Drilling.Common/Review/CReviewManager.cs:129–138](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L129-L138)
+[Drilling.Common/Review/CReviewManager.cs:129–138](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L129-L138)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1665,7 +1666,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LastMeasuredPoint` · L131–137
 
-[Drilling.Common/Review/CReviewManager.cs:131–137](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L131-L137)
+[Drilling.Common/Review/CReviewManager.cs:131–137](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L131-L137)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1696,7 +1697,7 @@ flowchart TD
 
 ### MethodDeclaration `GetShotBeamPositions` · L140–151
 
-[Drilling.Common/Review/CReviewManager.cs:140–151](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L140-L151)
+[Drilling.Common/Review/CReviewManager.cs:140–151](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L140-L151)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1749,7 +1750,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateShotBeamPositionCalculator` · L154–197
 
-[Drilling.Common/Review/CReviewManager.cs:154–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L154-L197)
+[Drilling.Common/Review/CReviewManager.cs:154–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L154-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1882,7 +1883,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAllPlan` · L199–202
 
-[Drilling.Common/Review/CReviewManager.cs:199–202](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L199-L202)
+[Drilling.Common/Review/CReviewManager.cs:199–202](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L199-L202)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1917,7 +1918,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAllPlan` · L204–213
 
-[Drilling.Common/Review/CReviewManager.cs:204–213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L204-L213)
+[Drilling.Common/Review/CReviewManager.cs:204–213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L204-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1960,7 +1961,7 @@ flowchart TD
 
 ### MethodDeclaration `SelectGlassLineShotKeys` · L215–250
 
-[Drilling.Common/Review/CReviewManager.cs:215–250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L215-L250)
+[Drilling.Common/Review/CReviewManager.cs:215–250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L215-L250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2050,7 +2051,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyShiftOffset` · L252–278
 
-[Drilling.Common/Review/CReviewManager.cs:252–278](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L252-L278)
+[Drilling.Common/Review/CReviewManager.cs:252–278](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L252-L278)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2106,7 +2107,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Apply` · L259–266
 
-[Drilling.Common/Review/CReviewManager.cs:259–266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L259-L266)
+[Drilling.Common/Review/CReviewManager.cs:259–266](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L259-L266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2161,7 +2162,7 @@ flowchart TD
 
 ### MethodDeclaration `GetHeadScopes` · L285–288
 
-[Drilling.Common/Review/CReviewManager.cs:285–288](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L285-L288)
+[Drilling.Common/Review/CReviewManager.cs:285–288](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L285-L288)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2211,7 +2212,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L290–293
 
-[Drilling.Common/Review/CReviewManager.cs:290–293](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L290-L293)
+[Drilling.Common/Review/CReviewManager.cs:290–293](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L290-L293)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2248,7 +2249,7 @@ flowchart TD
 
 ### MethodDeclaration `Start` · L295–445
 
-[Drilling.Common/Review/CReviewManager.cs:295–445](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L295-L445)
+[Drilling.Common/Review/CReviewManager.cs:295–445](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L295-L445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2554,7 +2555,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L447–457
 
-[Drilling.Common/Review/CReviewManager.cs:447–457](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L447-L457)
+[Drilling.Common/Review/CReviewManager.cs:447–457](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L447-L457)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2598,7 +2599,7 @@ flowchart TD
 
 ### MethodDeclaration `FindIncompleteProductReview` · L459–470
 
-[Drilling.Common/Review/CReviewManager.cs:459–470](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L459-L470)
+[Drilling.Common/Review/CReviewManager.cs:459–470](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L459-L470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2663,7 +2664,7 @@ flowchart TD
 
 ### MethodDeclaration `GetScannerAxisTransform` · L472–480
 
-[Drilling.Common/Review/CReviewManager.cs:472–480](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L472-L480)
+[Drilling.Common/Review/CReviewManager.cs:472–480](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L472-L480)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2714,7 +2715,7 @@ flowchart TD
 
 ### MethodDeclaration `RetryRemaining` · L482–500
 
-[Drilling.Common/Review/CReviewManager.cs:482–500](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L482-L500)
+[Drilling.Common/Review/CReviewManager.cs:482–500](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L482-L500)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2786,7 +2787,7 @@ flowchart TD
 
 ### MethodDeclaration `CreatePlanCore` · L502–557
 
-[Drilling.Common/Review/CReviewManager.cs:502–557](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L502-L557)
+[Drilling.Common/Review/CReviewManager.cs:502–557](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L502-L557)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2909,7 +2910,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildReviewExcludedShots` · L559–575
 
-[Drilling.Common/Review/CReviewManager.cs:559–575](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L559-L575)
+[Drilling.Common/Review/CReviewManager.cs:559–575](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L559-L575)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -2973,7 +2974,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildRuntimeCoordinateParameters` · L577–599
 
-[Drilling.Common/Review/CReviewManager.cs:577–599](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L577-L599)
+[Drilling.Common/Review/CReviewManager.cs:577–599](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L577-L599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3038,7 +3039,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadReviewCoordinateSettings` · L601–616
 
-[Drilling.Common/Review/CReviewManager.cs:601–616](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L601-L616)
+[Drilling.Common/Review/CReviewManager.cs:601–616](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L601-L616)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3120,7 +3121,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadHeadPositionX` · L618–625
 
-[Drilling.Common/Review/CReviewManager.cs:618–625](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L618-L625)
+[Drilling.Common/Review/CReviewManager.cs:618–625](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L618-L625)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3165,7 +3166,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSettingDouble` · L627–643
 
-[Drilling.Common/Review/CReviewManager.cs:627–643](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L627-L643)
+[Drilling.Common/Review/CReviewManager.cs:627–643](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L627-L643)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3225,7 +3226,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSettingBoolean` · L645–664
 
-[Drilling.Common/Review/CReviewManager.cs:645–664](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L645-L664)
+[Drilling.Common/Review/CReviewManager.cs:645–664](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L645-L664)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3289,7 +3290,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSettingText` · L666–679
 
-[Drilling.Common/Review/CReviewManager.cs:666–679](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L666-L679)
+[Drilling.Common/Review/CReviewManager.cs:666–679](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L666-L679)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3349,7 +3350,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildShotPoints` · L681–779
 
-[Drilling.Common/Review/CReviewManager.cs:681–779](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L681-L779)
+[Drilling.Common/Review/CReviewManager.cs:681–779](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L681-L779)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3541,7 +3542,7 @@ flowchart TD
 
 ### MethodDeclaration `GetMeasuredResultRows` · L781–793
 
-[Drilling.Common/Review/CReviewManager.cs:781–793](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L781-L793)
+[Drilling.Common/Review/CReviewManager.cs:781–793](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L781-L793)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3592,7 +3593,7 @@ flowchart TD
 
 ### MethodDeclaration `ProjectCorrectionRows` · L795–816
 
-[Drilling.Common/Review/CReviewManager.cs:795–816](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L795-L816)
+[Drilling.Common/Review/CReviewManager.cs:795–816](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L795-L816)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3655,7 +3656,7 @@ flowchart TD
 
 ### MethodDeclaration `ProjectSimpleResultRows` · L818–827
 
-[Drilling.Common/Review/CReviewManager.cs:818–827](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L818-L827)
+[Drilling.Common/Review/CReviewManager.cs:818–827](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L818-L827)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3711,7 +3712,7 @@ flowchart TD
 
 ### MethodDeclaration `ProjectRoughResultRows` · L829–833
 
-[Drilling.Common/Review/CReviewManager.cs:829–833](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L829-L833)
+[Drilling.Common/Review/CReviewManager.cs:829–833](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L829-L833)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3768,7 +3769,7 @@ flowchart TD
 
 ### MethodDeclaration `ProjectFineResultRows` · L835–850
 
-[Drilling.Common/Review/CReviewManager.cs:835–850](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L835-L850)
+[Drilling.Common/Review/CReviewManager.cs:835–850](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L835-L850)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3859,7 +3860,7 @@ flowchart TD
 
 ### MethodDeclaration `InterpolateFineMeasurementAcrossGlass` · L852–861
 
-[Drilling.Common/Review/CReviewManager.cs:852–861](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L852-L861)
+[Drilling.Common/Review/CReviewManager.cs:852–861](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L852-L861)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3906,7 +3907,7 @@ flowchart TD
 
 ### MethodDeclaration `InterpolateFineMeasurement` · L863–898
 
-[Drilling.Common/Review/CReviewManager.cs:863–898](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L863-L898)
+[Drilling.Common/Review/CReviewManager.cs:863–898](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L863-L898)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -3995,7 +3996,7 @@ flowchart TD
 
 ### MethodDeclaration `CopyMeasurement` · L900–907
 
-[Drilling.Common/Review/CReviewManager.cs:900–907](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L900-L907)
+[Drilling.Common/Review/CReviewManager.cs:900–907](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L900-L907)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4027,7 +4028,7 @@ flowchart TD
 
 ### MethodDeclaration `FineCoordinateKey` · L908–908
 
-[Drilling.Common/Review/CReviewManager.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L908-L908)
+[Drilling.Common/Review/CReviewManager.cs:908–908](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L908-L908)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4060,7 +4061,7 @@ flowchart TD
 
 ### FieldDeclaration `_pointCache` · L911–911
 
-[Drilling.Common/Review/CReviewManager.cs:911–911](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L911-L911)
+[Drilling.Common/Review/CReviewManager.cs:911–911](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L911-L911)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4081,7 +4082,7 @@ flowchart TD
 
 ### PropertyDeclaration `Count` · L912–912
 
-[Drilling.Common/Review/CReviewManager.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L912-L912)
+[Drilling.Common/Review/CReviewManager.cs:912–912](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L912-L912)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4096,7 +4097,7 @@ flowchart TD
 
 ### PropertyDeclaration `AreAllPointsSelected` · L913–913
 
-[Drilling.Common/Review/CReviewManager.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L913-L913)
+[Drilling.Common/Review/CReviewManager.cs:913–913](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L913-L913)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4111,7 +4112,7 @@ flowchart TD
 
 ### PropertyDeclaration `PatternCellCount` · L914–914
 
-[Drilling.Common/Review/CReviewManager.cs:914–914](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L914-L914)
+[Drilling.Common/Review/CReviewManager.cs:914–914](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L914-L914)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4126,7 +4127,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCellRange` · L916–925
 
-[Drilling.Common/Review/CReviewManager.cs:916–925](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L916-L925)
+[Drilling.Common/Review/CReviewManager.cs:916–925](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L916-L925)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4177,7 +4178,7 @@ flowchart TD
 
 ### IndexerDeclaration `this[]` · L927–946
 
-[Drilling.Common/Review/CReviewManager.cs:927–946](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L927-L946)
+[Drilling.Common/Review/CReviewManager.cs:927–946](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L927-L946)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4198,7 +4199,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Item` · L929–945
 
-[Drilling.Common/Review/CReviewManager.cs:929–945](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L929-L945)
+[Drilling.Common/Review/CReviewManager.cs:929–945](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L929-L945)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4262,7 +4263,7 @@ flowchart TD
 
 ### MethodDeclaration `GetEnumerator` · L948–954
 
-[Drilling.Common/Review/CReviewManager.cs:948–954](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L948-L954)
+[Drilling.Common/Review/CReviewManager.cs:948–954](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L948-L954)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4294,7 +4295,7 @@ flowchart TD
 
 ### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L956–956
 
-[Drilling.Common/Review/CReviewManager.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L956-L956)
+[Drilling.Common/Review/CReviewManager.cs:956–956](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L956-L956)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4321,7 +4322,7 @@ flowchart TD
 
 ### MethodDeclaration `CalculateBeamOffset` · L959–979
 
-[Drilling.Common/Review/CReviewManager.cs:959–979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L959-L979)
+[Drilling.Common/Review/CReviewManager.cs:959–979](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L959-L979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4396,7 +4397,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateBeamNo` · L981–993
 
-[Drilling.Common/Review/CReviewManager.cs:981–993](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L981-L993)
+[Drilling.Common/Review/CReviewManager.cs:981–993](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L981-L993)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4453,7 +4454,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateShiftOffset` · L995–1000
 
-[Drilling.Common/Review/CReviewManager.cs:995–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L995-L1000)
+[Drilling.Common/Review/CReviewManager.cs:995–1000](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L995-L1000)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4504,7 +4505,7 @@ flowchart TD
 
 ### MethodDeclaration `CalculateReviewTarget` · L1002–1015
 
-[Drilling.Common/Review/CReviewManager.cs:1002–1015](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1002-L1015)
+[Drilling.Common/Review/CReviewManager.cs:1002–1015](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1002-L1015)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4549,7 +4550,7 @@ flowchart TD
 
 ### MethodDeclaration `RotateLocalOffset` · L1017–1023
 
-[Drilling.Common/Review/CReviewManager.cs:1017–1023](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1017-L1023)
+[Drilling.Common/Review/CReviewManager.cs:1017–1023](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1017-L1023)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4595,7 +4596,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatDouble` · L1025–1028
 
-[Drilling.Common/Review/CReviewManager.cs:1025–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1025-L1028)
+[Drilling.Common/Review/CReviewManager.cs:1025–1028](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1025-L1028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4629,7 +4630,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteReviewLog` · L1030–1046
 
-[Drilling.Common/Review/CReviewManager.cs:1030–1046](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1030-L1046)
+[Drilling.Common/Review/CReviewManager.cs:1030–1046](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1030-L1046)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4684,7 +4685,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteReviewError` · L1048–1051
 
-[Drilling.Common/Review/CReviewManager.cs:1048–1051](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1048-L1051)
+[Drilling.Common/Review/CReviewManager.cs:1048–1051](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1048-L1051)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4711,7 +4712,7 @@ flowchart TD
 
 ### MethodDeclaration `SetCurrentPlan` · L1053–1061
 
-[Drilling.Common/Review/CReviewManager.cs:1053–1061](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1053-L1061)
+[Drilling.Common/Review/CReviewManager.cs:1053–1061](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1053-L1061)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4756,7 +4757,7 @@ flowchart TD
 
 ### MethodDeclaration `SetActivePoints` · L1063–1070
 
-[Drilling.Common/Review/CReviewManager.cs:1063–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1063-L1070)
+[Drilling.Common/Review/CReviewManager.cs:1063–1070](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1063-L1070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4795,7 +4796,7 @@ flowchart TD
 
 ### MethodDeclaration `SetReviewProductId` · L1072–1078
 
-[Drilling.Common/Review/CReviewManager.cs:1072–1078](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1072-L1078)
+[Drilling.Common/Review/CReviewManager.cs:1072–1078](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1072-L1078)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4840,7 +4841,7 @@ flowchart TD
 
 ### MethodDeclaration `GetReviewProductId` · L1080–1086
 
-[Drilling.Common/Review/CReviewManager.cs:1080–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1080-L1086)
+[Drilling.Common/Review/CReviewManager.cs:1080–1086](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1080-L1086)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4871,7 +4872,7 @@ flowchart TD
 
 ### MethodDeclaration `ResetPlanForRun` · L1088–1095
 
-[Drilling.Common/Review/CReviewManager.cs:1088–1095](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1088-L1095)
+[Drilling.Common/Review/CReviewManager.cs:1088–1095](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1088-L1095)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4930,7 +4931,7 @@ flowchart TD
 
 ### MethodDeclaration `SetWaitingPointsReady` · L1097–1100
 
-[Drilling.Common/Review/CReviewManager.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1097-L1100)
+[Drilling.Common/Review/CReviewManager.cs:1097–1100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1097-L1100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4971,7 +4972,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareRuntimePlan` · L1102–1107
 
-[Drilling.Common/Review/CReviewManager.cs:1102–1107](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1102-L1107)
+[Drilling.Common/Review/CReviewManager.cs:1102–1107](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1102-L1107)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -4992,7 +4993,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1104 | new CReviewRuntimePoints | resolved | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4595 |
+| 1104 | new CReviewRuntimePoints | resolved | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4597 |
 | 1105 | Guid.NewGuid | resolved | System.Guid System.Guid.NewGuid() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -5010,7 +5011,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdatePoints` · L1108–1116
 
-[Drilling.Common/Review/CReviewManager.cs:1108–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1108-L1116)
+[Drilling.Common/Review/CReviewManager.cs:1108–1116](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1108-L1116)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5032,8 +5033,8 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 1110 | new CReviewRuntimePoints | resolved | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4595 |
-| 1113 | points.Update | resolved | Drilling.Common.Review.CReviewRuntimePoints Drilling.Common.Review.CReviewRuntimePoints.Update(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4606 |
+| 1110 | new CReviewRuntimePoints | resolved | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4597 |
+| 1113 | points.Update | resolved | Drilling.Common.Review.CReviewRuntimePoints Drilling.Common.Review.CReviewRuntimePoints.Update(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4608 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -5051,7 +5052,7 @@ flowchart TD
 
 ### MethodDeclaration `UpdatePoint` · L1118–1121
 
-[Drilling.Common/Review/CReviewManager.cs:1118–1121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1118-L1121)
+[Drilling.Common/Review/CReviewManager.cs:1118–1121](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1118-L1121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5086,7 +5087,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateStatus` · L1123–1129
 
-[Drilling.Common/Review/CReviewManager.cs:1123–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1123-L1129)
+[Drilling.Common/Review/CReviewManager.cs:1123–1129](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1123-L1129)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5132,7 +5133,7 @@ flowchart TD
 
 ### MethodDeclaration `SummarizeReviewResults` · L1131–1153
 
-[Drilling.Common/Review/CReviewManager.cs:1131–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1131-L1153)
+[Drilling.Common/Review/CReviewManager.cs:1131–1153](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1131-L1153)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5207,7 +5208,7 @@ flowchart TD
 
 ### MethodDeclaration `WriteReviewNgSummary` · L1155–1160
 
-[Drilling.Common/Review/CReviewManager.cs:1155–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1155-L1160)
+[Drilling.Common/Review/CReviewManager.cs:1155–1160](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1155-L1160)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5257,7 +5258,7 @@ flowchart TD
 
 ### PropertyDeclaration `MarkFind` · L1164–1164
 
-[Drilling.Common/Review/CReviewManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1164-L1164)
+[Drilling.Common/Review/CReviewManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5272,7 +5273,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MarkFind` · L1164–1164
 
-[Drilling.Common/Review/CReviewManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1164-L1164)
+[Drilling.Common/Review/CReviewManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5287,7 +5288,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_MarkFind` · L1164–1164
 
-[Drilling.Common/Review/CReviewManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1164-L1164)
+[Drilling.Common/Review/CReviewManager.cs:1164–1164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1164-L1164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5308,7 +5309,7 @@ flowchart TD
 
 ### PropertyDeclaration `Resolution` · L1165–1165
 
-[Drilling.Common/Review/CReviewManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1165-L1165)
+[Drilling.Common/Review/CReviewManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5323,7 +5324,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Resolution` · L1165–1165
 
-[Drilling.Common/Review/CReviewManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1165-L1165)
+[Drilling.Common/Review/CReviewManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5338,7 +5339,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Resolution` · L1165–1165
 
-[Drilling.Common/Review/CReviewManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1165-L1165)
+[Drilling.Common/Review/CReviewManager.cs:1165–1165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1165-L1165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5359,7 +5360,7 @@ flowchart TD
 
 ### PropertyDeclaration `CameraResolution` · L1166–1166
 
-[Drilling.Common/Review/CReviewManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1166-L1166)
+[Drilling.Common/Review/CReviewManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1166-L1166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5374,7 +5375,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CameraResolution` · L1166–1166
 
-[Drilling.Common/Review/CReviewManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1166-L1166)
+[Drilling.Common/Review/CReviewManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1166-L1166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5389,7 +5390,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CameraResolution` · L1166–1166
 
-[Drilling.Common/Review/CReviewManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1166-L1166)
+[Drilling.Common/Review/CReviewManager.cs:1166–1166](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1166-L1166)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5410,7 +5411,7 @@ flowchart TD
 
 ### PropertyDeclaration `ErrorMillimeters` · L1167–1167
 
-[Drilling.Common/Review/CReviewManager.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1167-L1167)
+[Drilling.Common/Review/CReviewManager.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1167-L1167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5425,7 +5426,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ErrorMillimeters` · L1167–1167
 
-[Drilling.Common/Review/CReviewManager.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1167-L1167)
+[Drilling.Common/Review/CReviewManager.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1167-L1167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5440,7 +5441,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ErrorMillimeters` · L1167–1167
 
-[Drilling.Common/Review/CReviewManager.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1167-L1167)
+[Drilling.Common/Review/CReviewManager.cs:1167–1167](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1167-L1167)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5461,7 +5462,7 @@ flowchart TD
 
 ### PropertyDeclaration `VisionResultCode` · L1168–1168
 
-[Drilling.Common/Review/CReviewManager.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1168-L1168)
+[Drilling.Common/Review/CReviewManager.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1168-L1168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5476,7 +5477,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_VisionResultCode` · L1168–1168
 
-[Drilling.Common/Review/CReviewManager.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1168-L1168)
+[Drilling.Common/Review/CReviewManager.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1168-L1168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5491,7 +5492,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_VisionResultCode` · L1168–1168
 
-[Drilling.Common/Review/CReviewManager.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1168-L1168)
+[Drilling.Common/Review/CReviewManager.cs:1168–1168](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1168-L1168)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5512,7 +5513,7 @@ flowchart TD
 
 ### PropertyDeclaration `NgReason` · L1169–1169
 
-[Drilling.Common/Review/CReviewManager.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1169-L1169)
+[Drilling.Common/Review/CReviewManager.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1169-L1169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5527,7 +5528,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NgReason` · L1169–1169
 
-[Drilling.Common/Review/CReviewManager.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1169-L1169)
+[Drilling.Common/Review/CReviewManager.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1169-L1169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5542,7 +5543,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_NgReason` · L1169–1169
 
-[Drilling.Common/Review/CReviewManager.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1169-L1169)
+[Drilling.Common/Review/CReviewManager.cs:1169–1169](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1169-L1169)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5563,7 +5564,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Success` · L1174–1174
 
-[Drilling.Common/Review/CReviewManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1174-L1174)
+[Drilling.Common/Review/CReviewManager.cs:1174–1174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1174-L1174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5578,7 +5579,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `NotApplicable` · L1175–1175
 
-[Drilling.Common/Review/CReviewManager.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1175-L1175)
+[Drilling.Common/Review/CReviewManager.cs:1175–1175](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1175-L1175)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5593,7 +5594,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ProductReplaced` · L1176–1176
 
-[Drilling.Common/Review/CReviewManager.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1176-L1176)
+[Drilling.Common/Review/CReviewManager.cs:1176–1176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1176-L1176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5608,7 +5609,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Failed` · L1177–1177
 
-[Drilling.Common/Review/CReviewManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1177-L1177)
+[Drilling.Common/Review/CReviewManager.cs:1177–1177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1177-L1177)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5623,7 +5624,7 @@ flowchart TD
 
 ### FieldDeclaration `Success` · L1182–1182
 
-[Drilling.Common/Review/CReviewManager.cs:1182–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1182-L1182)
+[Drilling.Common/Review/CReviewManager.cs:1182–1182](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1182-L1182)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5651,7 +5652,7 @@ flowchart TD
 
 ### FieldDeclaration `NotApplicable` · L1183–1183
 
-[Drilling.Common/Review/CReviewManager.cs:1183–1183](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1183-L1183)
+[Drilling.Common/Review/CReviewManager.cs:1183–1183](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1183-L1183)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5679,7 +5680,7 @@ flowchart TD
 
 ### MethodDeclaration `OrderByReviewSequence` · L1186–1229
 
-[Drilling.Common/Review/CReviewManager.cs:1186–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1186-L1229)
+[Drilling.Common/Review/CReviewManager.cs:1186–1229](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1186-L1229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5775,7 +5776,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GetDesignY` · L1188–1191
 
-[Drilling.Common/Review/CReviewManager.cs:1188–1191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1188-L1191)
+[Drilling.Common/Review/CReviewManager.cs:1188–1191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1188-L1191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5802,7 +5803,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GetDesignX` · L1193–1196
 
-[Drilling.Common/Review/CReviewManager.cs:1193–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1193-L1196)
+[Drilling.Common/Review/CReviewManager.cs:1193–1196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1193-L1196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5829,7 +5830,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GetCellNo` · L1198–1201
 
-[Drilling.Common/Review/CReviewManager.cs:1198–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1198-L1201)
+[Drilling.Common/Review/CReviewManager.cs:1198–1201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1198-L1201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5856,7 +5857,7 @@ flowchart TD
 
 ### LocalFunctionStatement `GetShotNo` · L1203–1206
 
-[Drilling.Common/Review/CReviewManager.cs:1203–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1203-L1206)
+[Drilling.Common/Review/CReviewManager.cs:1203–1206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1203-L1206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5883,7 +5884,7 @@ flowchart TD
 
 ### MethodDeclaration `GetFieldOrUnassigned` · L1233–1236
 
-[Drilling.Common/Review/CReviewManager.cs:1233–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1233-L1236)
+[Drilling.Common/Review/CReviewManager.cs:1233–1236](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1233-L1236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5919,7 +5920,7 @@ flowchart TD
 
 ### MethodDeclaration `ToShotKey` · L1241–1244
 
-[Drilling.Common/Review/CReviewManager.cs:1241–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1241-L1244)
+[Drilling.Common/Review/CReviewManager.cs:1241–1244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1241-L1244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -5956,7 +5957,7 @@ flowchart TD
 
 ### MethodDeclaration `NormalizeShotKey` · L1246–1272
 
-[Drilling.Common/Review/CReviewManager.cs:1246–1272](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1246-L1272)
+[Drilling.Common/Review/CReviewManager.cs:1246–1272](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1246-L1272)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6050,7 +6051,7 @@ flowchart TD
 
 ### MethodDeclaration `TryParseShotKey` · L1274–1281
 
-[Drilling.Common/Review/CReviewManager.cs:1274–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1274-L1281)
+[Drilling.Common/Review/CReviewManager.cs:1274–1281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1274-L1281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6102,7 +6103,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadInt` · L1283–1292
 
-[Drilling.Common/Review/CReviewManager.cs:1283–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1283-L1292)
+[Drilling.Common/Review/CReviewManager.cs:1283–1292](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1283-L1292)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6158,7 +6159,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadRequiredCellCount` · L1294–1306
 
-[Drilling.Common/Review/CReviewManager.cs:1294–1306](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1294-L1306)
+[Drilling.Common/Review/CReviewManager.cs:1294–1306](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1294-L1306)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6222,7 +6223,7 @@ flowchart TD
 
 ### MethodDeclaration `FindParameter` · L1308–1311
 
-[Drilling.Common/Review/CReviewManager.cs:1308–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1308-L1311)
+[Drilling.Common/Review/CReviewManager.cs:1308–1311](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1308-L1311)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6261,7 +6262,7 @@ flowchart TD
 
 ### MethodDeclaration `GetParameterMinimum` · L1313–1316
 
-[Drilling.Common/Review/CReviewManager.cs:1313–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1313-L1316)
+[Drilling.Common/Review/CReviewManager.cs:1313–1316](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1313-L1316)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6298,7 +6299,7 @@ flowchart TD
 
 ### MethodDeclaration `GetParameterMaximum` · L1318–1321
 
-[Drilling.Common/Review/CReviewManager.cs:1318–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1318-L1321)
+[Drilling.Common/Review/CReviewManager.cs:1318–1321](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1318-L1321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6334,7 +6335,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadDouble` · L1323–1327
 
-[Drilling.Common/Review/CReviewManager.cs:1323–1327](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1323-L1327)
+[Drilling.Common/Review/CReviewManager.cs:1323–1327](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1323-L1327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6375,7 +6376,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadText` · L1329–1341
 
-[Drilling.Common/Review/CReviewManager.cs:1329–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1329-L1341)
+[Drilling.Common/Review/CReviewManager.cs:1329–1341](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1329-L1341)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6432,7 +6433,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRecipeParameterIndex` · L1343–1361
 
-[Drilling.Common/Review/CReviewManager.cs:1343–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1343-L1361)
+[Drilling.Common/Review/CReviewManager.cs:1343–1361](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1343-L1361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6496,7 +6497,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildBeamInspectionTargets` · L1365–1380
 
-[Drilling.Common/Review/CReviewManager.cs:1365–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1365-L1380)
+[Drilling.Common/Review/CReviewManager.cs:1365–1380](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1365-L1380)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6565,7 +6566,7 @@ flowchart TD
 
 ### MethodDeclaration `BuildBeamInspectionTargets` · L1382–1428
 
-[Drilling.Common/Review/CReviewManager.cs:1382–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1382-L1428)
+[Drilling.Common/Review/CReviewManager.cs:1382–1428](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1382-L1428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6714,7 +6715,7 @@ flowchart TD
 
 ### MethodDeclaration `StartBeamInspection` · L1430–1445
 
-[Drilling.Common/Review/CReviewManager.cs:1430–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1430-L1445)
+[Drilling.Common/Review/CReviewManager.cs:1430–1445](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1430-L1445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6772,7 +6773,7 @@ flowchart TD
 
 ### MethodDeclaration `StartBeamInspection` · L1447–1572
 
-[Drilling.Common/Review/CReviewManager.cs:1447–1572](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1447-L1572)
+[Drilling.Common/Review/CReviewManager.cs:1447–1572](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1447-L1572)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6948,7 +6949,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Publish` · L1463–1474
 
-[Drilling.Common/Review/CReviewManager.cs:1463–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1463-L1474)
+[Drilling.Common/Review/CReviewManager.cs:1463–1474](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1463-L1474)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -6994,7 +6995,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Finish` · L1476–1506
 
-[Drilling.Common/Review/CReviewManager.cs:1476–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1476-L1506)
+[Drilling.Common/Review/CReviewManager.cs:1476–1506](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1476-L1506)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7065,7 +7066,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLastBeamInspection` · L1574–1574
 
-[Drilling.Common/Review/CReviewManager.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1574-L1574)
+[Drilling.Common/Review/CReviewManager.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1574-L1574)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7098,7 +7099,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLastManualReviewResult` · L1576–1596
 
-[Drilling.Common/Review/CReviewManager.cs:1576–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1576-L1596)
+[Drilling.Common/Review/CReviewManager.cs:1576–1596](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1576-L1596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7175,7 +7176,7 @@ flowchart TD
 
 ### MethodDeclaration `ResolveReviewProductId` · L1599–1617
 
-[Drilling.Common/Review/CReviewManager.cs:1599–1617](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1599-L1617)
+[Drilling.Common/Review/CReviewManager.cs:1599–1617](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1599-L1617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7239,7 +7240,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveResultForProduct` · L1619–1638
 
-[Drilling.Common/Review/CReviewManager.cs:1619–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1619-L1638)
+[Drilling.Common/Review/CReviewManager.cs:1619–1638](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1619-L1638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7322,7 +7323,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveProgressToProduct` · L1640–1648
 
-[Drilling.Common/Review/CReviewManager.cs:1640–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1640-L1648)
+[Drilling.Common/Review/CReviewManager.cs:1640–1648](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1640-L1648)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7375,7 +7376,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateProductReviewData` · L1650–1673
 
-[Drilling.Common/Review/CReviewManager.cs:1650–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1650-L1673)
+[Drilling.Common/Review/CReviewManager.cs:1650–1673](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1650-L1673)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7454,7 +7455,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateProductReviewResults` · L1675–1693
 
-[Drilling.Common/Review/CReviewManager.cs:1675–1693](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1675-L1693)
+[Drilling.Common/Review/CReviewManager.cs:1675–1693](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1675-L1693)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7512,7 +7513,7 @@ flowchart TD
 
 ### MethodDeclaration `IsPointToPoint` · L1695–1698
 
-[Drilling.Common/Review/CReviewManager.cs:1695–1698](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1695-L1698)
+[Drilling.Common/Review/CReviewManager.cs:1695–1698](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1695-L1698)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7546,7 +7547,7 @@ flowchart TD
 
 ### MethodDeclaration `IsMatchingIncompleteReview` · L1700–1759
 
-[Drilling.Common/Review/CReviewManager.cs:1700–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1700-L1759)
+[Drilling.Common/Review/CReviewManager.cs:1700–1759](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1700-L1759)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7677,7 +7678,7 @@ flowchart TD
 
 ### MethodDeclaration `RestoreCheckpoint` · L1761–1803
 
-[Drilling.Common/Review/CReviewManager.cs:1761–1803](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1761-L1803)
+[Drilling.Common/Review/CReviewManager.cs:1761–1803](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1761-L1803)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7766,7 +7767,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateCheckpointPointKey` · L1805–1808
 
-[Drilling.Common/Review/CReviewManager.cs:1805–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1805-L1808)
+[Drilling.Common/Review/CReviewManager.cs:1805–1808](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1805-L1808)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7802,7 +7803,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatShotName` · L1810–1813
 
-[Drilling.Common/Review/CReviewManager.cs:1810–1813](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1810-L1813)
+[Drilling.Common/Review/CReviewManager.cs:1810–1813](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1810-L1813)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7837,7 +7838,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateCheckpointPointKey` · L1815–1818
 
-[Drilling.Common/Review/CReviewManager.cs:1815–1818](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1815-L1818)
+[Drilling.Common/Review/CReviewManager.cs:1815–1818](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1815-L1818)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7871,7 +7872,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateCheckpointPointKey` · L1820–1823
 
-[Drilling.Common/Review/CReviewManager.cs:1820–1823](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1820-L1823)
+[Drilling.Common/Review/CReviewManager.cs:1820–1823](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1820-L1823)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7905,7 +7906,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateCheckpointPointKey` · L1825–1838
 
-[Drilling.Common/Review/CReviewManager.cs:1825–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1825-L1838)
+[Drilling.Common/Review/CReviewManager.cs:1825–1838](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1825-L1838)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -7970,7 +7971,7 @@ flowchart TD
 
 ### MethodDeclaration `TrySetProductReviewError` · L1840–1856
 
-[Drilling.Common/Review/CReviewManager.cs:1840–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1840-L1856)
+[Drilling.Common/Review/CReviewManager.cs:1840–1856](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1840-L1856)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8028,7 +8029,7 @@ flowchart TD
 
 ### MethodDeclaration `TrySetProductReviewStopped` · L1858–1874
 
-[Drilling.Common/Review/CReviewManager.cs:1858–1874](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1858-L1874)
+[Drilling.Common/Review/CReviewManager.cs:1858–1874](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1858-L1874)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8086,7 +8087,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateStoppedStatus` · L1876–1886
 
-[Drilling.Common/Review/CReviewManager.cs:1876–1886](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1876-L1886)
+[Drilling.Common/Review/CReviewManager.cs:1876–1886](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1876-L1886)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8142,7 +8143,7 @@ flowchart TD
 
 ### MethodDeclaration `LogProductReviewUpdateFailure` · L1888–1910
 
-[Drilling.Common/Review/CReviewManager.cs:1888–1910](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1888-L1910)
+[Drilling.Common/Review/CReviewManager.cs:1888–1910](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1888-L1910)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8214,7 +8215,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendUpdateResult` · L1912–1920
 
-[Drilling.Common/Review/CReviewManager.cs:1912–1920](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1912-L1920)
+[Drilling.Common/Review/CReviewManager.cs:1912–1920](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1912-L1920)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8252,7 +8253,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveStageY` · L1922–1929
 
-[Drilling.Common/Review/CReviewManager.cs:1922–1929](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1922-L1929)
+[Drilling.Common/Review/CReviewManager.cs:1922–1929](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1922-L1929)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8305,7 +8306,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveVisionX` · L1931–1941
 
-[Drilling.Common/Review/CReviewManager.cs:1931–1941](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1931-L1941)
+[Drilling.Common/Review/CReviewManager.cs:1931–1941](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1931-L1941)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8372,7 +8373,7 @@ flowchart TD
 
 ### MethodDeclaration `MeasureVision` · L1943–1976
 
-[Drilling.Common/Review/CReviewManager.cs:1943–1976](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1943-L1976)
+[Drilling.Common/Review/CReviewManager.cs:1943–1976](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1943-L1976)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8461,7 +8462,7 @@ flowchart TD
 
 ### MethodDeclaration `RunIofSequence` · L1978–2049
 
-[Drilling.Common/Review/CReviewManager.cs:1978–2049](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1978-L2049)
+[Drilling.Common/Review/CReviewManager.cs:1978–2049](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1978-L2049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8613,7 +8614,7 @@ flowchart TD
 
 ### MethodDeclaration `StopIofSequence` · L2051–2058
 
-[Drilling.Common/Review/CReviewManager.cs:2051–2058](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2051-L2058)
+[Drilling.Common/Review/CReviewManager.cs:2051–2058](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2051-L2058)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8659,7 +8660,7 @@ flowchart TD
 
 ### MethodDeclaration `MeasureVisionLine` · L2060–2108
 
-[Drilling.Common/Review/CReviewManager.cs:2060–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2060-L2108)
+[Drilling.Common/Review/CReviewManager.cs:2060–2108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2060-L2108)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8774,7 +8775,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteVisionCommand` · L2110–2121
 
-[Drilling.Common/Review/CReviewManager.cs:2110–2121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2110-L2121)
+[Drilling.Common/Review/CReviewManager.cs:2110–2121](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2110-L2121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8836,7 +8837,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveIofLineStart` · L2123–2127
 
-[Drilling.Common/Review/CReviewManager.cs:2123–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2123-L2127)
+[Drilling.Common/Review/CReviewManager.cs:2123–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2123-L2127)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8874,7 +8875,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveIofLineEnd` · L2129–2133
 
-[Drilling.Common/Review/CReviewManager.cs:2129–2133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2129-L2133)
+[Drilling.Common/Review/CReviewManager.cs:2129–2133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2129-L2133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8912,7 +8913,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateFlyingReadyCommand` · L2135–2156
 
-[Drilling.Common/Review/CReviewManager.cs:2135–2156](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2135-L2156)
+[Drilling.Common/Review/CReviewManager.cs:2135–2156](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2135-L2156)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -8986,7 +8987,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendVisionMarkSearch` · L2158–2165
 
-[Drilling.Common/Review/CReviewManager.cs:2158–2165](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2158-L2165)
+[Drilling.Common/Review/CReviewManager.cs:2158–2165](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2158-L2165)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9052,7 +9053,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseVisionLineResponse` · L2167–2210
 
-[Drilling.Common/Review/CReviewManager.cs:2167–2210](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2167-L2210)
+[Drilling.Common/Review/CReviewManager.cs:2167–2210](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2167-L2210)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9173,7 +9174,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateIofLines` · L2212–2231
 
-[Drilling.Common/Review/CReviewManager.cs:2212–2231](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2212-L2231)
+[Drilling.Common/Review/CReviewManager.cs:2212–2231](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2212-L2231)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9238,7 +9239,7 @@ flowchart TD
 
 ### MethodDeclaration `SetIofLineCurrent` · L2233–2242
 
-[Drilling.Common/Review/CReviewManager.cs:2233–2242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2233-L2242)
+[Drilling.Common/Review/CReviewManager.cs:2233–2242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2233-L2242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9283,7 +9284,7 @@ flowchart TD
 
 ### MethodDeclaration `GetPlanPoint` · L2244–2257
 
-[Drilling.Common/Review/CReviewManager.cs:2244–2257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2244-L2257)
+[Drilling.Common/Review/CReviewManager.cs:2244–2257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2244-L2257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9305,7 +9306,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 2247 | runtime.Find | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(string) · Drilling.Common/Review/CReviewManager.cs:4620 |
+| 2247 | runtime.Find | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(string) · Drilling.Common/Review/CReviewManager.cs:4622 |
 | 2247 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 2250 | point.ShotKey.Equals | resolved | bool string.Equals(string?, System.StringComparison) |
 | 2256 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
@@ -9343,7 +9344,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateMarkFindSingleCommand` · L2259–2267
 
-[Drilling.Common/Review/CReviewManager.cs:2259–2267](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2259-L2267)
+[Drilling.Common/Review/CReviewManager.cs:2259–2267](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2259-L2267)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9391,7 +9392,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateTemporaryVisionMeasurement` · L2269–2299
 
-[Drilling.Common/Review/CReviewManager.cs:2269–2299](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2269-L2299)
+[Drilling.Common/Review/CReviewManager.cs:2269–2299](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2269-L2299)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9489,7 +9490,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRandomSignedValue` · L2301–2304
 
-[Drilling.Common/Review/CReviewManager.cs:2301–2304](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2301-L2304)
+[Drilling.Common/Review/CReviewManager.cs:2301–2304](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2301-L2304)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9523,7 +9524,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateRandomSignedValue` · L2306–2310
 
-[Drilling.Common/Review/CReviewManager.cs:2306–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2306-L2310)
+[Drilling.Common/Review/CReviewManager.cs:2306–2310](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2306-L2310)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9563,7 +9564,7 @@ flowchart TD
 
 ### MethodDeclaration `IsReviewSimulation` · L2312–2315
 
-[Drilling.Common/Review/CReviewManager.cs:2312–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2312-L2315)
+[Drilling.Common/Review/CReviewManager.cs:2312–2315](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2312-L2315)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9591,7 +9592,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyMeasurement` · L2317–2321
 
-[Drilling.Common/Review/CReviewManager.cs:2317–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2317-L2321)
+[Drilling.Common/Review/CReviewManager.cs:2317–2321](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2317-L2321)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9631,7 +9632,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyMeasurementError` · L2323–2357
 
-[Drilling.Common/Review/CReviewManager.cs:2323–2357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2323-L2357)
+[Drilling.Common/Review/CReviewManager.cs:2323–2357](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2323-L2357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9716,7 +9717,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseVisionResponse` · L2359–2368
 
-[Drilling.Common/Review/CReviewManager.cs:2359–2368](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2359-L2368)
+[Drilling.Common/Review/CReviewManager.cs:2359–2368](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2359-L2368)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9782,7 +9783,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateVisionMeasurement` · L2370–2384
 
-[Drilling.Common/Review/CReviewManager.cs:2370–2384](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2370-L2384)
+[Drilling.Common/Review/CReviewManager.cs:2370–2384](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2370-L2384)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9837,7 +9838,7 @@ flowchart TD
 
 ### MethodDeclaration `VisionPixelsToMillimeters` · L2387–2398
 
-[Drilling.Common/Review/CReviewManager.cs:2387–2398](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2387-L2398)
+[Drilling.Common/Review/CReviewManager.cs:2387–2398](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2387-L2398)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9920,7 +9921,7 @@ flowchart TD
 
 ### MethodDeclaration `SplitResponse` · L2400–2416
 
-[Drilling.Common/Review/CReviewManager.cs:2400–2416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2400-L2416)
+[Drilling.Common/Review/CReviewManager.cs:2400–2416](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2400-L2416)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -9983,7 +9984,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadDouble` · L2418–2422
 
-[Drilling.Common/Review/CReviewManager.cs:2418–2422](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2418-L2422)
+[Drilling.Common/Review/CReviewManager.cs:2418–2422](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2418-L2422)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10022,7 +10023,7 @@ flowchart TD
 
 ### MethodDeclaration `TryReadInt` · L2424–2428
 
-[Drilling.Common/Review/CReviewManager.cs:2424–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2424-L2428)
+[Drilling.Common/Review/CReviewManager.cs:2424–2428](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2424-L2428)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10061,7 +10062,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatCommand` · L2430–2433
 
-[Drilling.Common/Review/CReviewManager.cs:2430–2433](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2430-L2433)
+[Drilling.Common/Review/CReviewManager.cs:2430–2433](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2430-L2433)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10100,7 +10101,7 @@ flowchart TD
 
 ### MethodDeclaration `RunRetryPoints` · L2435–2545
 
-[Drilling.Common/Review/CReviewManager.cs:2435–2545](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2435-L2545)
+[Drilling.Common/Review/CReviewManager.cs:2435–2545](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2435-L2545)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10346,7 +10347,7 @@ flowchart TD
 
 ### MethodDeclaration `GetReviewStageDeviceNo` · L2547–2547
 
-[Drilling.Common/Review/CReviewManager.cs:2547–2547](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2547-L2547)
+[Drilling.Common/Review/CReviewManager.cs:2547–2547](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2547-L2547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10379,7 +10380,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadReviewSimulationModes` · L2548–2549
 
-[Drilling.Common/Review/CReviewManager.cs:2548–2549](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2548-L2549)
+[Drilling.Common/Review/CReviewManager.cs:2548–2549](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2548-L2549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10410,7 +10411,7 @@ flowchart TD
 
 ### MethodDeclaration `IsReviewDeviceSimulation` · L2551–2556
 
-[Drilling.Common/Review/CReviewManager.cs:2551–2556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2551-L2556)
+[Drilling.Common/Review/CReviewManager.cs:2551–2556](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2551-L2556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10449,7 +10450,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateReviewMoveMethod` · L2558–2567
 
-[Drilling.Common/Review/CReviewManager.cs:2558–2567](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2558-L2567)
+[Drilling.Common/Review/CReviewManager.cs:2558–2567](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2558-L2567)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10516,7 +10517,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenReviewStageMotion` · L2569–2585
 
-[Drilling.Common/Review/CReviewManager.cs:2569–2585](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2569-L2585)
+[Drilling.Common/Review/CReviewManager.cs:2569–2585](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2569-L2585)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10542,7 +10543,7 @@ flowchart TD
 | 2577 | double.IsFinite | resolved | bool double.IsFinite(double) |
 | 2578 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 2581 | interfaceManager.StageReviewSequences.ValidateMoveReadiness | resolved | void Drilling.Common.Station.CStageReviewSequences.ValidateMoveReadiness(int) · Drilling.Common/Station/CStageReviewSequences.cs:118 |
-| 2583 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4543 |
+| 2583 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4545 |
 | 2584 | new | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 2584 | interfaceManager.StageReviewSequences.Open | resolved | Drilling.Common.Station.CStageReviewSequences.Session Drilling.Common.Station.CStageReviewSequences.Open(int, System.Func<bool>?, bool, bool) · Drilling.Common/Station/CStageReviewSequences.cs:176 |
 
@@ -10587,7 +10588,7 @@ flowchart TD
 
 ### FieldDeclaration `_session` · L2589–2589
 
-[Drilling.Common/Review/CReviewManager.cs:2589–2589](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2589-L2589)
+[Drilling.Common/Review/CReviewManager.cs:2589–2589](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2589-L2589)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10602,7 +10603,7 @@ flowchart TD
 
 ### FieldDeclaration `_motion` · L2590–2590
 
-[Drilling.Common/Review/CReviewManager.cs:2590–2590](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2590-L2590)
+[Drilling.Common/Review/CReviewManager.cs:2590–2590](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2590-L2590)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10617,7 +10618,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageSpeed` · L2591–2591
 
-[Drilling.Common/Review/CReviewManager.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2591-L2591)
+[Drilling.Common/Review/CReviewManager.cs:2591–2591](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2591-L2591)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10632,7 +10633,7 @@ flowchart TD
 
 ### FieldDeclaration `_pendingY` · L2592–2592
 
-[Drilling.Common/Review/CReviewManager.cs:2592–2592](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2592-L2592)
+[Drilling.Common/Review/CReviewManager.cs:2592–2592](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2592-L2592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10647,7 +10648,7 @@ flowchart TD
 
 ### FieldDeclaration `_pending` · L2593–2593
 
-[Drilling.Common/Review/CReviewManager.cs:2593–2593](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2593-L2593)
+[Drilling.Common/Review/CReviewManager.cs:2593–2593](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2593-L2593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10668,7 +10669,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L2594–2599
 
-[Drilling.Common/Review/CReviewManager.cs:2594–2599](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2594-L2599)
+[Drilling.Common/Review/CReviewManager.cs:2594–2599](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2594-L2599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10699,7 +10700,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveStageY` · L2601–2601
 
-[Drilling.Common/Review/CReviewManager.cs:2601–2601](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2601-L2601)
+[Drilling.Common/Review/CReviewManager.cs:2601–2601](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2601-L2601)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10726,7 +10727,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveReviewX` · L2602–2607
 
-[Drilling.Common/Review/CReviewManager.cs:2602–2607](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2602-L2607)
+[Drilling.Common/Review/CReviewManager.cs:2602–2607](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2602-L2607)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10766,7 +10767,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReviewXPosition` · L2609–2609
 
-[Drilling.Common/Review/CReviewManager.cs:2609–2609](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2609-L2609)
+[Drilling.Common/Review/CReviewManager.cs:2609–2609](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2609-L2609)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10781,7 +10782,7 @@ flowchart TD
 
 ### PropertyDeclaration `Position` · L2610–2610
 
-[Drilling.Common/Review/CReviewManager.cs:2610–2610](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2610-L2610)
+[Drilling.Common/Review/CReviewManager.cs:2610–2610](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2610-L2610)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10796,7 +10797,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadReviewXPosition` · L2611–2611
 
-[Drilling.Common/Review/CReviewManager.cs:2611–2611](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2611-L2611)
+[Drilling.Common/Review/CReviewManager.cs:2611–2611](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2611-L2611)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10829,7 +10830,7 @@ flowchart TD
 
 ### MethodDeclaration `MoveAndWait` · L2613–2613
 
-[Drilling.Common/Review/CReviewManager.cs:2613–2613](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2613-L2613)
+[Drilling.Common/Review/CReviewManager.cs:2613–2613](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2613-L2613)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10867,7 +10868,7 @@ flowchart TD
 
 ### MethodDeclaration `VerifyArrival` · L2614–2614
 
-[Drilling.Common/Review/CReviewManager.cs:2614–2614](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2614-L2614)
+[Drilling.Common/Review/CReviewManager.cs:2614–2614](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2614-L2614)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10903,7 +10904,7 @@ flowchart TD
 
 ### MethodDeclaration `WaitForArrival` · L2615–2615
 
-[Drilling.Common/Review/CReviewManager.cs:2615–2615](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2615-L2615)
+[Drilling.Common/Review/CReviewManager.cs:2615–2615](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2615-L2615)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10937,7 +10938,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareIof` · L2616–2616
 
-[Drilling.Common/Review/CReviewManager.cs:2616–2616](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2616-L2616)
+[Drilling.Common/Review/CReviewManager.cs:2616–2616](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2616-L2616)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -10977,7 +10978,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L2617–2617
 
-[Drilling.Common/Review/CReviewManager.cs:2617–2617](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2617-L2617)
+[Drilling.Common/Review/CReviewManager.cs:2617–2617](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2617-L2617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11004,7 +11005,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L2618–2618
 
-[Drilling.Common/Review/CReviewManager.cs:2618–2618](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2618-L2618)
+[Drilling.Common/Review/CReviewManager.cs:2618–2618](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2618-L2618)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11031,7 +11032,7 @@ flowchart TD
 
 ### MethodDeclaration `RememberInterruptedReview` · L2621–2628
 
-[Drilling.Common/Review/CReviewManager.cs:2621–2628](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2621-L2628)
+[Drilling.Common/Review/CReviewManager.cs:2621–2628](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2621-L2628)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11070,7 +11071,7 @@ flowchart TD
 
 ### MethodDeclaration `FindInterruptedReviewCheckpoint` · L2630–2651
 
-[Drilling.Common/Review/CReviewManager.cs:2630–2651](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2630-L2651)
+[Drilling.Common/Review/CReviewManager.cs:2630–2651](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2630-L2651)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11147,7 +11148,7 @@ flowchart TD
 
 ### MethodDeclaration `OrderLineFromCurrentPosition` · L2653–2657
 
-[Drilling.Common/Review/CReviewManager.cs:2653–2657](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2653-L2657)
+[Drilling.Common/Review/CReviewManager.cs:2653–2657](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2653-L2657)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11199,7 +11200,7 @@ flowchart TD
 
 ### MethodDeclaration `OrderPtoPFromCurrentPosition` · L2659–2670
 
-[Drilling.Common/Review/CReviewManager.cs:2659–2670](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2659-L2670)
+[Drilling.Common/Review/CReviewManager.cs:2659–2670](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2659-L2670)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11257,7 +11258,7 @@ flowchart TD
 
 ### MethodDeclaration `RecordAutoFineLog` · L2674–2674
 
-[Drilling.Common/Review/CReviewManager.cs:2674–2674](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2674-L2674)
+[Drilling.Common/Review/CReviewManager.cs:2674–2674](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2674-L2674)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11291,7 +11292,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateFinePreparation` · L2675–2695
 
-[Drilling.Common/Review/CReviewManager.cs:2675–2695](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2675-L2695)
+[Drilling.Common/Review/CReviewManager.cs:2675–2695](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2675-L2695)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11329,7 +11330,7 @@ flowchart TD
 | 2691 | IsReviewSimulation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 2691 | interfaceManager.IsConnect | resolved | bool Drilling.Common.Interface.CInterfaceManager.IsConnect(Drilling.Common.Interface.EN_EQP_MODULE, int) · Drilling.Common/Interface/CInterfaceManager.cs:338 |
 | 2692 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 2694 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4543 |
+| 2694 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4545 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -11388,7 +11389,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadFineStageSpeed` · L2697–2699
 
-[Drilling.Common/Review/CReviewManager.cs:2697–2699](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2697-L2699)
+[Drilling.Common/Review/CReviewManager.cs:2697–2699](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2697-L2699)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11429,7 +11430,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateAutoFinePlan` · L2701–2716
 
-[Drilling.Common/Review/CReviewManager.cs:2701–2716](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2701-L2716)
+[Drilling.Common/Review/CReviewManager.cs:2701–2716](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2701-L2716)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11488,7 +11489,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateZeroLineFollowUpPlan` · L2720–2723
 
-[Drilling.Common/Review/CReviewManager.cs:2720–2723](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2720-L2723)
+[Drilling.Common/Review/CReviewManager.cs:2720–2723](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2720-L2723)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11531,7 +11532,7 @@ flowchart TD
 
 ### MethodDeclaration `StartFineCorrection` · L2727–3134
 
-[Drilling.Common/Review/CReviewManager.cs:2727–3134](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2727-L3134)
+[Drilling.Common/Review/CReviewManager.cs:2727–3134](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2727-L3134)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -11567,7 +11568,7 @@ flowchart TD
 | 2737 | IsReviewDeviceSimulation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 2738 | IsReviewSimulation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 2740 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 2741 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4543 |
+| 2741 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4545 |
 | 2742 | _sequenceLock.WaitAsync | resolved | System.Threading.Tasks.Task<bool> System.Threading.SemaphoreSlim.WaitAsync(int, System.Threading.CancellationToken) |
 | 2743 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 2745 | request.Lines.ToArray | resolved | Drilling.Common.Review.ST_FINE_REVIEW_LINE[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_FINE_REVIEW_LINE>.ToArray<Drilling.Common.Review.ST_FINE_REVIEW_LINE>() |
@@ -12072,7 +12073,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Publish` · L2754–2765
 
-[Drilling.Common/Review/CReviewManager.cs:2754–2765](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2754-L2765)
+[Drilling.Common/Review/CReviewManager.cs:2754–2765](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2754-L2765)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12093,7 +12094,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 2756 | new ST_FINE_REVIEW_SNAPSHOT | resolved | Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ST_FINE_REVIEW_SNAPSHOT(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_FINE_REVIEW_LINE>, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string, bool) · Drilling.Common/Review/CReviewManager.cs:4483 |
+| 2756 | new ST_FINE_REVIEW_SNAPSHOT | resolved | Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ST_FINE_REVIEW_SNAPSHOT(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_FINE_REVIEW_LINE>, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string, bool) · Drilling.Common/Review/CReviewManager.cs:4485 |
 | 2756 | Array.AsReadOnly | resolved | System.Collections.ObjectModel.ReadOnlyCollection<Drilling.Common.Review.ST_FINE_REVIEW_LINE> System.Array.AsReadOnly<Drilling.Common.Review.ST_FINE_REVIEW_LINE>(Drilling.Common.Review.ST_FINE_REVIEW_LINE[]) |
 | 2756 | lines.ToArray | resolved | Drilling.Common.Review.ST_FINE_REVIEW_LINE[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_FINE_REVIEW_LINE>.ToArray<Drilling.Common.Review.ST_FINE_REVIEW_LINE>() |
 | 2761 | .WriteSequence | resolved | void Drilling.Common.Log.CLogManager.WriteSequence(string, string, string, string) · Drilling.Common/Log/CLogManager.cs:805 |
@@ -12119,7 +12120,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReceiveLine` · L2915–2937
 
-[Drilling.Common/Review/CReviewManager.cs:2915–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2915-L2937)
+[Drilling.Common/Review/CReviewManager.cs:2915–2937](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2915-L2937)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12208,7 +12209,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Prefetch` · L2948–2959
 
-[Drilling.Common/Review/CReviewManager.cs:2948–2959](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2948-L2959)
+[Drilling.Common/Review/CReviewManager.cs:2948–2959](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2948-L2959)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12251,7 +12252,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CheckStop` · L3038–3043
 
-[Drilling.Common/Review/CReviewManager.cs:3038–3043](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3038-L3043)
+[Drilling.Common/Review/CReviewManager.cs:3038–3043](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3038-L3043)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12291,7 +12292,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReplaceLine` · L3045–3049
 
-[Drilling.Common/Review/CReviewManager.cs:3045–3049](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3045-L3049)
+[Drilling.Common/Review/CReviewManager.cs:3045–3049](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3045-L3049)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12331,7 +12332,7 @@ flowchart TD
 
 ### LocalFunctionStatement `LogNgAttempt` · L3050–3054
 
-[Drilling.Common/Review/CReviewManager.cs:3050–3054](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3050-L3054)
+[Drilling.Common/Review/CReviewManager.cs:3050–3054](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3050-L3054)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12376,7 +12377,7 @@ flowchart TD
 
 ### LocalFunctionStatement `MoveAndWait` · L3056–3070
 
-[Drilling.Common/Review/CReviewManager.cs:3056–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3056-L3070)
+[Drilling.Common/Review/CReviewManager.cs:3056–3070](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3056-L3070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12435,7 +12436,7 @@ flowchart TD
 
 ### LocalFunctionStatement `SimulatedMarks` · L3072–3082
 
-[Drilling.Common/Review/CReviewManager.cs:3072–3082](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3072-L3082)
+[Drilling.Common/Review/CReviewManager.cs:3072–3082](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3072-L3082)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12502,7 +12503,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReleaseMotion` · L3084–3088
 
-[Drilling.Common/Review/CReviewManager.cs:3084–3088](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3084-L3088)
+[Drilling.Common/Review/CReviewManager.cs:3084–3088](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3084-L3088)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12530,7 +12531,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Finish` · L3090–3133
 
-[Drilling.Common/Review/CReviewManager.cs:3090–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3090-L3133)
+[Drilling.Common/Review/CReviewManager.cs:3090–3133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3090-L3133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12562,7 +12563,7 @@ flowchart TD
 | 3100 | Publish | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3103 | WriteReviewNgSummary | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3103 | snapshot.Lines.SelectMany | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_FINE_REVIEW_LINE>.SelectMany<Drilling.Common.Review.ST_FINE_REVIEW_LINE, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_FINE_REVIEW_LINE, System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>>) |
-| 3106 | new ST_FINE_REVIEW_RESULT_DATA | resolved | Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.ST_FINE_REVIEW_RESULT_DATA(Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT, System.DateTimeOffset, System.Collections.Generic.IReadOnlySet<string>, bool) · Drilling.Common/Review/CReviewManager.cs:4490 |
+| 3106 | new ST_FINE_REVIEW_RESULT_DATA | resolved | Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.ST_FINE_REVIEW_RESULT_DATA(Drilling.Common.Review.ST_FINE_REVIEW_REQUEST, Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT, System.DateTimeOffset, System.Collections.Generic.IReadOnlySet<string>, bool) · Drilling.Common/Review/CReviewManager.cs:4492 |
 | 3110 | new System.Collections.ObjectModel.ReadOnlyDictionary<string, int> | resolved | System.Collections.ObjectModel.ReadOnlyDictionary<string, int>.ReadOnlyDictionary(System.Collections.Generic.IDictionary<string, int>) |
 | 3112 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<System.Threading.Tasks.Task<string>?>) |
 | 3112 | reviewResultFile.SaveFineCorrection | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Review.CReviewResultFileBase.SaveFineCorrection(Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA, System.Threading.CancellationToken) · Drilling.Common/Review/CReviewManager.cs:4326 |
@@ -12647,7 +12648,7 @@ flowchart TD
 
 ### MethodDeclaration `ClearFinePoint` · L3136–3144
 
-[Drilling.Common/Review/CReviewManager.cs:3136–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3136-L3144)
+[Drilling.Common/Review/CReviewManager.cs:3136–3144](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3136-L3144)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12679,7 +12680,7 @@ flowchart TD
 
 ### MethodDeclaration `ValidateFineRequest` · L3145–3164
 
-[Drilling.Common/Review/CReviewManager.cs:3145–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3145-L3164)
+[Drilling.Common/Review/CReviewManager.cs:3145–3164](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3145-L3164)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12809,7 +12810,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenDefaultInspection` · L3172–3185
 
-[Drilling.Common/Review/CReviewManager.cs:3172–3185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3172-L3185)
+[Drilling.Common/Review/CReviewManager.cs:3172–3185](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3172-L3185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12896,7 +12897,7 @@ flowchart TD
 
 ### MethodDeclaration `ReceiveDefaultMark` · L3187–3200
 
-[Drilling.Common/Review/CReviewManager.cs:3187–3200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3187-L3200)
+[Drilling.Common/Review/CReviewManager.cs:3187–3200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3187-L3200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -12990,7 +12991,7 @@ flowchart TD
 
 ### FieldDeclaration `_owner` · L3204–3204
 
-[Drilling.Common/Review/CReviewManager.cs:3204–3204](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3204-L3204)
+[Drilling.Common/Review/CReviewManager.cs:3204–3204](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3204-L3204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13005,7 +13006,7 @@ flowchart TD
 
 ### FieldDeclaration `_motion` · L3205–3205
 
-[Drilling.Common/Review/CReviewManager.cs:3205–3205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3205-L3205)
+[Drilling.Common/Review/CReviewManager.cs:3205–3205](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3205-L3205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13020,7 +13021,7 @@ flowchart TD
 
 ### FieldDeclaration `_disposed` · L3206–3206
 
-[Drilling.Common/Review/CReviewManager.cs:3206–3206](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3206-L3206)
+[Drilling.Common/Review/CReviewManager.cs:3206–3206](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3206-L3206)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13035,7 +13036,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageSimulation` · L3207–3207
 
-[Drilling.Common/Review/CReviewManager.cs:3207–3207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3207-L3207)
+[Drilling.Common/Review/CReviewManager.cs:3207–3207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3207-L3207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13050,7 +13051,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageSimulation` · L3207–3207
 
-[Drilling.Common/Review/CReviewManager.cs:3207–3207](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3207-L3207)
+[Drilling.Common/Review/CReviewManager.cs:3207–3207](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3207-L3207)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13065,7 +13066,7 @@ flowchart TD
 
 ### PropertyDeclaration `VisionSimulation` · L3208–3208
 
-[Drilling.Common/Review/CReviewManager.cs:3208–3208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3208-L3208)
+[Drilling.Common/Review/CReviewManager.cs:3208–3208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3208-L3208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13080,7 +13081,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_VisionSimulation` · L3208–3208
 
-[Drilling.Common/Review/CReviewManager.cs:3208–3208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3208-L3208)
+[Drilling.Common/Review/CReviewManager.cs:3208–3208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3208-L3208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13095,7 +13096,7 @@ flowchart TD
 
 ### PropertyDeclaration `Position` · L3209–3209
 
-[Drilling.Common/Review/CReviewManager.cs:3209–3209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3209-L3209)
+[Drilling.Common/Review/CReviewManager.cs:3209–3209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3209-L3209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13110,7 +13111,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3210–3211
 
-[Drilling.Common/Review/CReviewManager.cs:3210–3211](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3210-L3211)
+[Drilling.Common/Review/CReviewManager.cs:3210–3211](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3210-L3211)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13149,7 +13150,7 @@ flowchart TD
 
 ### MethodDeclaration `Move` · L3212–3212
 
-[Drilling.Common/Review/CReviewManager.cs:3212–3212](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3212-L3212)
+[Drilling.Common/Review/CReviewManager.cs:3212–3212](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3212-L3212)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13186,7 +13187,7 @@ flowchart TD
 
 ### MethodDeclaration `Capture` · L3213–3234
 
-[Drilling.Common/Review/CReviewManager.cs:3213–3234](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3213-L3234)
+[Drilling.Common/Review/CReviewManager.cs:3213–3234](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3213-L3234)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13339,7 +13340,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L3235–3240
 
-[Drilling.Common/Review/CReviewManager.cs:3235–3240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3235-L3240)
+[Drilling.Common/Review/CReviewManager.cs:3235–3240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3235-L3240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13386,7 +13387,7 @@ flowchart TD
 
 ### MethodDeclaration `Point` · L3241–3241
 
-[Drilling.Common/Review/CReviewManager.cs:3241–3241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3241-L3241)
+[Drilling.Common/Review/CReviewManager.cs:3241–3241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3241-L3241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13423,7 +13424,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteOneShot` · L3244–3359
 
-[Drilling.Common/Review/CReviewManager.cs:3244–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3244-L3359)
+[Drilling.Common/Review/CReviewManager.cs:3244–3359](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3244-L3359)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13459,7 +13460,7 @@ flowchart TD
 | 3257 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 3258 | GetReviewStageDeviceNo | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3259 | IsReviewDeviceSimulation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 3261 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4543 |
+| 3261 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4545 |
 | 3262 | _sequenceLock.WaitAsync | resolved | System.Threading.Tasks.Task<bool> System.Threading.SemaphoreSlim.WaitAsync(int, System.Threading.CancellationToken) |
 | 3263 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 3269 | OpenReviewStageMotion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -13480,8 +13481,8 @@ flowchart TD
 | 3300 | CheckStop | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3301 | ApplyRoughMeasurement | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3307 | CheckStop | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 3309 | new ST_ONE_SHOT_RESULT | resolved | Drilling.Common.Review.ST_ONE_SHOT_RESULT.ST_ONE_SHOT_RESULT(Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND?, bool, bool) · Drilling.Common/Review/CReviewManager.cs:4510 |
-| 3320 | new ST_ONE_SHOT_RESULT_DATA | resolved | Drilling.Common.Review.ST_ONE_SHOT_RESULT_DATA.ST_ONE_SHOT_RESULT_DATA(Drilling.Common.Review.ST_REVIEW_PLAN, Drilling.Common.Review.ST_ONE_SHOT_RESULT, System.DateTimeOffset, string, Drilling.Common.Review.EN_ONE_SHOT_ACTION, Drilling.Common.Review.EN_ONE_SHOT_METHOD) · Drilling.Common/Review/CReviewManager.cs:4517 |
+| 3309 | new ST_ONE_SHOT_RESULT | resolved | Drilling.Common.Review.ST_ONE_SHOT_RESULT.ST_ONE_SHOT_RESULT(Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.Common.Interface.Vision.ST_VISION_MARK_FIND?, bool, bool) · Drilling.Common/Review/CReviewManager.cs:4512 |
+| 3320 | new ST_ONE_SHOT_RESULT_DATA | resolved | Drilling.Common.Review.ST_ONE_SHOT_RESULT_DATA.ST_ONE_SHOT_RESULT_DATA(Drilling.Common.Review.ST_REVIEW_PLAN, Drilling.Common.Review.ST_ONE_SHOT_RESULT, System.DateTimeOffset, string, Drilling.Common.Review.EN_ONE_SHOT_ACTION, Drilling.Common.Review.EN_ONE_SHOT_METHOD) · Drilling.Common/Review/CReviewManager.cs:4519 |
 | 3321 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<System.Threading.Tasks.Task<string>?>) |
 | 3321 | reviewResultFile.SaveOneShot | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Review.CReviewResultFileBase.SaveOneShot(Drilling.Common.Review.ST_ONE_SHOT_RESULT_DATA, System.Threading.CancellationToken) · Drilling.Common/Review/CReviewManager.cs:4328 |
 | 3324 | WriteReviewLog | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -13670,7 +13671,7 @@ flowchart TD
 
 ### LocalFunctionStatement `CheckStop` · L3353–3358
 
-[Drilling.Common/Review/CReviewManager.cs:3353–3358](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3353-L3358)
+[Drilling.Common/Review/CReviewManager.cs:3353–3358](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3353-L3358)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13710,7 +13711,7 @@ flowchart TD
 
 ### MethodDeclaration `OrderRoughTargets` · L3363–3363
 
-[Drilling.Common/Review/CReviewManager.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3363-L3363)
+[Drilling.Common/Review/CReviewManager.cs:3363–3363](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3363-L3363)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13760,7 +13761,7 @@ flowchart TD
 
 ### MethodDeclaration `StartRoughCorrection` · L3364–3523
 
-[Drilling.Common/Review/CReviewManager.cs:3364–3523](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3364-L3523)
+[Drilling.Common/Review/CReviewManager.cs:3364–3523](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3364-L3523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -13787,7 +13788,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 3372 | GetReviewStageDeviceNo | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3373 | IsReviewDeviceSimulation | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 3374 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4543 |
+| 3374 | ST_REVIEW_MOTION_PARAMETERS.Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) · Drilling.Common/Review/CReviewManager.cs:4545 |
 | 3375 | _sequenceLock.WaitAsync | resolved | System.Threading.Tasks.Task<bool> System.Threading.SemaphoreSlim.WaitAsync(int, System.Threading.CancellationToken) |
 | 3376 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 | 3377 | plan.Points.ToDictionary | resolved | System.Collections.Generic.Dictionary<string, Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToDictionary<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, string>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, string>, System.Collections.Generic.IEqualityComparer<string>?) |
@@ -13982,7 +13983,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Publish` · L3384–3389
 
-[Drilling.Common/Review/CReviewManager.cs:3384–3389](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3384-L3389)
+[Drilling.Common/Review/CReviewManager.cs:3384–3389](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3384-L3389)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14003,7 +14004,7 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 3386 | new ST_ROUGH_REVIEW_SNAPSHOT | resolved | Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ST_ROUGH_REVIEW_SNAPSHOT(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4518 |
+| 3386 | new ST_ROUGH_REVIEW_SNAPSHOT | resolved | Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ST_ROUGH_REVIEW_SNAPSHOT(string, System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE, string) · Drilling.Common/Review/CReviewManager.cs:4520 |
 | 3386 | Array.AsReadOnly | resolved | System.Collections.ObjectModel.ReadOnlyCollection<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Array.AsReadOnly<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(Drilling.Common.Review.ST_REVIEW_PLAN_POINT[]) |
 | 3386 | plan.Points.Select(point => points[point.ShotKey]).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
 | 3386 | plan.Points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Select<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<Drilling.Common.Review.ST_REVIEW_PLAN_POINT, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
@@ -14026,7 +14027,7 @@ flowchart TD
 
 ### LocalFunctionStatement `ReleaseMotion` · L3473–3477
 
-[Drilling.Common/Review/CReviewManager.cs:3473–3477](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3473-L3477)
+[Drilling.Common/Review/CReviewManager.cs:3473–3477](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3473-L3477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14054,7 +14055,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Finish` · L3479–3522
 
-[Drilling.Common/Review/CReviewManager.cs:3479–3522](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3479-L3522)
+[Drilling.Common/Review/CReviewManager.cs:3479–3522](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3479-L3522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14077,7 +14078,7 @@ flowchart TD
 | --- | --- | --- | --- |
 | 3491 | ReleaseMotion | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 3492 | Publish | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 3497 | new ST_ROUGH_REVIEW_RESULT_DATA | resolved | Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.ST_ROUGH_REVIEW_RESULT_DATA(Drilling.Common.Review.ST_REVIEW_PLAN, Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT, System.DateTimeOffset, bool, System.Collections.Generic.IReadOnlySet<string>, bool, bool) · Drilling.Common/Review/CReviewManager.cs:4524 |
+| 3497 | new ST_ROUGH_REVIEW_RESULT_DATA | resolved | Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.ST_ROUGH_REVIEW_RESULT_DATA(Drilling.Common.Review.ST_REVIEW_PLAN, Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT, System.DateTimeOffset, bool, System.Collections.Generic.IReadOnlySet<string>, bool, bool) · Drilling.Common/Review/CReviewManager.cs:4526 |
 | 3502 | Task.Run | resolved | System.Threading.Tasks.Task<string> System.Threading.Tasks.Task.Run<string>(System.Func<System.Threading.Tasks.Task<string>?>) |
 | 3502 | reviewResultFile.SaveRoughCorrection | resolved · 동적 구현 선택 가능 | System.Threading.Tasks.Task<string> Drilling.Common.Review.CReviewResultFileBase.SaveRoughCorrection(Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA, System.Threading.CancellationToken) · Drilling.Common/Review/CReviewManager.cs:4327 |
 | 3508 | WriteReviewLog | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -14145,7 +14146,7 @@ flowchart TD
 
 ### MethodDeclaration `ApplyRoughMeasurement` · L3525–3531
 
-[Drilling.Common/Review/CReviewManager.cs:3525–3531](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3525-L3531)
+[Drilling.Common/Review/CReviewManager.cs:3525–3531](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3525-L3531)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14185,7 +14186,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveZeroLineResult` · L3535–3535
 
-[Drilling.Common/Review/CReviewManager.cs:3535–3535](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3535-L3535)
+[Drilling.Common/Review/CReviewManager.cs:3535–3535](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3535-L3535)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14219,7 +14220,7 @@ flowchart TD
 
 ### MethodDeclaration `OpenZeroLineVision` · L3536–3542
 
-[Drilling.Common/Review/CReviewManager.cs:3536–3542](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3536-L3542)
+[Drilling.Common/Review/CReviewManager.cs:3536–3542](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3536-L3542)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14277,7 +14278,7 @@ flowchart TD
 
 ### FieldDeclaration `_owner` · L3546–3546
 
-[Drilling.Common/Review/CReviewManager.cs:3546–3546](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3546-L3546)
+[Drilling.Common/Review/CReviewManager.cs:3546–3546](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3546-L3546)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14292,7 +14293,7 @@ flowchart TD
 
 ### FieldDeclaration `_plan` · L3547–3547
 
-[Drilling.Common/Review/CReviewManager.cs:3547–3547](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3547-L3547)
+[Drilling.Common/Review/CReviewManager.cs:3547–3547](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3547-L3547)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14307,7 +14308,7 @@ flowchart TD
 
 ### FieldDeclaration `_stageSimulation` · L3548–3548
 
-[Drilling.Common/Review/CReviewManager.cs:3548–3548](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3548-L3548)
+[Drilling.Common/Review/CReviewManager.cs:3548–3548](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3548-L3548)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14322,7 +14323,7 @@ flowchart TD
 
 ### FieldDeclaration `_disposed` · L3549–3549
 
-[Drilling.Common/Review/CReviewManager.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3549-L3549)
+[Drilling.Common/Review/CReviewManager.cs:3549–3549](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3549-L3549)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14337,7 +14338,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L3550–3550
 
-[Drilling.Common/Review/CReviewManager.cs:3550–3550](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3550-L3550)
+[Drilling.Common/Review/CReviewManager.cs:3550–3550](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3550-L3550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14352,7 +14353,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsSimulation` · L3550–3550
 
-[Drilling.Common/Review/CReviewManager.cs:3550–3550](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3550-L3550)
+[Drilling.Common/Review/CReviewManager.cs:3550–3550](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3550-L3550)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14367,7 +14368,7 @@ flowchart TD
 
 ### FieldDeclaration `_keepAlive` · L3552–3552
 
-[Drilling.Common/Review/CReviewManager.cs:3552–3552](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3552-L3552)
+[Drilling.Common/Review/CReviewManager.cs:3552–3552](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3552-L3552)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14382,7 +14383,7 @@ flowchart TD
 
 ### FieldDeclaration `_prepared` · L3553–3553
 
-[Drilling.Common/Review/CReviewManager.cs:3553–3553](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3553-L3553)
+[Drilling.Common/Review/CReviewManager.cs:3553–3553](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3553-L3553)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14397,7 +14398,7 @@ flowchart TD
 
 ### FieldDeclaration `_readStarted` · L3554–3554
 
-[Drilling.Common/Review/CReviewManager.cs:3554–3554](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3554-L3554)
+[Drilling.Common/Review/CReviewManager.cs:3554–3554](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3554-L3554)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14412,7 +14413,7 @@ flowchart TD
 
 ### ConstructorDeclaration `.ctor` · L3555–3561
 
-[Drilling.Common/Review/CReviewManager.cs:3555–3561](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3555-L3561)
+[Drilling.Common/Review/CReviewManager.cs:3555–3561](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3555-L3561)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14445,7 +14446,7 @@ flowchart TD
 
 ### MethodDeclaration `PrepareFirst` · L3563–3575
 
-[Drilling.Common/Review/CReviewManager.cs:3563–3575](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3563-L3575)
+[Drilling.Common/Review/CReviewManager.cs:3563–3575](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3563-L3575)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14513,7 +14514,7 @@ flowchart TD
 
 ### MethodDeclaration `MeasureAll` · L3578–3617
 
-[Drilling.Common/Review/CReviewManager.cs:3578–3617](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3578-L3617)
+[Drilling.Common/Review/CReviewManager.cs:3578–3617](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3578-L3617)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14645,7 +14646,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L3619–3619
 
-[Drilling.Common/Review/CReviewManager.cs:3619–3619](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3619-L3619)
+[Drilling.Common/Review/CReviewManager.cs:3619–3619](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3619-L3619)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14682,7 +14683,7 @@ flowchart TD
 
 ### MethodDeclaration `Dispose` · L3620–3626
 
-[Drilling.Common/Review/CReviewManager.cs:3620–3626](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3620-L3626)
+[Drilling.Common/Review/CReviewManager.cs:3620–3626](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3620-L3626)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14721,7 +14722,7 @@ flowchart TD
 
 ### MethodDeclaration `CalculateFineOffsets` · L3630–3654
 
-[Drilling.Common/Review/CReviewManager.cs:3630–3654](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3630-L3654)
+[Drilling.Common/Review/CReviewManager.cs:3630–3654](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3630-L3654)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14853,7 +14854,7 @@ flowchart TD
 
 ### MethodDeclaration `VisionErrorToStageOffset` · L3658–3679
 
-[Drilling.Common/Review/CReviewManager.cs:3658–3679](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3658-L3679)
+[Drilling.Common/Review/CReviewManager.cs:3658–3679](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3658-L3679)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14918,7 +14919,7 @@ flowchart TD
 
 ### MethodDeclaration `VisionErrorToScannerOffset` · L3681–3687
 
-[Drilling.Common/Review/CReviewManager.cs:3681–3687](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3681-L3687)
+[Drilling.Common/Review/CReviewManager.cs:3681–3687](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3681-L3687)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -14963,7 +14964,7 @@ flowchart TD
 
 ### MethodDeclaration `VisionErrorToScannerFormula` · L3689–3694
 
-[Drilling.Common/Review/CReviewManager.cs:3689–3694](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3689-L3694)
+[Drilling.Common/Review/CReviewManager.cs:3689–3694](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3689-L3694)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15010,7 +15011,7 @@ flowchart TD
 
 ### MethodDeclaration `CreateVisionFlipType` · L3696–3715
 
-[Drilling.Common/Review/CReviewManager.cs:3696–3715](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3696-L3715)
+[Drilling.Common/Review/CReviewManager.cs:3696–3715](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3696-L3715)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15060,7 +15061,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseVisionFlipType` · L3717–3720
 
-[Drilling.Common/Review/CReviewManager.cs:3717–3720](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3717-L3720)
+[Drilling.Common/Review/CReviewManager.cs:3717–3720](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3717-L3720)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15102,7 +15103,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatVisionFlipType` · L3722–3725
 
-[Drilling.Common/Review/CReviewManager.cs:3722–3725](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3722-L3725)
+[Drilling.Common/Review/CReviewManager.cs:3722–3725](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3722-L3725)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15146,7 +15147,7 @@ flowchart TD
 
 ### MethodDeclaration `ParseVisionOnOff` · L3727–3730
 
-[Drilling.Common/Review/CReviewManager.cs:3727–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3727-L3730)
+[Drilling.Common/Review/CReviewManager.cs:3727–3730](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3727-L3730)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15182,7 +15183,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatVisionOnOff` · L3732–3735
 
-[Drilling.Common/Review/CReviewManager.cs:3732–3735](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3732-L3735)
+[Drilling.Common/Review/CReviewManager.cs:3732–3735](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3732-L3735)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15210,7 +15211,7 @@ flowchart TD
 
 ### MethodDeclaration `FormatVisionFormula` · L3737–3745
 
-[Drilling.Common/Review/CReviewManager.cs:3737–3745](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3737-L3745)
+[Drilling.Common/Review/CReviewManager.cs:3737–3745](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3737-L3745)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15258,7 +15259,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Normal` · L3755–3755
 
-[Drilling.Common/Review/CReviewManager.cs:3755–3755](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3755-L3755)
+[Drilling.Common/Review/CReviewManager.cs:3755–3755](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3755-L3755)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15273,7 +15274,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `XFlip` · L3756–3756
 
-[Drilling.Common/Review/CReviewManager.cs:3756–3756](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3756-L3756)
+[Drilling.Common/Review/CReviewManager.cs:3756–3756](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3756-L3756)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15288,7 +15289,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `YFlip` · L3757–3757
 
-[Drilling.Common/Review/CReviewManager.cs:3757–3757](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3757-L3757)
+[Drilling.Common/Review/CReviewManager.cs:3757–3757](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3757-L3757)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15303,7 +15304,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `XyFlip` · L3758–3758
 
-[Drilling.Common/Review/CReviewManager.cs:3758–3758](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3758-L3758)
+[Drilling.Common/Review/CReviewManager.cs:3758–3758](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3758-L3758)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15318,7 +15319,7 @@ flowchart TD
 
 ### MethodDeclaration `ToDisplayText` · L3765–3775
 
-[Drilling.Common/Review/CReviewManager.cs:3765–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3765-L3775)
+[Drilling.Common/Review/CReviewManager.cs:3765–3775](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3765-L3775)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15331,7 +15332,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4525–4525](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L4525-L4525) | failureMessage.ToDisplayText | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4525–4525](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L4525-L4525) | failureMessage.ToDisplayText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15388,7 +15389,7 @@ flowchart TD
 
 ### FieldDeclaration `ProductUpdateFailureMarker` · L3780–3780
 
-[Drilling.Common/Review/CReviewManager.cs:3780–3780](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3780-L3780)
+[Drilling.Common/Review/CReviewManager.cs:3780–3780](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3780-L3780)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15409,7 +15410,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L3781–3785
 
-[Drilling.Common/Review/CReviewManager.cs:3781–3785](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3781-L3785)
+[Drilling.Common/Review/CReviewManager.cs:3781–3785](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3781-L3785)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15445,7 +15446,7 @@ flowchart TD
 
 ### MethodDeclaration `Create` · L3787–3812
 
-[Drilling.Common/Review/CReviewManager.cs:3787–3812](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3787-L3812)
+[Drilling.Common/Review/CReviewManager.cs:3787–3812](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3787-L3812)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15464,8 +15465,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3784–3784](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3784-L3784) | Create | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4523–4523](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L4523-L4523) | CReviewFailureMessageBuilder.Create | False |
+| [Drilling.Common/Review/CReviewManager.cs:3784–3784](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3784-L3784) | Create | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4523–4523](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L4523-L4523) | CReviewFailureMessageBuilder.Create | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15540,7 +15541,7 @@ flowchart TD
 
 ### MethodDeclaration `Classify` · L3814–3908
 
-[Drilling.Common/Review/CReviewManager.cs:3814–3908](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3814-L3908)
+[Drilling.Common/Review/CReviewManager.cs:3814–3908](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3814-L3908)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15560,8 +15561,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3800–3800](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3800-L3800) | Classify | False |
-| [Drilling.Common/Review/CReviewManager.cs:3804–3804](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3804-L3804) | Classify | False |
+| [Drilling.Common/Review/CReviewManager.cs:3800–3800](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3800-L3800) | Classify | False |
+| [Drilling.Common/Review/CReviewManager.cs:3804–3804](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3804-L3804) | Classify | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15803,7 +15804,7 @@ flowchart TD
 
 ### MethodDeclaration `AppendShot` · L3910–3914
 
-[Drilling.Common/Review/CReviewManager.cs:3910–3914](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3910-L3914)
+[Drilling.Common/Review/CReviewManager.cs:3910–3914](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3910-L3914)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15823,8 +15824,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3844–3844](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3844-L3844) | AppendShot | False |
-| [Drilling.Common/Review/CReviewManager.cs:3874–3874](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3874-L3874) | AppendShot | False |
+| [Drilling.Common/Review/CReviewManager.cs:3844–3844](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3844-L3844) | AppendShot | False |
+| [Drilling.Common/Review/CReviewManager.cs:3874–3874](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3874-L3874) | AppendShot | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15848,7 +15849,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadValue` · L3916–3932
 
-[Drilling.Common/Review/CReviewManager.cs:3916–3932](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3916-L3932)
+[Drilling.Common/Review/CReviewManager.cs:3916–3932](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3916-L3932)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15868,11 +15869,11 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3828–3828](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3828-L3828) | ReadValue | False |
-| [Drilling.Common/Review/CReviewManager.cs:3829–3829](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3829-L3829) | ReadValue | False |
-| [Drilling.Common/Review/CReviewManager.cs:3836–3836](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3836-L3836) | ReadValue | False |
-| [Drilling.Common/Review/CReviewManager.cs:3837–3837](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3837-L3837) | ReadValue | False |
-| [Drilling.Common/Review/CReviewManager.cs:3912–3912](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3912-L3912) | ReadValue | False |
+| [Drilling.Common/Review/CReviewManager.cs:3828–3828](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3828-L3828) | ReadValue | False |
+| [Drilling.Common/Review/CReviewManager.cs:3829–3829](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3829-L3829) | ReadValue | False |
+| [Drilling.Common/Review/CReviewManager.cs:3836–3836](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3836-L3836) | ReadValue | False |
+| [Drilling.Common/Review/CReviewManager.cs:3837–3837](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3837-L3837) | ReadValue | False |
+| [Drilling.Common/Review/CReviewManager.cs:3912–3912](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3912-L3912) | ReadValue | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15914,7 +15915,7 @@ flowchart TD
 
 ### MethodDeclaration `FirstLine` · L3934–3952
 
-[Drilling.Common/Review/CReviewManager.cs:3934–3952](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3934-L3952)
+[Drilling.Common/Review/CReviewManager.cs:3934–3952](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3934-L3952)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -15933,7 +15934,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3907–3907](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3907-L3907) | FirstLine | False |
+| [Drilling.Common/Review/CReviewManager.cs:3907–3907](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3907-L3907) | FirstLine | False |
 
 호출하는 대상과 해석 범위:
 
@@ -15986,7 +15987,7 @@ flowchart TD
 
 ### MethodDeclaration `Contains` · L3954–3957
 
-[Drilling.Common/Review/CReviewManager.cs:3954–3957](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3954-L3957)
+[Drilling.Common/Review/CReviewManager.cs:3954–3957](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3954-L3957)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16006,43 +16007,43 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3816–3816](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3816-L3816) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3816–3816](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3816-L3816) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3821-L3821) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3821-L3821) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3821-L3821) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3826–3826](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3826-L3826) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3834–3834](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3834-L3834) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3842–3842](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3842-L3842) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3847–3847](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3847-L3847) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3852–3852](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3852-L3852) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3857-L3857) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3862–3862](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3862-L3862) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3862–3862](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3862-L3862) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3862–3862](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3862-L3862) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3867–3867](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3867-L3867) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3867–3867](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3867-L3867) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3877–3877](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3877-L3877) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3877–3877](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3877-L3877) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3882–3882](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3882-L3882) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3887–3887](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3887-L3887) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3902–3902](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3902-L3902) | Contains | False |
-| [Drilling.Common/Review/CReviewManager.cs:3902–3902](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3902-L3902) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3816–3816](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3816-L3816) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3816–3816](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3816-L3816) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3821-L3821) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3821-L3821) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3821–3821](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3821-L3821) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3826–3826](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3826-L3826) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3834–3834](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3834-L3834) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3842–3842](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3842-L3842) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3847–3847](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3847-L3847) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3852–3852](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3852-L3852) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3857–3857](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3857-L3857) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3862–3862](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3862-L3862) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3862–3862](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3862-L3862) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3862–3862](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3862-L3862) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3867–3867](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3867-L3867) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3867–3867](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3867-L3867) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3872–3872](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3872-L3872) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3877–3877](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3877-L3877) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3877–3877](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3877-L3877) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3882–3882](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3882-L3882) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3887–3887](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3887-L3887) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3892–3892](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3892-L3892) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3897–3897](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3897-L3897) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3902–3902](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3902-L3902) | Contains | False |
+| [Drilling.Common/Review/CReviewManager.cs:3902–3902](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3902-L3902) | Contains | False |
 
 호출하는 대상과 해석 범위:
 
@@ -16061,7 +16062,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStageSimulation` · L3966–3966
 
-[Drilling.Common/Review/CReviewManager.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3966-L3966)
+[Drilling.Common/Review/CReviewManager.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3966-L3966)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16076,7 +16077,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStageSimulation` · L3966–3966
 
-[Drilling.Common/Review/CReviewManager.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3966-L3966)
+[Drilling.Common/Review/CReviewManager.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3966-L3966)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16091,7 +16092,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsStageSimulation` · L3966–3966
 
-[Drilling.Common/Review/CReviewManager.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3966-L3966)
+[Drilling.Common/Review/CReviewManager.cs:3966–3966](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3966-L3966)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16112,7 +16113,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsVisionSimulation` · L3967–3967
 
-[Drilling.Common/Review/CReviewManager.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3967-L3967)
+[Drilling.Common/Review/CReviewManager.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3967-L3967)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16127,7 +16128,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsVisionSimulation` · L3967–3967
 
-[Drilling.Common/Review/CReviewManager.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3967-L3967)
+[Drilling.Common/Review/CReviewManager.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3967-L3967)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16142,7 +16143,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsVisionSimulation` · L3967–3967
 
-[Drilling.Common/Review/CReviewManager.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3967-L3967)
+[Drilling.Common/Review/CReviewManager.cs:3967–3967](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3967-L3967)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16163,7 +16164,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetX` · L3968–3968
 
-[Drilling.Common/Review/CReviewManager.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3968-L3968)
+[Drilling.Common/Review/CReviewManager.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3968-L3968)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16178,7 +16179,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetX` · L3968–3968
 
-[Drilling.Common/Review/CReviewManager.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3968-L3968)
+[Drilling.Common/Review/CReviewManager.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3968-L3968)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16193,7 +16194,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetX` · L3968–3968
 
-[Drilling.Common/Review/CReviewManager.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3968-L3968)
+[Drilling.Common/Review/CReviewManager.cs:3968–3968](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3968-L3968)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16214,7 +16215,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetY` · L3969–3969
 
-[Drilling.Common/Review/CReviewManager.cs:3969–3969](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3969-L3969)
+[Drilling.Common/Review/CReviewManager.cs:3969–3969](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3969-L3969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16229,7 +16230,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetY` · L3969–3969
 
-[Drilling.Common/Review/CReviewManager.cs:3969–3969](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3969-L3969)
+[Drilling.Common/Review/CReviewManager.cs:3969–3969](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3969-L3969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16244,7 +16245,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetY` · L3969–3969
 
-[Drilling.Common/Review/CReviewManager.cs:3969–3969](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3969-L3969)
+[Drilling.Common/Review/CReviewManager.cs:3969–3969](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3969-L3969)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16265,7 +16266,7 @@ flowchart TD
 
 ### PropertyDeclaration `SavedPath` · L3970–3970
 
-[Drilling.Common/Review/CReviewManager.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3970-L3970)
+[Drilling.Common/Review/CReviewManager.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3970-L3970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16280,7 +16281,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SavedPath` · L3970–3970
 
-[Drilling.Common/Review/CReviewManager.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3970-L3970)
+[Drilling.Common/Review/CReviewManager.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3970-L3970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16295,7 +16296,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_SavedPath` · L3970–3970
 
-[Drilling.Common/Review/CReviewManager.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3970-L3970)
+[Drilling.Common/Review/CReviewManager.cs:3970–3970](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3970-L3970)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16316,7 +16317,7 @@ flowchart TD
 
 ### PropertyDeclaration `SaveError` · L3971–3971
 
-[Drilling.Common/Review/CReviewManager.cs:3971–3971](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3971-L3971)
+[Drilling.Common/Review/CReviewManager.cs:3971–3971](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3971-L3971)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16331,7 +16332,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_SaveError` · L3971–3971
 
-[Drilling.Common/Review/CReviewManager.cs:3971–3971](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3971-L3971)
+[Drilling.Common/Review/CReviewManager.cs:3971–3971](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3971-L3971)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16346,7 +16347,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_SaveError` · L3971–3971
 
-[Drilling.Common/Review/CReviewManager.cs:3971–3971](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3971-L3971)
+[Drilling.Common/Review/CReviewManager.cs:3971–3971](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3971-L3971)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16367,7 +16368,7 @@ flowchart TD
 
 ### PropertyDeclaration `CompletedCount` · L3972–3972
 
-[Drilling.Common/Review/CReviewManager.cs:3972–3972](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3972-L3972)
+[Drilling.Common/Review/CReviewManager.cs:3972–3972](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3972-L3972)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16394,7 +16395,7 @@ flowchart TD
 
 ### PropertyDeclaration `NgCount` · L3973–3973
 
-[Drilling.Common/Review/CReviewManager.cs:3973–3973](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3973-L3973)
+[Drilling.Common/Review/CReviewManager.cs:3973–3973](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3973-L3973)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16421,7 +16422,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsMeasured` · L3979–3979
 
-[Drilling.Common/Review/CReviewManager.cs:3979–3979](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3979-L3979)
+[Drilling.Common/Review/CReviewManager.cs:3979–3979](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3979-L3979)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16436,7 +16437,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetX` · L3985–3985
 
-[Drilling.Common/Review/CReviewManager.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3985-L3985)
+[Drilling.Common/Review/CReviewManager.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3985-L3985)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16451,7 +16452,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetX` · L3985–3985
 
-[Drilling.Common/Review/CReviewManager.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3985-L3985)
+[Drilling.Common/Review/CReviewManager.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3985-L3985)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16466,7 +16467,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetX` · L3985–3985
 
-[Drilling.Common/Review/CReviewManager.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3985-L3985)
+[Drilling.Common/Review/CReviewManager.cs:3985–3985](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3985-L3985)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16487,7 +16488,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetY` · L3986–3986
 
-[Drilling.Common/Review/CReviewManager.cs:3986–3986](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3986-L3986)
+[Drilling.Common/Review/CReviewManager.cs:3986–3986](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3986-L3986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16502,7 +16503,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetY` · L3986–3986
 
-[Drilling.Common/Review/CReviewManager.cs:3986–3986](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3986-L3986)
+[Drilling.Common/Review/CReviewManager.cs:3986–3986](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3986-L3986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16517,7 +16518,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetY` · L3986–3986
 
-[Drilling.Common/Review/CReviewManager.cs:3986–3986](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3986-L3986)
+[Drilling.Common/Review/CReviewManager.cs:3986–3986](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3986-L3986)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16538,7 +16539,7 @@ flowchart TD
 
 ### PropertyDeclaration `AreAllPointsSelected` · L3990–3990
 
-[Drilling.Common/Review/CReviewManager.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3990-L3990)
+[Drilling.Common/Review/CReviewManager.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3990-L3990)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16553,7 +16554,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_AreAllPointsSelected` · L3990–3990
 
-[Drilling.Common/Review/CReviewManager.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3990-L3990)
+[Drilling.Common/Review/CReviewManager.cs:3990–3990](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3990-L3990)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16568,7 +16569,7 @@ flowchart TD
 
 ### PropertyDeclaration `PatternCellCount` · L4002–4002
 
-[Drilling.Common/Review/CReviewManager.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4002-L4002)
+[Drilling.Common/Review/CReviewManager.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4002-L4002)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16583,7 +16584,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_PatternCellCount` · L4002–4002
 
-[Drilling.Common/Review/CReviewManager.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4002-L4002)
+[Drilling.Common/Review/CReviewManager.cs:4002–4002](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4002-L4002)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16598,7 +16599,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCellRange` · L4004–4004
 
-[Drilling.Common/Review/CReviewManager.cs:4004–4004](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4004-L4004)
+[Drilling.Common/Review/CReviewManager.cs:4004–4004](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4004-L4004)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16617,15 +16618,15 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4152–4152](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4152-L4152) | cellSource.GetCellRange | True |
-| [Drilling.Common/Review/CReviewManager.cs:4180–4180](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4180-L4180) | cellSource.GetCellRange | True |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L327-L327) | cellSource.GetCellRange | True |
+| [Drilling.Common/Review/CReviewManager.cs:4152–4152](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4152-L4152) | cellSource.GetCellRange | True |
+| [Drilling.Common/Review/CReviewManager.cs:4180–4180](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4180-L4180) | cellSource.GetCellRange | True |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:327–327](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L327-L327) | cellSource.GetCellRange | True |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### EnumMemberDeclaration `Ready` · L4009–4009
 
-[Drilling.Common/Review/CReviewManager.cs:4009–4009](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4009-L4009)
+[Drilling.Common/Review/CReviewManager.cs:4009–4009](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4009-L4009)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16640,7 +16641,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Current` · L4010–4010
 
-[Drilling.Common/Review/CReviewManager.cs:4010–4010](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4010-L4010)
+[Drilling.Common/Review/CReviewManager.cs:4010–4010](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4010-L4010)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16655,7 +16656,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ok` · L4011–4011
 
-[Drilling.Common/Review/CReviewManager.cs:4011–4011](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4011-L4011)
+[Drilling.Common/Review/CReviewManager.cs:4011–4011](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4011-L4011)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16670,7 +16671,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Ng` · L4012–4012
 
-[Drilling.Common/Review/CReviewManager.cs:4012–4012](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4012-L4012)
+[Drilling.Common/Review/CReviewManager.cs:4012–4012](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4012-L4012)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16685,7 +16686,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Skip` · L4013–4013
 
-[Drilling.Common/Review/CReviewManager.cs:4013–4013](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4013-L4013)
+[Drilling.Common/Review/CReviewManager.cs:4013–4013](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4013-L4013)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16700,7 +16701,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Idle` · L4018–4018
 
-[Drilling.Common/Review/CReviewManager.cs:4018–4018](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4018-L4018)
+[Drilling.Common/Review/CReviewManager.cs:4018–4018](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4018-L4018)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16715,7 +16716,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Running` · L4019–4019
 
-[Drilling.Common/Review/CReviewManager.cs:4019–4019](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4019-L4019)
+[Drilling.Common/Review/CReviewManager.cs:4019–4019](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4019-L4019)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16730,7 +16731,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Stopping` · L4020–4020
 
-[Drilling.Common/Review/CReviewManager.cs:4020–4020](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4020-L4020)
+[Drilling.Common/Review/CReviewManager.cs:4020–4020](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4020-L4020)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16745,7 +16746,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Stopped` · L4021–4021
 
-[Drilling.Common/Review/CReviewManager.cs:4021–4021](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4021-L4021)
+[Drilling.Common/Review/CReviewManager.cs:4021–4021](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4021-L4021)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16760,7 +16761,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Completed` · L4022–4022
 
-[Drilling.Common/Review/CReviewManager.cs:4022–4022](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4022-L4022)
+[Drilling.Common/Review/CReviewManager.cs:4022–4022](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4022-L4022)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16775,7 +16776,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Failed` · L4023–4023
 
-[Drilling.Common/Review/CReviewManager.cs:4023–4023](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4023-L4023)
+[Drilling.Common/Review/CReviewManager.cs:4023–4023](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4023-L4023)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16790,7 +16791,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `AllPoint` · L4028–4028
 
-[Drilling.Common/Review/CReviewManager.cs:4028–4028](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4028-L4028)
+[Drilling.Common/Review/CReviewManager.cs:4028–4028](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4028-L4028)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16805,7 +16806,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `SamplePoint` · L4029–4029
 
-[Drilling.Common/Review/CReviewManager.cs:4029–4029](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4029-L4029)
+[Drilling.Common/Review/CReviewManager.cs:4029–4029](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4029-L4029)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16820,7 +16821,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Edge` · L4030–4030
 
-[Drilling.Common/Review/CReviewManager.cs:4030–4030](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4030-L4030)
+[Drilling.Common/Review/CReviewManager.cs:4030–4030](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4030-L4030)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16835,7 +16836,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `Center` · L4031–4031
 
-[Drilling.Common/Review/CReviewManager.cs:4031–4031](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4031-L4031)
+[Drilling.Common/Review/CReviewManager.cs:4031–4031](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4031-L4031)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16850,7 +16851,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `HeadPoint` · L4032–4032
 
-[Drilling.Common/Review/CReviewManager.cs:4032–4032](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4032-L4032)
+[Drilling.Common/Review/CReviewManager.cs:4032–4032](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4032-L4032)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16865,7 +16866,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `CellPoint` · L4033–4033
 
-[Drilling.Common/Review/CReviewManager.cs:4033–4033](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4033-L4033)
+[Drilling.Common/Review/CReviewManager.cs:4033–4033](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4033-L4033)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16880,7 +16881,7 @@ flowchart TD
 
 ### EnumMemberDeclaration `ZeroLine` · L4034–4034
 
-[Drilling.Common/Review/CReviewManager.cs:4034–4034](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4034-L4034)
+[Drilling.Common/Review/CReviewManager.cs:4034–4034](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4034-L4034)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16895,7 +16896,7 @@ flowchart TD
 
 ### PropertyDeclaration `BeamNo` · L4057–4057
 
-[Drilling.Common/Review/CReviewManager.cs:4057–4057](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4057-L4057)
+[Drilling.Common/Review/CReviewManager.cs:4057–4057](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4057-L4057)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16910,7 +16911,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_BeamNo` · L4057–4057
 
-[Drilling.Common/Review/CReviewManager.cs:4057–4057](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4057-L4057)
+[Drilling.Common/Review/CReviewManager.cs:4057–4057](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4057-L4057)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16925,7 +16926,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_BeamNo` · L4057–4057
 
-[Drilling.Common/Review/CReviewManager.cs:4057–4057](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4057-L4057)
+[Drilling.Common/Review/CReviewManager.cs:4057–4057](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4057-L4057)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16946,7 +16947,7 @@ flowchart TD
 
 ### PropertyDeclaration `BeamOffsetGx` · L4058–4058
 
-[Drilling.Common/Review/CReviewManager.cs:4058–4058](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4058-L4058)
+[Drilling.Common/Review/CReviewManager.cs:4058–4058](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4058-L4058)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16961,7 +16962,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_BeamOffsetGx` · L4058–4058
 
-[Drilling.Common/Review/CReviewManager.cs:4058–4058](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4058-L4058)
+[Drilling.Common/Review/CReviewManager.cs:4058–4058](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4058-L4058)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16976,7 +16977,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_BeamOffsetGx` · L4058–4058
 
-[Drilling.Common/Review/CReviewManager.cs:4058–4058](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4058-L4058)
+[Drilling.Common/Review/CReviewManager.cs:4058–4058](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4058-L4058)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -16997,7 +16998,7 @@ flowchart TD
 
 ### PropertyDeclaration `BeamOffsetGy` · L4059–4059
 
-[Drilling.Common/Review/CReviewManager.cs:4059–4059](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4059-L4059)
+[Drilling.Common/Review/CReviewManager.cs:4059–4059](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4059-L4059)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17012,7 +17013,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_BeamOffsetGy` · L4059–4059
 
-[Drilling.Common/Review/CReviewManager.cs:4059–4059](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4059-L4059)
+[Drilling.Common/Review/CReviewManager.cs:4059–4059](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4059-L4059)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17027,7 +17028,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_BeamOffsetGy` · L4059–4059
 
-[Drilling.Common/Review/CReviewManager.cs:4059–4059](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4059-L4059)
+[Drilling.Common/Review/CReviewManager.cs:4059–4059](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4059-L4059)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17048,7 +17049,7 @@ flowchart TD
 
 ### PropertyDeclaration `ExclusionReason` · L4060–4060
 
-[Drilling.Common/Review/CReviewManager.cs:4060–4060](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4060-L4060)
+[Drilling.Common/Review/CReviewManager.cs:4060–4060](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4060-L4060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17063,7 +17064,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ExclusionReason` · L4060–4060
 
-[Drilling.Common/Review/CReviewManager.cs:4060–4060](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4060-L4060)
+[Drilling.Common/Review/CReviewManager.cs:4060–4060](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4060-L4060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17078,7 +17079,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ExclusionReason` · L4060–4060
 
-[Drilling.Common/Review/CReviewManager.cs:4060–4060](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4060-L4060)
+[Drilling.Common/Review/CReviewManager.cs:4060–4060](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4060-L4060)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17099,7 +17100,7 @@ flowchart TD
 
 ### PropertyDeclaration `VisionResultCode` · L4061–4061
 
-[Drilling.Common/Review/CReviewManager.cs:4061–4061](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4061-L4061)
+[Drilling.Common/Review/CReviewManager.cs:4061–4061](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4061-L4061)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17114,7 +17115,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_VisionResultCode` · L4061–4061
 
-[Drilling.Common/Review/CReviewManager.cs:4061–4061](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4061-L4061)
+[Drilling.Common/Review/CReviewManager.cs:4061–4061](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4061-L4061)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17129,7 +17130,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_VisionResultCode` · L4061–4061
 
-[Drilling.Common/Review/CReviewManager.cs:4061–4061](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4061-L4061)
+[Drilling.Common/Review/CReviewManager.cs:4061–4061](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4061-L4061)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17150,7 +17151,7 @@ flowchart TD
 
 ### PropertyDeclaration `NgReason` · L4062–4062
 
-[Drilling.Common/Review/CReviewManager.cs:4062–4062](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4062-L4062)
+[Drilling.Common/Review/CReviewManager.cs:4062–4062](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4062-L4062)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17165,7 +17166,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NgReason` · L4062–4062
 
-[Drilling.Common/Review/CReviewManager.cs:4062–4062](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4062-L4062)
+[Drilling.Common/Review/CReviewManager.cs:4062–4062](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4062-L4062)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17180,7 +17181,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_NgReason` · L4062–4062
 
-[Drilling.Common/Review/CReviewManager.cs:4062–4062](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4062-L4062)
+[Drilling.Common/Review/CReviewManager.cs:4062–4062](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4062-L4062)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17201,7 +17202,7 @@ flowchart TD
 
 ### FieldDeclaration `VisionFind` · L4067–4067
 
-[Drilling.Common/Review/CReviewManager.cs:4067–4067](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4067-L4067)
+[Drilling.Common/Review/CReviewManager.cs:4067–4067](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4067-L4067)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17222,7 +17223,7 @@ flowchart TD
 
 ### FieldDeclaration `ToleranceX` · L4068–4068
 
-[Drilling.Common/Review/CReviewManager.cs:4068–4068](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4068-L4068)
+[Drilling.Common/Review/CReviewManager.cs:4068–4068](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4068-L4068)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17243,7 +17244,7 @@ flowchart TD
 
 ### FieldDeclaration `ToleranceY` · L4069–4069
 
-[Drilling.Common/Review/CReviewManager.cs:4069–4069](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4069-L4069)
+[Drilling.Common/Review/CReviewManager.cs:4069–4069](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4069-L4069)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17264,7 +17265,7 @@ flowchart TD
 
 ### FieldDeclaration `ToleranceXy` · L4070–4070
 
-[Drilling.Common/Review/CReviewManager.cs:4070–4070](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4070-L4070)
+[Drilling.Common/Review/CReviewManager.cs:4070–4070](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4070-L4070)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17285,7 +17286,7 @@ flowchart TD
 
 ### FieldDeclaration `Reinspection` · L4071–4071
 
-[Drilling.Common/Review/CReviewManager.cs:4071–4071](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4071-L4071)
+[Drilling.Common/Review/CReviewManager.cs:4071–4071](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4071-L4071)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17306,7 +17307,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultCodeText` · L4086–4088
 
-[Drilling.Common/Review/CReviewManager.cs:4086–4088](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4086-L4088)
+[Drilling.Common/Review/CReviewManager.cs:4086–4088](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4086-L4088)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17336,7 +17337,7 @@ flowchart TD
 
 ### MethodDeclaration `ToLogText` · L4090–4094
 
-[Drilling.Common/Review/CReviewManager.cs:4090–4094](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4090-L4094)
+[Drilling.Common/Review/CReviewManager.cs:4090–4094](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4090-L4094)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17355,7 +17356,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1159-L1159) | summary.ToLogText | False |
+| [Drilling.Common/Review/CReviewManager.cs:1159–1159](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1159-L1159) | summary.ToLogText | False |
 
 호출하는 대상과 해석 범위:
 
@@ -17374,7 +17375,7 @@ flowchart TD
 
 ### MethodDeclaration `ToDisplayText` · L4096–4099
 
-[Drilling.Common/Review/CReviewManager.cs:4096–4099](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4096-L4099)
+[Drilling.Common/Review/CReviewManager.cs:4096–4099](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4096-L4099)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17387,9 +17388,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L59-L59) | ngSummary.ToDisplayText | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L71-L71) | ngSummary.ToDisplayText | False |
-| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L108-L108) | ngSummary.ToDisplayText | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:59–59](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L59-L59) | ngSummary.ToDisplayText | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:71–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L71-L71) | ngSummary.ToDisplayText | False |
+| [Drilling.Common/Review/CAutoFineReviewCoordinator.cs:108–108](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CAutoFineReviewCoordinator.cs#L108-L108) | ngSummary.ToDisplayText | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
@@ -17401,7 +17402,7 @@ flowchart TD
 
 ### MethodDeclaration `ToMatrixName` · L4112–4119
 
-[Drilling.Common/Review/CReviewManager.cs:4112–4119](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4112-L4119)
+[Drilling.Common/Review/CReviewManager.cs:4112–4119](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4112-L4119)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17448,7 +17449,7 @@ flowchart TD
 
 ### MethodDeclaration `ToColumnLetters` · L4121–4133
 
-[Drilling.Common/Review/CReviewManager.cs:4121–4133](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4121-L4133)
+[Drilling.Common/Review/CReviewManager.cs:4121–4133](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4121-L4133)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17498,7 +17499,7 @@ flowchart TD
 
 ### MethodDeclaration `GetCellPoints` · L4146–4172
 
-[Drilling.Common/Review/CReviewManager.cs:4146–4172](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4146-L4172)
+[Drilling.Common/Review/CReviewManager.cs:4146–4172](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4146-L4172)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17517,27 +17518,27 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L361-L361) | allPlan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L97-L97) | plan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L115-L115) | plan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L265-L265) | plan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2010–2010](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2010-L2010) | plan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2038–2038](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2038-L2038) | plan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2039–2039](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2039-L2039) | plan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2067–2067](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2067-L2067) | allPlan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2127–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2127-L2127) | allPlan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:2258–2258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L2258-L2258) | allPlan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3243–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L3243-L3243) | .GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3345–3345](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L3345-L3345) | .GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:3833–3833](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L3833-L3833) | _lastAllPlan.GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:4890–4890](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L4890-L4890) | .GetCellPoints | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:5349–5349](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L5349-L5349) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs:361–361](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs#L361-L361) | allPlan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:97–97](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L97-L97) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:115–115](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L115-L115) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:265–265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L265-L265) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2010–2010](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L2010-L2010) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2038–2038](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L2038-L2038) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2039–2039](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L2039-L2039) | plan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2067–2067](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L2067-L2067) | allPlan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2127–2127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L2127-L2127) | allPlan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:2258–2258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L2258-L2258) | allPlan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3243–3243](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L3243-L3243) | .GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3345–3345](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L3345-L3345) | .GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:3833–3833](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L3833-L3833) | _lastAllPlan.GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:4890–4890](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L4890-L4890) | .GetCellPoints | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:5349–5349](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L5349-L5349) | plan.GetCellPoints | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4149 | runtime.Cell | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Cell(int) · Drilling.Common/Review/CReviewManager.cs:4622 |
+| 4149 | runtime.Cell | resolved | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Cell(int) · Drilling.Common/Review/CReviewManager.cs:4624 |
 | 4152 | cellSource.GetCellRange | resolved · 동적 구현 선택 가능 | Drilling.Common.Review.ST_REVIEW_CELL_POINT_RANGE Drilling.Common.Review.IReviewCellPointSource.GetCellRange(int) · Drilling.Common/Review/CReviewManager.cs:4004 |
 | 4153 | new List<ST_REVIEW_PLAN_POINT> | resolved | System.Collections.Generic.List<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.List(int) |
 | 4156 | cellPoints.Add | resolved | void System.Collections.Generic.List<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Add(Drilling.Common.Review.ST_REVIEW_PLAN_POINT) |
@@ -17591,7 +17592,7 @@ flowchart TD
 
 ### MethodDeclaration `FindPoint` · L4174–4193
 
-[Drilling.Common/Review/CReviewManager.cs:4174–4193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4174-L4193)
+[Drilling.Common/Review/CReviewManager.cs:4174–4193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4174-L4193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17611,20 +17612,20 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L103-L103) | allPlan.FindPoint | False |
-| [Drilling.Common/Review/CReviewManager.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1405-L1405) | allPlan.FindPoint | False |
-| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L459-L459) | plan.FindPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L127-L127) | plan.FindPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L158-L158) | plan.FindPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L222-L222) | plan.FindPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:628–628](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L628-L628) | allPlan.FindPoint | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.cs:1873–1873](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.cs#L1873-L1873) | plan.FindPoint | False |
+| [Drilling.Common/Review/CReviewManager.cs:103–103](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L103-L103) | allPlan.FindPoint | False |
+| [Drilling.Common/Review/CReviewManager.cs:1405–1405](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1405-L1405) | allPlan.FindPoint | False |
+| [Drilling.Common/Review/CReviewRulePlanBuilder.cs:459–459](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewRulePlanBuilder.cs#L459-L459) | plan.FindPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L127-L127) | plan.FindPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs:158–158](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleInspectionPreview.cs#L158-L158) | plan.FindPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:222–222](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L222-L222) | plan.FindPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:628–628](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L628-L628) | allPlan.FindPoint | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.cs:1873–1873](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.cs#L1873-L1873) | plan.FindPoint | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4177 | runtime.Find | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(int, int) · Drilling.Common/Review/CReviewManager.cs:4621 |
+| 4177 | runtime.Find | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(int, int) · Drilling.Common/Review/CReviewManager.cs:4623 |
 | 4180 | cellSource.GetCellRange | resolved · 동적 구현 선택 가능 | Drilling.Common.Review.ST_REVIEW_CELL_POINT_RANGE Drilling.Common.Review.IReviewCellPointSource.GetCellRange(int) · Drilling.Common/Review/CReviewManager.cs:4004 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
@@ -17664,7 +17665,7 @@ flowchart TD
 
 ### PropertyDeclaration `CorrectionPlan` · L4195–4195
 
-[Drilling.Common/Review/CReviewManager.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4195-L4195)
+[Drilling.Common/Review/CReviewManager.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4195-L4195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17679,7 +17680,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_CorrectionPlan` · L4195–4195
 
-[Drilling.Common/Review/CReviewManager.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4195-L4195)
+[Drilling.Common/Review/CReviewManager.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4195-L4195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17694,7 +17695,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_CorrectionPlan` · L4195–4195
 
-[Drilling.Common/Review/CReviewManager.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4195-L4195)
+[Drilling.Common/Review/CReviewManager.cs:4195–4195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4195-L4195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17715,7 +17716,7 @@ flowchart TD
 
 ### PropertyDeclaration `InspectionMethod` · L4196–4196
 
-[Drilling.Common/Review/CReviewManager.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4196-L4196)
+[Drilling.Common/Review/CReviewManager.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4196-L4196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17730,7 +17731,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InspectionMethod` · L4196–4196
 
-[Drilling.Common/Review/CReviewManager.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4196-L4196)
+[Drilling.Common/Review/CReviewManager.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4196-L4196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17745,7 +17746,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_InspectionMethod` · L4196–4196
 
-[Drilling.Common/Review/CReviewManager.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4196-L4196)
+[Drilling.Common/Review/CReviewManager.cs:4196–4196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4196-L4196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17766,7 +17767,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultType` · L4197–4197
 
-[Drilling.Common/Review/CReviewManager.cs:4197–4197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4197-L4197)
+[Drilling.Common/Review/CReviewManager.cs:4197–4197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4197-L4197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17781,7 +17782,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultType` · L4197–4197
 
-[Drilling.Common/Review/CReviewManager.cs:4197–4197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4197-L4197)
+[Drilling.Common/Review/CReviewManager.cs:4197–4197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4197-L4197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17796,7 +17797,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultType` · L4197–4197
 
-[Drilling.Common/Review/CReviewManager.cs:4197–4197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4197-L4197)
+[Drilling.Common/Review/CReviewManager.cs:4197–4197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4197-L4197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17817,7 +17818,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageScanDirectionY` · L4198–4198
 
-[Drilling.Common/Review/CReviewManager.cs:4198–4198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4198-L4198)
+[Drilling.Common/Review/CReviewManager.cs:4198–4198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4198-L4198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17832,7 +17833,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageScanDirectionY` · L4198–4198
 
-[Drilling.Common/Review/CReviewManager.cs:4198–4198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4198-L4198)
+[Drilling.Common/Review/CReviewManager.cs:4198–4198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4198-L4198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17847,7 +17848,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StageScanDirectionY` · L4198–4198
 
-[Drilling.Common/Review/CReviewManager.cs:4198–4198](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4198-L4198)
+[Drilling.Common/Review/CReviewManager.cs:4198–4198](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4198-L4198)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17868,7 +17869,7 @@ flowchart TD
 
 ### PropertyDeclaration `StageSpeed` · L4199–4199
 
-[Drilling.Common/Review/CReviewManager.cs:4199–4199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4199-L4199)
+[Drilling.Common/Review/CReviewManager.cs:4199–4199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4199-L4199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17883,7 +17884,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_StageSpeed` · L4199–4199
 
-[Drilling.Common/Review/CReviewManager.cs:4199–4199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4199-L4199)
+[Drilling.Common/Review/CReviewManager.cs:4199–4199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4199-L4199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17898,7 +17899,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_StageSpeed` · L4199–4199
 
-[Drilling.Common/Review/CReviewManager.cs:4199–4199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4199-L4199)
+[Drilling.Common/Review/CReviewManager.cs:4199–4199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4199-L4199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17919,7 +17920,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetX` · L4200–4200
 
-[Drilling.Common/Review/CReviewManager.cs:4200–4200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4200-L4200)
+[Drilling.Common/Review/CReviewManager.cs:4200–4200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4200-L4200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17934,7 +17935,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetX` · L4200–4200
 
-[Drilling.Common/Review/CReviewManager.cs:4200–4200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4200-L4200)
+[Drilling.Common/Review/CReviewManager.cs:4200–4200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4200-L4200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17949,7 +17950,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetX` · L4200–4200
 
-[Drilling.Common/Review/CReviewManager.cs:4200–4200](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4200-L4200)
+[Drilling.Common/Review/CReviewManager.cs:4200–4200](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4200-L4200)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17970,7 +17971,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetY` · L4201–4201
 
-[Drilling.Common/Review/CReviewManager.cs:4201–4201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4201-L4201)
+[Drilling.Common/Review/CReviewManager.cs:4201–4201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4201-L4201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -17985,7 +17986,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetY` · L4201–4201
 
-[Drilling.Common/Review/CReviewManager.cs:4201–4201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4201-L4201)
+[Drilling.Common/Review/CReviewManager.cs:4201–4201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4201-L4201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18000,7 +18001,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetY` · L4201–4201
 
-[Drilling.Common/Review/CReviewManager.cs:4201–4201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4201-L4201)
+[Drilling.Common/Review/CReviewManager.cs:4201–4201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4201-L4201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18021,7 +18022,7 @@ flowchart TD
 
 ### FieldDeclaration `ReviewPointCaches` · L4203–4203
 
-[Drilling.Common/Review/CReviewManager.cs:4203–4203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4203-L4203)
+[Drilling.Common/Review/CReviewManager.cs:4203–4203](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4203-L4203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18049,7 +18050,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReviewPointCache` · L4204–4204
 
-[Drilling.Common/Review/CReviewManager.cs:4204–4204](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4204-L4204)
+[Drilling.Common/Review/CReviewManager.cs:4204–4204](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4204-L4204)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18078,7 +18079,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReviewPoints` · L4205–4205
 
-[Drilling.Common/Review/CReviewManager.cs:4205–4205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4205-L4205)
+[Drilling.Common/Review/CReviewManager.cs:4205–4205](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4205-L4205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18099,7 +18100,7 @@ flowchart TD
 
 ### PropertyDeclaration `RuntimeId` · L4208–4208
 
-[Drilling.Common/Review/CReviewManager.cs:4208–4208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4208-L4208)
+[Drilling.Common/Review/CReviewManager.cs:4208–4208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4208-L4208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18114,7 +18115,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RuntimeId` · L4208–4208
 
-[Drilling.Common/Review/CReviewManager.cs:4208–4208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4208-L4208)
+[Drilling.Common/Review/CReviewManager.cs:4208–4208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4208-L4208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18129,7 +18130,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RuntimeId` · L4208–4208
 
-[Drilling.Common/Review/CReviewManager.cs:4208–4208](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4208-L4208)
+[Drilling.Common/Review/CReviewManager.cs:4208–4208](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4208-L4208)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18150,7 +18151,7 @@ flowchart TD
 
 ### PropertyDeclaration `PointUpdates` · L4209–4209
 
-[Drilling.Common/Review/CReviewManager.cs:4209–4209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4209-L4209)
+[Drilling.Common/Review/CReviewManager.cs:4209–4209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4209-L4209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18165,7 +18166,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_PointUpdates` · L4209–4209
 
-[Drilling.Common/Review/CReviewManager.cs:4209–4209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4209-L4209)
+[Drilling.Common/Review/CReviewManager.cs:4209–4209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4209-L4209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18180,7 +18181,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_PointUpdates` · L4209–4209
 
-[Drilling.Common/Review/CReviewManager.cs:4209–4209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4209-L4209)
+[Drilling.Common/Review/CReviewManager.cs:4209–4209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4209-L4209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18201,7 +18202,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReviewPoints` · L4213–4213
 
-[Drilling.Common/Review/CReviewManager.cs:4213–4213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4213-L4213)
+[Drilling.Common/Review/CReviewManager.cs:4213–4213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4213-L4213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18233,7 +18234,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReviewPoints` · L4213–4213
 
-[Drilling.Common/Review/CReviewManager.cs:4213–4213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4213-L4213)
+[Drilling.Common/Review/CReviewManager.cs:4213–4213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4213-L4213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18248,7 +18249,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStageSimulation` · L4226–4226
 
-[Drilling.Common/Review/CReviewManager.cs:4226–4226](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4226-L4226)
+[Drilling.Common/Review/CReviewManager.cs:4226–4226](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4226-L4226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18263,7 +18264,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStageSimulation` · L4226–4226
 
-[Drilling.Common/Review/CReviewManager.cs:4226–4226](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4226-L4226)
+[Drilling.Common/Review/CReviewManager.cs:4226–4226](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4226-L4226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18278,7 +18279,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsStageSimulation` · L4226–4226
 
-[Drilling.Common/Review/CReviewManager.cs:4226–4226](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4226-L4226)
+[Drilling.Common/Review/CReviewManager.cs:4226–4226](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4226-L4226)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18299,7 +18300,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsVisionSimulation` · L4227–4227
 
-[Drilling.Common/Review/CReviewManager.cs:4227–4227](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4227-L4227)
+[Drilling.Common/Review/CReviewManager.cs:4227–4227](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4227-L4227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18314,7 +18315,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsVisionSimulation` · L4227–4227
 
-[Drilling.Common/Review/CReviewManager.cs:4227–4227](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4227-L4227)
+[Drilling.Common/Review/CReviewManager.cs:4227–4227](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4227-L4227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18329,7 +18330,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsVisionSimulation` · L4227–4227
 
-[Drilling.Common/Review/CReviewManager.cs:4227–4227](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4227-L4227)
+[Drilling.Common/Review/CReviewManager.cs:4227–4227](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4227-L4227)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18350,7 +18351,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultStatus` · L4228–4228
 
-[Drilling.Common/Review/CReviewManager.cs:4228–4228](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4228-L4228)
+[Drilling.Common/Review/CReviewManager.cs:4228–4228](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4228-L4228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18365,7 +18366,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultStatus` · L4228–4228
 
-[Drilling.Common/Review/CReviewManager.cs:4228–4228](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4228-L4228)
+[Drilling.Common/Review/CReviewManager.cs:4228–4228](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4228-L4228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18380,7 +18381,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultStatus` · L4228–4228
 
-[Drilling.Common/Review/CReviewManager.cs:4228–4228](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4228-L4228)
+[Drilling.Common/Review/CReviewManager.cs:4228–4228](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4228-L4228)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18401,7 +18402,7 @@ flowchart TD
 
 ### PropertyDeclaration `TotalCount` · L4229–4229
 
-[Drilling.Common/Review/CReviewManager.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4229-L4229)
+[Drilling.Common/Review/CReviewManager.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4229-L4229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18416,7 +18417,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TotalCount` · L4229–4229
 
-[Drilling.Common/Review/CReviewManager.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4229-L4229)
+[Drilling.Common/Review/CReviewManager.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4229-L4229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18431,7 +18432,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_TotalCount` · L4229–4229
 
-[Drilling.Common/Review/CReviewManager.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4229-L4229)
+[Drilling.Common/Review/CReviewManager.cs:4229–4229](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4229-L4229)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18452,7 +18453,7 @@ flowchart TD
 
 ### PropertyDeclaration `TargetFilePath` · L4230–4230
 
-[Drilling.Common/Review/CReviewManager.cs:4230–4230](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4230-L4230)
+[Drilling.Common/Review/CReviewManager.cs:4230–4230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4230-L4230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18467,7 +18468,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TargetFilePath` · L4230–4230
 
-[Drilling.Common/Review/CReviewManager.cs:4230–4230](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4230-L4230)
+[Drilling.Common/Review/CReviewManager.cs:4230–4230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4230-L4230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18482,7 +18483,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_TargetFilePath` · L4230–4230
 
-[Drilling.Common/Review/CReviewManager.cs:4230–4230](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4230-L4230)
+[Drilling.Common/Review/CReviewManager.cs:4230–4230](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4230-L4230)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18503,7 +18504,7 @@ flowchart TD
 
 ### PropertyDeclaration `BeamNo` · L4235–4235
 
-[Drilling.Common/Review/CReviewManager.cs:4235–4235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4235-L4235)
+[Drilling.Common/Review/CReviewManager.cs:4235–4235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4235-L4235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18518,7 +18519,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_BeamNo` · L4235–4235
 
-[Drilling.Common/Review/CReviewManager.cs:4235–4235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4235-L4235)
+[Drilling.Common/Review/CReviewManager.cs:4235–4235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4235-L4235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18533,7 +18534,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_BeamNo` · L4235–4235
 
-[Drilling.Common/Review/CReviewManager.cs:4235–4235](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4235-L4235)
+[Drilling.Common/Review/CReviewManager.cs:4235–4235](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4235-L4235)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18554,7 +18555,7 @@ flowchart TD
 
 ### PropertyDeclaration `GroupColumn` · L4236–4236
 
-[Drilling.Common/Review/CReviewManager.cs:4236–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4236-L4236)
+[Drilling.Common/Review/CReviewManager.cs:4236–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4236-L4236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18569,7 +18570,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GroupColumn` · L4236–4236
 
-[Drilling.Common/Review/CReviewManager.cs:4236–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4236-L4236)
+[Drilling.Common/Review/CReviewManager.cs:4236–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4236-L4236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18584,7 +18585,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GroupColumn` · L4236–4236
 
-[Drilling.Common/Review/CReviewManager.cs:4236–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4236-L4236)
+[Drilling.Common/Review/CReviewManager.cs:4236–4236](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4236-L4236)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18605,7 +18606,7 @@ flowchart TD
 
 ### PropertyDeclaration `GroupRow` · L4237–4237
 
-[Drilling.Common/Review/CReviewManager.cs:4237–4237](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4237-L4237)
+[Drilling.Common/Review/CReviewManager.cs:4237–4237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4237-L4237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18620,7 +18621,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GroupRow` · L4237–4237
 
-[Drilling.Common/Review/CReviewManager.cs:4237–4237](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4237-L4237)
+[Drilling.Common/Review/CReviewManager.cs:4237–4237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4237-L4237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18635,7 +18636,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GroupRow` · L4237–4237
 
-[Drilling.Common/Review/CReviewManager.cs:4237–4237](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4237-L4237)
+[Drilling.Common/Review/CReviewManager.cs:4237–4237](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4237-L4237)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18656,7 +18657,7 @@ flowchart TD
 
 ### PropertyDeclaration `DesignX` · L4238–4238
 
-[Drilling.Common/Review/CReviewManager.cs:4238–4238](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4238-L4238)
+[Drilling.Common/Review/CReviewManager.cs:4238–4238](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4238-L4238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18671,7 +18672,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DesignX` · L4238–4238
 
-[Drilling.Common/Review/CReviewManager.cs:4238–4238](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4238-L4238)
+[Drilling.Common/Review/CReviewManager.cs:4238–4238](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4238-L4238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18686,7 +18687,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DesignX` · L4238–4238
 
-[Drilling.Common/Review/CReviewManager.cs:4238–4238](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4238-L4238)
+[Drilling.Common/Review/CReviewManager.cs:4238–4238](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4238-L4238)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18707,7 +18708,7 @@ flowchart TD
 
 ### PropertyDeclaration `DesignY` · L4239–4239
 
-[Drilling.Common/Review/CReviewManager.cs:4239–4239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4239-L4239)
+[Drilling.Common/Review/CReviewManager.cs:4239–4239](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4239-L4239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18722,7 +18723,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DesignY` · L4239–4239
 
-[Drilling.Common/Review/CReviewManager.cs:4239–4239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4239-L4239)
+[Drilling.Common/Review/CReviewManager.cs:4239–4239](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4239-L4239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18737,7 +18738,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DesignY` · L4239–4239
 
-[Drilling.Common/Review/CReviewManager.cs:4239–4239](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4239-L4239)
+[Drilling.Common/Review/CReviewManager.cs:4239–4239](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4239-L4239)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18758,7 +18759,7 @@ flowchart TD
 
 ### PropertyDeclaration `DesignXStoredAtMicrometerPrecision` · L4240–4240
 
-[Drilling.Common/Review/CReviewManager.cs:4240–4240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4240-L4240)
+[Drilling.Common/Review/CReviewManager.cs:4240–4240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4240-L4240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18773,7 +18774,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DesignXStoredAtMicrometerPrecision` · L4240–4240
 
-[Drilling.Common/Review/CReviewManager.cs:4240–4240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4240-L4240)
+[Drilling.Common/Review/CReviewManager.cs:4240–4240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4240-L4240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18788,7 +18789,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DesignXStoredAtMicrometerPrecision` · L4240–4240
 
-[Drilling.Common/Review/CReviewManager.cs:4240–4240](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4240-L4240)
+[Drilling.Common/Review/CReviewManager.cs:4240–4240](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4240-L4240)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18809,7 +18810,7 @@ flowchart TD
 
 ### PropertyDeclaration `DesignYStoredAtMicrometerPrecision` · L4241–4241
 
-[Drilling.Common/Review/CReviewManager.cs:4241–4241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4241-L4241)
+[Drilling.Common/Review/CReviewManager.cs:4241–4241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4241-L4241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18824,7 +18825,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_DesignYStoredAtMicrometerPrecision` · L4241–4241
 
-[Drilling.Common/Review/CReviewManager.cs:4241–4241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4241-L4241)
+[Drilling.Common/Review/CReviewManager.cs:4241–4241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4241-L4241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18839,7 +18840,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_DesignYStoredAtMicrometerPrecision` · L4241–4241
 
-[Drilling.Common/Review/CReviewManager.cs:4241–4241](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4241-L4241)
+[Drilling.Common/Review/CReviewManager.cs:4241–4241](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4241-L4241)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18860,7 +18861,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultSource` · L4242–4242
 
-[Drilling.Common/Review/CReviewManager.cs:4242–4242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4242-L4242)
+[Drilling.Common/Review/CReviewManager.cs:4242–4242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4242-L4242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18875,7 +18876,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultSource` · L4242–4242
 
-[Drilling.Common/Review/CReviewManager.cs:4242–4242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4242-L4242)
+[Drilling.Common/Review/CReviewManager.cs:4242–4242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4242-L4242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18890,7 +18891,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultSource` · L4242–4242
 
-[Drilling.Common/Review/CReviewManager.cs:4242–4242](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4242-L4242)
+[Drilling.Common/Review/CReviewManager.cs:4242–4242](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4242-L4242)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18911,7 +18912,7 @@ flowchart TD
 
 ### PropertyDeclaration `VisionResultCode` · L4243–4243
 
-[Drilling.Common/Review/CReviewManager.cs:4243–4243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4243-L4243)
+[Drilling.Common/Review/CReviewManager.cs:4243–4243](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4243-L4243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18926,7 +18927,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_VisionResultCode` · L4243–4243
 
-[Drilling.Common/Review/CReviewManager.cs:4243–4243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4243-L4243)
+[Drilling.Common/Review/CReviewManager.cs:4243–4243](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4243-L4243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18941,7 +18942,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_VisionResultCode` · L4243–4243
 
-[Drilling.Common/Review/CReviewManager.cs:4243–4243](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4243-L4243)
+[Drilling.Common/Review/CReviewManager.cs:4243–4243](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4243-L4243)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18962,7 +18963,7 @@ flowchart TD
 
 ### PropertyDeclaration `NgReason` · L4244–4244
 
-[Drilling.Common/Review/CReviewManager.cs:4244–4244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4244-L4244)
+[Drilling.Common/Review/CReviewManager.cs:4244–4244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4244-L4244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18977,7 +18978,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NgReason` · L4244–4244
 
-[Drilling.Common/Review/CReviewManager.cs:4244–4244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4244-L4244)
+[Drilling.Common/Review/CReviewManager.cs:4244–4244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4244-L4244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -18992,7 +18993,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_NgReason` · L4244–4244
 
-[Drilling.Common/Review/CReviewManager.cs:4244–4244](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4244-L4244)
+[Drilling.Common/Review/CReviewManager.cs:4244–4244](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4244-L4244)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19013,7 +19014,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStageSimulation` · L4249–4249
 
-[Drilling.Common/Review/CReviewManager.cs:4249–4249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4249-L4249)
+[Drilling.Common/Review/CReviewManager.cs:4249–4249](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4249-L4249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19034,7 +19035,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStageSimulation` · L4249–4249
 
-[Drilling.Common/Review/CReviewManager.cs:4249–4249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4249-L4249)
+[Drilling.Common/Review/CReviewManager.cs:4249–4249](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4249-L4249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19049,7 +19050,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsStageSimulation` · L4249–4249
 
-[Drilling.Common/Review/CReviewManager.cs:4249–4249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4249-L4249)
+[Drilling.Common/Review/CReviewManager.cs:4249–4249](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4249-L4249)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19070,7 +19071,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsVisionSimulation` · L4250–4250
 
-[Drilling.Common/Review/CReviewManager.cs:4250–4250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4250-L4250)
+[Drilling.Common/Review/CReviewManager.cs:4250–4250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4250-L4250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19085,7 +19086,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsVisionSimulation` · L4250–4250
 
-[Drilling.Common/Review/CReviewManager.cs:4250–4250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4250-L4250)
+[Drilling.Common/Review/CReviewManager.cs:4250–4250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4250-L4250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19100,7 +19101,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsVisionSimulation` · L4250–4250
 
-[Drilling.Common/Review/CReviewManager.cs:4250–4250](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4250-L4250)
+[Drilling.Common/Review/CReviewManager.cs:4250–4250](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4250-L4250)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19121,7 +19122,7 @@ flowchart TD
 
 ### PropertyDeclaration `GlassId` · L4251–4251
 
-[Drilling.Common/Review/CReviewManager.cs:4251–4251](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4251-L4251)
+[Drilling.Common/Review/CReviewManager.cs:4251–4251](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4251-L4251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19136,7 +19137,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_GlassId` · L4251–4251
 
-[Drilling.Common/Review/CReviewManager.cs:4251–4251](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4251-L4251)
+[Drilling.Common/Review/CReviewManager.cs:4251–4251](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4251-L4251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19151,7 +19152,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_GlassId` · L4251–4251
 
-[Drilling.Common/Review/CReviewManager.cs:4251–4251](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4251-L4251)
+[Drilling.Common/Review/CReviewManager.cs:4251–4251](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4251-L4251)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19172,7 +19173,7 @@ flowchart TD
 
 ### PropertyDeclaration `InspectionMethod` · L4252–4252
 
-[Drilling.Common/Review/CReviewManager.cs:4252–4252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4252-L4252)
+[Drilling.Common/Review/CReviewManager.cs:4252–4252](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4252-L4252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19187,7 +19188,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_InspectionMethod` · L4252–4252
 
-[Drilling.Common/Review/CReviewManager.cs:4252–4252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4252-L4252)
+[Drilling.Common/Review/CReviewManager.cs:4252–4252](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4252-L4252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19202,7 +19203,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_InspectionMethod` · L4252–4252
 
-[Drilling.Common/Review/CReviewManager.cs:4252–4252](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4252-L4252)
+[Drilling.Common/Review/CReviewManager.cs:4252–4252](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4252-L4252)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19223,7 +19224,7 @@ flowchart TD
 
 ### PropertyDeclaration `RunType` · L4253–4253
 
-[Drilling.Common/Review/CReviewManager.cs:4253–4253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4253-L4253)
+[Drilling.Common/Review/CReviewManager.cs:4253–4253](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4253-L4253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19238,7 +19239,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RunType` · L4253–4253
 
-[Drilling.Common/Review/CReviewManager.cs:4253–4253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4253-L4253)
+[Drilling.Common/Review/CReviewManager.cs:4253–4253](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4253-L4253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19253,7 +19254,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RunType` · L4253–4253
 
-[Drilling.Common/Review/CReviewManager.cs:4253–4253](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4253-L4253)
+[Drilling.Common/Review/CReviewManager.cs:4253–4253](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4253-L4253)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19274,7 +19275,7 @@ flowchart TD
 
 ### PropertyDeclaration `Rule` · L4254–4254
 
-[Drilling.Common/Review/CReviewManager.cs:4254–4254](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4254-L4254)
+[Drilling.Common/Review/CReviewManager.cs:4254–4254](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4254-L4254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19289,7 +19290,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Rule` · L4254–4254
 
-[Drilling.Common/Review/CReviewManager.cs:4254–4254](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4254-L4254)
+[Drilling.Common/Review/CReviewManager.cs:4254–4254](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4254-L4254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19304,7 +19305,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Rule` · L4254–4254
 
-[Drilling.Common/Review/CReviewManager.cs:4254–4254](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4254-L4254)
+[Drilling.Common/Review/CReviewManager.cs:4254–4254](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4254-L4254)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19325,7 +19326,7 @@ flowchart TD
 
 ### PropertyDeclaration `RuleScope` · L4255–4255
 
-[Drilling.Common/Review/CReviewManager.cs:4255–4255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4255-L4255)
+[Drilling.Common/Review/CReviewManager.cs:4255–4255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4255-L4255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19340,7 +19341,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RuleScope` · L4255–4255
 
-[Drilling.Common/Review/CReviewManager.cs:4255–4255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4255-L4255)
+[Drilling.Common/Review/CReviewManager.cs:4255–4255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4255-L4255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19355,7 +19356,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RuleScope` · L4255–4255
 
-[Drilling.Common/Review/CReviewManager.cs:4255–4255](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4255-L4255)
+[Drilling.Common/Review/CReviewManager.cs:4255–4255](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4255-L4255)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19376,7 +19377,7 @@ flowchart TD
 
 ### PropertyDeclaration `BeamNo` · L4256–4256
 
-[Drilling.Common/Review/CReviewManager.cs:4256–4256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4256-L4256)
+[Drilling.Common/Review/CReviewManager.cs:4256–4256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4256-L4256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19391,7 +19392,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_BeamNo` · L4256–4256
 
-[Drilling.Common/Review/CReviewManager.cs:4256–4256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4256-L4256)
+[Drilling.Common/Review/CReviewManager.cs:4256–4256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4256-L4256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19406,7 +19407,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_BeamNo` · L4256–4256
 
-[Drilling.Common/Review/CReviewManager.cs:4256–4256](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4256-L4256)
+[Drilling.Common/Review/CReviewManager.cs:4256–4256](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4256-L4256)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19427,7 +19428,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReferenceCellNo` · L4257–4257
 
-[Drilling.Common/Review/CReviewManager.cs:4257–4257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4257-L4257)
+[Drilling.Common/Review/CReviewManager.cs:4257–4257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4257-L4257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19442,7 +19443,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReferenceCellNo` · L4257–4257
 
-[Drilling.Common/Review/CReviewManager.cs:4257–4257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4257-L4257)
+[Drilling.Common/Review/CReviewManager.cs:4257–4257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4257-L4257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19457,7 +19458,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReferenceCellNo` · L4257–4257
 
-[Drilling.Common/Review/CReviewManager.cs:4257–4257](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4257-L4257)
+[Drilling.Common/Review/CReviewManager.cs:4257–4257](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4257-L4257)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19478,7 +19479,7 @@ flowchart TD
 
 ### PropertyDeclaration `ReferenceShot` · L4258–4258
 
-[Drilling.Common/Review/CReviewManager.cs:4258–4258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4258-L4258)
+[Drilling.Common/Review/CReviewManager.cs:4258–4258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4258-L4258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19493,7 +19494,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ReferenceShot` · L4258–4258
 
-[Drilling.Common/Review/CReviewManager.cs:4258–4258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4258-L4258)
+[Drilling.Common/Review/CReviewManager.cs:4258–4258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4258-L4258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19508,7 +19509,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ReferenceShot` · L4258–4258
 
-[Drilling.Common/Review/CReviewManager.cs:4258–4258](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4258-L4258)
+[Drilling.Common/Review/CReviewManager.cs:4258–4258](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4258-L4258)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19529,7 +19530,7 @@ flowchart TD
 
 ### PropertyDeclaration `RoughReference` · L4259–4259
 
-[Drilling.Common/Review/CReviewManager.cs:4259–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4259-L4259)
+[Drilling.Common/Review/CReviewManager.cs:4259–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4259-L4259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19544,7 +19545,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RoughReference` · L4259–4259
 
-[Drilling.Common/Review/CReviewManager.cs:4259–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4259-L4259)
+[Drilling.Common/Review/CReviewManager.cs:4259–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4259-L4259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19559,7 +19560,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_RoughReference` · L4259–4259
 
-[Drilling.Common/Review/CReviewManager.cs:4259–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4259-L4259)
+[Drilling.Common/Review/CReviewManager.cs:4259–4259](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4259-L4259)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19580,7 +19581,7 @@ flowchart TD
 
 ### PropertyDeclaration `FineLineCount` · L4260–4260
 
-[Drilling.Common/Review/CReviewManager.cs:4260–4260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4260-L4260)
+[Drilling.Common/Review/CReviewManager.cs:4260–4260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4260-L4260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19595,7 +19596,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_FineLineCount` · L4260–4260
 
-[Drilling.Common/Review/CReviewManager.cs:4260–4260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4260-L4260)
+[Drilling.Common/Review/CReviewManager.cs:4260–4260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4260-L4260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19610,7 +19611,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_FineLineCount` · L4260–4260
 
-[Drilling.Common/Review/CReviewManager.cs:4260–4260](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4260-L4260)
+[Drilling.Common/Review/CReviewManager.cs:4260–4260](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4260-L4260)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19631,7 +19632,7 @@ flowchart TD
 
 ### PropertyDeclaration `Origin` · L4261–4261
 
-[Drilling.Common/Review/CReviewManager.cs:4261–4261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4261-L4261)
+[Drilling.Common/Review/CReviewManager.cs:4261–4261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4261-L4261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19646,7 +19647,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_Origin` · L4261–4261
 
-[Drilling.Common/Review/CReviewManager.cs:4261–4261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4261-L4261)
+[Drilling.Common/Review/CReviewManager.cs:4261–4261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4261-L4261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19661,7 +19662,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_Origin` · L4261–4261
 
-[Drilling.Common/Review/CReviewManager.cs:4261–4261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4261-L4261)
+[Drilling.Common/Review/CReviewManager.cs:4261–4261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4261-L4261)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19682,7 +19683,7 @@ flowchart TD
 
 ### PropertyDeclaration `LineCount` · L4262–4262
 
-[Drilling.Common/Review/CReviewManager.cs:4262–4262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4262-L4262)
+[Drilling.Common/Review/CReviewManager.cs:4262–4262](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4262-L4262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19697,7 +19698,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_LineCount` · L4262–4262
 
-[Drilling.Common/Review/CReviewManager.cs:4262–4262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4262-L4262)
+[Drilling.Common/Review/CReviewManager.cs:4262–4262](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4262-L4262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19712,7 +19713,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_LineCount` · L4262–4262
 
-[Drilling.Common/Review/CReviewManager.cs:4262–4262](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4262-L4262)
+[Drilling.Common/Review/CReviewManager.cs:4262–4262](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4262-L4262)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19733,7 +19734,7 @@ flowchart TD
 
 ### PropertyDeclaration `ResultStatus` · L4263–4263
 
-[Drilling.Common/Review/CReviewManager.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4263-L4263)
+[Drilling.Common/Review/CReviewManager.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4263-L4263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19748,7 +19749,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ResultStatus` · L4263–4263
 
-[Drilling.Common/Review/CReviewManager.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4263-L4263)
+[Drilling.Common/Review/CReviewManager.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4263-L4263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19763,7 +19764,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ResultStatus` · L4263–4263
 
-[Drilling.Common/Review/CReviewManager.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4263-L4263)
+[Drilling.Common/Review/CReviewManager.cs:4263–4263](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4263-L4263)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19784,7 +19785,7 @@ flowchart TD
 
 ### PropertyDeclaration `TotalCount` · L4264–4264
 
-[Drilling.Common/Review/CReviewManager.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4264-L4264)
+[Drilling.Common/Review/CReviewManager.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4264-L4264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19799,7 +19800,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_TotalCount` · L4264–4264
 
-[Drilling.Common/Review/CReviewManager.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4264-L4264)
+[Drilling.Common/Review/CReviewManager.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4264-L4264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19814,7 +19815,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_TotalCount` · L4264–4264
 
-[Drilling.Common/Review/CReviewManager.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4264-L4264)
+[Drilling.Common/Review/CReviewManager.cs:4264–4264](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4264-L4264)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19835,7 +19836,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetX` · L4265–4265
 
-[Drilling.Common/Review/CReviewManager.cs:4265–4265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4265-L4265)
+[Drilling.Common/Review/CReviewManager.cs:4265–4265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4265-L4265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19850,7 +19851,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetX` · L4265–4265
 
-[Drilling.Common/Review/CReviewManager.cs:4265–4265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4265-L4265)
+[Drilling.Common/Review/CReviewManager.cs:4265–4265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4265-L4265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19865,7 +19866,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetX` · L4265–4265
 
-[Drilling.Common/Review/CReviewManager.cs:4265–4265](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4265-L4265)
+[Drilling.Common/Review/CReviewManager.cs:4265–4265](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4265-L4265)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19886,7 +19887,7 @@ flowchart TD
 
 ### PropertyDeclaration `ShiftOffsetY` · L4266–4266
 
-[Drilling.Common/Review/CReviewManager.cs:4266–4266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4266-L4266)
+[Drilling.Common/Review/CReviewManager.cs:4266–4266](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4266-L4266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19901,7 +19902,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ShiftOffsetY` · L4266–4266
 
-[Drilling.Common/Review/CReviewManager.cs:4266–4266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4266-L4266)
+[Drilling.Common/Review/CReviewManager.cs:4266–4266](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4266-L4266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19916,7 +19917,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ShiftOffsetY` · L4266–4266
 
-[Drilling.Common/Review/CReviewManager.cs:4266–4266](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4266-L4266)
+[Drilling.Common/Review/CReviewManager.cs:4266–4266](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4266-L4266)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19937,7 +19938,7 @@ flowchart TD
 
 ### PropertyDeclaration `NgReason` · L4281–4281
 
-[Drilling.Common/Review/CReviewManager.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4281-L4281)
+[Drilling.Common/Review/CReviewManager.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4281-L4281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19952,7 +19953,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_NgReason` · L4281–4281
 
-[Drilling.Common/Review/CReviewManager.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4281-L4281)
+[Drilling.Common/Review/CReviewManager.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4281-L4281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19967,7 +19968,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_NgReason` · L4281–4281
 
-[Drilling.Common/Review/CReviewManager.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4281-L4281)
+[Drilling.Common/Review/CReviewManager.cs:4281–4281](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4281-L4281)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -19988,7 +19989,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsStageSimulation` · L4282–4282
 
-[Drilling.Common/Review/CReviewManager.cs:4282–4282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4282-L4282)
+[Drilling.Common/Review/CReviewManager.cs:4282–4282](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4282-L4282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20003,7 +20004,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsStageSimulation` · L4282–4282
 
-[Drilling.Common/Review/CReviewManager.cs:4282–4282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4282-L4282)
+[Drilling.Common/Review/CReviewManager.cs:4282–4282](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4282-L4282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20018,7 +20019,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsStageSimulation` · L4282–4282
 
-[Drilling.Common/Review/CReviewManager.cs:4282–4282](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4282-L4282)
+[Drilling.Common/Review/CReviewManager.cs:4282–4282](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4282-L4282)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20039,7 +20040,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsVisionSimulation` · L4283–4283
 
-[Drilling.Common/Review/CReviewManager.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4283-L4283)
+[Drilling.Common/Review/CReviewManager.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4283-L4283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20054,7 +20055,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsVisionSimulation` · L4283–4283
 
-[Drilling.Common/Review/CReviewManager.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4283-L4283)
+[Drilling.Common/Review/CReviewManager.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4283-L4283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20069,7 +20070,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsVisionSimulation` · L4283–4283
 
-[Drilling.Common/Review/CReviewManager.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4283-L4283)
+[Drilling.Common/Review/CReviewManager.cs:4283–4283](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4283-L4283)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20090,7 +20091,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L4300–4300
 
-[Drilling.Common/Review/CReviewManager.cs:4300–4300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4300-L4300)
+[Drilling.Common/Review/CReviewManager.cs:4300–4300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4300-L4300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20105,7 +20106,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RootPath` · L4300–4300
 
-[Drilling.Common/Review/CReviewManager.cs:4300–4300](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4300-L4300)
+[Drilling.Common/Review/CReviewManager.cs:4300–4300](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4300-L4300)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20120,7 +20121,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L4302–4302
 
-[Drilling.Common/Review/CReviewManager.cs:4302–4302](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4302-L4302)
+[Drilling.Common/Review/CReviewManager.cs:4302–4302](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4302-L4302)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20142,7 +20143,7 @@ flowchart TD
 
 ### MethodDeclaration `Save` · L4303–4303
 
-[Drilling.Common/Review/CReviewManager.cs:4303–4303](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4303-L4303)
+[Drilling.Common/Review/CReviewManager.cs:4303–4303](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4303-L4303)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20164,7 +20165,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveZeroLine` · L4325–4325
 
-[Drilling.Common/Review/CReviewManager.cs:4325–4325](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4325-L4325)
+[Drilling.Common/Review/CReviewManager.cs:4325–4325](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4325-L4325)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20184,7 +20185,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3535–3535](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3535-L3535) | reviewResultFile.SaveZeroLine | True |
+| [Drilling.Common/Review/CReviewManager.cs:3535–3535](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3535-L3535) | reviewResultFile.SaveZeroLine | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20203,7 +20204,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveFineCorrection` · L4326–4326
 
-[Drilling.Common/Review/CReviewManager.cs:4326–4326](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4326-L4326)
+[Drilling.Common/Review/CReviewManager.cs:4326–4326](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4326-L4326)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20223,7 +20224,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3112–3112](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3112-L3112) | reviewResultFile.SaveFineCorrection | True |
+| [Drilling.Common/Review/CReviewManager.cs:3112–3112](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3112-L3112) | reviewResultFile.SaveFineCorrection | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20242,7 +20243,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveRoughCorrection` · L4327–4327
 
-[Drilling.Common/Review/CReviewManager.cs:4327–4327](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4327-L4327)
+[Drilling.Common/Review/CReviewManager.cs:4327–4327](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4327-L4327)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20262,7 +20263,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3502–3502](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3502-L3502) | reviewResultFile.SaveRoughCorrection | True |
+| [Drilling.Common/Review/CReviewManager.cs:3502–3502](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3502-L3502) | reviewResultFile.SaveRoughCorrection | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20281,7 +20282,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveOneShot` · L4328–4328
 
-[Drilling.Common/Review/CReviewManager.cs:4328–4328](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4328-L4328)
+[Drilling.Common/Review/CReviewManager.cs:4328–4328](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4328-L4328)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20301,7 +20302,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:3321–3321](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3321-L3321) | reviewResultFile.SaveOneShot | True |
+| [Drilling.Common/Review/CReviewManager.cs:3321–3321](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3321-L3321) | reviewResultFile.SaveOneShot | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20320,7 +20321,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLastBeamInspection` · L4329–4329
 
-[Drilling.Common/Review/CReviewManager.cs:4329–4329](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4329-L4329)
+[Drilling.Common/Review/CReviewManager.cs:4329–4329](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4329-L4329)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20339,7 +20340,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1574-L1574) | reviewResultFile.LoadLastBeamInspection | True |
+| [Drilling.Common/Review/CReviewManager.cs:1574–1574](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1574-L1574) | reviewResultFile.LoadLastBeamInspection | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20358,7 +20359,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveBeamInspection` · L4330–4330
 
-[Drilling.Common/Review/CReviewManager.cs:4330–4330](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4330-L4330)
+[Drilling.Common/Review/CReviewManager.cs:4330–4330](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4330-L4330)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20380,7 +20381,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1490–1490](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1490-L1490) | reviewResultFile.SaveBeamInspection | True |
+| [Drilling.Common/Review/CReviewManager.cs:1490–1490](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1490-L1490) | reviewResultFile.SaveBeamInspection | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20399,7 +20400,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveReinspectionRevision` · L4331–4331
 
-[Drilling.Common/Review/CReviewManager.cs:4331–4331](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4331-L4331)
+[Drilling.Common/Review/CReviewManager.cs:4331–4331](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4331-L4331)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20421,8 +20422,8 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:390–394](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L390-L394) | _reviewResultFile.SaveReinspectionRevision | True |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L276-L276) | store.SaveReinspectionRevision | True |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs:390–394](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Reinspection.cs#L390-L394) | _reviewResultFile.SaveReinspectionRevision | True |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:276–276](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L276-L276) | store.SaveReinspectionRevision | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20441,7 +20442,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveEditedRevision` · L4332–4332
 
-[Drilling.Common/Review/CReviewManager.cs:4332–4332](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4332-L4332)
+[Drilling.Common/Review/CReviewManager.cs:4332–4332](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4332-L4332)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20463,9 +20464,9 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:487–491](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L487-L491) | _reviewResultFile.SaveEditedRevision | True |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L104-L104) | store.SaveEditedRevision | True |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L157-L157) | store.SaveEditedRevision | True |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs:487–491](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Edit.cs#L487-L491) | _reviewResultFile.SaveEditedRevision | True |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:104–104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L104-L104) | store.SaveEditedRevision | True |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:157–157](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L157-L157) | store.SaveEditedRevision | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20484,7 +20485,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveJudgeRevision` · L4333–4333
 
-[Drilling.Common/Review/CReviewManager.cs:4333–4333](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4333-L4333)
+[Drilling.Common/Review/CReviewManager.cs:4333–4333](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4333-L4333)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20506,7 +20507,7 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L127-L127) | store.SaveJudgeRevision | True |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:127–127](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L127-L127) | store.SaveJudgeRevision | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20525,7 +20526,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L4334–4334
 
-[Drilling.Common/Review/CReviewManager.cs:4334–4334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4334-L4334)
+[Drilling.Common/Review/CReviewManager.cs:4334–4334](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4334-L4334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20540,7 +20541,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RootPath` · L4334–4334
 
-[Drilling.Common/Review/CReviewManager.cs:4334–4334](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4334-L4334)
+[Drilling.Common/Review/CReviewManager.cs:4334–4334](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4334-L4334)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20555,7 +20556,7 @@ flowchart TD
 
 ### PropertyDeclaration `SearchRootPaths` · L4335–4335
 
-[Drilling.Common/Review/CReviewManager.cs:4335–4335](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4335-L4335)
+[Drilling.Common/Review/CReviewManager.cs:4335–4335](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4335-L4335)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20570,7 +20571,7 @@ flowchart TD
 
 ### PropertyDeclaration `LastSavedPath` · L4336–4336
 
-[Drilling.Common/Review/CReviewManager.cs:4336–4336](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4336-L4336)
+[Drilling.Common/Review/CReviewManager.cs:4336–4336](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4336-L4336)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20585,7 +20586,7 @@ flowchart TD
 
 ### MethodDeclaration `ListCorrectionResults` · L4337–4338
 
-[Drilling.Common/Review/CReviewManager.cs:4337–4338](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4337-L4338)
+[Drilling.Common/Review/CReviewManager.cs:4337–4338](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4337-L4338)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20604,10 +20605,10 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1585–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1585-L1585) | reviewResultFile.ListCorrectionResults | True |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L249-L249) | results.ListCorrectionResults | True |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L283-L283) | _reviewResultFile.ListCorrectionResults | True |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L23-L23) | store.ListCorrectionResults | True |
+| [Drilling.Common/Review/CReviewManager.cs:1585–1585](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1585-L1585) | reviewResultFile.ListCorrectionResults | True |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:249–249](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L249-L249) | results.ListCorrectionResults | True |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:283–283](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L283-L283) | _reviewResultFile.ListCorrectionResults | True |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:23–23](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L23-L23) | store.ListCorrectionResults | True |
 
 호출하는 대상과 해석 범위:
 
@@ -20625,7 +20626,7 @@ flowchart TD
 
 ### MethodDeclaration `Load` · L4340–4340
 
-[Drilling.Common/Review/CReviewManager.cs:4340–4340](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4340-L4340)
+[Drilling.Common/Review/CReviewManager.cs:4340–4340](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4340-L4340)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20645,17 +20646,17 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1595-L1595) | reviewResultFile.Load | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L581-L581) | results.Load | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L179-L179) | _reviewResultFile.Load | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1550–1550](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1550-L1550) | _reviewResultFile.Load | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L315-L315) | store.Load | False |
+| [Drilling.Common/Review/CReviewManager.cs:1595–1595](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1595-L1595) | reviewResultFile.Load | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:581–581](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L581-L581) | results.Load | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs:179–179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs#L179-L179) | _reviewResultFile.Load | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:1550–1550](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L1550-L1550) | _reviewResultFile.Load | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:315–315](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L315-L315) | store.Load | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### MethodDeclaration `Save` · L4341–4341
 
-[Drilling.Common/Review/CReviewManager.cs:4341–4341](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4341-L4341)
+[Drilling.Common/Review/CReviewManager.cs:4341–4341](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4341-L4341)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20675,13 +20676,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1623–1628](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1623-L1628) | reviewResultFile.Save | False |
+| [Drilling.Common/Review/CReviewManager.cs:1623–1628](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1623-L1628) | reviewResultFile.Save | False |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
 ### PropertyDeclaration `IsDesignCoordinate` · L4347–4347
 
-[Drilling.Common/Review/CReviewManager.cs:4347–4347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4347-L4347)
+[Drilling.Common/Review/CReviewManager.cs:4347–4347](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4347-L4347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20696,7 +20697,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsDesignCoordinate` · L4347–4347
 
-[Drilling.Common/Review/CReviewManager.cs:4347–4347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4347-L4347)
+[Drilling.Common/Review/CReviewManager.cs:4347–4347](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4347-L4347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20711,7 +20712,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsDesignCoordinate` · L4347–4347
 
-[Drilling.Common/Review/CReviewManager.cs:4347–4347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4347-L4347)
+[Drilling.Common/Review/CReviewManager.cs:4347–4347](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4347-L4347)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20732,7 +20733,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsMeasurementOffsetInitialized` · L4348–4348
 
-[Drilling.Common/Review/CReviewManager.cs:4348–4348](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4348-L4348)
+[Drilling.Common/Review/CReviewManager.cs:4348–4348](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4348-L4348)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20747,7 +20748,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_IsMeasurementOffsetInitialized` · L4348–4348
 
-[Drilling.Common/Review/CReviewManager.cs:4348–4348](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4348-L4348)
+[Drilling.Common/Review/CReviewManager.cs:4348–4348](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4348-L4348)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20762,7 +20763,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_IsMeasurementOffsetInitialized` · L4348–4348
 
-[Drilling.Common/Review/CReviewManager.cs:4348–4348](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4348-L4348)
+[Drilling.Common/Review/CReviewManager.cs:4348–4348](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4348-L4348)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20783,7 +20784,7 @@ flowchart TD
 
 ### PropertyDeclaration `MeasurementInitializedAt` · L4350–4350
 
-[Drilling.Common/Review/CReviewManager.cs:4350–4350](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4350-L4350)
+[Drilling.Common/Review/CReviewManager.cs:4350–4350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4350-L4350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20804,7 +20805,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_MeasurementInitializedAt` · L4350–4350
 
-[Drilling.Common/Review/CReviewManager.cs:4350–4350](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4350-L4350)
+[Drilling.Common/Review/CReviewManager.cs:4350–4350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4350-L4350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20819,7 +20820,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_MeasurementInitializedAt` · L4350–4350
 
-[Drilling.Common/Review/CReviewManager.cs:4350–4350](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4350-L4350)
+[Drilling.Common/Review/CReviewManager.cs:4350–4350](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4350-L4350)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20840,7 +20841,7 @@ flowchart TD
 
 ### PropertyDeclaration `ContentSha256` · L4356–4356
 
-[Drilling.Common/Review/CReviewManager.cs:4356–4356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4356-L4356)
+[Drilling.Common/Review/CReviewManager.cs:4356–4356](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4356-L4356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20861,7 +20862,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ContentSha256` · L4356–4356
 
-[Drilling.Common/Review/CReviewManager.cs:4356–4356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4356-L4356)
+[Drilling.Common/Review/CReviewManager.cs:4356–4356](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4356-L4356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20876,7 +20877,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_ContentSha256` · L4356–4356
 
-[Drilling.Common/Review/CReviewManager.cs:4356–4356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4356-L4356)
+[Drilling.Common/Review/CReviewManager.cs:4356–4356](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4356-L4356)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20897,7 +20898,7 @@ flowchart TD
 
 ### PropertyDeclaration `HasMeasurementStateMetadata` · L4357–4357
 
-[Drilling.Common/Review/CReviewManager.cs:4357–4357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4357-L4357)
+[Drilling.Common/Review/CReviewManager.cs:4357–4357](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4357-L4357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20912,7 +20913,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_HasMeasurementStateMetadata` · L4357–4357
 
-[Drilling.Common/Review/CReviewManager.cs:4357–4357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4357-L4357)
+[Drilling.Common/Review/CReviewManager.cs:4357–4357](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4357-L4357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20927,7 +20928,7 @@ flowchart TD
 
 ### InitAccessorDeclaration `set_HasMeasurementStateMetadata` · L4357–4357
 
-[Drilling.Common/Review/CReviewManager.cs:4357–4357](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4357-L4357)
+[Drilling.Common/Review/CReviewManager.cs:4357–4357](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4357-L4357)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20948,7 +20949,7 @@ flowchart TD
 
 ### MethodDeclaration `Empty` · L4358–4361
 
-[Drilling.Common/Review/CReviewManager.cs:4358–4361](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4358-L4361)
+[Drilling.Common/Review/CReviewManager.cs:4358–4361](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4358-L4361)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20982,7 +20983,7 @@ flowchart TD
 
 ### PropertyDeclaration `ExistingApplication` · L4383–4383
 
-[Drilling.Common/Review/CReviewManager.cs:4383–4383](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4383-L4383)
+[Drilling.Common/Review/CReviewManager.cs:4383–4383](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4383-L4383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -20997,7 +20998,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_ExistingApplication` · L4383–4383
 
-[Drilling.Common/Review/CReviewManager.cs:4383–4383](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4383-L4383)
+[Drilling.Common/Review/CReviewManager.cs:4383–4383](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4383-L4383)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21012,7 +21013,7 @@ flowchart TD
 
 ### PropertyDeclaration `RootPath` · L4388–4388
 
-[Drilling.Common/Review/CReviewManager.cs:4388–4388](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4388-L4388)
+[Drilling.Common/Review/CReviewManager.cs:4388–4388](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4388-L4388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21027,7 +21028,7 @@ flowchart TD
 
 ### GetAccessorDeclaration `get_RootPath` · L4388–4388
 
-[Drilling.Common/Review/CReviewManager.cs:4388–4388](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4388-L4388)
+[Drilling.Common/Review/CReviewManager.cs:4388–4388](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4388-L4388)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21042,7 +21043,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveNewIfUnchanged` · L4395–4399
 
-[Drilling.Common/Review/CReviewManager.cs:4395–4399](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4395-L4399)
+[Drilling.Common/Review/CReviewManager.cs:4395–4399](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4395-L4399)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21091,7 +21092,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadLatest` · L4401–4401
 
-[Drilling.Common/Review/CReviewManager.cs:4401–4401](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4401-L4401)
+[Drilling.Common/Review/CReviewManager.cs:4401–4401](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4401-L4401)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21111,9 +21112,43 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SaveNew` · L4402–4402
+### MethodDeclaration `LoadLatestForDisplay` · L4402–4403
 
-[Drilling.Common/Review/CReviewManager.cs:4402–4402](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4402-L4402)
+[Drilling.Common/Review/CReviewManager.cs:4402–4403](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4402-L4403)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> Drilling.Common.Review.CReviewOffsetFileBase.LoadLatestForDisplay(string, System.Threading.CancellationToken) |
+| 접근/수식자 | Public / public, virtual |
+| 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_OFFSET_FILE_DATA> |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:230561:ClassDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| recipeId | string | None | False /  |
+| cancellationToken | System.Threading.CancellationToken | None | True / null |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+호출하는 대상과 해석 범위:
+
+| 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
+| --- | --- | --- | --- |
+| 4403 | LoadLatest | candidate | OverloadResolutionFailure |
+
+본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
+
+| 원본 행 | 종류 | 주석 해설 |
+| --- | --- | --- |
+| 4403 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: LoadLatest(recipeId, cancellationToken) |
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `SaveNew` · L4404–4404
+
+[Drilling.Common/Review/CReviewManager.cs:4404–4404](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4404-L4404)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21134,9 +21169,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SaveNewIfLatestUnchanged` · L4404–4407
+### MethodDeclaration `SaveNewIfLatestUnchanged` · L4406–4409
 
-[Drilling.Common/Review/CReviewManager.cs:4404–4407](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4404-L4407)
+[Drilling.Common/Review/CReviewManager.cs:4406–4409](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4406-L4409)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21166,20 +21201,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4407 | new NotSupportedException | resolved | System.NotSupportedException.NotSupportedException(string?) |
+| 4409 | new NotSupportedException | resolved | System.NotSupportedException.NotSupportedException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4407 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("이 저장소는 Review Offset 기준 확인 저장을 지원하지 않습니다.") |
-| 4407 | throw | 예외를 발생/전달합니다: throw new NotSupportedException("이 저장소는 Review Offset 기준 확인 저장을 지원하지 않습니다.") |
+| 4409 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("이 저장소는 Review Offset 기준 확인 저장을 지원하지 않습니다.") |
+| 4409 | throw | 예외를 발생/전달합니다: throw new NotSupportedException("이 저장소는 Review Offset 기준 확인 저장을 지원하지 않습니다.") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SaveNewFromSourceIfUnchanged` · L4408–4412
+### MethodDeclaration `SaveNewFromSourceIfUnchanged` · L4410–4414
 
-[Drilling.Common/Review/CReviewManager.cs:4408–4412](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4408-L4412)
+[Drilling.Common/Review/CReviewManager.cs:4410–4414](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4410-L4414)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21205,20 +21240,20 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4412 | new NotSupportedException | resolved | System.NotSupportedException.NotSupportedException(string?) |
+| 4414 | new NotSupportedException | resolved | System.NotSupportedException.NotSupportedException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4412 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("이 저장소는 Review Offset 기준·출처 확인 저장을 지원하지 않습니다.") |
-| 4412 | throw | 예외를 발생/전달합니다: throw new NotSupportedException("이 저장소는 Review Offset 기준·출처 확인 저장을 지원하지 않습니다.") |
+| 4414 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new NotSupportedException("이 저장소는 Review Offset 기준·출처 확인 저장을 지원하지 않습니다.") |
+| 4414 | throw | 예외를 발생/전달합니다: throw new NotSupportedException("이 저장소는 Review Offset 기준·출처 확인 저장을 지원하지 않습니다.") |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FindSourceApplication` · L4413–4416
+### MethodDeclaration `FindSourceApplication` · L4415–4418
 
-[Drilling.Common/Review/CReviewManager.cs:4413–4416](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4413-L4416)
+[Drilling.Common/Review/CReviewManager.cs:4415–4418](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4415-L4418)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21239,9 +21274,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `FindCommittedSourceApplication` · L4422–4424
+### MethodDeclaration `FindCommittedSourceApplication` · L4424–4426
 
-[Drilling.Common/Review/CReviewManager.cs:4422–4424](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4422-L4424)
+[Drilling.Common/Review/CReviewManager.cs:4424–4426](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4424-L4426)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21274,19 +21309,19 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4424 | FindSourceApplication | candidate | OverloadResolutionFailure |
+| 4426 | FindSourceApplication | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4424 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FindSourceApplication(recipeId, sourceResultFile, cancellationToken) |
+| 4426 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: FindSourceApplication(recipeId, sourceResultFile, cancellationToken) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `SaveNewFromSource` · L4425–4430
+### MethodDeclaration `SaveNewFromSource` · L4427–4432
 
-[Drilling.Common/Review/CReviewManager.cs:4425–4430](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4425-L4430)
+[Drilling.Common/Review/CReviewManager.cs:4427–4432](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4427-L4432)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21309,9 +21344,9 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RollbackLatest` · L4431–4434
+### MethodDeclaration `RollbackLatest` · L4433–4436
 
-[Drilling.Common/Review/CReviewManager.cs:4431–4434](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4431-L4434)
+[Drilling.Common/Review/CReviewManager.cs:4433–4436](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4433-L4436)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -21332,166 +21367,121 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CurrentPlan` · L4439–4439
+### PropertyDeclaration `CurrentPlan` · L4441–4441
 
-[Drilling.Common/Review/CReviewManager.cs:4439–4439](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4439-L4439)
+[Drilling.Common/Review/CReviewManager.cs:4441–4441](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4441-L4441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.Common.Review.IReviewManager.CurrentPlan |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CurrentPlan` · L4439–4439
+### GetAccessorDeclaration `get_CurrentPlan` · L4441–4441
 
-[Drilling.Common/Review/CReviewManager.cs:4439–4439](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4439-L4439)
+[Drilling.Common/Review/CReviewManager.cs:4441–4441](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4441-L4441)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN? Drilling.Common.Review.IReviewManager.CurrentPlan.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CurrentPoint` · L4441–4441
+### PropertyDeclaration `CurrentPoint` · L4443–4443
 
-[Drilling.Common/Review/CReviewManager.cs:4441–4441](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4441-L4441)
+[Drilling.Common/Review/CReviewManager.cs:4443–4443](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4443-L4443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.CurrentPoint |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CurrentPoint` · L4441–4441
+### GetAccessorDeclaration `get_CurrentPoint` · L4443–4443
 
-[Drilling.Common/Review/CReviewManager.cs:4441–4441](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4441-L4441)
+[Drilling.Common/Review/CReviewManager.cs:4443–4443](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4443-L4443)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.CurrentPoint.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `LastMeasuredPoint` · L4443–4443
+### PropertyDeclaration `LastMeasuredPoint` · L4445–4445
 
-[Drilling.Common/Review/CReviewManager.cs:4443–4443](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4443-L4443)
+[Drilling.Common/Review/CReviewManager.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4445-L4445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.LastMeasuredPoint |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_LastMeasuredPoint` · L4443–4443
+### GetAccessorDeclaration `get_LastMeasuredPoint` · L4445–4445
 
-[Drilling.Common/Review/CReviewManager.cs:4443–4443](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4443-L4443)
+[Drilling.Common/Review/CReviewManager.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4445-L4445)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.IReviewManager.LastMeasuredPoint.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SequenceState` · L4445–4445
+### PropertyDeclaration `SequenceState` · L4447–4447
 
-[Drilling.Common/Review/CReviewManager.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4445-L4445)
+[Drilling.Common/Review/CReviewManager.cs:4447–4447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4447-L4447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE Drilling.Common.Review.IReviewManager.SequenceState |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SequenceState` · L4445–4445
+### GetAccessorDeclaration `get_SequenceState` · L4447–4447
 
-[Drilling.Common/Review/CReviewManager.cs:4445–4445](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4445-L4445)
+[Drilling.Common/Review/CReviewManager.cs:4447–4447](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4447-L4447)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE Drilling.Common.Review.IReviewManager.SequenceState.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Review.EN_REVIEW_SEQUENCE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### MethodDeclaration `CreatePlan` · L4447–4447
-
-[Drilling.Common/Review/CReviewManager.cs:4447–4447](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4447-L4447)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>) |
-| 접근/수식자 | Public /  |
-| 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| recipe | Drilling.Common.Managers.ST_RECIPE_DEFINITION | None | False /  |
-| selectedShotKeys | System.Collections.Generic.IReadOnlyCollection<string> | None | False /  |
-
-현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
-
-변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
-
-### MethodDeclaration `CreatePlan` · L4448–4448
-
-[Drilling.Common/Review/CReviewManager.cs:4448–4448](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4448-L4448)
-
-| 항목 | 실제 추출 값 |
-| --- | --- |
-| 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int) |
-| 접근/수식자 | Public /  |
-| 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
-
-입력 계약:
-
-| 이름 | 타입 | 전달 | 선택/기본값 |
-| --- | --- | --- | --- |
-| recipe | Drilling.Common.Managers.ST_RECIPE_DEFINITION | None | False /  |
-| selectedShotKeys | System.Collections.Generic.IReadOnlyCollection<string> | None | False /  |
-| selectedBeamNo | int | None | False /  |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -21499,14 +21489,59 @@ flowchart TD
 
 ### MethodDeclaration `CreatePlan` · L4449–4449
 
-[Drilling.Common/Review/CReviewManager.cs:4449–4449](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4449-L4449)
+[Drilling.Common/Review/CReviewManager.cs:4449–4449](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4449-L4449)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>) |
+| 접근/수식자 | Public /  |
+| 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| recipe | Drilling.Common.Managers.ST_RECIPE_DEFINITION | None | False /  |
+| selectedShotKeys | System.Collections.Generic.IReadOnlyCollection<string> | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `CreatePlan` · L4450–4450
+
+[Drilling.Common/Review/CReviewManager.cs:4450–4450](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4450-L4450)
+
+| 항목 | 실제 추출 값 |
+| --- | --- |
+| 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int) |
+| 접근/수식자 | Public /  |
+| 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
+
+입력 계약:
+
+| 이름 | 타입 | 전달 | 선택/기본값 |
+| --- | --- | --- | --- |
+| recipe | Drilling.Common.Managers.ST_RECIPE_DEFINITION | None | False /  |
+| selectedShotKeys | System.Collections.Generic.IReadOnlyCollection<string> | None | False /  |
+| selectedBeamNo | int | None | False /  |
+
+현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
+
+변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
+
+### MethodDeclaration `CreatePlan` · L4451–4451
+
+[Drilling.Common/Review/CReviewManager.cs:4451–4451](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4451-L4451)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreatePlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, System.Collections.Generic.IReadOnlyCollection<string>, int, double, double) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 입력 계약:
 
@@ -21522,16 +21557,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateAllPlan` · L4450–4450
+### MethodDeclaration `CreateAllPlan` · L4452–4452
 
-[Drilling.Common/Review/CReviewManager.cs:4450–4450](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4450-L4450)
+[Drilling.Common/Review/CReviewManager.cs:4452–4452](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4452-L4452)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreateAllPlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 입력 계약:
 
@@ -21544,16 +21579,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `CreateAllPlan` · L4451–4451
+### MethodDeclaration `CreateAllPlan` · L4453–4453
 
-[Drilling.Common/Review/CReviewManager.cs:4451–4451](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4451-L4451)
+[Drilling.Common/Review/CReviewManager.cs:4453–4453](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4453-L4453)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN Drilling.Common.Review.IReviewManager.CreateAllPlan(Drilling.Common.Managers.ST_RECIPE_DEFINITION, int, double, double) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 입력 계약:
 
@@ -21568,16 +21603,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Start` · L4452–4452
+### MethodDeclaration `Start` · L4454–4454
 
-[Drilling.Common/Review/CReviewManager.cs:4452–4452](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4452-L4452)
+[Drilling.Common/Review/CReviewManager.cs:4454–4454](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4454-L4454)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.Common.Review.IReviewManager.Start(Drilling.Common.Review.ST_REVIEW_PLAN, string?, System.Action<Drilling.Common.Review.ST_REVIEW_PLAN>?, System.Threading.CancellationToken) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 입력 계약:
 
@@ -21592,31 +21627,31 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Stop` · L4453–4453
+### MethodDeclaration `Stop` · L4455–4455
 
-[Drilling.Common/Review/CReviewManager.cs:4453–4453](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4453-L4453)
+[Drilling.Common/Review/CReviewManager.cs:4455–4455](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4455-L4455)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.IReviewManager.Stop() |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `RetryRemaining` · L4454–4454
+### MethodDeclaration `RetryRemaining` · L4456–4456
 
-[Drilling.Common/Review/CReviewManager.cs:4454–4454](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4454-L4454)
+[Drilling.Common/Review/CReviewManager.cs:4456–4456](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4456-L4456)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> Drilling.Common.Review.IReviewManager.RetryRemaining(System.Action<Drilling.Common.Review.ST_REVIEW_PLAN>?, System.Threading.CancellationToken) |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | System.Threading.Tasks.Task<Drilling.Common.Review.ST_REVIEW_SEQUENCE_STATUS> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234003:InterfaceDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:234202:InterfaceDeclaration |
 
 입력 계약:
 
@@ -21629,151 +21664,151 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Flying` · L4459–4459
+### EnumMemberDeclaration `Flying` · L4461–4461
 
-[Drilling.Common/Review/CReviewManager.cs:4459–4459](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4459-L4459)
+[Drilling.Common/Review/CReviewManager.cs:4461–4461](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4461-L4461)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD.Flying |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235254:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235453:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `PtoP` · L4460–4460
+### EnumMemberDeclaration `PtoP` · L4462–4462
 
-[Drilling.Common/Review/CReviewManager.cs:4460–4460](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4460-L4460)
+[Drilling.Common/Review/CReviewManager.cs:4462–4462](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4462-L4462)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD.PtoP |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_INSPECTION_METHOD |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235254:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235453:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Wait` · L4465–4465
+### EnumMemberDeclaration `Wait` · L4467–4467
 
-[Drilling.Common/Review/CReviewManager.cs:4465–4465](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4465-L4465)
+[Drilling.Common/Review/CReviewManager.cs:4467–4467](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4467-L4467)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Wait |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235344:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235543:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Running` · L4466–4466
+### EnumMemberDeclaration `Running` · L4468–4468
 
-[Drilling.Common/Review/CReviewManager.cs:4466–4466](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4466-L4466)
+[Drilling.Common/Review/CReviewManager.cs:4468–4468](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4468-L4468)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Running |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235344:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235543:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Complete` · L4467–4467
+### EnumMemberDeclaration `Complete` · L4469–4469
 
-[Drilling.Common/Review/CReviewManager.cs:4467–4467](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4467-L4467)
+[Drilling.Common/Review/CReviewManager.cs:4469–4469](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4469-L4469)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Complete |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235344:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235543:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Ng` · L4468–4468
+### EnumMemberDeclaration `Ng` · L4470–4470
 
-[Drilling.Common/Review/CReviewManager.cs:4468–4468](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4468-L4468)
+[Drilling.Common/Review/CReviewManager.cs:4470–4470](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4470-L4470)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Ng |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235344:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235543:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Error` · L4469–4469
+### EnumMemberDeclaration `Error` · L4471–4471
 
-[Drilling.Common/Review/CReviewManager.cs:4469–4469](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4469-L4469)
+[Drilling.Common/Review/CReviewManager.cs:4471–4471](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4471-L4471)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE.Error |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_FINE_REVIEW_LINE_STATE |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235344:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235543:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Context` · L4475–4475
+### PropertyDeclaration `Context` · L4477–4477
 
-[Drilling.Common/Review/CReviewManager.cs:4475–4475](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4475-L4475)
+[Drilling.Common/Review/CReviewManager.cs:4477–4477](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4477-L4477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Context` · L4475–4475
+### GetAccessorDeclaration `get_Context` · L4477–4477
 
-[Drilling.Common/Review/CReviewManager.cs:4475–4475](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4475-L4475)
+[Drilling.Common/Review/CReviewManager.cs:4477–4477](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4477-L4477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | Drilling.Common.Review.ST_FINE_REVIEW_CONTEXT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_Context` · L4475–4475
+### InitAccessorDeclaration `set_Context` · L4477–4477
 
-[Drilling.Common/Review/CReviewManager.cs:4475–4475](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4475-L4475)
+[Drilling.Common/Review/CReviewManager.cs:4477–4477](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4477-L4477)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.Context.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 입력 계약:
 
@@ -21785,46 +21820,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `StopOnNgLine` · L4476–4476
+### PropertyDeclaration `StopOnNgLine` · L4478–4478
 
-[Drilling.Common/Review/CReviewManager.cs:4476–4476](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4476-L4476)
+[Drilling.Common/Review/CReviewManager.cs:4478–4478](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4478-L4478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_StopOnNgLine` · L4476–4476
+### GetAccessorDeclaration `get_StopOnNgLine` · L4478–4478
 
-[Drilling.Common/Review/CReviewManager.cs:4476–4476](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4476-L4476)
+[Drilling.Common/Review/CReviewManager.cs:4478–4478](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4478-L4478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_StopOnNgLine` · L4476–4476
+### InitAccessorDeclaration `set_StopOnNgLine` · L4478–4478
 
-[Drilling.Common/Review/CReviewManager.cs:4476–4476](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4476-L4476)
+[Drilling.Common/Review/CReviewManager.cs:4478–4478](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4478-L4478)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.StopOnNgLine.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 입력 계약:
 
@@ -21836,46 +21871,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `PreparedMonitorRunId` · L4477–4477
+### PropertyDeclaration `PreparedMonitorRunId` · L4479–4479
 
-[Drilling.Common/Review/CReviewManager.cs:4477–4477](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4477-L4477)
+[Drilling.Common/Review/CReviewManager.cs:4479–4479](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4479-L4479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Guid |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_PreparedMonitorRunId` · L4477–4477
+### GetAccessorDeclaration `get_PreparedMonitorRunId` · L4479–4479
 
-[Drilling.Common/Review/CReviewManager.cs:4477–4477](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4477-L4477)
+[Drilling.Common/Review/CReviewManager.cs:4479–4479](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4479-L4479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Guid |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_PreparedMonitorRunId` · L4477–4477
+### InitAccessorDeclaration `set_PreparedMonitorRunId` · L4479–4479
 
-[Drilling.Common/Review/CReviewManager.cs:4477–4477](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4477-L4477)
+[Drilling.Common/Review/CReviewManager.cs:4479–4479](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4479-L4479)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.PreparedMonitorRunId.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 입력 계약:
 
@@ -21887,46 +21922,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CountMismatchRetries` · L4478–4478
+### PropertyDeclaration `CountMismatchRetries` · L4480–4480
 
-[Drilling.Common/Review/CReviewManager.cs:4478–4478](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4478-L4478)
+[Drilling.Common/Review/CReviewManager.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4480-L4480)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CountMismatchRetries` · L4478–4478
+### GetAccessorDeclaration `get_CountMismatchRetries` · L4480–4480
 
-[Drilling.Common/Review/CReviewManager.cs:4478–4478](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4478-L4478)
+[Drilling.Common/Review/CReviewManager.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4480-L4480)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_CountMismatchRetries` · L4478–4478
+### InitAccessorDeclaration `set_CountMismatchRetries` · L4480–4480
 
-[Drilling.Common/Review/CReviewManager.cs:4478–4478](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4478-L4478)
+[Drilling.Common/Review/CReviewManager.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4480-L4480)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.CountMismatchRetries.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 입력 계약:
 
@@ -21938,46 +21973,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ImmediateRetry` · L4480–4480
+### PropertyDeclaration `ImmediateRetry` · L4482–4482
 
-[Drilling.Common/Review/CReviewManager.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4480-L4480)
+[Drilling.Common/Review/CReviewManager.cs:4482–4482](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4482-L4482)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ImmediateRetry` · L4480–4480
+### GetAccessorDeclaration `get_ImmediateRetry` · L4482–4482
 
-[Drilling.Common/Review/CReviewManager.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4480-L4480)
+[Drilling.Common/Review/CReviewManager.cs:4482–4482](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4482-L4482)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ImmediateRetry` · L4480–4480
+### InitAccessorDeclaration `set_ImmediateRetry` · L4482–4482
 
-[Drilling.Common/Review/CReviewManager.cs:4480–4480](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4480-L4480)
+[Drilling.Common/Review/CReviewManager.cs:4482–4482](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4482-L4482)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_REQUEST.ImmediateRetry.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235677:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:235876:RecordDeclaration |
 
 입력 계약:
 
@@ -21989,46 +22024,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `RunId` · L4485–4485
+### PropertyDeclaration `RunId` · L4487–4487
 
-[Drilling.Common/Review/CReviewManager.cs:4485–4485](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4485-L4485)
+[Drilling.Common/Review/CReviewManager.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4487-L4487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Guid |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_RunId` · L4485–4485
+### GetAccessorDeclaration `get_RunId` · L4487–4487
 
-[Drilling.Common/Review/CReviewManager.cs:4485–4485](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4485-L4485)
+[Drilling.Common/Review/CReviewManager.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4487-L4487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Guid Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Guid |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_RunId` · L4485–4485
+### InitAccessorDeclaration `set_RunId` · L4487–4487
 
-[Drilling.Common/Review/CReviewManager.cs:4485–4485](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4485-L4485)
+[Drilling.Common/Review/CReviewManager.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4487-L4487)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.RunId.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 입력 계약:
 
@@ -22040,46 +22075,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultFilePath` · L4486–4486
+### PropertyDeclaration `ResultFilePath` · L4488–4488
 
-[Drilling.Common/Review/CReviewManager.cs:4486–4486](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4486-L4486)
+[Drilling.Common/Review/CReviewManager.cs:4488–4488](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4488-L4488)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultFilePath` · L4486–4486
+### GetAccessorDeclaration `get_ResultFilePath` · L4488–4488
 
-[Drilling.Common/Review/CReviewManager.cs:4486–4486](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4486-L4486)
+[Drilling.Common/Review/CReviewManager.cs:4488–4488](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4488-L4488)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ResultFilePath` · L4486–4486
+### InitAccessorDeclaration `set_ResultFilePath` · L4488–4488
 
-[Drilling.Common/Review/CReviewManager.cs:4486–4486](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4486-L4486)
+[Drilling.Common/Review/CReviewManager.cs:4488–4488](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4488-L4488)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultFilePath.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 입력 계약:
 
@@ -22091,46 +22126,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultSaveError` · L4487–4487
+### PropertyDeclaration `ResultSaveError` · L4489–4489
 
-[Drilling.Common/Review/CReviewManager.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4487-L4487)
+[Drilling.Common/Review/CReviewManager.cs:4489–4489](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4489-L4489)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultSaveError` · L4487–4487
+### GetAccessorDeclaration `get_ResultSaveError` · L4489–4489
 
-[Drilling.Common/Review/CReviewManager.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4487-L4487)
+[Drilling.Common/Review/CReviewManager.cs:4489–4489](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4489-L4489)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ResultSaveError` · L4487–4487
+### InitAccessorDeclaration `set_ResultSaveError` · L4489–4489
 
-[Drilling.Common/Review/CReviewManager.cs:4487–4487](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4487-L4487)
+[Drilling.Common/Review/CReviewManager.cs:4489–4489](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4489-L4489)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_SNAPSHOT.ResultSaveError.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236266:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236465:RecordDeclaration |
 
 입력 계약:
 
@@ -22142,46 +22177,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `IsStageSimulation` · L4492–4492
+### PropertyDeclaration `IsStageSimulation` · L4494–4494
 
-[Drilling.Common/Review/CReviewManager.cs:4492–4492](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4492-L4492)
+[Drilling.Common/Review/CReviewManager.cs:4494–4494](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4494-L4494)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_IsStageSimulation` · L4492–4492
+### GetAccessorDeclaration `get_IsStageSimulation` · L4494–4494
 
-[Drilling.Common/Review/CReviewManager.cs:4492–4492](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4492-L4492)
+[Drilling.Common/Review/CReviewManager.cs:4494–4494](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4494-L4494)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | bool Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | bool |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_IsStageSimulation` · L4492–4492
+### InitAccessorDeclaration `set_IsStageSimulation` · L4494–4494
 
-[Drilling.Common/Review/CReviewManager.cs:4492–4492](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4492-L4492)
+[Drilling.Common/Review/CReviewManager.cs:4494–4494](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4494-L4494)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.IsStageSimulation.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 입력 계약:
 
@@ -22193,46 +22228,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `GlassId` · L4493–4493
+### PropertyDeclaration `GlassId` · L4495–4495
 
-[Drilling.Common/Review/CReviewManager.cs:4493–4493](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4493-L4493)
+[Drilling.Common/Review/CReviewManager.cs:4495–4495](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4495-L4495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_GlassId` · L4493–4493
+### GetAccessorDeclaration `get_GlassId` · L4495–4495
 
-[Drilling.Common/Review/CReviewManager.cs:4493–4493](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4493-L4493)
+[Drilling.Common/Review/CReviewManager.cs:4495–4495](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4495-L4495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_GlassId` · L4493–4493
+### InitAccessorDeclaration `set_GlassId` · L4495–4495
 
-[Drilling.Common/Review/CReviewManager.cs:4493–4493](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4493-L4493)
+[Drilling.Common/Review/CReviewManager.cs:4495–4495](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4495-L4495)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.GlassId.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 입력 계약:
 
@@ -22244,16 +22279,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CaptureAttempts` · L4494–4494
+### PropertyDeclaration `CaptureAttempts` · L4496–4496
 
-[Drilling.Common/Review/CReviewManager.cs:4494–4494](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4494-L4494)
+[Drilling.Common/Review/CReviewManager.cs:4496–4496](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4496-L4496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, int> Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, int> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -22261,41 +22296,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4494 | new Dictionary<string, int> | resolved | System.Collections.Generic.Dictionary<string, int>.Dictionary() |
+| 4496 | new Dictionary<string, int> | resolved | System.Collections.Generic.Dictionary<string, int>.Dictionary() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4494 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, int>() |
+| 4496 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Dictionary<string, int>() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CaptureAttempts` · L4494–4494
+### GetAccessorDeclaration `get_CaptureAttempts` · L4496–4496
 
-[Drilling.Common/Review/CReviewManager.cs:4494–4494](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4494-L4494)
+[Drilling.Common/Review/CReviewManager.cs:4496–4496](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4496-L4496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyDictionary<string, int> Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyDictionary<string, int> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_CaptureAttempts` · L4494–4494
+### InitAccessorDeclaration `set_CaptureAttempts` · L4496–4496
 
-[Drilling.Common/Review/CReviewManager.cs:4494–4494](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4494-L4494)
+[Drilling.Common/Review/CReviewManager.cs:4496–4496](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4496-L4496)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_FINE_REVIEW_RESULT_DATA.CaptureAttempts.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236624:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:236823:RecordDeclaration |
 
 입력 계약:
 
@@ -22307,121 +22342,121 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Move` · L4499–4499
+### EnumMemberDeclaration `Move` · L4501–4501
 
-[Drilling.Common/Review/CReviewManager.cs:4499–4499](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4499-L4499)
+[Drilling.Common/Review/CReviewManager.cs:4501–4501](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4501-L4501)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.Move |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_ONE_SHOT_ACTION |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237075:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237274:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `Inspection` · L4500–4500
+### EnumMemberDeclaration `Inspection` · L4502–4502
 
-[Drilling.Common/Review/CReviewManager.cs:4500–4500](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4500-L4500)
+[Drilling.Common/Review/CReviewManager.cs:4502–4502](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4502-L4502)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.Inspection |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_ONE_SHOT_ACTION |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237075:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237274:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `MoveAndInspection` · L4501–4501
+### EnumMemberDeclaration `MoveAndInspection` · L4503–4503
 
-[Drilling.Common/Review/CReviewManager.cs:4501–4501](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4501-L4501)
+[Drilling.Common/Review/CReviewManager.cs:4503–4503](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4503-L4503)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_ONE_SHOT_ACTION.MoveAndInspection |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_ONE_SHOT_ACTION |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237075:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237274:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `MarkFindSingle` · L4506–4506
+### EnumMemberDeclaration `MarkFindSingle` · L4508–4508
 
-[Drilling.Common/Review/CReviewManager.cs:4506–4506](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4506-L4506)
+[Drilling.Common/Review/CReviewManager.cs:4508–4508](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4508-L4508)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_ONE_SHOT_METHOD.MarkFindSingle |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_ONE_SHOT_METHOD |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237190:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237389:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### EnumMemberDeclaration `MarkFindSettingSingle` · L4507–4507
+### EnumMemberDeclaration `MarkFindSettingSingle` · L4509–4509
 
-[Drilling.Common/Review/CReviewManager.cs:4507–4507](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4507-L4507)
+[Drilling.Common/Review/CReviewManager.cs:4509–4509](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4509-L4509)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.EN_ONE_SHOT_METHOD.MarkFindSettingSingle |
 | 접근/수식자 | Public /  |
 | 반환/값 타입 | Drilling.Common.Review.EN_ONE_SHOT_METHOD |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237190:EnumDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237389:EnumDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Resolution` · L4512–4512
+### PropertyDeclaration `Resolution` · L4514–4514
 
-[Drilling.Common/Review/CReviewManager.cs:4512–4512](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4512-L4512)
+[Drilling.Common/Review/CReviewManager.cs:4514–4514](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4514-L4514)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Resolution` · L4512–4512
+### GetAccessorDeclaration `get_Resolution` · L4514–4514
 
-[Drilling.Common/Review/CReviewManager.cs:4512–4512](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4512-L4512)
+[Drilling.Common/Review/CReviewManager.cs:4514–4514](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4514-L4514)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_Resolution` · L4512–4512
+### InitAccessorDeclaration `set_Resolution` · L4514–4514
 
-[Drilling.Common/Review/CReviewManager.cs:4512–4512](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4512-L4512)
+[Drilling.Common/Review/CReviewManager.cs:4514–4514](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4514-L4514)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.Resolution.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 입력 계약:
 
@@ -22433,46 +22468,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `CameraResolution` · L4513–4513
+### PropertyDeclaration `CameraResolution` · L4515–4515
 
-[Drilling.Common/Review/CReviewManager.cs:4513–4513](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4513-L4513)
+[Drilling.Common/Review/CReviewManager.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4515-L4515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_CameraResolution` · L4513–4513
+### GetAccessorDeclaration `get_CameraResolution` · L4515–4515
 
-[Drilling.Common/Review/CReviewManager.cs:4513–4513](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4513-L4513)
+[Drilling.Common/Review/CReviewManager.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4515-L4515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_CameraResolution` · L4513–4513
+### InitAccessorDeclaration `set_CameraResolution` · L4515–4515
 
-[Drilling.Common/Review/CReviewManager.cs:4513–4513](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4513-L4513)
+[Drilling.Common/Review/CReviewManager.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4515-L4515)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.CameraResolution.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 입력 계약:
 
@@ -22484,46 +22519,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultFilePath` · L4514–4514
+### PropertyDeclaration `ResultFilePath` · L4516–4516
 
-[Drilling.Common/Review/CReviewManager.cs:4514–4514](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4514-L4514)
+[Drilling.Common/Review/CReviewManager.cs:4516–4516](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4516-L4516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultFilePath` · L4514–4514
+### GetAccessorDeclaration `get_ResultFilePath` · L4516–4516
 
-[Drilling.Common/Review/CReviewManager.cs:4514–4514](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4514-L4514)
+[Drilling.Common/Review/CReviewManager.cs:4516–4516](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4516-L4516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ResultFilePath` · L4514–4514
+### InitAccessorDeclaration `set_ResultFilePath` · L4516–4516
 
-[Drilling.Common/Review/CReviewManager.cs:4514–4514](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4514-L4514)
+[Drilling.Common/Review/CReviewManager.cs:4516–4516](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4516-L4516)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultFilePath.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 입력 계약:
 
@@ -22535,46 +22570,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultSaveError` · L4515–4515
+### PropertyDeclaration `ResultSaveError` · L4517–4517
 
-[Drilling.Common/Review/CReviewManager.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4515-L4515)
+[Drilling.Common/Review/CReviewManager.cs:4517–4517](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4517-L4517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultSaveError` · L4515–4515
+### GetAccessorDeclaration `get_ResultSaveError` · L4517–4517
 
-[Drilling.Common/Review/CReviewManager.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4515-L4515)
+[Drilling.Common/Review/CReviewManager.cs:4517–4517](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4517-L4517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ResultSaveError` · L4515–4515
+### InitAccessorDeclaration `set_ResultSaveError` · L4517–4517
 
-[Drilling.Common/Review/CReviewManager.cs:4515–4515](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4515-L4515)
+[Drilling.Common/Review/CReviewManager.cs:4517–4517](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4517-L4517)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ONE_SHOT_RESULT.ResultSaveError.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237298:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237497:RecordDeclaration |
 
 입력 계약:
 
@@ -22586,46 +22621,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultFilePath` · L4520–4520
+### PropertyDeclaration `ResultFilePath` · L4522–4522
 
-[Drilling.Common/Review/CReviewManager.cs:4520–4520](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4520-L4520)
+[Drilling.Common/Review/CReviewManager.cs:4522–4522](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4522-L4522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237923:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238122:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultFilePath` · L4520–4520
+### GetAccessorDeclaration `get_ResultFilePath` · L4522–4522
 
-[Drilling.Common/Review/CReviewManager.cs:4520–4520](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4520-L4520)
+[Drilling.Common/Review/CReviewManager.cs:4522–4522](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4522-L4522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237923:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238122:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ResultFilePath` · L4520–4520
+### InitAccessorDeclaration `set_ResultFilePath` · L4522–4522
 
-[Drilling.Common/Review/CReviewManager.cs:4520–4520](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4520-L4520)
+[Drilling.Common/Review/CReviewManager.cs:4522–4522](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4522-L4522)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultFilePath.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237923:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238122:RecordDeclaration |
 
 입력 계약:
 
@@ -22637,46 +22672,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `ResultSaveError` · L4521–4521
+### PropertyDeclaration `ResultSaveError` · L4523–4523
 
-[Drilling.Common/Review/CReviewManager.cs:4521–4521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4521-L4521)
+[Drilling.Common/Review/CReviewManager.cs:4523–4523](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4523-L4523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237923:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238122:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_ResultSaveError` · L4521–4521
+### GetAccessorDeclaration `get_ResultSaveError` · L4523–4523
 
-[Drilling.Common/Review/CReviewManager.cs:4521–4521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4521-L4521)
+[Drilling.Common/Review/CReviewManager.cs:4523–4523](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4523-L4523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237923:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238122:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_ResultSaveError` · L4521–4521
+### InitAccessorDeclaration `set_ResultSaveError` · L4523–4523
 
-[Drilling.Common/Review/CReviewManager.cs:4521–4521](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4521-L4521)
+[Drilling.Common/Review/CReviewManager.cs:4523–4523](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4523-L4523)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ROUGH_REVIEW_SNAPSHOT.ResultSaveError.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:237923:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238122:RecordDeclaration |
 
 입력 계약:
 
@@ -22688,46 +22723,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `GlassId` · L4534–4534
+### PropertyDeclaration `GlassId` · L4536–4536
 
-[Drilling.Common/Review/CReviewManager.cs:4534–4534](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4534-L4534)
+[Drilling.Common/Review/CReviewManager.cs:4536–4536](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4536-L4536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238218:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238417:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_GlassId` · L4534–4534
+### GetAccessorDeclaration `get_GlassId` · L4536–4536
 
-[Drilling.Common/Review/CReviewManager.cs:4534–4534](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4534-L4534)
+[Drilling.Common/Review/CReviewManager.cs:4536–4536](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4536-L4536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | string Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | string |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238218:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238417:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_GlassId` · L4534–4534
+### InitAccessorDeclaration `set_GlassId` · L4536–4536
 
-[Drilling.Common/Review/CReviewManager.cs:4534–4534](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4534-L4534)
+[Drilling.Common/Review/CReviewManager.cs:4536–4536](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4536-L4536)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ROUGH_REVIEW_RESULT_DATA.GlassId.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238218:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238417:RecordDeclaration |
 
 입력 계약:
 
@@ -22739,46 +22774,46 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Resolution` · L4539–4539
+### PropertyDeclaration `Resolution` · L4541–4541
 
-[Drilling.Common/Review/CReviewManager.cs:4539–4539](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4539-L4539)
+[Drilling.Common/Review/CReviewManager.cs:4541–4541](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4541-L4541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238708:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238907:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_Resolution` · L4539–4539
+### GetAccessorDeclaration `get_Resolution` · L4541–4541
 
-[Drilling.Common/Review/CReviewManager.cs:4539–4539](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4539-L4539)
+[Drilling.Common/Review/CReviewManager.cs:4541–4541](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4541-L4541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238708:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238907:RecordDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### InitAccessorDeclaration `set_Resolution` · L4539–4539
+### InitAccessorDeclaration `set_Resolution` · L4541–4541
 
-[Drilling.Common/Review/CReviewManager.cs:4539–4539](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4539-L4539)
+[Drilling.Common/Review/CReviewManager.cs:4541–4541](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4541-L4541)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | void Drilling.Common.Review.ST_ROUGH_REVIEW_MEASUREMENT.Resolution.init |
 | 접근/수식자 | Public / init |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238708:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238907:RecordDeclaration |
 
 입력 계약:
 
@@ -22790,16 +22825,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Read` · L4543–4543
+### MethodDeclaration `Read` · L4545–4545
 
-[Drilling.Common/Review/CReviewManager.cs:4543–4543](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4543-L4543)
+[Drilling.Common/Review/CReviewManager.cs:4545–4545](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4545-L4545)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(Drilling.Common.Managers.CSettingManager) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238901:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:239100:RecordDeclaration |
 
 입력 계약:
 
@@ -22811,40 +22846,40 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:2583–2583](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2583-L2583) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.Common/Review/CReviewManager.cs:2694–2694](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2694-L2694) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.Common/Review/CReviewManager.cs:2741–2741](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2741-L2741) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.Common/Review/CReviewManager.cs:3261–3261](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3261-L3261) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.Common/Review/CReviewManager.cs:3374–3374](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L3374-L3374) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:854–854](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L854-L854) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L884-L884) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:2583–2583](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2583-L2583) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:2694–2694](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2694-L2694) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:2741–2741](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2741-L2741) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:3261–3261](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3261-L3261) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:3374–3374](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L3374-L3374) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:854–854](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L854-L854) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.UI/Menu/Menus/CManualInspectionBackend.cs:884–884](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CManualInspectionBackend.cs#L884-L884) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4543 | Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CReviewManager.cs:4544 |
-| 4543 | settings.LoadSection | candidate | OverloadResolutionFailure |
+| 4545 | Read | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) · Drilling.Common/Review/CReviewManager.cs:4546 |
+| 4545 | settings.LoadSection | candidate | OverloadResolutionFailure |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(settings.LoadSection(EN_SETTING_TAB.Motor)) |
-| 4543 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Motor) |
+| 4545 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Read(settings.LoadSection(EN_SETTING_TAB.Motor)) |
+| 4545 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.LoadSection(EN_SETTING_TAB.Motor) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Read` · L4544–4557
+### MethodDeclaration `Read` · L4546–4559
 
-[Drilling.Common/Review/CReviewManager.cs:4544–4557](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4544-L4557)
+[Drilling.Common/Review/CReviewManager.cs:4546–4559](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4546-L4559)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.Read(System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>) |
 | 접근/수식자 | Public / public, static |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238901:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:239100:RecordDeclaration |
 
 입력 계약:
 
@@ -22856,52 +22891,52 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4543–4543](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4543-L4543) | Read | False |
-| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L29-L29) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.Common/Station/CStationProcess.cs:6347–6347](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Station/CStationProcess.cs#L6347-L6347) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3864–3864](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3864-L3864) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Review/CReviewManager.cs:4545–4545](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4545-L4545) | Read | False |
+| [Drilling.Common/Review/CZeroDefenceRecipePlan.cs:29–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CZeroDefenceRecipePlan.cs#L29-L29) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.Common/Station/CStationProcess.cs:6347–6347](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Station/CStationProcess.cs#L6347-L6347) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.cs:3864–3864](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.cs#L3864-L3864) | ST_REVIEW_MOTION_PARAMETERS.Read | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4546 | settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>>.ToDictionary<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, string, string>(System.Func<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, string>, System.Func<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, string>, System.Collections.Generic.IEqualityComparer<string>?) |
-| 4546 | settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy | resolved | System.Collections.Generic.IEnumerable<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.GroupBy<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Collections.Generic.IEqualityComparer<string>?) |
-| 4546 | settings.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Where<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool>) |
-| 4546 | string.IsNullOrEmpty | resolved | bool string.IsNullOrEmpty(string?) |
-| 4546 | g.Last | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Last<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>() |
-| 4556 | new | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.ST_REVIEW_MOTION_PARAMETERS(double, double) · Drilling.Common/Review/CReviewManager.cs:4541 |
-| 4556 | Get | resolved | double Get(string, double) · Drilling.Common/Review/CReviewManager.cs:4547 |
-| 4556 | Get | resolved | double Get(string, double) · Drilling.Common/Review/CReviewManager.cs:4547 |
+| 4548 | settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary | resolved | System.Collections.Generic.Dictionary<string, string> System.Collections.Generic.IEnumerable<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>>.ToDictionary<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, string, string>(System.Func<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, string>, System.Func<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>, string>, System.Collections.Generic.IEqualityComparer<string>?) |
+| 4548 | settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy | resolved | System.Collections.Generic.IEnumerable<System.Linq.IGrouping<string, Drilling.Common.Managers.ST_SYSTEM_PARAMETER>> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.GroupBy<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, string>, System.Collections.Generic.IEqualityComparer<string>?) |
+| 4548 | settings.Where | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER> System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Where<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>(System.Func<Drilling.Common.Managers.ST_SYSTEM_PARAMETER, bool>) |
+| 4548 | string.IsNullOrEmpty | resolved | bool string.IsNullOrEmpty(string?) |
+| 4548 | g.Last | resolved | Drilling.Common.Managers.ST_SYSTEM_PARAMETER System.Collections.Generic.IEnumerable<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>.Last<Drilling.Common.Managers.ST_SYSTEM_PARAMETER>() |
+| 4558 | new | resolved | Drilling.Common.Review.ST_REVIEW_MOTION_PARAMETERS.ST_REVIEW_MOTION_PARAMETERS(double, double) · Drilling.Common/Review/CReviewManager.cs:4543 |
+| 4558 | Get | resolved | double Get(string, double) · Drilling.Common/Review/CReviewManager.cs:4549 |
+| 4558 | Get | resolved | double Get(string, double) · Drilling.Common/Review/CReviewManager.cs:4549 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4546 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.Last().Value, StringComparer.OrdinalIgnoreCase) |
-| 4546 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase) |
-| 4546 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.Where(p => !string.IsNullOrEmpty(p.Key)) |
-| 4546 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(p.Key) |
-| 4546 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: g.Last() |
-| 4546 | local-declaration | 지역 변수를 선언합니다: var values = settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.Last().Value, StringComparer.OrdinalIgnoreCase); |
-| 4546 | variable-initializer | 변수의 초기값을 지정합니다: values = settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.Last().Value, StringComparer.OrdinalIgnoreCase) |
-| 4556 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(Get("REVIEW_X_SPEED", 200), Get("REVIEW_X_ACC", 150)) |
-| 4556 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Get("REVIEW_X_SPEED", 200) |
-| 4556 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Get("REVIEW_X_ACC", 150) |
-| 4556 | return | 호출자에게 값 또는 제어를 반환합니다: return new(Get("REVIEW_X_SPEED", 200), Get("REVIEW_X_ACC", 150)); |
+| 4548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.Last().Value, StringComparer.OrdinalIgnoreCase) |
+| 4548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase) |
+| 4548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: settings.Where(p => !string.IsNullOrEmpty(p.Key)) |
+| 4548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: string.IsNullOrEmpty(p.Key) |
+| 4548 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: g.Last() |
+| 4548 | local-declaration | 지역 변수를 선언합니다: var values = settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.Last().Value, StringComparer.OrdinalIgnoreCase); |
+| 4548 | variable-initializer | 변수의 초기값을 지정합니다: values = settings.Where(p => !string.IsNullOrEmpty(p.Key)).GroupBy(p => p.Key, StringComparer.OrdinalIgnoreCase).ToDictionary(g => g.Key, g => g.Last().Value, StringComparer.OrdinalIgnoreCase) |
+| 4558 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(Get("REVIEW_X_SPEED", 200), Get("REVIEW_X_ACC", 150)) |
+| 4558 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Get("REVIEW_X_SPEED", 200) |
+| 4558 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Get("REVIEW_X_ACC", 150) |
+| 4558 | return | 호출자에게 값 또는 제어를 반환합니다: return new(Get("REVIEW_X_SPEED", 200), Get("REVIEW_X_ACC", 150)); |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### LocalFunctionStatement `Get` · L4547–4554
+### LocalFunctionStatement `Get` · L4549–4556
 
-[Drilling.Common/Review/CReviewManager.cs:4547–4554](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4547-L4554)
+[Drilling.Common/Review/CReviewManager.cs:4549–4556](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4549-L4556)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | double Get(string, double) |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | double |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:238901:RecordDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:239100:RecordDeclaration |
 
 입력 계약:
 
@@ -22914,55 +22949,55 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4556–4556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4556-L4556) | Get | False |
-| [Drilling.Common/Review/CReviewManager.cs:4556–4556](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4556-L4556) | Get | False |
+| [Drilling.Common/Review/CReviewManager.cs:4558–4558](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4558-L4558) | Get | False |
+| [Drilling.Common/Review/CReviewManager.cs:4558–4558](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4558-L4558) | Get | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4549 | values.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
-| 4551 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
-| 4551 | double.IsFinite | resolved | bool double.IsFinite(double) |
-| 4552 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 4551 | values.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, string>.TryGetValue(string, out string) |
+| 4553 | double.TryParse | resolved | bool double.TryParse(string?, System.Globalization.NumberStyles, System.IFormatProvider?, out double) |
+| 4553 | double.IsFinite | resolved | bool double.IsFinite(double) |
+| 4554 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4549 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) |
-| 4549 | if | 조건에 따라 분기합니다: if (!values.TryGetValue(key, out var text)) |
-| 4550 | return | 호출자에게 값 또는 제어를 반환합니다: return fallback; |
-| 4551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) |
-| 4551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
-| 4551 | if | 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) &#124;&#124; !double.IsFinite(value) &#124;&#124; value <= 0) |
-| 4552 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Setting Motor의 {key}는 0보다 큰 유한한 숫자여야 합니다.") |
-| 4552 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Setting Motor의 {key}는 0보다 큰 유한한 숫자여야 합니다."); |
-| 4553 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
+| 4551 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: values.TryGetValue(key, out var text) |
+| 4551 | if | 조건에 따라 분기합니다: if (!values.TryGetValue(key, out var text)) |
+| 4552 | return | 호출자에게 값 또는 제어를 반환합니다: return fallback; |
+| 4553 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) |
+| 4553 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: double.IsFinite(value) |
+| 4553 | if | 조건에 따라 분기합니다: if (!double.TryParse(text, NumberStyles.Float, CultureInfo.InvariantCulture, out var value) &#124;&#124; !double.IsFinite(value) &#124;&#124; value <= 0) |
+| 4554 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException($"Setting Motor의 {key}는 0보다 큰 유한한 숫자여야 합니다.") |
+| 4554 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException($"Setting Motor의 {key}는 0보다 큰 유한한 숫자여야 합니다."); |
+| 4555 | return | 호출자에게 값 또는 제어를 반환합니다: return value; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Get"]
- N0["L4549 if"]
+ N0["L4551 if"]
  M -->|포함| N0
- N1["L4551 if"]
+ N1["L4553 if"]
  M -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Shots` · L4566–4566
+### FieldDeclaration `Shots` · L4568–4568
 
-[Drilling.Common/Review/CReviewManager.cs:4566–4566](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4566-L4566)
+[Drilling.Common/Review/CReviewManager.cs:4568–4568](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4568-L4568)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<string, int> Drilling.Common.Review.CReviewRuntimePoints.Index.Shots |
 | 접근/수식자 | Public / public, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<string, int> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240297:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240496:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -22970,27 +23005,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4566 | new | resolved | System.Collections.Generic.Dictionary<string, int>.Dictionary(System.Collections.Generic.IEqualityComparer<string>?) |
+| 4568 | new | resolved | System.Collections.Generic.Dictionary<string, int>.Dictionary(System.Collections.Generic.IEqualityComparer<string>?) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4566 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.OrdinalIgnoreCase) |
-| 4566 | variable-initializer | 변수의 초기값을 지정합니다: Shots = new(StringComparer.OrdinalIgnoreCase) |
+| 4568 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new(StringComparer.OrdinalIgnoreCase) |
+| 4568 | variable-initializer | 변수의 초기값을 지정합니다: Shots = new(StringComparer.OrdinalIgnoreCase) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Positions` · L4567–4567
+### FieldDeclaration `Positions` · L4569–4569
 
-[Drilling.Common/Review/CReviewManager.cs:4567–4567](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4567-L4567)
+[Drilling.Common/Review/CReviewManager.cs:4569–4569](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4569-L4569)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<(int Cell, int Shot), int> Drilling.Common.Review.CReviewRuntimePoints.Index.Positions |
 | 접근/수식자 | Public / public, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<(int Cell, int Shot), int> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240297:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240496:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -22998,27 +23033,27 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4567 | new | resolved | System.Collections.Generic.Dictionary<(int Cell, int Shot), int>.Dictionary() |
+| 4569 | new | resolved | System.Collections.Generic.Dictionary<(int Cell, int Shot), int>.Dictionary() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4567 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
-| 4567 | variable-initializer | 변수의 초기값을 지정합니다: Positions = new() |
+| 4569 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
+| 4569 | variable-initializer | 변수의 초기값을 지정합니다: Positions = new() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Cells` · L4568–4568
+### FieldDeclaration `Cells` · L4570–4570
 
-[Drilling.Common/Review/CReviewManager.cs:4568–4568](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4568-L4568)
+[Drilling.Common/Review/CReviewManager.cs:4570–4570](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4570-L4570)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>> Drilling.Common.Review.CReviewRuntimePoints.Index.Cells |
 | 접근/수식자 | Public / public, readonly |
 | 반환/값 타입 | System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240297:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240496:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -23026,42 +23061,42 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4568 | new | resolved | System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.Dictionary() |
+| 4570 | new | resolved | System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.Dictionary() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4568 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
-| 4568 | variable-initializer | 변수의 초기값을 지정합니다: Cells = new() |
+| 4570 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new() |
+| 4570 | variable-initializer | 변수의 초기값을 지정합니다: Cells = new() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `Selected` · L4569–4569
+### FieldDeclaration `Selected` · L4571–4571
 
-[Drilling.Common/Review/CReviewManager.cs:4569–4569](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4569-L4569)
+[Drilling.Common/Review/CReviewManager.cs:4571–4571](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4571-L4571)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int[] Drilling.Common.Review.CReviewRuntimePoints.Index.Selected |
 | 접근/수식자 | Public / public, readonly |
 | 반환/값 타입 | int[] |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240297:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240496:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L4570–4586
+### ConstructorDeclaration `.ctor` · L4572–4588
 
-[Drilling.Common/Review/CReviewManager.cs:4570–4586](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4570-L4586)
+[Drilling.Common/Review/CReviewManager.cs:4572–4588](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4572-L4588)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.CReviewRuntimePoints.Index.Index(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240297:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240496:ClassDeclaration |
 
 입력 계약:
 
@@ -23073,144 +23108,144 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4595–4595](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4595-L4595) | new Index | False |
+| [Drilling.Common/Review/CReviewManager.cs:4597–4597](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4597-L4597) | new Index | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4572 | new List<int> | resolved | System.Collections.Generic.List<int>.List() |
-| 4576 | Shots.Add | resolved | void System.Collections.Generic.Dictionary<string, int>.Add(string, int) |
-| 4577 | Positions.Add | resolved | void System.Collections.Generic.Dictionary<(int Cell, int Shot), int>.Add((int Cell, int Shot), int) |
-| 4578 | Cells.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.TryGetValue(int, out System.Collections.Generic.List<int>) |
-| 4579 | Cells.Add | resolved | void System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.Add(int, System.Collections.Generic.List<int>) |
-| 4580 | cell.Add | resolved | void System.Collections.Generic.List<int>.Add(int) |
-| 4582 | selected.Add | resolved | void System.Collections.Generic.List<int>.Add(int) |
-| 4585 | selected.ToArray | resolved | int[] System.Collections.Generic.List<int>.ToArray() |
+| 4574 | new List<int> | resolved | System.Collections.Generic.List<int>.List() |
+| 4578 | Shots.Add | resolved | void System.Collections.Generic.Dictionary<string, int>.Add(string, int) |
+| 4579 | Positions.Add | resolved | void System.Collections.Generic.Dictionary<(int Cell, int Shot), int>.Add((int Cell, int Shot), int) |
+| 4580 | Cells.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.TryGetValue(int, out System.Collections.Generic.List<int>) |
+| 4581 | Cells.Add | resolved | void System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.Add(int, System.Collections.Generic.List<int>) |
+| 4582 | cell.Add | resolved | void System.Collections.Generic.List<int>.Add(int) |
+| 4584 | selected.Add | resolved | void System.Collections.Generic.List<int>.Add(int) |
+| 4587 | selected.ToArray | resolved | int[] System.Collections.Generic.List<int>.ToArray() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4572 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() |
-| 4572 | local-declaration | 지역 변수를 선언합니다: var selected = new List<int>(); |
-| 4572 | variable-initializer | 변수의 초기값을 지정합니다: selected = new List<int>() |
-| 4573 | variable-initializer | 변수의 초기값을 지정합니다: i = 0 |
-| 4573 | for | 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < points.Count; i++) |
-| 4575 | local-declaration | 지역 변수를 선언합니다: var point = points[i]; |
-| 4575 | variable-initializer | 변수의 초기값을 지정합니다: point = points[i] |
-| 4576 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Shots.Add(point.ShotKey, i) |
-| 4577 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Positions.Add((point.CellNo, point.ShotNo), i) |
-| 4578 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Cells.TryGetValue(point.CellNo, out var cell) |
-| 4578 | if | 조건에 따라 분기합니다: if (!Cells.TryGetValue(point.CellNo, out var cell)) |
-| 4579 | assignment | 값을 대상에 대입합니다: cell = [] |
-| 4579 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Cells.Add(point.CellNo, cell = []) |
-| 4580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cell.Add(i) |
-| 4581 | if | 조건에 따라 분기합니다: if (point.Use) |
-| 4582 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Add(i) |
-| 4585 | assignment | 값을 대상에 대입합니다: Selected = selected.ToArray() |
-| 4585 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.ToArray() |
+| 4574 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new List<int>() |
+| 4574 | local-declaration | 지역 변수를 선언합니다: var selected = new List<int>(); |
+| 4574 | variable-initializer | 변수의 초기값을 지정합니다: selected = new List<int>() |
+| 4575 | variable-initializer | 변수의 초기값을 지정합니다: i = 0 |
+| 4575 | for | 초기화·조건·증감이 있는 반복입니다: for (var i = 0; i < points.Count; i++) |
+| 4577 | local-declaration | 지역 변수를 선언합니다: var point = points[i]; |
+| 4577 | variable-initializer | 변수의 초기값을 지정합니다: point = points[i] |
+| 4578 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Shots.Add(point.ShotKey, i) |
+| 4579 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Positions.Add((point.CellNo, point.ShotNo), i) |
+| 4580 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Cells.TryGetValue(point.CellNo, out var cell) |
+| 4580 | if | 조건에 따라 분기합니다: if (!Cells.TryGetValue(point.CellNo, out var cell)) |
+| 4581 | assignment | 값을 대상에 대입합니다: cell = [] |
+| 4581 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: Cells.Add(point.CellNo, cell = []) |
+| 4582 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: cell.Add(i) |
+| 4583 | if | 조건에 따라 분기합니다: if (point.Use) |
+| 4584 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Add(i) |
+| 4587 | assignment | 값을 대상에 대입합니다: Selected = selected.ToArray() |
+| 4587 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.ToArray() |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M[".ctor"]
- N0["L4573 for"]
+ N0["L4575 for"]
  M -->|포함| N0
- N1["L4578 if"]
+ N1["L4580 if"]
  N0 -->|포함| N1
- N2["L4581 if"]
+ N2["L4583 if"]
  N0 -->|포함| N2
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_points` · L4589–4589
+### FieldDeclaration `_points` · L4591–4591
 
-[Drilling.Common/Review/CReviewManager.cs:4589–4589](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4589-L4589)
+[Drilling.Common/Review/CReviewManager.cs:4591–4591](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4591-L4591)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints._points |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### FieldDeclaration `_index` · L4590–4590
+### FieldDeclaration `_index` · L4592–4592
 
-[Drilling.Common/Review/CReviewManager.cs:4590–4590](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4590-L4590)
+[Drilling.Common/Review/CReviewManager.cs:4592–4592](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4592-L4592)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.CReviewRuntimePoints.Index Drilling.Common.Review.CReviewRuntimePoints._index |
 | 접근/수식자 | Private / private, readonly |
 | 반환/값 타입 | Drilling.Common.Review.CReviewRuntimePoints.Index |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `SelectedPoints` · L4591–4591
+### PropertyDeclaration `SelectedPoints` · L4593–4593
 
-[Drilling.Common/Review/CReviewManager.cs:4591–4591](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4591-L4591)
+[Drilling.Common/Review/CReviewManager.cs:4593–4593](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4593-L4593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.SelectedPoints |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### GetAccessorDeclaration `get_SelectedPoints` · L4591–4591
+### GetAccessorDeclaration `get_SelectedPoints` · L4593–4593
 
-[Drilling.Common/Review/CReviewManager.cs:4591–4591](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4591-L4591)
+[Drilling.Common/Review/CReviewManager.cs:4593–4593](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4593-L4593)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.SelectedPoints.get |
 | 접근/수식자 | Public / get |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Count` · L4592–4592
+### PropertyDeclaration `Count` · L4594–4594
 
-[Drilling.Common/Review/CReviewManager.cs:4592–4592](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4592-L4592)
+[Drilling.Common/Review/CReviewManager.cs:4594–4594](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4594-L4594)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.CReviewRuntimePoints.Count |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### IndexerDeclaration `this[]` · L4594–4594
+### IndexerDeclaration `this[]` · L4596–4596
 
-[Drilling.Common/Review/CReviewManager.cs:4594–4594](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4594-L4594)
+[Drilling.Common/Review/CReviewManager.cs:4596–4596](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4596-L4596)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT Drilling.Common.Review.CReviewRuntimePoints.this[int] |
 | 접근/수식자 | Public / public, this |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23222,16 +23257,16 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L4595–4597
+### ConstructorDeclaration `.ctor` · L4597–4599
 
-[Drilling.Common/Review/CReviewManager.cs:4595–4597](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4595-L4597)
+[Drilling.Common/Review/CReviewManager.cs:4597–4599](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4597-L4599)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23243,35 +23278,35 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1104–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1104-L1104) | new CReviewRuntimePoints | False |
-| [Drilling.Common/Review/CReviewManager.cs:1110–1110](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1110-L1110) | new CReviewRuntimePoints | False |
+| [Drilling.Common/Review/CReviewManager.cs:1104–1104](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1104-L1104) | new CReviewRuntimePoints | False |
+| [Drilling.Common/Review/CReviewManager.cs:1110–1110](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1110-L1110) | new CReviewRuntimePoints | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4595 | points.ToImmutableList | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
-| 4595 | new Index | resolved | Drilling.Common.Review.CReviewRuntimePoints.Index.Index(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4570 |
+| 4597 | points.ToImmutableList | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
+| 4597 | new Index | resolved | Drilling.Common.Review.CReviewRuntimePoints.Index.Index(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) · Drilling.Common/Review/CReviewManager.cs:4572 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToImmutableList() |
-| 4595 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Index(points) |
+| 4597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: points.ToImmutableList() |
+| 4597 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Index(points) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### ConstructorDeclaration `.ctor` · L4599–4604
+### ConstructorDeclaration `.ctor` · L4601–4606
 
-[Drilling.Common/Review/CReviewManager.cs:4599–4604](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4599-L4604)
+[Drilling.Common/Review/CReviewManager.cs:4601–4606](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4601-L4606)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.CReviewRuntimePoints.Index) |
 | 접근/수식자 | Private / private |
 | 반환/값 타입 | void |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23284,36 +23319,36 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4617–4617](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4617-L4617) | new CReviewRuntimePoints | False |
+| [Drilling.Common/Review/CReviewManager.cs:4619–4619](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4619-L4619) | new CReviewRuntimePoints | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4603 | new Selection | resolved | Drilling.Common.Review.CReviewRuntimePoints.Selection.Selection(Drilling.Common.Review.CReviewRuntimePoints) · Drilling.Common/Review/CReviewManager.cs:4625 |
+| 4605 | new Selection | resolved | Drilling.Common.Review.CReviewRuntimePoints.Selection.Selection(Drilling.Common.Review.CReviewRuntimePoints) · Drilling.Common/Review/CReviewManager.cs:4627 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4601 | assignment | 값을 대상에 대입합니다: _points = points |
-| 4602 | assignment | 값을 대상에 대입합니다: _index = index |
-| 4603 | assignment | 값을 대상에 대입합니다: SelectedPoints = index.Selected.Length == points.Count ? this : new Selection(this) |
-| 4603 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Selection(this) |
-| 4603 | conditional-expression | 조건에 따라 결과식을 선택합니다: index.Selected.Length == points.Count ? this : new Selection(this) |
+| 4603 | assignment | 값을 대상에 대입합니다: _points = points |
+| 4604 | assignment | 값을 대상에 대입합니다: _index = index |
+| 4605 | assignment | 값을 대상에 대입합니다: SelectedPoints = index.Selected.Length == points.Count ? this : new Selection(this) |
+| 4605 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new Selection(this) |
+| 4605 | conditional-expression | 조건에 따라 결과식을 선택합니다: index.Selected.Length == points.Count ? this : new Selection(this) |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Update` · L4606–4618
+### MethodDeclaration `Update` · L4608–4620
 
-[Drilling.Common/Review/CReviewManager.cs:4606–4618](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4606-L4618)
+[Drilling.Common/Review/CReviewManager.cs:4608–4620](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4608-L4620)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.CReviewRuntimePoints Drilling.Common.Review.CReviewRuntimePoints.Update(System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Review.CReviewRuntimePoints |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23325,58 +23360,58 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1113–1113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1113-L1113) | points.Update | False |
+| [Drilling.Common/Review/CReviewManager.cs:1113–1113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1113-L1113) | points.Update | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4608 | _points.ToBuilder | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Builder System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToBuilder() |
-| 4613 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
-| 4617 | new CReviewRuntimePoints | resolved | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.CReviewRuntimePoints.Index) · Drilling.Common/Review/CReviewManager.cs:4599 |
-| 4617 | builder.ToImmutable | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Builder.ToImmutable() |
+| 4610 | _points.ToBuilder | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Builder System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToBuilder() |
+| 4615 | new InvalidOperationException | resolved | System.InvalidOperationException.InvalidOperationException(string?) |
+| 4619 | new CReviewRuntimePoints | resolved | Drilling.Common.Review.CReviewRuntimePoints.CReviewRuntimePoints(System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>, Drilling.Common.Review.CReviewRuntimePoints.Index) · Drilling.Common/Review/CReviewManager.cs:4601 |
+| 4619 | builder.ToImmutable | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Builder.ToImmutable() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4608 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _points.ToBuilder() |
-| 4608 | local-declaration | 지역 변수를 선언합니다: var builder = _points.ToBuilder(); |
-| 4608 | variable-initializer | 변수의 초기값을 지정합니다: builder = _points.ToBuilder() |
-| 4609 | foreach | 컬렉션 요소를 순회합니다: foreach (var point in updates) |
-| 4611 | local-declaration | 지역 변수를 선언합니다: var index = _index.Shots[point.ShotKey]; |
-| 4611 | variable-initializer | 변수의 초기값을 지정합니다: index = _index.Shots[point.ShotKey] |
-| 4612 | if | 조건에 따라 분기합니다: if (point.Use != _points[index].Use) |
-| 4613 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("The inspection selection cannot change during a run.") |
-| 4613 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("The inspection selection cannot change during a run."); |
-| 4614 | assignment | 값을 대상에 대입합니다: builder[index] = point |
-| 4617 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewRuntimePoints(builder.ToImmutable(), _index) |
-| 4617 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: builder.ToImmutable() |
-| 4617 | return | 호출자에게 값 또는 제어를 반환합니다: return new CReviewRuntimePoints(builder.ToImmutable(), _index); |
+| 4610 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _points.ToBuilder() |
+| 4610 | local-declaration | 지역 변수를 선언합니다: var builder = _points.ToBuilder(); |
+| 4610 | variable-initializer | 변수의 초기값을 지정합니다: builder = _points.ToBuilder() |
+| 4611 | foreach | 컬렉션 요소를 순회합니다: foreach (var point in updates) |
+| 4613 | local-declaration | 지역 변수를 선언합니다: var index = _index.Shots[point.ShotKey]; |
+| 4613 | variable-initializer | 변수의 초기값을 지정합니다: index = _index.Shots[point.ShotKey] |
+| 4614 | if | 조건에 따라 분기합니다: if (point.Use != _points[index].Use) |
+| 4615 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new InvalidOperationException("The inspection selection cannot change during a run.") |
+| 4615 | throw | 예외를 발생/전달합니다: throw new InvalidOperationException("The inspection selection cannot change during a run."); |
+| 4616 | assignment | 값을 대상에 대입합니다: builder[index] = point |
+| 4619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: new CReviewRuntimePoints(builder.ToImmutable(), _index) |
+| 4619 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: builder.ToImmutable() |
+| 4619 | return | 호출자에게 값 또는 제어를 반환합니다: return new CReviewRuntimePoints(builder.ToImmutable(), _index); |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["Update"]
- N0["L4609 foreach"]
+ N0["L4611 foreach"]
  M -->|포함| N0
- N1["L4612 if"]
+ N1["L4614 if"]
  N0 -->|포함| N1
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Find` · L4620–4620
+### MethodDeclaration `Find` · L4622–4622
 
-[Drilling.Common/Review/CReviewManager.cs:4620–4620](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4620-L4620)
+[Drilling.Common/Review/CReviewManager.cs:4622–4622](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4622-L4622)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(string) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23388,33 +23423,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:2247–2247](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L2247-L2247) | runtime.Find | False |
+| [Drilling.Common/Review/CReviewManager.cs:2247–2247](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L2247-L2247) | runtime.Find | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4620 | _index.Shots.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, int>.TryGetValue(string, out int) |
+| 4622 | _index.Shots.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<string, int>.TryGetValue(string, out int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4620 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _index.Shots.TryGetValue(key, out var i) |
-| 4620 | conditional-expression | 조건에 따라 결과식을 선택합니다: _index.Shots.TryGetValue(key, out var i) ? _points[i] : null |
+| 4622 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _index.Shots.TryGetValue(key, out var i) |
+| 4622 | conditional-expression | 조건에 따라 결과식을 선택합니다: _index.Shots.TryGetValue(key, out var i) ? _points[i] : null |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Find` · L4621–4621
+### MethodDeclaration `Find` · L4623–4623
 
-[Drilling.Common/Review/CReviewManager.cs:4621–4621](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4621-L4621)
+[Drilling.Common/Review/CReviewManager.cs:4623–4623](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4623-L4623)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? Drilling.Common.Review.CReviewRuntimePoints.Find(int, int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT? |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23427,33 +23462,33 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4177–4177](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4177-L4177) | runtime.Find | False |
+| [Drilling.Common/Review/CReviewManager.cs:4177–4177](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4177-L4177) | runtime.Find | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4621 | _index.Positions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<(int Cell, int Shot), int>.TryGetValue((int Cell, int Shot), out int) |
+| 4623 | _index.Positions.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<(int Cell, int Shot), int>.TryGetValue((int Cell, int Shot), out int) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4621 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _index.Positions.TryGetValue((cell, shot), out var i) |
-| 4621 | conditional-expression | 조건에 따라 결과식을 선택합니다: _index.Positions.TryGetValue((cell, shot), out var i) ? _points[i] : null |
+| 4623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _index.Positions.TryGetValue((cell, shot), out var i) |
+| 4623 | conditional-expression | 조건에 따라 결과식을 선택합니다: _index.Positions.TryGetValue((cell, shot), out var i) ? _points[i] : null |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `Cell` · L4622–4622
+### MethodDeclaration `Cell` · L4624–4624
 
-[Drilling.Common/Review/CReviewManager.cs:4622–4622](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4622-L4622)
+[Drilling.Common/Review/CReviewManager.cs:4624–4624](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4624-L4624)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Cell(int) |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IReadOnlyList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 입력 계약:
 
@@ -23465,68 +23500,68 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4149–4149](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4149-L4149) | runtime.Cell | False |
+| [Drilling.Common/Review/CReviewManager.cs:4149–4149](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4149-L4149) | runtime.Cell | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4622 | _index.Cells.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.TryGetValue(int, out System.Collections.Generic.List<int>) |
-| 4622 | indices.Select(i => _points[i]).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
-| 4622 | indices.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<int, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
+| 4624 | _index.Cells.TryGetValue | resolved | bool System.Collections.Generic.Dictionary<int, System.Collections.Generic.List<int>>.TryGetValue(int, out System.Collections.Generic.List<int>) |
+| 4624 | indices.Select(i => _points[i]).ToArray | resolved | Drilling.Common.Review.ST_REVIEW_PLAN_POINT[] System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.ToArray<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>() |
+| 4624 | indices.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> System.Collections.Generic.IEnumerable<int>.Select<int, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>(System.Func<int, Drilling.Common.Review.ST_REVIEW_PLAN_POINT>) |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4622 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _index.Cells.TryGetValue(cell, out var indices) |
-| 4622 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: indices.Select(i => _points[i]).ToArray() |
-| 4622 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: indices.Select(i => _points[i]) |
-| 4622 | conditional-expression | 조건에 따라 결과식을 선택합니다: _index.Cells.TryGetValue(cell, out var indices) ? indices.Select(i => _points[i]).ToArray() : [] |
+| 4624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _index.Cells.TryGetValue(cell, out var indices) |
+| 4624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: indices.Select(i => _points[i]).ToArray() |
+| 4624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: indices.Select(i => _points[i]) |
+| 4624 | conditional-expression | 조건에 따라 결과식을 선택합니다: _index.Cells.TryGetValue(cell, out var indices) ? indices.Select(i => _points[i]).ToArray() : [] |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetEnumerator` · L4623–4623
+### MethodDeclaration `GetEnumerator` · L4625–4625
 
-[Drilling.Common/Review/CReviewManager.cs:4623–4623](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4623-L4623)
+[Drilling.Common/Review/CReviewManager.cs:4625–4625](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4625-L4625)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.GetEnumerator() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4624–4624](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4624-L4624) | GetEnumerator | False |
+| [Drilling.Common/Review/CReviewManager.cs:4626–4626](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4626-L4626) | GetEnumerator | False |
 
 호출하는 대상과 해석 범위:
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4623 | _points.GetEnumerator | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Enumerator System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.GetEnumerator() |
+| 4625 | _points.GetEnumerator | resolved | System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.Enumerator System.Collections.Immutable.ImmutableList<Drilling.Common.Review.ST_REVIEW_PLAN_POINT>.GetEnumerator() |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4623 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _points.GetEnumerator() |
+| 4625 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: _points.GetEnumerator() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L4624–4624
+### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L4626–4626
 
-[Drilling.Common/Review/CReviewManager.cs:4624–4624](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4624-L4624)
+[Drilling.Common/Review/CReviewManager.cs:4626–4626](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4626-L4626)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.IEnumerator Drilling.Common.Review.CReviewRuntimePoints.System.Collections.IEnumerable.GetEnumerator() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Collections.IEnumerator |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240200:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:240399:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -23534,41 +23569,41 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4624 | GetEnumerator | resolved | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.GetEnumerator() · Drilling.Common/Review/CReviewManager.cs:4623 |
+| 4626 | GetEnumerator | resolved | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.GetEnumerator() · Drilling.Common/Review/CReviewManager.cs:4625 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4624 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetEnumerator() |
+| 4626 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetEnumerator() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### PropertyDeclaration `Count` · L4627–4627
+### PropertyDeclaration `Count` · L4629–4629
 
-[Drilling.Common/Review/CReviewManager.cs:4627–4627](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4627-L4627)
+[Drilling.Common/Review/CReviewManager.cs:4629–4629](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4629-L4629)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | int Drilling.Common.Review.CReviewRuntimePoints.Selection.Count |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | int |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243273:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243472:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### IndexerDeclaration `this[]` · L4629–4629
+### IndexerDeclaration `this[]` · L4631–4631
 
-[Drilling.Common/Review/CReviewManager.cs:4629–4629](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4629-L4629)
+[Drilling.Common/Review/CReviewManager.cs:4631–4631](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4631-L4631)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT Drilling.Common.Review.CReviewRuntimePoints.Selection.this[int] |
 | 접근/수식자 | Public / public, this |
 | 반환/값 타입 | Drilling.Common.Review.ST_REVIEW_PLAN_POINT |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243273:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243472:ClassDeclaration |
 
 입력 계약:
 
@@ -23580,51 +23615,51 @@ flowchart TD
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `GetEnumerator` · L4630–4634
+### MethodDeclaration `GetEnumerator` · L4632–4636
 
-[Drilling.Common/Review/CReviewManager.cs:4630–4634](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4630-L4634)
+[Drilling.Common/Review/CReviewManager.cs:4632–4636](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4632-L4636)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Selection.GetEnumerator() |
 | 접근/수식자 | Public / public |
 | 반환/값 타입 | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243273:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243472:ClassDeclaration |
 
 정적 호출자로 확인된 위치:
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:4636–4636](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4636-L4636) | GetEnumerator | False |
+| [Drilling.Common/Review/CReviewManager.cs:4638–4638](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4638-L4638) | GetEnumerator | False |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4632 | foreach | 컬렉션 요소를 순회합니다: foreach (var index in owner._index.Selected) |
-| 4633 | yield | 열거값/종료를 전달합니다: yield return owner._points[index]; |
+| 4634 | foreach | 컬렉션 요소를 순회합니다: foreach (var index in owner._index.Selected) |
+| 4635 | yield | 열거값/종료를 전달합니다: yield return owner._points[index]; |
 
 제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):
 
 ```mermaid
 flowchart TD
  M["GetEnumerator"]
- N0["L4632 foreach"]
+ N0["L4634 foreach"]
  M -->|포함| N0
 ```
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 
-### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L4636–4636
+### MethodDeclaration `System.Collections.IEnumerable.GetEnumerator` · L4638–4638
 
-[Drilling.Common/Review/CReviewManager.cs:4636–4636](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L4636-L4636)
+[Drilling.Common/Review/CReviewManager.cs:4638–4638](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L4638-L4638)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
 | 서명 | System.Collections.IEnumerator Drilling.Common.Review.CReviewRuntimePoints.Selection.System.Collections.IEnumerable.GetEnumerator() |
 | 접근/수식자 | Private /  |
 | 반환/값 타입 | System.Collections.IEnumerator |
-| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243273:ClassDeclaration |
+| 소속 타입 | source:Drilling.Common/Review/CReviewManager.cs:243472:ClassDeclaration |
 
 현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.
 
@@ -23632,13 +23667,13 @@ flowchart TD
 
 | 원본 행 | 표현식 | 분석 상태 | 대상/소스 위치 |
 | --- | --- | --- | --- |
-| 4636 | GetEnumerator | resolved | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Selection.GetEnumerator() · Drilling.Common/Review/CReviewManager.cs:4630 |
+| 4638 | GetEnumerator | resolved | System.Collections.Generic.IEnumerator<Drilling.Common.Review.ST_REVIEW_PLAN_POINT> Drilling.Common.Review.CReviewRuntimePoints.Selection.GetEnumerator() · Drilling.Common/Review/CReviewManager.cs:4632 |
 
 본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):
 
 | 원본 행 | 종류 | 주석 해설 |
 | --- | --- | --- |
-| 4636 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetEnumerator() |
+| 4638 | call | 함수·델리게이트 또는 객체 생성자를 호출합니다: GetEnumerator() |
 
 변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.
 

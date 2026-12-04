@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | f05728e61dcb91efd2c4ac862a01dc99c2282449a0c003db478486af858e618e |
 | 파일 분류 | code |
 | 원본 크기/행 | 11,654 bytes / 122 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -34,7 +34,7 @@
 
 ### MethodDeclaration `RunLocateAndMultiCellChecks` · L8–113
 
-[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:8–113](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L8-L113)
+[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:8–113](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L8-L113)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -570,7 +570,7 @@ flowchart TD
 
 ### MethodDeclaration `MultiCellControllerFixture` · L114–121
 
-[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:114–121](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L114-L121)
+[tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs:114–121](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/LocateCellBulkControllerCases.cs#L114-L121)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

@@ -1,6 +1,6 @@
 {
   "schema": "a3-diagram-spec-v1",
-  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
   "evidenceScope": "static_source_only",
   "runtimeValidated": false,
   "diagrams": [
@@ -40,20 +40,20 @@
         },
         {
           "id": "n3",
-          "label": "SIMPLE0 / INSPECTION1 · RUN/RESULT·6개 검사 모드",
+          "label": "SIMPLE0 / INSPECTION1 · 현재 Sample 화면 재표시 갱신",
           "lines": [
             "SIMPLE0 / INSPECTION1",
-            "RUN/RESULT·6개 검사 모드"
+            "현재 Sample 화면 재표시 갱신"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "InspectionReviewData · 기존 ReviewData와 별도 상태",
+          "label": "Snapshot + Review provider · 표시 상태와 장비 명령 분리",
           "lines": [
-            "InspectionReviewData",
-            "기존 ReviewData와 별도 상태"
+            "Snapshot + Review provider",
+            "표시 상태와 장비 명령 분리"
           ],
           "x": 430,
           "y": 315
@@ -153,10 +153,10 @@
         },
         {
           "id": "n5",
-          "label": "Monitor·Recipe 미리보기 · 편집행을바꾸지않는사본",
+          "label": "Monitor·Recipe 표시 cache · 실제 적용의 원본 검증과 별도",
           "lines": [
-            "Monitor·Recipe 미리보기",
-            "편집행을바꾸지않는사본"
+            "Monitor·Recipe 표시 cache",
+            "실제 적용의 원본 검증과 별도"
           ],
           "x": 830,
           "y": 315
@@ -226,10 +226,10 @@
         },
         {
           "id": "n3",
-          "label": "Manual·Monitor·Recipe · 저장 F와측정 Δ를구분",
+          "label": "Monitor·Recipe 표시 cache · Monitor 선택 상세는 별도 갱신",
           "lines": [
-            "Manual·Monitor·Recipe",
-            "저장 F와측정 Δ를구분"
+            "Monitor·Recipe 표시 cache",
+            "Monitor 선택 상세는 별도 갱신"
           ],
           "x": 30,
           "y": 315
@@ -515,60 +515,60 @@
       "nodes": [
         {
           "id": "n0",
-          "label": "UI Dispatcher·명령 gate · 선택 세대·확인창 후재검사",
+          "label": "입력·Changed 알림 · UI 직접 또는 worker Dispatcher",
           "lines": [
-            "UI Dispatcher·명령 gate",
-            "선택 세대·확인창 후재검사"
+            "입력·Changed 알림",
+            "UI 직접 또는 worker Dispatcher"
           ],
           "x": 30,
           "y": 100
         },
         {
           "id": "n1",
-          "label": "Backend·장비 소유 lease · 모델·정지feedback·cleanup",
+          "label": "비가시 View 표시 지연 · 재표시 때 최신 상태 구성",
           "lines": [
-            "Backend·장비 소유 lease",
-            "모델·정지feedback·cleanup"
+            "비가시 View 표시 지연",
+            "재표시 때 최신 상태 구성"
           ],
           "x": 430,
           "y": 100
         },
         {
           "id": "n2",
-          "label": "응답 raw는모두기록 · 표시 Publish만80ms묶음",
+          "label": "현재 Map 또는 Scatter · Offset 접힘은 Configure 생략",
           "lines": [
-            "응답 raw는모두기록",
-            "표시 Publish만80ms묶음"
+            "현재 Map 또는 Scatter",
+            "Offset 접힘은 Configure 생략"
           ],
           "x": 830,
           "y": 100
         },
         {
           "id": "n3",
-          "label": "Watcher 기본650ms · callback은변경표식만",
+          "label": "타일 바탕과 Hit 인덱스 · 형상·scope·pan·zoom 갱신",
           "lines": [
-            "Watcher 기본650ms",
-            "callback은변경표식만"
+            "타일 바탕과 Hit 인덱스",
+            "형상·scope·pan·zoom 갱신"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "필요할때결과전체갱신 · 초안·미완료작업은보존",
+          "label": "선택·포인터 overlay · focus·hover·drag만 재그림",
           "lines": [
-            "필요할때결과전체갱신",
-            "초안·미완료작업은보존"
+            "선택·포인터 overlay",
+            "focus·hover·drag만 재그림"
           ],
           "x": 430,
           "y": 315
         },
         {
           "id": "n5",
-          "label": "CSV commit·최종readback · JSON보관·파일I/O는worker",
+          "label": "실제 측정·최종 CSV · 표시 생략과 별도 수명",
           "lines": [
-            "CSV commit·최종readback",
-            "JSON보관·파일I/O는worker"
+            "실제 측정·최종 CSV",
+            "표시 생략과 별도 수명"
           ],
           "x": 830,
           "y": 315
@@ -578,27 +578,27 @@
         {
           "source": "n0",
           "target": "n1",
-          "label": "동작"
+          "label": "알림 처리"
         },
         {
           "source": "n1",
           "target": "n2",
-          "label": "응답"
+          "label": "표시 선택"
         },
         {
           "source": "n3",
           "target": "n4",
-          "label": "재진입·새로고침"
+          "label": "Hit 키 재사용"
         },
         {
           "source": "n2",
           "target": "n5",
-          "label": "보정은별도"
+          "label": "별도 책임"
         },
         {
           "source": "n5",
           "target": "n4",
-          "label": "저장확인≠전체reload"
+          "label": "값과 테두리 구분"
         }
       ]
     },
@@ -608,10 +608,10 @@
       "nodes": [
         {
           "id": "n0",
-          "label": "0219666 → 20f78e6 · Manual UI와공유소비자",
+          "label": "20f78e6 → 1ae1e0e · 표시 캐시·선택·그리기 변경",
           "lines": [
-            "0219666 → 20f78e6",
-            "Manual UI와공유소비자"
+            "20f78e6 → 1ae1e0e",
+            "표시 캐시·선택·그리기 변경"
           ],
           "x": 30,
           "y": 100
@@ -638,20 +638,20 @@
         },
         {
           "id": "n3",
-          "label": "기존 Harness·검증보고서 · 과거실행과현재소스구분",
+          "label": "기존 회귀는 당시 범위 · 현재 코드 재시험과 구분",
           "lines": [
-            "기존 Harness·검증보고서",
-            "과거실행과현재소스구분"
+            "기존 회귀는 당시 범위",
+            "현재 코드 재시험과 구분"
           ],
           "x": 30,
           "y": 315
         },
         {
           "id": "n4",
-          "label": "이번 Core 회귀 300/300 · Controller stub빌드갭별도",
+          "label": "정적 문서·독립 교차검토 · 합성 회귀·실기 결과는 별도",
           "lines": [
-            "이번 Core 회귀 300/300",
-            "Controller stub빌드갭별도"
+            "정적 문서·독립 교차검토",
+            "합성 회귀·실기 결과는 별도"
           ],
           "x": 430,
           "y": 315
@@ -1085,30 +1085,30 @@
         },
         {
           "id": "n1",
-          "label": "현행 SampleView · CMenuReview provider로요청",
+          "label": "SampleView 가시성 확인 · 현재 Matrix 또는 Scatter 구성",
           "lines": [
-            "현행 SampleView",
-            "CMenuReview provider로요청"
+            "SampleView 가시성 확인",
+            "현재 Matrix 또는 Scatter 구성"
           ],
           "x": 430,
           "y": 100
         },
         {
           "id": "n2",
-          "label": "검사·결과파일 편집 · Direct/Rough/Fine으로 Δ계산",
+          "label": "검사·결과 편집은 유지 · 실측 Δ와 출처 수명 보존",
           "lines": [
-            "검사·결과파일 편집",
-            "Direct/Rough/Fine으로 Δ계산"
+            "검사·결과 편집은 유지",
+            "실측 Δ와 출처 수명 보존"
           ],
           "x": 830,
           "y": 100
         },
         {
           "id": "n3",
-          "label": "Monitor·Recipe·DoReady · 최신 F 조회·새 Script 준비",
+          "label": "Monitor·Recipe 표시 cache · 적용·DoReady는 원본 검증",
           "lines": [
-            "Monitor·Recipe·DoReady",
-            "최신 F 조회·새 Script 준비"
+            "Monitor·Recipe 표시 cache",
+            "적용·DoReady는 원본 검증"
           ],
           "x": 30,
           "y": 315
@@ -1162,5 +1162,6 @@
         }
       ]
     }
-  ]
+  ],
+  "documentVersion": "12.04.0"
 }

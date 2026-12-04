@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 0edbbed3dbd505982f4bdd8f43cd0b7d54a2c3cc460815268f40a7047b007007 |
 | 파일 분류 | code |
 | 원본 크기/행 | 5,231 bytes / 72 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -39,7 +39,7 @@
 
 ### FieldDeclaration `PresentationObservations` · L8–8
 
-[tests/ManualInspection/ControllerHarness/PresentationCases.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L8-L8)
+[tests/ManualInspection/ControllerHarness/PresentationCases.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L8-L8)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -60,7 +60,7 @@
 
 ### FieldDeclaration `Ticks` · L11–11
 
-[tests/ManualInspection/ControllerHarness/PresentationCases.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L11-L11)
+[tests/ManualInspection/ControllerHarness/PresentationCases.cs:11–11](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L11-L11)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -75,7 +75,7 @@
 
 ### PropertyDeclaration `TimestampFrequency` · L12–12
 
-[tests/ManualInspection/ControllerHarness/PresentationCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L12-L12)
+[tests/ManualInspection/ControllerHarness/PresentationCases.cs:12–12](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L12-L12)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -90,7 +90,7 @@
 
 ### MethodDeclaration `GetTimestamp` · L13–13
 
-[tests/ManualInspection/ControllerHarness/PresentationCases.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L13-L13)
+[tests/ManualInspection/ControllerHarness/PresentationCases.cs:13–13](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L13-L13)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -105,7 +105,7 @@
 
 ### MethodDeclaration `PresentationFixture` · L15–24
 
-[tests/ManualInspection/ControllerHarness/PresentationCases.cs:15–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L15-L24)
+[tests/ManualInspection/ControllerHarness/PresentationCases.cs:15–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L15-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -175,7 +175,7 @@
 
 ### MethodDeclaration `RunPresentationChecks` · L25–71
 
-[tests/ManualInspection/ControllerHarness/PresentationCases.cs:25–71](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L25-L71)
+[tests/ManualInspection/ControllerHarness/PresentationCases.cs:25–71](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/PresentationCases.cs#L25-L71)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

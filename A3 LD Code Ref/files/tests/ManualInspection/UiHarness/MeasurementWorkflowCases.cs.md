@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | fc8fdb96013ccad6eb09d458b3c25590d66c206fe1f9a2ec8185de9934e5f7bd |
 | 파일 분류 | code |
 | 원본 크기/행 | 13,166 bytes / 101 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -37,7 +37,7 @@
 
 ### MethodDeclaration `MeasurementWorkflow` · L11–100
 
-[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:11–100](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L11-L100)
+[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:11–100](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L11-L100)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -80,9 +80,9 @@
 | 34 | Color | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 35 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 35 | Color | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 35 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 35 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 36 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 36 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 36 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 38 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 38 | Find<DataGrid> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 39 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -604,7 +604,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Find` · L18–18
 
-[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L18-L18)
+[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:18–18](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L18-L18)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -637,7 +637,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Click` · L19–19
 
-[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L19-L19)
+[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:19–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L19-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -676,7 +676,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Under` · L20–21
 
-[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:20–21](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L20-L21)
+[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:20–21](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L20-L21)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -731,7 +731,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Color` · L24–24
 
-[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L24-L24)
+[tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs:24–24](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MeasurementWorkflowCases.cs#L24-L24)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

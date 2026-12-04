@@ -1,6 +1,6 @@
 {
   "schemaVersion": "a3-independent-browser-qa/1",
-  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
   "outputPath": "<private-run>\\staging\\A3Ref",
   "offline": true,
   "passed": true,
@@ -44,8 +44,8 @@
     {
       "name": "korean_keyword_search",
       "passed": true,
-      "actualCount": 375,
-      "expectedCount": 375
+      "actualCount": 376,
+      "expectedCount": 376
     },
     {
       "name": "python_source_search",
@@ -61,20 +61,20 @@
     {
       "name": "multiple_word_search",
       "passed": true,
-      "actualCount": 715,
-      "expectedCount": 715
+      "actualCount": 932,
+      "expectedCount": 932
     },
     {
       "name": "case_lowercase_search",
       "passed": true,
-      "actualCount": 746,
-      "expectedCount": 746
+      "actualCount": 963,
+      "expectedCount": 963
     },
     {
       "name": "case_uppercase_search",
       "passed": true,
-      "actualCount": 746,
-      "expectedCount": 746
+      "actualCount": 963,
+      "expectedCount": 963
     },
     {
       "name": "case_insensitive_identical_rows",
@@ -95,8 +95,8 @@
     {
       "name": "kind_filter_data_schema",
       "passed": true,
-      "actualCount": 1627,
-      "expectedCount": 1627
+      "actualCount": 1852,
+      "expectedCount": 1852
     },
     {
       "name": "kind_filter_binary_reference",
@@ -119,8 +119,8 @@
     {
       "name": "reset_restores_all_rows",
       "passed": true,
-      "actualCount": 3638,
-      "expectedCount": 3638
+      "actualCount": 3863,
+      "expectedCount": 3863
     },
     {
       "name": "all_file_navigation_targets",
@@ -270,7 +270,7 @@
     {
       "name": "all_svg_files_render_offline",
       "passed": true,
-      "svgFiles": 3677,
+      "svgFiles": 3904,
       "brokenSvg": 0
     },
     {
@@ -284,8 +284,8 @@
     {
       "name": "mobile_320_search",
       "passed": true,
-      "actualCount": 721,
-      "expectedCount": 721
+      "actualCount": 938,
+      "expectedCount": 938
     },
     {
       "name": "mobile_768_homepage_no_horizontal_overflow",
@@ -298,8 +298,8 @@
     {
       "name": "mobile_768_search",
       "passed": true,
-      "actualCount": 721,
-      "expectedCount": 721
+      "actualCount": 938,
+      "expectedCount": 938
     },
     {
       "name": "no_browser_javascript_errors",
@@ -319,5 +319,13 @@
     "tool-audit.mobile320.png",
     "tool-audit.mobile768.png"
   ],
-  "scope": "Static generated documentation in headless Chromium; no equipment source or device script execution."
+  "scope": "Static generated documentation in headless Chromium; no equipment source or device script execution.",
+  "visualReview": {
+    "performed": true,
+    "reviewer": "root",
+    "screenshotsReviewed": 3,
+    "desktopAndMobileTextLegible": true,
+    "observedHorizontalOverflow": false,
+    "scope": "Viewport captures of actual offline documentation at desktop/320/768 widths; focused search position preserved"
+  }
 }

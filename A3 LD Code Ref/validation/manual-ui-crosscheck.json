@@ -1,2950 +1,539 @@
 {
-  "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
-  "phase": "complete_static_review_active_ui_reconciled",
-  "sourceLinksRemapped": [
+  "sourceCommit": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+  "baselineCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+  "documentVersion": "12.04.0",
+  "sourceProgramVersion": "2026.12.3.0",
+  "status": "frozen_after_mutual_source_crosscheck",
+  "resolvedAmbiguousSourceLinks": [
     {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        26,
-        30
+      "manual": "architecture/01-startup-and-composition.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        200,
+        225
       ],
-      "new": [
-        26,
-        30
+      "newRange": [
+        201,
+        236
       ],
-      "unchangedLines": 5,
-      "oldSpan": 5
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L200-L225",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L201-L236",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "c038466f94a8677a4db6667d60681ed89842b020dae2f84d39da76023aba9b52"
     },
     {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        848,
-        887
-      ],
-      "new": [
-        848,
-        887
-      ],
-      "unchangedLines": 40,
-      "oldSpan": 40
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        890,
-        924
-      ],
-      "new": [
-        890,
-        924
-      ],
-      "unchangedLines": 35,
-      "oldSpan": 35
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        328,
-        385
-      ],
-      "new": [
-        328,
-        385
-      ],
-      "unchangedLines": 58,
-      "oldSpan": 58
-    },
-    {
-      "file": "Drilling.File/Product/CProductFile.cs",
-      "old": [
-        8,
-        11
-      ],
-      "new": [
-        8,
-        11
-      ],
-      "unchangedLines": 4,
-      "oldSpan": 4
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        357,
-        407
-      ],
-      "new": [
-        357,
-        407
-      ],
-      "unchangedLines": 51,
-      "oldSpan": 51
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        349,
-        355
-      ],
-      "new": [
-        349,
-        355
-      ],
-      "unchangedLines": 7,
-      "oldSpan": 7
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        254,
-        286
-      ],
-      "new": [
-        254,
-        286
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        73,
-        93
-      ],
-      "new": [
-        73,
-        93
-      ],
-      "unchangedLines": 21,
-      "oldSpan": 21
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        148,
-        170
-      ],
-      "new": [
-        148,
-        170
-      ],
-      "unchangedLines": 23,
-      "oldSpan": 23
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        120,
-        165
-      ],
-      "new": [
-        120,
-        165
-      ],
-      "unchangedLines": 46,
-      "oldSpan": 46
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        166,
-        242
-      ],
-      "new": [
-        166,
-        242
-      ],
-      "unchangedLines": 77,
-      "oldSpan": 77
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        188,
-        206
-      ],
-      "new": [
-        188,
-        206
-      ],
-      "unchangedLines": 19,
-      "oldSpan": 19
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        74,
-        93
-      ],
-      "new": [
-        74,
-        93
-      ],
-      "unchangedLines": 20,
-      "oldSpan": 20
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        74,
-        110
-      ],
-      "new": [
-        74,
-        110
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        26,
-        71
-      ],
-      "new": [
-        26,
-        71
-      ],
-      "unchangedLines": 46,
-      "oldSpan": 46
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        73,
-        103
-      ],
-      "new": [
-        73,
-        103
-      ],
-      "unchangedLines": 31,
-      "oldSpan": 31
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        105,
-        156
-      ],
-      "new": [
-        105,
-        156
-      ],
-      "unchangedLines": 52,
-      "oldSpan": 52
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        53,
-        123
-      ],
-      "new": [
-        53,
-        123
-      ],
-      "unchangedLines": 71,
-      "oldSpan": 71
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        367,
-        406
-      ],
-      "new": [
-        367,
-        406
-      ],
-      "unchangedLines": 40,
-      "oldSpan": 40
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        16,
+      "manual": "architecture/02-recipe-settings-and-csv.md",
+      "source": "Drilling.UI/Drilling.UI.csproj",
+      "oldRange": [
+        17,
         22
       ],
-      "new": [
-        16,
+      "newRange": [
+        17,
         22
       ],
-      "unchangedLines": 7,
-      "oldSpan": 7
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        105,
-        156
-      ],
-      "new": [
-        105,
-        156
-      ],
-      "unchangedLines": 52,
-      "oldSpan": 52
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        1528,
-        1563
-      ],
-      "new": [
-        1528,
-        1563
-      ],
-      "unchangedLines": 36,
-      "oldSpan": 36
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        3280,
-        3293
-      ],
-      "new": [
-        3336,
-        3349
-      ],
-      "unchangedLines": 14,
-      "oldSpan": 14
-    },
-    {
-      "file": "Drilling.Common/Product/CProductManager.cs",
-      "old": [
-        823,
-        847
-      ],
-      "new": [
-        823,
-        847
-      ],
-      "unchangedLines": 25,
-      "oldSpan": 25
-    },
-    {
-      "file": "Drilling.File/Parser/CCsvParser.cs",
-      "old": [
-        8,
-        10
-      ],
-      "new": [
-        8,
-        10
-      ],
-      "unchangedLines": 3,
-      "oldSpan": 3
-    },
-    {
-      "file": "Drilling.File/Parser/CCsvParser.cs",
-      "old": [
-        58,
-        93
-      ],
-      "new": [
-        58,
-        93
-      ],
-      "unchangedLines": 36,
-      "oldSpan": 36
-    },
-    {
-      "file": "Drilling.File/Parser/CCsvParser.cs",
-      "old": [
-        432,
-        475
-      ],
-      "new": [
-        432,
-        475
-      ],
-      "unchangedLines": 44,
-      "oldSpan": 44
-    },
-    {
-      "file": "Config/JHMI_RCP.csv",
-      "old": [
-        175,
-        177
-      ],
-      "new": [
-        175,
-        177
-      ],
-      "unchangedLines": 3,
-      "oldSpan": 3
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        427,
-        451
-      ],
-      "new": [
-        427,
-        451
-      ],
-      "unchangedLines": 25,
-      "oldSpan": 25
-    },
-    {
-      "file": "Drilling.File/Correction/CAlignOffsetLogFile.cs",
-      "old": [
-        14,
-        35
-      ],
-      "new": [
-        14,
-        35
-      ],
-      "unchangedLines": 22,
-      "oldSpan": 22
-    },
-    {
-      "file": "Drilling.Common/Review/CReviewResultLevelSettings.cs",
-      "old": [
-        23,
-        55
-      ],
-      "new": [
-        23,
-        55
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Review/CReviewResultLevelSettings.cs",
-      "old": [
-        59,
-        174
-      ],
-      "new": [
-        59,
-        174
-      ],
-      "unchangedLines": 116,
-      "oldSpan": 116
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        29,
-        62
-      ],
-      "new": [
-        29,
-        62
-      ],
-      "unchangedLines": 34,
-      "oldSpan": 34
-    },
-    {
-      "file": "Drilling.File/Correction/CAlignOffsetLogFile.cs",
-      "old": [
-        14,
-        35
-      ],
-      "new": [
-        14,
-        35
-      ],
-      "unchangedLines": 22,
-      "oldSpan": 22
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        196,
-        220
-      ],
-      "new": [
-        196,
-        220
-      ],
-      "unchangedLines": 25,
-      "oldSpan": 25
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        290,
-        326
-      ],
-      "new": [
-        290,
-        326
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
-      "old": [
-        4572,
-        4590
-      ],
-      "new": [
-        4698,
-        4716
-      ],
-      "unchangedLines": 19,
-      "oldSpan": 19
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        133,
-        150
-      ],
-      "new": [
-        133,
-        150
-      ],
-      "unchangedLines": 18,
-      "oldSpan": 18
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        408,
-        451
-      ],
-      "new": [
-        408,
-        451
-      ],
-      "unchangedLines": 44,
-      "oldSpan": 44
-    },
-    {
-      "file": "Config/JHMI_RCP.csv",
-      "old": [
-        26,
-        36
-      ],
-      "new": [
-        26,
-        36
-      ],
-      "unchangedLines": 11,
-      "oldSpan": 11
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        272,
-        287
-      ],
-      "new": [
-        272,
-        287
-      ],
-      "unchangedLines": 16,
-      "oldSpan": 16
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
-      "old": [
-        331,
-        335
-      ],
-      "new": [
-        340,
-        344
-      ],
-      "unchangedLines": 5,
-      "oldSpan": 5
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
-      "old": [
-        567,
-        575
-      ],
-      "new": [
-        576,
-        595
-      ],
-      "unchangedLines": 9,
-      "oldSpan": 9
-    },
-    {
-      "file": "Drilling.UI/Views/CRecipeView.xaml",
-      "old": [
-        763,
-        790
-      ],
-      "new": [
-        753,
-        780
-      ],
-      "unchangedLines": 28,
-      "oldSpan": 28
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        20,
-        50
-      ],
-      "new": [
-        20,
-        50
-      ],
-      "unchangedLines": 31,
-      "oldSpan": 31
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        196,
-        219
-      ],
-      "new": [
-        196,
-        219
-      ],
-      "unchangedLines": 24,
-      "oldSpan": 24
-    },
-    {
-      "file": "Drilling.Common/Managers/CAlignKeyMarginSettings.cs",
-      "old": [
-        6,
-        51
-      ],
-      "new": [
-        6,
-        51
-      ],
-      "unchangedLines": 46,
-      "oldSpan": 46
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        116,
-        155
-      ],
-      "new": [
-        116,
-        155
-      ],
-      "unchangedLines": 40,
-      "oldSpan": 40
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        469,
-        486
-      ],
-      "new": [
-        469,
-        486
-      ],
-      "unchangedLines": 18,
-      "oldSpan": 18
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        481,
-        529
-      ],
-      "new": [
-        481,
-        529
-      ],
-      "unchangedLines": 49,
-      "oldSpan": 49
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        148,
-        206
-      ],
-      "new": [
-        148,
-        206
-      ],
-      "unchangedLines": 59,
-      "oldSpan": 59
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        1528,
-        1563
-      ],
-      "new": [
-        1528,
-        1563
-      ],
-      "unchangedLines": 36,
-      "oldSpan": 36
-    },
-    {
-      "file": "Drilling.Common/Correction/CAlignInterpolation.cs",
-      "old": [
-        276,
-        308
-      ],
-      "new": [
-        276,
-        308
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        94,
-        109
-      ],
-      "new": [
-        94,
-        109
-      ],
-      "unchangedLines": 16,
-      "oldSpan": 16
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        716,
-        728
-      ],
-      "new": [
-        716,
-        728
-      ],
-      "unchangedLines": 13,
-      "oldSpan": 13
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        26,
-        30
-      ],
-      "new": [
-        26,
-        30
-      ],
-      "unchangedLines": 5,
-      "oldSpan": 5
-    },
-    {
-      "file": "Drilling.File/JHMI/CJhmiRecipeFile.cs",
-      "old": [
-        850,
-        872
-      ],
-      "new": [
-        850,
-        872
-      ],
-      "unchangedLines": 23,
-      "oldSpan": 23
-    },
-    {
-      "file": "Drilling.File/JHMI/CSettingFile.cs",
-      "old": [
-        14,
-        19
-      ],
-      "new": [
-        14,
-        19
-      ],
-      "unchangedLines": 6,
-      "oldSpan": 6
-    },
-    {
-      "file": "Config/JHMI_RCP.csv",
-      "old": [
-        32,
-        36
-      ],
-      "new": [
-        32,
-        36
-      ],
-      "unchangedLines": 5,
-      "oldSpan": 5
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
-      "old": [
-        1976,
-        1984
-      ],
-      "new": [
-        2067,
-        2075
-      ],
-      "unchangedLines": 9,
-      "oldSpan": 9
-    },
-    {
-      "file": "Drilling.Common/Correction/CAlignInterpolation.cs",
-      "old": [
-        181,
-        214
-      ],
-      "new": [
-        181,
-        214
-      ],
-      "unchangedLines": 34,
-      "oldSpan": 34
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        4454,
-        4488
-      ],
-      "new": [
-        4585,
-        4619
-      ],
-      "unchangedLines": 35,
-      "oldSpan": 35
-    },
-    {
-      "file": "Drilling.Common/Product/CProductManager.cs",
-      "old": [
-        129,
-        194
-      ],
-      "new": [
-        129,
-        194
-      ],
-      "unchangedLines": 66,
-      "oldSpan": 66
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        11,
-        36
-      ],
-      "new": [
-        11,
-        36
-      ],
-      "unchangedLines": 26,
-      "oldSpan": 26
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        204,
-        210
-      ],
-      "new": [
-        204,
-        210
-      ],
-      "unchangedLines": 7,
-      "oldSpan": 7
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        4039,
-        4051
-      ],
-      "new": [
-        4039,
-        4051
-      ],
-      "unchangedLines": 13,
-      "oldSpan": 13
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        1992,
-        2018
-      ],
-      "new": [
-        2028,
-        2054
-      ],
-      "unchangedLines": 27,
-      "oldSpan": 27
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        23,
-        57
-      ],
-      "new": [
-        23,
-        57
-      ],
-      "unchangedLines": 35,
-      "oldSpan": 35
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        213,
-        215
-      ],
-      "new": [
-        213,
-        215
-      ],
-      "unchangedLines": 3,
-      "oldSpan": 3
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        1608,
-        1644
-      ],
-      "new": [
-        1608,
-        1644
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        52,
-        89
-      ],
-      "new": [
-        52,
-        89
-      ],
-      "unchangedLines": 38,
-      "oldSpan": 38
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        92,
-        140
-      ],
-      "new": [
-        92,
-        140
-      ],
-      "unchangedLines": 49,
-      "oldSpan": 49
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        141,
-        157
-      ],
-      "new": [
-        141,
-        157
-      ],
-      "unchangedLines": 17,
-      "oldSpan": 17
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        158,
-        201
-      ],
-      "new": [
-        158,
-        201
-      ],
-      "unchangedLines": 44,
-      "oldSpan": 44
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        1608,
-        1678
-      ],
-      "new": [
-        1608,
-        1678
-      ],
-      "unchangedLines": 71,
-      "oldSpan": 71
-    },
-    {
-      "file": "Drilling.Common/Station/CStationManager.cs",
-      "old": [
-        301,
-        339
-      ],
-      "new": [
-        301,
-        339
-      ],
-      "unchangedLines": 39,
-      "oldSpan": 39
-    },
-    {
-      "file": "Drilling.File/Script/CAutomation1ScriptFile.cs",
-      "old": [
-        9,
-        19
-      ],
-      "new": [
-        9,
-        19
-      ],
-      "unchangedLines": 11,
-      "oldSpan": 11
-    },
-    {
-      "file": "Drilling.File/Script/CAutomation1ScriptFile.cs",
-      "old": [
-        51,
-        108
-      ],
-      "new": [
-        51,
-        108
-      ],
-      "unchangedLines": 58,
-      "oldSpan": 58
-    },
-    {
-      "file": "Drilling.File/Script/CAutomation1ScriptFile.cs",
-      "old": [
-        175,
-        244
-      ],
-      "new": [
-        175,
-        244
-      ],
-      "unchangedLines": 70,
-      "oldSpan": 70
-    },
-    {
-      "file": "Drilling.File/Script/CAutomation1ScriptFile.cs",
-      "old": [
-        433,
-        514
-      ],
-      "new": [
-        433,
-        514
-      ],
-      "unchangedLines": 82,
-      "oldSpan": 82
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        658,
-        690
-      ],
-      "new": [
-        658,
-        690
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        693,
-        750
-      ],
-      "new": [
-        693,
-        750
-      ],
-      "unchangedLines": 58,
-      "oldSpan": 58
-    },
-    {
-      "file": "Drilling.File/Script/CAutomation1ScriptFile.cs",
-      "old": [
-        703,
-        715
-      ],
-      "new": [
-        703,
-        715
-      ],
-      "unchangedLines": 13,
-      "oldSpan": 13
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        3104,
-        3161
-      ],
-      "new": [
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "5287e4ea3e08f1644a8095c54c221c10780da268abe83314d32c02c5f394b272"
+    },
+    {
+      "manual": "architecture/03-coordinate-script-and-mof.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "oldRange": [
         3169,
         3216
       ],
-      "unchangedLines": 32,
-      "oldSpan": 58
+      "newRange": [
+        3223,
+        3297
+      ],
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3169-L3216",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3223-L3297",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "32f6b2bd67dfcba51adede2b6314bf4f3f9464ee1f31746cbc7a939297d7f875"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        3344,
-        3371
+      "manual": "architecture/03-coordinate-script-and-mof.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "oldRange": [
+        1058,
+        1112
       ],
-      "new": [
-        3423,
-        3450
+      "newRange": [
+        1070,
+        1132
       ],
-      "unchangedLines": 28,
-      "oldSpan": 28
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1058-L1112",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L1070-L1132",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "32f6b2bd67dfcba51adede2b6314bf4f3f9464ee1f31746cbc7a939297d7f875"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        3474,
-        3514
+      "manual": "architecture/03-coordinate-script-and-mof.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "oldRange": [
+        3186,
+        3215
       ],
-      "new": [
-        3553,
-        3593
+      "newRange": [
+        3237,
+        3297
       ],
-      "unchangedLines": 40,
-      "oldSpan": 41
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3186-L3215",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3237-L3297",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "32f6b2bd67dfcba51adede2b6314bf4f3f9464ee1f31746cbc7a939297d7f875"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        3558,
-        3622
+      "manual": "architecture/03-coordinate-script-and-mof.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+      "oldRange": [
+        723,
+        770
       ],
-      "new": [
-        3637,
-        3702
+      "newRange": [
+        726,
+        768
       ],
-      "unchangedLines": 63,
-      "oldSpan": 65
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L723-L770",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L726-L768",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "85d09f507f801c4332fb2b03058715ff9c0348b9df44fd779482ff10cadc38bb"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        4217,
-        4223
-      ],
-      "new": [
-        4301,
-        4307
-      ],
-      "unchangedLines": 7,
-      "oldSpan": 7
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
-      "old": [
-        29,
-        58
-      ],
-      "new": [
-        29,
-        58
-      ],
-      "unchangedLines": 30,
-      "oldSpan": 30
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
-      "old": [
-        116,
-        152
-      ],
-      "new": [
-        116,
-        152
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        2876,
-        2904
-      ],
-      "new": [
-        2941,
-        2969
-      ],
-      "unchangedLines": 29,
-      "oldSpan": 29
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CCoordinateOffsetPreviewDrawing.cs",
-      "old": [
-        9,
-        43
-      ],
-      "new": [
-        9,
-        43
-      ],
-      "unchangedLines": 35,
-      "oldSpan": 35
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        3829,
-        3836
-      ],
-      "new": [
-        3913,
-        3920
-      ],
-      "unchangedLines": 8,
-      "oldSpan": 8
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        64,
-        91
-      ],
-      "new": [
-        64,
-        91
-      ],
-      "unchangedLines": 28,
-      "oldSpan": 28
-    },
-    {
-      "file": "Drilling.UI/Views/CDefaultOffsetView.xaml.cs",
-      "old": [
-        78,
-        114
-      ],
-      "new": [
-        78,
-        114
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        29,
-        62
-      ],
-      "new": [
-        29,
-        62
-      ],
-      "unchangedLines": 34,
-      "oldSpan": 34
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        299,
-        321
-      ],
-      "new": [
-        299,
-        321
-      ],
-      "unchangedLines": 23,
-      "oldSpan": 23
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
-      "old": [
-        3893,
-        3924
-      ],
-      "new": [
-        3990,
-        4021
-      ],
-      "unchangedLines": 32,
-      "oldSpan": 32
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        146,
-        159
-      ],
-      "new": [
-        146,
-        159
-      ],
-      "unchangedLines": 14,
-      "oldSpan": 14
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        193,
-        235
-      ],
-      "new": [
-        193,
-        235
-      ],
-      "unchangedLines": 43,
-      "oldSpan": 43
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        241,
-        294
-      ],
-      "new": [
-        241,
-        294
-      ],
-      "unchangedLines": 54,
-      "oldSpan": 54
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        1798,
-        1814
-      ],
-      "new": [
-        1834,
-        1850
-      ],
-      "unchangedLines": 17,
-      "oldSpan": 17
-    },
-    {
-      "file": "Drilling.UI/Popup/CShiftOffsetDialog.xaml.cs",
-      "old": [
-        91,
-        159
-      ],
-      "new": [
-        91,
-        159
-      ],
-      "unchangedLines": 69,
-      "oldSpan": 69
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        1825,
-        1861
-      ],
-      "new": [
-        1861,
-        1897
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        11,
-        66
-      ],
-      "new": [
-        11,
-        66
-      ],
-      "unchangedLines": 56,
-      "oldSpan": 56
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        223,
-        249
-      ],
-      "new": [
-        223,
-        249
-      ],
-      "unchangedLines": 27,
-      "oldSpan": 27
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        455,
-        463
-      ],
-      "new": [
-        455,
-        463
-      ],
-      "unchangedLines": 9,
-      "oldSpan": 9
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        1528,
-        1545
-      ],
-      "new": [
-        1528,
-        1545
-      ],
-      "unchangedLines": 18,
-      "oldSpan": 18
-    },
-    {
-      "file": "Drilling.Common/Review/CReviewManager.cs",
-      "old": [
-        505,
-        536
-      ],
-      "new": [
-        506,
-        537
-      ],
-      "unchangedLines": 32,
-      "oldSpan": 32
-    },
-    {
-      "file": "Drilling.Common/Review/CReviewManager.cs",
-      "old": [
-        140,
-        172
-      ],
-      "new": [
-        141,
-        173
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Review/CAutoFineReviewCoordinator.cs",
-      "old": [
-        203,
-        231
-      ],
-      "new": [
-        205,
-        233
-      ],
-      "unchangedLines": 29,
-      "oldSpan": 29
-    },
-    {
-      "file": "Drilling.Common/Review/CZeroDefenceRecipePlan.cs",
-      "old": [
-        18,
-        39
-      ],
-      "new": [
-        18,
-        39
-      ],
-      "unchangedLines": 22,
-      "oldSpan": 22
-    },
-    {
-      "file": "Drilling.Common/Review/CZeroDefenceRecipePlan.cs",
-      "old": [
-        65,
-        80
-      ],
-      "new": [
-        65,
-        80
-      ],
-      "unchangedLines": 16,
-      "oldSpan": 16
-    },
-    {
-      "file": "Drilling.Common/Correction/CAlignInterpolation.cs",
-      "old": [
-        276,
-        308
-      ],
-      "new": [
-        276,
-        308
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Correction/CAlignInterpolation.cs",
-      "old": [
-        334,
-        370
-      ],
-      "new": [
-        334,
-        370
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Correction/CAlignInterpolation.cs",
-      "old": [
-        190,
-        214
-      ],
-      "new": [
-        190,
-        214
-      ],
-      "unchangedLines": 25,
-      "oldSpan": 25
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        223,
-        249
-      ],
-      "new": [
-        223,
-        249
-      ],
-      "unchangedLines": 27,
-      "oldSpan": 27
-    },
-    {
-      "file": "Drilling.File/Script/CAutomation1ScriptFile.cs",
-      "old": [
-        51,
-        108
-      ],
-      "new": [
-        51,
-        108
-      ],
-      "unchangedLines": 58,
-      "oldSpan": 58
-    },
-    {
-      "file": "Drilling.Common/Automation/CAutomationManager.cs",
-      "old": [
-        365,
-        370
-      ],
-      "new": [
-        365,
-        370
-      ],
-      "unchangedLines": 6,
-      "oldSpan": 6
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        14,
-        19
-      ],
-      "new": [
-        14,
-        19
-      ],
-      "unchangedLines": 6,
-      "oldSpan": 6
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
-      "old": [
-        4572,
-        4584
-      ],
-      "new": [
-        4698,
-        4710
-      ],
-      "unchangedLines": 13,
-      "oldSpan": 13
-    },
-    {
-      "file": "Drilling.Common/Review/CReviewManager.cs",
-      "old": [
-        177,
-        196
-      ],
-      "new": [
-        178,
-        197
-      ],
-      "unchangedLines": 20,
-      "oldSpan": 20
-    },
-    {
-      "file": "Drilling.Common/Threading/CtrlThread.cs",
-      "old": [
-        4,
-        15
-      ],
-      "new": [
-        4,
-        15
-      ],
-      "unchangedLines": 12,
-      "oldSpan": 12
-    },
-    {
-      "file": "Drilling.Common/Threading/CtrlThread.cs",
-      "old": [
-        232,
-        281
-      ],
-      "new": [
-        232,
-        281
-      ],
-      "unchangedLines": 50,
-      "oldSpan": 50
-    },
-    {
-      "file": "Drilling.Common/Threading/CtrlThread.cs",
-      "old": [
-        286,
-        293
-      ],
-      "new": [
-        286,
-        293
-      ],
-      "unchangedLines": 8,
-      "oldSpan": 8
-    },
-    {
-      "file": "Drilling.Common/Threading/CtrlThread.cs",
-      "old": [
-        128,
-        186
-      ],
-      "new": [
-        128,
-        186
-      ],
-      "unchangedLines": 59,
-      "oldSpan": 59
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        297,
-        321
-      ],
-      "new": [
-        297,
-        321
-      ],
-      "unchangedLines": 25,
-      "oldSpan": 25
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        373,
-        405
-      ],
-      "new": [
-        373,
-        405
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        11,
-        32
-      ],
-      "new": [
-        11,
-        32
-      ],
-      "unchangedLines": 22,
-      "oldSpan": 22
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        23,
-        50
-      ],
-      "new": [
-        23,
-        50
-      ],
-      "unchangedLines": 28,
-      "oldSpan": 28
-    },
-    {
-      "file": "Drilling.Common/Product/CProductManager.cs",
-      "old": [
-        25,
-        45
-      ],
-      "new": [
-        25,
-        45
-      ],
-      "unchangedLines": 21,
-      "oldSpan": 21
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        221,
-        225
-      ],
-      "new": [
-        221,
-        225
-      ],
-      "unchangedLines": 5,
-      "oldSpan": 5
-    },
-    {
-      "file": "Drilling.Common/Interface/Automation1/CAutomation1Comm.cs",
-      "old": [
-        16,
-        25
-      ],
-      "new": [
-        16,
-        25
-      ],
-      "unchangedLines": 10,
-      "oldSpan": 10
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
-      "old": [
-        17,
-        31
-      ],
-      "new": [
-        17,
-        31
-      ],
-      "unchangedLines": 15,
-      "oldSpan": 15
-    },
-    {
-      "file": "Drilling.Common/Managers/CManager.cs",
-      "old": [
-        267,
-        276
-      ],
-      "new": [
-        267,
-        276
-      ],
-      "unchangedLines": 10,
-      "oldSpan": 10
-    },
-    {
-      "file": "Drilling.Common/Managers/CManager.cs",
-      "old": [
-        288,
-        311
-      ],
-      "new": [
-        288,
-        311
-      ],
-      "unchangedLines": 24,
-      "oldSpan": 24
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
-      "old": [
-        9,
-        59
-      ],
-      "new": [
-        9,
-        59
-      ],
-      "unchangedLines": 51,
-      "oldSpan": 51
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
-      "old": [
-        108,
-        136
-      ],
-      "new": [
-        108,
-        136
-      ],
-      "unchangedLines": 29,
-      "oldSpan": 29
-    },
-    {
-      "file": "Drilling.UI/Menu/CBindingBase.cs",
-      "old": [
-        766,
-        889
-      ],
-      "new": [
-        768,
-        894
-      ],
-      "unchangedLines": 124,
-      "oldSpan": 124
-    },
-    {
-      "file": "Drilling.UI/CUiLogService.cs",
-      "old": [
-        17,
-        69
-      ],
-      "new": [
-        17,
-        69
-      ],
-      "unchangedLines": 53,
-      "oldSpan": 53
-    },
-    {
-      "file": "Drilling.UI/CUiLogService.cs",
-      "old": [
-        72,
-        92
-      ],
-      "new": [
-        72,
-        92
-      ],
-      "unchangedLines": 21,
-      "oldSpan": 21
-    },
-    {
-      "file": "Drilling.Common/Product/CProductManager.cs",
-      "old": [
-        790,
-        820
-      ],
-      "new": [
-        790,
-        820
-      ],
-      "unchangedLines": 31,
-      "oldSpan": 31
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs",
-      "old": [
-        209,
-        271
-      ],
-      "new": [
-        209,
-        271
-      ],
-      "unchangedLines": 63,
-      "oldSpan": 63
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        2682,
-        2693
-      ],
-      "new": [
-        2747,
-        2758
-      ],
-      "unchangedLines": 12,
-      "oldSpan": 12
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-      "old": [
-        3204,
-        3260
-      ],
-      "new": [
-        3259,
-        3315
-      ],
-      "unchangedLines": 57,
-      "oldSpan": 57
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
-      "old": [
+      "manual": "architecture/06-threading-snapshots-and-logs.md",
+      "source": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
+      "oldRange": [
         41,
         113
       ],
-      "new": [
+      "newRange": [
         41,
-        113
+        136
       ],
-      "unchangedLines": 73,
-      "oldSpan": 73
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L41-L113",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L41-L136",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "c315e6675ba7269a8ecc6f8440a19c652af89dfce7bb694f87ecc12c46d2b4ec"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
-      "old": [
-        155,
-        171
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        200,
+        245
       ],
-      "new": [
-        155,
-        171
+      "newRange": [
+        201,
+        250
       ],
-      "unchangedLines": 17,
-      "oldSpan": 17
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L200-L245",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L201-L250",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "c038466f94a8677a4db6667d60681ed89842b020dae2f84d39da76023aba9b52"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs",
-      "old": [
-        485,
-        518
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1206,
+        1236
       ],
-      "new": [
-        485,
-        518
+      "newRange": [
+        1211,
+        1260
       ],
-      "unchangedLines": 34,
-      "oldSpan": 34
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1206-L1236",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1211-L1260",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "c038466f94a8677a4db6667d60681ed89842b020dae2f84d39da76023aba9b52"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs",
-      "old": [
-        545,
-        568
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+      "oldRange": [
+        723,
+        770
       ],
-      "new": [
-        545,
-        568
+      "newRange": [
+        726,
+        768
       ],
-      "unchangedLines": 24,
-      "oldSpan": 24
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L723-L770",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuRecipe.cs#L726-L768",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "85d09f507f801c4332fb2b03058715ff9c0348b9df44fd779482ff10cadc38bb"
     },
     {
-      "file": "Drilling.UI/Menu/Menus/CAlarmCauseAnalysis.cs",
-      "old": [
-        852,
-        887
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Drilling.UI.csproj",
+      "oldRange": [
+        17,
+        22
       ],
-      "new": [
-        852,
-        887
+      "newRange": [
+        17,
+        22
       ],
-      "unchangedLines": 36,
-      "oldSpan": 36
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Drilling.UI.csproj#L17-L22",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "5287e4ea3e08f1644a8095c54c221c10780da268abe83314d32c02c5f394b272"
     },
     {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        4638,
-        4645
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        208,
+        232
       ],
-      "new": [
-        4638,
-        4645
+      "newRange": [
+        201,
+        236
       ],
-      "unchangedLines": 8,
-      "oldSpan": 8
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L208-L232",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L201-L236",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "c038466f94a8677a4db6667d60681ed89842b020dae2f84d39da76023aba9b52"
     },
     {
-      "file": "Drilling.Common/Managers/CManager.cs",
-      "old": [
-        146,
-        151
-      ],
-      "new": [
-        146,
-        151
-      ],
-      "unchangedLines": 6,
-      "oldSpan": 6
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        4787,
-        4797
-      ],
-      "new": [
-        4787,
-        4797
-      ],
-      "unchangedLines": 11,
-      "oldSpan": 11
-    },
-    {
-      "file": "Drilling.UI/Views/CReviewShotMapControl.cs",
-      "old": [
-        13,
-        111
-      ],
-      "new": [
-        13,
-        111
-      ],
-      "unchangedLines": 99,
-      "oldSpan": 99
-    },
-    {
-      "file": "Drilling.UI/Views/CReviewShotMapControl.cs",
-      "old": [
-        179,
-        241
-      ],
-      "new": [
-        179,
-        241
-      ],
-      "unchangedLines": 63,
-      "oldSpan": 63
-    },
-    {
-      "file": "Drilling.UI/Views/CReviewShotMapControl.cs",
-      "old": [
-        114,
-        132
-      ],
-      "new": [
-        114,
-        132
-      ],
-      "unchangedLines": 19,
-      "oldSpan": 19
-    },
-    {
-      "file": "Drilling.UI/Views/CReviewShotMapControl.cs",
-      "old": [
-        156,
-        177
-      ],
-      "new": [
-        156,
-        177
-      ],
-      "unchangedLines": 22,
-      "oldSpan": 22
-    },
-    {
-      "file": "Drilling.UI/Views/CReviewShotMapControl.cs",
-      "old": [
-        324,
-        356
-      ],
-      "new": [
-        324,
-        356
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuSetting.cs",
-      "old": [
-        1134,
-        1153
-      ],
-      "new": [
-        1134,
-        1153
-      ],
-      "unchangedLines": 20,
-      "oldSpan": 20
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuSetting.cs",
-      "old": [
-        1180,
-        1204
-      ],
-      "new": [
-        1180,
-        1204
-      ],
-      "unchangedLines": 25,
-      "oldSpan": 25
-    },
-    {
-      "file": "Drilling.UI/Menu/CBindingBase.cs",
-      "old": [
-        766,
-        794
-      ],
-      "new": [
-        768,
-        796
-      ],
-      "unchangedLines": 29,
-      "oldSpan": 29
-    },
-    {
-      "file": "Drilling.UI/Views/CSettingView.xaml",
-      "old": [
-        632,
-        646
-      ],
-      "new": [
-        622,
-        636
-      ],
-      "unchangedLines": 15,
-      "oldSpan": 15
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuReview.cs",
-      "old": [
-        4747,
-        4767
-      ],
-      "new": [
-        4759,
-        4779
-      ],
-      "unchangedLines": 21,
-      "oldSpan": 21
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
-      "old": [
-        241,
-        253
-      ],
-      "new": [
-        241,
-        253
-      ],
-      "unchangedLines": 13,
-      "oldSpan": 13
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Display.cs",
-      "old": [
-        223,
-        237
-      ],
-      "new": [
-        223,
-        237
-      ],
-      "unchangedLines": 15,
-      "oldSpan": 15
-    },
-    {
-      "file": "Drilling.UI/Popup/CColorPickerDialog.xaml.cs",
-      "old": [
-        11,
-        24
-      ],
-      "new": [
-        11,
-        24
-      ],
-      "unchangedLines": 14,
-      "oldSpan": 14
-    },
-    {
-      "file": "Drilling.UI/Views/CSettingView.xaml.cs",
-      "old": [
-        49,
-        69
-      ],
-      "new": [
-        49,
-        69
-      ],
-      "unchangedLines": 21,
-      "oldSpan": 21
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        549,
-        654
-      ],
-      "new": [
-        550,
-        657
-      ],
-      "unchangedLines": 105,
-      "oldSpan": 106
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
-      "old": [
-        331,
-        335
-      ],
-      "new": [
-        340,
-        344
-      ],
-      "unchangedLines": 5,
-      "oldSpan": 5
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
-      "old": [
-        1375,
-        1384
-      ],
-      "new": [
-        1452,
-        1461
-      ],
-      "unchangedLines": 10,
-      "oldSpan": 10
-    },
-    {
-      "file": "Drilling.UI/Views/CRecipeView.xaml",
-      "old": [
-        763,
-        790
-      ],
-      "new": [
-        753,
-        780
-      ],
-      "unchangedLines": 28,
-      "oldSpan": 28
-    },
-    {
-      "file": "Drilling.UI/Menu/CBindingBase.cs",
-      "old": [
-        766,
-        802
-      ],
-      "new": [
-        768,
-        804
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        3912,
-        3958
-      ],
-      "new": [
-        3912,
-        3958
-      ],
-      "unchangedLines": 47,
-      "oldSpan": 47
-    },
-    {
-      "file": "Drilling.Common/Automation/CAutomationManager.cs",
-      "old": [
-        1683,
-        1728
-      ],
-      "new": [
-        1683,
-        1728
-      ],
-      "unchangedLines": 46,
-      "oldSpan": 46
-    },
-    {
-      "file": "Drilling.Common/Managers/CSettingManager.cs",
-      "old": [
-        127,
-        155
-      ],
-      "new": [
-        127,
-        155
-      ],
-      "unchangedLines": 29,
-      "oldSpan": 29
-    },
-    {
-      "file": "Drilling.Common/Managers/CRecipeManager.cs",
-      "old": [
-        94,
-        109
-      ],
-      "new": [
-        94,
-        109
-      ],
-      "unchangedLines": 16,
-      "oldSpan": 16
-    },
-    {
-      "file": "Drilling.Common/Alarm/CAlarmManager.cs",
-      "old": [
-        245,
-        268
-      ],
-      "new": [
-        245,
-        268
-      ],
-      "unchangedLines": 24,
-      "oldSpan": 24
-    },
-    {
-      "file": "Drilling.Common/Alarm/CAlarmManager.cs",
-      "old": [
-        323,
-        340
-      ],
-      "new": [
-        323,
-        340
-      ],
-      "unchangedLines": 18,
-      "oldSpan": 18
-    },
-    {
-      "file": "Drilling.Common/Log/CLogManager.cs",
-      "old": [
-        29,
-        51
-      ],
-      "new": [
-        29,
-        51
-      ],
-      "unchangedLines": 23,
-      "oldSpan": 23
-    },
-    {
-      "file": "Drilling.Common/Log/CLogManager.cs",
-      "old": [
-        412,
-        537
-      ],
-      "new": [
-        412,
-        537
-      ],
-      "unchangedLines": 126,
-      "oldSpan": 126
-    },
-    {
-      "file": "Drilling.Common/Log/CLogManager.cs",
-      "old": [
-        801,
-        941
-      ],
-      "new": [
-        801,
-        941
-      ],
-      "unchangedLines": 141,
-      "oldSpan": 141
-    },
-    {
-      "file": "Drilling.Common/Managers/CManager.cs",
-      "old": [
-        228,
-        264
-      ],
-      "new": [
-        228,
-        264
-      ],
-      "unchangedLines": 37,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.Common/Managers/CAlignKeyMarginSettings.cs",
-      "old": [
-        6,
-        51
-      ],
-      "new": [
-        6,
-        51
-      ],
-      "unchangedLines": 46,
-      "oldSpan": 46
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        3912,
-        3958
-      ],
-      "new": [
-        3912,
-        3958
-      ],
-      "unchangedLines": 47,
-      "oldSpan": 47
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        1272,
-        1330
-      ],
-      "new": [
-        1287,
-        1345
-      ],
-      "unchangedLines": 59,
-      "oldSpan": 59
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
-      "old": [
-        139,
-        166
-      ],
-      "new": [
-        140,
-        176
-      ],
-      "unchangedLines": 26,
-      "oldSpan": 28
-    },
-    {
-      "file": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
-      "old": [
-        412,
-        448
-      ],
-      "new": [
-        607,
-        646
-      ],
-      "unchangedLines": 35,
-      "oldSpan": 37
-    },
-    {
-      "file": "Drilling.File/ReviewResult/CReviewResultFile.cs",
-      "old": [
-        719,
-        722
-      ],
-      "new": [
-        798,
-        801
-      ],
-      "unchangedLines": 4,
-      "oldSpan": 4
-    },
-    {
-      "file": "Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.Offset.cs",
-      "old": [
-        471,
-        480
-      ],
-      "new": [
-        479,
-        488
-      ],
-      "unchangedLines": 10,
-      "oldSpan": 10
-    },
-    {
-      "file": "Drilling.Common/Review/CReviewResultLevelSettings.cs",
-      "old": [
-        23,
-        55
-      ],
-      "new": [
-        23,
-        55
-      ],
-      "unchangedLines": 33,
-      "oldSpan": 33
-    },
-    {
-      "file": "Drilling.Common/Correction/CDefaultOffsetCalibration.cs",
-      "old": [
-        29,
-        62
-      ],
-      "new": [
-        29,
-        62
-      ],
-      "unchangedLines": 34,
-      "oldSpan": 34
-    },
-    {
-      "file": "Drilling.Common/Station/CStationProcess.cs",
-      "old": [
-        1528,
-        1563
-      ],
-      "new": [
-        1528,
-        1563
-      ],
-      "unchangedLines": 36,
-      "oldSpan": 36
-    },
-    {
-      "file": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-      "old": [
-        141,
-        157
-      ],
-      "new": [
-        141,
-        157
-      ],
-      "unchangedLines": 17,
-      "oldSpan": 17
-    },
-    {
-      "file": "Drilling.Common/Automation/CAutomationManager.cs",
-      "old": [
-        324,
-        334
-      ],
-      "new": [
-        324,
-        334
-      ],
-      "unchangedLines": 11,
-      "oldSpan": 11
-    },
-    {
-      "file": "Drilling.UI/CRootView.cs",
-      "old": [
-        3280,
-        3293
-      ],
-      "new": [
-        3336,
-        3349
-      ],
-      "unchangedLines": 14,
-      "oldSpan": 14
-    },
-    {
-      "file": "Drilling.Common/Product/CProductManager.cs",
-      "old": [
-        790,
-        820
-      ],
-      "new": [
-        790,
-        820
-      ],
-      "unchangedLines": 31,
-      "oldSpan": 31
+      "manual": "architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "source": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "oldRange": [
+        1206,
+        1236
+      ],
+      "newRange": [
+        1211,
+        1260
+      ],
+      "oldUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1206-L1236",
+      "newUrl": "https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Views/CManualInspectionSampleView.xaml.cs#L1211-L1260",
+      "proof": "현재 변경 함수 본문과 직접 호출자를 읽어 의미 경계로 재선정",
+      "sourceSha256": "c038466f94a8677a4db6667d60681ed89842b020dae2f84d39da76023aba9b52"
     }
   ],
-  "lowIdentityMappings": [],
-  "testsExecuted": [],
-  "passed": true,
-  "passedMeaning": "Assigned manual documentation static crosscheck completed; not a production UI/equipment functional PASS.",
-  "sourceRepository": "https://github.com/kjuws10-rgb/A3Drilling.git",
-  "sourceBranch": "master",
-  "comparisonCommit": "0219666f9053b907d96d7e0aa7d0c6c1be3a73d4",
+  "scope": {
+    "manualMarkdown": 12,
+    "manualSvg": 11,
+    "changedDiagramContent": 6,
+    "ambiguousEntriesResolved": 13,
+    "sourceFilesManuallyReviewed": "13 implementation diffs + focused producers/consumers; not a claim of all-source manual coverage",
+    "sourceModified": false,
+    "equipmentBuild": false,
+    "equipmentExecution": false,
+    "vendorDllExecution": false,
+    "aeroScriptExecution": false,
+    "operationalRecordsCopied": false
+  },
+  "sourceCitationValidation": {
+    "passed": true,
+    "citations": 710,
+    "uniqueSourceFiles": 97,
+    "errors": [],
+    "svgXmlPassed": true,
+    "svgSpecTextPassed": true,
+    "fontWidthOverflow": 0,
+    "internalLinks": 90
+  },
+  "sourceReadScope": [
+    {
+      "path": "Drilling.Common/Review/CReviewManager.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Drilling.UI.csproj",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/CBindingBase.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuMain.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Menu/Menus/CRecipeCellPatternPreviewDrawing.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionMapControl.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
+      "mode": "implementation diff and focused body/callers"
+    },
+    {
+      "path": "Drilling.UI/Views/CMonitorView.xaml.cs",
+      "mode": "implementation diff and focused body/callers"
+    }
+  ],
   "findings": [
     {
-      "id": "UI-01",
-      "priority": "high_verification",
-      "summary": "Controller direct Bulk only: raw deviation Δ and prior B accumulate B+Δ with durable raw-token guards. Active Sample UI offers explicit Replace=Δ/Accumulate=B+Δ instead.",
+      "id": "UI-1204-01",
+      "severity": "medium",
+      "status": "source-confirmed data-state difference; WPF visual reproduction not run",
+      "title": "Monitor 빠른 선택의 SelectedItem과 행 모델 IsSelected 분리",
+      "condition": "전체 Build에서 A선택 후 B를 같은문맥 빠른경로로 선택",
+      "impact": "선택 대상은B지만 A의immutable IsSelected가남아 XAML노랑/굵기스타일이남을가능성. 가공좌표변경 아님",
       "evidence": [
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 1147,
-          "endLine": 1197,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 1215,
-          "endLine": 1247,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 1305,
-          "endLine": 1349,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
+        [
+          "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          2883,
+          2915
+        ],
+        [
+          "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          3351,
+          3382
+        ],
+        [
+          "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          7042,
+          7050
+        ],
+        [
+          "Drilling.UI/Views/CMonitorView.xaml",
+          3778,
+          3807
+        ]
       ],
-      "scopeNote": "Controller/Workspace/Backend direct API unless explicitly linked to the active SampleView/provider route; not every active UI button invokes this API."
+      "verification": "A→B→A를 Map/DataGrid에서 반복; SelectedItem·행flags·상세숫자·강조색·전체refresh를대조"
     },
     {
-      "id": "UI-02",
-      "priority": "high_verification",
-      "summary": "Controller direct Init is Cell-scoped; active Sample Init is model-wide over current Plan and existing hidden rows. Both write numeric zero+initialized metadata rather than asserting measured zero.",
+      "id": "UI-1204-02",
+      "severity": "low",
+      "status": "static display-cache boundary; core/apply read retained",
+      "title": "표시 캐시의 파일 stamp와 내용 SHA 구분",
+      "condition": "같은경로/길이/수정/생성시각을유지한외부바이트수정",
+      "impact": "Monitor/Recipe는옛표시사본을재사용할수있음. 실제적용LoadLatest검증을우회한다는뜻아님",
       "evidence": [
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 1110,
-          "endLine": 1131,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
-          "startLine": 1073,
-          "endLine": 1113,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
+        [
+          "Drilling.File/ReviewOffset/CReviewOffsetFile.cs",
+          77,
+          121
+        ],
+        [
+          "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          1070,
+          1132
+        ],
+        [
+          "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
+          726,
+          768
+        ]
       ],
-      "scopeNote": "Controller/Workspace/Backend direct API unless explicitly linked to the active SampleView/provider route; not every active UI button invokes this API."
+      "verification": "정상새파일·sameStamp치환·삭제·Rollback·다른Recipe를각각확인"
     },
     {
-      "id": "UI-03",
-      "priority": "high_verification",
-      "summary": "Controller SaveCore only: per-raw durable reservation, expected frame/Revision/SHA, prebuilt coordinate plan and postcommit readback. Active Sample applies common result-file source checks and basis transaction; do not transfer the former guards to latter without actual call evidence.",
+      "id": "UI-1204-03",
+      "severity": "low",
+      "status": "performance not benchmarked",
+      "title": "선택 overlay 분리는 전체 데이터 가상화와 다름",
+      "condition": "대형map/많은선택/빈번한Pan·Zoom·blink",
+      "impact": "OnRender는슬롯전체를순회하고선택overlay는선택수를순회. FPS개선정량미확인",
       "evidence": [
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
-          "startLine": 982,
-          "endLine": 1070,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 255,
-          "endLine": 280,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
+        [
+          "Drilling.UI/Views/CManualInspectionMapControl.cs",
+          785,
+          853
+        ],
+        [
+          "Drilling.UI/Views/CManualInspectionMapControl.cs",
+          961,
+          1020
+        ]
       ],
-      "scopeNote": "Controller/Workspace/Backend direct API unless explicitly linked to the active SampleView/provider route; not every active UI button invokes this API."
+      "verification": "viewport·DPI·선택수별CPU/렌더시간/메모리/Hit정확도계측"
     },
     {
-      "id": "UI-04",
-      "priority": "high_verification",
-      "summary": "Automatic external observations require current product, time, Shift, device modes, Head and geometry; explicit file opening is an editable input after separate validation.",
+      "id": "UI-1204-04",
+      "severity": "low",
+      "status": "static cancellation boundary",
+      "title": "강제 Motor poll의 새worker와 기존취소수명구분",
+      "condition": "XPS명령후RefreshMotorNowAsync를token없이호출",
+      "impact": "UI직접동기poll은줄지만기본None으로메뉴이탈취소는아님. driver반환전안전정지를입증하지않음",
       "evidence": [
-        {
-          "path": "Drilling.Common/Review/CManualInspectionResultProjection.cs",
-          "startLine": 33,
-          "endLine": 83,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
-          "startLine": 208,
-          "endLine": 278,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
-          "startLine": 323,
-          "endLine": 395,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ]
-    },
-    {
-      "id": "UI-05",
-      "priority": "medium_boundary",
-      "summary": "Stored F alone is not reconstructed as raw Δ: UsesAppliedMeasurement=false and valid WorkingΔ drives measured history/Level/scatter. Some older status text/comments imply broader coverage.",
-      "evidence": [
-        {
-          "path": "Drilling.UI/Views/CManualInspectionUiContract.cs",
-          "startLine": 92,
-          "endLine": 113,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 336,
-          "endLine": 339,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Views/CManualInspectionView.xaml.cs",
-          "startLine": 531,
-          "endLine": 544,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
+        [
+          "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
+          1409,
+          1428
+        ],
+        [
+          "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
+          62,
+          69
+        ],
+        [
+          "Drilling.UI/Menu/Menus/CMonitorStatusPollingService.cs",
+          167,
+          191
+        ]
       ],
-      "scopeNote": "Raw-deviation contract and Sample result map are separate from Sample Offset map/scatter, which deliberately project saved F for visualization."
-    },
-    {
-      "id": "UI-06",
-      "priority": "medium_boundary",
-      "summary": "Monitor/Recipe consume immutable latest CSV overlay; active Sample Offset map uses Controller basis-point snapshot and selected write-preview, result map uses separate loaded result/Δ projection. Compare equivalent file/frame/axis/units.",
-      "evidence": [
-        {
-          "path": "Drilling.UI/Menu/Menus/CReviewOffsetDisplaySnapshot.cs",
-          "startLine": 10,
-          "endLine": 51,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CMenuMonitor.cs",
-          "startLine": 4318,
-          "endLine": 4358,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CMenuRecipe.cs",
-          "startLine": 723,
-          "endLine": 770,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ]
-    },
-    {
-      "id": "UI-07",
-      "priority": "high_verification",
-      "summary": "Controller SaveCore invalidates prepared state before write; active Sample normal apply uses common writer/new latest file so Station path/SavedAt guard requires reprepare. Sample Init invalidates after CSV save; rollback invalidates before moving latest file. This differs by button.",
-      "evidence": [
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionBackend.cs",
-          "startLine": 1032,
-          "endLine": 1059,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.Common/Station/CStationProcess.cs",
-          "startLine": 1528,
-          "endLine": 1600,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ],
-      "scopeNote": "Controller/Workspace/Backend direct API unless explicitly linked to the active SampleView/provider route; not every active UI button invokes this API."
-    },
-    {
-      "id": "UI-08",
-      "priority": "medium_performance",
-      "summary": "650ms watcher only invalidates; full catalogue/plan refresh deferred to entry/explicit sync; active measurements publish directly, presentation throttled to80ms and 500ms blink. Pending work deliberately defers external replacement.",
-      "evidence": [
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionUpdateMonitor.cs",
-          "startLine": 18,
-          "endLine": 61,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 302,
-          "endLine": 359,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 595,
-          "endLine": 607,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 1635,
-          "endLine": 1686,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ],
-      "scopeNote": "Controller/Workspace/Backend direct API unless explicitly linked to the active SampleView/provider route; not every active UI button invokes this API."
-    },
-    {
-      "id": "UI-09",
-      "priority": "medium_traceability",
-      "summary": "UI project version2026.11.30.0 differs from Bundle ProgramVersion constant11.26.0; schema compatibility and app-release version are different metadata.",
-      "evidence": [
-        {
-          "path": "Drilling.UI/Drilling.UI.csproj",
-          "startLine": 17,
-          "endLine": 22,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.Common/Review/ManualInspection/CManualInspectionOffsetBundle.cs",
-          "startLine": 74,
-          "endLine": 84,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ]
-    },
-    {
-      "id": "UI-10",
-      "priority": "high_validation_gap",
-      "summary": "Imported test names/reports do not prove current equipment execution. RepresentativeApplyCsv test explicitly substitutes a synthetic no-device writer for production SaveCore hardware-owned section. Parent current default ControllerHarness build failed with missing ST_REVIEW_RESULT_LEVEL_SETTINGS stub contract.",
-      "evidence": [
-        {
-          "path": "tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs",
-          "startLine": 9,
-          "endLine": 24,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CManualInspectionController.cs",
-          "startLine": 1871,
-          "endLine": 1889,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ]
-    },
-    {
-      "id": "UI-11",
-      "priority": "high_conditional_numeric_risk",
-      "summary": "Manual Field evaluation rounds F to0.001mm while Builder reads finer CSV values without that rounding. Near a field edge validation and output may differ by approximately0.5µm per axis; helper applies X field width to both axes. Geometry reviewer details this plus same-hole new-raw and crash-window conditions.",
-      "evidence": [
-        {
-          "path": "Drilling.Common/Review/CManualInspectionCoordinateBridge.cs",
-          "startLine": 61,
-          "endLine": 83,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.Common/Recipe/CShotCoordinatePlanBuilder.cs",
-          "startLine": 263,
-          "endLine": 281,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ],
-      "relatedManual": "manual/review/08_ManualInspection_최종보정_연결.md",
-      "independentlyReadByThisReviewer": true,
-      "scopeNote": "Controller/Workspace/Backend direct API unless explicitly linked to the active SampleView/provider route; not every active UI button invokes this API."
-    },
-    {
-      "id": "UI-12",
-      "priority": "high_active_ui_scope",
-      "summary": "Current XAML has SIMPLE0/BEAM INSPECTION1/INSPECTION2 and composes CManualInspectionSampleView plus CMenuReview provider. Controller Snapshot remains active data input; CManualInspectionView has no direct composition reference found. Actual Sample actions bypass Controller Bulk: explicit Replace=Δ/Accumulate=B+Δ preview, result X/Y copy preserves target judge, Init whole model, rollback prior file rather than10-step Undo/Redo.",
-      "evidence": [
-        {
-          "path": "Drilling.UI/Views/CCorrectionView.xaml",
-          "startLine": 254,
-          "endLine": 264,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Views/CManualInspectionSampleView.xaml.cs",
-          "startLine": 200,
-          "endLine": 245,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs",
-          "startLine": 20,
-          "endLine": 92,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs",
-          "startLine": 131,
-          "endLine": 158,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CMenuCorrection.SampleOffsetHistory.cs",
-          "startLine": 8,
-          "endLine": 48,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        },
-        {
-          "path": "Drilling.UI/Menu/Menus/CMenuCorrection.cs",
-          "startLine": 4278,
-          "endLine": 4344,
-          "sourceCommit": "20f78e62955134bfb69f97bca39bf93ccfaaa30f"
-        }
-      ],
-      "testsCoveringControllerNotEquivalentToSampleE2E": true
+      "verification": "주기poll과명령후poll동시·지연/실패·메뉴전환·명령상태수명을대조"
     }
   ],
-  "documentsChanged": [
-    "manual/architecture/02-recipe-settings-and-csv.md",
-    "manual/architecture/03-coordinate-script-and-mof.md",
-    "manual/architecture/06-threading-snapshots-and-logs.md",
-    "manual/architecture/07-change-impact-and-offline-reference.md",
-    "manual/architecture/11-manual-inspection-ui-and-offset-flow.md",
-    "manual/architecture/diagram-spec.json",
-    "manual/architecture/diagrams/02-recipe.svg",
-    "manual/architecture/diagrams/03-coordinate.svg",
-    "manual/architecture/diagrams/06-thread.svg",
-    "manual/architecture/diagrams/07-change.svg",
-    "manual/architecture/diagrams/11-manual-inspection.svg",
-    "manual/architecture/01-startup-and-composition.md"
+  "validationScenarios": [
+    "Recipe/Setting/Offset 변경과 빠른 Shot 선택의 동일기준",
+    "가로/세로/정사각형 Recipe 이미지·Hit·정보배치 일치",
+    "숨김 중 새 측정/저장 후 재표시·Matrix/Scatter·Offset접기왕복",
+    "선택/hover/drag/pan/zoom와snapshot변경·contextmenu·다수선택",
+    "같은stamp외부변경과정상timestamp새파일경로의차이",
+    "typed이벤트선언/switch/실제consumer와외부스레드호출경계"
   ],
-  "testsInspectedNotExecuted": [
-    "tests/ManualInspection/ControllerHarness/RefreshScopeCases.cs",
-    "tests/ManualInspection/ControllerHarness/StartupFinalOffsetsCases.cs",
-    "tests/ManualInspection/BackendReadHarness/RepresentativeApplyCsvCases.cs",
-    "tests/ManualInspection/BackendReadHarness/MonitorFinalConsistencyCases.cs"
-  ],
-  "parentReportedVerification": {
-    "notExecutedByThisReviewer": true,
-    "corePureRegression": {
-      "passed": 300,
-      "total": 300
+  "changedManualSha256": [
+    {
+      "path": "manual/architecture/01-startup-and-composition.md",
+      "sha256": "dd221aa02ce28e953df6298ea2bfa47cbd3f42642b6712cf5ed2f8714ec4e27c"
     },
-    "controllerHarnessDefaultStubBuild": {
-      "status": "failed",
-      "diagnostic": "CS0246 ST_REVIEW_RESULT_LEVEL_SETTINGS absent from default stub Contracts;3 occurrences",
-      "isProductionEquipmentBuild": false,
-      "evidenceRelativePath": "verification-results/controller-summary.json"
+    {
+      "path": "manual/architecture/02-recipe-settings-and-csv.md",
+      "sha256": "27cc11d4fc2e386281dfb74b173269e21457778c5e2ac879c198bb74ea22e6e7"
+    },
+    {
+      "path": "manual/architecture/03-coordinate-script-and-mof.md",
+      "sha256": "e4cf0866b6c97d071a798f7c6a6b4f53002ed19a98013941f8a03b5e59c9225d"
+    },
+    {
+      "path": "manual/architecture/04-product-and-station-lifecycle.md",
+      "sha256": "f8e1c5cae31483640e337098700c6d98d27efdbc2226bf9284d419913f14ca0a"
+    },
+    {
+      "path": "manual/architecture/05-device-interfaces-and-drivers.md",
+      "sha256": "1b3637567380c717748c2a7f14f293df85c62559d012ffc42dc8d48541f687db"
+    },
+    {
+      "path": "manual/architecture/06-threading-snapshots-and-logs.md",
+      "sha256": "31e2f1262db0f211e264109774fa9aee21610fafaeb5d60c2642520edb1b752f"
+    },
+    {
+      "path": "manual/architecture/07-change-impact-and-offline-reference.md",
+      "sha256": "f8df5e3511452aaa65655fb9327638c918e931e6808bef254dd77b420dd62538"
+    },
+    {
+      "path": "manual/architecture/08-alarm-cause-analysis.md",
+      "sha256": "3b4071f79ab106e3dcd9c7c585f16154fad9fa13c954ab070c6e774fc205e766"
+    },
+    {
+      "path": "manual/architecture/09_Log_PM_큐와_이력추적.md",
+      "sha256": "27812c62831ea05850461eef88a2ba0886f6c920a42d3af5744146e3a71f4518"
+    },
+    {
+      "path": "manual/architecture/10-stage-glass-data-and-product-fields.md",
+      "sha256": "54d7c0749fe2d450a5adfef2214700a92fc07fb29bb7294c8748c6259fd91363"
+    },
+    {
+      "path": "manual/architecture/11-manual-inspection-ui-and-offset-flow.md",
+      "sha256": "e40f83be9ffd0f08a4b058cc20f49f78fa0f0d45e9ec9fa053e07d29c1278082"
+    },
+    {
+      "path": "manual/architecture/diagram-spec.json",
+      "sha256": "f01d55019e7f4e24d52828ef7ad14bb1e7975d112b7d7f0fc73f662bce1af093"
+    },
+    {
+      "path": "manual/architecture/diagrams/01-startup.svg",
+      "sha256": "d7f422e5072074e4a42484caffee0046d7685ba02185c81e164f8b7daa0a6392"
+    },
+    {
+      "path": "manual/architecture/diagrams/02-recipe.svg",
+      "sha256": "e962244310e6341c4e7865d080eb9dec015018e94c84fd9416fce7e1a2158133"
+    },
+    {
+      "path": "manual/architecture/diagrams/03-coordinate.svg",
+      "sha256": "80113fdc2a5866bf6e1b303bfc2d1c005f63831ef78c59b2283e5a4f8b19a865"
+    },
+    {
+      "path": "manual/architecture/diagrams/04-product.svg",
+      "sha256": "5077219830795a6cb77f7ea668cde2cd8e8e6563a5f4eafc4ba7ccb4f316fca4"
+    },
+    {
+      "path": "manual/architecture/diagrams/05-device.svg",
+      "sha256": "638b801c4659b317c7542eac09f46e976d163f0ce1b4bf8be4a62eedecfaf000"
+    },
+    {
+      "path": "manual/architecture/diagrams/06-thread.svg",
+      "sha256": "d23121f31222b451d32d2b4e3770d799eac9ea89f2a4745c096a5162380e4a6f"
+    },
+    {
+      "path": "manual/architecture/diagrams/07-change.svg",
+      "sha256": "3f62fe26ef8a96f1e4f69b665e08cfe8eec9bc560d7d5cfae2431e9173ae271d"
+    },
+    {
+      "path": "manual/architecture/diagrams/08-alarm.svg",
+      "sha256": "60b38e05b864041f5c0c17934386e419a213dd08b89aff9825b634698c7c2884"
+    },
+    {
+      "path": "manual/architecture/diagrams/09-log.svg",
+      "sha256": "011913f5fcda540bc59f0256d02185158f4432875870e77089a66a9eac98b71e"
+    },
+    {
+      "path": "manual/architecture/diagrams/10-stage-glass.svg",
+      "sha256": "4db3185f02b2f4b519b71ee96f2b264c009a5a4a6cc89e863207bb7d73435f31"
+    },
+    {
+      "path": "manual/architecture/diagrams/11-manual-inspection.svg",
+      "sha256": "d867cca3ecb6f85670064930cd81ef7b2fbdcfe5288165e8bb2fb2bafe109cb0"
+    },
+    {
+      "path": "manual/architecture/README.md",
+      "sha256": "56556f326c9ec085d26726fc3fd1e40f9a4a0ded8a0431adf7dd1b19bf95de14"
     }
-  },
-  "documentationChecks": {
-    "fixedSourceLinks": 341,
-    "sourceFileAndRangeErrors": 0,
-    "internalLinkErrors": 0,
-    "unbalancedFenceErrors": 0,
-    "replacementCharacters": 0,
-    "svgXmlParsed": 5,
-    "svgBrowserRenderExecutedByThisReviewer": false,
-    "priorLinksReanchoredByIdenticalLines": 197,
-    "lowIdentityMappings": 0,
-    "errors": [],
-    "assignedMarkdownFiles": 6,
-    "requiresManualReviewAnchorsResolvedInAdditional01": 10,
-    "finalAssignedSourceLinkCount": 341,
-    "integratedManualSourceLinkCount": 1164,
-    "integratedManualReportPassed": true,
-    "finalReportSourceRangesRecheckedAfterParentFix": true,
-    "reportRegeneratedCoverageHashRecheckedAt": "2026-12-02T00:35:31.609175+00:00",
-    "finalReportOnlyHashAndSourceRangeRefresh": "2026-12-02T01:08:29.166369+00:00"
-  },
-  "sourceMutated": false,
-  "equipmentExecuted": false,
-  "vendorDllLoaded": false,
-  "aeroScriptExecuted": false,
-  "sharedPublishedByThisReviewer": false,
-  "limitations": [
-    "Static targeted reading, not every UI line or every scenario executed.",
-    "No production app build, WPF render, motion/Vision/equipment or real large-board timing run by this reviewer.",
-    "Parent integration owns full reference generation, complete link/render validation and publication.",
-    "Source APIs, current XAML composition, test seams, and active provider route are explicitly distinguished; no inferred E2E validation from Controller-only tests."
   ],
-  "sourceReadback": {
-    "head": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
-    "status": "",
-    "clean": true
+  "historicalExecutionSeparation": {
+    "currentDate": "2026-12-04",
+    "currentSource": "1ae1e0ec14397888be6f3d084c575f7c210c34af",
+    "coreExecutedThisRun": false,
+    "controllerExecutedThisRun": false,
+    "currentCoreControllerExecutionCount": 0,
+    "pastCoreControllerDate": "2026-12-02",
+    "pastCoreControllerSource": "20f78e62955134bfb69f97bca39bf93ccfaaa30f",
+    "pastCorePassedCount": 300,
+    "pastControllerResult": "CS0246 missing ST_REVIEW_RESULT_LEVEL_SETTINGS, three errors in synthetic stub harness; not equipment build",
+    "chapter09LogRegressionSource": "334b359",
+    "chapter09LogRegressionRerunThisRun": false,
+    "evidencePolicy": "과거 Shared Commit 고정 HTTPS 또는 inline history 경로만 사용; fresh staging에 없는 상대 history 링크 없음"
   },
-  "additionalOwnership": "Parent assigned 01-startup manual current claims and10 changed-source anchors for direct review.",
-  "finalManualAudit": "manual-integrated-validation.json",
-  "manualFrozen": true,
-  "reviewedActiveCompositionAndProviderFiles": [
-    "Drilling.UI/Views/CCorrectionView.xaml actual composition inspection",
-    "Drilling.UI/Menu/Menus/CMenuReview.SampleOffsetApply.cs active call-path static inspection"
-  ]
+  "mutualCrosscheck": {
+    "reviewer": "/root/edge_masking_geometry_1127",
+    "architectureSections": [
+      "02 current display cache vs LoadLatest",
+      "03 plan and selection cache",
+      "06 binding/polling/overlays",
+      "07 immutable IsSelected highlight static candidate",
+      "11 Sample visibility and Configure"
+    ],
+    "architectureRequiredContradictions": 0,
+    "minorClarificationResolved": "06 Mermaid 최종 실행 경로에 provider와 Controller 및 writer를 명시",
+    "reviewSectionsIndependentlyRead": [
+      "04 current cache caller table, tuple, previous snapshot SHA, active LoadLatest and expected-basis check",
+      "08 current visible-surface Configure, Sample B actual LoadLatest, past Core/Controller 12/02 source20f/current0",
+      "05 unchanged formulas versus anonymized Align setting changes and header-only coverage"
+    ],
+    "reviewRequiredContradictions": 0,
+    "recordValueInspection": "운영 계수·레코드는 본 담당이 열람하지 않았고 다른 담당의 익명 집계/헤더 근거만 교차검토"
+  }
 }

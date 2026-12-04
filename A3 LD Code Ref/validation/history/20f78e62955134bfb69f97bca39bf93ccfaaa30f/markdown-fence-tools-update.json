@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "a3-markdown-fence-tools-update/1",
+  "passed": true,
+  "version": "12.02.0",
+  "toolFiles": 9,
+  "copiedChangedTools": [
+    "build_reference.py",
+    "README.md",
+    "test_reference.py",
+    "UPDATE_POLICY.md"
+  ],
+  "before": [
+    {
+      "path": "build_reference.py",
+      "sha256": "13679b92391d47959239db6863fae360f43a214759c2bc03e97eef26cb474775",
+      "bytes": 62068
+    },
+    {
+      "path": "README.md",
+      "sha256": "c37f08b72967c1375e15855de79c8cf065414defde85f71817b60e4d7de4b87b",
+      "bytes": 12366
+    },
+    {
+      "path": "SymbolExtractor/NuGet.config",
+      "sha256": "2142cfb2dfa2c7feefbe40fabcc68b0dfecadafa99a1db9b70239d977cf2a7ef",
+      "bytes": 113
+    },
+    {
+      "path": "SymbolExtractor/Program.cs",
+      "sha256": "4a8e8f2c90ec311ef0390c2f13da76667decc565f49ce20c3d55bcecbff5bfcf",
+      "bytes": 56997
+    },
+    {
+      "path": "SymbolExtractor/README.md",
+      "sha256": "8b3627332ef7082b631276ad45336e8e1404e6a5fd2b1d12f7650706cf9a5169",
+      "bytes": 3742
+    },
+    {
+      "path": "SymbolExtractor/SymbolExtractor.csproj",
+      "sha256": "a1dee25173167382dce37c659771e123d8badae495bf4ff29e8868e0cf7734e7",
+      "bytes": 690
+    },
+    {
+      "path": "test_reference.py",
+      "sha256": "10814b6a340ef0e9ba03993dd8d29e52e389d23b7ab24efd5d91c1e86750d634",
+      "bytes": 23422
+    },
+    {
+      "path": "UPDATE_POLICY.md",
+      "sha256": "679263a1f3b4980ad04c084dd98fa9b8ce939f5240f189dfc031c4c49d4e6baa",
+      "bytes": 8775
+    },
+    {
+      "path": "validate_reference.py",
+      "sha256": "7810d31a222db8a7b974bf02fdf0b065fc716461bb0d26f9cf35b1bf581e6ed6",
+      "bytes": 22822
+    }
+  ],
+  "after": [
+    {
+      "path": "build_reference.py",
+      "sha256": "9327bcbb1237a2de01c846febcd83375f34cfd3fa414e0a3de433925feff6bd6",
+      "bytes": 62085
+    },
+    {
+      "path": "README.md",
+      "sha256": "7afad67f07167205cbdd7ca9e27fb0364abd75a7811fe581a3f7ee8e6ee50233",
+      "bytes": 12739
+    },
+    {
+      "path": "SymbolExtractor/NuGet.config",
+      "sha256": "2142cfb2dfa2c7feefbe40fabcc68b0dfecadafa99a1db9b70239d977cf2a7ef",
+      "bytes": 113
+    },
+    {
+      "path": "SymbolExtractor/Program.cs",
+      "sha256": "4a8e8f2c90ec311ef0390c2f13da76667decc565f49ce20c3d55bcecbff5bfcf",
+      "bytes": 56997
+    },
+    {
+      "path": "SymbolExtractor/README.md",
+      "sha256": "8b3627332ef7082b631276ad45336e8e1404e6a5fd2b1d12f7650706cf9a5169",
+      "bytes": 3742
+    },
+    {
+      "path": "SymbolExtractor/SymbolExtractor.csproj",
+      "sha256": "a1dee25173167382dce37c659771e123d8badae495bf4ff29e8868e0cf7734e7",
+      "bytes": 690
+    },
+    {
+      "path": "test_reference.py",
+      "sha256": "49700d40fa87538e9f113b064635a9e079856793f17deb8b076811614026a0a0",
+      "bytes": 24567
+    },
+    {
+      "path": "UPDATE_POLICY.md",
+      "sha256": "f46baf5d08cb63820d221fad99da40c2454be28b0063428e8d8e55d863f5f9dc",
+      "bytes": 9104
+    },
+    {
+      "path": "validate_reference.py",
+      "sha256": "7810d31a222db8a7b974bf02fdf0b065fc716461bb0d26f9cf35b1bf581e6ed6",
+      "bytes": 22822
+    }
+  ],
+  "allRootAndStagingHashesEqual": true,
+  "normalizerScope": "Only staging/tools; no entire output normalization repeated."
+}

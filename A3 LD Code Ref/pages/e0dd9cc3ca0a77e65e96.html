@@ -1,13 +1,13 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.File/Product/CProductFile.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.File/Product/CProductFile.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs">Git 원본</a></p><h1>Drilling.File/Product/CProductFile.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.File/Product/CProductFile.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.File/Product/CProductFile.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs">Git 원본</a></p><h1>Drilling.File/Product/CProductFile.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
+<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
 <tr><td>원본 SHA256</td><td>450b06158f48549c563ec41a8ef58a22614382b29effa8361879af0bcf1d2900</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
 <tr><td>원본 크기/행</td><td>21,739 bytes / 497 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>정의·설정·레시피·결과·스크립트의 파일 입출력과 데이터 형식을 담당합니다. 저장 필드를 통신 송신 필드로 단정하지 않습니다.</p>
@@ -75,7 +75,7 @@
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L8">FieldDeclaration <code>DefaultReviewBeamNo</code> · L8–8</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L8-L8">Drilling.File/Product/CProductFile.cs:8–8</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L8-L8">Drilling.File/Product/CProductFile.cs:8–8</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Product.CProductFile.DefaultReviewBeamNo</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -89,7 +89,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L9">FieldDeclaration <code>ActiveHeaders</code> · L9–9</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L9-L9">Drilling.File/Product/CProductFile.cs:9–9</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L9-L9">Drilling.File/Product/CProductFile.cs:9–9</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.File.Product.CProductFile.ActiveHeaders</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
@@ -103,7 +103,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L10">FieldDeclaration <code>HistoryHeaders</code> · L10–10</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L10-L10">Drilling.File/Product/CProductFile.cs:10–10</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L10-L10">Drilling.File/Product/CProductFile.cs:10–10</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyList&lt;string&gt; Drilling.File.Product.CProductFile.HistoryHeaders</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static, readonly</td></tr>
@@ -117,7 +117,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L11">FieldDeclaration <code>_productRoot</code> · L11–11</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L11-L11">Drilling.File/Product/CProductFile.cs:11–11</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L11-L11">Drilling.File/Product/CProductFile.cs:11–11</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile._productRoot</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, readonly</td></tr>
@@ -138,7 +138,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L12">MethodDeclaration <code>LoadActive</code> · L12–39</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L12-L39">Drilling.File/Product/CProductFile.cs:12–39</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L12-L39">Drilling.File/Product/CProductFile.cs:12–39</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;Drilling.Common.Product.ST_PRODUCT_DATA?&gt; Drilling.File.Product.CProductFile.LoadActive(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override</td></tr>
@@ -151,13 +151,13 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L41-L41">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:41–41</a></td><td>store.LoadActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L53-L53">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:53–53</a></td><td>store.LoadActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L55-L55">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:55–55</a></td><td>store.LoadActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L63-L63">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:63–63</a></td><td>store.LoadActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L64-L64">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:64–64</a></td><td>store.LoadActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L73-L73">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:73–73</a></td><td>store.LoadActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L75-L75">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:75–75</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L41-L41">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:41–41</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L53-L53">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:53–53</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L55-L55">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:55–55</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L63-L63">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:63–63</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L64-L64">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:64–64</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L73-L73">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:73–73</a></td><td>store.LoadActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L75-L75">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:75–75</a></td><td>store.LoadActive</td><td>True</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -213,7 +213,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L27">LocalFunctionStatement <code>MatchesItem</code> · L27–30</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L27-L30">Drilling.File/Product/CProductFile.cs:27–30</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L27-L30">Drilling.File/Product/CProductFile.cs:27–30</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesItem(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -238,7 +238,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L41">MethodDeclaration <code>LoadCompactActive</code> · L41–96</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L41-L96">Drilling.File/Product/CProductFile.cs:41–96</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L41-L96">Drilling.File/Product/CProductFile.cs:41–96</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Product.ST_PRODUCT_DATA? Drilling.File.Product.CProductFile.LoadCompactActive(System.Collections.Generic.IReadOnlyList&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -251,7 +251,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L37-L37">Drilling.File/Product/CProductFile.cs:37–37</a></td><td>LoadCompactActive</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L37-L37">Drilling.File/Product/CProductFile.cs:37–37</a></td><td>LoadCompactActive</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -371,7 +371,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L52">LocalFunctionStatement <code>ShouldIncludeItem</code> · L52–55</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L52-L55">Drilling.File/Product/CProductFile.cs:52–55</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L52-L55">Drilling.File/Product/CProductFile.cs:52–55</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -394,7 +394,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L68">LocalFunctionStatement <code>SelectName</code> · L68–71</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L68-L71">Drilling.File/Product/CProductFile.cs:68–71</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L68-L71">Drilling.File/Product/CProductFile.cs:68–71</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectName(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -412,7 +412,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L73">LocalFunctionStatement <code>SelectValue</code> · L73–76</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L73-L76">Drilling.File/Product/CProductFile.cs:73–76</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L73-L76">Drilling.File/Product/CProductFile.cs:73–76</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectValue(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -435,7 +435,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L98">MethodDeclaration <code>SaveActive</code> · L98–169</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L98-L169">Drilling.File/Product/CProductFile.cs:98–169</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L98-L169">Drilling.File/Product/CProductFile.cs:98–169</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.SaveActive(Drilling.Common.Product.ST_PRODUCT_DATA, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override</td></tr>
@@ -449,12 +449,12 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L41-L41">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:41–41</a></td><td>store.SaveActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L53-L53">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:53–53</a></td><td>store.SaveActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L55-L55">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:55–55</a></td><td>store.SaveActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L64-L64">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:64–64</a></td><td>store.SaveActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L73-L73">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:73–73</a></td><td>store.SaveActive</td><td>True</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L75-L75">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:75–75</a></td><td>store.SaveActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L41-L41">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:41–41</a></td><td>store.SaveActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L53-L53">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:53–53</a></td><td>store.SaveActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L55-L55">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:55–55</a></td><td>store.SaveActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L64-L64">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:64–64</a></td><td>store.SaveActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L73-L73">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:73–73</a></td><td>store.SaveActive</td><td>True</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs#L75-L75">tests/ManualInspection/BackendReadHarness/MasterCompatibilityCases.cs:75–75</a></td><td>store.SaveActive</td><td>True</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -593,7 +593,7 @@
  M --&gt;|포함| N2</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L107">LocalFunctionStatement <code>ShouldIncludeItem</code> · L107–110</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L107-L110">Drilling.File/Product/CProductFile.cs:107–110</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L107-L110">Drilling.File/Product/CProductFile.cs:107–110</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -616,7 +616,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L112">LocalFunctionStatement <code>SelectKey</code> · L112–115</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L112-L115">Drilling.File/Product/CProductFile.cs:112–115</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L112-L115">Drilling.File/Product/CProductFile.cs:112–115</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectKey(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -634,7 +634,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L117">LocalFunctionStatement <code>BuildRecipeParameterCompactRow</code> · L117–120</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L117-L120">Drilling.File/Product/CProductFile.cs:117–120</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L117-L120">Drilling.File/Product/CProductFile.cs:117–120</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; BuildRecipeParameterCompactRow(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -657,7 +657,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L147">LocalFunctionStatement <code>SelectCellNo</code> · L147–150</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L147-L150">Drilling.File/Product/CProductFile.cs:147–150</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L147-L150">Drilling.File/Product/CProductFile.cs:147–150</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int SelectCellNo(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -675,7 +675,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L152">LocalFunctionStatement <code>SelectShotKey</code> · L152–155</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L152-L155">Drilling.File/Product/CProductFile.cs:152–155</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L152-L155">Drilling.File/Product/CProductFile.cs:152–155</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectShotKey(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -693,7 +693,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L171">MethodDeclaration <code>WriteActiveProductAtomically</code> · L171–191</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L171-L191">Drilling.File/Product/CProductFile.cs:171–191</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L171-L191">Drilling.File/Product/CProductFile.cs:171–191</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Product.CProductFile.WriteActiveProductAtomically(System.Collections.Generic.IReadOnlyList&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -706,7 +706,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L167-L167">Drilling.File/Product/CProductFile.cs:167–167</a></td><td>WriteActiveProductAtomically</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L167-L167">Drilling.File/Product/CProductFile.cs:167–167</a></td><td>WriteActiveProductAtomically</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -749,7 +749,7 @@
  N0 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L193">MethodDeclaration <code>ClearActive</code> · L193–198</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L193-L198">Drilling.File/Product/CProductFile.cs:193–198</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L193-L198">Drilling.File/Product/CProductFile.cs:193–198</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.ClearActive(System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override</td></tr>
@@ -776,7 +776,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L200">MethodDeclaration <code>AppendHistory</code> · L200–212</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L200-L212">Drilling.File/Product/CProductFile.cs:200–212</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L200-L212">Drilling.File/Product/CProductFile.cs:200–212</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task Drilling.File.Product.CProductFile.AppendHistory(Drilling.Common.Product.ST_PRODUCT_HISTORY, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override</td></tr>
@@ -824,7 +824,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L214">MethodDeclaration <code>LoadHistory</code> · L214–245</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L214-L245">Drilling.File/Product/CProductFile.cs:214–245</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L214-L245">Drilling.File/Product/CProductFile.cs:214–245</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Threading.Tasks.Task&lt;System.Collections.Generic.IReadOnlyList&lt;Drilling.Common.Product.ST_PRODUCT_HISTORY&gt;&gt; Drilling.File.Product.CProductFile.LoadHistory(int, int, System.Threading.CancellationToken)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, override</td></tr>
@@ -881,7 +881,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L218">LocalFunctionStatement <code>SelectValue</code> · L218–221</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L218-L221">Drilling.File/Product/CProductFile.cs:218–221</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L218-L221">Drilling.File/Product/CProductFile.cs:218–221</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTime SelectValue(int)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -904,7 +904,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L223">LocalFunctionStatement <code>SelectHistoryPath</code> · L223–226</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L223-L226">Drilling.File/Product/CProductFile.cs:223–226</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L223-L226">Drilling.File/Product/CProductFile.cs:223–226</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectHistoryPath(System.DateTime)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -929,7 +929,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L228">LocalFunctionStatement <code>ShouldIncludeItem</code> · L228–231</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L228-L231">Drilling.File/Product/CProductFile.cs:228–231</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L228-L231">Drilling.File/Product/CProductFile.cs:228–231</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(Drilling.Common.Product.ST_PRODUCT_HISTORY?)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -947,7 +947,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L233">LocalFunctionStatement <code>SelectItem</code> · L233–236</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L233-L236">Drilling.File/Product/CProductFile.cs:233–236</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L233-L236">Drilling.File/Product/CProductFile.cs:233–236</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Product.ST_PRODUCT_HISTORY SelectItem(Drilling.Common.Product.ST_PRODUCT_HISTORY?)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -965,7 +965,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L238">LocalFunctionStatement <code>SelectOccurredAt</code> · L238–241</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L238-L241">Drilling.File/Product/CProductFile.cs:238–241</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L238-L241">Drilling.File/Product/CProductFile.cs:238–241</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTimeOffset SelectOccurredAt(Drilling.Common.Product.ST_PRODUCT_HISTORY)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -983,7 +983,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L247">MethodDeclaration <code>GetActiveProductPath</code> · L247–250</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L247-L250">Drilling.File/Product/CProductFile.cs:247–250</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L247-L250">Drilling.File/Product/CProductFile.cs:247–250</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile.GetActiveProductPath()</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -992,9 +992,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L15-L15">Drilling.File/Product/CProductFile.cs:15–15</a></td><td>GetActiveProductPath</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L173-L173">Drilling.File/Product/CProductFile.cs:173–173</a></td><td>GetActiveProductPath</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L196-L196">Drilling.File/Product/CProductFile.cs:196–196</a></td><td>GetActiveProductPath</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L15-L15">Drilling.File/Product/CProductFile.cs:15–15</a></td><td>GetActiveProductPath</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L173-L173">Drilling.File/Product/CProductFile.cs:173–173</a></td><td>GetActiveProductPath</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L196-L196">Drilling.File/Product/CProductFile.cs:196–196</a></td><td>GetActiveProductPath</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1007,7 +1007,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L252">MethodDeclaration <code>GetHistoryPath</code> · L252–255</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L252-L255">Drilling.File/Product/CProductFile.cs:252–255</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L252-L255">Drilling.File/Product/CProductFile.cs:252–255</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile.GetHistoryPath(System.DateTimeOffset)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private</td></tr>
@@ -1020,8 +1020,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L203-L203">Drilling.File/Product/CProductFile.cs:203–203</a></td><td>GetHistoryPath</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L225-L225">Drilling.File/Product/CProductFile.cs:225–225</a></td><td>GetHistoryPath</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L203-L203">Drilling.File/Product/CProductFile.cs:203–203</a></td><td>GetHistoryPath</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L225-L225">Drilling.File/Product/CProductFile.cs:225–225</a></td><td>GetHistoryPath</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1036,7 +1036,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L257">MethodDeclaration <code>ValidateReview</code> · L257–268</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L257-L268">Drilling.File/Product/CProductFile.cs:257–268</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L257-L268">Drilling.File/Product/CProductFile.cs:257–268</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Product.CProductFile.ValidateReview(Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1049,7 +1049,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L67-L67">Drilling.File/Product/CProductFile.cs:67–67</a></td><td>ValidateReview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L67-L67">Drilling.File/Product/CProductFile.cs:67–67</a></td><td>ValidateReview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1074,7 +1074,7 @@
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L270">MethodDeclaration <code>ParseCompactReview</code> · L270–327</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L270-L327">Drilling.File/Product/CProductFile.cs:270–327</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L270-L327">Drilling.File/Product/CProductFile.cs:270–327</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Product.ST_PRODUCT_REVIEW_DATA Drilling.File.Product.CProductFile.ParseCompactReview(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1088,7 +1088,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L66-L66">Drilling.File/Product/CProductFile.cs:66–66</a></td><td>ParseCompactReview</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L66-L66">Drilling.File/Product/CProductFile.cs:66–66</a></td><td>ParseCompactReview</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1200,7 +1200,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L272">LocalFunctionStatement <code>ShouldIncludeItem</code> · L272–275</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L272-L275">Drilling.File/Product/CProductFile.cs:272–275</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L272-L275">Drilling.File/Product/CProductFile.cs:272–275</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool ShouldIncludeItem(System.Collections.Generic.KeyValuePair&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1223,7 +1223,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L277">LocalFunctionStatement <code>SelectCellNo</code> · L277–280</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L277-L280">Drilling.File/Product/CProductFile.cs:277–280</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L277-L280">Drilling.File/Product/CProductFile.cs:277–280</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int SelectCellNo(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1241,7 +1241,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L282">LocalFunctionStatement <code>SelectShotKey</code> · L282–285</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L282-L285">Drilling.File/Product/CProductFile.cs:282–285</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L282-L285">Drilling.File/Product/CProductFile.cs:282–285</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectShotKey(Drilling.Common.Product.ST_PRODUCT_REVIEW_RESULT)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1259,7 +1259,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L329">MethodDeclaration <code>ReadSection</code> · L329–357</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L329-L357">Drilling.File/Product/CProductFile.cs:329–357</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L329-L357">Drilling.File/Product/CProductFile.cs:329–357</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.Dictionary&lt;string, string&gt; Drilling.File.Product.CProductFile.ReadSection(System.Collections.Generic.IReadOnlyList&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1273,12 +1273,12 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L43-L43">Drilling.File/Product/CProductFile.cs:43–43</a></td><td>ReadSection</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L51-L51">Drilling.File/Product/CProductFile.cs:51–51</a></td><td>ReadSection</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L62-L62">Drilling.File/Product/CProductFile.cs:62–62</a></td><td>ReadSection</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L63-L63">Drilling.File/Product/CProductFile.cs:63–63</a></td><td>ReadSection</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L64-L64">Drilling.File/Product/CProductFile.cs:64–64</a></td><td>ReadSection</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L65-L65">Drilling.File/Product/CProductFile.cs:65–65</a></td><td>ReadSection</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L43-L43">Drilling.File/Product/CProductFile.cs:43–43</a></td><td>ReadSection</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L51-L51">Drilling.File/Product/CProductFile.cs:51–51</a></td><td>ReadSection</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L62-L62">Drilling.File/Product/CProductFile.cs:62–62</a></td><td>ReadSection</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L63-L63">Drilling.File/Product/CProductFile.cs:63–63</a></td><td>ReadSection</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L64-L64">Drilling.File/Product/CProductFile.cs:64–64</a></td><td>ReadSection</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L65-L65">Drilling.File/Product/CProductFile.cs:65–65</a></td><td>ReadSection</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1297,7 +1297,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L331">LocalFunctionStatement <code>MatchesSectionType</code> · L331–334</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L331-L334">Drilling.File/Product/CProductFile.cs:331–334</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L331-L334">Drilling.File/Product/CProductFile.cs:331–334</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool MatchesSectionType(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1322,7 +1322,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L336">LocalFunctionStatement <code>HasSectionName</code> · L336–339</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L336-L339">Drilling.File/Product/CProductFile.cs:336–339</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L336-L339">Drilling.File/Product/CProductFile.cs:336–339</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool HasSectionName(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1347,7 +1347,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L341">LocalFunctionStatement <code>SelectGroupKey</code> · L341–344</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L341-L344">Drilling.File/Product/CProductFile.cs:341–344</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L341-L344">Drilling.File/Product/CProductFile.cs:341–344</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectGroupKey(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1370,7 +1370,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L346">LocalFunctionStatement <code>SelectKey</code> · L346–349</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L346-L349">Drilling.File/Product/CProductFile.cs:346–349</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L346-L349">Drilling.File/Product/CProductFile.cs:346–349</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectKey(System.Linq.IGrouping&lt;string, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1388,7 +1388,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L351">LocalFunctionStatement <code>SelectValue</code> · L351–354</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L351-L354">Drilling.File/Product/CProductFile.cs:351–354</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L351-L354">Drilling.File/Product/CProductFile.cs:351–354</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string SelectValue(System.Linq.IGrouping&lt;string, System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private /</td></tr>
@@ -1413,7 +1413,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L359">MethodDeclaration <code>ReadAny</code> · L359–370</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L359-L370">Drilling.File/Product/CProductFile.cs:359–370</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L359-L370">Drilling.File/Product/CProductFile.cs:359–370</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile.ReadAny(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;, params string[])</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1427,36 +1427,36 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L44-L44">Drilling.File/Product/CProductFile.cs:44–44</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L75-L75">Drilling.File/Product/CProductFile.cs:75–75</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L80-L80">Drilling.File/Product/CProductFile.cs:80–80</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L81-L81">Drilling.File/Product/CProductFile.cs:81–81</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L86-L86">Drilling.File/Product/CProductFile.cs:86–86</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L87-L87">Drilling.File/Product/CProductFile.cs:87–87</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L88-L88">Drilling.File/Product/CProductFile.cs:88–88</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L89-L89">Drilling.File/Product/CProductFile.cs:89–89</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L90-L90">Drilling.File/Product/CProductFile.cs:90–90</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L303-L303">Drilling.File/Product/CProductFile.cs:303–303</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L304-L304">Drilling.File/Product/CProductFile.cs:304–304</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L305-L305">Drilling.File/Product/CProductFile.cs:305–305</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L306-L306">Drilling.File/Product/CProductFile.cs:306–306</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L307-L307">Drilling.File/Product/CProductFile.cs:307–307</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L308-L308">Drilling.File/Product/CProductFile.cs:308–308</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L312-L312">Drilling.File/Product/CProductFile.cs:312–312</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L313-L313">Drilling.File/Product/CProductFile.cs:313–313</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L316-L316">Drilling.File/Product/CProductFile.cs:316–316</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L317-L317">Drilling.File/Product/CProductFile.cs:317–317</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L318-L318">Drilling.File/Product/CProductFile.cs:318–318</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L319-L319">Drilling.File/Product/CProductFile.cs:319–319</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L320-L320">Drilling.File/Product/CProductFile.cs:320–320</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L321-L321">Drilling.File/Product/CProductFile.cs:321–321</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L322-L322">Drilling.File/Product/CProductFile.cs:322–322</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L323-L323">Drilling.File/Product/CProductFile.cs:323–323</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L324-L324">Drilling.File/Product/CProductFile.cs:324–324</a></td><td>ReadAny</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L325-L325">Drilling.File/Product/CProductFile.cs:325–325</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L44-L44">Drilling.File/Product/CProductFile.cs:44–44</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L75-L75">Drilling.File/Product/CProductFile.cs:75–75</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L80-L80">Drilling.File/Product/CProductFile.cs:80–80</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L81-L81">Drilling.File/Product/CProductFile.cs:81–81</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L86-L86">Drilling.File/Product/CProductFile.cs:86–86</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L87-L87">Drilling.File/Product/CProductFile.cs:87–87</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L88-L88">Drilling.File/Product/CProductFile.cs:88–88</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L89-L89">Drilling.File/Product/CProductFile.cs:89–89</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L90-L90">Drilling.File/Product/CProductFile.cs:90–90</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L303-L303">Drilling.File/Product/CProductFile.cs:303–303</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L304-L304">Drilling.File/Product/CProductFile.cs:304–304</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L305-L305">Drilling.File/Product/CProductFile.cs:305–305</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L306-L306">Drilling.File/Product/CProductFile.cs:306–306</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L307-L307">Drilling.File/Product/CProductFile.cs:307–307</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L308-L308">Drilling.File/Product/CProductFile.cs:308–308</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L312-L312">Drilling.File/Product/CProductFile.cs:312–312</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L313-L313">Drilling.File/Product/CProductFile.cs:313–313</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L316-L316">Drilling.File/Product/CProductFile.cs:316–316</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L317-L317">Drilling.File/Product/CProductFile.cs:317–317</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L318-L318">Drilling.File/Product/CProductFile.cs:318–318</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L319-L319">Drilling.File/Product/CProductFile.cs:319–319</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L320-L320">Drilling.File/Product/CProductFile.cs:320–320</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L321-L321">Drilling.File/Product/CProductFile.cs:321–321</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L322-L322">Drilling.File/Product/CProductFile.cs:322–322</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L323-L323">Drilling.File/Product/CProductFile.cs:323–323</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L324-L324">Drilling.File/Product/CProductFile.cs:324–324</a></td><td>ReadAny</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L325-L325">Drilling.File/Product/CProductFile.cs:325–325</a></td><td>ReadAny</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1479,7 +1479,7 @@
  N0 --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L372">MethodDeclaration <code>AddCompactRow</code> · L372–375</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L372-L375">Drilling.File/Product/CProductFile.cs:372–375</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L372-L375">Drilling.File/Product/CProductFile.cs:372–375</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Product.CProductFile.AddCompactRow(System.Collections.Generic.ICollection&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;, string, string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1495,33 +1495,33 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L104-L104">Drilling.File/Product/CProductFile.cs:104–104</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L123-L123">Drilling.File/Product/CProductFile.cs:123–123</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L124-L124">Drilling.File/Product/CProductFile.cs:124–124</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L125-L125">Drilling.File/Product/CProductFile.cs:125–125</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L126-L126">Drilling.File/Product/CProductFile.cs:126–126</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L127-L127">Drilling.File/Product/CProductFile.cs:127–127</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L128-L128">Drilling.File/Product/CProductFile.cs:128–128</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L129-L129">Drilling.File/Product/CProductFile.cs:129–129</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L130-L130">Drilling.File/Product/CProductFile.cs:130–130</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L131-L131">Drilling.File/Product/CProductFile.cs:131–131</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L132-L132">Drilling.File/Product/CProductFile.cs:132–132</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L133-L133">Drilling.File/Product/CProductFile.cs:133–133</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L134-L134">Drilling.File/Product/CProductFile.cs:134–134</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L135-L135">Drilling.File/Product/CProductFile.cs:135–135</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L136-L136">Drilling.File/Product/CProductFile.cs:136–136</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L137-L137">Drilling.File/Product/CProductFile.cs:137–137</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L138-L138">Drilling.File/Product/CProductFile.cs:138–138</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L139-L139">Drilling.File/Product/CProductFile.cs:139–139</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L140-L140">Drilling.File/Product/CProductFile.cs:140–140</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L141-L141">Drilling.File/Product/CProductFile.cs:141–141</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L144-L144">Drilling.File/Product/CProductFile.cs:144–144</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L159-L159">Drilling.File/Product/CProductFile.cs:159–159</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L160-L160">Drilling.File/Product/CProductFile.cs:160–160</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L161-L161">Drilling.File/Product/CProductFile.cs:161–161</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L162-L162">Drilling.File/Product/CProductFile.cs:162–162</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L163-L163">Drilling.File/Product/CProductFile.cs:163–163</a></td><td>AddCompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L164-L164">Drilling.File/Product/CProductFile.cs:164–164</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L104-L104">Drilling.File/Product/CProductFile.cs:104–104</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L123-L123">Drilling.File/Product/CProductFile.cs:123–123</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L124-L124">Drilling.File/Product/CProductFile.cs:124–124</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L125-L125">Drilling.File/Product/CProductFile.cs:125–125</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L126-L126">Drilling.File/Product/CProductFile.cs:126–126</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L127-L127">Drilling.File/Product/CProductFile.cs:127–127</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L128-L128">Drilling.File/Product/CProductFile.cs:128–128</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L129-L129">Drilling.File/Product/CProductFile.cs:129–129</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L130-L130">Drilling.File/Product/CProductFile.cs:130–130</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L131-L131">Drilling.File/Product/CProductFile.cs:131–131</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L132-L132">Drilling.File/Product/CProductFile.cs:132–132</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L133-L133">Drilling.File/Product/CProductFile.cs:133–133</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L134-L134">Drilling.File/Product/CProductFile.cs:134–134</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L135-L135">Drilling.File/Product/CProductFile.cs:135–135</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L136-L136">Drilling.File/Product/CProductFile.cs:136–136</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L137-L137">Drilling.File/Product/CProductFile.cs:137–137</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L138-L138">Drilling.File/Product/CProductFile.cs:138–138</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L139-L139">Drilling.File/Product/CProductFile.cs:139–139</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L140-L140">Drilling.File/Product/CProductFile.cs:140–140</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L141-L141">Drilling.File/Product/CProductFile.cs:141–141</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L144-L144">Drilling.File/Product/CProductFile.cs:144–144</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L159-L159">Drilling.File/Product/CProductFile.cs:159–159</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L160-L160">Drilling.File/Product/CProductFile.cs:160–160</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L161-L161">Drilling.File/Product/CProductFile.cs:161–161</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L162-L162">Drilling.File/Product/CProductFile.cs:162–162</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L163-L163">Drilling.File/Product/CProductFile.cs:163–163</a></td><td>AddCompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L164-L164">Drilling.File/Product/CProductFile.cs:164–164</a></td><td>AddCompactRow</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1535,7 +1535,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L377">MethodDeclaration <code>CompactRow</code> · L377–385</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L377-L385">Drilling.File/Product/CProductFile.cs:377–385</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L377-L385">Drilling.File/Product/CProductFile.cs:377–385</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.File.Product.CProductFile.CompactRow(string, string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1550,8 +1550,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L119-L119">Drilling.File/Product/CProductFile.cs:119–119</a></td><td>CompactRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L374-L374">Drilling.File/Product/CProductFile.cs:374–374</a></td><td>CompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L119-L119">Drilling.File/Product/CProductFile.cs:119–119</a></td><td>CompactRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L374-L374">Drilling.File/Product/CProductFile.cs:374–374</a></td><td>CompactRow</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1567,7 +1567,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L387">MethodDeclaration <code>IsCompactProductCoreName</code> · L387–390</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L387-L390">Drilling.File/Product/CProductFile.cs:387–390</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L387-L390">Drilling.File/Product/CProductFile.cs:387–390</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.File.Product.CProductFile.IsCompactProductCoreName(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1580,7 +1580,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L109-L109">Drilling.File/Product/CProductFile.cs:109–109</a></td><td>IsCompactProductCoreName</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L109-L109">Drilling.File/Product/CProductFile.cs:109–109</a></td><td>IsCompactProductCoreName</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1595,7 +1595,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L392">MethodDeclaration <code>DefaultText</code> · L392–395</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L392-L395">Drilling.File/Product/CProductFile.cs:392–395</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L392-L395">Drilling.File/Product/CProductFile.cs:392–395</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile.DefaultText(string, string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1609,8 +1609,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L87-L87">Drilling.File/Product/CProductFile.cs:87–87</a></td><td>DefaultText</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>DefaultText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L87-L87">Drilling.File/Product/CProductFile.cs:87–87</a></td><td>DefaultText</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>DefaultText</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1624,7 +1624,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L397">MethodDeclaration <code>ParseInt</code> · L397–400</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L397-L400">Drilling.File/Product/CProductFile.cs:397–400</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L397-L400">Drilling.File/Product/CProductFile.cs:397–400</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int Drilling.File.Product.CProductFile.ParseInt(string, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1638,12 +1638,12 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L303-L303">Drilling.File/Product/CProductFile.cs:303–303</a></td><td>ParseInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L304-L304">Drilling.File/Product/CProductFile.cs:304–304</a></td><td>ParseInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L305-L305">Drilling.File/Product/CProductFile.cs:305–305</a></td><td>ParseInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L320-L320">Drilling.File/Product/CProductFile.cs:320–320</a></td><td>ParseInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L324-L324">Drilling.File/Product/CProductFile.cs:324–324</a></td><td>ParseInt</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L325-L325">Drilling.File/Product/CProductFile.cs:325–325</a></td><td>ParseInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L303-L303">Drilling.File/Product/CProductFile.cs:303–303</a></td><td>ParseInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L304-L304">Drilling.File/Product/CProductFile.cs:304–304</a></td><td>ParseInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L305-L305">Drilling.File/Product/CProductFile.cs:305–305</a></td><td>ParseInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L320-L320">Drilling.File/Product/CProductFile.cs:320–320</a></td><td>ParseInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L324-L324">Drilling.File/Product/CProductFile.cs:324–324</a></td><td>ParseInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L325-L325">Drilling.File/Product/CProductFile.cs:325–325</a></td><td>ParseInt</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1657,7 +1657,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L402">MethodDeclaration <code>ParseNullableInt</code> · L402–405</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L402-L405">Drilling.File/Product/CProductFile.cs:402–405</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L402-L405">Drilling.File/Product/CProductFile.cs:402–405</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>int? Drilling.File.Product.CProductFile.ParseNullableInt(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1670,7 +1670,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L321-L321">Drilling.File/Product/CProductFile.cs:321–321</a></td><td>ParseNullableInt</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L321-L321">Drilling.File/Product/CProductFile.cs:321–321</a></td><td>ParseNullableInt</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1684,7 +1684,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L407">MethodDeclaration <code>ParseNullableDouble</code> · L407–410</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L407-L410">Drilling.File/Product/CProductFile.cs:407–410</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L407-L410">Drilling.File/Product/CProductFile.cs:407–410</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double? Drilling.File.Product.CProductFile.ParseNullableDouble(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1697,12 +1697,12 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L88-L88">Drilling.File/Product/CProductFile.cs:88–88</a></td><td>ParseNullableDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L89-L89">Drilling.File/Product/CProductFile.cs:89–89</a></td><td>ParseNullableDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L90-L90">Drilling.File/Product/CProductFile.cs:90–90</a></td><td>ParseNullableDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ParseNullableDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L306-L306">Drilling.File/Product/CProductFile.cs:306–306</a></td><td>ParseNullableDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L307-L307">Drilling.File/Product/CProductFile.cs:307–307</a></td><td>ParseNullableDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L88-L88">Drilling.File/Product/CProductFile.cs:88–88</a></td><td>ParseNullableDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L89-L89">Drilling.File/Product/CProductFile.cs:89–89</a></td><td>ParseNullableDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L90-L90">Drilling.File/Product/CProductFile.cs:90–90</a></td><td>ParseNullableDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ParseNullableDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L306-L306">Drilling.File/Product/CProductFile.cs:306–306</a></td><td>ParseNullableDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L307-L307">Drilling.File/Product/CProductFile.cs:307–307</a></td><td>ParseNullableDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1716,7 +1716,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L412">MethodDeclaration <code>FormatDouble</code> · L412–415</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L412-L415">Drilling.File/Product/CProductFile.cs:412–415</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L412-L415">Drilling.File/Product/CProductFile.cs:412–415</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile.FormatDouble(double?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1729,10 +1729,10 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L125-L125">Drilling.File/Product/CProductFile.cs:125–125</a></td><td>FormatDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L126-L126">Drilling.File/Product/CProductFile.cs:126–126</a></td><td>FormatDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L127-L127">Drilling.File/Product/CProductFile.cs:127–127</a></td><td>FormatDouble</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L130-L130">Drilling.File/Product/CProductFile.cs:130–130</a></td><td>FormatDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L125-L125">Drilling.File/Product/CProductFile.cs:125–125</a></td><td>FormatDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L126-L126">Drilling.File/Product/CProductFile.cs:126–126</a></td><td>FormatDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L127-L127">Drilling.File/Product/CProductFile.cs:127–127</a></td><td>FormatDouble</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L130-L130">Drilling.File/Product/CProductFile.cs:130–130</a></td><td>FormatDouble</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1745,7 +1745,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L417">MethodDeclaration <code>ToHistoryRow</code> · L417–431</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L417-L431">Drilling.File/Product/CProductFile.cs:417–431</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L417-L431">Drilling.File/Product/CProductFile.cs:417–431</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt; Drilling.File.Product.CProductFile.ToHistoryRow(Drilling.Common.Product.ST_PRODUCT_HISTORY)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1758,8 +1758,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L207-L207">Drilling.File/Product/CProductFile.cs:207–207</a></td><td>ToHistoryRow</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L208-L208">Drilling.File/Product/CProductFile.cs:208–208</a></td><td>ToHistoryRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L207-L207">Drilling.File/Product/CProductFile.cs:207–207</a></td><td>ToHistoryRow</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L208-L208">Drilling.File/Product/CProductFile.cs:208–208</a></td><td>ToHistoryRow</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1783,7 +1783,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L433">MethodDeclaration <code>ParseHistory</code> · L433–451</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L433-L451">Drilling.File/Product/CProductFile.cs:433–451</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L433-L451">Drilling.File/Product/CProductFile.cs:433–451</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.Common.Product.ST_PRODUCT_HISTORY? Drilling.File.Product.CProductFile.ParseHistory(System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1833,7 +1833,7 @@
  M --&gt;|포함| N0</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L453">MethodDeclaration <code>WriteRowsAtomically</code> · L453–472</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L453-L472">Drilling.File/Product/CProductFile.cs:453–472</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L453-L472">Drilling.File/Product/CProductFile.cs:453–472</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Product.CProductFile.WriteRowsAtomically(string, System.Collections.Generic.IReadOnlyList&lt;string&gt;, System.Collections.Generic.IReadOnlyList&lt;System.Collections.Generic.IReadOnlyDictionary&lt;string, string&gt;&gt;)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1848,7 +1848,7 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L210-L210">Drilling.File/Product/CProductFile.cs:210–210</a></td><td>WriteRowsAtomically</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L210-L210">Drilling.File/Product/CProductFile.cs:210–210</a></td><td>WriteRowsAtomically</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1887,7 +1887,7 @@
  N0 --&gt;|포함| N3</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L474">MethodDeclaration <code>ParseEnum</code> · L474–478</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L474-L478">Drilling.File/Product/CProductFile.cs:474–478</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L474-L478">Drilling.File/Product/CProductFile.cs:474–478</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>T Drilling.File.Product.CProductFile.ParseEnum&lt;T&gt;(string, T)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1901,9 +1901,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L86-L86">Drilling.File/Product/CProductFile.cs:86–86</a></td><td>ParseEnum</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ParseEnum</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L312-L312">Drilling.File/Product/CProductFile.cs:312–312</a></td><td>ParseEnum</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L86-L86">Drilling.File/Product/CProductFile.cs:86–86</a></td><td>ParseEnum</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L92-L92">Drilling.File/Product/CProductFile.cs:92–92</a></td><td>ParseEnum</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L312-L312">Drilling.File/Product/CProductFile.cs:312–312</a></td><td>ParseEnum</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1917,7 +1917,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L480">MethodDeclaration <code>FormatDate</code> · L480–483</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L480-L483">Drilling.File/Product/CProductFile.cs:480–483</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L480-L483">Drilling.File/Product/CProductFile.cs:480–483</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>string Drilling.File.Product.CProductFile.FormatDate(System.DateTimeOffset?)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1930,8 +1930,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L144-L144">Drilling.File/Product/CProductFile.cs:144–144</a></td><td>FormatDate</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L421-L421">Drilling.File/Product/CProductFile.cs:421–421</a></td><td>FormatDate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L144-L144">Drilling.File/Product/CProductFile.cs:144–144</a></td><td>FormatDate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L421-L421">Drilling.File/Product/CProductFile.cs:421–421</a></td><td>FormatDate</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1944,7 +1944,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L485">MethodDeclaration <code>ParseDate</code> · L485–488</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L485-L488">Drilling.File/Product/CProductFile.cs:485–488</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L485-L488">Drilling.File/Product/CProductFile.cs:485–488</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>System.DateTimeOffset? Drilling.File.Product.CProductFile.ParseDate(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1957,8 +1957,8 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L313-L313">Drilling.File/Product/CProductFile.cs:313–313</a></td><td>ParseDate</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L435-L435">Drilling.File/Product/CProductFile.cs:435–435</a></td><td>ParseDate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L313-L313">Drilling.File/Product/CProductFile.cs:313–313</a></td><td>ParseDate</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L435-L435">Drilling.File/Product/CProductFile.cs:435–435</a></td><td>ParseDate</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
@@ -1972,7 +1972,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L490">MethodDeclaration <code>DeleteIfExists</code> · L490–496</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L490-L496">Drilling.File/Product/CProductFile.cs:490–496</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L490-L496">Drilling.File/Product/CProductFile.cs:490–496</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.File.Product.CProductFile.DeleteIfExists(string)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -1985,9 +1985,9 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L189-L189">Drilling.File/Product/CProductFile.cs:189–189</a></td><td>DeleteIfExists</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L196-L196">Drilling.File/Product/CProductFile.cs:196–196</a></td><td>DeleteIfExists</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/Product/CProductFile.cs#L470-L470">Drilling.File/Product/CProductFile.cs:470–470</a></td><td>DeleteIfExists</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L189-L189">Drilling.File/Product/CProductFile.cs:189–189</a></td><td>DeleteIfExists</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L196-L196">Drilling.File/Product/CProductFile.cs:196–196</a></td><td>DeleteIfExists</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/Product/CProductFile.cs#L470-L470">Drilling.File/Product/CProductFile.cs:470–470</a></td><td>DeleteIfExists</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>

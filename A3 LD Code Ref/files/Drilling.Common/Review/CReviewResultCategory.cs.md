@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 0f1c8779d89b63830a1164f8d7a2848a1ebf0ef9bc18d7819ac3c90a59f47e20 |
 | 파일 분류 | code |
 | 원본 크기/행 | 728 bytes / 20 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewResultCategory.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewResultCategory.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -36,7 +36,7 @@
 
 ### PropertyDeclaration `ManualTypes` · L5–6
 
-[Drilling.Common/Review/CReviewResultCategory.cs:5–6](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewResultCategory.cs#L5-L6)
+[Drilling.Common/Review/CReviewResultCategory.cs:5–6](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewResultCategory.cs#L5-L6)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -63,7 +63,7 @@
 
 ### GetAccessorDeclaration `get_ManualTypes` · L5–5
 
-[Drilling.Common/Review/CReviewResultCategory.cs:5–5](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewResultCategory.cs#L5-L5)
+[Drilling.Common/Review/CReviewResultCategory.cs:5–5](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewResultCategory.cs#L5-L5)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -78,7 +78,7 @@
 
 ### MethodDeclaration `Manual` · L8–16
 
-[Drilling.Common/Review/CReviewResultCategory.cs:8–16](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewResultCategory.cs#L8-L16)
+[Drilling.Common/Review/CReviewResultCategory.cs:8–16](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewResultCategory.cs#L8-L16)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -97,16 +97,16 @@
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1583–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1583-L1583) | CReviewResultCategory.Manual | False |
-| [Drilling.Common/Review/CReviewManager.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1589-L1589) | CReviewResultCategory.Manual | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs#L114-L114) | CReviewResultCategory.Manual | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs#L141-L141) | CReviewResultCategory.Manual | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs#L145-L145) | CReviewResultCategory.Manual | False |
-| [Drilling.File/ReviewResult/CReviewResultFile.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.File/ReviewResult/CReviewResultFile.cs#L143-L143) | CReviewResultCategory.Manual | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L372-L372) | CReviewResultCategory.Manual | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L502-L502) | CReviewResultCategory.Manual | False |
-| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L514-L514) | CReviewResultCategory.Manual | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L376-L376) | CReviewResultCategory.Manual | False |
+| [Drilling.Common/Review/CReviewManager.cs:1583–1583](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1583-L1583) | CReviewResultCategory.Manual | False |
+| [Drilling.Common/Review/CReviewManager.cs:1589–1589](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1589-L1589) | CReviewResultCategory.Manual | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs:114–114](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs#L114-L114) | CReviewResultCategory.Manual | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs:141–141](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs#L141-L141) | CReviewResultCategory.Manual | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs:145–145](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.Catalog.cs#L145-L145) | CReviewResultCategory.Manual | False |
+| [Drilling.File/ReviewResult/CReviewResultFile.cs:143–143](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.File/ReviewResult/CReviewResultFile.cs#L143-L143) | CReviewResultCategory.Manual | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:372–372](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L372-L372) | CReviewResultCategory.Manual | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:502–502](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L502-L502) | CReviewResultCategory.Manual | False |
+| [Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs:514–514](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuCorrection.ReviewData.cs#L514-L514) | CReviewResultCategory.Manual | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:376–376](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L376-L376) | CReviewResultCategory.Manual | False |
 
 호출하는 대상과 해석 범위:
 
@@ -134,7 +134,7 @@ flowchart TD
 
 ### MethodDeclaration `Normalize` · L18–19
 
-[Drilling.Common/Review/CReviewResultCategory.cs:18–19](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewResultCategory.cs#L18-L19)
+[Drilling.Common/Review/CReviewResultCategory.cs:18–19](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewResultCategory.cs#L18-L19)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -153,13 +153,13 @@ flowchart TD
 
 | 호출 파일/행 | 호출 표현식 | 런타임 분기 가능 |
 | --- | --- | --- |
-| [Drilling.Common/Review/CReviewManager.cs:1582–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewManager.cs#L1582-L1582) | CReviewResultCategory.Normalize | False |
-| [Drilling.Common/Review/CReviewResultCategory.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.Common/Review/CReviewResultCategory.cs#L8-L8) | Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L356-L356) | CReviewResultCategory.Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L364-L364) | CReviewResultCategory.Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L365-L365) | CReviewResultCategory.Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L366-L366) | CReviewResultCategory.Normalize | False |
-| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L383-L383) | CReviewResultCategory.Normalize | False |
+| [Drilling.Common/Review/CReviewManager.cs:1582–1582](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewManager.cs#L1582-L1582) | CReviewResultCategory.Normalize | False |
+| [Drilling.Common/Review/CReviewResultCategory.cs:8–8](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.Common/Review/CReviewResultCategory.cs#L8-L8) | Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:356–356](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L356-L356) | CReviewResultCategory.Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:364–364](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L364-L364) | CReviewResultCategory.Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:365–365](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L365-L365) | CReviewResultCategory.Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:366–366](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L366-L366) | CReviewResultCategory.Normalize | False |
+| [Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs:383–383](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuReview.SampleResultEdit.cs#L383-L383) | CReviewResultCategory.Normalize | False |
 
 호출하는 대상과 해석 범위:
 

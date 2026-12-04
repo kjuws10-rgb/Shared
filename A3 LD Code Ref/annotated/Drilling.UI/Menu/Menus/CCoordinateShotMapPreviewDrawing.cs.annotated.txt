@@ -1,6 +1,6 @@
 A3 LD Code Ref · 문서용 전체 주석 해설본
 원본: Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs
-Commit: 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+Commit: 1ae1e0ec14397888be6f3d084c575f7c210c34af
 각 L 행은 원본 행이며 // 해설은 구문 기반 보조 설명입니다. 행 끝의 ⟦EOL⟧ 표시는 원문에 없는 경계표시로, 이를 제거하면 끝 공백까지 원문 행을 복원할 수 있습니다. 이 사본을 빌드·장비 실행에 사용하지 마세요.
 
 // 해설 L1: 네임스페이스 또는 자원 사용 선언입니다: using System.Windows;
@@ -196,8 +196,8 @@ L000099 |  ⟦EOL⟧
 L000100 |             if (selectedShot is not null) ⟦EOL⟧
 // 해설 L101: 구문 블록 경계입니다 · 소속 Create.
 L000101 |             { ⟦EOL⟧
-// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: DrawSelectedShot(context, mapRect, cellWidth, cellHeight, selectedShot)
-L000102 |                 DrawSelectedShot(context, mapRect, cellWidth, cellHeight, selectedShot); ⟦EOL⟧
+// 해설 L102: 함수·델리게이트 또는 객체 생성자를 호출합니다: DrawSelectedShot(context, mapRect, cellWidth, cellHeight, selectedShot.GroupColumn, selectedShot.GroupRow)
+L000102 |                 DrawSelectedShot(context, mapRect, cellWidth, cellHeight, selectedShot.GroupColumn, selectedShot.GroupRow); ⟦EOL⟧
 // 해설 L103: 구문 블록 경계입니다 · 소속 Create.
 L000103 |             } ⟦EOL⟧
 L000104 |  ⟦EOL⟧
@@ -221,221 +221,256 @@ L000113 |         return new ST_COORDINATE_SHOT_MAP_RENDER(image, size.Width, si
 // 해설 L114: 구문 블록 경계입니다 · 소속 Create.
 L000114 |     } ⟦EOL⟧
 L000115 |  ⟦EOL⟧
-// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000116 |     public static bool TryResolveShot( ⟦EOL⟧
-// 해설 L117: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000117 |         double x, ⟦EOL⟧
-// 해설 L118: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000118 |         double y, ⟦EOL⟧
-// 해설 L119: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000119 |         int groupCountX, ⟦EOL⟧
-// 해설 L120: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000120 |         int groupCountY, ⟦EOL⟧
-// 해설 L121: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000121 |         out int groupColumn, ⟦EOL⟧
-// 해설 L122: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
-L000122 |         out int groupRow) ⟦EOL⟧
-// 해설 L123: 구문 블록 경계입니다 · 소속 TryResolveShot.
-L000123 |     { ⟦EOL⟧
-// 해설 L124: 값을 대상에 대입합니다: groupColumn = -1
-L000124 |         groupColumn = -1; ⟦EOL⟧
-// 해설 L125: 값을 대상에 대입합니다: groupRow = -1
-L000125 |         groupRow = -1; ⟦EOL⟧
-// 해설 L126: 조건에 따라 분기합니다: if (groupCountX <= 0 || groupCountY <= 0)
-L000126 |         if (groupCountX <= 0 || groupCountY <= 0) ⟦EOL⟧
-// 해설 L127: 구문 블록 경계입니다 · 소속 TryResolveShot.
-L000127 |         { ⟦EOL⟧
-// 해설 L128: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000128 |             return false; ⟦EOL⟧
-// 해설 L129: 구문 블록 경계입니다 · 소속 TryResolveShot.
-L000129 |         } ⟦EOL⟧
-L000130 |  ⟦EOL⟧
-// 해설 L131: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapRect(groupCountX, groupCountY) / 지역 변수를 선언합니다: var mapRect = GetMapRect(groupCountX, groupCountY); / 변수의 초기값을 지정합니다: mapRect = GetMapRect(groupCountX, groupCountY)
-L000131 |         var mapRect = GetMapRect(groupCountX, groupCountY); ⟦EOL⟧
-// 해설 L132: 함수·델리게이트 또는 객체 생성자를 호출합니다: mapRect.Contains(new Point(x, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y) / 조건에 따라 분기합니다: if (!mapRect.Contains(new Point(x, y)))
-L000132 |         if (!mapRect.Contains(new Point(x, y))) ⟦EOL⟧
-// 해설 L133: 구문 블록 경계입니다 · 소속 TryResolveShot.
-L000133 |         { ⟦EOL⟧
-// 해설 L134: 호출자에게 값 또는 제어를 반환합니다: return false;
-L000134 |             return false; ⟦EOL⟧
-// 해설 L135: 구문 블록 경계입니다 · 소속 TryResolveShot.
-L000135 |         } ⟦EOL⟧
-L000136 |  ⟦EOL⟧
-// 해설 L137: 값을 대상에 대입합니다: groupColumn = Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1)
-L000137 |         groupColumn = Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1); ⟦EOL⟧
-// 해설 L138: 값을 대상에 대입합니다: groupRow = Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1)
-L000138 |         groupRow = Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1); ⟦EOL⟧
-// 해설 L139: 호출자에게 값 또는 제어를 반환합니다: return true;
-L000139 |         return true; ⟦EOL⟧
+// 해설 L116: 선언·서명/매개변수·접근 조건입니다 · ImageSource? Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddSelection(ImageSource?, int, int, int, int)
+L000116 |     public static ImageSource? AddSelection(ImageSource? background, int column, int row, int groupCountX, int groupCountY) ⟦EOL⟧
+// 해설 L117: 구문 블록 경계입니다 · 소속 AddSelection.
+L000117 |     { ⟦EOL⟧
+// 해설 L118: 조건에 따라 분기합니다: if (background is not DrawingImage image || groupCountX <= 0 || groupCountY <= 0)
+L000118 |         if (background is not DrawingImage image || groupCountX <= 0 || groupCountY <= 0) ⟦EOL⟧
+// 해설 L119: 호출자에게 값 또는 제어를 반환합니다: return background;
+L000119 |             return background; ⟦EOL⟧
+// 해설 L120: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapRect(groupCountX, groupCountY) / 지역 변수를 선언합니다: var rect = GetMapRect(groupCountX, groupCountY); / 변수의 초기값을 지정합니다: rect = GetMapRect(groupCountX, groupCountY)
+L000120 |         var rect = GetMapRect(groupCountX, groupCountY); ⟦EOL⟧
+// 해설 L121: 함수·델리게이트 또는 객체 생성자를 호출합니다: new DrawingGroup() / 지역 변수를 선언합니다: var drawing = new DrawingGroup(); / 변수의 초기값을 지정합니다: drawing = new DrawingGroup()
+L000121 |         var drawing = new DrawingGroup(); ⟦EOL⟧
+// 해설 L122: 함수·델리게이트 또는 객체 생성자를 호출합니다: drawing.Open() / 자원 사용과 정리 범위를 지정합니다: using (var context = drawing.Open()) / 변수의 초기값을 지정합니다: context = drawing.Open()
+L000122 |         using (var context = drawing.Open()) ⟦EOL⟧
+// 해설 L123: 구문 블록 경계입니다 · 소속 AddSelection.
+L000123 |         { ⟦EOL⟧
+// 해설 L124: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawDrawing(image.Drawing)
+L000124 |             context.DrawDrawing(image.Drawing); ⟦EOL⟧
+// 해설 L125: 함수·델리게이트 또는 객체 생성자를 호출합니다: DrawSelectedShot(context, rect, rect.Width / groupCountX, rect.Height / groupCountY, column, row)
+L000125 |             DrawSelectedShot(context, rect, rect.Width / groupCountX, rect.Height / groupCountY, column, row); ⟦EOL⟧
+// 해설 L126: 구문 블록 경계입니다 · 소속 AddSelection.
+L000126 |         } ⟦EOL⟧
+// 해설 L127: 함수·델리게이트 또는 객체 생성자를 호출합니다: drawing.Freeze()
+L000127 |         drawing.Freeze(); ⟦EOL⟧
+// 해설 L128: 함수·델리게이트 또는 객체 생성자를 호출합니다: new DrawingImage(drawing) / 지역 변수를 선언합니다: var selected = new DrawingImage(drawing); / 변수의 초기값을 지정합니다: selected = new DrawingImage(drawing)
+L000128 |         var selected = new DrawingImage(drawing); ⟦EOL⟧
+// 해설 L129: 함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Freeze()
+L000129 |         selected.Freeze(); ⟦EOL⟧
+// 해설 L130: 호출자에게 값 또는 제어를 반환합니다: return selected;
+L000130 |         return selected; ⟦EOL⟧
+// 해설 L131: 구문 블록 경계입니다 · 소속 AddSelection.
+L000131 |     } ⟦EOL⟧
+L000132 |  ⟦EOL⟧
+// 해설 L133: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000133 |     public static bool TryResolveShot( ⟦EOL⟧
+// 해설 L134: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000134 |         double x, ⟦EOL⟧
+// 해설 L135: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000135 |         double y, ⟦EOL⟧
+// 해설 L136: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000136 |         int groupCountX, ⟦EOL⟧
+// 해설 L137: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000137 |         int groupCountY, ⟦EOL⟧
+// 해설 L138: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000138 |         out int groupColumn, ⟦EOL⟧
+// 해설 L139: 선언·서명/매개변수·접근 조건입니다 · bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)
+L000139 |         out int groupRow) ⟦EOL⟧
 // 해설 L140: 구문 블록 경계입니다 · 소속 TryResolveShot.
-L000140 |     } ⟦EOL⟧
-L000141 |  ⟦EOL⟧
-// 해설 L142: 선언·서명/매개변수·접근 조건입니다 · Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int)
-L000142 |     private static Size GetSurfaceSize(int groupCountX, int groupCountY) ⟦EOL⟧
-// 해설 L143: 구문 블록 경계입니다 · 소속 GetSurfaceSize.
-L000143 |     { ⟦EOL⟧
-// 해설 L144: 조건에 따라 결과식을 선택합니다: groupCountX > groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight) / 호출자에게 값 또는 제어를 반환합니다: return groupCountX > groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight);
-L000144 |         return groupCountX > groupCountY ⟦EOL⟧
-// 해설 L145: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(LandscapeWidth, LandscapeHeight)
-L000145 |             ? new Size(LandscapeWidth, LandscapeHeight) ⟦EOL⟧
-// 해설 L146: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(PortraitWidth, PortraitHeight)
-L000146 |             : new Size(PortraitWidth, PortraitHeight); ⟦EOL⟧
-// 해설 L147: 구문 블록 경계입니다 · 소속 GetSurfaceSize.
-L000147 |     } ⟦EOL⟧
-L000148 |  ⟦EOL⟧
-// 해설 L149: 선언·서명/매개변수·접근 조건입니다 · Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int)
-L000149 |     private static Rect GetMapRect(int groupCountX, int groupCountY) ⟦EOL⟧
-// 해설 L150: 구문 블록 경계입니다 · 소속 GetMapRect.
-L000150 |     { ⟦EOL⟧
-// 해설 L151: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSurfaceSize(groupCountX, groupCountY) / 지역 변수를 선언합니다: var size = GetSurfaceSize(groupCountX, groupCountY); / 변수의 초기값을 지정합니다: size = GetSurfaceSize(groupCountX, groupCountY)
-L000151 |         var size = GetSurfaceSize(groupCountX, groupCountY); ⟦EOL⟧
-// 해설 L152: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0)) / 호출자에게 값 또는 제어를 반환합니다: return new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0));
-L000152 |         return new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0)); ⟦EOL⟧
-// 해설 L153: 구문 블록 경계입니다 · 소속 GetMapRect.
-L000153 |     } ⟦EOL⟧
-L000154 |  ⟦EOL⟧
-// 해설 L155: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawGrid(DrawingContext, Rect, int, int)
-L000155 |     private static void DrawGrid(DrawingContext context, Rect mapRect, int groupCountX, int groupCountY) ⟦EOL⟧
-// 해설 L156: 구문 블록 경계입니다 · 소속 DrawGrid.
-L000156 |     { ⟦EOL⟧
-// 해설 L157: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(55, 100, 116, 139) / 지역 변수를 선언합니다: var gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8); / 변수의 초기값을 지정합니다: gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8)
-L000157 |         var gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8); ⟦EOL⟧
-// 해설 L158: 함수·델리게이트 또는 객체 생성자를 호출합니다: gridPen.Freeze()
-L000158 |         gridPen.Freeze(); ⟦EOL⟧
-// 해설 L159: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountX / 40) / 조건에 따라 결과식을 선택합니다: mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40) / 지역 변수를 선언합니다: var columnStep = mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40); / 변수의 초기값을 지정합니다: columnStep = mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40)
-L000159 |         var columnStep = mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40); ⟦EOL⟧
-// 해설 L160: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountY / 60) / 조건에 따라 결과식을 선택합니다: mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60) / 지역 변수를 선언합니다: var rowStep = mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60); / 변수의 초기값을 지정합니다: rowStep = mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60)
-L000160 |         var rowStep = mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60); ⟦EOL⟧
-// 해설 L161: 복합 대입 또는 이벤트 구독/해지 표현입니다: column += columnStep / 초기화·조건·증감이 있는 반복입니다: for (var column = columnStep; column < groupCountX; column += columnStep) / 변수의 초기값을 지정합니다: column = columnStep
-L000161 |         for (var column = columnStep; column < groupCountX; column += columnStep) ⟦EOL⟧
-// 해설 L162: 구문 블록 경계입니다 · 소속 DrawGrid.
-L000162 |         { ⟦EOL⟧
-// 해설 L163: 지역 변수를 선언합니다: var x = mapRect.Left + (mapRect.Width * column / groupCountX); / 변수의 초기값을 지정합니다: x = mapRect.Left + (mapRect.Width * column / groupCountX)
-L000163 |             var x = mapRect.Left + (mapRect.Width * column / groupCountX); ⟦EOL⟧
-// 해설 L164: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(x, mapRect.Top), new Point(x, mapRect.Bottom)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Top) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Bottom)
-L000164 |             context.DrawLine(gridPen, new Point(x, mapRect.Top), new Point(x, mapRect.Bottom)); ⟦EOL⟧
-// 해설 L165: 구문 블록 경계입니다 · 소속 DrawGrid.
-L000165 |         } ⟦EOL⟧
-L000166 |  ⟦EOL⟧
-// 해설 L167: 복합 대입 또는 이벤트 구독/해지 표현입니다: row += rowStep / 초기화·조건·증감이 있는 반복입니다: for (var row = rowStep; row < groupCountY; row += rowStep) / 변수의 초기값을 지정합니다: row = rowStep
-L000167 |         for (var row = rowStep; row < groupCountY; row += rowStep) ⟦EOL⟧
-// 해설 L168: 구문 블록 경계입니다 · 소속 DrawGrid.
-L000168 |         { ⟦EOL⟧
-// 해설 L169: 지역 변수를 선언합니다: var y = mapRect.Top + (mapRect.Height * row / groupCountY); / 변수의 초기값을 지정합니다: y = mapRect.Top + (mapRect.Height * row / groupCountY)
-L000169 |             var y = mapRect.Top + (mapRect.Height * row / groupCountY); ⟦EOL⟧
-// 해설 L170: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(mapRect.Left, y), new Point(mapRect.Right, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Left, y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Right, y)
-L000170 |             context.DrawLine(gridPen, new Point(mapRect.Left, y), new Point(mapRect.Right, y)); ⟦EOL⟧
-// 해설 L171: 구문 블록 경계입니다 · 소속 DrawGrid.
-L000171 |         } ⟦EOL⟧
-// 해설 L172: 구문 블록 경계입니다 · 소속 DrawGrid.
-L000172 |     } ⟦EOL⟧
-L000173 |  ⟦EOL⟧
-// 해설 L174: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000174 |     private static void DrawSelectedShot( ⟦EOL⟧
-// 해설 L175: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000175 |         DrawingContext context, ⟦EOL⟧
-// 해설 L176: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000176 |         Rect mapRect, ⟦EOL⟧
-// 해설 L177: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000177 |         double cellWidth, ⟦EOL⟧
-// 해설 L178: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000178 |         double cellHeight, ⟦EOL⟧
-// 해설 L179: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000179 |         ST_COORDINATE_SHOT_MAP_POINT selectedShot) ⟦EOL⟧
-// 해설 L180: 구문 블록 경계입니다 · 소속 DrawSelectedShot.
-L000180 |     { ⟦EOL⟧
-// 해설 L181: 지역 변수를 선언합니다: var x = mapRect.Left + ((selectedShot.GroupColumn + 0.5) * cellWidth); / 변수의 초기값을 지정합니다: x = mapRect.Left + ((selectedShot.GroupColumn + 0.5) * cellWidth)
-L000181 |         var x = mapRect.Left + ((selectedShot.GroupColumn + 0.5) * cellWidth); ⟦EOL⟧
-// 해설 L182: 지역 변수를 선언합니다: var y = mapRect.Top + ((selectedShot.GroupRow + 0.5) * cellHeight); / 변수의 초기값을 지정합니다: y = mapRect.Top + ((selectedShot.GroupRow + 0.5) * cellHeight)
-L000182 |         var y = mapRect.Top + ((selectedShot.GroupRow + 0.5) * cellHeight); ⟦EOL⟧
-// 해설 L183: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect( mapRect.Left + (selectedShot.GroupColumn * cellWidth) + 0.6, mapRect.Top + (selectedShot.GroupRow * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2)) / 지역 변수를 선언합니다: var selectedRect = new Rect( mapRect.Left + (selectedShot.GroupColumn * cellWidth) + 0.6, mapRect.Top + (selectedShot.GroupRow * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2)); / 변수의 초기값을 지정합니다: selectedRect = new Rect( mapRect.Left + (selectedShot.GroupColumn * cel
-L000183 |         var selectedRect = new Rect( ⟦EOL⟧
-// 해설 L184: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000184 |             mapRect.Left + (selectedShot.GroupColumn * cellWidth) + 0.6, ⟦EOL⟧
-// 해설 L185: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)
-L000185 |             mapRect.Top + (selectedShot.GroupRow * cellHeight) + 0.6, ⟦EOL⟧
-// 해설 L186: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellWidth - 1.2)
-L000186 |             Math.Max(0.1, cellWidth - 1.2), ⟦EOL⟧
-// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellHeight - 1.2)
-L000187 |             Math.Max(0.1, cellHeight - 1.2)); ⟦EOL⟧
-// 해설 L188: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateBrush(246, 196, 83) / 지역 변수를 선언합니다: var selectedBrush = CreateBrush(246, 196, 83); / 변수의 초기값을 지정합니다: selectedBrush = CreateBrush(246, 196, 83)
-L000188 |         var selectedBrush = CreateBrush(246, 196, 83); ⟦EOL⟧
-// 해설 L189: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(selectedBrush, 2.2) / 지역 변수를 선언합니다: var selectedPen = new Pen(selectedBrush, 2.2); / 변수의 초기값을 지정합니다: selectedPen = new Pen(selectedBrush, 2.2)
-L000189 |         var selectedPen = new Pen(selectedBrush, 2.2); ⟦EOL⟧
-// 해설 L190: 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedPen.Freeze()
-L000190 |         selectedPen.Freeze(); ⟦EOL⟧
-// 해설 L191: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawRectangle(new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)), selectedPen, selectedRect) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(92, 246, 196, 83)
-L000191 |         context.DrawRectangle(new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)), selectedPen, selectedRect); ⟦EOL⟧
-// 해설 L192: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(cellWidth, cellHeight) / 지역 변수를 선언합니다: var crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0); / 변수의 초기값을 지정합니다: crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0)
-L000192 |         var crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0); ⟦EOL⟧
-// 해설 L193: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x - crossRadius, y), new Point(x + crossRadius, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x - crossRadius, y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x + crossRadius, y)
-L000193 |         context.DrawLine(selectedPen, new Point(x - crossRadius, y), new Point(x + crossRadius, y)); ⟦EOL⟧
-// 해설 L194: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x, y - crossRadius), new Point(x, y + crossRadius)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y - crossRadius) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y + crossRadius)
-L000194 |         context.DrawLine(selectedPen, new Point(x, y - crossRadius), new Point(x, y + crossRadius)); ⟦EOL⟧
-// 해설 L195: 구문 블록 경계입니다 · 소속 DrawSelectedShot.
-L000195 |     } ⟦EOL⟧
-L000196 |  ⟦EOL⟧
-// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddRectangle(StreamGeometryContext, Rect)
-L000197 |     private static void AddRectangle(StreamGeometryContext context, Rect rect) ⟦EOL⟧
-// 해설 L198: 구문 블록 경계입니다 · 소속 AddRectangle.
+L000140 |     { ⟦EOL⟧
+// 해설 L141: 값을 대상에 대입합니다: groupColumn = -1
+L000141 |         groupColumn = -1; ⟦EOL⟧
+// 해설 L142: 값을 대상에 대입합니다: groupRow = -1
+L000142 |         groupRow = -1; ⟦EOL⟧
+// 해설 L143: 조건에 따라 분기합니다: if (groupCountX <= 0 || groupCountY <= 0)
+L000143 |         if (groupCountX <= 0 || groupCountY <= 0) ⟦EOL⟧
+// 해설 L144: 구문 블록 경계입니다 · 소속 TryResolveShot.
+L000144 |         { ⟦EOL⟧
+// 해설 L145: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000145 |             return false; ⟦EOL⟧
+// 해설 L146: 구문 블록 경계입니다 · 소속 TryResolveShot.
+L000146 |         } ⟦EOL⟧
+L000147 |  ⟦EOL⟧
+// 해설 L148: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapRect(groupCountX, groupCountY) / 지역 변수를 선언합니다: var mapRect = GetMapRect(groupCountX, groupCountY); / 변수의 초기값을 지정합니다: mapRect = GetMapRect(groupCountX, groupCountY)
+L000148 |         var mapRect = GetMapRect(groupCountX, groupCountY); ⟦EOL⟧
+// 해설 L149: 함수·델리게이트 또는 객체 생성자를 호출합니다: mapRect.Contains(new Point(x, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y) / 조건에 따라 분기합니다: if (!mapRect.Contains(new Point(x, y)))
+L000149 |         if (!mapRect.Contains(new Point(x, y))) ⟦EOL⟧
+// 해설 L150: 구문 블록 경계입니다 · 소속 TryResolveShot.
+L000150 |         { ⟦EOL⟧
+// 해설 L151: 호출자에게 값 또는 제어를 반환합니다: return false;
+L000151 |             return false; ⟦EOL⟧
+// 해설 L152: 구문 블록 경계입니다 · 소속 TryResolveShot.
+L000152 |         } ⟦EOL⟧
+L000153 |  ⟦EOL⟧
+// 해설 L154: 값을 대상에 대입합니다: groupColumn = Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1)
+L000154 |         groupColumn = Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1); ⟦EOL⟧
+// 해설 L155: 값을 대상에 대입합니다: groupRow = Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1)
+L000155 |         groupRow = Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1); ⟦EOL⟧
+// 해설 L156: 호출자에게 값 또는 제어를 반환합니다: return true;
+L000156 |         return true; ⟦EOL⟧
+// 해설 L157: 구문 블록 경계입니다 · 소속 TryResolveShot.
+L000157 |     } ⟦EOL⟧
+L000158 |  ⟦EOL⟧
+// 해설 L159: 선언·서명/매개변수·접근 조건입니다 · Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int)
+L000159 |     private static Size GetSurfaceSize(int groupCountX, int groupCountY) ⟦EOL⟧
+// 해설 L160: 구문 블록 경계입니다 · 소속 GetSurfaceSize.
+L000160 |     { ⟦EOL⟧
+// 해설 L161: 조건에 따라 결과식을 선택합니다: groupCountX > groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight) / 호출자에게 값 또는 제어를 반환합니다: return groupCountX > groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight);
+L000161 |         return groupCountX > groupCountY ⟦EOL⟧
+// 해설 L162: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(LandscapeWidth, LandscapeHeight)
+L000162 |             ? new Size(LandscapeWidth, LandscapeHeight) ⟦EOL⟧
+// 해설 L163: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(PortraitWidth, PortraitHeight)
+L000163 |             : new Size(PortraitWidth, PortraitHeight); ⟦EOL⟧
+// 해설 L164: 구문 블록 경계입니다 · 소속 GetSurfaceSize.
+L000164 |     } ⟦EOL⟧
+L000165 |  ⟦EOL⟧
+// 해설 L166: 선언·서명/매개변수·접근 조건입니다 · Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int)
+L000166 |     private static Rect GetMapRect(int groupCountX, int groupCountY) ⟦EOL⟧
+// 해설 L167: 구문 블록 경계입니다 · 소속 GetMapRect.
+L000167 |     { ⟦EOL⟧
+// 해설 L168: 함수·델리게이트 또는 객체 생성자를 호출합니다: GetSurfaceSize(groupCountX, groupCountY) / 지역 변수를 선언합니다: var size = GetSurfaceSize(groupCountX, groupCountY); / 변수의 초기값을 지정합니다: size = GetSurfaceSize(groupCountX, groupCountY)
+L000168 |         var size = GetSurfaceSize(groupCountX, groupCountY); ⟦EOL⟧
+// 해설 L169: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0)) / 호출자에게 값 또는 제어를 반환합니다: return new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0));
+L000169 |         return new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0)); ⟦EOL⟧
+// 해설 L170: 구문 블록 경계입니다 · 소속 GetMapRect.
+L000170 |     } ⟦EOL⟧
+L000171 |  ⟦EOL⟧
+// 해설 L172: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawGrid(DrawingContext, Rect, int, int)
+L000172 |     private static void DrawGrid(DrawingContext context, Rect mapRect, int groupCountX, int groupCountY) ⟦EOL⟧
+// 해설 L173: 구문 블록 경계입니다 · 소속 DrawGrid.
+L000173 |     { ⟦EOL⟧
+// 해설 L174: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(55, 100, 116, 139) / 지역 변수를 선언합니다: var gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8); / 변수의 초기값을 지정합니다: gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8)
+L000174 |         var gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8); ⟦EOL⟧
+// 해설 L175: 함수·델리게이트 또는 객체 생성자를 호출합니다: gridPen.Freeze()
+L000175 |         gridPen.Freeze(); ⟦EOL⟧
+// 해설 L176: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountX / 40) / 조건에 따라 결과식을 선택합니다: mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40) / 지역 변수를 선언합니다: var columnStep = mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40); / 변수의 초기값을 지정합니다: columnStep = mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40)
+L000176 |         var columnStep = mapRect.Width / groupCountX >= 1.25 ? 1 : Math.Max(1, groupCountX / 40); ⟦EOL⟧
+// 해설 L177: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountY / 60) / 조건에 따라 결과식을 선택합니다: mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60) / 지역 변수를 선언합니다: var rowStep = mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60); / 변수의 초기값을 지정합니다: rowStep = mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60)
+L000177 |         var rowStep = mapRect.Height / groupCountY >= 1.25 ? 1 : Math.Max(1, groupCountY / 60); ⟦EOL⟧
+// 해설 L178: 복합 대입 또는 이벤트 구독/해지 표현입니다: column += columnStep / 초기화·조건·증감이 있는 반복입니다: for (var column = columnStep; column < groupCountX; column += columnStep) / 변수의 초기값을 지정합니다: column = columnStep
+L000178 |         for (var column = columnStep; column < groupCountX; column += columnStep) ⟦EOL⟧
+// 해설 L179: 구문 블록 경계입니다 · 소속 DrawGrid.
+L000179 |         { ⟦EOL⟧
+// 해설 L180: 지역 변수를 선언합니다: var x = mapRect.Left + (mapRect.Width * column / groupCountX); / 변수의 초기값을 지정합니다: x = mapRect.Left + (mapRect.Width * column / groupCountX)
+L000180 |             var x = mapRect.Left + (mapRect.Width * column / groupCountX); ⟦EOL⟧
+// 해설 L181: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(x, mapRect.Top), new Point(x, mapRect.Bottom)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Top) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Bottom)
+L000181 |             context.DrawLine(gridPen, new Point(x, mapRect.Top), new Point(x, mapRect.Bottom)); ⟦EOL⟧
+// 해설 L182: 구문 블록 경계입니다 · 소속 DrawGrid.
+L000182 |         } ⟦EOL⟧
+L000183 |  ⟦EOL⟧
+// 해설 L184: 복합 대입 또는 이벤트 구독/해지 표현입니다: row += rowStep / 초기화·조건·증감이 있는 반복입니다: for (var row = rowStep; row < groupCountY; row += rowStep) / 변수의 초기값을 지정합니다: row = rowStep
+L000184 |         for (var row = rowStep; row < groupCountY; row += rowStep) ⟦EOL⟧
+// 해설 L185: 구문 블록 경계입니다 · 소속 DrawGrid.
+L000185 |         { ⟦EOL⟧
+// 해설 L186: 지역 변수를 선언합니다: var y = mapRect.Top + (mapRect.Height * row / groupCountY); / 변수의 초기값을 지정합니다: y = mapRect.Top + (mapRect.Height * row / groupCountY)
+L000186 |             var y = mapRect.Top + (mapRect.Height * row / groupCountY); ⟦EOL⟧
+// 해설 L187: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(mapRect.Left, y), new Point(mapRect.Right, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Left, y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Right, y)
+L000187 |             context.DrawLine(gridPen, new Point(mapRect.Left, y), new Point(mapRect.Right, y)); ⟦EOL⟧
+// 해설 L188: 구문 블록 경계입니다 · 소속 DrawGrid.
+L000188 |         } ⟦EOL⟧
+// 해설 L189: 구문 블록 경계입니다 · 소속 DrawGrid.
+L000189 |     } ⟦EOL⟧
+L000190 |  ⟦EOL⟧
+// 해설 L191: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000191 |     private static void DrawSelectedShot( ⟦EOL⟧
+// 해설 L192: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000192 |         DrawingContext context, ⟦EOL⟧
+// 해설 L193: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000193 |         Rect mapRect, ⟦EOL⟧
+// 해설 L194: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000194 |         double cellWidth, ⟦EOL⟧
+// 해설 L195: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000195 |         double cellHeight, ⟦EOL⟧
+// 해설 L196: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000196 |         int column, ⟦EOL⟧
+// 해설 L197: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000197 |         int row) ⟦EOL⟧
+// 해설 L198: 구문 블록 경계입니다 · 소속 DrawSelectedShot.
 L000198 |     { ⟦EOL⟧
-// 해설 L199: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(rect.TopLeft, true, true)
-L000199 |         context.BeginFigure(rect.TopLeft, true, true); ⟦EOL⟧
-// 해설 L200: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.TopRight, true, false)
-L000200 |         context.LineTo(rect.TopRight, true, false); ⟦EOL⟧
-// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomRight, true, false)
-L000201 |         context.LineTo(rect.BottomRight, true, false); ⟦EOL⟧
-// 해설 L202: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomLeft, true, false)
-L000202 |         context.LineTo(rect.BottomLeft, true, false); ⟦EOL⟧
-// 해설 L203: 구문 블록 경계입니다 · 소속 AddRectangle.
-L000203 |     } ⟦EOL⟧
-L000204 |  ⟦EOL⟧
-// 해설 L205: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddMaskCross(StreamGeometryContext, double, double, double)
-L000205 |     private static void AddMaskCross(StreamGeometryContext context, double centerX, double centerY, double radius) ⟦EOL⟧
-// 해설 L206: 구문 블록 경계입니다 · 소속 AddMaskCross.
-L000206 |     { ⟦EOL⟧
-// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY - radius), false, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY - radius)
-L000207 |         context.BeginFigure(new Point(centerX - radius, centerY - radius), false, false); ⟦EOL⟧
-// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY + radius), true, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY + radius)
-L000208 |         context.LineTo(new Point(centerX + radius, centerY + radius), true, false); ⟦EOL⟧
-// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY + radius), false, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY + radius)
-L000209 |         context.BeginFigure(new Point(centerX - radius, centerY + radius), false, false); ⟦EOL⟧
-// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY - radius), true, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY - radius)
-L000210 |         context.LineTo(new Point(centerX + radius, centerY - radius), true, false); ⟦EOL⟧
-// 해설 L211: 구문 블록 경계입니다 · 소속 AddMaskCross.
-L000211 |     } ⟦EOL⟧
-L000212 |  ⟦EOL⟧
-// 해설 L213: 선언·서명/매개변수·접근 조건입니다 · SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte)
-L000213 |     private static SolidColorBrush CreateBrush(byte red, byte green, byte blue) ⟦EOL⟧
-// 해설 L214: 구문 블록 경계입니다 · 소속 CreateBrush.
-L000214 |     { ⟦EOL⟧
-// 해설 L215: 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromRgb(red, green, blue)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromRgb(red, green, blue) / 지역 변수를 선언합니다: var brush = new SolidColorBrush(Color.FromRgb(red, green, blue)); / 변수의 초기값을 지정합니다: brush = new SolidColorBrush(Color.FromRgb(red, green, blue))
-L000215 |         var brush = new SolidColorBrush(Color.FromRgb(red, green, blue)); ⟦EOL⟧
-// 해설 L216: 함수·델리게이트 또는 객체 생성자를 호출합니다: brush.Freeze()
-L000216 |         brush.Freeze(); ⟦EOL⟧
-// 해설 L217: 호출자에게 값 또는 제어를 반환합니다: return brush;
-L000217 |         return brush; ⟦EOL⟧
-// 해설 L218: 구문 블록 경계입니다 · 소속 CreateBrush.
-L000218 |     } ⟦EOL⟧
-// 해설 L219: 구문 블록 경계입니다.
-L000219 | } ⟦EOL⟧
-L000220 |  ⟦EOL⟧
-// 해설 L221: 타입의 구조/상속 선언입니다: internal sealed record ST_COORDINATE_SHOT_MAP_POINT(
-L000221 | internal sealed record ST_COORDINATE_SHOT_MAP_POINT( ⟦EOL⟧
-// 해설 L222: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000222 |     string ShotKey, ⟦EOL⟧
-// 해설 L223: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000223 |     int GroupColumn, ⟦EOL⟧
-// 해설 L224: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000224 |     int GroupRow, ⟦EOL⟧
-// 해설 L225: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000225 |     int GroupCountX, ⟦EOL⟧
-// 해설 L226: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000226 |     int GroupCountY, ⟦EOL⟧
-// 해설 L227: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000227 |     bool IsMasked, ⟦EOL⟧
-// 해설 L228: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
-L000228 |     bool IsChessSkipped); ⟦EOL⟧
-L000229 |  ⟦EOL⟧
-// 해설 L230: 타입의 구조/상속 선언입니다: internal sealed record ST_COORDINATE_SHOT_MAP_RENDER(ImageSource? Image, double Width, double Height);
-L000230 | internal sealed record ST_COORDINATE_SHOT_MAP_RENDER(ImageSource? Image, double Width, double Height); ⟦EOL⟧
+// 해설 L199: 지역 변수를 선언합니다: var x = mapRect.Left + ((column + 0.5) * cellWidth); / 변수의 초기값을 지정합니다: x = mapRect.Left + ((column + 0.5) * cellWidth)
+L000199 |         var x = mapRect.Left + ((column + 0.5) * cellWidth); ⟦EOL⟧
+// 해설 L200: 지역 변수를 선언합니다: var y = mapRect.Top + ((row + 0.5) * cellHeight); / 변수의 초기값을 지정합니다: y = mapRect.Top + ((row + 0.5) * cellHeight)
+L000200 |         var y = mapRect.Top + ((row + 0.5) * cellHeight); ⟦EOL⟧
+// 해설 L201: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect( mapRect.Left + (column * cellWidth) + 0.6, mapRect.Top + (row * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2)) / 지역 변수를 선언합니다: var selectedRect = new Rect( mapRect.Left + (column * cellWidth) + 0.6, mapRect.Top + (row * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2)); / 변수의 초기값을 지정합니다: selectedRect = new Rect( mapRect.Left + (column * cellWidth) + 0.6, mapRect.Top + (row * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Mat
+L000201 |         var selectedRect = new Rect( ⟦EOL⟧
+// 해설 L202: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000202 |             mapRect.Left + (column * cellWidth) + 0.6, ⟦EOL⟧
+// 해설 L203: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)
+L000203 |             mapRect.Top + (row * cellHeight) + 0.6, ⟦EOL⟧
+// 해설 L204: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellWidth - 1.2)
+L000204 |             Math.Max(0.1, cellWidth - 1.2), ⟦EOL⟧
+// 해설 L205: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellHeight - 1.2)
+L000205 |             Math.Max(0.1, cellHeight - 1.2)); ⟦EOL⟧
+// 해설 L206: 함수·델리게이트 또는 객체 생성자를 호출합니다: CreateBrush(246, 196, 83) / 지역 변수를 선언합니다: var selectedBrush = CreateBrush(246, 196, 83); / 변수의 초기값을 지정합니다: selectedBrush = CreateBrush(246, 196, 83)
+L000206 |         var selectedBrush = CreateBrush(246, 196, 83); ⟦EOL⟧
+// 해설 L207: 함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(selectedBrush, 2.2) / 지역 변수를 선언합니다: var selectedPen = new Pen(selectedBrush, 2.2); / 변수의 초기값을 지정합니다: selectedPen = new Pen(selectedBrush, 2.2)
+L000207 |         var selectedPen = new Pen(selectedBrush, 2.2); ⟦EOL⟧
+// 해설 L208: 함수·델리게이트 또는 객체 생성자를 호출합니다: selectedPen.Freeze()
+L000208 |         selectedPen.Freeze(); ⟦EOL⟧
+// 해설 L209: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawRectangle(new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)), selectedPen, selectedRect) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(92, 246, 196, 83)
+L000209 |         context.DrawRectangle(new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)), selectedPen, selectedRect); ⟦EOL⟧
+// 해설 L210: 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(cellWidth, cellHeight) / 지역 변수를 선언합니다: var crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0); / 변수의 초기값을 지정합니다: crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0)
+L000210 |         var crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0); ⟦EOL⟧
+// 해설 L211: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x - crossRadius, y), new Point(x + crossRadius, y)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x - crossRadius, y) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x + crossRadius, y)
+L000211 |         context.DrawLine(selectedPen, new Point(x - crossRadius, y), new Point(x + crossRadius, y)); ⟦EOL⟧
+// 해설 L212: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x, y - crossRadius), new Point(x, y + crossRadius)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y - crossRadius) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y + crossRadius)
+L000212 |         context.DrawLine(selectedPen, new Point(x, y - crossRadius), new Point(x, y + crossRadius)); ⟦EOL⟧
+// 해설 L213: 구문 블록 경계입니다 · 소속 DrawSelectedShot.
+L000213 |     } ⟦EOL⟧
+L000214 |  ⟦EOL⟧
+// 해설 L215: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddRectangle(StreamGeometryContext, Rect)
+L000215 |     private static void AddRectangle(StreamGeometryContext context, Rect rect) ⟦EOL⟧
+// 해설 L216: 구문 블록 경계입니다 · 소속 AddRectangle.
+L000216 |     { ⟦EOL⟧
+// 해설 L217: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(rect.TopLeft, true, true)
+L000217 |         context.BeginFigure(rect.TopLeft, true, true); ⟦EOL⟧
+// 해설 L218: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.TopRight, true, false)
+L000218 |         context.LineTo(rect.TopRight, true, false); ⟦EOL⟧
+// 해설 L219: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomRight, true, false)
+L000219 |         context.LineTo(rect.BottomRight, true, false); ⟦EOL⟧
+// 해설 L220: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomLeft, true, false)
+L000220 |         context.LineTo(rect.BottomLeft, true, false); ⟦EOL⟧
+// 해설 L221: 구문 블록 경계입니다 · 소속 AddRectangle.
+L000221 |     } ⟦EOL⟧
+L000222 |  ⟦EOL⟧
+// 해설 L223: 선언·서명/매개변수·접근 조건입니다 · void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddMaskCross(StreamGeometryContext, double, double, double)
+L000223 |     private static void AddMaskCross(StreamGeometryContext context, double centerX, double centerY, double radius) ⟦EOL⟧
+// 해설 L224: 구문 블록 경계입니다 · 소속 AddMaskCross.
+L000224 |     { ⟦EOL⟧
+// 해설 L225: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY - radius), false, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY - radius)
+L000225 |         context.BeginFigure(new Point(centerX - radius, centerY - radius), false, false); ⟦EOL⟧
+// 해설 L226: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY + radius), true, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY + radius)
+L000226 |         context.LineTo(new Point(centerX + radius, centerY + radius), true, false); ⟦EOL⟧
+// 해설 L227: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY + radius), false, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY + radius)
+L000227 |         context.BeginFigure(new Point(centerX - radius, centerY + radius), false, false); ⟦EOL⟧
+// 해설 L228: 함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY - radius), true, false) / 함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY - radius)
+L000228 |         context.LineTo(new Point(centerX + radius, centerY - radius), true, false); ⟦EOL⟧
+// 해설 L229: 구문 블록 경계입니다 · 소속 AddMaskCross.
+L000229 |     } ⟦EOL⟧
+L000230 |  ⟦EOL⟧
+// 해설 L231: 선언·서명/매개변수·접근 조건입니다 · SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte)
+L000231 |     private static SolidColorBrush CreateBrush(byte red, byte green, byte blue) ⟦EOL⟧
+// 해설 L232: 구문 블록 경계입니다 · 소속 CreateBrush.
+L000232 |     { ⟦EOL⟧
+// 해설 L233: 함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromRgb(red, green, blue)) / 함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromRgb(red, green, blue) / 지역 변수를 선언합니다: var brush = new SolidColorBrush(Color.FromRgb(red, green, blue)); / 변수의 초기값을 지정합니다: brush = new SolidColorBrush(Color.FromRgb(red, green, blue))
+L000233 |         var brush = new SolidColorBrush(Color.FromRgb(red, green, blue)); ⟦EOL⟧
+// 해설 L234: 함수·델리게이트 또는 객체 생성자를 호출합니다: brush.Freeze()
+L000234 |         brush.Freeze(); ⟦EOL⟧
+// 해설 L235: 호출자에게 값 또는 제어를 반환합니다: return brush;
+L000235 |         return brush; ⟦EOL⟧
+// 해설 L236: 구문 블록 경계입니다 · 소속 CreateBrush.
+L000236 |     } ⟦EOL⟧
+// 해설 L237: 구문 블록 경계입니다.
+L000237 | } ⟦EOL⟧
+L000238 |  ⟦EOL⟧
+// 해설 L239: 타입의 구조/상속 선언입니다: internal sealed record ST_COORDINATE_SHOT_MAP_POINT(
+L000239 | internal sealed record ST_COORDINATE_SHOT_MAP_POINT( ⟦EOL⟧
+// 해설 L240: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000240 |     string ShotKey, ⟦EOL⟧
+// 해설 L241: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000241 |     int GroupColumn, ⟦EOL⟧
+// 해설 L242: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000242 |     int GroupRow, ⟦EOL⟧
+// 해설 L243: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000243 |     int GroupCountX, ⟦EOL⟧
+// 해설 L244: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000244 |     int GroupCountY, ⟦EOL⟧
+// 해설 L245: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000245 |     bool IsMasked, ⟦EOL⟧
+// 해설 L246: 위 선언/연산에 이어지는 원문입니다. 문맥은 아래 원문 줄과 해당 멤버 해설을 함께 읽습니다.
+L000246 |     bool IsChessSkipped); ⟦EOL⟧
+L000247 |  ⟦EOL⟧
+// 해설 L248: 타입의 구조/상속 선언입니다: internal sealed record ST_COORDINATE_SHOT_MAP_RENDER(ImageSource? Image, double Width, double Height);
+L000248 | internal sealed record ST_COORDINATE_SHOT_MAP_RENDER(ImageSource? Image, double Width, double Height); ⟦EOL⟧

@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 28a840c2766f389d63b8e9813372e4d203707ac81013c37362e57e8a63d42e9b |
 | 파일 분류 | code |
 | 원본 크기/행 | 20,539 bytes / 218 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -60,7 +60,7 @@
 
 ### MethodDeclaration `RunFinalOffsetSyncChecks` · L8–174
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:8–174](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L8-L174)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:8–174](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L8-L174)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -860,7 +860,7 @@ flowchart TD
 
 ### MethodDeclaration `Saved` · L176–179
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:176–179](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L176-L179)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:176–179](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L176-L179)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -905,7 +905,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadedFinal` · L181–185
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:181–185](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L181-L185)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:181–185](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L181-L185)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -948,7 +948,7 @@ flowchart TD
 
 ### PropertyDeclaration `WatchRoots` · L189–189
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L189-L189)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:189–189](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L189-L189)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -963,7 +963,7 @@ flowchart TD
 
 ### FieldDeclaration `Saved` · L190–190
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -978,7 +978,7 @@ flowchart TD
 
 ### FieldDeclaration `Exported` · L190–190
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:190–190](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L190-L190)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -993,7 +993,7 @@ flowchart TD
 
 ### FieldDeclaration `FailRead` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1008,7 +1008,7 @@ flowchart TD
 
 ### FieldDeclaration `UseCurrent` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1023,7 +1023,7 @@ flowchart TD
 
 ### FieldDeclaration `CaptureBeforeRead` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1038,7 +1038,7 @@ flowchart TD
 
 ### FieldDeclaration `Reads` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1053,7 +1053,7 @@ flowchart TD
 
 ### FieldDeclaration `Exports` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1068,7 +1068,7 @@ flowchart TD
 
 ### FieldDeclaration `ExportedPath` · L191–191
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:191–191](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L191-L191)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1083,7 +1083,7 @@ flowchart TD
 
 ### FieldDeclaration `ReadHook` · L192–192
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L192-L192)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:192–192](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L192-L192)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1098,7 +1098,7 @@ flowchart TD
 
 ### PropertyDeclaration `IsSimulation` · L193–193
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1113,7 +1113,7 @@ flowchart TD
 
 ### PropertyDeclaration `StateDirectory` · L193–193
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:193–193](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L193-L193)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1128,7 +1128,7 @@ flowchart TD
 
 ### PropertyDeclaration `ConsumedMeasurements` · L194–194
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L194-L194)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:194–194](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L194-L194)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1143,7 +1143,7 @@ flowchart TD
 
 ### MethodDeclaration `LoadAsync` · L195–195
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L195-L195)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:195–195](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L195-L195)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1178,7 +1178,7 @@ flowchart TD
 
 ### MethodDeclaration `EnsureCurrentAsync` · L196–196
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L196-L196)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:196–196](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L196-L196)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1212,7 +1212,7 @@ flowchart TD
 
 ### MethodDeclaration `GuardOperation` · L197–197
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L197-L197)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:197–197](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L197-L197)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1239,7 +1239,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecutePointAsync` · L198–199
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:198–199](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L198-L199)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:198–199](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L198-L199)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1276,7 +1276,7 @@ flowchart TD
 
 ### MethodDeclaration `ExecuteFlyingAsync` · L200–201
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:200–201](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L200-L201)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:200–201](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L200-L201)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1313,7 +1313,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveAsync` · L202–203
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L202-L203)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:202–203](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L202-L203)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1351,7 +1351,7 @@ flowchart TD
 
 ### MethodDeclaration `SaveCumulativeAsync` · L204–205
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:204–205](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L204-L205)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:204–205](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L204-L205)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1390,7 +1390,7 @@ flowchart TD
 
 ### MethodDeclaration `ReadSavedOffsetSnapshotAsync` · L206–213
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:206–213](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L206-L213)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:206–213](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L206-L213)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1452,7 +1452,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Current` · L208–209
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:208–209](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L208-L209)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:208–209](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L208-L209)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1484,7 +1484,7 @@ flowchart TD
 
 ### MethodDeclaration `ExportFinalOffsetBundleAsync` · L214–215
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:214–215](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L214-L215)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:214–215](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L214-L215)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -1538,7 +1538,7 @@ flowchart TD
 
 ### MethodDeclaration `Stop` · L216–216
 
-[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L216-L216)
+[tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs:216–216](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/ControllerHarness/FinalOffsetSyncCases.cs#L216-L216)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

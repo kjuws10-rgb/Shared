@@ -1,22 +1,22 @@
-<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs</h1>
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs</title><style>body{overflow-wrap:anywhere;word-break:normal;margin:0;background:#f2f5fa;color:#213149;font:16px/1.65 system-ui,Segoe UI,sans-serif}header{background:#142d40;color:white;padding:24px}header a{color:#9ee5eb}main{max-width:1280px;margin:auto;padding:24px}a{color:#145c9a}h1{font-size:30px}h2{margin-top:38px;border-bottom:2px solid #d6e2ed;padding-bottom:8px}h3{margin-top:28px}table{width:100%;border-collapse:collapse;background:white;font-size:14px;margin:18px 0}th,td{border:1px solid #d7e2ec;padding:9px;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#eaf1f7}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#102638;color:#dcf3ef;padding:20px;border-radius:8px;font:13px/1.6 Consolas,monospace}code{background:#e6edf5;padding:2px 5px;border-radius:4px}pre code{background:none;padding:0}.note{border-left:4px solid #1d8a98;background:#e5f4f5;padding:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.card{background:white;border:1px solid #d7e2ec;border-radius:10px;padding:18px}input,select{box-sizing:border-box;padding:12px;border:1px solid #b9cadb;border-radius:6px;font:inherit;max-width:95%}img{max-width:100%;background:white}details{background:white;border:1px solid #d7e2ec;border-radius:8px;margin:10px 0;padding:12px}summary{cursor:pointer;font-weight:bold}.small{font-size:13px;color:#617183}button{padding:10px 16px;border:0;background:#195f86;color:white;border-radius:6px;cursor:pointer}@media(max-width:650px){main{padding:12px}table{font-size:12px}th,td{padding:6px}h1{font-size:24px}}@media print{header,input,button{display:none}main{max-width:none}body{background:white}pre{color:black;background:#f2f4f7}}</style><header><b>A3 LD Code Ref</b> · <a href="../index.html">전체 목차</a> <button onclick="print()">인쇄</button></header><main><p><a href="../files/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs.md">Markdown 원문</a> · <a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs">Git 원본</a></p><h1>Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs</h1>
 <table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>원본 저장소</td><td>https://github.com/kjuws10-rgb/A3Drilling.git</td></tr>
-<tr><td>원본 Commit</td><td>20f78e62955134bfb69f97bca39bf93ccfaaa30f</td></tr>
-<tr><td>원본 SHA256</td><td>d3b041057f97f293e1e40e189c5e655ae966c8c8430c73148b6cb20c0fedc931</td></tr>
+<tr><td>원본 Commit</td><td>1ae1e0ec14397888be6f3d084c575f7c210c34af</td></tr>
+<tr><td>원본 SHA256</td><td>c315e6675ba7269a8ecc6f8440a19c652af89dfce7bb694f87ecc12c46d2b4ec</td></tr>
 <tr><td>파일 분류</td><td>code</td></tr>
-<tr><td>원본 크기/행</td><td>9,912 bytes / 230 physical lines</td></tr>
+<tr><td>원본 크기/행</td><td>10,588 bytes / 248 physical lines</td></tr>
 <tr><td>인코딩</td><td>utf-8-sig</td></tr>
 <tr><td>검토 범위</td><td>구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다.</td></tr>
-<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs">고정 Commit 원본</a></td></tr>
+<tr><td>원본 링크</td><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs">고정 Commit 원본</a></td></tr>
 </tbody></table>
 <h2>파일의 역할과 읽는 순서</h2>
 <p>WPF 화면·사용자 명령·표시 상태를 구성합니다. XAML 이벤트와 코드 비하인드, RootView의 조립 경로를 함께 추적합니다.</p>
 <p><img alt="파일 관계도" src="../diagrams/files/6c09296810b95720b750.svg"></p>
 <h2>네임스페이스·타입·상속</h2>
 <table><thead><tr><th>타입</th><th>구분</th><th>원본 범위</th><th>선언/상속</th></tr></thead><tbody>
-<tr><td>CCoordinateShotMapPreviewDrawing</td><td>ClassDeclaration</td><td>6–219</td><td>CCoordinateShotMapPreviewDrawing</td></tr>
-<tr><td>ST_COORDINATE_SHOT_MAP_POINT</td><td>RecordDeclaration</td><td>221–228</td><td>ST_COORDINATE_SHOT_MAP_POINT</td></tr>
-<tr><td>ST_COORDINATE_SHOT_MAP_RENDER</td><td>RecordDeclaration</td><td>230–230</td><td>ST_COORDINATE_SHOT_MAP_RENDER</td></tr>
+<tr><td>CCoordinateShotMapPreviewDrawing</td><td>ClassDeclaration</td><td>6–237</td><td>CCoordinateShotMapPreviewDrawing</td></tr>
+<tr><td>ST_COORDINATE_SHOT_MAP_POINT</td><td>RecordDeclaration</td><td>239–246</td><td>ST_COORDINATE_SHOT_MAP_POINT</td></tr>
+<tr><td>ST_COORDINATE_SHOT_MAP_RENDER</td><td>RecordDeclaration</td><td>248–248</td><td>ST_COORDINATE_SHOT_MAP_RENDER</td></tr>
 </tbody></table>
 <h2>멤버 빠른 목록</h2>
 <table><thead><tr><th>이름</th><th>종류</th><th>범위</th><th>서명</th></tr></thead><tbody>
@@ -26,18 +26,19 @@
 <tr><td>PortraitHeight</td><td>FieldDeclaration</td><td>L11–11</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.PortraitHeight</td></tr>
 <tr><td>MapMargin</td><td>FieldDeclaration</td><td>L12–12</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.MapMargin</td></tr>
 <tr><td>Create</td><td>MethodDeclaration</td><td>L14–114</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_RENDER Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.Create(System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT&gt;, string)</td></tr>
-<tr><td>TryResolveShot</td><td>MethodDeclaration</td><td>L116–140</td><td>bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)</td></tr>
-<tr><td>GetSurfaceSize</td><td>MethodDeclaration</td><td>L142–147</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int)</td></tr>
-<tr><td>GetMapRect</td><td>MethodDeclaration</td><td>L149–153</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int)</td></tr>
-<tr><td>DrawGrid</td><td>MethodDeclaration</td><td>L155–172</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawGrid(DrawingContext, Rect, int, int)</td></tr>
-<tr><td>DrawSelectedShot</td><td>MethodDeclaration</td><td>L174–195</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)</td></tr>
-<tr><td>AddRectangle</td><td>MethodDeclaration</td><td>L197–203</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddRectangle(StreamGeometryContext, Rect)</td></tr>
-<tr><td>AddMaskCross</td><td>MethodDeclaration</td><td>L205–211</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddMaskCross(StreamGeometryContext, double, double, double)</td></tr>
-<tr><td>CreateBrush</td><td>MethodDeclaration</td><td>L213–218</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte)</td></tr>
+<tr><td>AddSelection</td><td>MethodDeclaration</td><td>L116–131</td><td>ImageSource? Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddSelection(ImageSource?, int, int, int, int)</td></tr>
+<tr><td>TryResolveShot</td><td>MethodDeclaration</td><td>L133–157</td><td>bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)</td></tr>
+<tr><td>GetSurfaceSize</td><td>MethodDeclaration</td><td>L159–164</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int)</td></tr>
+<tr><td>GetMapRect</td><td>MethodDeclaration</td><td>L166–170</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int)</td></tr>
+<tr><td>DrawGrid</td><td>MethodDeclaration</td><td>L172–189</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawGrid(DrawingContext, Rect, int, int)</td></tr>
+<tr><td>DrawSelectedShot</td><td>MethodDeclaration</td><td>L191–213</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)</td></tr>
+<tr><td>AddRectangle</td><td>MethodDeclaration</td><td>L215–221</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddRectangle(StreamGeometryContext, Rect)</td></tr>
+<tr><td>AddMaskCross</td><td>MethodDeclaration</td><td>L223–229</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddMaskCross(StreamGeometryContext, double, double, double)</td></tr>
+<tr><td>CreateBrush</td><td>MethodDeclaration</td><td>L231–236</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte)</td></tr>
 </tbody></table>
 <h2>멤버별 상세 계약·호출·처리 해설</h2>
 <h3 id="L8">FieldDeclaration <code>LandscapeWidth</code> · L8–8</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L8-L8">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:8–8</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L8-L8">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:8–8</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.LandscapeWidth</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -51,7 +52,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L9">FieldDeclaration <code>LandscapeHeight</code> · L9–9</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L9-L9">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:9–9</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L9-L9">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:9–9</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.LandscapeHeight</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -65,7 +66,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L10">FieldDeclaration <code>PortraitWidth</code> · L10–10</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L10-L10">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:10–10</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L10-L10">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:10–10</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.PortraitWidth</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -79,7 +80,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L11">FieldDeclaration <code>PortraitHeight</code> · L11–11</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L11-L11">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:11–11</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L11-L11">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:11–11</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.PortraitHeight</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -93,7 +94,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L12">FieldDeclaration <code>MapMargin</code> · L12–12</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L12-L12">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:12–12</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L12-L12">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:12–12</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>double Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.MapMargin</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, const</td></tr>
@@ -107,7 +108,7 @@
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h3 id="L14">MethodDeclaration <code>Create</code> · L14–114</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L14-L114">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:14–114</a></p>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L14-L114">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:14–114</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_RENDER Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.Create(System.Collections.Generic.IReadOnlyList&lt;Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT&gt;, string)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -121,14 +122,14 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3819-L3819">Drilling.UI/Menu/Menus/CMenuMonitor.cs:3819–3819</a></td><td>CCoordinateShotMapPreviewDrawing.Create</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3892-L3892">Drilling.UI/Menu/Menus/CMenuMonitor.cs:3892–3892</a></td><td>CCoordinateShotMapPreviewDrawing.Create</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>20</td><td>new ST_COORDINATE_SHOT_MAP_RENDER</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_RENDER.ST_COORDINATE_SHOT_MAP_RENDER(ImageSource?, double, double) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:230</td></tr>
-<tr><td>26</td><td>new ST_COORDINATE_SHOT_MAP_RENDER</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_RENDER.ST_COORDINATE_SHOT_MAP_RENDER(ImageSource?, double, double) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:230</td></tr>
-<tr><td>29</td><td>GetSurfaceSize</td><td>resolved</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:142</td></tr>
-<tr><td>30</td><td>GetMapRect</td><td>resolved</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:149</td></tr>
+<tr><td>20</td><td>new ST_COORDINATE_SHOT_MAP_RENDER</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_RENDER.ST_COORDINATE_SHOT_MAP_RENDER(ImageSource?, double, double) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:248</td></tr>
+<tr><td>26</td><td>new ST_COORDINATE_SHOT_MAP_RENDER</td><td>resolved</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_RENDER.ST_COORDINATE_SHOT_MAP_RENDER(ImageSource?, double, double) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:248</td></tr>
+<tr><td>29</td><td>GetSurfaceSize</td><td>resolved</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:159</td></tr>
+<tr><td>30</td><td>GetMapRect</td><td>resolved</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:166</td></tr>
 <tr><td>33</td><td>Math.Clamp</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 <tr><td>33</td><td>Math.Min</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 <tr><td>34</td><td>new DrawingGroup</td><td>unresolved</td><td>None</td></tr>
@@ -162,8 +163,8 @@
 <tr><td>76</td><td>maskingCellGeometry.Freeze</td><td>unresolved</td><td>None</td></tr>
 <tr><td>77</td><td>maskingGeometry.Freeze</td><td>unresolved</td><td>None</td></tr>
 <tr><td>78</td><td>chessGeometry.Freeze</td><td>unresolved</td><td>None</td></tr>
-<tr><td>79</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:213</td></tr>
-<tr><td>80</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:213</td></tr>
+<tr><td>79</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231</td></tr>
+<tr><td>80</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231</td></tr>
 <tr><td>81</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
 <tr><td>82</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
 <tr><td>83</td><td>maskingPen.Freeze</td><td>unresolved</td><td>None</td></tr>
@@ -181,7 +182,7 @@
 <tr><td>93</td><td>shot.ShotKey.Equals</td><td>resolved</td><td>bool string.Equals(string?, System.StringComparison)</td></tr>
 <tr><td>102</td><td>DrawSelectedShot</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
 <tr><td>105</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
-<tr><td>105</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:213</td></tr>
+<tr><td>105</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231</td></tr>
 <tr><td>106</td><td>framePen.Freeze</td><td>unresolved</td><td>None</td></tr>
 <tr><td>107</td><td>context.DrawRectangle</td><td>unresolved</td><td>None</td></tr>
 <tr><td>110</td><td>drawing.Freeze</td><td>unresolved</td><td>None</td></tr>
@@ -307,7 +308,7 @@
 <tr><td>95</td><td>assignment</td><td>값을 대상에 대입합니다: selectedShot = shot</td></tr>
 <tr><td>96</td><td>break</td><td>해당 반복/분기 구간을 종료합니다: break;</td></tr>
 <tr><td>100</td><td>if</td><td>조건에 따라 분기합니다: if (selectedShot is not null)</td></tr>
-<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DrawSelectedShot(context, mapRect, cellWidth, cellHeight, selectedShot)</td></tr>
+<tr><td>102</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DrawSelectedShot(context, mapRect, cellWidth, cellHeight, selectedShot.GroupColumn, selectedShot.GroupRow)</td></tr>
 <tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(CreateBrush(102, 136, 164), 1.4)</td></tr>
 <tr><td>105</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CreateBrush(102, 136, 164)</td></tr>
 <tr><td>105</td><td>local-declaration</td><td>지역 변수를 선언합니다: var framePen = new Pen(CreateBrush(102, 136, 164), 1.4);</td></tr>
@@ -356,8 +357,69 @@
  N14[&quot;L100 if&quot;]
  N2 --&gt;|포함| N14</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L116">MethodDeclaration <code>TryResolveShot</code> · L116–140</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L116-L140">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:116–140</a></p>
+<h3 id="L116">MethodDeclaration <code>AddSelection</code> · L116–131</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L116-L131">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:116–131</a></p>
+<table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
+<tr><td>서명</td><td>ImageSource? Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddSelection(ImageSource?, int, int, int, int)</td></tr>
+<tr><td>접근/수식자</td><td>Public / public, static</td></tr>
+<tr><td>반환/값 타입</td><td>ImageSource?</td></tr>
+<tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:91:ClassDeclaration</td></tr>
+</tbody></table>
+<p>입력 계약:</p>
+<table><thead><tr><th>이름</th><th>타입</th><th>전달</th><th>선택/기본값</th></tr></thead><tbody>
+<tr><td>background</td><td>ImageSource?</td><td>None</td><td>False /</td></tr>
+<tr><td>column</td><td>int</td><td>None</td><td>False /</td></tr>
+<tr><td>row</td><td>int</td><td>None</td><td>False /</td></tr>
+<tr><td>groupCountX</td><td>int</td><td>None</td><td>False /</td></tr>
+<tr><td>groupCountY</td><td>int</td><td>None</td><td>False /</td></tr>
+</tbody></table>
+<p>정적 호출자로 확인된 위치:</p>
+<table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L3457-L3457">Drilling.UI/Menu/Menus/CMenuMonitor.cs:3457–3457</a></td><td>CCoordinateShotMapPreviewDrawing.AddSelection</td><td>False</td></tr>
+</tbody></table>
+<p>호출하는 대상과 해석 범위:</p>
+<table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
+<tr><td>120</td><td>GetMapRect</td><td>resolved</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:166</td></tr>
+<tr><td>121</td><td>new DrawingGroup</td><td>unresolved</td><td>None</td></tr>
+<tr><td>122</td><td>drawing.Open</td><td>unresolved</td><td>None</td></tr>
+<tr><td>124</td><td>context.DrawDrawing</td><td>unresolved</td><td>None</td></tr>
+<tr><td>125</td><td>DrawSelectedShot</td><td>candidate</td><td>OverloadResolutionFailure</td></tr>
+<tr><td>127</td><td>drawing.Freeze</td><td>unresolved</td><td>None</td></tr>
+<tr><td>128</td><td>new DrawingImage</td><td>unresolved</td><td>None</td></tr>
+<tr><td>129</td><td>selected.Freeze</td><td>unresolved</td><td>None</td></tr>
+</tbody></table>
+<p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
+<table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
+<tr><td>118</td><td>if</td><td>조건에 따라 분기합니다: if (background is not DrawingImage image || groupCountX &lt;= 0 || groupCountY &lt;= 0)</td></tr>
+<tr><td>119</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return background;</td></tr>
+<tr><td>120</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapRect(groupCountX, groupCountY)</td></tr>
+<tr><td>120</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rect = GetMapRect(groupCountX, groupCountY);</td></tr>
+<tr><td>120</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rect = GetMapRect(groupCountX, groupCountY)</td></tr>
+<tr><td>121</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DrawingGroup()</td></tr>
+<tr><td>121</td><td>local-declaration</td><td>지역 변수를 선언합니다: var drawing = new DrawingGroup();</td></tr>
+<tr><td>121</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: drawing = new DrawingGroup()</td></tr>
+<tr><td>122</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: drawing.Open()</td></tr>
+<tr><td>122</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: context = drawing.Open()</td></tr>
+<tr><td>122</td><td>using</td><td>자원 사용과 정리 범위를 지정합니다: using (var context = drawing.Open())</td></tr>
+<tr><td>124</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawDrawing(image.Drawing)</td></tr>
+<tr><td>125</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: DrawSelectedShot(context, rect, rect.Width / groupCountX, rect.Height / groupCountY, column, row)</td></tr>
+<tr><td>127</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: drawing.Freeze()</td></tr>
+<tr><td>128</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new DrawingImage(drawing)</td></tr>
+<tr><td>128</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selected = new DrawingImage(drawing);</td></tr>
+<tr><td>128</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selected = new DrawingImage(drawing)</td></tr>
+<tr><td>129</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selected.Freeze()</td></tr>
+<tr><td>130</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return selected;</td></tr>
+</tbody></table>
+<p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
+<pre data-language="mermaid"><code>flowchart TD
+ M[&quot;AddSelection&quot;]
+ N0[&quot;L118 if&quot;]
+ M --&gt;|포함| N0
+ N1[&quot;L122 using&quot;]
+ M --&gt;|포함| N1</code></pre>
+<p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
+<h3 id="L133">MethodDeclaration <code>TryResolveShot</code> · L133–157</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L133-L157">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:133–157</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>bool Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.TryResolveShot(double, double, int, int, out int, out int)</td></tr>
 <tr><td>접근/수식자</td><td>Public / public, static</td></tr>
@@ -375,45 +437,45 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2887-L2887">Drilling.UI/Menu/Menus/CMenuMonitor.cs:2887–2887</a></td><td>CCoordinateShotMapPreviewDrawing.TryResolveShot</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CMenuMonitor.cs#L2941-L2941">Drilling.UI/Menu/Menus/CMenuMonitor.cs:2941–2941</a></td><td>CCoordinateShotMapPreviewDrawing.TryResolveShot</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>131</td><td>GetMapRect</td><td>resolved</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:149</td></tr>
-<tr><td>132</td><td>mapRect.Contains</td><td>unresolved</td><td>None</td></tr>
-<tr><td>132</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>137</td><td>Math.Clamp</td><td>resolved</td><td>int System.Math.Clamp(int, int, int)</td></tr>
-<tr><td>138</td><td>Math.Clamp</td><td>resolved</td><td>int System.Math.Clamp(int, int, int)</td></tr>
+<tr><td>148</td><td>GetMapRect</td><td>resolved</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:166</td></tr>
+<tr><td>149</td><td>mapRect.Contains</td><td>unresolved</td><td>None</td></tr>
+<tr><td>149</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>154</td><td>Math.Clamp</td><td>resolved</td><td>int System.Math.Clamp(int, int, int)</td></tr>
+<tr><td>155</td><td>Math.Clamp</td><td>resolved</td><td>int System.Math.Clamp(int, int, int)</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>124</td><td>assignment</td><td>값을 대상에 대입합니다: groupColumn = -1</td></tr>
-<tr><td>125</td><td>assignment</td><td>값을 대상에 대입합니다: groupRow = -1</td></tr>
-<tr><td>126</td><td>if</td><td>조건에 따라 분기합니다: if (groupCountX &lt;= 0 || groupCountY &lt;= 0)</td></tr>
-<tr><td>128</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
-<tr><td>131</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapRect(groupCountX, groupCountY)</td></tr>
-<tr><td>131</td><td>local-declaration</td><td>지역 변수를 선언합니다: var mapRect = GetMapRect(groupCountX, groupCountY);</td></tr>
-<tr><td>131</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mapRect = GetMapRect(groupCountX, groupCountY)</td></tr>
-<tr><td>132</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: mapRect.Contains(new Point(x, y))</td></tr>
-<tr><td>132</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y)</td></tr>
-<tr><td>132</td><td>if</td><td>조건에 따라 분기합니다: if (!mapRect.Contains(new Point(x, y)))</td></tr>
-<tr><td>134</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
-<tr><td>137</td><td>assignment</td><td>값을 대상에 대입합니다: groupColumn = Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1)</td></tr>
-<tr><td>137</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1)</td></tr>
-<tr><td>138</td><td>assignment</td><td>값을 대상에 대입합니다: groupRow = Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1)</td></tr>
-<tr><td>138</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1)</td></tr>
-<tr><td>139</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
+<tr><td>141</td><td>assignment</td><td>값을 대상에 대입합니다: groupColumn = -1</td></tr>
+<tr><td>142</td><td>assignment</td><td>값을 대상에 대입합니다: groupRow = -1</td></tr>
+<tr><td>143</td><td>if</td><td>조건에 따라 분기합니다: if (groupCountX &lt;= 0 || groupCountY &lt;= 0)</td></tr>
+<tr><td>145</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>148</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetMapRect(groupCountX, groupCountY)</td></tr>
+<tr><td>148</td><td>local-declaration</td><td>지역 변수를 선언합니다: var mapRect = GetMapRect(groupCountX, groupCountY);</td></tr>
+<tr><td>148</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: mapRect = GetMapRect(groupCountX, groupCountY)</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: mapRect.Contains(new Point(x, y))</td></tr>
+<tr><td>149</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y)</td></tr>
+<tr><td>149</td><td>if</td><td>조건에 따라 분기합니다: if (!mapRect.Contains(new Point(x, y)))</td></tr>
+<tr><td>151</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return false;</td></tr>
+<tr><td>154</td><td>assignment</td><td>값을 대상에 대입합니다: groupColumn = Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1)</td></tr>
+<tr><td>154</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((x - mapRect.Left) / mapRect.Width * groupCountX), 0, groupCountX - 1)</td></tr>
+<tr><td>155</td><td>assignment</td><td>값을 대상에 대입합니다: groupRow = Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1)</td></tr>
+<tr><td>155</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp((int)((y - mapRect.Top) / mapRect.Height * groupCountY), 0, groupCountY - 1)</td></tr>
+<tr><td>156</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return true;</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;TryResolveShot&quot;]
- N0[&quot;L126 if&quot;]
+ N0[&quot;L143 if&quot;]
  M --&gt;|포함| N0
- N1[&quot;L132 if&quot;]
+ N1[&quot;L149 if&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L142">MethodDeclaration <code>GetSurfaceSize</code> · L142–147</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L142-L147">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:142–147</a></p>
+<h3 id="L159">MethodDeclaration <code>GetSurfaceSize</code> · L159–164</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L159-L164">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:159–164</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -427,24 +489,24 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L29-L29">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:29–29</a></td><td>GetSurfaceSize</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L151-L151">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:151–151</a></td><td>GetSurfaceSize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L29-L29">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:29–29</a></td><td>GetSurfaceSize</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L168-L168">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:168–168</a></td><td>GetSurfaceSize</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>145</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
-<tr><td>146</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
+<tr><td>162</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
+<tr><td>163</td><td>new Size</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>144</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: groupCountX &gt; groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight)</td></tr>
-<tr><td>144</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return groupCountX &gt; groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight);</td></tr>
-<tr><td>145</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(LandscapeWidth, LandscapeHeight)</td></tr>
-<tr><td>146</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(PortraitWidth, PortraitHeight)</td></tr>
+<tr><td>161</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: groupCountX &gt; groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight)</td></tr>
+<tr><td>161</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return groupCountX &gt; groupCountY ? new Size(LandscapeWidth, LandscapeHeight) : new Size(PortraitWidth, PortraitHeight);</td></tr>
+<tr><td>162</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(LandscapeWidth, LandscapeHeight)</td></tr>
+<tr><td>163</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Size(PortraitWidth, PortraitHeight)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L149">MethodDeclaration <code>GetMapRect</code> · L149–153</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L149-L153">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:149–153</a></p>
+<h3 id="L166">MethodDeclaration <code>GetMapRect</code> · L166–170</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L166-L170">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:166–170</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>Rect Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetMapRect(int, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -458,25 +520,26 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L30-L30">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:30–30</a></td><td>GetMapRect</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L131-L131">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:131–131</a></td><td>GetMapRect</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L30-L30">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:30–30</a></td><td>GetMapRect</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L120-L120">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:120–120</a></td><td>GetMapRect</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L148-L148">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:148–148</a></td><td>GetMapRect</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>151</td><td>GetSurfaceSize</td><td>resolved</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:142</td></tr>
-<tr><td>152</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
+<tr><td>168</td><td>GetSurfaceSize</td><td>resolved</td><td>Size Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.GetSurfaceSize(int, int) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:159</td></tr>
+<tr><td>169</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>151</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetSurfaceSize(groupCountX, groupCountY)</td></tr>
-<tr><td>151</td><td>local-declaration</td><td>지역 변수를 선언합니다: var size = GetSurfaceSize(groupCountX, groupCountY);</td></tr>
-<tr><td>151</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: size = GetSurfaceSize(groupCountX, groupCountY)</td></tr>
-<tr><td>152</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0))</td></tr>
-<tr><td>152</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0));</td></tr>
+<tr><td>168</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: GetSurfaceSize(groupCountX, groupCountY)</td></tr>
+<tr><td>168</td><td>local-declaration</td><td>지역 변수를 선언합니다: var size = GetSurfaceSize(groupCountX, groupCountY);</td></tr>
+<tr><td>168</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: size = GetSurfaceSize(groupCountX, groupCountY)</td></tr>
+<tr><td>169</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0))</td></tr>
+<tr><td>169</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return new Rect(MapMargin, MapMargin, size.Width - (MapMargin * 2.0), size.Height - (MapMargin * 2.0));</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L155">MethodDeclaration <code>DrawGrid</code> · L155–172</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L155-L172">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:155–172</a></p>
+<h3 id="L172">MethodDeclaration <code>DrawGrid</code> · L172–189</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L172-L189">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:172–189</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawGrid(DrawingContext, Rect, int, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -493,64 +556,64 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>157</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
-<tr><td>157</td><td>new SolidColorBrush</td><td>unresolved</td><td>None</td></tr>
-<tr><td>157</td><td>Color.FromArgb</td><td>unresolved</td><td>None</td></tr>
-<tr><td>158</td><td>gridPen.Freeze</td><td>unresolved</td><td>None</td></tr>
-<tr><td>159</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
-<tr><td>160</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
-<tr><td>164</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
-<tr><td>164</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>164</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>170</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
-<tr><td>170</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>170</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>174</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
+<tr><td>174</td><td>new SolidColorBrush</td><td>unresolved</td><td>None</td></tr>
+<tr><td>174</td><td>Color.FromArgb</td><td>unresolved</td><td>None</td></tr>
+<tr><td>175</td><td>gridPen.Freeze</td><td>unresolved</td><td>None</td></tr>
+<tr><td>176</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+<tr><td>177</td><td>Math.Max</td><td>resolved</td><td>int System.Math.Max(int, int)</td></tr>
+<tr><td>181</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
+<tr><td>181</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>181</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>187</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
+<tr><td>187</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>187</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8)</td></tr>
-<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(55, 100, 116, 139))</td></tr>
-<tr><td>157</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(55, 100, 116, 139)</td></tr>
-<tr><td>157</td><td>local-declaration</td><td>지역 변수를 선언합니다: var gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8);</td></tr>
-<tr><td>157</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8)</td></tr>
-<tr><td>158</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: gridPen.Freeze()</td></tr>
-<tr><td>159</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountX / 40)</td></tr>
-<tr><td>159</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: mapRect.Width / groupCountX &gt;= 1.25 ? 1 : Math.Max(1, groupCountX / 40)</td></tr>
-<tr><td>159</td><td>local-declaration</td><td>지역 변수를 선언합니다: var columnStep = mapRect.Width / groupCountX &gt;= 1.25 ? 1 : Math.Max(1, groupCountX / 40);</td></tr>
-<tr><td>159</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: columnStep = mapRect.Width / groupCountX &gt;= 1.25 ? 1 : Math.Max(1, groupCountX / 40)</td></tr>
-<tr><td>160</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountY / 60)</td></tr>
-<tr><td>160</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: mapRect.Height / groupCountY &gt;= 1.25 ? 1 : Math.Max(1, groupCountY / 60)</td></tr>
-<tr><td>160</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rowStep = mapRect.Height / groupCountY &gt;= 1.25 ? 1 : Math.Max(1, groupCountY / 60);</td></tr>
-<tr><td>160</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rowStep = mapRect.Height / groupCountY &gt;= 1.25 ? 1 : Math.Max(1, groupCountY / 60)</td></tr>
-<tr><td>161</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: column += columnStep</td></tr>
-<tr><td>161</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: column = columnStep</td></tr>
-<tr><td>161</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var column = columnStep; column &lt; groupCountX; column += columnStep)</td></tr>
-<tr><td>163</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = mapRect.Left + (mapRect.Width * column / groupCountX);</td></tr>
-<tr><td>163</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = mapRect.Left + (mapRect.Width * column / groupCountX)</td></tr>
-<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(x, mapRect.Top), new Point(x, mapRect.Bottom))</td></tr>
-<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Top)</td></tr>
-<tr><td>164</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Bottom)</td></tr>
-<tr><td>167</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: row += rowStep</td></tr>
-<tr><td>167</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: row = rowStep</td></tr>
-<tr><td>167</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var row = rowStep; row &lt; groupCountY; row += rowStep)</td></tr>
-<tr><td>169</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = mapRect.Top + (mapRect.Height * row / groupCountY);</td></tr>
-<tr><td>169</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = mapRect.Top + (mapRect.Height * row / groupCountY)</td></tr>
-<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(mapRect.Left, y), new Point(mapRect.Right, y))</td></tr>
-<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Left, y)</td></tr>
-<tr><td>170</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Right, y)</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8)</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(55, 100, 116, 139))</td></tr>
+<tr><td>174</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(55, 100, 116, 139)</td></tr>
+<tr><td>174</td><td>local-declaration</td><td>지역 변수를 선언합니다: var gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8);</td></tr>
+<tr><td>174</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: gridPen = new Pen(new SolidColorBrush(Color.FromArgb(55, 100, 116, 139)), 0.8)</td></tr>
+<tr><td>175</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: gridPen.Freeze()</td></tr>
+<tr><td>176</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountX / 40)</td></tr>
+<tr><td>176</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: mapRect.Width / groupCountX &gt;= 1.25 ? 1 : Math.Max(1, groupCountX / 40)</td></tr>
+<tr><td>176</td><td>local-declaration</td><td>지역 변수를 선언합니다: var columnStep = mapRect.Width / groupCountX &gt;= 1.25 ? 1 : Math.Max(1, groupCountX / 40);</td></tr>
+<tr><td>176</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: columnStep = mapRect.Width / groupCountX &gt;= 1.25 ? 1 : Math.Max(1, groupCountX / 40)</td></tr>
+<tr><td>177</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(1, groupCountY / 60)</td></tr>
+<tr><td>177</td><td>conditional-expression</td><td>조건에 따라 결과식을 선택합니다: mapRect.Height / groupCountY &gt;= 1.25 ? 1 : Math.Max(1, groupCountY / 60)</td></tr>
+<tr><td>177</td><td>local-declaration</td><td>지역 변수를 선언합니다: var rowStep = mapRect.Height / groupCountY &gt;= 1.25 ? 1 : Math.Max(1, groupCountY / 60);</td></tr>
+<tr><td>177</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: rowStep = mapRect.Height / groupCountY &gt;= 1.25 ? 1 : Math.Max(1, groupCountY / 60)</td></tr>
+<tr><td>178</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: column += columnStep</td></tr>
+<tr><td>178</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: column = columnStep</td></tr>
+<tr><td>178</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var column = columnStep; column &lt; groupCountX; column += columnStep)</td></tr>
+<tr><td>180</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = mapRect.Left + (mapRect.Width * column / groupCountX);</td></tr>
+<tr><td>180</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = mapRect.Left + (mapRect.Width * column / groupCountX)</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(x, mapRect.Top), new Point(x, mapRect.Bottom))</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Top)</td></tr>
+<tr><td>181</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, mapRect.Bottom)</td></tr>
+<tr><td>184</td><td>compound-assignment-or-event-subscription</td><td>복합 대입 또는 이벤트 구독/해지 표현입니다: row += rowStep</td></tr>
+<tr><td>184</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: row = rowStep</td></tr>
+<tr><td>184</td><td>for</td><td>초기화·조건·증감이 있는 반복입니다: for (var row = rowStep; row &lt; groupCountY; row += rowStep)</td></tr>
+<tr><td>186</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = mapRect.Top + (mapRect.Height * row / groupCountY);</td></tr>
+<tr><td>186</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = mapRect.Top + (mapRect.Height * row / groupCountY)</td></tr>
+<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(gridPen, new Point(mapRect.Left, y), new Point(mapRect.Right, y))</td></tr>
+<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Left, y)</td></tr>
+<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(mapRect.Right, y)</td></tr>
 </tbody></table>
 <p>제어 구문의 포함 구조(실제 실행 순서/CFG가 아닌 구문 탐색 그림):</p>
 <pre data-language="mermaid"><code>flowchart TD
  M[&quot;DrawGrid&quot;]
- N0[&quot;L161 for&quot;]
+ N0[&quot;L178 for&quot;]
  M --&gt;|포함| N0
- N1[&quot;L167 for&quot;]
+ N1[&quot;L184 for&quot;]
  M --&gt;|포함| N1</code></pre>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L174">MethodDeclaration <code>DrawSelectedShot</code> · L174–195</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L174-L195">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:174–195</a></p>
+<h3 id="L191">MethodDeclaration <code>DrawSelectedShot</code> · L191–213</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L191-L213">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:191–213</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
-<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT)</td></tr>
+<tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.DrawSelectedShot(DrawingContext, Rect, double, double, int, int)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
 <tr><td>반환/값 타입</td><td>void</td></tr>
 <tr><td>소속 타입</td><td>source:Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:91:ClassDeclaration</td></tr>
@@ -561,64 +624,65 @@
 <tr><td>mapRect</td><td>Rect</td><td>None</td><td>False /</td></tr>
 <tr><td>cellWidth</td><td>double</td><td>None</td><td>False /</td></tr>
 <tr><td>cellHeight</td><td>double</td><td>None</td><td>False /</td></tr>
-<tr><td>selectedShot</td><td>Drilling.UI.Menu.Menus.ST_COORDINATE_SHOT_MAP_POINT</td><td>None</td><td>False /</td></tr>
+<tr><td>column</td><td>int</td><td>None</td><td>False /</td></tr>
+<tr><td>row</td><td>int</td><td>None</td><td>False /</td></tr>
 </tbody></table>
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>183</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
-<tr><td>186</td><td>Math.Max</td><td>resolved</td><td>double System.Math.Max(double, double)</td></tr>
-<tr><td>187</td><td>Math.Max</td><td>resolved</td><td>double System.Math.Max(double, double)</td></tr>
-<tr><td>188</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:213</td></tr>
-<tr><td>189</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
-<tr><td>190</td><td>selectedPen.Freeze</td><td>unresolved</td><td>None</td></tr>
-<tr><td>191</td><td>context.DrawRectangle</td><td>unresolved</td><td>None</td></tr>
-<tr><td>191</td><td>new SolidColorBrush</td><td>unresolved</td><td>None</td></tr>
-<tr><td>191</td><td>Color.FromArgb</td><td>unresolved</td><td>None</td></tr>
-<tr><td>192</td><td>Math.Clamp</td><td>resolved</td><td>double System.Math.Clamp(double, double, double)</td></tr>
-<tr><td>192</td><td>Math.Min</td><td>resolved</td><td>double System.Math.Min(double, double)</td></tr>
-<tr><td>193</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
-<tr><td>193</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>193</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>194</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
-<tr><td>194</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>194</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>201</td><td>new Rect</td><td>unresolved</td><td>None</td></tr>
+<tr><td>204</td><td>Math.Max</td><td>resolved</td><td>double System.Math.Max(double, double)</td></tr>
+<tr><td>205</td><td>Math.Max</td><td>resolved</td><td>double System.Math.Max(double, double)</td></tr>
+<tr><td>206</td><td>CreateBrush</td><td>resolved</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte) · Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231</td></tr>
+<tr><td>207</td><td>new Pen</td><td>unresolved</td><td>None</td></tr>
+<tr><td>208</td><td>selectedPen.Freeze</td><td>unresolved</td><td>None</td></tr>
+<tr><td>209</td><td>context.DrawRectangle</td><td>unresolved</td><td>None</td></tr>
+<tr><td>209</td><td>new SolidColorBrush</td><td>unresolved</td><td>None</td></tr>
+<tr><td>209</td><td>Color.FromArgb</td><td>unresolved</td><td>None</td></tr>
+<tr><td>210</td><td>Math.Clamp</td><td>resolved</td><td>double System.Math.Clamp(double, double, double)</td></tr>
+<tr><td>210</td><td>Math.Min</td><td>resolved</td><td>double System.Math.Min(double, double)</td></tr>
+<tr><td>211</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
+<tr><td>211</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>211</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>212</td><td>context.DrawLine</td><td>unresolved</td><td>None</td></tr>
+<tr><td>212</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>212</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>181</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = mapRect.Left + ((selectedShot.GroupColumn + 0.5) * cellWidth);</td></tr>
-<tr><td>181</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = mapRect.Left + ((selectedShot.GroupColumn + 0.5) * cellWidth)</td></tr>
-<tr><td>182</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = mapRect.Top + ((selectedShot.GroupRow + 0.5) * cellHeight);</td></tr>
-<tr><td>182</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = mapRect.Top + ((selectedShot.GroupRow + 0.5) * cellHeight)</td></tr>
-<tr><td>183</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect( mapRect.Left + (selectedShot.GroupColumn * cellWidth) + 0.6, mapRect.Top + (selectedShot.GroupRow * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2))</td></tr>
-<tr><td>183</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selectedRect = new Rect( mapRect.Left + (selectedShot.GroupColumn * cellWidth) + 0.6, mapRect.Top + (selectedShot.GroupRow * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2));</td></tr>
-<tr><td>183</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selectedRect = new Rect( mapRect.Left + (selectedShot.GroupColumn * cellWidth) + 0.6, mapRect.Top + (selectedShot.GroupRow * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2))</td></tr>
-<tr><td>186</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellWidth - 1.2)</td></tr>
-<tr><td>187</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellHeight - 1.2)</td></tr>
-<tr><td>188</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CreateBrush(246, 196, 83)</td></tr>
-<tr><td>188</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selectedBrush = CreateBrush(246, 196, 83);</td></tr>
-<tr><td>188</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selectedBrush = CreateBrush(246, 196, 83)</td></tr>
-<tr><td>189</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(selectedBrush, 2.2)</td></tr>
-<tr><td>189</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selectedPen = new Pen(selectedBrush, 2.2);</td></tr>
-<tr><td>189</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selectedPen = new Pen(selectedBrush, 2.2)</td></tr>
-<tr><td>190</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selectedPen.Freeze()</td></tr>
-<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawRectangle(new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)), selectedPen, selectedRect)</td></tr>
-<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(92, 246, 196, 83))</td></tr>
-<tr><td>191</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(92, 246, 196, 83)</td></tr>
-<tr><td>192</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0)</td></tr>
-<tr><td>192</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(cellWidth, cellHeight)</td></tr>
-<tr><td>192</td><td>local-declaration</td><td>지역 변수를 선언합니다: var crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0);</td></tr>
-<tr><td>192</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0)</td></tr>
-<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x - crossRadius, y), new Point(x + crossRadius, y))</td></tr>
-<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x - crossRadius, y)</td></tr>
-<tr><td>193</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x + crossRadius, y)</td></tr>
-<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x, y - crossRadius), new Point(x, y + crossRadius))</td></tr>
-<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y - crossRadius)</td></tr>
-<tr><td>194</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y + crossRadius)</td></tr>
+<tr><td>199</td><td>local-declaration</td><td>지역 변수를 선언합니다: var x = mapRect.Left + ((column + 0.5) * cellWidth);</td></tr>
+<tr><td>199</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: x = mapRect.Left + ((column + 0.5) * cellWidth)</td></tr>
+<tr><td>200</td><td>local-declaration</td><td>지역 변수를 선언합니다: var y = mapRect.Top + ((row + 0.5) * cellHeight);</td></tr>
+<tr><td>200</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: y = mapRect.Top + ((row + 0.5) * cellHeight)</td></tr>
+<tr><td>201</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Rect( mapRect.Left + (column * cellWidth) + 0.6, mapRect.Top + (row * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2))</td></tr>
+<tr><td>201</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selectedRect = new Rect( mapRect.Left + (column * cellWidth) + 0.6, mapRect.Top + (row * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2));</td></tr>
+<tr><td>201</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selectedRect = new Rect( mapRect.Left + (column * cellWidth) + 0.6, mapRect.Top + (row * cellHeight) + 0.6, Math.Max(0.1, cellWidth - 1.2), Math.Max(0.1, cellHeight - 1.2))</td></tr>
+<tr><td>204</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellWidth - 1.2)</td></tr>
+<tr><td>205</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Max(0.1, cellHeight - 1.2)</td></tr>
+<tr><td>206</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: CreateBrush(246, 196, 83)</td></tr>
+<tr><td>206</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selectedBrush = CreateBrush(246, 196, 83);</td></tr>
+<tr><td>206</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selectedBrush = CreateBrush(246, 196, 83)</td></tr>
+<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Pen(selectedBrush, 2.2)</td></tr>
+<tr><td>207</td><td>local-declaration</td><td>지역 변수를 선언합니다: var selectedPen = new Pen(selectedBrush, 2.2);</td></tr>
+<tr><td>207</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: selectedPen = new Pen(selectedBrush, 2.2)</td></tr>
+<tr><td>208</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: selectedPen.Freeze()</td></tr>
+<tr><td>209</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawRectangle(new SolidColorBrush(Color.FromArgb(92, 246, 196, 83)), selectedPen, selectedRect)</td></tr>
+<tr><td>209</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromArgb(92, 246, 196, 83))</td></tr>
+<tr><td>209</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromArgb(92, 246, 196, 83)</td></tr>
+<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0)</td></tr>
+<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Math.Min(cellWidth, cellHeight)</td></tr>
+<tr><td>210</td><td>local-declaration</td><td>지역 변수를 선언합니다: var crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0);</td></tr>
+<tr><td>210</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: crossRadius = Math.Clamp(Math.Min(cellWidth, cellHeight) * 0.28, 1.5, 6.0)</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x - crossRadius, y), new Point(x + crossRadius, y))</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x - crossRadius, y)</td></tr>
+<tr><td>211</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x + crossRadius, y)</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.DrawLine(selectedPen, new Point(x, y - crossRadius), new Point(x, y + crossRadius))</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y - crossRadius)</td></tr>
+<tr><td>212</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(x, y + crossRadius)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L197">MethodDeclaration <code>AddRectangle</code> · L197–203</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L197-L203">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:197–203</a></p>
+<h3 id="L215">MethodDeclaration <code>AddRectangle</code> · L215–221</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L215-L221">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:215–221</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddRectangle(StreamGeometryContext, Rect)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -633,21 +697,21 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>199</td><td>context.BeginFigure</td><td>unresolved</td><td>None</td></tr>
-<tr><td>200</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
-<tr><td>201</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
-<tr><td>202</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
+<tr><td>217</td><td>context.BeginFigure</td><td>unresolved</td><td>None</td></tr>
+<tr><td>218</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
+<tr><td>219</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
+<tr><td>220</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>199</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(rect.TopLeft, true, true)</td></tr>
-<tr><td>200</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.TopRight, true, false)</td></tr>
-<tr><td>201</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomRight, true, false)</td></tr>
-<tr><td>202</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomLeft, true, false)</td></tr>
+<tr><td>217</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(rect.TopLeft, true, true)</td></tr>
+<tr><td>218</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.TopRight, true, false)</td></tr>
+<tr><td>219</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomRight, true, false)</td></tr>
+<tr><td>220</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(rect.BottomLeft, true, false)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L205">MethodDeclaration <code>AddMaskCross</code> · L205–211</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L205-L211">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:205–211</a></p>
+<h3 id="L223">MethodDeclaration <code>AddMaskCross</code> · L223–229</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L223-L229">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:223–229</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>void Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.AddMaskCross(StreamGeometryContext, double, double, double)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -664,29 +728,29 @@
 <p>현재 부분 분석에서 직접 연결된 호출자는 없습니다. XAML/이벤트/인터페이스·델리게이트·외부 진입을 추가 확인해야 하며, 미사용으로 판정한 것이 아닙니다.</p>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>207</td><td>context.BeginFigure</td><td>unresolved</td><td>None</td></tr>
-<tr><td>207</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>208</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
-<tr><td>208</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>209</td><td>context.BeginFigure</td><td>unresolved</td><td>None</td></tr>
-<tr><td>209</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
-<tr><td>210</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
-<tr><td>210</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>225</td><td>context.BeginFigure</td><td>unresolved</td><td>None</td></tr>
+<tr><td>225</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>226</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
+<tr><td>226</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>227</td><td>context.BeginFigure</td><td>unresolved</td><td>None</td></tr>
+<tr><td>227</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
+<tr><td>228</td><td>context.LineTo</td><td>unresolved</td><td>None</td></tr>
+<tr><td>228</td><td>new Point</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY - radius), false, false)</td></tr>
-<tr><td>207</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY - radius)</td></tr>
-<tr><td>208</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY + radius), true, false)</td></tr>
-<tr><td>208</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY + radius)</td></tr>
-<tr><td>209</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY + radius), false, false)</td></tr>
-<tr><td>209</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY + radius)</td></tr>
-<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY - radius), true, false)</td></tr>
-<tr><td>210</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY - radius)</td></tr>
+<tr><td>225</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY - radius), false, false)</td></tr>
+<tr><td>225</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY - radius)</td></tr>
+<tr><td>226</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY + radius), true, false)</td></tr>
+<tr><td>226</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY + radius)</td></tr>
+<tr><td>227</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.BeginFigure(new Point(centerX - radius, centerY + radius), false, false)</td></tr>
+<tr><td>227</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX - radius, centerY + radius)</td></tr>
+<tr><td>228</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: context.LineTo(new Point(centerX + radius, centerY - radius), true, false)</td></tr>
+<tr><td>228</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new Point(centerX + radius, centerY - radius)</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
-<h3 id="L213">MethodDeclaration <code>CreateBrush</code> · L213–218</h3>
-<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L213-L218">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:213–218</a></p>
+<h3 id="L231">MethodDeclaration <code>CreateBrush</code> · L231–236</h3>
+<p><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L231-L236">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:231–236</a></p>
 <table><thead><tr><th>항목</th><th>실제 추출 값</th></tr></thead><tbody>
 <tr><td>서명</td><td>SolidColorBrush Drilling.UI.Menu.Menus.CCoordinateShotMapPreviewDrawing.CreateBrush(byte, byte, byte)</td></tr>
 <tr><td>접근/수식자</td><td>Private / private, static</td></tr>
@@ -701,25 +765,25 @@
 </tbody></table>
 <p>정적 호출자로 확인된 위치:</p>
 <table><thead><tr><th>호출 파일/행</th><th>호출 표현식</th><th>런타임 분기 가능</th></tr></thead><tbody>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L79-L79">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:79–79</a></td><td>CreateBrush</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L80-L80">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:80–80</a></td><td>CreateBrush</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L105-L105">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:105–105</a></td><td>CreateBrush</td><td>False</td></tr>
-<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L188-L188">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:188–188</a></td><td>CreateBrush</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L79-L79">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:79–79</a></td><td>CreateBrush</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L80-L80">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:80–80</a></td><td>CreateBrush</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L105-L105">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:105–105</a></td><td>CreateBrush</td><td>False</td></tr>
+<tr><td><a href="https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs#L206-L206">Drilling.UI/Menu/Menus/CCoordinateShotMapPreviewDrawing.cs:206–206</a></td><td>CreateBrush</td><td>False</td></tr>
 </tbody></table>
 <p>호출하는 대상과 해석 범위:</p>
 <table><thead><tr><th>원본 행</th><th>표현식</th><th>분석 상태</th><th>대상/소스 위치</th></tr></thead><tbody>
-<tr><td>215</td><td>new SolidColorBrush</td><td>unresolved</td><td>None</td></tr>
-<tr><td>215</td><td>Color.FromRgb</td><td>unresolved</td><td>None</td></tr>
-<tr><td>216</td><td>brush.Freeze</td><td>unresolved</td><td>None</td></tr>
+<tr><td>233</td><td>new SolidColorBrush</td><td>unresolved</td><td>None</td></tr>
+<tr><td>233</td><td>Color.FromRgb</td><td>unresolved</td><td>None</td></tr>
+<tr><td>234</td><td>brush.Freeze</td><td>unresolved</td><td>None</td></tr>
 </tbody></table>
 <p>본문의 실제 연산·분기·예외·반환 순서(원문 위치 순):</p>
 <table><thead><tr><th>원본 행</th><th>종류</th><th>주석 해설</th></tr></thead><tbody>
-<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromRgb(red, green, blue))</td></tr>
-<tr><td>215</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromRgb(red, green, blue)</td></tr>
-<tr><td>215</td><td>local-declaration</td><td>지역 변수를 선언합니다: var brush = new SolidColorBrush(Color.FromRgb(red, green, blue));</td></tr>
-<tr><td>215</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: brush = new SolidColorBrush(Color.FromRgb(red, green, blue))</td></tr>
-<tr><td>216</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: brush.Freeze()</td></tr>
-<tr><td>217</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return brush;</td></tr>
+<tr><td>233</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: new SolidColorBrush(Color.FromRgb(red, green, blue))</td></tr>
+<tr><td>233</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: Color.FromRgb(red, green, blue)</td></tr>
+<tr><td>233</td><td>local-declaration</td><td>지역 변수를 선언합니다: var brush = new SolidColorBrush(Color.FromRgb(red, green, blue));</td></tr>
+<tr><td>233</td><td>variable-initializer</td><td>변수의 초기값을 지정합니다: brush = new SolidColorBrush(Color.FromRgb(red, green, blue))</td></tr>
+<tr><td>234</td><td>call</td><td>함수·델리게이트 또는 객체 생성자를 호출합니다: brush.Freeze()</td></tr>
+<tr><td>235</td><td>return</td><td>호출자에게 값 또는 제어를 반환합니다: return brush;</td></tr>
 </tbody></table>
 <p>변경 전 점검: 입력/반환 타입, 위 호출자, 예외/취소 경로, 공유 상태와 저장·전송 소비자를 함께 확인합니다. 값의 단위나 물리 방향을 이름만으로 확정하지 않습니다.</p>
 <h2>구문·바인딩 한계</h2>

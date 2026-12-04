@@ -1,4 +1,4 @@
-# A3 LD Code Ref · source 20f78e62955134bfb69f97bca39bf93ccfaaa30f
+# A3 LD Code Ref · source 1ae1e0ec14397888be6f3d084c575f7c210c34af
 
 구문 근거와 해설을 실행 지시로 취급하지 않습니다. 실제 source path/Commit/SHA/단위를 재확인하세요. `L번호 |`는 원본 행 번호이며 행 끝의 `⟦EOL⟧`은 원문 밖의 경계표시입니다.
 

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "a3-independent-diagram-browser/1",
+  "passed": true,
+  "checks": [
+    {
+      "name": "manual-inspection-offline.png_rendered",
+      "passed": true
+    },
+    {
+      "name": "review-offset-offline.png_rendered",
+      "passed": true
+    },
+    {
+      "name": "integrated-flow-offline.png_rendered",
+      "passed": true
+    },
+    {
+      "name": "no_external_network_requests",
+      "passed": true
+    },
+    {
+      "name": "no_browser_javascript_errors",
+      "passed": true
+    }
+  ],
+  "images": [
+    {
+      "name": "manual-inspection-offline.png",
+      "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\architecture\\diagrams\\11-manual-inspection.svg",
+      "sourceSha256": "36893241ec07041e960db9d88f50d55acee78ea2cea4242964af43b5100fe55f"
+    },
+    {
+      "name": "review-offset-offline.png",
+      "sourceFile": "<private-run>\\staging\\A3Ref\\manual\\review\\diagrams\\review-08.svg",
+      "sourceSha256": "dfe12b864c9ef6264ad3553e8f2382d8fa0c3dec13a5b71f091c06d08bd9e4d2"
+    },
+    {
+      "name": "integrated-flow-offline.png",
+      "sourceFile": "<private-run>\\report\\diagrams\\integrated.svg",
+      "sourceSha256": "5cd881bbb4712adc022db1689628b4f5e6a53fbaab3bf5fb2be41c4d79e20ce6"
+    }
+  ],
+  "externalRequests": [],
+  "javascriptErrors": [],
+  "scope": "Three actual frozen SVGs rendered through temporary offline HTML in headless Chromium. Equipment application/scripts/SDK not executed."
+}

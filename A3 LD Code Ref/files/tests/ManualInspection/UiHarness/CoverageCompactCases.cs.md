@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | b944b33cac29d8c1891efe07365ddf3d0accb252cb74a2fd8ac67cd0e36022da |
 | 파일 분류 | code |
 | 원본 크기/행 | 18,292 bytes / 193 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -35,7 +35,7 @@
 
 ### MethodDeclaration `CoverageCompact` · L11–192
 
-[tests/ManualInspection/UiHarness/CoverageCompactCases.cs:11–192](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L11-L192)
+[tests/ManualInspection/UiHarness/CoverageCompactCases.cs:11–192](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L11-L192)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -78,23 +78,23 @@
 | 60 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 60 | based.MeasurementStatusText.Contains | resolved | bool string.Contains(string) |
 | 61 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 61 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 61 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 62 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 63 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 63 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 64 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 66 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
-| 66 | CManualInspectionDrawing.AppliedLevel | resolved | int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1832 |
+| 66 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
+| 66 | CManualInspectionDrawing.AppliedLevel | resolved | int Drilling.UI.Views.CManualInspectionDrawing.AppliedLevel(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1886 |
 | 67 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 68 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 69 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 69 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 70 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 71 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 71 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 71 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 72 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 73 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 75 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 75 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
-| 76 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1827 |
+| 75 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
+| 76 | CManualInspectionDrawing.Level | resolved | int Drilling.UI.Views.CManualInspectionDrawing.Level(Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiSnapshot) · Drilling.UI/Views/CManualInspectionMapControl.cs:1881 |
 | 78 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 78 | Brush | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 78 | Brush | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -216,7 +216,7 @@
 | 156 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 156 | new CManualInspectionSelectionEventArgs | resolved | Drilling.UI.Views.CManualInspectionSelectionEventArgs.CManualInspectionSelectionEventArgs(System.Collections.Generic.IReadOnlyList<string>, string?, bool, bool, bool) · Drilling.UI/Views/CManualInspectionMapControl.cs:12 |
 | 156 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 157 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553 |
+| 157 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
 | 157 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 159 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 159 | menu.Items.OfType<MenuItem>().Count | unresolved | None |
@@ -242,7 +242,7 @@
 | 165 | new RoutedEventArgs | unresolved | None |
 | 165 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 166 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 167 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553 |
+| 167 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
 | 167 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 168 | map.ContextMenu!.Items.OfType<MenuItem>().Single(i => i.Header.ToString()!.Contains("현재 위치")).RaiseEvent | unresolved | None |
 | 168 | map.ContextMenu!.Items.OfType<MenuItem>().Single | unresolved | None |
@@ -255,7 +255,7 @@
 | 169 | fake.Calls.Last | resolved | (Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request) System.Collections.Generic.IEnumerable<(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)>.Last<(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)>() |
 | 170 | fake.Calls.Last().Request.Keys.SequenceEqual | resolved | bool System.Collections.Generic.IEnumerable<string>.SequenceEqual<string>(System.Collections.Generic.IEnumerable<string>) |
 | 170 | fake.Calls.Last | resolved | (Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request) System.Collections.Generic.IEnumerable<(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)>.Last<(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)>() |
-| 171 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553 |
+| 171 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
 | 171 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 172 | map.ContextMenu!.Items.OfType<MenuItem>().Single(i => i.Header.ToString()!.Contains("상세")).RaiseEvent | unresolved | None |
 | 172 | map.ContextMenu!.Items.OfType<MenuItem>().Single | unresolved | None |
@@ -271,7 +271,7 @@
 | 174 | fake.Calls.Last | resolved | (Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request) System.Collections.Generic.IEnumerable<(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)>.Last<(Drilling.UI.Views.EN_MANUAL_INSPECTION_UI_ACTION Action, Drilling.UI.Views.CManualInspectionUiRequest Request)>() |
 | 175 | fake.Replace | resolved | void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23 |
 | 175 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 175 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1553 |
+| 175 | map.ShowOperationMenu | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ShowOperationMenu() · Drilling.UI/Views/CManualInspectionMapControl.cs:1605 |
 | 175 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 176 | Test | candidate | OverloadResolutionFailure |
 | 176 | map.ContextMenu!.Items.OfType<MenuItem>().Where(i => i.Header.ToString()!.StartsWith("이동", StringComparison.Ordinal) &#124;&#124; i.Header.ToString()!.Contains("현재 위치")).All | unresolved | None |
@@ -757,7 +757,7 @@ flowchart TD
 
 ### LocalFunctionStatement `At` · L25–29
 
-[tests/ManualInspection/UiHarness/CoverageCompactCases.cs:25–29](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L25-L29)
+[tests/ManualInspection/UiHarness/CoverageCompactCases.cs:25–29](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L25-L29)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -790,7 +790,7 @@ flowchart TD
 
 ### LocalFunctionStatement `Brush` · L77–77
 
-[tests/ManualInspection/UiHarness/CoverageCompactCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L77-L77)
+[tests/ManualInspection/UiHarness/CoverageCompactCases.cs:77–77](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/CoverageCompactCases.cs#L77-L77)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |

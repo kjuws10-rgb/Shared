@@ -3,13 +3,13 @@
 | 항목 | 내용 |
 | --- | --- |
 | 원본 저장소 | https://github.com/kjuws10-rgb/A3Drilling.git |
-| 원본 Commit | 20f78e62955134bfb69f97bca39bf93ccfaaa30f |
+| 원본 Commit | 1ae1e0ec14397888be6f3d084c575f7c210c34af |
 | 원본 SHA256 | 0b37b1a1cfde8052373ec077ba17b570fe3d8e6d93317eae1d003c2188b714b2 |
 | 파일 분류 | code |
 | 원본 크기/행 | 16,269 bytes / 177 physical lines |
 | 인코딩 | utf-8-sig |
 | 검토 범위 | 구문/부분 의미 분석에서 추출한 사실. 동작·물리 단위·실장비 합격을 보증하지 않습니다. |
-| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MapFirstCases.cs) |
+| 원본 링크 | [고정 Commit 원본](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs) |
 
 ## 파일의 역할과 읽는 순서
 
@@ -33,7 +33,7 @@
 
 ### MethodDeclaration `MapFirst` · L13–176
 
-[tests/ManualInspection/UiHarness/MapFirstCases.cs:13–176](https://github.com/kjuws10-rgb/A3Drilling/blob/20f78e62955134bfb69f97bca39bf93ccfaaa30f/tests/ManualInspection/UiHarness/MapFirstCases.cs#L13-L176)
+[tests/ManualInspection/UiHarness/MapFirstCases.cs:13–176](https://github.com/kjuws10-rgb/A3Drilling/blob/1ae1e0ec14397888be6f3d084c575f7c210c34af/tests/ManualInspection/UiHarness/MapFirstCases.cs#L13-L176)
 
 | 항목 | 실제 추출 값 |
 | --- | --- |
@@ -75,7 +75,7 @@
 | 45 | Set | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 46 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 46 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:327 |
+| 46 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335 |
 | 46 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 49 | map.TransformToAncestor(view).TransformBounds | unresolved | None |
 | 49 | map.TransformToAncestor | unresolved | None |
@@ -134,9 +134,9 @@
 | 90 | Slots | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 90 | Field<HashSet<string>>(view, "_selected").ToHashSet | resolved | System.Collections.Generic.HashSet<string> System.Collections.Generic.IEnumerable<string>.ToHashSet<string>() |
 | 90 | Field<HashSet<string>> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 91 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:357 |
+| 91 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365 |
 | 91 | new Point | unresolved | None |
-| 91 | map.PanBy | resolved | void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:344 |
+| 91 | map.PanBy | resolved | void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:352 |
 | 91 | new Vector | unresolved | None |
 | 91 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 92 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -156,9 +156,9 @@
 | 99 | Test | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 100 | fake.Replace | resolved | void FakeController.Replace(Drilling.UI.Views.CManualInspectionUiSnapshot) · tests/ManualInspection/UiHarness/Program.cs:23 |
 | 100 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 101 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:357 |
+| 101 | map.ZoomAt | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ZoomAt(double, Point) · Drilling.UI/Views/CManualInspectionMapControl.cs:365 |
 | 101 | new Point | unresolved | None |
-| 101 | map.PanBy | resolved | void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:344 |
+| 101 | map.PanBy | resolved | void Drilling.UI.Views.CManualInspectionMapControl.PanBy(Vector) · Drilling.UI/Views/CManualInspectionMapControl.cs:352 |
 | 101 | new Vector | unresolved | None |
 | 102 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 102 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -226,9 +226,9 @@
 | 133 | Snapshot(4).Points.Select((point, index) => point with { CellNo = 1, HeadNo = 1, Row = 0, Column = index, HasAppliedOffset = true, BaseXUm = new[] { 1d, 7d, 14d, 25d }[index], BaseYUm = 0, IsMasked = false, IsProxy = false, Source = "MEASURED" }).ToArray | resolved | Drilling.UI.Views.CManualInspectionUiPoint[] System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.ToArray<Drilling.UI.Views.CManualInspectionUiPoint>() |
 | 133 | Snapshot(4).Points.Select | resolved | System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint> System.Collections.Generic.IEnumerable<Drilling.UI.Views.CManualInspectionUiPoint>.Select<Drilling.UI.Views.CManualInspectionUiPoint, Drilling.UI.Views.CManualInspectionUiPoint>(System.Func<Drilling.UI.Views.CManualInspectionUiPoint, int, Drilling.UI.Views.CManualInspectionUiPoint>) |
 | 133 | Snapshot | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 136 | new CManualInspectionMapControl | resolved | Drilling.UI.Views.CManualInspectionMapControl.CManualInspectionMapControl() · Drilling.UI/Views/CManualInspectionMapControl.cs:188 |
+| 136 | new CManualInspectionMapControl | resolved | Drilling.UI.Views.CManualInspectionMapControl.CManualInspectionMapControl() · Drilling.UI/Views/CManualInspectionMapControl.cs:191 |
 | 137 | new Window | unresolved | None |
-| 139 | tileMap.Configure | resolved | void Drilling.UI.Views.CManualInspectionMapControl.Configure(Drilling.UI.Views.CManualInspectionUiSnapshot, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Collections.Generic.IEnumerable<string>, string?, string?, string, string, bool, bool, bool, bool, bool, System.Collections.Generic.IEnumerable<string>?) · Drilling.UI/Views/CManualInspectionMapControl.cs:224 |
+| 139 | tileMap.Configure | resolved | void Drilling.UI.Views.CManualInspectionMapControl.Configure(Drilling.UI.Views.CManualInspectionUiSnapshot, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Collections.Generic.IReadOnlyList<Drilling.UI.Views.CManualInspectionUiPoint>, System.Collections.Generic.IEnumerable<string>, string?, string?, string, string, bool, bool, bool, bool, bool, System.Collections.Generic.IEnumerable<string>?) · Drilling.UI/Views/CManualInspectionMapControl.cs:228 |
 | 139 | tileWindow.Show | unresolved | None |
 | 139 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 140 | Field<List<(Rect Bounds, Rect Grid, string Title, string Extents)>> | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
@@ -263,7 +263,7 @@
 | 163 | Set | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 163 | Invoke | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 163 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
-| 163 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:327 |
+| 163 | map.ResetView | resolved | void Drilling.UI.Views.CManualInspectionMapControl.ResetView() · Drilling.UI/Views/CManualInspectionMapControl.cs:335 |
 | 163 | Pump | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
 | 163 | watch.Stop | resolved | void System.Diagnostics.Stopwatch.Stop() |
 | 164 | Slots | candidate | AmbiguousSourceDeclarationsOrProjectContainers |
